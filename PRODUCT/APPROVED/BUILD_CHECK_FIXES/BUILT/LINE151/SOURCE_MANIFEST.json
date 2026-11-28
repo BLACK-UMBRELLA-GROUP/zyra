@@ -1,0 +1,164 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "707e0da2db03096bf94b6bf2f9f917f154a1a7a15d00905426fdeb2a3fa26a41",
+      "bytes": 23668
+    },
+    {
+      "path": "SOURCE/README.md",
+      "sha256": "50b3d679a3dff13c728c9929dbbfab4114ac849969aab6c6dfe98a15c62b8ed7",
+      "bytes": 23862
+    },
+    {
+      "path": "SOURCE/android/app/src/main/res/drawable-v21/launch_background.xml",
+      "sha256": "9682630de190a45c1d8273dd4682b7a7934be7bd469e7ea80728c06f0f9a5f5b",
+      "bytes": 182
+    },
+    {
+      "path": "SOURCE/android/app/src/main/res/drawable/launch_background.xml",
+      "sha256": "9682630de190a45c1d8273dd4682b7a7934be7bd469e7ea80728c06f0f9a5f5b",
+      "bytes": 182
+    },
+    {
+      "path": "SOURCE/android/app/src/main/res/values-night-v31/styles.xml",
+      "sha256": "58f3a917dda51dc1e51bf7ffcafd042cee64d94f47d84ed66ed5ada1d6ea5dad",
+      "bytes": 1422
+    },
+    {
+      "path": "SOURCE/android/app/src/main/res/values-night/styles.xml",
+      "sha256": "e460e0697aa2c5898a207cefa7df0ee5da86398701c6b1fe50a5f20af0fde106",
+      "bytes": 1266
+    },
+    {
+      "path": "SOURCE/android/app/src/main/res/values-v31/styles.xml",
+      "sha256": "b6f237d3006d5856b80aaa2f6bcd096aca903304edca3731b410aca3a08d428c",
+      "bytes": 1423
+    },
+    {
+      "path": "SOURCE/android/app/src/main/res/values/colors.xml",
+      "sha256": "f4aa525bf6968ab5259e1d730c13e28538729495b5ddf3284fe1d3f4a51790cd",
+      "bytes": 172
+    },
+    {
+      "path": "SOURCE/android/app/src/main/res/values/styles.xml",
+      "sha256": "f7ba45e2c404251834edfa792973612ff02c71044d0e624bcb3fcbd80da2fd1e",
+      "bytes": 1267
+    },
+    {
+      "path": "SOURCE/ios/Runner/Base.lproj/LaunchScreen.storyboard",
+      "sha256": "e4d0e1ccd86d298ad581edc70b941ac5fb1929714cdfcbc93d1dd3fd826bad1c",
+      "bytes": 1613
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_compatibility_artwork.dart",
+      "sha256": "9a2267701af682426431e82b3535effc60299bc6a658dbd242b919aa38339b1a",
+      "bytes": 2734
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_people.dart",
+      "sha256": "4ab818b05830afff43a1204352fd0609ef06aa6d8b4b63da89247f8d5e323f87",
+      "bytes": 1043
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart",
+      "sha256": "0a32e9838e1a79c77c4d014e4cf5de3256b81faa2312b2a8d1c01fc7d64dfdd7",
+      "bytes": 21524
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_score_designs.dart",
+      "sha256": "d562534f5d322ae1ae2e22b9f19405d5ec5747dc66e3ff0efec54f7822d352d4",
+      "bytes": 23921
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "sha256": "12ca78e0634acc8c6c11cc7c8a3f2f61d28ef9b762178fe8a12a3147297e077c",
+      "bytes": 29475
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_before_pay_preview.dart",
+      "sha256": "02625c8107685afa7de9d5140dbdd1d502a2b27e7e616f83bd11a7439b78037f",
+      "bytes": 7221
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "15fd43e364a3476ab17c0a6b22c2dbcdd218b84be18403bff8970f482fa6710c",
+      "bytes": 476150
+    },
+    {
+      "path": "SOURCE/lib/main.dart",
+      "sha256": "bc8b116d076a6756bd39e5d927dc50299b873a88457a9fe1e24d4f8cae528850",
+      "bytes": 39519
+    },
+    {
+      "path": "SOURCE/lib/screens/connections/zyra_sample_activity.dart",
+      "sha256": "aec91ee7086d386697985be1090092d097b0ddced4099d7ac2749e2790c52df5",
+      "bytes": 65838
+    },
+    {
+      "path": "SOURCE/lib/screens/splash_screen.dart",
+      "sha256": "ac3286ce319f2bc4a87480903123a1d81003ec22455886f26d322ed3e6953787",
+      "bytes": 16502
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_app_lock_gate.dart",
+      "sha256": "932dd33d1b47dbd9f621ef2ab061e55b18ad6cdffa8b1eb2a2b120ea3a67091a",
+      "bytes": 6916
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "sha256": "213667546fb336c618cf3674f37daa2ab867dfa6380fce873fccf2950ecd357c",
+      "bytes": 21487
+    },
+    {
+      "path": "SOURCE/pubspec.yaml",
+      "sha256": "0a642d6ceae9c2f1ec063a7bc6b9298d766431b94cb27b8f9d4d5ca98a5c0e28",
+      "bytes": 12912
+    },
+    {
+      "path": "SOURCE/test/browse_options_menu_test.dart",
+      "sha256": "39ed040fd7ca6b6aa8b48ca0f313ca8fbd602604fe16e688c6d95c596cee9afd",
+      "bytes": 48800
+    },
+    {
+      "path": "SOURCE/test/line151_card_rows_test.dart",
+      "sha256": "b475bff24e95d630dd4693edfcec6dac597702c477a3b69878b2b6ebab3f4c8e",
+      "bytes": 5492
+    },
+    {
+      "path": "SOURCE/test/line151_launch_store_test.dart",
+      "sha256": "2926a8156084605dbb40ced9ed95cadd8b08ff90d34ae9d136dab9e38dd66403",
+      "bytes": 8263
+    },
+    {
+      "path": "SOURCE/test/visual/line151_phone_batch_capture_test.dart",
+      "sha256": "89f45395a30b71a33007f6dd1fee6d6baba3ddd73f9574009431350a966b5bc8",
+      "bytes": 11216
+    },
+    {
+      "path": "SOURCE/test/visual/line151_store_capture_test.dart",
+      "sha256": "206d5a615aae303dabfefd83d406b37cc223245285a3b3537c96ced74969b7e1",
+      "bytes": 3613
+    },
+    {
+      "path": "SOURCE/test/visual/zyra_draft_compatibility_reveal_visual_test.dart",
+      "sha256": "9765c23929b4ef363c145cc0caf6ac079be1df5d45d73684d09995cec279ed4f",
+      "bytes": 16356
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_presentation_test.dart",
+      "sha256": "6482e99334744b0c40b159fef9da9ee32183907412bcd3e221a0fcee191f96ce",
+      "bytes": 19375
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+      "sha256": "1fa84a89587b25e4f65e980b797292cf88f32e989bc6256e9b68e79ca4664950",
+      "bytes": 35896
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_score_designs_test.dart",
+      "sha256": "c957899737fa475d9cdeb2f68942a6a33cf57b20af45183bd99b7f683ce35db9",
+      "bytes": 18945
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source_commit": "a59c711cc9a2c6b1ac87011953730d91fccf4e32",
+  "accepted_parent": "a8e096ab68384a84797b358f099d5d85ef6f6100",
+  "flutter_version": "3.44.2",
+  "build_mode": "protected widget tests; no native build",
+  "timestamp": "2026-11-28T16:35:45.519351+00:00",
+  "version": "1.0.0+5 (unchanged)",
+  "queue_line": 151,
+  "status": "QUESTION \u2014 Q245; third failed gate, required hosted shard0 red",
+  "live": "no",
+  "local_checks": "PASS; CHECK_RESULTS.json",
+  "visual_comparison": "VISUAL_REVIEW.json; layout/content match, preserved shared typography/pager differences explicit; not pixel-identical or Founder approval",
+  "source_publication": "a59c711c pushed; required hosted shard0 FAILURE; other2 in progress at last lookup",
+  "real_iphone_proof": "PENDING \u2014 not measured",
+  "signed_native_candidate": "NOT ATTEMPTED for line151; native LaunchScreen changes require a fresh authorized native build",
+  "phone_capture_install_launch": "NOT ATTEMPTED",
+  "start_pack_bytes": 19159,
+  "preservation": {
+    "staged_snapshots": 7,
+    "staged_blobs_unchanged": true,
+    "line138_working_files": 5,
+    "line138_hashes_unchanged": true,
+    "source_and_github_clean": true,
+    "queue_and_questions_index": "unchanged; not staged or committed by this owner",
+    "native_products": "not rebuilt, replaced, moved or copied; accepted pins retained"
+  },
+  "gate_budget": "3 failed gate attempts reached; no fourth run",
+  "records_publication": "local commit only; network budget3exhausted"
+}

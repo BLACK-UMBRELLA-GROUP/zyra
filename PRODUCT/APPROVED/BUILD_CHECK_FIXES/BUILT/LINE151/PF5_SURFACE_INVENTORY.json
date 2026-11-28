@@ -1,0 +1,1327 @@
+{
+  "task": "ZYRA line151 PF5",
+  "scanned_at": "2026-11-28T16:17:54.082496+00:00",
+  "scope": "All direct Dart files under SOURCE/lib/dev and SOURCE/lib/widgets, plus named Before you pay and compatibility presentation implementations",
+  "scanned_files": 189,
+  "reference_counts": {
+    "literal_white": 38,
+    "ivory_top": 55,
+    "shared_common_card_token": 148
+  },
+  "token_authority": {
+    "fill": "ZyraColors.cardSurface = Color(0xD9FAF5EC)",
+    "alias": "ZyraColors.surfaceFill = cardSurface",
+    "shadow": "ZyraColors.cardShadows; existing LOCK14 values retained"
+  },
+  "genuine_common_defects": [
+    {
+      "path": "lib/widgets/zyra_profile_details_page.dart",
+      "surface": "Main Guardian and Compatibility score info rows",
+      "before": "ivoryTop and no shared floating shadow",
+      "after": "cardSurface with shared ZyraFloatingSurface shadow",
+      "authority": "PROFILES_DETAILS_CARD and FULL_PROFILE corrections28Nov; V387 pfG/pfC"
+    },
+    {
+      "path": "lib/dev/zyra_guardian_before_pay_preview.dart",
+      "surface": "guardian-before-pay-card",
+      "before": "ivoryTop with local black shadow",
+      "after": "cardSurface with cardShadows",
+      "authority": "V387 gBefore scard with rgba(250,245,236,.85); PF5 app-wide shared card surface"
+    }
+  ],
+  "new_common_surfaces_verified_by_harness": [
+    {
+      "path": "lib/dev/zyra_draft_compatibility_presentation.dart",
+      "surfaces": [
+        "three locked fact tiles",
+        "locked Overall/first6/+6 areas card"
+      ]
+    },
+    {
+      "path": "lib/dev/zyra_draft_compatibility_score_designs.dart",
+      "surfaces": [
+        "revealed reader outer card",
+        "Guardian list card",
+        "Strongest areas card"
+      ]
+    }
+  ],
+  "preserved_special_contexts": [
+    {
+      "class": "Page canvases and native/quiet waits",
+      "examples": [
+        "lib/dev/zyra_privacy_security_preview.dart",
+        "lib/dev/zyra_help_safety_preview.dart",
+        "lib/dev/zyra_email_settings_preview.dart",
+        "lib/widgets/zyra_app_lock_gate.dart",
+        "lib/dev/zyra_one_journey_concept_shell.dart"
+      ]
+    },
+    {
+      "class": "Modal sheet canvases and quiet action/button surfaces",
+      "examples": [
+        "lib/dev/zyra_full_profile_preview.dart",
+        "lib/dev/zyra_limits_preview.dart",
+        "lib/widgets/zyra_guardian_add_card.dart",
+        "lib/widgets/zyra_full_screen_profile_gallery.dart"
+      ]
+    },
+    {
+      "class": "Avatar gaps, portrait and padlock artwork, monograms, unread badges and switch thumbs",
+      "examples": [
+        "lib/widgets/zyra_profile_details_page.dart",
+        "lib/dev/zyra_draft_compatibility_score_designs.dart",
+        "lib/dev/zyra_draft_compatibility_presentation.dart",
+        "lib/dev/zyra_one_journey_monogram_presentation.dart",
+        "lib/dev/zyra_circle_topics_presentation.dart",
+        "lib/dev/zyra_pause_private_preview.dart"
+      ]
+    },
+    {
+      "class": "Search/input fills, topic chips and code-camera states",
+      "examples": [
+        "lib/widgets/zyra_help_support_page.dart",
+        "lib/dev/zyra_help_safety_preview.dart",
+        "lib/dev/zyra_draft_local_code_page.dart",
+        "lib/dev/zyra_one_journey_journey_presentation.dart"
+      ]
+    },
+    {
+      "class": "Existing band chips and selected controls",
+      "examples": [
+        "lib/widgets/zyra_compatibility_area_row.dart",
+        "lib/widgets/zyra_segmented_toggle.dart"
+      ]
+    },
+    {
+      "class": "White/ivory text and icons on photographs or dark surfaces; helper ink blends",
+      "examples": [
+        "lib/widgets/zyra_profile_name_block.dart",
+        "lib/widgets/zyra_profile_video_player.dart",
+        "lib/dev/zyra_one_journey_tab.dart",
+        "lib/widgets/zyra_request_tab_pill.dart",
+        "lib/dev/zyra_request_activity_presentation.dart"
+      ]
+    }
+  ],
+  "classification": "No direct literal-white reference in the scanned files is an ordinary card fill. Remaining ivoryTop uses belong to the preserved contexts listed above, not the common card surfaces corrected here.",
+  "references": {
+    "literal_white": [
+      {
+        "path": "lib/dev/zyra_one_journey_discovery_presentation.dart",
+        "line": 213,
+        "expression": "color: Colors.white.withValues(alpha: .3),"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_discovery_presentation.dart",
+        "line": 217,
+        "expression": "? Colors.white"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_discovery_presentation.dart",
+        "line": 218,
+        "expression": ": Colors.white.withValues(alpha: .32),"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_discovery_presentation.dart",
+        "line": 357,
+        "expression": "color: Colors.white,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "line": 338,
+        "expression": "color: Colors.white,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "line": 346,
+        "expression": "color: Colors.white,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "line": 354,
+        "expression": "color: Colors.white.withValues(alpha: .78),"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_tab.dart",
+        "line": 368,
+        "expression": "style: ZyraText.body(size: 12.5, color: Colors.white),"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_tab.dart",
+        "line": 373,
+        "expression": "style: ZyraText.heading(size: 30, color: Colors.white),"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_tab.dart",
+        "line": 379,
+        "expression": "style: ZyraText.body(color: Colors.white.withValues(alpha: .7)),"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_tab.dart",
+        "line": 396,
+        "expression": "style: ZyraText.body(size: 15, color: Colors.white),"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_tab.dart",
+        "line": 411,
+        "expression": ": Colors.white.withValues(alpha: .2),"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_tab.dart",
+        "line": 424,
+        "expression": "color: Colors.white.withValues(alpha: .75),"
+      },
+      {
+        "path": "lib/dev/zyra_request_activity_presentation.dart",
+        "line": 26,
+        "expression": "ZyraColors.isLightPalette ? Colors.white : ZyraColors.luxuryDarkPurple,"
+      },
+      {
+        "path": "lib/widgets/report_profile_sheet.dart",
+        "line": 581,
+        "expression": "color: Colors.white,"
+      },
+      {
+        "path": "lib/widgets/report_profile_sheet.dart",
+        "line": 675,
+        "expression": "color: Colors.white,"
+      },
+      {
+        "path": "lib/widgets/report_profile_sheet.dart",
+        "line": 728,
+        "expression": "style: ZyraText.body(size: 14.5, color: Colors.white),"
+      },
+      {
+        "path": "lib/widgets/report_profile_sheet.dart",
+        "line": 782,
+        "expression": "style: ZyraText.body(size: 13, color: Colors.white),"
+      },
+      {
+        "path": "lib/widgets/searchable_list_picker.dart",
+        "line": 89,
+        "expression": "style: ZyraText.body(size: 15, color: Colors.white),"
+      },
+      {
+        "path": "lib/widgets/searchable_list_picker.dart",
+        "line": 128,
+        "expression": "color: Colors.white,"
+      },
+      {
+        "path": "lib/widgets/zyra_app_lock_gate.dart",
+        "line": 200,
+        "expression": "Text('Unlock', style: ZyraText.body(size: 15, color: Colors.white)),"
+      },
+      {
+        "path": "lib/widgets/zyra_bottom_promotion.dart",
+        "line": 188,
+        "expression": "color: Colors.white,"
+      },
+      {
+        "path": "lib/widgets/zyra_bottom_promotion.dart",
+        "line": 289,
+        "expression": "foregroundColor: Colors.white,"
+      },
+      {
+        "path": "lib/widgets/zyra_comet_rule.dart",
+        "line": 263,
+        "expression": "color: accentColor ?? Colors.white,"
+      },
+      {
+        "path": "lib/widgets/zyra_comet_rule.dart",
+        "line": 277,
+        "expression": "color: accentColor ?? Colors.white,"
+      },
+      {
+        "path": "lib/widgets/zyra_comet_rule.dart",
+        "line": 327,
+        "expression": "accentColor ?? Colors.white,"
+      },
+      {
+        "path": "lib/widgets/zyra_comet_rule.dart",
+        "line": 328,
+        "expression": "(accentColor ?? Colors.white).withValues(alpha: 0),"
+      },
+      {
+        "path": "lib/widgets/zyra_developer_panel.dart",
+        "line": 572,
+        "expression": "color: Colors.white,"
+      },
+      {
+        "path": "lib/widgets/zyra_moment.dart",
+        "line": 511,
+        "expression": "style: ZyraText.body(size: 12.5, color: Colors.white),"
+      },
+      {
+        "path": "lib/widgets/zyra_profile_name_block.dart",
+        "line": 129,
+        "expression": "color: onPhoto ? Colors.white : null,"
+      },
+      {
+        "path": "lib/widgets/zyra_profile_name_block.dart",
+        "line": 148,
+        "expression": "color: Colors.white.withValues(alpha: 0.95),"
+      },
+      {
+        "path": "lib/widgets/zyra_profile_name_block.dart",
+        "line": 170,
+        "expression": "color: Colors.white,"
+      },
+      {
+        "path": "lib/widgets/zyra_profile_video_player.dart",
+        "line": 143,
+        "expression": "color: Colors.white,"
+      },
+      {
+        "path": "lib/widgets/zyra_profile_video_player.dart",
+        "line": 149,
+        "expression": "style: ZyraText.body(size: 11.5, color: Colors.white),"
+      },
+      {
+        "path": "lib/widgets/zyra_profile_video_player.dart",
+        "line": 588,
+        "expression": "foregroundColor: Colors.white,"
+      },
+      {
+        "path": "lib/widgets/zyra_request_tab_pill.dart",
+        "line": 30,
+        "expression": "ZyraColors.isLightPalette ? Colors.white : ZyraColors.luxuryDarkPurple,"
+      },
+      {
+        "path": "lib/widgets/zyra_ward_card.dart",
+        "line": 93,
+        "expression": "color: Colors.white.withValues(alpha: i < order ? 0.35 : 0.12),"
+      },
+      {
+        "path": "lib/widgets/zyra_ward_card.dart",
+        "line": 187,
+        "expression": "color: Colors.white,"
+      }
+    ],
+    "ivory_top": [
+      {
+        "path": "lib/dev/zyra_circle_topics_presentation.dart",
+        "line": 405,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_circle_topics_presentation.dart",
+        "line": 895,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_compatibility_presentation.dart",
+        "line": 208,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_compatibility_score_designs.dart",
+        "line": 361,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_local_code_page.dart",
+        "line": 1280,
+        "expression": "color: widget.live ? const Color(0xFF1C1712) : ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_local_code_page.dart",
+        "line": 1322,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_email_settings_preview.dart",
+        "line": 22,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_email_settings_preview.dart",
+        "line": 28,
+        "expression": "colors: [ZyraColors.ivoryTop, ZyraColors.ivoryBottom],"
+      },
+      {
+        "path": "lib/dev/zyra_email_settings_preview.dart",
+        "line": 181,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_email_template_preview.dart",
+        "line": 18,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_full_profile_preview.dart",
+        "line": 105,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_full_profile_preview.dart",
+        "line": 180,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_full_profile_preview.dart",
+        "line": 301,
+        "expression": ": ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_guardian_before_pay_preview.dart",
+        "line": 148,
+        "expression": "colors: [ZyraColors.ivoryTop, ZyraColors.ivoryBottom],"
+      },
+      {
+        "path": "lib/dev/zyra_help_safety_preview.dart",
+        "line": 98,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_help_safety_preview.dart",
+        "line": 158,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_help_safety_preview.dart",
+        "line": 159,
+        "expression": "selectedColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_help_safety_preview.dart",
+        "line": 191,
+        "expression": "fillColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_help_safety_preview.dart",
+        "line": 475,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_legal_reader_preview.dart",
+        "line": 63,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_limits_preview.dart",
+        "line": 326,
+        "expression": "? ZyraColors.ivoryTop"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_account_presentation.dart",
+        "line": 1234,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_browse_designs.dart",
+        "line": 256,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 3339,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 3343,
+        "expression": "color: founderWhite ? ZyraColors.ivoryTop : null,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 6688,
+        "expression": "fillColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_journey_presentation.dart",
+        "line": 283,
+        "expression": "fillColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_monogram_presentation.dart",
+        "line": 64,
+        "expression": "color: plainGuardian ? ZyraColors.ivoryTop : null,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_options.dart",
+        "line": 302,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_options.dart",
+        "line": 465,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_settings_details.dart",
+        "line": 811,
+        "expression": "? ZyraColors.ivoryTop"
+      },
+      {
+        "path": "lib/dev/zyra_pause_private_preview.dart",
+        "line": 347,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_privacy_security_preview.dart",
+        "line": 82,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_privacy_security_preview.dart",
+        "line": 188,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_privacy_security_preview.dart",
+        "line": 300,
+        "expression": "thumbColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_privacy_security_preview.dart",
+        "line": 403,
+        "expression": "thumbColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_request_capacity_choice.dart",
+        "line": 249,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preferences_preview.dart",
+        "line": 124,
+        "expression": "style: ZyraText.body(size: 12, color: ZyraColors.ivoryTop),"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preferences_preview.dart",
+        "line": 132,
+        "expression": "foregroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preview.dart",
+        "line": 218,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preview.dart",
+        "line": 291,
+        "expression": "? const Icon(Icons.apple, color: ZyraColors.ivoryTop, size: 20)"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preview.dart",
+        "line": 292,
+        "expression": ": Text('G', style: ZyraText.button(color: ZyraColors.ivoryTop)),"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preview.dart",
+        "line": 585,
+        "expression": "? ZyraColors.ivoryTop"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preview.dart",
+        "line": 1694,
+        "expression": "? const Icon(Icons.check, color: ZyraColors.ivoryTop, size: 13)"
+      },
+      {
+        "path": "lib/widgets/zyra_app_lock_gate.dart",
+        "line": 117,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/widgets/zyra_browse_designs.dart",
+        "line": 598,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/widgets/zyra_compatibility_area_row.dart",
+        "line": 95,
+        "expression": "color: strong ? ZyraColors.goldTextFill : ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/widgets/zyra_developer_panel.dart",
+        "line": 708,
+        "expression": "color: selected ? ZyraColors.ivoryTop : null,"
+      },
+      {
+        "path": "lib/widgets/zyra_full_screen_error.dart",
+        "line": 242,
+        "expression": "ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/widgets/zyra_full_screen_error.dart",
+        "line": 252,
+        "expression": "ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/widgets/zyra_guardian_add_card.dart",
+        "line": 156,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/widgets/zyra_haptics_setting.dart",
+        "line": 299,
+        "expression": "..drawCircle(center, 12, Paint()..color = ZyraColors.ivoryTop);"
+      },
+      {
+        "path": "lib/widgets/zyra_help_support_page.dart",
+        "line": 187,
+        "expression": "color: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/widgets/zyra_help_support_page.dart",
+        "line": 240,
+        "expression": "backgroundColor: ZyraColors.ivoryTop,"
+      },
+      {
+        "path": "lib/widgets/zyra_profile_details_page.dart",
+        "line": 99,
+        "expression": "color: showRing ? ZyraColors.ivoryTop : null,"
+      }
+    ],
+    "shared_common_card_token": [
+      {
+        "path": "lib/dev/zyra_circle_discussion_archive.dart",
+        "line": 131,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_circle_topics_presentation.dart",
+        "line": 499,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_circle_topics_presentation.dart",
+        "line": 751,
+        "expression": "fillColor: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_circle_topics_presentation.dart",
+        "line": 935,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_compatibility_artwork.dart",
+        "line": 40,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_browse_utility_presentation.dart",
+        "line": 59,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_browse_utility_presentation.dart",
+        "line": 335,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_browse_utility_presentation.dart",
+        "line": 559,
+        "expression": "? ZyraColors.surfaceFill"
+      },
+      {
+        "path": "lib/dev/zyra_draft_browse_utility_presentation.dart",
+        "line": 563,
+        "expression": "? ZyraColors.surfaceFill"
+      },
+      {
+        "path": "lib/dev/zyra_draft_compatibility_presentation.dart",
+        "line": 253,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_compatibility_presentation.dart",
+        "line": 279,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_compatibility_score_designs.dart",
+        "line": 160,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_compatibility_score_designs.dart",
+        "line": 338,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_compatibility_store_presentation.dart",
+        "line": 495,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_compatibility_store_presentation.dart",
+        "line": 708,
+        "expression": "backgroundColor: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_journey_bio_presentation.dart",
+        "line": 258,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_journey_bio_presentation.dart",
+        "line": 339,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_local_code_page.dart",
+        "line": 577,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_local_code_page.dart",
+        "line": 1067,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_local_code_page.dart",
+        "line": 1133,
+        "expression": "color: gold ? ZyraColors.goldTextFill : ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_local_code_page.dart",
+        "line": 1180,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_safety_advice_presentation.dart",
+        "line": 184,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_timeline_presentation.dart",
+        "line": 110,
+        "expression": ": ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_timeline_presentation.dart",
+        "line": 221,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_timeline_presentation.dart",
+        "line": 348,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_draft_timeline_presentation.dart",
+        "line": 638,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_guardian_before_pay_preview.dart",
+        "line": 49,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_guardian_circle_topic_options.dart",
+        "line": 493,
+        "expression": "fillColor: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_guardian_circle_topic_options.dart",
+        "line": 581,
+        "expression": "backgroundColor: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_guardian_circle_topic_options.dart",
+        "line": 679,
+        "expression": ": ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_help_safety_preview.dart",
+        "line": 599,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_journey_peer_guardians_presentation.dart",
+        "line": 259,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_legal_reader_preview.dart",
+        "line": 629,
+        "expression": ": ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_legal_reader_preview.dart",
+        "line": 784,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_membership_preview.dart",
+        "line": 138,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_offers_preview.dart",
+        "line": 145,
+        "expression": "backgroundColor: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_offers_preview.dart",
+        "line": 388,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_account_presentation.dart",
+        "line": 172,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_account_presentation.dart",
+        "line": 211,
+        "expression": "color: switcher ? Colors.transparent : ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_account_presentation.dart",
+        "line": 1020,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_account_presentation.dart",
+        "line": 1085,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_account_presentation.dart",
+        "line": 1361,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_browse_designs.dart",
+        "line": 180,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_circle_topics_state.dart",
+        "line": 466,
+        "expression": "backgroundColor: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 12951,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 12988,
+        "expression": ": ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_discovery_presentation.dart",
+        "line": 717,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_discovery_presentation.dart",
+        "line": 963,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_discovery_presentation.dart",
+        "line": 1241,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_filters_presentation.dart",
+        "line": 305,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_filters_presentation.dart",
+        "line": 606,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_filters_presentation.dart",
+        "line": 704,
+        "expression": "fillColor: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_filters_presentation.dart",
+        "line": 789,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_filters_presentation.dart",
+        "line": 1027,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_cards.dart",
+        "line": 772,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_cards.dart",
+        "line": 826,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+        "line": 143,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+        "line": 263,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_seeker.dart",
+        "line": 48,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_seekers.dart",
+        "line": 95,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_seekers.dart",
+        "line": 182,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "line": 577,
+        "expression": "backgroundColor: quiet ? Colors.transparent : ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "line": 609,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "line": 644,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "line": 755,
+        "expression": "? ZyraColors.surfaceFill"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "line": 1524,
+        "expression": "backgroundColor: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "line": 2136,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "line": 2192,
+        "expression": "backgroundColor: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_journey_presentation.dart",
+        "line": 246,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_journey_presentation.dart",
+        "line": 358,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_location_sheet.dart",
+        "line": 59,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_monogram_presentation.dart",
+        "line": 157,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_options.dart",
+        "line": 357,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_options.dart",
+        "line": 546,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_phone_access.dart",
+        "line": 295,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_settings_details.dart",
+        "line": 150,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_settings_details.dart",
+        "line": 858,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_settings_details.dart",
+        "line": 901,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_settings_details.dart",
+        "line": 978,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+        "line": 292,
+        "expression": ": ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_tab.dart",
+        "line": 73,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_one_journey_tab.dart",
+        "line": 616,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_pause_private_preview.dart",
+        "line": 165,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_pause_private_preview.dart",
+        "line": 416,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_privacy_security_preview.dart",
+        "line": 564,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_profile_small_pages_preview.dart",
+        "line": 530,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_request_activity_presentation.dart",
+        "line": 619,
+        "expression": ": ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_request_activity_presentation.dart",
+        "line": 746,
+        "expression": ": ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_request_activity_presentation.dart",
+        "line": 989,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_request_activity_presentation.dart",
+        "line": 1061,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_request_capacity_choice.dart",
+        "line": 220,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preview.dart",
+        "line": 367,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preview.dart",
+        "line": 520,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preview.dart",
+        "line": 906,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preview.dart",
+        "line": 1443,
+        "expression": "backgroundColor: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_signup_preview.dart",
+        "line": 1599,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_subscription_wallet_preview.dart",
+        "line": 837,
+        "expression": ": ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/dev/zyra_subscription_wallet_preview.dart",
+        "line": 885,
+        "expression": "backgroundColor: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/dev/zyra_subscription_wallet_preview.dart",
+        "line": 1408,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/report_profile_sheet.dart",
+        "line": 715,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/report_profile_sheet.dart",
+        "line": 802,
+        "expression": "fillColor: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/report_profile_sheet.dart",
+        "line": 854,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_account_switch_sheet.dart",
+        "line": 131,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_account_switch_sheet.dart",
+        "line": 202,
+        "expression": "backgroundColor: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_account_switch_sheet.dart",
+        "line": 234,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_bottom_promotion.dart",
+        "line": 160,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_browse_designs.dart",
+        "line": 320,
+        "expression": "color: edgeToEdge ? Colors.transparent : ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_confirm_sheet.dart",
+        "line": 358,
+        "expression": "backgroundColor: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_developer_panel.dart",
+        "line": 534,
+        "expression": "backgroundColor: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_edit_profile_presentation.dart",
+        "line": 80,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_focus_dashboard.dart",
+        "line": 162,
+        "expression": ": ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_focus_dashboard.dart",
+        "line": 237,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_focus_dashboard.dart",
+        "line": 294,
+        "expression": "backgroundColor: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_focus_dashboard.dart",
+        "line": 323,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_focus_dashboard.dart",
+        "line": 349,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_focus_dashboard.dart",
+        "line": 368,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_full_screen_error.dart",
+        "line": 387,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_glass_dialog.dart",
+        "line": 73,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_guardian_add_card.dart",
+        "line": 35,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_guardian_add_card.dart",
+        "line": 64,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_guardian_add_card.dart",
+        "line": 177,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_guardian_dashboard_profile_card.dart",
+        "line": 52,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_guardian_invitation_dashboard.dart",
+        "line": 331,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_help_support_page.dart",
+        "line": 52,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_intelligence_card.dart",
+        "line": 42,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_intelligence_card.dart",
+        "line": 108,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_membership_choices.dart",
+        "line": 1387,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_menu_sheet.dart",
+        "line": 160,
+        "expression": "backgroundColor: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_moment.dart",
+        "line": 336,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_my_zyra_design_kit.dart",
+        "line": 228,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_my_zyra_navigation_card.dart",
+        "line": 110,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_onboarding_choice_card.dart",
+        "line": 50,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_onboarding_direction_style.dart",
+        "line": 59,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_onboarding_study.dart",
+        "line": 510,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_photo_rules_card.dart",
+        "line": 17,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_profile_details_page.dart",
+        "line": 148,
+        "expression": "decoration: const BoxDecoration(color: ZyraColors.cardSurface),"
+      },
+      {
+        "path": "lib/widgets/zyra_profile_details_page.dart",
+        "line": 472,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_profile_details_page.dart",
+        "line": 516,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_profiles_components.dart",
+        "line": 27,
+        "expression": "color: ZyraColors.cardSurface,"
+      },
+      {
+        "path": "lib/widgets/zyra_profiles_components.dart",
+        "line": 81,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_profiles_components.dart",
+        "line": 265,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_quiet_dashboard.dart",
+        "line": 652,
+        "expression": "backgroundColor: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_request_tab_pill.dart",
+        "line": 44,
+        "expression": ": ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_scrollable_seeker_selector.dart",
+        "line": 146,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_segmented_toggle.dart",
+        "line": 121,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_state_widgets.dart",
+        "line": 62,
+        "expression": ": ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_ward_card.dart",
+        "line": 49,
+        "expression": "color: ZyraColors.surfaceFill,"
+      },
+      {
+        "path": "lib/widgets/zyra_ward_card.dart",
+        "line": 152,
+        "expression": "color: ZyraColors.cardSurface,"
+      }
+    ]
+  },
+  "runtime_checks": [
+    "test/visual/line151_phone_batch_capture_test.dart",
+    "test/visual/line114_card_surface_visual_test.dart",
+    "test/line151_card_rows_test.dart"
+  ],
+  "result": "Static inventory complete; runtime gates are reported separately and are not implied by this inventory."
+}

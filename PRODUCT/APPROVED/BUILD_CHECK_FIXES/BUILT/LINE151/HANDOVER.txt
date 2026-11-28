@@ -1,0 +1,60 @@
+LINE 151 — IMPLEMENTATION HANDOVER — 28 NOV 2026
+
+CURRENT: QUESTION Q245. Local checks passed; required hosted shard0 is red.
+Source: a59c711cc9a2c6b1ac87011953730d91fccf4e32. Version 1.0.0 (5), unchanged.
+Authority: FIX_BRIEF_2026-11-28_PHONE_BATCH_1.md; 28 Nov LOCK addenda to
+PROFILES_DETAILS_CARD V5, FULL_PROFILE V2, UNITY_PASS V7, COMPATIBILITY_TOPICS V3;
+SIGN_UP V2, APP_COLOURS V9 and fixed V387. No new design decision.
+
+BUILT
+PF1: Native launch, actual first Flutter raster and switcher veil plain ivory.
+Existing shell, styled Splash, account routing and wordmark cap retained.
+PF2/5b: Shared Main Guardian row loses Verified and chevron, consumes photo
+taps without navigation/index changes. Compatibility and photo regions work.
+PF3: Tallest of 8 actual pages at current width and text scale; exact sample copy kept.
+Heights 375/1=108,375/1.3=141,430/1=78,430/1.3=118pt, fixed during paging.
+PF4: LockedG: admitted photos/dots/lock,3 facts, canonical 6 areas / +6, split
+balance and guarded action. Zero balance stays disabled with locked solid fill.
+PF5a: Existing cardSurface/cardShadows used for common profile rows, tiles,
+compatibility and Guardian before-pay cards. Inventory preserves special fills.
+PF6: RevealedA: photo/ring/dots, admitted Guardian initials/surnames, Main
+security shield and up to 3 supplied Strong areas. Page 2/runtime Guardian widget,
+entitlements and stale-action checks kept. Only sample callers supply fictional
+families; shared/live defaults invent no identities.
+
+FILES AND BOUNDARIES
+SOURCE_MANIFEST.json lists all32app/README paths/hashes. Shared compatibility
+renderers are display-only; shell/access-store owns result, wallet, role/account
+and callback lifetime. New sample helper admits only canonical sample objects.
+No migrations, backend, payments, live accounts or deployment.
+An intentional splash regeneration must preserve reviewed manual Android12
+transparent-icon styles; the generator's default can restore the OS icon.
+
+VERIFIED
+Pinned protected Flutter 3.44.2 --no-pub: analyzer 0; selected 491/0 in 29 files;
+32 store strict reports/0 findings;4 compatibility settings/profile-row replay 0.
+Actual first-root and inactive rasters every pixel #FBF7F0. Includes Q244 wordmark,
+147 family/limits, 149 legal integration and strict audit controls.
+CHECK_RESULTS records two failed gate attempts before final pass. No auditor,
+coverage or threshold changes. Three MASTER_LEFT_BUILD_RIGHT pairs plus
+VISUAL_REVIEW compare whole pages. Layout/content match; standing shared 26 pt/w200 title,
+unchanged 13 pt espresso pager and shared ivory override explicitly retained.
+Not pixel-identical goldens or Founder approval.
+
+PENDING / NEXT OWNER
+No line 151 signed candidate, native attempt, phone install/launch/capture.
+Real iPhone cold-start recording remains unmeasured. Native LaunchScreen changed:
+line 150's compiled host/kernel cannot prove it. Founder present and fresh
+authorized native step under DOC-ZYRA-0514, then exact-artifact delivery GO and
+ZYRA-only cold-start evidence. Never reinstall line 150 or substitute simulator
+proof. Use cached approved route, retain existing pins/products, stop on drift.
+Coordinator retains 151 QUESTION until Q245 restart and required CI pass; phone proof also remains pending.
+Members do not receive these preview changes yet. Live: no.
+
+TRACE
+READ, PUBLIC_SOURCE_REVIEW, PRESERVATION, USAGE and BUILD JSON accompany this.
+Seven staged snapshots and five line 138 working files exact. Mixed queue/questions
+not staged/committed. Evidence adds no governed spec; MAP not regenerated over
+preexisting unrelated edits. Source required hosted shard0 failed: see CI_FAILURE.json. At the third failed gate the owner stopped. No fourth run. Records are committed locally but not pushed: the three network attempts were used for source publication, status and diagnosis.
+
+Q245 RESTART: Fable gives a fresh-owner route from published a59c711c. At test/visual/zyra_compatibility_choices_visual_test.dart:205 the old expectation is 0 Unlocks left; approved PF4 now renders 0 Unlocks. The preceding onPressed-null guard passed. Update only superseded wording, retain all disabled/no-score assertions, rerun focused/required hosted checks. No fourth run or test edit was made here. Committed candidate is parked by reference in SOURCE/build/held/LINE151/2026-11-28_CI_Q245, without copying source or compiled products. No other line started because ownership was151only; source checkout released.

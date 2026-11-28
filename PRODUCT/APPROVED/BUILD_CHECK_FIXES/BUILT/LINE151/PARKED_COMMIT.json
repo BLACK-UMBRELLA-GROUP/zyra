@@ -1,0 +1,9 @@
+{
+  "source_commit": "a59c711cc9a2c6b1ac87011953730d91fccf4e32",
+  "state": "Committed/pushed candidate; no uncommitted source to move",
+  "question": 245,
+  "failed_gates": 3,
+  "source_manifest_sha256": "5963f88d167b6dd07df3b8cb33550d3583e2da075758bac7edaeab560ccaa695",
+  "resume": "Fresh owner after Fable answer; no reset/reapply/source copy needed; preserve current newer base and scope to stale wording test",
+  "native_products": "preserved; no attempt"
+}

@@ -1,0 +1,44 @@
+{
+  "start_pack_bytes": 19159,
+  "start_pack": "absolute safe paths; success after relative invocation refusal",
+  "conversation": "new",
+  "preflight": "Complete before source modification: PF1\u2013PF6 all specs/LOCK corrections/masters and named photos. No genuine conflict; PF3 sample copy unchanged per named pending decision.",
+  "named_reads": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-28_PHONE_BATCH_1.md",
+      "bytes": 3980
+    },
+    {
+      "path": "PRODUCT/APPROVED/PROFILES_DETAILS_CARD/RECORD/PROFILES_DETAILS_CARD_SPEC_CURRENT_VERSION_V5.md",
+      "bytes": 4704
+    },
+    {
+      "path": "PRODUCT/APPROVED/FULL_PROFILE/RECORD/FULL_PROFILE_SPEC_CURRENT_VERSION_V2.md",
+      "bytes": 6075
+    },
+    {
+      "path": "PRODUCT/APPROVED/UNITY_PASS/RECORD/UNITY_PASS_SPEC_CURRENT_VERSION_V7.md",
+      "bytes": 12940
+    },
+    {
+      "path": "PRODUCT/APPROVED/COMPATIBILITY_TOPICS/RECORD/COMPATIBILITY_TOPICS_SPEC_CURRENT_VERSION_V3.md",
+      "bytes": 7795
+    },
+    {
+      "path": "PRODUCT/APPROVED/SIGN_UP/RECORD/SIGN_UP_SPEC_CURRENT_VERSION_V2.md",
+      "bytes": 14263
+    },
+    {
+      "path": "PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V9.md",
+      "bytes": 17784
+    }
+  ],
+  "masters": [
+    "UNITY_PASS/MASTERS/x01_compatibility__locked.png",
+    "UNITY_PASS/MASTERS/x01b_compatibility__locked_seeker_basic.png",
+    "COMPATIBILITY_TOPICS/MASTERS/ct01_compatibility_revealed__page1.png"
+  ],
+  "prototype": "fixed V387 relevant slices only",
+  "startup_exception": "Top-level user instruction required lessons file read before work; whole short active file read once. Pack itself emitted only L51 delta.",
+  "checked_at": "2026-11-28T16:16:04.664826+00:00"
+}

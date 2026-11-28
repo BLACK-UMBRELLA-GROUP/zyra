@@ -1,0 +1,413 @@
+{
+  "task": "ZYRA queue151 phone review batch1",
+  "recorded_at": "2026-11-28T16:32:01.246242+00:00",
+  "verdict": "MATCH for the locked layout and content, with the explicit preserved typography differences below",
+  "comparison_kind": "Whole-page visual and numeric anchor comparison; this is not a pixel-identical golden comparison or Founder approval",
+  "evidence_basis": "Current admitted Founder preview shell, bundled stand-in assets and fonts, real shadows, and the current approved app route and style. Final targeted layout gate: 50 passed, 0 failed; current analyzer: 0 issues. The owner reports the full final selected gate separately.",
+  "observations": {
+    "x01": {
+      "master": {
+        "relative_path": "PRODUCT/APPROVED/UNITY_PASS/MASTERS/x01_compatibility__locked.png",
+        "sha256": "8270ca3b105741168ecd544b19d7c37f1e4b392e6f04b33a6648df7f54b9fb1b",
+        "pixels": [
+          1290,
+          2796
+        ],
+        "heading_dark_ink_rows_pt": [
+          [
+            85.0,
+            113.0
+          ]
+        ],
+        "exact_gold_fill_bounds_pt": {
+          "left": 21.333333333333332,
+          "top": 849.0,
+          "right": 408.6666666666667,
+          "bottom": 899.0,
+          "width": 387.3333333333333,
+          "height": 50.0,
+          "interpretation": "Primary CTA flat-fill pixels"
+        }
+      },
+      "actual_shell_build_430_10": {
+        "relative_path": "SOURCE/build/line151/screens/x01_430_10.png",
+        "sha256": "b3611b116f9f5fe7e27da48430d058a13d678a8ab5c85af3d617d2fa41bcea83",
+        "pixels": [
+          1290,
+          2796
+        ],
+        "heading_dark_ink_rows_pt": [
+          [
+            87.333,
+            113.0
+          ]
+        ],
+        "exact_gold_fill_bounds_pt": {
+          "left": 20.333333333333332,
+          "top": 850.0,
+          "right": 409.6666666666667,
+          "bottom": 900.0,
+          "width": 389.3333333333333,
+          "height": 50.0,
+          "interpretation": "Primary CTA flat-fill pixels"
+        }
+      },
+      "measured_widget_rectangles_pt": {
+        "draft_compatibility_card": {
+          "left": 20.0,
+          "top": 446.0,
+          "width": 390.0,
+          "height": 239.0
+        },
+        "draft_compatibility_actions": {
+          "left": 20.0,
+          "top": 792.0,
+          "width": 390.0,
+          "height": 108.0
+        },
+        "draft_compatibility_split_pill": {
+          "left": 20.0,
+          "top": 792.0,
+          "width": 390.0,
+          "height": 46.0
+        },
+        "draft_compatibility_reveal": {
+          "left": 20.0,
+          "top": 850.0,
+          "width": 390.0,
+          "height": 50.0
+        },
+        "draft_compatibility_locked_halo": {
+          "left": 198.0,
+          "top": 202.0,
+          "width": 34.0,
+          "height": 34.0
+        },
+        "page_title": {
+          "left": 20.0,
+          "top": 78.5,
+          "width": 252.40003967285156,
+          "height": 37.0
+        }
+      }
+    },
+    "x01b": {
+      "master": {
+        "relative_path": "PRODUCT/APPROVED/UNITY_PASS/MASTERS/x01b_compatibility__locked_seeker_basic.png",
+        "sha256": "fe868e85f58bad8f7a7d13bc8af0467a38f679a7c08ca8c9d7f8879e495f5736",
+        "pixels": [
+          1290,
+          2796
+        ],
+        "heading_dark_ink_rows_pt": [
+          [
+            85.0,
+            113.0
+          ]
+        ],
+        "exact_gold_fill_bounds_pt": {
+          "left": 21.333333333333332,
+          "top": 849.0,
+          "right": 408.6666666666667,
+          "bottom": 899.0,
+          "width": 387.3333333333333,
+          "height": 50.0,
+          "interpretation": "Primary CTA flat-fill pixels"
+        }
+      },
+      "actual_shell_build_430_10": {
+        "relative_path": "SOURCE/build/line151/screens/x01b_430_10.png",
+        "sha256": "0a6a1a1e7caaecdf86e57cd6691d713b42f7ba222bf00ebc2acec65a939edfe3",
+        "pixels": [
+          1290,
+          2796
+        ],
+        "heading_dark_ink_rows_pt": [
+          [
+            87.333,
+            113.0
+          ]
+        ],
+        "exact_gold_fill_bounds_pt": {
+          "left": 20.333333333333332,
+          "top": 850.0,
+          "right": 409.6666666666667,
+          "bottom": 900.0,
+          "width": 389.3333333333333,
+          "height": 50.0,
+          "interpretation": "Primary CTA flat-fill pixels"
+        }
+      },
+      "measured_widget_rectangles_pt": {
+        "draft_compatibility_card": {
+          "left": 20.0,
+          "top": 446.0,
+          "width": 390.0,
+          "height": 239.0
+        },
+        "draft_compatibility_actions": {
+          "left": 20.0,
+          "top": 792.0,
+          "width": 390.0,
+          "height": 108.0
+        },
+        "draft_compatibility_split_pill": {
+          "left": 20.0,
+          "top": 792.0,
+          "width": 390.0,
+          "height": 46.0
+        },
+        "draft_compatibility_reveal": {
+          "left": 20.0,
+          "top": 850.0,
+          "width": 390.0,
+          "height": 50.0
+        },
+        "draft_compatibility_locked_halo": {
+          "left": 198.0,
+          "top": 202.0,
+          "width": 34.0,
+          "height": 34.0
+        },
+        "page_title": {
+          "left": 20.0,
+          "top": 78.5,
+          "width": 252.40003967285156,
+          "height": 37.0
+        }
+      }
+    },
+    "ct01": {
+      "master": {
+        "relative_path": "PRODUCT/APPROVED/COMPATIBILITY_TOPICS/MASTERS/ct01_compatibility_revealed__page1.png",
+        "sha256": "4c6c8c9c8135d2b079f478a910c8c53a399743744b3a262cd11a88ffb84a69f0",
+        "pixels": [
+          1290,
+          2796
+        ],
+        "heading_dark_ink_rows_pt": [
+          [
+            81.0,
+            109.0
+          ]
+        ],
+        "exact_gold_fill_bounds_pt": {
+          "left": 160.66666666666666,
+          "top": 179.66666666666666,
+          "right": 269.3333333333333,
+          "bottom": 288.3333333333333,
+          "width": 108.66666666666667,
+          "height": 108.66666666666667,
+          "interpretation": "Overall ring flat-fill pixels;116pt widget includes surrounding clear space"
+        }
+      },
+      "actual_shell_build_430_10": {
+        "relative_path": "SOURCE/build/line151/screens/ct01_430_10.png",
+        "sha256": "ccfc7bee8d5eab24a33842e2dda5664f8ee53331ecc84afdac6ca93c55346068",
+        "pixels": [
+          1290,
+          2796
+        ],
+        "heading_dark_ink_rows_pt": [
+          [
+            80.667,
+            106.333
+          ]
+        ],
+        "exact_gold_fill_bounds_pt": {
+          "left": 160.66666666666666,
+          "top": 180.0,
+          "right": 269.3333333333333,
+          "bottom": 288.6666666666667,
+          "width": 108.66666666666667,
+          "height": 108.66666666666667,
+          "interpretation": "Overall ring flat-fill pixels;116pt widget includes surrounding clear space"
+        }
+      },
+      "measured_widget_rectangles_pt": {
+        "draft_compatibility_score_reader": {
+          "left": 20.0,
+          "top": 122.0,
+          "width": 390.0,
+          "height": 794.0
+        },
+        "draft_compatibility_guardian": {
+          "left": 40.0,
+          "top": 448.61538461538464,
+          "width": 350.0,
+          "height": 173.0
+        },
+        "draft_compatibility_strongest_areas": {
+          "left": 40.0,
+          "top": 656.6153846153846,
+          "width": 350.0,
+          "height": 137.0
+        },
+        "page_title": {
+          "left": 20.0,
+          "top": 75.0,
+          "width": 390.0,
+          "height": 31.0
+        }
+      }
+    }
+  },
+  "strict_raster_settings": [
+    {
+      "logical_size": [
+        430,
+        932
+      ],
+      "text_scale": 1.0,
+      "pages": [
+        {
+          "page": "x01",
+          "report": "SOURCE/build/line151/audit/x01_430_10.json",
+          "measured_runs": 17,
+          "painted_pixels": 11696,
+          "failure_count": 0
+        },
+        {
+          "page": "x01b",
+          "report": "SOURCE/build/line151/audit/x01b_430_10.json",
+          "measured_runs": 17,
+          "painted_pixels": 11780,
+          "failure_count": 0
+        },
+        {
+          "page": "ct01",
+          "report": "SOURCE/build/line151/audit/ct01_430_10.json",
+          "measured_runs": 22,
+          "painted_pixels": 10892,
+          "failure_count": 0
+        }
+      ]
+    },
+    {
+      "logical_size": [
+        375,
+        667
+      ],
+      "text_scale": 1.3,
+      "pages": [
+        {
+          "page": "x01",
+          "report": "SOURCE/build/line151/audit/x01_375_13.json",
+          "measured_runs": 13,
+          "painted_pixels": 14480,
+          "failure_count": 0
+        },
+        {
+          "page": "x01b",
+          "report": "SOURCE/build/line151/audit/x01b_375_13.json",
+          "measured_runs": 13,
+          "painted_pixels": 14480,
+          "failure_count": 0
+        },
+        {
+          "page": "ct01",
+          "report": "SOURCE/build/line151/audit/ct01_375_13.json",
+          "measured_runs": 16,
+          "painted_pixels": 10429,
+          "failure_count": 0
+        }
+      ]
+    },
+    {
+      "logical_size": [
+        375,
+        667
+      ],
+      "text_scale": 1.0,
+      "pages": [
+        {
+          "page": "x01",
+          "report": "SOURCE/build/line151/audit/x01_375_10.json",
+          "measured_runs": 16,
+          "painted_pixels": 10954,
+          "failure_count": 0
+        },
+        {
+          "page": "x01b",
+          "report": "SOURCE/build/line151/audit/x01b_375_10.json",
+          "measured_runs": 16,
+          "painted_pixels": 11046,
+          "failure_count": 0
+        },
+        {
+          "page": "ct01",
+          "report": "SOURCE/build/line151/audit/ct01_375_10.json",
+          "measured_runs": 18,
+          "painted_pixels": 8737,
+          "failure_count": 0
+        }
+      ]
+    },
+    {
+      "logical_size": [
+        430,
+        932
+      ],
+      "text_scale": 1.3,
+      "pages": [
+        {
+          "page": "x01",
+          "report": "SOURCE/build/line151/audit/x01_430_13.json",
+          "measured_runs": 17,
+          "painted_pixels": 17869,
+          "failure_count": 0
+        },
+        {
+          "page": "x01b",
+          "report": "SOURCE/build/line151/audit/x01b_430_13.json",
+          "measured_runs": 17,
+          "painted_pixels": 17999,
+          "failure_count": 0
+        },
+        {
+          "page": "ct01",
+          "report": "SOURCE/build/line151/audit/ct01_430_13.json",
+          "measured_runs": 22,
+          "painted_pixels": 16430,
+          "failure_count": 0
+        }
+      ]
+    }
+  ],
+  "content_and_layout_checks": [
+    "x01 and x01b: two 92 pt profile portraits, dotted connector and central 34 pt padlock; exact three icon facts; Overall plus the first six canonical areas and six more; split balance/store pill, then the 50 pt Unlock compatibility action.",
+    "x01b: actual admitted balance 0 is selected using the existing guarded Developer control. The disabled callback is asserted while the locked composition remains.",
+    "ct01: two 66 pt portraits, a 116 pt score ring and dotted sides; exact Overall heading; all three Sara Guardian initials, surnames and relations, with a Main shield; the first three existing Strong areas and the existing 1 / 2 pager.",
+    "All four viewport and text-scale settings retain whole-word wrapping and vertical reading access. The top and every visible vertical reading viewport were audited through the footer.",
+    "The common locked fact/list and revealed outer/Guardian/Strong card fills equal the existing shared cardSurface token. Common outer shadows equal the existing cardShadows token."
+  ],
+  "explicit_preserved_differences": [
+    {
+      "item": "Shared page title",
+      "master": "Prototype/master: 28 pt light title",
+      "build": "Existing shared ZyraText.pageTitle: 26 pt, w200, as required by the standing title rule",
+      "authority": "Standing L45/shared tab title; no local title was redrawn"
+    },
+    {
+      "item": "Existing reader pager",
+      "master": "Prototype/master:15 pt gold 1 / 2",
+      "build": "Accepted existing13 pt espresso 1 / 2 retained",
+      "authority": "PF6 explicitly keeps the existing 1 / 2 pager and page 2 unchanged"
+    },
+    {
+      "item": "Card surface in new nested cards",
+      "master": "Some prototype nested cards use solid #FBF7F0",
+      "build": "Existing shared ivory card token 0xD9FAF5EC",
+      "authority": "PF5 and the 28 November corrections explicitly require every common card to use the shared token"
+    },
+    {
+      "item": "Image border and text rasterization",
+      "master": "Browser-rendered phone with its own 1 pt frame; browser Poppins and SVG glyph rasterization",
+      "build": "Actual Flutter route without the prototype device frame; bundled Poppins and MaterialIcons",
+      "authority": "The whole-page comparison records these platform differences. None is a new design approval"
+    }
+  ],
+  "geometry_interpretation": "All widget rectangles are measured logical points. Dark heading rows use raw PNG pixels with max RGB < 110 and at least four dark pixels per row. Gold bounds are exact #C08A3A fill pixels, so antialias edges may extend beyond them. Reference pixels are divided by 3 for the named @3x 430 masters and builds.",
+  "phone_verification": "PENDING: a real iPhone cold-start recording and separately authorized exact-build delivery. No simulator or widget capture is claimed as real-phone proof.",
+  "review_scope": "This comparison verifies the named PF4/PF6 layout and content and PF5 common surfaces. It grants no disclosure, wallet, admission, live backend or delivery approval."
+}

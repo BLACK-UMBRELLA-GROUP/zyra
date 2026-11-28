@@ -1,0 +1,22 @@
+{
+  "run_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46165759973",
+  "job_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46165759973/job/141042946987",
+  "source_commit": "a59c711cc9a2c6b1ac87011953730d91fccf4e32",
+  "test": "SOURCE/test/visual/zyra_compatibility_choices_visual_test.dart",
+  "line": 205,
+  "test_name": "locked Halo zero-credit action remains visibly unavailable",
+  "expected": "0 Unlocks left",
+  "actual": "0 Unlocks",
+  "preceding_disabled_button_assertion": "passed",
+  "classification": "Test-tool fault: obsolete wording assertion superseded by PF4 split balance; no app/guard fault shown",
+  "shard0": {
+    "passed": 2788,
+    "skipped": 41,
+    "failed": 1
+  },
+  "other_required_shards": "in progress at last observed status; no success claimed",
+  "failed_gate_budget": 3,
+  "action": "Park line151; no fourth gate; fresh owner route required",
+  "network_attempts": 3,
+  "records_publication": "not pushed; network budget exhausted"
+}

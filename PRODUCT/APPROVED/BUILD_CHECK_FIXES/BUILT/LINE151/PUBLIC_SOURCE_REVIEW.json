@@ -1,0 +1,86 @@
+{
+  "files": 32,
+  "hits": [
+    {
+      "hit": "ZYRA/README.md:86: money",
+      "disposition": "reviewed false positive",
+      "reason": "Layout spacing term; not financial material."
+    },
+    {
+      "hit": "ZYRA/README.md:91: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing description of approved member-facing checkout behavior; no private business material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart:265: money",
+      "disposition": "reviewed false positive",
+      "reason": "Dart tuple field or string interpolation; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart:273: money",
+      "disposition": "reviewed false positive",
+      "reason": "Dart tuple field or string interpolation; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart:664: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing locked member-facing sample catalogue copy, unchanged by this task."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart:670: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing locked member-facing sample catalogue copy, unchanged by this task."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:3033: money",
+      "disposition": "reviewed false positive",
+      "reason": "Dart tuple field or string interpolation; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:11615: money",
+      "disposition": "reviewed false positive",
+      "reason": "Dart tuple field or string interpolation; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:11616: money",
+      "disposition": "reviewed false positive",
+      "reason": "Dart tuple field or string interpolation; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/screens/splash_screen.dart:247: money",
+      "disposition": "reviewed false positive",
+      "reason": "Layout spacing term; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:393: money",
+      "disposition": "reviewed false positive",
+      "reason": "Dart tuple field or string interpolation; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:394: money",
+      "disposition": "reviewed false positive",
+      "reason": "Dart tuple field or string interpolation; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:469: money",
+      "disposition": "reviewed false positive",
+      "reason": "Dart tuple field or string interpolation; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:480: money",
+      "disposition": "reviewed false positive",
+      "reason": "Dart tuple field or string interpolation; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:482: money",
+      "disposition": "reviewed false positive",
+      "reason": "Dart tuple field or string interpolation; not financial material."
+    },
+    {
+      "hit": "ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart:19: wording",
+      "disposition": "reviewed false positive",
+      "reason": "Existing canonical area-name test assertion from the approved enum; no wording authored."
+    }
+  ],
+  "candidate_secret_scan": "PASS"
+}

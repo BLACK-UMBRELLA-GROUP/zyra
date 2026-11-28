@@ -1,0 +1,138 @@
+[
+  {
+    "role": "Seeker",
+    "area": "phone_batch_1",
+    "page": "x01_375_13",
+    "state": "settled",
+    "reached": "Actual admitted shell route; strict rendered-text audit, real shadows, bundled stand-in photos.",
+    "file": "x01_375_13.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "compatibility"
+    ],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "phone_batch_1",
+    "page": "x01_375_13_scroll0_0",
+    "state": "settled",
+    "reached": "Actual admitted shell route; strict rendered-text audit, real shadows, bundled stand-in photos.",
+    "file": "x01_375_13_scroll0_0.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "compatibility"
+    ],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "phone_batch_1",
+    "page": "ct01_375_13",
+    "state": "settled",
+    "reached": "Actual admitted shell route; strict rendered-text audit, real shadows, bundled stand-in photos.",
+    "file": "ct01_375_13.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "compatibility"
+    ],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "phone_batch_1",
+    "page": "ct01_375_13_scroll0_0",
+    "state": "settled",
+    "reached": "Actual admitted shell route; strict rendered-text audit, real shadows, bundled stand-in photos.",
+    "file": "ct01_375_13_scroll0_0.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "compatibility"
+    ],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "phone_batch_1",
+    "page": "x01b_375_13",
+    "state": "settled",
+    "reached": "Actual admitted shell route; strict rendered-text audit, real shadows, bundled stand-in photos.",
+    "file": "x01b_375_13.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "compatibility"
+    ],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "phone_batch_1",
+    "page": "x01b_375_13_scroll0_0",
+    "state": "settled",
+    "reached": "Actual admitted shell route; strict rendered-text audit, real shadows, bundled stand-in photos.",
+    "file": "x01b_375_13_scroll0_0.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "compatibility"
+    ],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "phone_batch_1",
+    "page": "profiles_rows_375_13",
+    "state": "settled",
+    "reached": "Actual admitted shell route; strict rendered-text audit, real shadows, bundled stand-in photos.",
+    "file": "profiles_rows_375_13.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "phone_batch_1",
+    "page": "profiles_rows_375_13_scroll0_0",
+    "state": "settled",
+    "reached": "Actual admitted shell route; strict rendered-text audit, real shadows, bundled stand-in photos.",
+    "file": "profiles_rows_375_13_scroll0_0.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "phone_batch_1",
+    "page": "full_profile_rows_375_13",
+    "state": "settled",
+    "reached": "Actual admitted shell route; strict rendered-text audit, real shadows, bundled stand-in photos.",
+    "file": "full_profile_rows_375_13.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "profile"
+    ],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "phone_batch_1",
+    "page": "full_profile_rows_375_13_scroll0_0",
+    "state": "settled",
+    "reached": "Actual admitted shell route; strict rendered-text audit, real shadows, bundled stand-in photos.",
+    "file": "full_profile_rows_375_13_scroll0_0.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "profile"
+    ],
+    "tab": 0
+  }
+]

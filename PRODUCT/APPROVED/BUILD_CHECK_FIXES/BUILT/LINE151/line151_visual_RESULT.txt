@@ -1,0 +1,1 @@
+PF3 store replay: 4 settings x 8 actual pages; 32 strict raster reports, zero findings. All eight row heights identical within each setting: 375@1.0 108pt; 375@1.3 141pt; 430@1.0 78pt; 430@1.3 118pt. Initial compatibility contrast/fixture failures were repaired and final 491-test gate passed.

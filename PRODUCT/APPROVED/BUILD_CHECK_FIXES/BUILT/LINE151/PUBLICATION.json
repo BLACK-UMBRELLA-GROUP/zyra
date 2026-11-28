@@ -1,0 +1,40 @@
+{
+  "network_attempts": 3,
+  "source_commit": "a59c711cc9a2c6b1ac87011953730d91fccf4e32",
+  "source_push_exit": 0,
+  "source_pushed_at": "2026-11-28T16:33:07.389466+00:00",
+  "required_ci": "FAILURE",
+  "ci_checked_at": "2026-11-28T16:42:52.329681+00:00",
+  "required_checks": [
+    {
+      "__typename": "CheckRun",
+      "name": "Select Flutter tests",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46165759973/job/141042803767"
+    },
+    {
+      "__typename": "CheckRun",
+      "name": "Flutter checks (shard 0)",
+      "status": "COMPLETED",
+      "conclusion": "FAILURE",
+      "detailsUrl": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46165759973/job/141042946987"
+    },
+    {
+      "__typename": "CheckRun",
+      "name": "Flutter checks (shard 1)",
+      "status": "IN_PROGRESS",
+      "conclusion": null,
+      "detailsUrl": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46165759973/job/141042947011"
+    },
+    {
+      "__typename": "CheckRun",
+      "name": "Flutter checks (shard 2)",
+      "status": "IN_PROGRESS",
+      "conclusion": null,
+      "detailsUrl": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46165759973/job/141042947007"
+    }
+  ],
+  "failure_job": "141042946987",
+  "records_publication": "Local commit only; three network attempts exhausted; no further push attempted"
+}

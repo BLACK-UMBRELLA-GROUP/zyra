@@ -1,0 +1,35 @@
+{
+  "snapshot_at": "2026-11-28T16:46:40.201724+00:00",
+  "scope": "Count-only current chat and helpers; including cached input. No chat content read.",
+  "threads": [
+    {
+      "thread_id": "01a222eb-64ef-7390-b908-a817e748a325",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "tokens": 35360846,
+      "started_at": "2026-11-28T16:09:41.881000+00:00"
+    },
+    {
+      "thread_id": "01a222ec-1144-7441-a52c-6ac1330f49db",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "tokens": 15832388,
+      "started_at": "2026-11-28T16:10:25.994000+00:00"
+    },
+    {
+      "thread_id": "01a222ed-37c8-7ca0-800a-23b51dde7a27",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "tokens": 29209118,
+      "started_at": "2026-11-28T16:11:41.387000+00:00"
+    },
+    {
+      "thread_id": "01a222ed-bee9-7441-9492-fa5fb1ec70cd",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "tokens": 7032657,
+      "started_at": "2026-11-28T16:12:15.979000+00:00"
+    }
+  ],
+  "tokens_total": 87435009
+}

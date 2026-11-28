@@ -1,0 +1,51 @@
+{
+  "owned_status_and_question_rows": "zero hits",
+  "other_hits": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "line": 169,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 60,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 88,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 91,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 105,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 141,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 238,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 240,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 244,
+      "kind": "money"
+    }
+  ],
+  "disposition": "Preexisting unrelated register rows outside committed scope. Written refusal: do not alter or publish unrelated snapshots under line151; Fable retains their governance ownership."
+}
