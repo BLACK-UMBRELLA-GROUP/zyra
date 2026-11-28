@@ -31,7 +31,15 @@ void _sampleCompatibility(
   DraftProfile person,
   bool Function() current,
 ) {
-  if (!current()) return;
+  final openingGeneration = _samples.generation;
+  final originRoute = ModalRoute.of(context);
+  bool admitted() =>
+      context.mounted &&
+      originRoute?.isActive == true &&
+      _samples.isCurrentLease(openingGeneration) &&
+      current() &&
+      _samples.isSampleProfileVisible(person.id);
+  if (!_foreground(context) || !admitted()) return;
   Navigator.of(context).push<void>(
     MaterialPageRoute<void>(
       builder: (_) => Scaffold(
@@ -41,20 +49,24 @@ void _sampleCompatibility(
               padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
               child: ListenableBuilder(
                 listenable: _samples,
-                builder: (context, _) => ZyraDraftCompatibilityPresentation(
-                  personName: person.firstName,
-                  selfPhotoUrl: 'assets/dev/one_journey_photos/seeker_self.jpg',
-                  personPhotoUrl: draftCompatibilityPhoto(person),
-                  guardians: draftCompatibilityGuardians(person),
-                  unverifiedViewer: _samples.unverified,
-                  balance: 0,
-                  overallScore: ZyraDraftCompatibilityPreview(
-                    person.id,
+                builder: (context, _) {
+                  if (!admitted()) return const _SampleBack();
+                  return ZyraDraftCompatibilityPresentation(
+                    personName: person.firstName,
+                    selfPhotoUrl:
+                        'assets/dev/one_journey_photos/seeker_self.jpg',
+                    personPhotoUrl: draftCompatibilityPhoto(person),
+                    guardians: draftCompatibilityGuardians(person),
+                    unverifiedViewer: _samples.unverified,
                     balance: 0,
-                  ).overallScore,
-                  revealed: false,
-                  canAct: current,
-                ),
+                    overallScore: ZyraDraftCompatibilityPreview(
+                      person.id,
+                      balance: 0,
+                    ).overallScore,
+                    revealed: false,
+                    canAct: admitted,
+                  );
+                },
               ),
             ),
           ),

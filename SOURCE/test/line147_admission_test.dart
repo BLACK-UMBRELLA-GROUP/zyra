@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:ui' as ui;
 
 import 'package:flutter/foundation.dart'
     show debugDefaultTargetPlatformOverride;
@@ -11,6 +12,8 @@ import 'package:http/testing.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/config/zyra_internal_founder_policy.dart';
+import 'package:zyra/dev/zyra_compatibility_artwork.dart';
+import 'package:zyra/dev/zyra_draft_compatibility_presentation.dart';
 import 'package:zyra/dev/zyra_family_introduction_preview.dart';
 import 'package:zyra/dev/zyra_full_profile_preview.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
@@ -154,6 +157,7 @@ void main() {
     required ViewRequestDraftModel model,
     int waiting = 0,
     int viewAs = 0,
+    bool unverified = false,
   }) async {
     await tester.runAsync(() async {
       debugDefaultTargetPlatformOverride = TargetPlatform.linux;
@@ -220,6 +224,7 @@ void main() {
     await tap(tester, _key('dev_view_as_$viewAs'));
     await tap(tester, _key('dev_active_0'));
     await tap(tester, _key('dev_introductions_1'));
+    if (unverified) await tap(tester, _key('dev_unverified'));
     await tap(tester, _key('dev_done'));
     addTearDown(() async {
       await tester.pumpWidget(const SizedBox.shrink());
@@ -237,6 +242,142 @@ void main() {
       await tap(tester, find.text('Ask my Guardians'));
       expect(_samples.introductionShares.single.person.id, 'draft-noor');
       await tap(tester, find.text('View'));
+    }
+  }
+
+  void expectNoCompatibilityIdentity(WidgetTester tester) {
+    final presentations = tester.widgetList<ZyraDraftCompatibilityPresentation>(
+      find.byType(ZyraDraftCompatibilityPresentation),
+    );
+    final remaining = presentations
+        .map((p) => '${p.personName}, unverifiedViewer=${p.unverifiedViewer}')
+        .join('; ');
+    expect(
+      presentations,
+      isEmpty,
+      reason:
+          'Revoked sample admission must supply no fixture data. '
+          'Remaining presentations: $remaining',
+    );
+    expect(find.byType(ZyraCompatibilityPortrait), findsNothing);
+    expect(find.textContaining('Noor'), findsNothing);
+    expect(_key('draft_compatibility_actions'), findsNothing);
+    expect(_key('draft_compatibility_reveal'), findsNothing);
+    expect(_key('draft_compatibility_buy_more'), findsNothing);
+  }
+
+  for (final route in ['profile', 'circle']) {
+    for (final unverified in [false, true]) {
+      testWidgets('Q245 actual $route Compatibility keeps '
+          '${unverified ? 'unverified' : 'verified'} disclosure and revokes '
+          'an open same-account sample lease', (tester) async {
+        final model = ViewRequestDraftModel(capacity: 3);
+        await mount(tester, model: model, unverified: unverified);
+        await ordinaryRoute(tester, route);
+        await tap(tester, _key('profile-detail-compatibility-row'));
+        final presentation = tester.widget<ZyraDraftCompatibilityPresentation>(
+          find.byType(ZyraDraftCompatibilityPresentation),
+        );
+        final openingLease = _samples.generation;
+        final before = requests.length;
+        expect(_samples.isCurrentLease(openingLease), isTrue);
+        expect(presentation.canAct!(), isTrue);
+        expect(presentation.personName, 'Noor');
+        expect(presentation.unverifiedViewer, unverified);
+        expect(presentation.revealed, isFalse);
+        expect(presentation.balance, 0);
+        expect(find.text('You and Noor'), findsOneWidget);
+        expect(find.text('0 Unlocks'), findsOneWidget);
+        expect(
+          tester
+              .widget<FilledButton>(_key('draft_compatibility_reveal'))
+              .onPressed,
+          isNull,
+        );
+        expect(
+          tester
+              .widget<TextButton>(_key('draft_compatibility_buy_more'))
+              .onPressed,
+          isNull,
+        );
+        final portrait = tester.widget<ZyraCompatibilityPortrait>(
+          find.byWidgetPredicate(
+            (widget) =>
+                widget is ZyraCompatibilityPortrait &&
+                widget.photo == presentation.personPhotoUrl,
+          ),
+        );
+        expect(portrait.photo, isNotEmpty);
+        expect(portrait.blurred, unverified);
+        if (unverified) {
+          final filter = tester.widget<ImageFiltered>(
+            _key('compatibility_unverified_person_photo'),
+          );
+          expect(
+            filter.imageFilter.toString(),
+            ui.ImageFilter.blur(sigmaX: 14, sigmaY: 14).toString(),
+          );
+          expect(find.textContaining('Ahmed'), findsNothing);
+        } else {
+          expect(_key('compatibility_unverified_person_photo'), findsNothing);
+        }
+
+        // Revoke the actual overlay while its detached child route is open.
+        // The account and role stay the same, so account-host replacement
+        // cannot hide a missing sample-lease check for this regression.
+        _samples.clear();
+        await settle(tester);
+        expect(ZyraAccountState.userId, _owner);
+        expect(_samples.isCurrentLease(openingLease), isFalse);
+        expect(presentation.canAct!(), isFalse);
+        expectNoCompatibilityIdentity(tester);
+        expect(model.waitingSentProfileIds, isEmpty);
+        expect(
+          requests
+              .skip(before)
+              .where((r) => r.method != 'GET' && r.path.startsWith('/rest/')),
+          isEmpty,
+        );
+        expect(tester.takeException(), isNull);
+      });
+    }
+
+    for (final revoked in ['visibility', 'origin']) {
+      testWidgets('Q245 actual $route Compatibility rejects lost $revoked', (
+        tester,
+      ) async {
+        final model = ViewRequestDraftModel(capacity: 3);
+        await mount(tester, model: model);
+        await ordinaryRoute(tester, route);
+        final person = _samples.receivedIntroductions.single.person;
+        final profileContext = tester.element(
+          find.byType(ZyraFullProfilePreview),
+        );
+        final origin = ModalRoute.of(profileContext)!;
+        final originNavigator = Navigator.of(profileContext);
+        await tap(tester, _key('profile-detail-compatibility-row'));
+        final presentation = tester.widget<ZyraDraftCompatibilityPresentation>(
+          find.byType(ZyraDraftCompatibilityPresentation),
+        );
+        expect(presentation.canAct!(), isTrue);
+        final openingLease = _samples.generation;
+        if (revoked == 'visibility') {
+          expect(_samples.hideSampleProfile(person), isTrue);
+          expect(_samples.isSampleProfileVisible(person.id), isFalse);
+        } else {
+          // Remove only the origin, leaving the Compatibility child open.
+          originNavigator.removeRoute(origin);
+          await settle(tester);
+          expect(origin.isActive, isFalse);
+          _samples.setUnverified(true);
+        }
+        await settle(tester);
+        expect(_samples.isCurrentLease(openingLease), isTrue);
+        expect(presentation.canAct!(), isFalse);
+        expectNoCompatibilityIdentity(tester);
+        expect(model.waitingSentProfileIds, isEmpty);
+        expect(tester.takeException(), isNull);
+      });
     }
   }
 

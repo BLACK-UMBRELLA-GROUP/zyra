@@ -390,10 +390,13 @@ and Guardian initials with relations. An absent roster omits the Guardian card
 and absent photos use monograms. Sample identities enter only through the
 protected preview callers. Unlocks examples keep one measured
 height across all eight pages at the current width and text scale.
+Compatibility opened from sample Introductions or Circle withdraws its data
+and controls when its opening sample lease, profile route, caller admission or
+person visibility ends.
 
 Focused checks are `test/line151_card_rows_test.dart`,
 `test/line151_launch_store_test.dart`, `test/zyra_startup_routing_test.dart`,
-`test/global_dev_overlay_test.dart`, and the two
+`test/global_dev_overlay_test.dart`, `test/line147_admission_test.dart`, and the two
 `test/visual/line151_*_capture_test.dart` files. Run through the protected driver
 with `--no-pub`; `--dart-define=ZYRA_LINE151_CAPTURE=true` writes screenshots and
 strict rendered-text reports under `build/line151/`. Real iPhone cold-start

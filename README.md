@@ -136,6 +136,8 @@ viewers see the other portrait blurred, first name only, and Guardian initials
 with relations. No supplied roster means no Guardian card; absent photos use
 monograms. The Unlocks
 example row keeps the tallest of all eight pages at the current text size.
+An open sample Compatibility page withdraws its data and controls when its
+opening sample lease, profile route, caller admission or person visibility ends.
 
 The Founder preview's Compatibility reader has two pages, Overall and
 Every area. Seeker One and Guardian One see twelve areas with synthetic
