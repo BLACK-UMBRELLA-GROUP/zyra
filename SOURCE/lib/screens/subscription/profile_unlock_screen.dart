@@ -23,11 +23,13 @@ import '../../models/zyra_gender.dart';
 import '../../services/zyra_discovery_service.dart';
 import '../../services/zyra_developer_access.dart';
 import '../../services/zyra_guardian_info_service.dart';
+import '../../services/zyra_identity_verification_service.dart';
 import '../../services/zyra_auth.dart';
 import '../../services/zyra_account_state.dart';
 import '../../services/zyra_compatibility_topics_service.dart';
 import '../../services/zyra_unlock_service.dart';
 import '../../state/app_state.dart';
+import '../../state/zyra_developer_samples.dart';
 import '../../theme/zyra_colors.dart';
 import '../../theme/zyra_text.dart';
 import '../../widgets/zyra_developer_title.dart';
@@ -135,11 +137,16 @@ class _ProfileUnlockScreenState extends State<ProfileUnlockScreen> {
   // This is presentation state owned by this route, never profile_unlocks
   // or the service's unlock cache. It cannot authorize real Guardian reads.
   bool _previewPlusUnlocked = false;
+  bool _viewerVerified = false;
 
   bool get _isDeveloperPreview =>
       _sampleMode &&
       _previewAuthorizedAtOpen &&
       ZyraDeveloperAccess.canUseDeveloperTools;
+
+  bool get _unverifiedViewer => _isDeveloperPreview
+      ? ZyraDeveloperSamples.instance.unverified
+      : !_viewerVerified;
 
   /// Production balances come from `unlock_credits`; authorized non-persisted
   /// sample routes use their own local preview balances only.
@@ -156,7 +163,9 @@ class _ProfileUnlockScreenState extends State<ProfileUnlockScreen> {
   /// Guardians of the profile being viewed. Three distinct states, and the
   /// difference between them matters (Founder decision, 2026-08-05):
   ///   null       — not unlocked at Plus, or the lookup failed. Stays locked.
-  ///   empty list — unlocked, and she genuinely has no Guardian. Says so.
+  ///   empty list — unlocked, and she genuinely has no Guardian. The legacy
+  ///                detail section says so; the shared revealed reader omits
+  ///                its whole Guardian card when no roster is available (Q245).
   ///   non-empty  — unlocked, shown in full.
   List<GuardianInfo>? _guardians;
 
@@ -176,6 +185,7 @@ class _ProfileUnlockScreenState extends State<ProfileUnlockScreen> {
       return true;
     }());
     ZyraDeveloperAccess.authorizationChanges.addListener(_onAuthorityChanged);
+    ZyraDeveloperSamples.instance.addListener(_onSampleChanged);
     AppState.instance.addListener(_onAccountChanged);
     try {
       _authSubscription = ZyraAuth.authStateChanges.listen(
@@ -187,6 +197,24 @@ class _ProfileUnlockScreenState extends State<ProfileUnlockScreen> {
     }
     _loadBalance();
     _loadExistingAccess();
+    _loadViewerIdentity();
+  }
+
+  Future<void> _loadViewerIdentity() async {
+    final owner = _ownerAtOpen;
+    // Local fictional identities use only their existing preview admission.
+    // Unknown ordinary identity remains masked while its canonical read waits
+    // or fails. This display flag never grants result or Guardian access.
+    if (_sampleMode || owner == null || !_lifetimeCurrent) return;
+    try {
+      final identity = await ZyraIdentityVerificationService.fetchMyState(
+        expectedUserId: owner,
+      );
+      if (!_lifetimeCurrent) return;
+      setState(() => _viewerVerified = identity?.allowsApp == true);
+    } catch (_) {
+      // No verification assertion was obtained; keep the reduced disclosure.
+    }
   }
 
   static String? _currentOwner() {
@@ -222,6 +250,10 @@ class _ProfileUnlockScreenState extends State<ProfileUnlockScreen> {
     _expireAccount();
   }
 
+  void _onSampleChanged() {
+    if (mounted && _isDeveloperPreview) setState(() {});
+  }
+
   void _expireAccount() {
     if (!mounted || _accountExpired) return;
     setState(() {
@@ -233,6 +265,7 @@ class _ProfileUnlockScreenState extends State<ProfileUnlockScreen> {
       _topics = null;
       _readyNoticePending = false;
       _previewPlusUnlocked = false;
+      _viewerVerified = false;
     });
     _balanceRequest++;
     _scoreRequest++;
@@ -267,6 +300,7 @@ class _ProfileUnlockScreenState extends State<ProfileUnlockScreen> {
   void dispose() {
     _authSubscription?.cancel();
     AppState.instance.removeListener(_onAccountChanged);
+    ZyraDeveloperSamples.instance.removeListener(_onSampleChanged);
     ZyraDeveloperAccess.authorizationChanges.removeListener(
       _onAuthorityChanged,
     );
@@ -751,13 +785,17 @@ class _ProfileUnlockScreenState extends State<ProfileUnlockScreen> {
                               : null,
                           areaBands: _topics!.areaBands,
                           showDemoGuardian: false,
-                          guardian: detailUnlocked
+                          unverifiedViewer: _unverifiedViewer,
+                          guardian:
+                              detailUnlocked &&
+                                  (_guardians?.isNotEmpty ?? false)
                               ? _GuardianSection(
                                   unlocked: true,
                                   guardians: _guardians,
                                   firstName: name,
                                   gender: widget.profile.gender,
                                   lightSurface: true,
+                                  unverifiedViewer: _unverifiedViewer,
                                 )
                               : null,
                         ),
@@ -876,6 +914,7 @@ class _ProfileUnlockScreenState extends State<ProfileUnlockScreen> {
                                   : null,
                               child: _Detail(
                                 unlocked: detailUnlocked,
+                                unverifiedViewer: _unverifiedViewer,
                                 showAreas: !resultUnavailable,
                                 developerPreview: _isDeveloperPreview,
                                 demoBands: demoUnlocked
@@ -1091,6 +1130,7 @@ class _Detail extends StatelessWidget {
   final bool showAreas;
   final bool unlocked;
   final bool developerPreview;
+  final bool unverifiedViewer;
   final Map<ZyraCompatibilityArea, ZyraCompatibilityBand>? demoBands;
 
   /// Guardians of the profile being viewed, or null while locked/unknown.
@@ -1107,6 +1147,7 @@ class _Detail extends StatelessWidget {
     required this.unlocked,
     this.showAreas = true,
     required this.developerPreview,
+    this.unverifiedViewer = false,
     this.demoBands,
     required this.guardians,
     required this.firstName,
@@ -1158,6 +1199,7 @@ class _Detail extends StatelessWidget {
             guardians: guardians,
             firstName: firstName,
             gender: gender,
+            unverifiedViewer: unverifiedViewer,
           ),
       ],
     );
@@ -1246,6 +1288,7 @@ class _GuardianSection extends StatelessWidget {
   final List<GuardianInfo>? guardians;
   final String firstName;
   final bool lightSurface;
+  final bool unverifiedViewer;
 
   /// The viewed profile's gender — 'male' | 'female' | null.
   ///
@@ -1267,6 +1310,7 @@ class _GuardianSection extends StatelessWidget {
     required this.firstName,
     required this.gender,
     this.lightSurface = false,
+    this.unverifiedViewer = false,
   });
 
   /// his / her / their. Falls back to "their" rather than guessing — an
@@ -1337,7 +1381,13 @@ class _GuardianSection extends StatelessWidget {
                     const SizedBox(width: 10),
                     Expanded(
                       child: Text(
-                        g.displayLine,
+                        unverifiedViewer
+                            ? [
+                                if (g.firstName.isNotEmpty)
+                                  '${g.firstName[0]}.',
+                                ?g.relationshipLabel,
+                              ].join(' · ')
+                            : g.displayLine,
                         style: ZyraText.body(size: 14, color: ink),
                       ),
                     ),

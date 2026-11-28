@@ -39,18 +39,22 @@ void _sampleCompatibility(
           child: SafeArea(
             child: Padding(
               padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
-              child: ZyraDraftCompatibilityPresentation(
-                personName: person.firstName,
-                selfPhotoUrl: 'assets/dev/one_journey_photos/seeker_self.jpg',
-                personPhotoUrl: draftCompatibilityPhoto(person),
-                guardians: draftCompatibilityGuardians(person),
-                balance: 0,
-                overallScore: ZyraDraftCompatibilityPreview(
-                  person.id,
+              child: ListenableBuilder(
+                listenable: _samples,
+                builder: (context, _) => ZyraDraftCompatibilityPresentation(
+                  personName: person.firstName,
+                  selfPhotoUrl: 'assets/dev/one_journey_photos/seeker_self.jpg',
+                  personPhotoUrl: draftCompatibilityPhoto(person),
+                  guardians: draftCompatibilityGuardians(person),
+                  unverifiedViewer: _samples.unverified,
                   balance: 0,
-                ).overallScore,
-                revealed: false,
-                canAct: current,
+                  overallScore: ZyraDraftCompatibilityPreview(
+                    person.id,
+                    balance: 0,
+                  ).overallScore,
+                  revealed: false,
+                  canAct: current,
+                ),
               ),
             ),
           ),

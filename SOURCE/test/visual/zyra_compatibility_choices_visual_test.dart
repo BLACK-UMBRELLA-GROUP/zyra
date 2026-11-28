@@ -203,13 +203,44 @@ void main() {
       isNull,
     );
     expect(
-      find.textContaining('0 Unlocks left', findRichText: true),
+      find.descendant(
+        of: find.byKey(const ValueKey('draft_compatibility_split_pill')),
+        matching: find.text('0 Unlocks'),
+      ),
       findsOneWidget,
     );
     expect(find.text('You and Aisha'), findsOneWidget);
     expect(find.textContaining('%'), findsNothing);
     await _frame(tester, 'locked_halo_zero_credits');
   });
+  for (final balance in [1, 3]) {
+    testWidgets('locked split pill uses approved balance $balance', (
+      tester,
+    ) async {
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      await _mount(tester, balance: balance);
+      expect(
+        find.descendant(
+          of: find.byKey(const ValueKey('draft_compatibility_split_pill')),
+          matching: find.text(
+            '$balance ${balance == 1 ? 'Unlock' : 'Unlocks'}',
+          ),
+        ),
+        findsOneWidget,
+      );
+      expect(
+        tester
+            .widget<FilledButton>(
+              find.byKey(const ValueKey('draft_compatibility_reveal')),
+            )
+            .onPressed,
+        isNotNull,
+      );
+      expect(find.textContaining('Unlocks left'), findsNothing);
+      expect(find.textContaining('%'), findsNothing);
+    });
+  }
   testWidgets('fixed Halo short landscape long name 100% bold nonlinear', (
     tester,
   ) async {

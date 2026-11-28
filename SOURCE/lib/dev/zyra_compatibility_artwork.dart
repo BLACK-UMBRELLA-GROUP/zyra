@@ -1,3 +1,5 @@
+import 'dart:ui' as ui;
+
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -24,11 +26,36 @@ class ZyraCompatibilityPortrait extends StatelessWidget {
     required this.size,
     this.photo,
     this.initial = '',
+    this.blurred = false,
   });
 
   final double size;
   final String? photo;
   final String initial;
+  final bool blurred;
+
+  Widget _photo() {
+    final image = photo!.startsWith('assets/')
+        ? Image.asset(
+            photo!,
+            width: size,
+            height: size,
+            fit: BoxFit.cover,
+            alignment: const Alignment(0, -.7),
+          )
+        : ZyraProfileImage(
+            photo!,
+            width: size,
+            height: size,
+            alignment: const Alignment(0, -.7),
+          );
+    if (!blurred) return image;
+    return ImageFiltered(
+      key: const ValueKey('compatibility_unverified_person_photo'),
+      imageFilter: ui.ImageFilter.blur(sigmaX: 14, sigmaY: 14),
+      child: image,
+    );
+  }
 
   @override
   Widget build(BuildContext context) => ExcludeSemantics(
@@ -55,20 +82,7 @@ class ZyraCompatibilityPortrait extends StatelessWidget {
             ? Center(
                 child: Text(initial, style: ZyraText.heading(size: size * .4)),
               )
-            : photo!.startsWith('assets/')
-            ? Image.asset(
-                photo!,
-                width: size,
-                height: size,
-                fit: BoxFit.cover,
-                alignment: const Alignment(0, -.7),
-              )
-            : ZyraProfileImage(
-                photo!,
-                width: size,
-                height: size,
-                alignment: const Alignment(0, -.7),
-              ),
+            : _photo(),
       ),
     ),
   );

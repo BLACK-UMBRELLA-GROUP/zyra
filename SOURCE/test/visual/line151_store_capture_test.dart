@@ -10,7 +10,11 @@ import '../support/zyra_rendered_text_contrast.dart';
 import 'baseline_capture_support.dart';
 
 const _capture = bool.fromEnvironment('ZYRA_LINE151_CAPTURE');
-const _root = 'build/line151/store';
+const _output = String.fromEnvironment(
+  'ZYRA_LINE151_OUTPUT',
+  defaultValue: 'build/line151',
+);
+const _root = '$_output/store';
 Finder _key(String id) => find.byKey(ValueKey(id));
 
 void main() {

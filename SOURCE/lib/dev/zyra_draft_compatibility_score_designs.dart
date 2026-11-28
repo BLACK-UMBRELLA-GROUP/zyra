@@ -48,6 +48,7 @@ class ZyraCompatibilityScoreReader extends StatefulWidget {
     this.selfPhotoUrl,
     this.personPhotoUrl,
     this.guardians = const [],
+    this.unverifiedViewer = false,
   }) : assert(overallScore >= 0 && overallScore <= 100),
        assert(areaGate == null || areaBands == null);
 
@@ -61,6 +62,7 @@ class ZyraCompatibilityScoreReader extends StatefulWidget {
   final Widget? guardian;
   final String? selfPhotoUrl, personPhotoUrl;
   final List<ZyraCompatibilityGuardian> guardians;
+  final bool unverifiedViewer;
 
   @override
   State<ZyraCompatibilityScoreReader> createState() =>
@@ -83,6 +85,9 @@ class _ZyraCompatibilityScoreReaderState
   static const _pageCount = 2;
 
   String _name(int index) => index == 0 ? 'Overall' : 'Every area';
+  String get _personName => widget.unverifiedViewer
+      ? widget.personName.trim().split(RegExp(r'\s+')).first
+      : widget.personName;
 
   @override
   void didUpdateWidget(covariant ZyraCompatibilityScoreReader oldWidget) {
@@ -283,16 +288,15 @@ class _ZyraCompatibilityScoreReaderState
                           math.max(0.0, (constraints.maxWidth - 40 - 116) / 2),
                         ),
                         photo: widget.personPhotoUrl,
-                        initial: widget.personName.isEmpty
-                            ? ''
-                            : widget.personName[0],
+                        blurred: widget.unverifiedViewer,
+                        initial: _personName.isEmpty ? '' : _personName[0],
                       ),
                     ],
                   ),
                 ),
                 const SizedBox(height: 12),
                 Text(
-                  'You and ${widget.personName}',
+                  'You and $_personName',
                   textAlign: TextAlign.center,
                   style: ZyraText.heading(size: 22, color: _ink),
                 ),
@@ -311,7 +315,7 @@ class _ZyraCompatibilityScoreReaderState
                 if (widget.guardian case final guardian?)
                   guardian
                 else if (widget.guardians.isNotEmpty) ...[
-                  _label('${widget.personName.toUpperCase()}’S GUARDIANS'),
+                  _label('${_personName.toUpperCase()}’S GUARDIANS'),
                   _guardians(),
                 ],
                 if (widget.areaGate == null) _strongest(),
@@ -377,7 +381,9 @@ class _ZyraCompatibilityScoreReaderState
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        '${person.initial}. ${person.surname}',
+                        widget.unverifiedViewer
+                            ? '${person.initial}.'
+                            : '${person.initial}. ${person.surname}',
                         style: ZyraText.body(size: 14, color: _ink),
                       ),
                       Text(
@@ -501,7 +507,7 @@ class _ZyraCompatibilityScoreReaderState
                 ),
                 const SizedBox(height: 4),
                 Text(
-                  'How you and ${widget.personName} line up, area by area.',
+                  'How you and $_personName line up, area by area.',
                   style: ZyraText.subtext(size: 12, color: _muted),
                 ),
                 const SizedBox(height: 6),
@@ -553,8 +559,8 @@ class _ZyraCompatibilityScoreReaderState
               gate.guardian
                   ? 'See Guardian One'
                   : hasUnlock
-                  ? 'See every area for ${widget.personName}'
-                  : 'Get an Unlock for ${widget.personName}',
+                  ? 'See every area for $_personName'
+                  : 'Get an Unlock for $_personName',
               textAlign: TextAlign.center,
               style: ZyraText.button(size: 14),
             ),
@@ -644,7 +650,7 @@ class _ZyraCompatibilityScoreReaderState
         '$score%',
         key: const ValueKey('draft_compatibility_overall_score'),
         semanticsLabel:
-            'Score preview: Overall with ${widget.personName}, $score percent aligned. Not a real profile result.',
+            'Score preview: Overall with $_personName, $score percent aligned. Not a real profile result.',
         softWrap: false,
         textAlign: TextAlign.center,
         style: style.copyWith(fontSize: fitted),

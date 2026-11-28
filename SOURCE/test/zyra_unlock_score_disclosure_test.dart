@@ -8,6 +8,8 @@ import 'package:http/testing.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/main.dart';
+import 'package:zyra/dev/zyra_draft_compatibility_presentation.dart';
+import 'package:zyra/dev/zyra_compatibility_artwork.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/models/zyra_compatibility_area.dart';
 import 'package:zyra/screens/subscription/profile_unlock_screen.dart';
@@ -63,6 +65,9 @@ void main() {
     headers: {'content-type': 'application/json'},
   );
   Future<http.Response> defaults(http.Request request) async {
+    if (request.url.path.endsWith('/zyra_my_identity_verification_state')) {
+      return json({'result': 'verified'});
+    }
     if (request.url.path.endsWith('/profile_unlocks')) return json([]);
     if (request.url.path.endsWith('/unlock_balance')) {
       return json([
@@ -348,6 +353,7 @@ void main() {
     String description, {
     bool retryRead = false,
     bool missingSect = false,
+    String identity = 'verified',
   }) {
     testWidgets(description, (tester) async {
       ZyraCompatibilityTopicsService.setClientReadyForTesting(true);
@@ -370,9 +376,17 @@ void main() {
       final checkCalls = <String>[];
       var checked = false;
       var readFailed = false;
+      final delayedIdentity = Completer<http.Response>();
       responder = (request) async {
         final endpoint = request.url.pathSegments.last;
         switch (endpoint) {
+          case 'zyra_my_identity_verification_state':
+            if (identity == 'late generation' || identity == 'late owner') {
+              return delayedIdentity.future;
+            }
+            return identity == 'failure'
+                ? json({'message': 'Synthetic identity failure'}, status: 503)
+                : json(identity == 'unknown' ? null : {'result': identity});
           case 'profile_unlocks':
             return json([
               {
@@ -486,6 +500,14 @@ void main() {
       await tester.pumpAndSettle();
       final readyNotice = find.text('Thank you. Your result is ready.');
       if (retryRead) {
+        expect(
+          requests.where(
+            (request) => request.url.path.endsWith(
+              '/zyra_my_identity_verification_state',
+            ),
+          ),
+          hasLength(1),
+        );
         expect(readFailed, isTrue);
         expect(readyNotice, findsNothing);
         await tester.tap(find.text('Try again'));
@@ -493,6 +515,25 @@ void main() {
       }
       expect(find.text('84%'), findsOneWidget);
       expect(readyNotice, findsOneWidget);
+      expect(find.text('OVERALL COMPATIBILITY'), findsOneWidget);
+      final reader = tester.widget<ZyraDraftCompatibilityPresentation>(
+        find.byType(ZyraDraftCompatibilityPresentation),
+      );
+      expect(reader.showDemoGuardian, isFalse);
+      expect(reader.guardians, isEmpty);
+      expect(reader.selfPhotoUrl, isNull);
+      expect(reader.personPhotoUrl, isNull);
+      expect(find.byType(ZyraCompatibilityPortrait), findsNWidgets(2));
+      expect(find.text('Y. Ahmed'), findsNothing);
+      expect(find.text('K. Ahmed'), findsNothing);
+      expect(find.text('O. Ahmed'), findsNothing);
+      if (!retryRead) {
+        expect(find.text('GUARDIAN'), findsNothing);
+        expect(
+          find.byKey(const ValueKey('draft_compatibility_guardian')),
+          findsNothing,
+        );
+      }
       final next = find.byTooltip('Next page');
       expect(next, findsOneWidget);
       expect(checkCalls, [
@@ -505,9 +546,25 @@ void main() {
       ]);
       expect(scoreReads(), isEmpty);
       expect(debits(), isEmpty);
+      await tester.tap(next);
+      await tester.pumpAndSettle();
+      expect(find.text('Every area'), findsOneWidget);
+      expect(find.text('Good'), findsNWidgets(12));
+      await tester.tap(find.byTooltip('Previous page'));
+      await tester.pumpAndSettle();
       if (retryRead) {
-        final guardian = find.text('Synthetic Guardian');
+        final protected = identity != 'verified';
+        final guardian = find.text(protected ? 'S.' : 'Synthetic Guardian');
         expect(guardian, findsOneWidget);
+        expect(
+          tester
+              .widget<ZyraDraftCompatibilityPresentation>(
+                find.byType(ZyraDraftCompatibilityPresentation),
+              )
+              .unverifiedViewer,
+          protected,
+        );
+        if (protected) expect(find.text('Synthetic Guardian'), findsNothing);
         await tester.ensureVisible(guardian);
         expect(tester.widget<Text>(guardian).style!.color, ZyraColors.espresso);
         expect(
@@ -518,6 +575,26 @@ void main() {
           tester.widget<Text>(find.text('Main')).style!.color,
           ZyraColors.secondaryText,
         );
+        if (identity == 'late generation' || identity == 'late owner') {
+          if (identity == 'late generation') {
+            ZyraAccountState.resetForTesting();
+          } else {
+            await tester.runAsync(() => _session(_otherOwner));
+          }
+          delayedIdentity.complete(json({'result': 'verified'}));
+          await tester.pumpAndSettle();
+          expect(find.text('Synthetic Guardian'), findsNothing);
+          final presentation = find.byType(ZyraDraftCompatibilityPresentation);
+          if (presentation.evaluate().isNotEmpty) {
+            expect(
+              tester
+                  .widget<ZyraDraftCompatibilityPresentation>(presentation)
+                  .unverifiedViewer,
+              isTrue,
+            );
+          }
+          expect(debits(), isEmpty);
+        }
       }
       await tester.pumpWidget(const SizedBox());
     });
@@ -530,6 +607,19 @@ void main() {
     'Q115 Profiles retry shows readiness and keeps Guardian text legible',
     retryRead: true,
   );
+  for (final identity in [
+    'retry_required',
+    'unknown',
+    'failure',
+    'late generation',
+    'late owner',
+  ]) {
+    testPaidResult(
+      'Q245 actual member Compatibility masks Guardian for $identity identity',
+      retryRead: true,
+      identity: identity,
+    );
+  }
   testPaidResult(
     'Q116 paid result check saves an unset sect light only after a tap and Done',
     missingSect: true,

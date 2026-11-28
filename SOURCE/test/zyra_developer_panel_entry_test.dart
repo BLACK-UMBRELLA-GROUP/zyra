@@ -17,6 +17,9 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/config/zyra_internal_founder_policy.dart';
 import 'package:zyra/data/zyra_journey_stages.dart';
 import 'package:zyra/dev/zyra_dev_scenario.dart';
+import 'package:zyra/dev/zyra_compatibility_artwork.dart';
+import 'package:zyra/dev/zyra_draft_compatibility_presentation.dart';
+import 'package:zyra/dev/zyra_draft_compatibility_access_store.dart';
 import 'package:zyra/dev/zyra_family_introduction_preview.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_pause_private_preview.dart';
@@ -362,6 +365,7 @@ void main() {
 
   Widget previewHome({
     ViewRequestDraftModel? model,
+    ZyraDraftCompatibilityAccessStore? compatibilityAccess,
     int tab = 2,
     ZyraPreviewNavigationCheckpoint? checkpoint,
     ValueChanged<ZyraPreviewNavigationCheckpoint>? onCheckpoint,
@@ -374,7 +378,10 @@ void main() {
         initialTab: tab,
         initialCheckpoint: checkpoint,
         onCheckpoint: onCheckpoint,
-        fixture: ZyraOneJourneyShellFixture(model: model),
+        fixture: ZyraOneJourneyShellFixture(
+          model: model,
+          compatibilityAccess: compatibilityAccess,
+        ),
       ),
     ),
   );
@@ -1747,6 +1754,74 @@ void main() {
     expect(ZyraDeveloperSamples.instance.setupUnfinished, isTrue);
     await dispose(tester);
   });
+
+  testWidgets(
+    'Q245 actual unverified Profiles Compatibility preserves privacy before and after reveal',
+    (tester) async {
+      plan = 'seeker_premium';
+      final access = ZyraDraftCompatibilityAccessStore(canAct: () => true);
+      addTearDown(access.close);
+      await mount(
+        tester,
+        homeOverride: previewHome(compatibilityAccess: access),
+      );
+      await tap(tester, _key('dev_page_title'));
+      await tap(tester, _key('dev_unverified'));
+      await tap(tester, _key('dev_done'));
+      await previewTab(tester, 0);
+      await tap(tester, _key('profile-detail-compatibility-row'));
+      final presentation = tester.widget<ZyraDraftCompatibilityPresentation>(
+        find.byType(ZyraDraftCompatibilityPresentation),
+      );
+      expect(presentation.unverifiedViewer, isTrue);
+      expect(presentation.personName, 'Sara');
+      expect(find.text('READY TO REVEAL'), findsOneWidget);
+
+      void expectProtectedPortrait() {
+        final other = find.byWidgetPredicate(
+          (widget) =>
+              widget is ZyraCompatibilityPortrait &&
+              widget.photo == presentation.personPhotoUrl,
+        );
+        expect(other, findsOneWidget);
+        expect(
+          find.descendant(
+            of: other,
+            matching: _key('compatibility_unverified_person_photo'),
+          ),
+          findsOneWidget,
+        );
+        final filter = tester.widget<ImageFiltered>(
+          _key('compatibility_unverified_person_photo'),
+        );
+        expect(
+          filter.imageFilter.toString(),
+          ui.ImageFilter.blur(sigmaX: 14, sigmaY: 14).toString(),
+        );
+        expect(find.textContaining('Ahmed'), findsNothing);
+      }
+
+      expectProtectedPortrait();
+      final reveal = _key('draft_compatibility_reveal');
+      expect(tester.widget<FilledButton>(reveal).onPressed, isNotNull);
+      await tap(tester, reveal);
+      expect(find.text('OVERALL COMPATIBILITY'), findsOneWidget);
+      expectProtectedPortrait();
+      expect(find.text('Y.'), findsOneWidget);
+      expect(find.text('K.'), findsOneWidget);
+      expect(find.text('O.'), findsOneWidget);
+      expect(find.text('Father · Main Guardian'), findsOneWidget);
+      expect(find.text('Mother'), findsOneWidget);
+      expect(find.text('Brother'), findsOneWidget);
+      await tap(tester, _key('draft_compatibility_score_next'));
+      expect(find.text('Every area'), findsOneWidget);
+      expect(find.textContaining('Ahmed'), findsNothing);
+      await tester.binding.handlePopRoute();
+      await settle(tester);
+      expect(find.text('Verify to request a Journey'), findsOneWidget);
+      await dispose(tester);
+    },
+  );
 
   for (final guardian in [false, true]) {
     for (final provider in ['Apple', 'Google']) {

@@ -5,9 +5,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_compatibility_demo.dart';
+import 'package:zyra/dev/zyra_compatibility_artwork.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_people.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_score_designs.dart';
+import 'package:zyra/models/zyra_compatibility_area.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_compatibility_area_row.dart';
@@ -321,6 +323,111 @@ void main() {
     expect(find.text('STRONGEST AREAS'), findsNothing);
     expect(find.text('Strong'), findsNothing);
   });
+
+  testWidgets(
+    'current caller bands use the universal Overall layout without sample identities',
+    (tester) async {
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(
+            body: ZyraCompatibilityScoreReader(
+              personName: 'Current member',
+              overallScore: 64,
+              showDemoGuardian: false,
+              areaBands: {
+                ZyraCompatibilityArea.marriage: ZyraCompatibilityBand.strong,
+                ZyraCompatibilityArea.family: ZyraCompatibilityBand.good,
+              },
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text('OVERALL COMPATIBILITY'), findsOneWidget);
+      expect(find.text('64%'), findsOneWidget);
+      expect(find.text('STRONGEST AREAS'), findsOneWidget);
+      expect(find.text('Marriage Intentions & Structure'), findsOneWidget);
+      expect(find.text('Strong'), findsOneWidget);
+      expect(find.textContaining('GUARDIANS'), findsNothing);
+      expect(
+        find.byKey(const ValueKey('draft_compatibility_guardian')),
+        findsNothing,
+      );
+      final portraits = tester.widgetList<ZyraCompatibilityPortrait>(
+        find.byType(ZyraCompatibilityPortrait),
+      );
+      expect(portraits.length, 2);
+      expect(portraits.every((portrait) => portrait.photo == null), isTrue);
+      expect(portraits.last.initial, 'C');
+      expect(find.text('Y. Ahmed'), findsNothing);
+      expect(find.byType(Image), findsNothing);
+      await tester.tap(find.byKey(_next));
+      await tester.pumpAndSettle();
+      expect(find.text('Every area'), findsOneWidget);
+      expect(find.text('Strong'), findsOneWidget);
+      expect(find.text('Good'), findsOneWidget);
+      expect(find.text('Not enough answers'), findsNWidgets(10));
+      expect(tester.takeException(), isNull);
+    },
+  );
+
+  testWidgets(
+    'unverified reader masks a supplied portrait and roster without changing bands',
+    (tester) async {
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(
+            body: ZyraCompatibilityScoreReader(
+              personName: 'Current Surname',
+              overallScore: 64,
+              showDemoGuardian: false,
+              unverifiedViewer: true,
+              personPhotoUrl: 'assets/dev/one_journey_photos/seeker_self.jpg',
+              guardians: [
+                ZyraCompatibilityGuardian(
+                  initial: 'R',
+                  surname: 'Private surname',
+                  relation: 'Father',
+                  main: true,
+                ),
+              ],
+              areaBands: {
+                ZyraCompatibilityArea.marriage: ZyraCompatibilityBand.strong,
+              },
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text('You and Current'), findsOneWidget);
+      expect(find.textContaining('Surname'), findsNothing);
+      expect(find.textContaining('Private surname'), findsNothing);
+      expect(find.text('R.'), findsOneWidget);
+      expect(find.text('Father · Main Guardian'), findsOneWidget);
+      final portrait = find.byWidgetPredicate(
+        (widget) => widget is ZyraCompatibilityPortrait && widget.photo != null,
+      );
+      expect(portrait, findsOneWidget);
+      expect(
+        find.descendant(
+          of: portrait,
+          matching: find.byKey(
+            const ValueKey('compatibility_unverified_person_photo'),
+          ),
+        ),
+        findsOneWidget,
+      );
+      expect(find.text('Strong'), findsOneWidget);
+      await tester.tap(find.byKey(_next));
+      await tester.pumpAndSettle();
+      expect(
+        find.text('How you and Current line up, area by area.'),
+        findsOneWidget,
+      );
+      expect(find.text('Strong'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
 
   testWidgets(
     'runtime Guardian widget remains caller-owned and gated areas stay undisclosed',

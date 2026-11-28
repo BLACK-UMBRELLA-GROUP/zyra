@@ -32,6 +32,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
     this.selfPhotoUrl,
     this.personPhotoUrl,
     this.guardians = const [],
+    this.unverifiedViewer = false,
     this.onUnlock,
     this.onBuyMore,
     this.canAct,
@@ -51,9 +52,14 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
   final Widget? guardian;
   final String? selfPhotoUrl, personPhotoUrl;
   final List<ZyraCompatibilityGuardian> guardians;
+  final bool unverifiedViewer;
   final VoidCallback? onUnlock;
   final VoidCallback? onBuyMore;
   final bool Function()? canAct;
+
+  String get _visibleName => unverifiedViewer
+      ? personName.trim().split(RegExp(r'\s+')).first
+      : personName;
 
   Widget _lockedActions() {
     final enabled = balance > 0 && onUnlock != null;
@@ -232,7 +238,8 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
       ZyraCompatibilityPortrait(
         size: 92,
         photo: personPhotoUrl,
-        initial: personName.isEmpty ? '' : personName[0],
+        initial: _visibleName.isEmpty ? '' : _visibleName[0],
+        blurred: unverifiedViewer,
       ),
     ],
   );
@@ -244,7 +251,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
         for (final (index, fact) in [
           (Icons.insights, 'Overall + 12 areas'),
           (Icons.lock_open_outlined, 'Uses 1 Unlock'),
-          (Icons.bookmark_border, 'Stays open for $personName'),
+          (Icons.bookmark_border, 'Stays open for $_visibleName'),
         ].indexed) ...[
           if (index != 0) const SizedBox(width: 8),
           Expanded(
@@ -400,7 +407,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
           child: Column(
             children: [
               Text(
-                'You and $personName',
+                'You and $_visibleName',
                 textAlign: TextAlign.center,
                 style: ZyraText.heading(size: 24).copyWith(height: 1.2),
               ),
@@ -448,7 +455,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
         );
         final reader = ZyraCompatibilityScoreReader(
           key: ValueKey(areaGate != null),
-          personName: personName,
+          personName: _visibleName,
           overallScore: overallScore,
           areaGate: areaGate,
           areaBands: areaBands,
@@ -457,6 +464,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
           selfPhotoUrl: selfPhotoUrl,
           personPhotoUrl: personPhotoUrl,
           guardians: guardians,
+          unverifiedViewer: unverifiedViewer,
         );
         final headingHeight =
             16 +

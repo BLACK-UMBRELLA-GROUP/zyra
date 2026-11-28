@@ -15,7 +15,11 @@ import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
 
 const _capture = bool.fromEnvironment('ZYRA_LINE151_CAPTURE');
-const _root = 'build/line151/launch_store';
+const _output = String.fromEnvironment(
+  'ZYRA_LINE151_OUTPUT',
+  defaultValue: 'build/line151',
+);
+const _root = '$_output/launch_store';
 const _boundary = ValueKey('line151-actual-root');
 Finder _key(String id) => find.byKey(ValueKey(id));
 
@@ -133,7 +137,7 @@ void main() {
     }
   });
 
-  testWidgets('genuine ZyraApp first raster and inactive cover have no text', (
+  testWidgets('unconfigured ZyraApp opens Welcome and keeps inactive ivory', (
     t,
   ) async {
     t.view.physicalSize = const Size(375, 667);
@@ -141,9 +145,6 @@ void main() {
     addTearDown(t.view.resetPhysicalSize);
     addTearDown(t.view.resetDevicePixelRatio);
     await t.pumpWidget(const RepaintBoundary(key: _boundary, child: ZyraApp()));
-    expect(_key('zyra-first-frame-ivory'), findsOneWidget);
-    await _expectIvoryRaster(t, 'pf1_first_root_frame');
-    await t.pump();
     expect(_key('zyra-first-frame-ivory'), findsNothing);
     expect(find.byType(WelcomeScreen), findsOneWidget);
     expect(find.text('Connecting Through Trust'), findsOneWidget);

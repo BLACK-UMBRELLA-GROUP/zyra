@@ -669,25 +669,23 @@ class ZyraApp extends StatelessWidget {
         //      point.
         builder: (context, child) => AnnotatedRegion<SystemUiOverlayStyle>(
           value: SystemUiOverlayStyle.dark,
-          child: _ZyraFirstFrameIvory(
-            child: ZyraKeyboardDismissScope(
-              child: ZyraDeveloperPanelSession(
-                child: ZyraAppLockGate(
-                  child: ZyraAppGoldPreviewHost(
-                    child: ListenableBuilder(
-                      listenable: AppState.instance,
-                      builder: (context, _) => AnimatedContainer(
-                        duration: const Duration(milliseconds: 260),
-                        curve: Curves.easeOut,
-                        decoration: ZyraAppGoldDecoration(
-                          gradient: ZyraColors.genderGradient(
-                            AppState.instance.gender,
-                          ),
+          child: ZyraKeyboardDismissScope(
+            child: ZyraDeveloperPanelSession(
+              child: ZyraAppLockGate(
+                child: ZyraAppGoldPreviewHost(
+                  child: ListenableBuilder(
+                    listenable: AppState.instance,
+                    builder: (context, _) => AnimatedContainer(
+                      duration: const Duration(milliseconds: 260),
+                      curve: Curves.easeOut,
+                      decoration: ZyraAppGoldDecoration(
+                        gradient: ZyraColors.genderGradient(
+                          AppState.instance.gender,
                         ),
-                        child: ZyraAccountSessionHost(
-                          navigatorKey: zyraNavigatorKey,
-                          child: child ?? const SizedBox.shrink(),
-                        ),
+                      ),
+                      child: ZyraAccountSessionHost(
+                        navigatorKey: zyraNavigatorKey,
+                        child: child ?? const SizedBox.shrink(),
                       ),
                     ),
                   ),
@@ -894,44 +892,4 @@ class _ZyraScrollBehavior extends MaterialScrollBehavior {
   @override
   ScrollPhysics getScrollPhysics(BuildContext context) =>
       ZyraMotion.scrollPhysics;
-}
-
-/// The first Flutter raster matches the native launch canvas while the normal
-/// root mounts underneath. Routing, session resolution and Splash own their
-/// existing lifetimes; this paint cover adds no destination or data state.
-class _ZyraFirstFrameIvory extends StatefulWidget {
-  const _ZyraFirstFrameIvory({required this.child});
-  final Widget child;
-
-  @override
-  State<_ZyraFirstFrameIvory> createState() => _ZyraFirstFrameIvoryState();
-}
-
-class _ZyraFirstFrameIvoryState extends State<_ZyraFirstFrameIvory> {
-  bool _firstFrame = true;
-
-  @override
-  void initState() {
-    super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) setState(() => _firstFrame = false);
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) => Stack(
-    fit: StackFit.expand,
-    children: [
-      widget.child,
-      if (_firstFrame)
-        const Positioned.fill(
-          child: AbsorbPointer(
-            child: ColoredBox(
-              key: ValueKey('zyra-first-frame-ivory'),
-              color: ZyraColors.ivoryTop,
-            ),
-          ),
-        ),
-    ],
-  );
 }

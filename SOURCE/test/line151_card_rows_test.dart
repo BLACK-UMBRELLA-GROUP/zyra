@@ -81,6 +81,13 @@ void main() {
     expect(page, findsOneWidget);
     await h.tap('profile-detail-compatibility-row');
     expect(find.text('READY TO REVEAL'), findsOneWidget);
+    expect(_key('compatibility_unverified_person_photo'), findsNothing);
+    await h.tap('draft_compatibility_reveal');
+    expect(find.text('OVERALL COMPATIBILITY'), findsOneWidget);
+    expect(find.text('Y. Ahmed'), findsOneWidget);
+    expect(find.text('K. Ahmed'), findsOneWidget);
+    expect(find.text('O. Ahmed'), findsOneWidget);
+    expect(_key('compatibility_unverified_person_photo'), findsNothing);
     await t.binding.handlePopRoute();
     await h.flush();
     expect(page, findsOneWidget);

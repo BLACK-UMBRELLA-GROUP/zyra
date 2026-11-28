@@ -126,11 +126,15 @@ Dashboard pull-to-refresh still works on short lists. Fixed cards follow their
 layout rules.
 In the Founder preview, Seeker Basic filters by age and location. The
 Nationality and Ethnicity cards link to the Seeker One comparison.
-Phone review batch 1 uses plain ivory for native launch, the first Flutter
-frame and the app-switcher cover. Shared profile Guardian rows have no Verified
+Phone review batch 1 uses plain ivory for native launch and the app-switcher
+cover. Configured entry paints the existing styled Splash in its first Flutter
+frame. Shared profile Guardian rows have no Verified
 badge and consume taps without changing photos. The locked Compatibility page
 uses two photos and a split Unlock balance; revealed page one shows admitted
-Guardian initials and surnames plus the existing Strong areas. The Unlocks
+Guardian initials and surnames plus the existing Strong areas. Unverified
+viewers see the other portrait blurred, first name only, and Guardian initials
+with relations. No supplied roster means no Guardian card; absent photos use
+monograms. The Unlocks
 example row keeps the tallest of all eight pages at the current text size.
 
 The Founder preview's Compatibility reader has two pages, Overall and

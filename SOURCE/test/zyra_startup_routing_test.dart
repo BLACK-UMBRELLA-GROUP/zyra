@@ -1,8 +1,11 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:io';
+import 'dart:ui' as ui;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -18,7 +21,9 @@ import 'package:zyra/main.dart';
 import 'package:zyra/models/zyra_error_state.dart';
 import 'package:zyra/screens/auth_gate.dart';
 import 'package:zyra/screens/home/home_shell.dart';
+import 'package:zyra/screens/splash_screen.dart';
 import 'package:zyra/services/zyra_account_state.dart';
+import 'package:zyra/services/zyra_app_lock.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/services/zyra_local_prefs.dart';
@@ -26,10 +31,58 @@ import 'package:zyra/services/zyra_session_router.dart';
 import 'package:zyra/state/app_state.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_full_screen_error.dart';
+import 'package:zyra/widgets/zyra_splash_artwork.dart';
 
 const _a = '00000000-0000-4000-8000-000000000701';
 const _b = '00000000-0000-4000-8000-000000000702';
 const _founder = ZyraInternalFounderPolicy.approvedFounderUserId;
+const _capture = bool.fromEnvironment('ZYRA_LINE151_CAPTURE');
+const _output = String.fromEnvironment(
+  'ZYRA_LINE151_OUTPUT',
+  defaultValue: 'build/line151',
+);
+const _rootBoundary = ValueKey('configured-startup-root');
+
+Future<Uint8List> _rootRaster(WidgetTester tester, String name) async =>
+    (await tester.runAsync(() async {
+      final boundary = tester.renderObject<RenderRepaintBoundary>(
+        find.byKey(_rootBoundary),
+      );
+      final raster = await boundary.toImage(pixelRatio: 1);
+      try {
+        final raw = await raster.toByteData(format: ui.ImageByteFormat.rawRgba);
+        if (_capture) {
+          final png = await raster.toByteData(format: ui.ImageByteFormat.png);
+          final file = File('$_output/launch_store/$name.png');
+          file.parent.createSync(recursive: true);
+          file.writeAsBytesSync(png!.buffer.asUint8List());
+        }
+        return Uint8List.fromList(raw!.buffer.asUint8List());
+      } finally {
+        raster.dispose();
+      }
+    }))!;
+
+void _expectStyledSplash(WidgetTester tester) {
+  final splash = find.byType(SplashScreen);
+  expect(splash, findsOneWidget);
+  expect(find.byType(AuthGate), findsOneWidget);
+  expect(find.byType(ZyraStartupGate), findsOneWidget);
+  expect(find.byKey(const ValueKey('zyra-first-frame-ivory')), findsNothing);
+  final texts = find.descendant(
+    of: splash,
+    matching: find.byWidgetPredicate((widget) => widget is Text),
+  );
+  expect(texts, findsNWidgets(2));
+  for (final element in texts.evaluate()) {
+    final text = element.widget as Text;
+    final style = DefaultTextStyle.of(element).style.merge(text.style);
+    expect(style.fontFamily, text.data == 'ZYRA' ? 'Syne' : 'Poppins');
+    expect(style.decoration, isNot(TextDecoration.underline));
+    expect(style.color, isNotNull);
+    expect(style.fontSize, greaterThan(0));
+  }
+}
 
 // Unsigned synthetic sessions and intercepted HTTP only. No live credentials.
 Future<void> _session(String id, {bool founder = false}) {
@@ -97,6 +150,16 @@ void main() {
   var profileFails = false;
 
   setUpAll(() async {
+    // Register the actual installed faces, without test aliases or runtime
+    // font loading. The configured-root regressions disable style stubs.
+    await (FontLoader(
+      'Syne',
+    )..addFont(rootBundle.load('assets/fonts/Syne-SemiBold.ttf'))).load();
+    await (FontLoader('Poppins')
+          ..addFont(rootBundle.load('assets/fonts/Poppins-ExtraLight.ttf'))
+          ..addFont(rootBundle.load('assets/fonts/Poppins-Light.ttf'))
+          ..addFont(rootBundle.load('assets/fonts/Poppins-Regular.ttf')))
+        .load();
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(
@@ -109,6 +172,7 @@ void main() {
     );
     SharedPreferences.setMockInitialValues({});
     await ZyraLocalPrefs.init();
+    await ZyraLocalPrefs.setCacheSchemaVersion(1);
     await Supabase.initialize(
       url: 'https://example.supabase.co',
       publishableKey: 'synthetic-test-only',
@@ -193,6 +257,112 @@ void main() {
     debugDefaultTargetPlatformOverride = null;
   });
   tearDownAll(() => Supabase.instance.dispose());
+
+  for (final reducedMotion in [false, true]) {
+    testWidgets('configured ZyraApp first raster is styled Splash '
+        'with ${reducedMotion ? 'reduced' : 'normal'} motion', (tester) async {
+      tester.view.physicalSize = const Size(375, 667);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      tester.platformDispatcher.accessibilityFeaturesTestValue =
+          FakeAccessibilityFeatures(disableAnimations: reducedMotion);
+      addTearDown(
+        tester.platformDispatcher.clearAccessibilityFeaturesTestValue,
+      );
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      ZyraAppLock.instance.clearForSignOut();
+      ZyraText.useTestFontStubs = false;
+
+      if (!supabaseReady) {
+        // Exercise the real startup Retry against the already initialized
+        // intercepted synthetic client above. This publishes readiness by
+        // the normal startup path, without an alternate root or auth gate.
+        await tester.pumpWidget(
+          MaterialApp(
+            home: ZyraStartupGate(
+              startupError: StateError('synthetic startup unavailable'),
+              backendConfigured: true,
+              initializeClient: () async {},
+            ),
+          ),
+        );
+        await tester.tap(find.byKey(const ValueKey('zyra_error_primary')));
+        await _settlePreview(tester);
+        expect(supabaseReady, isTrue);
+        await tester.pumpWidget(const SizedBox.shrink());
+        await _settlePreview(tester);
+      }
+      requests.clear();
+      await tester.pumpWidget(
+        const RepaintBoundary(key: _rootBoundary, child: ZyraApp()),
+      );
+      // This is the first pumped root frame, before any extra pump, settle
+      // or post-frame cover removal. Normal motion owns progress zero.
+      _expectStyledSplash(tester);
+      final splashState = tester.state(find.byType(SplashScreen));
+      final firstArtwork = tester.widget<ZyraSplashArtworkFrame>(
+        find.byType(ZyraSplashArtworkFrame),
+      );
+      expect(firstArtwork.progress, reducedMotion ? 1 : 0);
+      final mode = reducedMotion ? 'reduced' : 'normal';
+      final first = await _rootRaster(tester, 'pf1_configured_first_$mode');
+      expect(
+        Iterable<int>.generate(first.length ~/ 4).any((pixel) {
+          final offset = pixel * 4;
+          return first[offset] != 251 ||
+              first[offset + 1] != 247 ||
+              first[offset + 2] != 240;
+        }),
+        isTrue,
+        reason: 'The real Splash gradient paints, never a solid ivory cover',
+      );
+      await tester.pump(const Duration(milliseconds: 1200));
+      _expectStyledSplash(tester);
+      expect(tester.state(find.byType(SplashScreen)), same(splashState));
+      expect(
+        tester
+            .widget<ZyraSplashArtworkFrame>(find.byType(ZyraSplashArtworkFrame))
+            .progress,
+        reducedMotion ? 1 : closeTo(.5, .001),
+      );
+      await _rootRaster(tester, 'pf1_configured_arrival_$mode');
+      await tester.pump(const Duration(milliseconds: 1851));
+      await _settlePreview(tester);
+      expect(find.byType(SplashScreen), findsNothing);
+      expect(find.byType(HomeShell), findsOneWidget);
+      final shellState = tester.state(find.byType(HomeShell));
+
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+      await tester.pump();
+      expect(find.byKey(const ValueKey('zyra-switcher-ivory')), findsOneWidget);
+      final inactive = await _rootRaster(
+        tester,
+        'pf1_configured_inactive_$mode',
+      );
+      int? mismatch;
+      for (var offset = 0; offset < inactive.length; offset += 4) {
+        if (inactive[offset] != 251 ||
+            inactive[offset + 1] != 247 ||
+            inactive[offset + 2] != 240 ||
+            inactive[offset + 3] != 255) {
+          mismatch = offset ~/ 4;
+          break;
+        }
+      }
+      expect(mismatch, isNull, reason: 'Every inactive pixel is plain ivory');
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      await _settlePreview(tester);
+      expect(find.byKey(const ValueKey('zyra-switcher-ivory')), findsNothing);
+      expect(find.byType(SplashScreen), findsNothing);
+      expect(tester.state(find.byType(HomeShell)), same(shellState));
+      expect(supabase.auth.currentUser?.id, _a);
+      expect(ZyraDeveloperAccess.canUseDeveloperTools, isFalse);
+      expect(tester.takeException(), isNull);
+      await _disposePreviewAndDrain(tester);
+      debugDefaultTargetPlatformOverride = null;
+    });
+  }
 
   test(
     'hung profile read recovers and late response cannot hydrate the account',

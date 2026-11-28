@@ -5809,6 +5809,7 @@ class _ZyraOneJourneyConceptShellState
               'assets/dev/one_journey_photos/seeker_self.jpg',
           personPhotoUrl: draftCompatibilityPhoto(person),
           guardians: draftCompatibilityGuardians(person),
+          unverifiedViewer: _signupUnverified,
           balance: _compatibilityAccess.balance,
           overallScore:
               result?.overallScore ??
@@ -9047,6 +9048,7 @@ class _ZyraOneJourneyConceptShellState
               'assets/dev/one_journey_photos/seeker_self.jpg',
           personPhotoUrl: draftCompatibilityPhoto(person),
           guardians: draftCompatibilityGuardians(person),
+          unverifiedViewer: _signupUnverified,
           overallScore: ZyraDraftCompatibilityPreview(
             person.id,
             balance: 0,
@@ -12251,6 +12253,7 @@ class _ZyraOneJourneyConceptShellState
               'assets/dev/one_journey_photos/seeker_self.jpg',
           personPhotoUrl: draftCompatibilityPhoto(person),
           guardians: draftCompatibilityGuardians(person),
+          unverifiedViewer: _signupUnverified,
           balance: 0,
           overallScore:
               used?.overallScore ??
@@ -12320,6 +12323,7 @@ class _ZyraOneJourneyConceptShellState
               'assets/dev/one_journey_photos/seeker_self.jpg',
           personPhotoUrl: draftCompatibilityPhoto(person),
           guardians: draftCompatibilityGuardians(person),
+          unverifiedViewer: _signupUnverified,
           balance: _compatibilityAccess.balance,
           overallScore:
               result?.overallScore ??

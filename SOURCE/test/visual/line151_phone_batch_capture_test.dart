@@ -15,7 +15,10 @@ import 'package:zyra/widgets/zyra_profile_details_page.dart';
 import '../support/zyra_rendered_text_contrast.dart';
 import 'baseline_capture_support.dart';
 
-const _output = 'build/line151';
+const _output = String.fromEnvironment(
+  'ZYRA_LINE151_OUTPUT',
+  defaultValue: 'build/line151',
+);
 const _capture = bool.fromEnvironment('ZYRA_LINE151_CAPTURE');
 Finder _key(String id) => find.byKey(ValueKey(id));
 
