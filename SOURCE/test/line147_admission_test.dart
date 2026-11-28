@@ -353,6 +353,9 @@ void main() {
         final profileContext = tester.element(
           find.byType(ZyraFullProfilePreview),
         );
+        final openCompatibility = tester
+            .widget<ZyraFullProfilePreview>(find.byType(ZyraFullProfilePreview))
+            .onCompatibility!;
         final origin = ModalRoute.of(profileContext)!;
         final originNavigator = Navigator.of(profileContext);
         await tap(tester, _key('profile-detail-compatibility-row'));
@@ -374,6 +377,9 @@ void main() {
         await settle(tester);
         expect(_samples.isCurrentLease(openingLease), isTrue);
         expect(presentation.canAct!(), isFalse);
+        expectNoCompatibilityIdentity(tester);
+        openCompatibility();
+        await settle(tester);
         expectNoCompatibilityIdentity(tester);
         expect(model.waitingSentProfileIds, isEmpty);
         expect(tester.takeException(), isNull);

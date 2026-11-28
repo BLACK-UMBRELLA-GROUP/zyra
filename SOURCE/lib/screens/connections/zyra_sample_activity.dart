@@ -31,6 +31,7 @@ void _sampleCompatibility(
   DraftProfile person,
   bool Function() current,
 ) {
+  if (!_foreground(context)) return;
   final openingGeneration = _samples.generation;
   final originRoute = ModalRoute.of(context);
   bool admitted() =>
@@ -39,7 +40,7 @@ void _sampleCompatibility(
       _samples.isCurrentLease(openingGeneration) &&
       current() &&
       _samples.isSampleProfileVisible(person.id);
-  if (!_foreground(context) || !admitted()) return;
+  if (!admitted()) return;
   Navigator.of(context).push<void>(
     MaterialPageRoute<void>(
       builder: (_) => Scaffold(
