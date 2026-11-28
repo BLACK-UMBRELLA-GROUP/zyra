@@ -9,6 +9,7 @@ import '../theme/zyra_text.dart';
 import '../widgets/zyra_compatibility_area_row.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_tap_feedback.dart';
+import 'zyra_compatibility_artwork.dart';
 
 /// The admitted owner supplies only the actions available for a locked area.
 class ZyraCompatibilityAreaGate {
@@ -44,6 +45,9 @@ class ZyraCompatibilityScoreReader extends StatefulWidget {
     this.areaBands,
     this.showDemoGuardian = true,
     this.guardian,
+    this.selfPhotoUrl,
+    this.personPhotoUrl,
+    this.guardians = const [],
   }) : assert(overallScore >= 0 && overallScore <= 100),
        assert(areaGate == null || areaBands == null);
 
@@ -51,8 +55,12 @@ class ZyraCompatibilityScoreReader extends StatefulWidget {
   final int overallScore;
   final ZyraCompatibilityAreaGate? areaGate;
   final Map<ZyraCompatibilityArea, ZyraCompatibilityBand>? areaBands;
+
+  /// Retained caller API; fictional identities require explicit admission.
   final bool showDemoGuardian;
   final Widget? guardian;
+  final String? selfPhotoUrl, personPhotoUrl;
+  final List<ZyraCompatibilityGuardian> guardians;
 
   @override
   State<ZyraCompatibilityScoreReader> createState() =>
@@ -225,38 +233,234 @@ class _ZyraCompatibilityScoreReaderState
 
   Widget _scorePage(int index) {
     if (index == 1) return _areasPage();
-    final largeText = MediaQuery.textScalerOf(context).scale(14) > 20;
-    return ZyraShadowScrollView(
-      key: const ValueKey('draft_compatibility_score_page_0'),
-      primary: false,
-      padding: const EdgeInsets.fromLTRB(20, 22, 20, 24),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            'Overall',
-            key: const ValueKey('draft_compatibility_score_title_0'),
-            style: ZyraText.heading(size: 25, color: _ink),
+    return LayoutBuilder(
+      builder: (context, constraints) => ZyraShadowScrollView(
+        key: const ValueKey('draft_compatibility_score_page_0'),
+        primary: false,
+        padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
+        child: ConstrainedBox(
+          constraints: BoxConstraints(
+            minHeight: math.max(0, constraints.maxHeight - 20),
           ),
-          SizedBox(height: largeText ? 16 : 24),
-          KeyedSubtree(
-            key: const ValueKey('draft_compatibility_score_artwork_halo_0'),
-            child: _ring(widget.overallScore),
+          child: IntrinsicHeight(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                const Spacer(flex: 3),
+                const SizedBox(height: 4),
+                KeyedSubtree(
+                  key: const ValueKey(
+                    'draft_compatibility_score_artwork_halo_0',
+                  ),
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      ZyraCompatibilityPortrait(
+                        size: math.min(
+                          66.0,
+                          math.max(0.0, (constraints.maxWidth - 40 - 116) / 2),
+                        ),
+                        photo: widget.selfPhotoUrl,
+                      ),
+                      SizedBox(
+                        width: math.min(
+                          44.0,
+                          math.max(0.0, (constraints.maxWidth - 40 - 248) / 2),
+                        ),
+                        child: const ZyraCompatibilityDots(),
+                      ),
+                      _ring(widget.overallScore),
+                      SizedBox(
+                        width: math.min(
+                          44.0,
+                          math.max(0.0, (constraints.maxWidth - 40 - 248) / 2),
+                        ),
+                        child: const ZyraCompatibilityDots(),
+                      ),
+                      ZyraCompatibilityPortrait(
+                        size: math.min(
+                          66.0,
+                          math.max(0.0, (constraints.maxWidth - 40 - 116) / 2),
+                        ),
+                        photo: widget.personPhotoUrl,
+                        initial: widget.personName.isEmpty
+                            ? ''
+                            : widget.personName[0],
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 12),
+                Text(
+                  'You and ${widget.personName}',
+                  textAlign: TextAlign.center,
+                  style: ZyraText.heading(size: 22, color: _ink),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  'OVERALL COMPATIBILITY',
+                  key: const ValueKey('draft_compatibility_score_title_0'),
+                  textAlign: TextAlign.center,
+                  style: ZyraText.body(
+                    size: 11,
+                    color: ZyraColors.goldText,
+                  ).copyWith(letterSpacing: 1.2),
+                ),
+                const Spacer(flex: 5),
+                const SizedBox(height: 8),
+                if (widget.guardian case final guardian?)
+                  guardian
+                else if (widget.guardians.isNotEmpty) ...[
+                  _label('${widget.personName.toUpperCase()}’S GUARDIANS'),
+                  _guardians(),
+                ],
+                if (widget.areaGate == null) _strongest(),
+                const Spacer(flex: 5),
+                const SizedBox(height: 6),
+              ],
+            ),
           ),
-          const SizedBox(height: 12),
-          Text(
-            'You and ${widget.personName}',
-            textAlign: TextAlign.center,
-            style: ZyraText.body(size: 14, color: _muted),
-          ),
-          if (widget.guardian case final guardian?)
-            guardian
-          else if (widget.showDemoGuardian) ...[
-            const SizedBox(height: 24),
-            _guardian(),
-          ],
-        ],
+        ),
       ),
+    );
+  }
+
+  Widget _label(String title) => Padding(
+    padding: const EdgeInsets.fromLTRB(2, 14, 2, 6),
+    child: Text(
+      title,
+      style: ZyraText.body(
+        size: 10.5,
+        color: ZyraColors.goldText,
+      ).copyWith(letterSpacing: 1),
+    ),
+  );
+
+  BoxDecoration _ivoryCard() => BoxDecoration(
+    color: ZyraColors.cardSurface,
+    borderRadius: BorderRadius.circular(16),
+    border: Border.all(color: ZyraColors.surfaceBorder),
+  );
+
+  Widget _guardians() => Container(
+    key: const ValueKey('draft_compatibility_guardian'),
+    padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 2),
+    decoration: _ivoryCard(),
+    child: Column(
+      key: const ValueKey('draft_compatibility_guardian_result'),
+      children: [
+        for (final (index, person) in widget.guardians.indexed) ...[
+          if (index != 0) Divider(height: 1, color: ZyraColors.divider),
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 9),
+            child: Row(
+              children: [
+                Container(
+                  width: 34,
+                  height: 34,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: ZyraColors.ivoryTop,
+                    border: Border.all(
+                      color: const Color(0xFFA9792E).withValues(alpha: .55),
+                    ),
+                  ),
+                  alignment: Alignment.center,
+                  child: Text(
+                    person.initial,
+                    style: ZyraText.body(size: 14, color: ZyraColors.goldText),
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        '${person.initial}. ${person.surname}',
+                        style: ZyraText.body(size: 14, color: _ink),
+                      ),
+                      Text(
+                        '${person.relation}${person.main ? ' · Main Guardian' : ''}',
+                        style: ZyraText.body(size: 12, color: _muted),
+                      ),
+                    ],
+                  ),
+                ),
+                if (person.main)
+                  const Padding(
+                    padding: EdgeInsets.only(left: 8),
+                    child: Icon(
+                      Icons.security,
+                      size: 18,
+                      color: ZyraColors.journeyGold,
+                    ),
+                  ),
+              ],
+            ),
+          ),
+        ],
+      ],
+    ),
+  );
+
+  Widget _strongest() {
+    final areas = ZyraCompatibilityArea.values
+        .where(
+          (area) => widget.areaBands?[area] == ZyraCompatibilityBand.strong,
+        )
+        .take(3)
+        .toList();
+    if (areas.isEmpty) return const SizedBox.shrink();
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        _label('STRONGEST AREAS'),
+        Container(
+          key: const ValueKey('draft_compatibility_strongest_areas'),
+          decoration: _ivoryCard(),
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 2),
+          child: Column(
+            children: [
+              for (final (index, area) in areas.indexed) ...[
+                if (index != 0) Divider(height: 1, color: ZyraColors.divider),
+                Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 7),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: Text(
+                          area.label,
+                          style: ZyraText.body(size: 13, color: _ink),
+                        ),
+                      ),
+                      const SizedBox(width: 10),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 11,
+                          vertical: 5,
+                        ),
+                        decoration: BoxDecoration(
+                          color: ZyraColors.goldTextFill,
+                          borderRadius: BorderRadius.circular(999),
+                          border: Border.all(color: ZyraColors.goldTextFill),
+                        ),
+                        child: Text(
+                          ZyraCompatibilityBand.strong.label,
+                          style: ZyraText.body(
+                            size: 12,
+                            color: _ink,
+                          ).copyWith(letterSpacing: 0),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
+      ],
     );
   }
 
@@ -395,9 +599,9 @@ class _ZyraCompatibilityScoreReaderState
 
   Widget _number(int score) => LayoutBuilder(
     builder: (context, constraints) {
-      const size = 60.0;
+      const size = 31.0;
       var style = DefaultTextStyle.of(context).style
-          .merge(ZyraText.heading(size: size, color: ZyraColors.journeyGold))
+          .merge(ZyraText.heading(size: size, color: _ink))
           .copyWith(height: 1.08, inherit: false);
       if (MediaQuery.boldTextOf(context)) {
         style = style.merge(const TextStyle(fontWeight: FontWeight.bold));
@@ -448,85 +652,18 @@ class _ZyraCompatibilityScoreReaderState
     },
   );
 
-  Widget _ring(int score) => LayoutBuilder(
-    builder: (context, constraints) {
-      final diameter = math.min(248.0, constraints.maxWidth);
-      final style = ZyraText.heading(
-        size: 60,
-        color: ZyraColors.journeyGold,
-      ).copyWith(height: 1.08);
-      final painter = TextPainter(
-        text: TextSpan(text: '$score%', style: style),
-        textDirection: Directionality.of(context),
-        textScaler: MediaQuery.textScalerOf(context),
-        locale: Localizations.maybeLocaleOf(context),
-      )..layout();
-      final centered =
-          painter.width <= diameter - 76 && painter.height <= diameter - 76;
-      painter.dispose();
-      return Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Center(
-            child: Container(
-              width: diameter,
-              height: diameter,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                boxShadow: [
-                  BoxShadow(
-                    color: ZyraColors.journeyGold.withValues(alpha: .085),
-                    blurRadius: 34,
-                  ),
-                ],
-              ),
-              child: Stack(
-                alignment: Alignment.center,
-                children: [
-                  Positioned.fill(
-                    child: ExcludeSemantics(
-                      child: CustomPaint(painter: _OverallRing(score)),
-                    ),
-                  ),
-                  if (centered)
-                    SizedBox(width: diameter - 76, child: _number(score))
-                  else
-                    Icon(
-                      Icons.balance_rounded,
-                      color: ZyraColors.journeyGold.withValues(alpha: .65),
-                      size: 34,
-                    ),
-                ],
-              ),
-            ),
-          ),
-          if (!centered) ...[const SizedBox(height: 18), _number(score)],
-        ],
-      );
-    },
-  );
-
-  Widget _guardian() => Container(
-    key: const ValueKey('draft_compatibility_guardian'),
-    padding: const EdgeInsets.all(14),
-    decoration: BoxDecoration(
-      color: _ink.withValues(alpha: .035),
-      borderRadius: BorderRadius.circular(18),
-      border: Border.all(color: _ink.withValues(alpha: .10)),
-    ),
-    child: Column(
-      key: const ValueKey('draft_compatibility_guardian_result'),
-      crossAxisAlignment: CrossAxisAlignment.start,
+  Widget _ring(int score) => SizedBox(
+    width: 116,
+    height: 116,
+    child: Stack(
+      alignment: Alignment.center,
       children: [
-        Text(
-          'Demo Guardian · Father',
-          style: ZyraText.body(size: 13, color: _ink),
+        Positioned.fill(
+          child: ExcludeSemantics(
+            child: CustomPaint(painter: _OverallRing(score)),
+          ),
         ),
-        const SizedBox(height: 5),
-        Text(
-          'Main Guardian',
-          style: ZyraText.subtext(size: 11.5, color: _muted),
-        ),
+        SizedBox(width: 88, child: _number(score)),
       ],
     ),
   );
@@ -541,14 +678,15 @@ class _OverallRing extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final center = Offset(size.width / 2, size.height / 2);
-    final radius = math.max(1.0, math.min(size.width, size.height) / 2 - 16);
+    final radius = math.max(1.0, math.min(size.width, size.height) / 2 - 8);
     final rect = Rect.fromCircle(center: center, radius: radius);
     final paint = Paint()
       ..style = PaintingStyle.stroke
-      ..strokeWidth = 13
-      ..color = ZyraColors.warmOverlay.withValues(alpha: .075);
+      ..strokeWidth = 9
+      ..strokeCap = StrokeCap.round
+      ..color = const Color(0xFFA9792E).withValues(alpha: .18);
     canvas.drawCircle(center, radius, paint);
-    paint.color = ZyraColors.journeyGold;
+    paint.color = ZyraColors.goldTextFill;
     canvas.drawArc(rect, -math.pi / 2, math.pi * 2 * score / 100, false, paint);
   }
 

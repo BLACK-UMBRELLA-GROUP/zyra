@@ -1,18 +1,23 @@
+import 'dart:ui' as ui;
+import 'dart:math' as math;
+
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 
 import '../models/zyra_compatibility_area.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import 'zyra_draft_compatibility_score_designs.dart';
+import 'zyra_compatibility_artwork.dart';
 
 /// Display-only Compatibility for the protected, fictional member preview.
 ///
 /// The caller owns balances, reveal state, navigation and callback lifetime.
 /// This widget cannot read answers, grant access, spend credits or load people.
-/// The locked Monogram is neutral artwork, not a concealed or approximate score.
+/// The locked artwork is neutral, not a concealed or approximate score.
 class ZyraDraftCompatibilityPresentation extends StatelessWidget {
   const ZyraDraftCompatibilityPresentation({
     super.key,
@@ -24,6 +29,9 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
     this.areaBands,
     this.showDemoGuardian = true,
     this.guardian,
+    this.selfPhotoUrl,
+    this.personPhotoUrl,
+    this.guardians = const [],
     this.onUnlock,
     this.onBuyMore,
     this.canAct,
@@ -37,8 +45,12 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
   final bool revealed;
   final ZyraCompatibilityAreaGate? areaGate;
   final Map<ZyraCompatibilityArea, ZyraCompatibilityBand>? areaBands;
+
+  /// Retained caller API; fictional identities require explicit admission.
   final bool showDemoGuardian;
   final Widget? guardian;
+  final String? selfPhotoUrl, personPhotoUrl;
+  final List<ZyraCompatibilityGuardian> guardians;
   final VoidCallback? onUnlock;
   final VoidCallback? onBuyMore;
   final bool Function()? canAct;
@@ -51,6 +63,92 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         mainAxisSize: MainAxisSize.min,
         children: [
+          Container(
+            key: const ValueKey('draft_compatibility_split_pill'),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(999),
+              border: Border.all(
+                color: const Color(0xFFA9792E).withValues(alpha: .5),
+              ),
+            ),
+            clipBehavior: Clip.antiAlias,
+            child: IntrinsicHeight(
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 8,
+                        vertical: 11,
+                      ),
+                      child: Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          const Icon(
+                            Icons.lock_open_outlined,
+                            size: 16,
+                            color: ZyraColors.goldText,
+                          ),
+                          const SizedBox(width: 6),
+                          Flexible(
+                            child: Text(
+                              '$balance ${balance == 1 ? 'Unlock' : 'Unlocks'}',
+                              key: const ValueKey(
+                                'draft_compatibility_balances',
+                              ),
+                              textAlign: TextAlign.center,
+                              style: ZyraText.body(size: 13.5),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                  Expanded(
+                    child: Container(
+                      decoration: BoxDecoration(
+                        color: const Color(0xFFA9792E).withValues(alpha: .08),
+                        border: Border(
+                          left: BorderSide(
+                            color: const Color(
+                              0xFFA9792E,
+                            ).withValues(alpha: .5),
+                          ),
+                        ),
+                      ),
+                      child: TextButton(
+                        key: const ValueKey('draft_compatibility_buy_more'),
+                        onPressed: ZyraTapFeedback.onTap(
+                          context,
+                          onBuyMore,
+                          canAct: canAct,
+                        ),
+                        style: TextButton.styleFrom(
+                          minimumSize: const Size(44, 44),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 8,
+                            vertical: 10,
+                          ),
+                          foregroundColor: ZyraColors.goldText,
+                          shape: const RoundedRectangleBorder(),
+                          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                        ),
+                        child: Text(
+                          'Get more ›',
+                          textAlign: TextAlign.center,
+                          style: ZyraText.body(
+                            size: 13.5,
+                            color: ZyraColors.goldTextStrong,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
           ZyraFloatingSurface(
             radius: 999,
             gold: true,
@@ -62,7 +160,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                 canAct: canAct,
               ),
               style: FilledButton.styleFrom(
-                minimumSize: const Size(44, 48),
+                minimumSize: const Size(44, 50),
                 padding: const EdgeInsets.symmetric(
                   horizontal: 16,
                   vertical: 14,
@@ -70,10 +168,8 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                 foregroundColor: ZyraColors.onPrimaryAction,
                 backgroundColor: ZyraColors.goldTextFill,
                 side: BorderSide.none,
-                disabledBackgroundColor: ZyraColors.journeyGold.withValues(
-                  alpha: .35,
-                ),
-                disabledForegroundColor: ZyraColors.secondaryText,
+                disabledBackgroundColor: ZyraColors.goldTextFill,
+                disabledForegroundColor: ZyraColors.onPrimaryAction,
                 shape: const StadiumBorder(),
               ),
               child: Text(
@@ -83,66 +179,196 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
               ),
             ),
           ),
-          const SizedBox(height: 6),
-          TextButton(
-            key: const ValueKey('draft_compatibility_buy_more'),
-            onPressed: ZyraTapFeedback.onTap(
-              context,
-              onBuyMore,
-              canAct: canAct,
-            ),
-            style: TextButton.styleFrom(
-              minimumSize: const Size(44, 44),
-              foregroundColor: ZyraColors.goldText,
-              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
-              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-            ),
-            child: Text.rich(
-              TextSpan(
-                children: [
-                  TextSpan(
-                    text:
-                        '$balance ${balance == 1 ? 'Unlock' : 'Unlocks'} left · ',
-                    style: ZyraText.subtext(
-                      size: 13,
-                      color: ZyraColors.secondaryText,
-                    ),
-                  ),
-                  TextSpan(
-                    text: 'Get more',
-                    style: ZyraText.body(size: 13, color: ZyraColors.goldText),
-                  ),
-                ],
-              ),
-              key: const ValueKey('draft_compatibility_balances'),
-              textAlign: TextAlign.center,
-            ),
-          ),
         ],
       ),
     );
   }
 
-  Widget _informationRow(IconData icon, String title, String detail) => Padding(
-    padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
-    child: Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Icon(icon, size: 20, color: ZyraColors.journeyGold),
-        const SizedBox(width: 12),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
+  Widget _pair(double width) => Row(
+    mainAxisAlignment: MainAxisAlignment.center,
+    children: [
+      ZyraCompatibilityPortrait(size: 92, photo: selfPhotoUrl),
+      SizedBox(
+        width: math.min(110.0, math.max(34.0, width - 184)),
+        child: SizedBox(
+          height: 34,
+          child: Stack(
+            alignment: Alignment.center,
             children: [
-              Text(title, style: ZyraText.body(size: 14)),
-              const SizedBox(height: 3),
-              Text(
-                detail,
-                style: ZyraText.subtext(size: 12.5).copyWith(height: 1.4),
+              const Positioned(
+                left: 0,
+                right: 0,
+                child: ZyraCompatibilityDots(),
+              ),
+              Container(
+                key: const ValueKey('draft_compatibility_locked_halo'),
+                width: 34,
+                height: 34,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: ZyraColors.ivoryTop,
+                  border: Border.all(
+                    color: const Color(0xFFA9792E).withValues(alpha: .75),
+                    width: 1.5,
+                  ),
+                  boxShadow: [
+                    BoxShadow(
+                      color: ZyraColors.espresso.withValues(alpha: .12),
+                      offset: const Offset(0, 4),
+                      blurRadius: 9.53,
+                    ),
+                  ],
+                ),
+                child: const Icon(
+                  Icons.lock_outline_rounded,
+                  size: 17,
+                  color: ZyraColors.goldText,
+                ),
               ),
             ],
           ),
         ),
+      ),
+      ZyraCompatibilityPortrait(
+        size: 92,
+        photo: personPhotoUrl,
+        initial: personName.isEmpty ? '' : personName[0],
+      ),
+    ],
+  );
+
+  Widget _facts() => IntrinsicHeight(
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        for (final (index, fact) in [
+          (Icons.insights, 'Overall + 12 areas'),
+          (Icons.lock_open_outlined, 'Uses 1 Unlock'),
+          (Icons.bookmark_border, 'Stays open for $personName'),
+        ].indexed) ...[
+          if (index != 0) const SizedBox(width: 8),
+          Expanded(
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 12),
+              decoration: BoxDecoration(
+                color: ZyraColors.cardSurface,
+                borderRadius: BorderRadius.circular(16),
+                border: Border.all(color: ZyraColors.surfaceBorder),
+              ),
+              child: Column(
+                children: [
+                  SizedBox(
+                    height: 27,
+                    child: Align(
+                      alignment: Alignment.topCenter,
+                      child: Icon(
+                        fact.$1,
+                        size: 22,
+                        color: ZyraColors.goldText,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    fact.$2,
+                    textAlign: TextAlign.center,
+                    style: ZyraText.body(size: 12).copyWith(height: 1.35),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ],
+    ),
+  );
+
+  Widget _lockedAreas() => Container(
+    key: const ValueKey('draft_compatibility_card'),
+    padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 2),
+    decoration: BoxDecoration(
+      color: ZyraColors.cardSurface,
+      borderRadius: BorderRadius.circular(20),
+      border: Border.all(color: ZyraColors.surfaceBorder),
+      boxShadow: ZyraColors.cardShadows,
+    ),
+    child: Column(
+      children: [
+        for (final (index, label) in [
+          'Overall',
+          ...ZyraCompatibilityArea.values.take(6).map((area) => area.label),
+          '+ 6 more areas',
+        ].indexed) ...[
+          if (index != 0)
+            Padding(
+              padding: const EdgeInsets.only(left: 38),
+              child: Divider(height: 1, color: ZyraColors.divider),
+            ),
+          Padding(
+            padding: EdgeInsets.symmetric(vertical: index == 7 ? 6 : 5),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    label,
+                    style: ZyraText.body(
+                      size: 12.5,
+                      color: index == 7
+                          ? ZyraColors.secondaryText
+                          : ZyraColors.espresso,
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 10),
+                if (index != 7) ...[
+                  ExcludeSemantics(
+                    child: Container(
+                      width: 64,
+                      height: 5,
+                      decoration: BoxDecoration(
+                        color: ZyraColors.espresso.withValues(alpha: .1),
+                        borderRadius: BorderRadius.circular(3),
+                      ),
+                      clipBehavior: Clip.antiAlias,
+                      alignment: Alignment.centerLeft,
+                      child: FractionallySizedBox(
+                        widthFactor: const [
+                          .84,
+                          .72,
+                          .84,
+                          .88,
+                          .81,
+                          .76,
+                          .9,
+                        ][index],
+                        child: ImageFiltered(
+                          imageFilter: ui.ImageFilter.blur(
+                            sigmaX: 2,
+                            sigmaY: 2,
+                          ),
+                          child: Container(
+                            decoration: BoxDecoration(
+                              color: const Color(
+                                0xFFA9792E,
+                              ).withValues(alpha: .5),
+                              borderRadius: BorderRadius.circular(3),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                ],
+                const Icon(
+                  Icons.lock_outline,
+                  size: 14,
+                  color: ZyraColors.goldText,
+                ),
+              ],
+            ),
+          ),
+        ],
       ],
     ),
   );
@@ -152,125 +378,65 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
     BoxConstraints constraints,
   ) => ZyraShadowScrollView(
     key: const ValueKey('draft_compatibility_viewport'),
-    child: ConstrainedBox(
-      constraints: BoxConstraints(
-        minHeight: constraints.hasBoundedHeight ? constraints.maxHeight : 0,
-      ),
-      child: IntrinsicHeight(
-        child: Column(
-          key: const ValueKey('draft_compatibility_presentation'),
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            ZyraDeveloperTitle(
-              child: Text(
-                'Compatibility score',
-                style: ZyraText.heading(size: 26),
+    child: _CompatibilityLockedColumn(
+      key: const ValueKey('draft_compatibility_presentation'),
+      viewportHeight: constraints.hasBoundedHeight ? constraints.maxHeight : 0,
+      children: [
+        Padding(
+          padding: const EdgeInsets.only(bottom: 14),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 44),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: ZyraDeveloperTitle(
+                child: Text('Compatibility score', style: ZyraText.pageTitle()),
               ),
             ),
-            Expanded(
-              child: Padding(
-                padding: const EdgeInsets.symmetric(vertical: 24),
-                child: Center(
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      ExcludeSemantics(
-                        child: Container(
-                          key: const ValueKey(
-                            'draft_compatibility_locked_halo',
-                          ),
-                          width: 96,
-                          height: 96,
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            border: Border.all(
-                              color: const Color(
-                                0xFFA9792E,
-                              ).withValues(alpha: .7),
-                            ),
-                          ),
-                          child: const Icon(
-                            Icons.lock_outline_rounded,
-                            size: 34,
-                            color: ZyraColors.journeyGold,
-                          ),
-                        ),
-                      ),
-                      const SizedBox(height: 16),
-                      Text(
-                        'You and $personName',
-                        textAlign: TextAlign.center,
-                        style: ZyraText.heading(size: 26),
-                      ),
-                      const SizedBox(height: 8),
-                      Text(
-                        'READY TO REVEAL',
-                        textAlign: TextAlign.center,
-                        style: ZyraText.body(
-                          size: 11,
-                          color: ZyraColors.goldText,
-                        ).copyWith(letterSpacing: 1.2),
-                      ),
-                      const SizedBox(height: 22),
-                      ZyraFloatingSurface(
-                        child: Container(
-                          key: const ValueKey('draft_compatibility_card'),
-                          decoration: BoxDecoration(
-                            color: ZyraColors.surfaceFill,
-                            borderRadius: BorderRadius.circular(22),
-                          ),
-                          child: Column(
-                            children: [
-                              _informationRow(
-                                Icons.insights_rounded,
-                                'Your overall score and twelve areas',
-                                'Family, Lifestyle, Culture and more',
-                              ),
-                              Padding(
-                                padding: const EdgeInsets.only(
-                                  left: 54,
-                                  right: 18,
-                                ),
-                                child: Divider(
-                                  height: 1,
-                                  color: ZyraColors.espresso.withValues(
-                                    alpha: .10,
-                                  ),
-                                ),
-                              ),
-                              _informationRow(
-                                Icons.lock_outline_rounded,
-                                'Uses 1 Unlock',
-                                'It stays unlocked for $personName, also in a Journey Bio',
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ),
-            _lockedActions(),
-          ],
+          ),
         ),
-      ),
+        _pair(constraints.maxWidth),
+        Padding(
+          padding: const EdgeInsets.symmetric(vertical: 14),
+          child: Column(
+            children: [
+              Text(
+                'You and $personName',
+                textAlign: TextAlign.center,
+                style: ZyraText.heading(size: 24).copyWith(height: 1.2),
+              ),
+              const SizedBox(height: 5),
+              Text(
+                'READY TO REVEAL',
+                textAlign: TextAlign.center,
+                style: ZyraText.body(
+                  size: 11,
+                  color: ZyraColors.goldText,
+                ).copyWith(letterSpacing: 1.2),
+              ),
+            ],
+          ),
+        ),
+        _facts(),
+        const SizedBox(height: 12),
+        _lockedAreas(),
+        _lockedActions(),
+        const SizedBox(height: 16),
+      ],
     ),
   );
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (context, constraints) {
-      // Disclosure remains caller-owned. The locked-in Golden Halo reader is
+      // Disclosure remains caller-owned. The locked-in score reader is
       // never mounted, even offstage, until the caller grants result access.
       if (revealed) {
         final compactHeading =
             constraints.maxWidth < 300 &&
             MediaQuery.textScalerOf(context).scale(26) > 40;
-        final titleStyle = ZyraText.heading(
-          size: compactHeading ? 20 : 26,
-        ).copyWith(height: 1.2);
+        final titleStyle =
+            (compactHeading ? ZyraText.heading(size: 20) : ZyraText.pageTitle())
+                .copyWith(height: 1.2);
         final heading = Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -288,6 +454,9 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
           areaBands: areaBands,
           showDemoGuardian: showDemoGuardian,
           guardian: guardian,
+          selfPhotoUrl: selfPhotoUrl,
+          personPhotoUrl: personPhotoUrl,
+          guardians: guardians,
         );
         final headingHeight =
             16 +
@@ -332,6 +501,108 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
       return _locked(context, constraints);
     },
   );
+}
+
+/// CSS's capped first flex gap redistributes its excess to the second gap.
+/// RenderFlex allocates both shares before applying a loose child's maxHeight,
+/// leaving that excess below the actions. Measure the real children once so
+/// wrapping and accessibility text determine the two gaps without estimates.
+class _CompatibilityLockedColumn extends MultiChildRenderObjectWidget {
+  const _CompatibilityLockedColumn({
+    super.key,
+    required this.viewportHeight,
+    required super.children,
+  });
+  final double viewportHeight;
+
+  @override
+  RenderObject createRenderObject(BuildContext context) =>
+      _CompatibilityLockedLayout(viewportHeight);
+
+  @override
+  void updateRenderObject(
+    BuildContext context,
+    covariant _CompatibilityLockedLayout renderObject,
+  ) {
+    renderObject.viewportHeight = viewportHeight;
+  }
+}
+
+class _CompatibilityColumnParentData
+    extends ContainerBoxParentData<RenderBox> {}
+
+class _CompatibilityLockedLayout extends RenderBox
+    with
+        ContainerRenderObjectMixin<RenderBox, _CompatibilityColumnParentData>,
+        RenderBoxContainerDefaultsMixin<
+          RenderBox,
+          _CompatibilityColumnParentData
+        > {
+  _CompatibilityLockedLayout(this._viewportHeight);
+  double _viewportHeight;
+  set viewportHeight(double value) {
+    if (_viewportHeight == value) return;
+    _viewportHeight = value;
+    markNeedsLayout();
+  }
+
+  @override
+  void setupParentData(RenderBox child) {
+    if (child.parentData is! _CompatibilityColumnParentData) {
+      child.parentData = _CompatibilityColumnParentData();
+    }
+  }
+
+  @override
+  void performLayout() {
+    final boxes = getChildrenAsList();
+    final childConstraints = BoxConstraints.tightFor(
+      width: constraints.maxWidth,
+    );
+    var contentHeight = 0.0;
+    for (final child in boxes) {
+      child.layout(childConstraints, parentUsesSize: true);
+      contentHeight += child.size.height;
+    }
+    final free = _viewportHeight - contentHeight;
+    final upper = math.min(40.0, math.max(6.0, math.min(free / 2, free - 8)));
+    final lower = math.max(8.0, free - upper);
+    var y = 0.0;
+    for (var index = 0; index < boxes.length; index++) {
+      if (index == 1) y += upper;
+      if (index == 6) y += lower;
+      final child = boxes[index];
+      (child.parentData! as _CompatibilityColumnParentData).offset = Offset(
+        0,
+        y,
+      );
+      y += child.size.height;
+    }
+    size = constraints.constrain(Size(constraints.maxWidth, y));
+  }
+
+  @override
+  double computeMinIntrinsicHeight(double width) => getChildrenAsList().fold(
+    14.0,
+    (height, child) => height + child.getMinIntrinsicHeight(width),
+  );
+
+  @override
+  double computeMaxIntrinsicHeight(double width) => math.max(
+    _viewportHeight,
+    getChildrenAsList().fold(
+      14.0,
+      (height, child) => height + child.getMaxIntrinsicHeight(width),
+    ),
+  );
+
+  @override
+  bool hitTestChildren(BoxHitTestResult result, {required Offset position}) =>
+      defaultHitTestChildren(result, position: position);
+
+  @override
+  void paint(PaintingContext context, Offset offset) =>
+      defaultPaint(context, offset);
 }
 
 Size _textSize(

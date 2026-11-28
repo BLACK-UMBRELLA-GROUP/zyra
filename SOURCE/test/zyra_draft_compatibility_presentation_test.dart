@@ -5,6 +5,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/models/zyra_compatibility_area.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_presentation.dart';
+import 'package:zyra/dev/zyra_draft_compatibility_people.dart';
+import 'package:zyra/dev/zyra_compatibility_artwork.dart';
+import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
 
@@ -61,6 +64,7 @@ Future<void> _mount(
               padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
               child: ZyraDraftCompatibilityPresentation(
                 personName: name,
+                guardians: draftCompatibilityGuardians(draftProfiles[1]),
                 balance: balance,
                 overallScore: 81,
                 revealed: revealed,
@@ -89,9 +93,9 @@ Future<void> _tap(WidgetTester tester, Key key) async {
 void _expectLocked(WidgetTester tester, int balance) {
   expect(find.text('Compatibility score'), findsOneWidget);
   expect(find.text('You and Sara'), findsOneWidget);
-  expect(find.text('Your overall score and twelve areas'), findsOneWidget);
+  expect(find.text('Overall + 12 areas'), findsOneWidget);
   expect(find.text('READY TO REVEAL'), findsOneWidget);
-  expect(find.text('Family, Lifestyle, Culture and more'), findsOneWidget);
+  expect(find.text('Stays open for Sara'), findsOneWidget);
   expect(find.text('OVERALL'), findsNothing);
   expect(find.text('DETAILS'), findsNothing);
   expect(find.text('Your overall compatibility with Sara.'), findsNothing);
@@ -111,15 +115,13 @@ void _expectLocked(WidgetTester tester, int balance) {
   expect(find.text('__%'), findsNothing);
   expect(find.text('Demo Guardian · Father'), findsNothing);
   expect(find.text('Developer demo'), findsNothing);
-  final label =
-      '$balance ${balance == 1 ? 'Unlock' : 'Unlocks'} left · Get more';
+  final label = '$balance ${balance == 1 ? 'Unlock' : 'Unlocks'}';
   expect(
     tester
         .widget<Text>(
           find.byKey(const ValueKey('draft_compatibility_balances')),
         )
-        .textSpan!
-        .toPlainText(),
+        .data,
     label,
   );
   expect(
@@ -127,7 +129,10 @@ void _expectLocked(WidgetTester tester, int balance) {
     balance == 0,
   );
   for (final area in ZyraCompatibilityArea.values) {
-    expect(find.text(area.label), findsNothing);
+    expect(
+      find.text(area.label),
+      area.index < 6 ? findsOneWidget : findsNothing,
+    );
   }
   expect(
     find.descendant(
@@ -219,6 +224,34 @@ void main() {
     ZyraText.useTestFontStubs = false;
     ZyraText.testReadingFontFamily = null;
   });
+
+  test(
+    'fictional compatibility identities require the admitted canonical fixture',
+    () {
+      final sara = draftProfiles[1];
+      final guardians = draftCompatibilityGuardians(sara);
+      expect(guardians.map((g) => '${g.initial}. ${g.surname}'), [
+        'Y. Ahmed',
+        'K. Ahmed',
+        'O. Ahmed',
+      ]);
+      expect(guardians.map((g) => g.relation), ['Father', 'Mother', 'Brother']);
+      expect(guardians.where((g) => g.main), hasLength(1));
+      expect(
+        draftCompatibilityPhoto(sara),
+        'assets/dev/one_journey_photos/zyra2a.jpg',
+      );
+      final unrelated = DraftProfile(
+        id: sara.id,
+        firstName: sara.firstName,
+        surname: 'Current member',
+        age: 30,
+        city: 'London',
+      );
+      expect(draftCompatibilityGuardians(unrelated), isEmpty);
+      expect(draftCompatibilityPhoto(unrelated), isNull);
+    },
+  );
 
   for (final balance in [0, 1, 5]) {
     testWidgets('locked $balance-credit page has no mounted score reader', (
@@ -323,8 +356,9 @@ void main() {
         );
         expect(find.text('GUARDIAN EXAMPLE'), findsNothing);
         expect(find.text('Main Guardian · Fictional example'), findsNothing);
-        expect(find.text('Main Guardian'), findsOneWidget);
-        expect(find.text('Demo Guardian · Father'), findsOneWidget);
+        expect(find.text('Father · Main Guardian'), findsOneWidget);
+        expect(find.text('Y. Ahmed'), findsOneWidget);
+        expect(find.textContaining('Demo'), findsNothing);
         expect(find.bySemanticsLabel('Page 1 of 2: Overall'), findsOneWidget);
         expect(
           tester
@@ -460,7 +494,42 @@ void main() {
             ),
           )
           .position;
-      expect(scroll.maxScrollExtent, closeTo(0, .5));
+      final header = find
+          .ancestor(
+            of: find.text('Compatibility score'),
+            matching: find.byType(Padding),
+          )
+          .first;
+      final upperGap =
+          tester.getRect(find.byType(ZyraCompatibilityPortrait).first).top -
+          tester.getRect(header).bottom;
+      expect(upperGap, inInclusiveRange(6, 40));
+      final lowerGap =
+          tester
+              .getRect(
+                find.byKey(const ValueKey('draft_compatibility_actions')),
+              )
+              .top -
+          tester.getRect(find.byKey(_card)).bottom;
+      expect(lowerGap, greaterThanOrEqualTo(7.99));
+      if (size.width == 430) expect(upperGap, closeTo(40, .01));
+      if (size.width != 375) {
+        expect(scroll.maxScrollExtent, closeTo(0, .5));
+      } else {
+        // G adds the seven locked rows; this shorter standalone fixture also
+        // keeps its native bottom inset. Every row and action must be reachable.
+        expect(upperGap, closeTo(6, .01));
+        for (final target in [
+          find.text('+ 6 more areas'),
+          find.byKey(_more),
+          find.byKey(_reveal),
+        ]) {
+          await tester.ensureVisible(target);
+          await tester.pumpAndSettle();
+          expect(target.hitTestable(), findsOneWidget);
+        }
+        _expectInsideWidth(tester, size.width);
+      }
       await _mount(tester, viewport: size, revealed: true);
       _expectRevealed(tester);
       _expectInsideWidth(tester, size.width);

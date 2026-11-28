@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_compatibility_demo.dart';
+import 'package:zyra/dev/zyra_draft_compatibility_people.dart';
+import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_score_designs.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
@@ -62,6 +64,9 @@ Widget _app({
     body: SafeArea(
       child: ZyraCompatibilityScoreReader(
         personName: personName,
+        guardians: synthetic
+            ? draftCompatibilityGuardians(draftProfiles[1])
+            : const [],
         overallScore: overallScore,
         areaBands: synthetic
             ? ZyraCompatibilityDemo.bandsFor('draft-sara')
@@ -95,7 +100,10 @@ void _expectPage(WidgetTester tester, int index) {
     '${index + 1} / 2',
   );
   final title = find.byKey(ValueKey('draft_compatibility_score_title_$index'));
-  expect(tester.widget<Text>(title).data, _names[index]);
+  expect(
+    tester.widget<Text>(title).data,
+    index == 0 ? 'OVERALL COMPATIBILITY' : _names[index],
+  );
   final counter = tester.widget<Text>(
     find.byKey(const ValueKey('draft_compatibility_score_position')),
   );
@@ -132,8 +140,11 @@ void _expectValues(int index) {
       const ValueKey('draft_compatibility_overall_score'),
     );
     expect(score, findsOneWidget);
-    expect(find.text('Demo Guardian · Father'), findsOneWidget);
-    expect(find.text('Main Guardian'), findsOneWidget);
+    expect(find.textContaining('Demo'), findsNothing);
+    expect(find.text('Father · Main Guardian'), findsOneWidget);
+    expect(find.text('Y. Ahmed'), findsOneWidget);
+    expect(find.text('K. Ahmed'), findsOneWidget);
+    expect(find.text('O. Ahmed'), findsOneWidget);
     expect(find.text('GUARDIAN EXAMPLE'), findsNothing);
     expect(find.text('Main Guardian · Fictional example'), findsNothing);
     return;
@@ -274,6 +285,69 @@ void main() {
           await tester.pumpAndSettle();
         }
       }
+    },
+  );
+
+  testWidgets(
+    'redesigned Overall shows only the first three supplied Strong areas',
+    (tester) async {
+      await _mount(tester);
+      expect(find.text('OVERALL COMPATIBILITY'), findsOneWidget);
+      expect(find.text('STRONGEST AREAS'), findsOneWidget);
+      expect(find.text('Strong'), findsNWidgets(3));
+      expect(find.text('Marriage Intentions & Structure'), findsOneWidget);
+      expect(find.text('Finances & Provision'), findsOneWidget);
+      expect(find.text('Personality & Connection'), findsOneWidget);
+      expect(find.text('Digital Life, Privacy & Boundaries'), findsNothing);
+      expect(find.byIcon(Icons.security), findsOneWidget);
+      expect(find.textContaining('Demo'), findsNothing);
+      expect(find.textContaining('Sample'), findsNothing);
+    },
+  );
+
+  testWidgets('shared Overall has no fictional Guardian or band fallback', (
+    tester,
+  ) async {
+    await _mount(tester);
+    await tester.pumpWidget(_app(synthetic: false));
+    await tester.pumpAndSettle();
+    expect(find.text('Y. Ahmed'), findsNothing);
+    expect(find.text('K. Ahmed'), findsNothing);
+    expect(find.text('O. Ahmed'), findsNothing);
+    expect(
+      find.byKey(const ValueKey('draft_compatibility_guardian')),
+      findsNothing,
+    );
+    expect(find.text('STRONGEST AREAS'), findsNothing);
+    expect(find.text('Strong'), findsNothing);
+  });
+
+  testWidgets(
+    'runtime Guardian widget remains caller-owned and gated areas stay undisclosed',
+    (tester) async {
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(
+            body: ZyraCompatibilityScoreReader(
+              personName: 'Current member',
+              overallScore: 76,
+              showDemoGuardian: false,
+              guardian: Text('Current admitted Guardian'),
+              areaGate: ZyraCompatibilityAreaGate(guardian: false),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text('Current admitted Guardian'), findsOneWidget);
+      expect(find.text('Y. Ahmed'), findsNothing);
+      expect(find.text('STRONGEST AREAS'), findsNothing);
+      expect(find.text('Strong'), findsNothing);
+      expect(find.textContaining('Demo'), findsNothing);
+      await tester.tap(find.byKey(_next));
+      await tester.pumpAndSettle();
+      expect(find.text('Locked'), findsNWidgets(12));
+      expect(find.text('Strong'), findsNothing);
     },
   );
 

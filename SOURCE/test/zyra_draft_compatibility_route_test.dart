@@ -169,8 +169,8 @@ void _expectLockedActions(WidgetTester tester) {
   expect(actionLabel, findsOneWidget);
   expect(credits, findsOneWidget);
   expect(
-    tester.widget<Text>(credits).textSpan!.toPlainText(),
-    '$balance ${balance == 1 ? 'Unlock' : 'Unlocks'} left · Get more',
+    tester.widget<Text>(credits).data,
+    '$balance ${balance == 1 ? 'Unlock' : 'Unlocks'}',
   );
   expect(find.text('Compatibility Unlock'), findsNothing);
   expect(
@@ -188,11 +188,20 @@ void _expectLockedActions(WidgetTester tester) {
   final cardRect = tester.getRect(_key('draft_compatibility_card'));
   final labelRect = tester.getRect(actionLabel);
   final creditsRect = tester.getRect(credits);
+  final split = _key('draft_compatibility_split_pill');
+  expect(split, findsOneWidget);
+  final splitRect = tester.getRect(split);
   expect(revealRect.left, greaterThanOrEqualTo(cardRect.left));
   expect(revealRect.right, lessThanOrEqualTo(cardRect.right));
   expect(revealRect.height, greaterThanOrEqualTo(44));
   expect(moreRect.height, greaterThanOrEqualTo(44));
-  expect(moreRect.center.dx, closeTo(revealRect.center.dx, .01));
+  expect(splitRect.left, closeTo(revealRect.left, .01));
+  expect(splitRect.right, closeTo(revealRect.right, .01));
+  expect(moreRect.center.dx, greaterThan(creditsRect.center.dx));
+  expect(moreRect.left, greaterThanOrEqualTo(splitRect.center.dx - .5));
+  expect(creditsRect.right, lessThanOrEqualTo(splitRect.center.dx + .5));
+  expect(moreRect.bottom, lessThanOrEqualTo(revealRect.top));
+  expect(splitRect.bottom, lessThanOrEqualTo(revealRect.top));
   for (final rect in [revealRect, moreRect, creditsRect]) {
     expect(rect.left, greaterThanOrEqualTo(cardRect.left));
     expect(rect.right, lessThanOrEqualTo(cardRect.right));
@@ -224,11 +233,11 @@ void _expectFittedPage(WidgetTester tester, Size size) {
   final headingRect = tester.getRect(find.text('Compatibility score'));
   final selectorRect = tester.getRect(_key('draft_compatibility_reveal'));
   final footerRect = tester.getRect(_key('draft_compatibility_buy_more'));
-  // The Monogram and information card sit in the free space above the action.
+  // Locked G keeps the score list above the split balance/store pill and CTA.
   expect(cardRect.top, greaterThan(headingRect.bottom));
   expect(selectorRect.top, greaterThan(cardRect.top));
   expect(selectorRect.top, greaterThan(cardRect.bottom));
-  expect(footerRect.top, greaterThan(selectorRect.bottom));
+  expect(footerRect.bottom, lessThan(selectorRect.top));
   expect(cardRect.height, greaterThan(100));
   final scrollables = find.descendant(
     of: page,
@@ -248,7 +257,9 @@ void _expectFittedPage(WidgetTester tester, Size size) {
     final target = _key(key);
     final rect = tester.getRect(target);
     expect(rect.top, greaterThanOrEqualTo(59));
-    expect(rect.bottom, lessThanOrEqualTo(size.height - 34 - 16 + .5));
+    // G's fixed bottom spaces are the caller's16pt and its own16pt. The
+    // temporary compatibility route has no bottom navigation/safe-area band.
+    expect(rect.bottom, lessThanOrEqualTo(size.height - 32 + .5));
     expect(rect.left, greaterThanOrEqualTo(20));
     expect(rect.right, lessThanOrEqualTo(size.width - 20 + .5));
     expect(target.hitTestable(), findsOneWidget);
@@ -264,6 +275,11 @@ void _expectHaloReader(WidgetTester tester, Size size) {
   expect(_key('draft_compatibility_score_artwork_halo_0'), findsOneWidget);
   expect(_key('draft_compatibility_overall_score'), findsOneWidget);
   expect(find.text('${_page(tester).overallScore}%'), findsOneWidget);
+  expect(find.text('OVERALL COMPATIBILITY'), findsOneWidget);
+  for (final guardian in ['Y. Ahmed', 'K. Ahmed', 'O. Ahmed']) {
+    expect(find.text(guardian), findsOneWidget);
+  }
+  expect(find.textContaining('Demo'), findsNothing);
   expect(_key('draft_compatibility_card'), findsNothing);
   expect(_key('draft_compatibility_reveal'), findsNothing);
   expect(_key('draft_compatibility_buy_more'), findsNothing);
@@ -273,7 +289,7 @@ void _expectHaloReader(WidgetTester tester, Size size) {
   expect(reader.left, greaterThanOrEqualTo(20));
   expect(reader.right, lessThanOrEqualTo(size.width - 20 + .5));
   expect(reader.top, greaterThanOrEqualTo(59));
-  expect(reader.bottom, lessThanOrEqualTo(size.height - 34 + .5));
+  expect(reader.bottom, lessThanOrEqualTo(size.height - 16 + .5));
   expect(
     tester.widget<Text>(_key('draft_compatibility_score_position')).data,
     '1 / 2',

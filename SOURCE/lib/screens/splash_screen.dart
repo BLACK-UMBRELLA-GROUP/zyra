@@ -36,8 +36,8 @@
 // fetch outlasts the animation and the last frame simply holds, which is
 // why the composition ends in a state that is calm to sit in.
 //
-// LOCK14 V4 supersedes the old flat/no-logo launch instruction: the native
-// launch now shows the existing gold logo on Ivory. Splash motion is unchanged.
+// PF-1 phone review (28 Nov): native launch and app-switcher covers use plain
+// approved ivory before this styled Splash. Splash artwork/motion is unchanged.
 
 import 'package:flutter/material.dart';
 

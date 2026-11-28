@@ -314,18 +314,16 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                           key: const ValueKey(
                             'profile-detail-main-guardian-row',
                           ),
-                          availableTextWidth: constraints.maxWidth - 92,
                           icon: Icons.groups_outlined,
+                          informationOnly: true,
                           title: 'Main Guardian · $relation',
                           subtitle:
                               'Walks every Journey with ${profile.firstName}',
-                          trailing: 'Verified',
                         ),
                       ],
                       const SizedBox(height: _tileGap),
                       _InfoRow(
                         key: const ValueKey('profile-detail-compatibility-row'),
-                        availableTextWidth: constraints.maxWidth - 92,
                         icon: Icons.auto_graph_outlined,
                         title: 'Compatibility score',
                         subtitle: 'See how your answers match',
@@ -473,13 +471,7 @@ class _DetailTile extends StatelessWidget {
       decoration: BoxDecoration(
         color: ZyraColors.cardSurface,
         borderRadius: BorderRadius.circular(16),
-        boxShadow: const [
-          BoxShadow(
-            color: Color(0x142B2420),
-            blurRadius: 14,
-            offset: Offset(0, 4),
-          ),
-        ],
+        boxShadow: ZyraColors.cardShadows,
       ),
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
@@ -497,89 +489,66 @@ class _DetailTile extends StatelessWidget {
 class _InfoRow extends StatelessWidget {
   const _InfoRow({
     super.key,
-    required this.availableTextWidth,
     required this.icon,
     required this.title,
     required this.subtitle,
-    this.trailing,
     this.onTap,
+    this.informationOnly = false,
   });
 
   final IconData icon;
-  final double availableTextWidth;
   final String title;
   final String subtitle;
-  final String? trailing;
   final VoidCallback? onTap;
+  final bool informationOnly;
 
   @override
-  Widget build(BuildContext context) => Material(
-    color: ZyraColors.ivoryTop,
-    borderRadius: BorderRadius.circular(16),
-    child: InkWell(
-      borderRadius: BorderRadius.circular(16),
-      onTap: onTap,
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-        child: Row(
-          children: [
-            Icon(icon, color: ZyraColors.journeyGold, size: 22),
-            const SizedBox(width: 10),
-            Expanded(
-              child: Builder(
-                builder: (context) {
-                  final scale = MediaQuery.textScalerOf(context).scale(1);
-                  final stackVerified =
-                      trailing != null && availableTextWidth < 250 * scale;
-                  final titleText = Text(
-                    title,
-                    softWrap: true,
-                    style: ZyraText.body(size: 15, color: ZyraColors.espresso),
-                  );
-                  final verifiedText = trailing == null
-                      ? null
-                      : Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            const Icon(
-                              Icons.check,
-                              size: 16,
-                              color: Color(0xFF2D704C),
-                            ),
-                            const SizedBox(width: 4),
-                            Flexible(
-                              child: Text(
-                                trailing!,
-                                softWrap: true,
-                                style: ZyraText.body(
-                                  size: 12,
-                                  color: const Color(0xFF2D704C),
-                                ),
-                              ),
-                            ),
-                          ],
-                        );
-                  return Column(
+  Widget build(BuildContext context) => GestureDetector(
+    // Information rows consume the card's photo-tap gesture without offering
+    // an action to accessibility services. The compatibility row keeps its
+    // existing caller-owned action.
+    behavior: HitTestBehavior.opaque,
+    excludeFromSemantics: true,
+    onTap: onTap == null ? () {} : null,
+    child: ZyraFloatingSurface(
+      radius: 16,
+      child: Material(
+        color: ZyraColors.cardSurface,
+        borderRadius: BorderRadius.circular(16),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(16),
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+            child: Row(
+              children: [
+                Icon(icon, color: ZyraColors.journeyGold, size: 22),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      if (stackVerified) ...[
-                        titleText,
-                        const SizedBox(height: 3),
-                        verifiedText!,
-                      ] else
-                        Row(
-                          children: [
-                            Expanded(child: titleText),
-                            const SizedBox(width: 4),
-                            if (verifiedText != null)
-                              verifiedText
-                            else
-                              const Icon(
-                                Icons.chevron_right,
-                                color: ZyraColors.secondaryText,
+                      Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              title,
+                              softWrap: true,
+                              style: ZyraText.body(
+                                size: 15,
+                                color: ZyraColors.espresso,
                               ),
+                            ),
+                          ),
+                          if (!informationOnly) ...[
+                            const SizedBox(width: 4),
+                            const Icon(
+                              Icons.chevron_right,
+                              color: ZyraColors.secondaryText,
+                            ),
                           ],
-                        ),
+                        ],
+                      ),
                       const SizedBox(height: 3),
                       Text(
                         subtitle,
@@ -590,11 +559,11 @@ class _InfoRow extends StatelessWidget {
                         ),
                       ),
                     ],
-                  );
-                },
-              ),
+                  ),
+                ),
+              ],
             ),
-          ],
+          ),
         ),
       ),
     ),

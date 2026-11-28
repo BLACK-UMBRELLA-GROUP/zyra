@@ -101,6 +101,7 @@ import 'zyra_draft_timeline_preview.dart';
 import 'zyra_draft_timeline_presentation.dart';
 import 'zyra_draft_journey_bio_presentation.dart';
 import 'zyra_draft_compatibility_presentation.dart';
+import 'zyra_draft_compatibility_people.dart';
 import 'zyra_compatibility_demo.dart';
 import 'zyra_draft_compatibility_score_designs.dart';
 import 'zyra_draft_compatibility_store_presentation.dart';
@@ -5803,6 +5804,11 @@ class _ZyraOneJourneyConceptShellState
         child: ZyraDraftCompatibilityPresentation(
           key: ValueKey(('draft_journey_compatibility', person.id, attempt)),
           personName: person.firstName,
+          selfPhotoUrl:
+              _photos?.seekerPhoto ??
+              'assets/dev/one_journey_photos/seeker_self.jpg',
+          personPhotoUrl: draftCompatibilityPhoto(person),
+          guardians: draftCompatibilityGuardians(person),
           balance: _compatibilityAccess.balance,
           overallScore:
               result?.overallScore ??
@@ -9036,6 +9042,11 @@ class _ZyraOneJourneyConceptShellState
         child: ZyraDraftCompatibilityPresentation(
           key: ValueKey((target, _guardianMembership)),
           personName: person.firstName,
+          selfPhotoUrl:
+              _photos?.seekerPhoto ??
+              'assets/dev/one_journey_photos/seeker_self.jpg',
+          personPhotoUrl: draftCompatibilityPhoto(person),
+          guardians: draftCompatibilityGuardians(person),
           overallScore: ZyraDraftCompatibilityPreview(
             person.id,
             balance: 0,
@@ -12235,6 +12246,11 @@ class _ZyraOneJourneyConceptShellState
         child: ZyraDraftCompatibilityPresentation(
           key: ValueKey(('draft_ended_compatibility', route, attemptId)),
           personName: person.firstName,
+          selfPhotoUrl:
+              _photos?.seekerPhoto ??
+              'assets/dev/one_journey_photos/seeker_self.jpg',
+          personPhotoUrl: draftCompatibilityPhoto(person),
+          guardians: draftCompatibilityGuardians(person),
           balance: 0,
           overallScore:
               used?.overallScore ??
@@ -12290,6 +12306,7 @@ class _ZyraOneJourneyConceptShellState
 
     final result = _compatibilityAccess.resultFor(person.id);
     return SafeArea(
+      bottom: false,
       child: Padding(
         // No bottom navigation is shown on this temporary result page.
         // Give its original-theme card the actual available phone viewport.
@@ -12298,6 +12315,11 @@ class _ZyraOneJourneyConceptShellState
           key: ValueKey(('draft_compatibility', route)),
           canAct: current,
           personName: person.firstName,
+          selfPhotoUrl:
+              _photos?.seekerPhoto ??
+              'assets/dev/one_journey_photos/seeker_self.jpg',
+          personPhotoUrl: draftCompatibilityPhoto(person),
+          guardians: draftCompatibilityGuardians(person),
           balance: _compatibilityAccess.balance,
           overallScore:
               result?.overallScore ??

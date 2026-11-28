@@ -6,6 +6,7 @@ import '../../dev/zyra_full_profile_preview.dart';
 import '../../dev/zyra_family_introduction_preview.dart';
 import '../../dev/zyra_draft_browse_utility_presentation.dart';
 import '../../dev/zyra_draft_compatibility_presentation.dart';
+import '../../dev/zyra_draft_compatibility_people.dart';
 import '../../dev/zyra_draft_compatibility_preview.dart';
 import '../../dev/zyra_help_safety_preview.dart';
 import '../../dev/zyra_draft_timeline_preview.dart';
@@ -40,6 +41,9 @@ void _sampleCompatibility(
               padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
               child: ZyraDraftCompatibilityPresentation(
                 personName: person.firstName,
+                selfPhotoUrl: 'assets/dev/one_journey_photos/seeker_self.jpg',
+                personPhotoUrl: draftCompatibilityPhoto(person),
+                guardians: draftCompatibilityGuardians(person),
                 balance: 0,
                 overallScore: ZyraDraftCompatibilityPreview(
                   person.id,

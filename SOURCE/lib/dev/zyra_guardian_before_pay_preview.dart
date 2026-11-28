@@ -46,16 +46,10 @@ class _ZyraGuardianBeforePayPreviewState
       key: const ValueKey('guardian-before-pay-card'),
       padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
       decoration: BoxDecoration(
-        color: ZyraColors.ivoryTop,
+        color: ZyraColors.cardSurface,
         borderRadius: BorderRadius.circular(20),
         border: Border.all(color: const Color(0xFFECE5DA)),
-        boxShadow: const [
-          BoxShadow(
-            color: Color(0x0F000000),
-            blurRadius: 16,
-            offset: Offset(0, 6),
-          ),
-        ],
+        boxShadow: ZyraColors.cardShadows,
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -191,7 +185,8 @@ class _ZyraGuardianBeforePayPreviewState
                           foregroundColor: ZyraColors.espresso,
                           disabledBackgroundColor: ZyraColors.goldTextFill
                               .withValues(alpha: .45),
-                          disabledForegroundColor: ZyraColors.strongSecondaryText,
+                          disabledForegroundColor:
+                              ZyraColors.strongSecondaryText,
                           minimumSize: const Size.fromHeight(50),
                           shape: const StadiumBorder(),
                         ),

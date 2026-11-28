@@ -110,10 +110,12 @@ class _ObscureVeil extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => IgnorePointer(
-    child: Container(
-      decoration: BoxDecoration(gradient: ZyraColors.brandGradient),
-      alignment: Alignment.center,
-      child: ZyraWordmark(style: ZyraText.wordmark(size: 26)),
+    // This cover sits above the Navigator's text style. Keep snapshots on
+    // the approved unbranded launch ivory, without fallback text decoration.
+    child: const ColoredBox(
+      key: ValueKey('zyra-switcher-ivory'),
+      color: ZyraColors.ivoryTop,
+      child: SizedBox.expand(),
     ),
   );
 }

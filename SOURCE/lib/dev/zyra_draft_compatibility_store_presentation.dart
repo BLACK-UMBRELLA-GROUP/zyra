@@ -42,7 +42,6 @@ class _ZyraDraftCompatibilityStorePresentationState
     extends State<ZyraDraftCompatibilityStorePresentation> {
   String _selected = 'unlock_three';
   int _revision = 0;
-  int _previewPage = 0;
 
   @override
   void didUpdateWidget(ZyraDraftCompatibilityStorePresentation oldWidget) {
@@ -73,12 +72,7 @@ class _ZyraDraftCompatibilityStorePresentationState
           ? _preferredCardWidth(scaler, direction)
           : (width - 16) / 3;
       final cardHeight = _cardHeight(cardWidth, scaler, direction);
-      final pagerHeight = _previewHeight(
-        width,
-        scaler,
-        direction,
-        _previewPage,
-      );
+      final pagerHeight = _previewHeight(width, scaler, direction);
       final headHeight = widget.balance == null
           ? 0.0
           : ringSize +
@@ -132,13 +126,7 @@ class _ZyraDraftCompatibilityStorePresentationState
           ],
           SizedBox(
             height: pagerHeight,
-            child: _ScorePreviewPager(
-              canAct: widget.canAct,
-              onPageChanged: (page) {
-                if (!mounted) return;
-                setState(() => _previewPage = page);
-              },
-            ),
+            child: _ScorePreviewPager(canAct: widget.canAct),
           ),
           const SizedBox(height: 16),
           _offerChoices(rail, cardWidth, cardHeight),
@@ -380,9 +368,8 @@ class _BalanceHead extends StatelessWidget {
 }
 
 class _ScorePreviewPager extends StatefulWidget {
-  const _ScorePreviewPager({this.canAct, required this.onPageChanged});
+  const _ScorePreviewPager({this.canAct});
   final bool Function()? canAct;
-  final ValueChanged<int> onPageChanged;
 
   @override
   State<_ScorePreviewPager> createState() => _ScorePreviewPagerState();
@@ -475,10 +462,9 @@ class _ScorePreviewPagerState extends State<_ScorePreviewPager> {
             _page = page;
             _revision++;
           });
-          widget.onPageChanged(page);
         },
-        // An adjacent example may need a taller row. It can take its own
-        // reading height until settlement updates the visible card height.
+        // The parent reserves every page's full reading height at this scale.
+        // The adjacent example keeps its natural height during the swipe.
         itemBuilder: (context, page) => OverflowBox(
           minHeight: 0,
           maxHeight: double.infinity,
@@ -849,7 +835,6 @@ double _previewHeight(
   double width,
   TextScaler scaler,
   TextDirection direction,
-  int page,
 ) {
   final stacked = _stackPreview(width, scaler);
   final counterWidth = _textSize(
@@ -860,21 +845,24 @@ double _previewHeight(
     double.infinity,
   ).width;
   final textWidth = width - 34 - 32 - (stacked ? 0 : counterWidth + 94);
-  final title = page == 0
-      ? 'Your match, revealed'
-      : _fictionalScores[page - 1].title;
-  final subtitle = page == 0
-      ? 'One profile. Every score.'
-      : _fictionalScores[page - 1].subtitle;
-  final textHeight =
-      _textSize(title, _body(size: 14), scaler, direction, textWidth).height +
-      _textSize(
-        subtitle,
-        _muted(size: 12.5),
-        scaler,
-        direction,
-        textWidth,
-      ).height;
+  // PF-3: reserve the tallest of the actual eight pages at this width and
+  // text scale. Paging changes content, never this row's geometry.
+  var textHeight = 0.0;
+  for (final (title, subtitle) in [
+    ('Your match, revealed', 'One profile. Every score.'),
+    for (final sample in _fictionalScores) (sample.title, sample.subtitle),
+  ]) {
+    final height =
+        _textSize(title, _body(size: 14), scaler, direction, textWidth).height +
+        _textSize(
+          subtitle,
+          _muted(size: 12.5),
+          scaler,
+          direction,
+          textWidth,
+        ).height;
+    if (height > textHeight) textHeight = height;
+  }
   final navigationHeight = _textSize(
     '8 / 8',
     _muted(size: 12),

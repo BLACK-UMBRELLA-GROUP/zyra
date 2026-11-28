@@ -370,6 +370,31 @@ section navigation visible while the text scrolls, and Read next stays on the
 same route. The content comes from the fixed V365 sample table. The web address
 is displayed as text. Restore purchases still shows its preview notice.
 
+## Phone review batch 1 (line 151)
+
+Native launch and the app-switcher cover use plain ivory. The actual app root
+covers its first frame with the same ivory while the existing styled Splash
+and account routing mount. The accepted wordmark size cap is retained.
+
+Profiles and full profiles share an ivory Main Guardian row without a Verified
+badge or action. Tapping it leaves the photo page unchanged; the Compatibility
+row and ordinary photo regions retain their actions. Common cards retain
+`ZyraColors.cardSurface` and the shared soft shadow.
+
+The locked Compatibility page shows the two admitted photos, dotted connection,
+three facts, canonical area names and split Unlock balance. Revealed page one
+shows admitted Guardian initials and surnames, with up to three existing Strong
+areas; page two and entitlement guards are retained. Sample identities enter
+only through the protected preview callers. Unlocks examples keep one measured
+height across all eight pages at the current width and text scale.
+
+Focused checks are `test/line151_card_rows_test.dart`,
+`test/line151_launch_store_test.dart`, and the two
+`test/visual/line151_*_capture_test.dart` files. Run through the protected driver
+with `--no-pub`; `--dart-define=ZYRA_LINE151_CAPTURE=true` writes screenshots and
+strict rendered-text reports under `build/line151/`. Real iPhone cold-start
+proof and delivery are separate authorized steps.
+
 ## Rendered text audit
 
 For each local queue line, run the whole-project analyzer, ordinary regression,

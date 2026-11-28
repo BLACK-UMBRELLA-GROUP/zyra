@@ -192,13 +192,16 @@ flutter_launcher_icons:
   adaptive_icon_foreground_inset: 16
   adaptive_icon_monochrome: "assets/icon/android_adaptive_foreground.png"
 
-# LOCK14 V4: Ivory native launch with current gold stencil. iOS assets are
-# exported by tool/generate_dev_app_icons.swift; preserve the source geometry.
+# PF-1 (28 Nov): plain approved ivory before the styled Flutter Splash.
+# Android 12's transparent icon is pinned in the light/night native styles:
+# omitting an image here otherwise lets Android use the launcher icon. Preserve
+# those manual styles if this generator is deliberately run in a later task.
 flutter_native_splash:
   color: "#FBF7F0"
-  image: assets/splash/splash_logo.png
+  color_dark: "#FBF7F0"
   android_12:
     color: "#FBF7F0"
+    color_dark: "#FBF7F0"
   web: false
 
 # For information on the generic Dart part of this file, see the

@@ -792,7 +792,10 @@ void main() {
         tester.widget<Text>(_key('draft_compatibility_overall_score')).data,
         '${before.overallScore}%',
       );
-      expect(find.text('Demo Guardian · Father'), findsOneWidget);
+      for (final name in ['Y. Ahmed', 'K. Ahmed', 'O. Ahmed']) {
+        expect(find.text(name), findsOneWidget);
+      }
+      expect(find.textContaining('Demo'), findsNothing);
       expect(_key('draft_compatibility_score_reader'), findsOneWidget);
       expect(_key('draft_compatibility_guardian_result'), findsOneWidget);
       await _press(tester, 'draft_compatibility_score_next');

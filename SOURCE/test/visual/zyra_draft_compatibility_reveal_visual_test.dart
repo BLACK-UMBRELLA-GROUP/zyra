@@ -12,6 +12,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/models/zyra_compatibility_area.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_presentation.dart';
+import 'package:zyra/dev/zyra_compatibility_artwork.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
 
@@ -48,6 +49,24 @@ class _RevealFixtureState extends State<_RevealFixture> {
     balance: balance,
     overallScore: 76,
     revealed: revealed,
+    guardians: const [
+      ZyraCompatibilityGuardian(
+        initial: 'Y',
+        surname: 'Ahmed',
+        relation: 'Father',
+        main: true,
+      ),
+      ZyraCompatibilityGuardian(
+        initial: 'K',
+        surname: 'Ahmed',
+        relation: 'Mother',
+      ),
+      ZyraCompatibilityGuardian(
+        initial: 'O',
+        surname: 'Ahmed',
+        relation: 'Brother',
+      ),
+    ],
     onUnlock: () {
       if (revealed || balance == 0) return;
       setState(() {
@@ -142,22 +161,29 @@ Future<String> _frame(WidgetTester tester, String name) async {
   }
 }
 
-void _expectNormalFit(WidgetTester tester, Size size) {
+Future<void> _expectNormalFit(WidgetTester tester, Size size) async {
   final scrollable = find.descendant(
     of: find.byKey(_viewport),
     matching: find.byType(Scrollable),
   );
   expect(scrollable, findsOneWidget);
   final position = tester.state<ScrollableState>(scrollable).position;
-  expect(position.maxScrollExtent, closeTo(0, .01));
+  if (size.width >= 393) {
+    expect(position.maxScrollExtent, closeTo(0, .01));
+  }
   expect(position.pixels, 0);
   final card = tester.getRect(find.byKey(_card));
-  // LOCK 22 V6 §§2–3, master UNITY_PASS/MASTERS/x01: the Monogram
-  // head is above the floating information card; actions sit below both.
+  // PF4 locked G: the photo pair/padlock sits above the locked area list;
+  // the split balance/store pill and caller-owned CTA sit below it.
   expect(card.left, greaterThanOrEqualTo(20));
   expect(card.right, lessThanOrEqualTo(size.width - 20));
   for (final key in [_reveal, _more]) {
     if (find.byKey(key).evaluate().isEmpty) continue;
+    // This standalone fixture retains its original34pt bottom SafeArea.
+    // At375x812 G can require vertical reading space after its top gap has
+    // shrunk to6pt; both actions must remain fully reachable within it.
+    await tester.ensureVisible(find.byKey(key));
+    await tester.pumpAndSettle();
     final rect = tester.getRect(find.byKey(key));
     expect(rect.top, greaterThanOrEqualTo(75));
     expect(rect.bottom, lessThanOrEqualTo(size.height - 50));
@@ -165,10 +191,12 @@ void _expectNormalFit(WidgetTester tester, Size size) {
     expect(rect.right, lessThanOrEqualTo(size.width - 20));
     expect(find.byKey(key).hitTestable(), findsOneWidget);
   }
+  position.jumpTo(0);
+  await tester.pumpAndSettle();
   final head = tester.getRect(
     find.byKey(const ValueKey('draft_compatibility_locked_halo')),
   );
-  expect(head.size, const Size(96, 96));
+  expect(head.size, const Size(34, 34));
   expect(head.bottom, lessThanOrEqualTo(card.top));
   final actions = tester.getRect(
     find.byKey(const ValueKey('draft_compatibility_actions')),
@@ -179,21 +207,26 @@ void _expectNormalFit(WidgetTester tester, Size size) {
     _card,
     const ValueKey('draft_compatibility_actions'),
   ]) {
+    await tester.ensureVisible(find.byKey(key));
+    await tester.pumpAndSettle();
     final rect = tester.getRect(find.byKey(key));
     expect(rect.left, greaterThanOrEqualTo(20));
     expect(rect.right, lessThanOrEqualTo(size.width - 20));
     expect(rect.top, greaterThanOrEqualTo(75));
     expect(rect.bottom, lessThanOrEqualTo(size.height - 50));
   }
+  position.jumpTo(0);
+  await tester.pumpAndSettle();
   expect(find.text('You and Sara'), findsOneWidget);
   expect(find.text('READY TO REVEAL'), findsOneWidget);
-  expect(find.text('Your overall score and twelve areas'), findsOneWidget);
+  expect(find.text('Overall + 12 areas'), findsOneWidget);
+  expect(find.text('+ 6 more areas'), findsOneWidget);
   expect(find.text('Uses 1 Unlock'), findsOneWidget);
   expect(find.text('OVERALL'), findsNothing);
   expect(find.text('DETAILS'), findsNothing);
   expect(find.textContaining('%'), findsNothing);
   expect(find.byKey(_reader), findsNothing);
-  expect(find.text('Demo Guardian · Father'), findsNothing);
+  expect(find.text('Y. Ahmed'), findsNothing);
   expect(tester.takeException(), isNull);
 }
 
@@ -298,7 +331,7 @@ void main() {
     (tester) async {
       const size = Size(393, 852);
       final fixture = await _mount(tester, size: size);
-      _expectNormalFit(tester, size);
+      await _expectNormalFit(tester, size);
       final retainedReveal = tester
           .widget<FilledButton>(find.byKey(_reveal))
           .onPressed!;
@@ -308,7 +341,7 @@ void main() {
       expect(fixture.currentState!.calls, 1);
       expect(fixture.currentState!.balance, 0);
       expect(find.text('76%'), findsOneWidget);
-      expect(find.text('Demo Guardian · Father'), findsOneWidget);
+      expect(find.text('Y. Ahmed'), findsOneWidget);
       await _frame(tester, '393x852-golden-halo-overall');
       await _nextPage(tester);
       await _frame(tester, '393x852-golden-halo-areas');
@@ -329,14 +362,14 @@ void main() {
       tester,
     ) async {
       final fixture = await _mount(tester, size: size);
-      if (size.width >= 375) _expectNormalFit(tester, size);
+      if (size.width >= 375) await _expectNormalFit(tester, size);
       await _frame(tester, '$name-locked');
       await _startReveal(tester);
       _expectReaderFit(tester, size);
       await _frame(tester, '$name-golden-halo-overall');
       expect(fixture.currentState!.calls, 1);
       expect(find.text('76%'), findsOneWidget);
-      expect(find.text('Demo Guardian · Father'), findsOneWidget);
+      expect(find.text('Y. Ahmed'), findsOneWidget);
       await tester.pumpWidget(const SizedBox.shrink());
       await tester.pumpAndSettle();
     });
@@ -361,7 +394,7 @@ void main() {
     await tester.pumpAndSettle();
     await _frame(tester, '393x852-text200-golden-halo-overall-top');
     expect(find.text('76%'), findsOneWidget);
-    expect(find.text('Demo Guardian · Father'), findsOneWidget);
+    expect(find.text('Y. Ahmed'), findsOneWidget);
     await _nextPage(tester);
     final bottom = find.byKey(const ValueKey(ZyraCompatibilityArea.culture));
     await tester.ensureVisible(bottom);
@@ -382,7 +415,7 @@ void main() {
       _expectReaderFit(tester, size);
       expect(tester.widget<Text>(find.byKey(_score)).data, '76%');
       expect(find.text('76%'), findsOneWidget);
-      expect(find.text('Demo Guardian · Father'), findsOneWidget);
+      expect(find.text('Y. Ahmed'), findsOneWidget);
       expect(fixture.currentState!.calls, 1);
       expect(fixture.currentState!.balance, 0);
       await _frame(tester, '393x852-golden-halo-first-frame');
@@ -403,7 +436,7 @@ void main() {
     await _startReveal(tester);
     _expectReaderFit(tester, size);
     expect(find.text('76%'), findsOneWidget);
-    expect(find.text('Demo Guardian · Father'), findsOneWidget);
+    expect(find.text('Y. Ahmed'), findsOneWidget);
     expect(fixture.currentState!.calls, 1);
     expect(fixture.currentState!.balance, 0);
     await _frame(tester, '393x852-golden-halo-reduced-motion');
