@@ -1,0 +1,16 @@
+{
+  "app_commit": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+  "records_checkpoint": "f4518cea1ea0df04ad1b7b705489bc43a15d590e",
+  "source_exact_at_records_checkpoint": true,
+  "hosted_run": 46187073555,
+  "hosted_required": "all3success;8193pass/251skip/0fail",
+  "fresh_hosted_runs": 1,
+  "reruns": 0,
+  "source_index": "owned SOURCE/.github clean;7preexistingstagedsnapshots retainedexact",
+  "line138_working_files": 5,
+  "native": "no build/sign/install;4priornativeproducthashes and9nativeconfig/versionpaths unchanged",
+  "full_corpus_limit": "980rawreport-onlyfindings preserved; coveragecomplete; product_colour_gate notasserted; no repairs outside151",
+  "queue": "only151workingrowBUILT/date; mixedqueue/questions neverstaged",
+  "final_receipt": "this small companion commit records the checkpoint; push outcome is in final owner response and dailyreport",
+  "at": "2026-11-28T20:58:26.677729+00:00"
+}
