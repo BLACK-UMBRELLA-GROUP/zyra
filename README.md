@@ -19,6 +19,11 @@ place shows its payer and cannot be cancelled by its recipient. Cancel
 membership opens App Store subscriptions. This preview does not read receipts,
 activate a trial or change a subscription.
 
+Compatibility Unlocks illustrates its contents with 14 local sample pages:
+an introduction, Overall, then the 12 compatibility areas in their fixed order.
+Area samples use bands. The counter and row keep the same size while paging,
+including Larger Text. These examples do not load a member's result.
+
 Profile → Edit in the Founder preview opens Photos, About you, Journey Bio
 and Partner preferences. About you reuses the sign-up pages and saves on
 Done. The identity-check name, age and gender stay locked; contact support
@@ -135,7 +140,7 @@ Guardian initials and surnames plus the existing Strong areas. Unverified
 viewers see the other portrait blurred, first name only, and Guardian initials
 with relations. No supplied roster means no Guardian card; absent photos use
 monograms. The Unlocks
-example row keeps the tallest of all eight pages at the current text size.
+example row keeps the tallest of all 14 pages at the current text size.
 An open sample Compatibility page withdraws its data and controls when its
 opening sample lease, profile route, caller admission or person visibility ends.
 

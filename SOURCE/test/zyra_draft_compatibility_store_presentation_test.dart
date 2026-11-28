@@ -6,6 +6,8 @@ import 'package:zyra/dev/zyra_draft_compatibility_store_presentation.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/theme/zyra_interaction_style.dart';
 
+import 'support/zyra_store_pf7_fixture.dart';
+
 Finder _key(String id) => find.byKey(ValueKey('draft_compatibility_store_$id'));
 Future<void> _mount(
   WidgetTester t, {
@@ -54,12 +56,15 @@ Future<void> _tap(WidgetTester t, String id) async {
 bool _selected(WidgetTester t, String id) =>
     t.widget<Semantics>(_key('${id}_selection')).properties.selected!;
 void main() {
+  setUpAll(loadZyraStorePf7Font);
   setUp(() {
     ZyraText.useTestFontStubs = true;
+    ZyraText.testReadingFontFamily = zyraStorePf7Font;
     ZyraInteractionStyle.restoreDefaults();
   });
   tearDown(() {
     ZyraText.useTestFontStubs = false;
+    ZyraText.testReadingFontFamily = null;
   });
   for (final balance in [0, 1, 5]) {
     for (final one in [false, true]) {
@@ -106,7 +111,7 @@ void main() {
     expect(find.text('Unlocks left'), findsNothing);
     expect(find.text('£6.99'), findsOneWidget);
   });
-  testWidgets('all eight retained included examples, forward and backward', (
+  testWidgets('all 14 locked included examples, forward and backward', (
     t,
   ) async {
     addTearDown(t.view.resetPhysicalSize);
@@ -114,15 +119,38 @@ void main() {
     await _mount(t);
     expect(find.text('Your match, revealed'), findsOneWidget);
     expect(find.text('One profile. Every score.'), findsOneWidget);
-    for (var i = 1; i <= 8; i++) {
-      expect(find.text('$i / 8'), findsOneWidget);
-      if (i < 8) await _tap(t, 'preview_next');
+    for (var i = 1; i <= 14; i++) {
+      expect(find.text('$i / 14'), findsOneWidget);
+      final (title, subtitle) = zyraStorePf7Pages[i - 1];
+      expect(find.text(title), findsOneWidget);
+      expect(find.text(subtitle), findsOneWidget);
+      if (i > 1) {
+        final preview = t.widget<Semantics>(_key('example_${i - 1}'));
+        final row = find.descendant(
+          of: _key('example_${i - 1}'),
+          matching: find.byType(Semantics),
+        );
+        expect(preview.child, isNotNull);
+        expect(
+          t
+              .widgetList<Semantics>(row)
+              .any(
+                (s) =>
+                    s.properties.label?.contains(
+                      'Not a real profile result.',
+                    ) ??
+                    false,
+              ),
+          isTrue,
+        );
+      }
+      if (i < 14) await _tap(t, 'preview_next');
     }
     expect(t.widget<IconButton>(_key('preview_next')).onPressed, isNull);
-    for (var i = 8; i > 1; i--) {
+    for (var i = 14; i > 1; i--) {
       await _tap(t, 'preview_previous');
     }
-    expect(find.text('1 / 8'), findsOneWidget);
+    expect(find.text('1 / 14'), findsOneWidget);
     expect(t.widget<IconButton>(_key('preview_previous')).onPressed, isNull);
   });
   testWidgets(
@@ -150,7 +178,7 @@ void main() {
       term();
       await t.pumpAndSettle();
       expect(_selected(t, 'unlock_three'), isTrue);
-      expect(find.text('1 / 8'), findsOneWidget);
+      expect(find.text('1 / 14'), findsOneWidget);
       expect(terms, 0);
       expect(haptics, 0);
       allowed = true;

@@ -1,4 +1,4 @@
-// PF-1/PF-3: actual app-root paint and current eight-page catalogue geometry.
+// PF-1/PF-3: actual app-root paint and current 14-page catalogue geometry.
 import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' as ui;
@@ -171,7 +171,7 @@ void main() {
 
   for (final width in [375.0, 430.0]) {
     for (final scale in [1.0, 1.3]) {
-      testWidgets('all eight included pages keep height at $width scale $scale', (
+      testWidgets('all 14 included pages keep height at $width scale $scale', (
         t,
       ) async {
         t.view.physicalSize = Size(width, 932);
@@ -198,11 +198,11 @@ void main() {
         final row = _key('draft_compatibility_store_preview');
         final initial = t.getSize(row).height;
         final heights = <double>[];
-        for (var page = 0; page < 8; page++) {
-          expect(find.text('${page + 1} / 8'), findsOneWidget);
+        for (var page = 0; page < 14; page++) {
+          expect(find.text('${page + 1} / 14'), findsOneWidget);
           heights.add(t.getSize(row).height);
           expect(heights.last, closeTo(initial, .001));
-          if (page < 7) {
+          if (page < 13) {
             final next = _key('draft_compatibility_store_preview_next');
             await t.ensureVisible(next);
             await t.tap(next);

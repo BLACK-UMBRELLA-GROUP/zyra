@@ -406,18 +406,20 @@ void _registerAccountCases(
             find.byType(ZyraDraftCompatibilityStorePresentation),
             findsOneWidget,
           );
-          for (var page = 1; page <= 8; page++) {
+          for (var page = 1; page <= 14; page++) {
             expect(
               tester
                   .widget<Text>(
                     _key('draft_compatibility_store_preview_position'),
                   )
                   .data,
-              '$page / 8',
+              '$page / 14',
             );
             await _readAll(h, 'store_$page');
             _record(h, 'store_$page');
-            if (page < 8) await h.tap('draft_compatibility_store_preview_next');
+            if (page < 14) {
+              await h.tap('draft_compatibility_store_preview_next');
+            }
           }
         case 'guardian_info':
           expect(find.byType(ZyraGuardianInfoPresentation), findsOneWidget);

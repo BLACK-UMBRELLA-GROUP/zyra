@@ -522,7 +522,7 @@ void main() {
       await _capture(tester, '12-separate-unlocks-component');
       expect(_key('draft_compatibility_store_info_dialog'), findsNothing);
       expect(find.text('Your match, revealed'), findsOneWidget);
-      expect(find.text('1 / 8'), findsOneWidget);
+      expect(find.text('1 / 14'), findsOneWidget);
       await _tap(tester, 'draft_compatibility_store_unlock_three');
       expect(
         tester

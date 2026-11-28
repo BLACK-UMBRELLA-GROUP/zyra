@@ -2,6 +2,7 @@ import '../widgets/zyra_developer_title.dart';
 import 'package:flutter/material.dart';
 
 import '../data/zyra_membership_catalog.dart';
+import '../models/zyra_compatibility_area.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_purchase_fine_print.dart';
@@ -9,7 +10,7 @@ import '../widgets/zyra_swipe_track.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_tap_feedback.dart';
 
-/// LOCK 22 V1 Unlocks catalogue. Balance is read-only and the eight illustrated
+/// LOCK 22 / PF-7 Unlocks catalogue. Balance is read-only and the 14 illustrated
 /// examples remain local presentation data; selecting a pack is not payment.
 class ZyraDraftCompatibilityStorePresentation extends StatefulWidget {
   const ZyraDraftCompatibilityStorePresentation({
@@ -72,7 +73,12 @@ class _ZyraDraftCompatibilityStorePresentationState
           ? _preferredCardWidth(scaler, direction)
           : (width - 16) / 3;
       final cardHeight = _cardHeight(cardWidth, scaler, direction);
-      final pagerHeight = _previewHeight(width, scaler, direction);
+      final pagerHeight = _previewHeight(
+        width,
+        scaler,
+        direction,
+        DefaultTextStyle.of(context).style.merge(_previewCounterStyle),
+      );
       final headHeight = widget.balance == null
           ? 0.0
           : ringSize +
@@ -379,7 +385,7 @@ class _ScorePreviewPagerState extends State<_ScorePreviewPager> {
   final _pages = ZyraSwipeController();
   int _page = 0;
   int _revision = 0;
-  static final _pageCount = 1 + _fictionalScores.length;
+  static final _pageCount = 1 + _sampleScores.length;
 
   @override
   void didUpdateWidget(_ScorePreviewPager oldWidget) {
@@ -428,16 +434,25 @@ class _ScorePreviewPagerState extends State<_ScorePreviewPager> {
     mainAxisSize: MainAxisSize.min,
     children: [
       _arrow(previous: true),
-      Text(
-        '${_page + 1} / $_pageCount',
-        key: const ValueKey('draft_compatibility_store_preview_position'),
-        semanticsLabel: _page == 0
-            ? 'Score preview page 1 of $_pageCount: Locked score. '
-                  'Swipe left or right to see the illustrated design.'
-            : 'Score preview page ${_page + 1} of $_pageCount: '
-                  '${_fictionalScores[_page - 1].title}. Not a real profile result.',
-        textAlign: TextAlign.center,
-        style: _muted(size: 12),
+      SizedBox(
+        width: _previewCounterSize(
+          MediaQuery.textScalerOf(context),
+          Directionality.of(context),
+          DefaultTextStyle.of(context).style.merge(_previewCounterStyle),
+        ).width,
+        child: Text(
+          '${_page + 1} / $_pageCount',
+          key: const ValueKey('draft_compatibility_store_preview_position'),
+          semanticsLabel: _page == 0
+              ? 'Score preview page 1 of $_pageCount: Locked score. '
+                    'Swipe left or right to see the illustrated design.'
+              : 'Score preview page ${_page + 1} of $_pageCount: '
+                    '${_sampleScores[_page - 1].title}. Not a real profile result.',
+          textAlign: TextAlign.center,
+          softWrap: false,
+          maxLines: 1,
+          style: _previewCounterStyle,
+        ),
       ),
       _arrow(previous: false),
     ],
@@ -480,8 +495,8 @@ class _ScorePreviewPagerState extends State<_ScorePreviewPager> {
                   semanticsLabel:
                       'Locked compatibility score preview. No scores or Guardian information are loaded.',
                 )
-              : _FictionalScorePreview(
-                  sample: _fictionalScores[page - 1],
+              : _SampleScorePreview(
+                  sample: _sampleScores[page - 1],
                   page: page,
                 ),
         ),
@@ -576,47 +591,37 @@ class _PreviewRow extends StatelessWidget {
   );
 }
 
-/// Invented examples describe the included design, never a real profile.
-class _FictionalScore {
-  const _FictionalScore({
-    required this.title,
-    required this.aligned,
-    this.discuss,
-    this.opposed,
-  });
+/// Locked sample bands describe the included design, never a real profile.
+class _SampleScore {
+  const _SampleScore(this.title, this.subtitle);
   final String title;
-  final int aligned;
-  final int? discuss;
-  final int? opposed;
-
-  String get subtitle =>
-      '$aligned% Aligned'
-      '${discuss == null ? '' : ' · Discuss $discuss% · Opposed $opposed%'}';
+  final String subtitle;
 }
 
-const _fictionalScores = [
-  _FictionalScore(title: 'Overall', aligned: 79),
-  _FictionalScore(title: 'Lifestyle', aligned: 72, discuss: 18, opposed: 10),
-  _FictionalScore(
-    title: 'Work & Education',
-    aligned: 84,
-    discuss: 10,
-    opposed: 6,
-  ),
-  _FictionalScore(title: 'Family Values', aligned: 88, discuss: 8, opposed: 4),
-  _FictionalScore(
-    title: 'Marriage Goals',
-    aligned: 81,
-    discuss: 13,
-    opposed: 6,
-  ),
-  _FictionalScore(title: 'Personality', aligned: 76, discuss: 16, opposed: 8),
-  _FictionalScore(title: 'Deen', aligned: 90, discuss: 7, opposed: 3),
+// Fixed V388 sample order; these do not calculate or load a member result.
+const _sampleBands = [
+  ZyraCompatibilityBand.strong,
+  ZyraCompatibilityBand.good,
+  ZyraCompatibilityBand.strong,
+  ZyraCompatibilityBand.strong,
+  ZyraCompatibilityBand.good,
+  ZyraCompatibilityBand.someDifferences,
+  ZyraCompatibilityBand.strong,
+  ZyraCompatibilityBand.good,
+  ZyraCompatibilityBand.strong,
+  ZyraCompatibilityBand.good,
+  ZyraCompatibilityBand.someDifferences,
+  ZyraCompatibilityBand.good,
+];
+final _sampleScores = [
+  const _SampleScore('Overall', '76%'),
+  for (final area in ZyraCompatibilityArea.values)
+    _SampleScore(area.label, _sampleBands[area.index].label),
 ];
 
-class _FictionalScorePreview extends StatelessWidget {
-  const _FictionalScorePreview({required this.sample, required this.page});
-  final _FictionalScore sample;
+class _SampleScorePreview extends StatelessWidget {
+  const _SampleScorePreview({required this.sample, required this.page});
+  final _SampleScore sample;
   final int page;
 
   @override
@@ -629,8 +634,7 @@ class _FictionalScorePreview extends StatelessWidget {
       page: page,
       semanticsLabel:
           'Score preview. ${sample.title}: '
-          '${sample.aligned} percent aligned. '
-          '${sample.discuss == null ? '' : '${sample.discuss} percent discuss, ${sample.opposed} percent opposed. '}'
+          '${sample.subtitle}. '
           'Not a real profile result.',
     ),
   );
@@ -835,22 +839,18 @@ double _previewHeight(
   double width,
   TextScaler scaler,
   TextDirection direction,
+  TextStyle counterStyle,
 ) {
   final stacked = _stackPreview(width, scaler);
-  final counterWidth = _textSize(
-    '8 / 8',
-    _muted(size: 12),
-    scaler,
-    direction,
-    double.infinity,
-  ).width;
+  final counter = _previewCounterSize(scaler, direction, counterStyle);
+  final counterWidth = counter.width;
   final textWidth = width - 34 - 32 - (stacked ? 0 : counterWidth + 94);
-  // PF-3: reserve the tallest of the actual eight pages at this width and
+  // PF-3 / PF-7: reserve the tallest of all 14 actual pages at this width and
   // text scale. Paging changes content, never this row's geometry.
   var textHeight = 0.0;
   for (final (title, subtitle) in [
     ('Your match, revealed', 'One profile. Every score.'),
-    for (final sample in _fictionalScores) (sample.title, sample.subtitle),
+    for (final sample in _sampleScores) (sample.title, sample.subtitle),
   ]) {
     final height =
         _textSize(title, _body(size: 14), scaler, direction, textWidth).height +
@@ -863,18 +863,22 @@ double _previewHeight(
         ).height;
     if (height > textHeight) textHeight = height;
   }
-  final navigationHeight = _textSize(
-    '8 / 8',
-    _muted(size: 12),
-    scaler,
-    direction,
-    double.infinity,
-  ).height.clamp(44, double.infinity).toDouble();
+  final navigationHeight = counter.height.clamp(44, double.infinity).toDouble();
   return 22 +
       (stacked
           ? textHeight + 4 + navigationHeight
           : textHeight.clamp(navigationHeight, double.infinity));
 }
+
+TextStyle get _previewCounterStyle => _muted(
+  size: 12,
+).copyWith(fontFeatures: const [FontFeature.tabularFigures()]);
+
+Size _previewCounterSize(
+  TextScaler scaler,
+  TextDirection direction,
+  TextStyle style,
+) => _textSize('14 / 14', style, scaler, direction, double.infinity);
 
 double _footerHeight(
   double width,

@@ -23,6 +23,8 @@ import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_one_profile_avatar.dart';
 
+import 'support/zyra_store_pf7_fixture.dart';
+
 const _ordinaryGuardianId = '00000000-0000-4000-8000-000000003771';
 const _ordinaryGuardianHost = 'profile-hierarchy.invalid';
 
@@ -81,6 +83,7 @@ Future<void> _ordinaryGuardianSession() async {
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  setUpAll(loadZyraStorePf7Font);
   setUp(() {
     ZyraText.useTestFontStubs = true;
     ZyraDeveloperAccess.setAuthorizedForTesting(true);
@@ -178,11 +181,11 @@ void main() {
       findsNothing,
     );
     // LOCK 22 V1, UNITY_PASS/MASTERS/x02–x03 replaces the info sheet
-    // with the eight-page illustrated preview on the store itself.
+    // with the 14-page illustrated preview on the store itself.
     final previewPosition = find.byKey(
       const ValueKey('draft_compatibility_store_preview_position'),
     );
-    expect(tester.widget<Text>(previewPosition).data, '1 / 8');
+    expect(tester.widget<Text>(previewPosition).data, '1 / 14');
     final nextPreview = find.byKey(
       const ValueKey('draft_compatibility_store_preview_next'),
     );
@@ -190,7 +193,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(nextPreview);
     await tester.pumpAndSettle();
-    expect(tester.widget<Text>(previewPosition).data, '2 / 8');
+    expect(tester.widget<Text>(previewPosition).data, '2 / 14');
     expect(
       find.byKey(const ValueKey('draft_compatibility_store_example_1')),
       findsOneWidget,
@@ -199,7 +202,7 @@ void main() {
       find.byKey(const ValueKey('draft_compatibility_store_preview_previous')),
     );
     await tester.pumpAndSettle();
-    expect(tester.widget<Text>(previewPosition).data, '1 / 8');
+    expect(tester.widget<Text>(previewPosition).data, '1 / 14');
     expect(find.text('Current membership'), findsNothing);
     // LOCK 22 V1, UNITY_PASS/MASTERS/x02: the default pack stays 3 Unlocks.
     expect(find.text('3 Unlocks'), findsOneWidget);
@@ -236,6 +239,9 @@ void main() {
     testWidgets(
       'Seeker Profile Unlocks word, arrow and padding open the same page once at ${viewport.size.width}/${viewport.scale}',
       (tester) async {
+        final priorFont = ZyraText.testReadingFontFamily;
+        ZyraText.testReadingFontFamily = zyraStorePf7Font;
+        addTearDown(() => ZyraText.testReadingFontFamily = priorFont);
         final network = _NoExternalNetwork();
         final semantics = tester.ensureSemantics();
         try {
