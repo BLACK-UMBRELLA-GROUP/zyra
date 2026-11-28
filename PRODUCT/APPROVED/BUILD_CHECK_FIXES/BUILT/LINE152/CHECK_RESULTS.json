@@ -1,0 +1,99 @@
+{
+  "protected_flutter": "3.44.2; --no-pub; existing no_git_driver",
+  "analyzer_issues": 0,
+  "focused": {
+    "tests": 161,
+    "failures": 0,
+    "files": 12
+  },
+  "actual_store_replay": {
+    "roles": 4,
+    "failures": 0,
+    "scope": "line126_remaining_routes_test.dart --plain-name compatibility_store;14 pages per role"
+  },
+  "raster": {
+    "tests": 4,
+    "pages_per_setting": 14,
+    "reports": 56,
+    "runs": 1162,
+    "failures": 0,
+    "PNG_count": 56,
+    "geometry": {
+      "375@1.0": {
+        "row_height": [
+          108.0
+        ],
+        "counter_width": [
+          36.64599609375
+        ],
+        "text_width": [
+          269.0
+        ],
+        "actual_pages": 14
+      },
+      "375@1.3": {
+        "row_height": [
+          143.0
+        ],
+        "counter_width": [
+          47.11480712890625
+        ],
+        "text_width": [
+          269.0
+        ],
+        "actual_pages": 14
+      },
+      "430@1.0": {
+        "row_height": [
+          80.0
+        ],
+        "counter_width": [
+          36.64599609375
+        ],
+        "text_width": [
+          193.35400390625
+        ],
+        "actual_pages": 14
+      },
+      "430@1.3": {
+        "row_height": [
+          118.0
+        ],
+        "counter_width": [
+          47.11480712890625
+        ],
+        "text_width": [
+          324.0
+        ],
+        "actual_pages": 14
+      }
+    },
+    "scope": "actual protected Founder route, bundled fonts, real pager; same row height during transition; actual title/subtitle content, widths, no ellipsis or word split; final14/14 intrinsic width"
+  },
+  "local_whole_app_gate_runs": 0,
+  "PF7_candidate_hosted_runs": 0,
+  "network_attempts": 1,
+  "publication": "held because existing required gate failed; no source commit/push; no approval claim",
+  "development_repairs": [
+    {
+      "check": "analyzer",
+      "failure": "unnecessary import, missing braces and redundant non-null marker",
+      "resolution": "fixed; clean protected analyzer receipt retained"
+    },
+    {
+      "check": "focused",
+      "failure": "2 Ahem 320/2.0 navigation overflows",
+      "resolution": "affected fixtures load bundled Poppins, identical assertions/viewports preserved;161pass"
+    },
+    {
+      "check": "raster",
+      "failure": "first proof used counter semantic wrapper instead of paragraph",
+      "resolution": "RichText descendant finder; no assertion waived"
+    },
+    {
+      "check": "raster",
+      "failure": "14/14 actual width exceeded measurement by1.75pt from inherited letter spacing",
+      "resolution": "measure same inherited style as rendered counter; one line;56reports0findings"
+    }
+  ]
+}

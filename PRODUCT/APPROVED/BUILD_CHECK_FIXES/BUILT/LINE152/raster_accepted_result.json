@@ -1,0 +1,15 @@
+{
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "test",
+    "--no-pub",
+    "--reporter",
+    "expanded",
+    "--dart-define=ZYRA_LINE152_CAPTURE=true",
+    "test/visual/line151_store_capture_test.dart"
+  ],
+  "exit_code": 0,
+  "seconds": 60.398
+}

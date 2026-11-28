@@ -1,0 +1,16 @@
+{
+  "owner": "new bounded line152 owner after accepted current source and required gate are cleared",
+  "candidate": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245",
+  "manifest": "MANIFEST.json",
+  "patch_sha256": "6dd15ff14cd68bc2a4c7b63a30bf1a725b1ffd0c79515e40e7943328f71be958",
+  "steps": [
+    "Read current AGENTS/start pack, queue152/Q245 and relevant locked corrections; verify current source ownership and required CI status.",
+    "Verify held nine-file hashes and patch SHA; compare each manifest baseline hash with current path. Current line151 may have newer same-file work. Reapply only PF7 diff through normal file operations; never copy old full file over newer owner edits.",
+    "Keep PF1/PF4/PF5/PF6, Q245 wording and live/Founder guards outside152; preserve current147/148/149 behavior.",
+    "Run recorded protected analyzer,12focused suites, real56-page/settings raster and4-role store replay on exact rebased source. No new local whole-app gate.",
+    "Independent review, public source/evidence scans, exact same-source required hosted checks must pass before152BUILT/push; never publish through known red required gate.",
+    "No phone/native/signing/live step. Coordinator owns next eligible queue dispatch."
+  ],
+  "genuine_PF7_questions": [],
+  "existing_blocker": "Q245 and required CI run46165759973:shards0/2 failure,1 success; baseline not accepted. No duplicate question."
+}

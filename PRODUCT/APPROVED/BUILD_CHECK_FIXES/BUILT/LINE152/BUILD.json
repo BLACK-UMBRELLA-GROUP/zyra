@@ -1,0 +1,12 @@
+{
+  "commit_sha": "1131bcc3e8da1c300a2fa975bfb67497f6977fc2",
+  "candidate_commit_sha": null,
+  "candidate_patch_sha256": "6dd15ff14cd68bc2a4c7b63a30bf1a725b1ffd0c79515e40e7943328f71be958",
+  "flutter_version": "3.44.2",
+  "build_mode": "local Flutter test raster; no native build",
+  "timestamp": "2026-11-28T17:06:44.687393+00:00",
+  "version": "unchanged",
+  "line": 152,
+  "queue_status": "WAITING",
+  "live": false
+}

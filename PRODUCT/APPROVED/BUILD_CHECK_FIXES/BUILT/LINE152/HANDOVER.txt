@@ -1,0 +1,81 @@
+LINE 152 — PF7 LOCAL CANDIDATE RECEIPT — 28 NOV 2026
+
+CURRENT: WAITING. Locally checked PF7 source is held, not published or BUILT.
+SOURCE and .github released clean. Members do not receive this change yet.
+No phone, native build, signing, backend, payment, server or live action.
+
+AUTHORITY
+Founder 28 Nov “yes”; queue152/FIX_BRIEF_2026-11-28_PHONE_PF7.md;
+UNITY_PASS V7 PF7 correction and LOCK record; COMPATIBILITY_TOPICS V3;
+fixed local V388 (hash in READ_RECORD.json). OA-ZYRA-371 / DR-ZYRA-276;
+DOC-ZYRA-0434 and DOC-ZYRA-0461. “After151” is order, not a dependency.
+
+LOCAL IMPLEMENTATION
+14 actual sample pages: exact intro; Overall76%; canonical12area names/order
+and V388 bands. Uses existing shared area/band enums, no scorer or data load.
+Counter uses tabular figures and the actual inherited text style for 14 / 14;
+its reserved width never changes across 1 / 14 through14 / 14. Counter is one
+line. Existing PF3 measurement iterates all actual14pages at current width
+and scale, without changing paging/owner/guard architecture. Tallest actual
+rendered title+subtitle proof retained. Row content wraps at whole words.
+Colors, CTA, offers/chips, disclosure, disabled purchase and navigation guards
+remain as before. No PF1/PF4/PF5/PF6/Q245 wording or guard change.
+
+FILES
+SOURCE_MANIFEST.json lists nine exact paths and candidate/baseline hashes:
+one app presenter, six old-eight-page test files, bundled-font/expected-page
+fixture, and README. Every test with an old store8count is updated; unrelated
+8stage/Guardian counters stay unchanged. Existing real route, pager and
+rendered-text auditor are reused; no test-only rendering or audit change.
+Affected 320/2.0 Ahem fixtures now use bundled Poppins; same assertions and
+viewports retained. Measurement includes inherited letter spacing after strict
+width proof caught a1.75pt gap; no tolerance/contrast/word-fit guard weakened.
+No migrations or new developer controls. Balance/result/lifetime ownership
+remains with the existing caller and pager guards. Examples remain local.
+
+MEASURED — EXACT HELD SOURCE
+Protected pinned Flutter3.44.2, --no-pub:
+Analyzer0issues;12focused suites161pass; actual four-role line126 store replay
+4pass; four real-store raster tests4pass. All56page/settings reports contain
+1162audited text runs and0findings. All56PNG captures retained.
+375@1.0:108pt;375@1.3:143pt;430@1.0:80pt;430@1.3:118pt.
+Counter widths36.645996pt/47.114807pt for1.0/1.3; actual styled14/14 exact.
+All14pages share height and text width within each setting; height stays fixed
+mid-swipe. No ellipsis, clipping or unhyphenated word split in this proof.
+Focused controls include147family/limits,148wordmark and149legal integration.
+CHECK_RESULTS.json and named result receipts list exact commands and scope.
+Development failures and repairs are recorded, not suppressed. No local
+whole-app gate or PF7 candidate hosted gate ran. Independent read-only review
+found no remaining actionable PF7 issue. Actual final430/1 page13 inspected.
+V388 scoped features match; no standalone PF7PNG master was named, and no
+whole-page pixel-identical or Founder-approval claim is made.
+
+RELEASE / SEQUENCING
+One bounded hosted-status lookup confirmed run46165759973 at a59c711c:
+required Flutter shards0and2FAILURE,1SUCCESS; strict union succeeds. Q245
+already owns this blocked baseline. No new question or retry manufactured.
+PF7 cannot publish through that red gate. Local record HEAD was1131bcc3.
+Exact candidate: SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245
+PatchSHA256:6dd15ff14cd68bc2a4c7b63a30bf1a725b1ffd0c79515e40e7943328f71be958.
+Nine complete owned inputs moved into held/files; only their HEAD baselines
+were written back through normal file operations. No unsupported git writes.
+Seven staged snapshots, five line138working files and all3691priorBUILT
+files remain exact. No source trees or compiled apps copied into evidence.
+Queue152keptWAITING with actual receipt; mixed queue not committed here.
+No unrelated151records pushed. Records-only local commit follows this receipt.
+
+MAINTAINER RESTART
+New line152 owner after accepted source/required gate clearance. Verify manifest
+and patch hashes, compare current baseline per path, then reapply only PF7 diff
+without overwriting newer line151work. Re-run the recorded analyzer/focused/
+actual56raster/four-role checks on exact rebased source; independent/public
+reviews and same-source required hosted checks must pass before152BUILT.
+No phone step. Coordinator may take the next eligible line now.
+MAINTAINER_RESTART.json has the ordered handoff. Genuine PF7questions:none.
+
+TRACE
+BUILD/CHECK_RESULTS/READ_RECORD/SOURCE_MANIFEST/REVIEW/PRESERVATION/CI_BASELINE
+and public/secret reviews accompany this receipt. No governed design/spec or
+MAP change; existing mixed MAP retained. Task note records the local commit;
+the coordinator copies that five-line note into the daily report.
+Live:no.

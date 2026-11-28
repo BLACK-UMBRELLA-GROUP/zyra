@@ -1,0 +1,108 @@
+{
+  "run": 46165759973,
+  "run_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46165759973",
+  "observedAt": "2026-11-28T16:58:43.847Z",
+  "required": [
+    {
+      "id": 141042946987,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 141042947007,
+      "name": "Flutter checks (shard 2)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 141042947011,
+      "name": "Flutter checks (shard 1)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "audits": [
+    {
+      "name": "Full text audit (normal-430-2)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-375-5)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-430-1)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-375-1)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-430-1)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-375-3)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-375-4)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-375-2)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-430-3)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-430-2)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-430-5)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-430-4)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-375-1)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-430-5)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-375-3)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-430-3)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-375-2)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-430-4)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-375-4)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (strict union proof)",
+      "conclusion": "success"
+    }
+  ],
+  "networkAttempts": 1
+}

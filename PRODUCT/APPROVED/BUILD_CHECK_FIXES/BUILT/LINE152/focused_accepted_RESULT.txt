@@ -1,0 +1,15 @@
+00:15 +148: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revoke while legal open removes exact owned children
+00:15 +149: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 Circle ordinary callback rejects Pause state
+00:15 +150: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revoke while legal open preserves unrelated route
+00:15 +151: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revoke while legal open preserves unrelated route
+00:16 +152: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 Circle ordinary callback rejects departed state
+00:16 +153: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with all sections open
+00:16 +154: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with all sections open
+00:16 +155: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 Circle ordinary callback rejects account state
+00:17 +156: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with signed-in support open
+00:17 +157: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 family Circle both yes does not spend a waiting-send place
+00:17 +158: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 family Circle any no does not spend a waiting-send place
+00:18 +159: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 retained Main reply rejects a changed role
+00:18 +160: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 retained Main reply rejects a changed account
+00:18 +161: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: (tearDownAll)
+00:18 +161: All tests passed!

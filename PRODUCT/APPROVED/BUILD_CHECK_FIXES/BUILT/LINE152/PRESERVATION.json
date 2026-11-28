@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-28T17:06:44.687994+00:00",
+  "staged_snapshots": 7,
+  "staged_raw_exact": true,
+  "line138_working_files": 5,
+  "line138_directory_files": 7,
+  "line138_exact": true,
+  "prior_BUILT_evidence_files": 3691,
+  "prior_BUILT_evidence_exact": true,
+  "SOURCE_and_CI_clean": true,
+  "owned_working_inputs_restored_via": "move exact candidate to held/files, write only owned HEAD baseline bytes; no git restore/reset/checkout/apply, no deletion",
+  "source_taken_at": "2026-11-28T16:56:03.251662+00:00",
+  "source_released_at": "2026-11-28T17:06:45.172746+00:00"
+}

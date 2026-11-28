@@ -1,0 +1,21 @@
+{
+  "snapshot_at": "2026-11-28T17:06:45.329203+00:00",
+  "scope": "count-only exact task cwd; no chat contents",
+  "threads": [
+    {
+      "thread_id": "01a22314-87cc-7720-b7f1-dbedc3562ebb",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "tokens": 7206131,
+      "created_at_ms": 1795884877782
+    },
+    {
+      "thread_id": "01a22315-0f2f-7e71-8676-e03a8a8782ad",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "tokens": 1642194,
+      "created_at_ms": 1795884912437
+    }
+  ],
+  "tokens_total": 8848325
+}

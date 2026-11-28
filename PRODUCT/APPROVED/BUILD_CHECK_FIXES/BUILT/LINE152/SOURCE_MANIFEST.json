@@ -1,0 +1,77 @@
+{
+  "line": 152,
+  "state": "WAITING \u2014 locally checked candidate held; required baseline gate red",
+  "base_commit": "1131bcc3e8da1c300a2fa975bfb67497f6977fc2",
+  "published_source_commit": "a59c711cc9a2c6b1ac87011953730d91fccf4e32",
+  "created_at": "2026-11-28T17:06:06.346087+00:00",
+  "hold_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245",
+  "patch_sha256": "6dd15ff14cd68bc2a4c7b63a30bf1a725b1ffd0c79515e40e7943328f71be958",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "f62a724b1a14e7ba5622f18fe63f20e485039d7464afc4a7b11079780aa8d3c0",
+      "baseline_sha256": "707e0da2db03096bf94b6bf2f9f917f154a1a7a15d00905426fdeb2a3fa26a41",
+      "bytes": 23970,
+      "mode": "0o644"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "sha256": "1534dd47e515944f034a756161d89d6afe4ef7c849291e7d3b18f3e00029f3b9",
+      "baseline_sha256": "12ca78e0634acc8c6c11cc7c8a3f2f61d28ef9b762178fe8a12a3147297e077c",
+      "bytes": 29833,
+      "mode": "0o644"
+    },
+    {
+      "path": "SOURCE/test/support/zyra_store_pf7_fixture.dart",
+      "sha256": "5749be0bfe16e01c49e3e860a2741fce9abebd4b718127426c85fd8ff5fe2708",
+      "baseline_sha256": null,
+      "bytes": 1055,
+      "mode": "0o644"
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart",
+      "sha256": "4abd15996c3bfd0145a424ae83122812cba534b6eedb6b9a1e34648fcf86c919",
+      "baseline_sha256": "ac4e954569ae836ef06ce1f7400202374c99866fe68b4620f0cfacc4326c2e93",
+      "bytes": 8245,
+      "mode": "0o644"
+    },
+    {
+      "path": "SOURCE/test/profile_membership_consistency_test.dart",
+      "sha256": "b87a99bd35b3ce6c6e1dd68b1b470cb67fb954919a387bb3c1e49534bb0ce979",
+      "baseline_sha256": "72cbb07c671d8a6ff046b4b88483ef03f4b93b0afd8f90e333e11eaf035c4154",
+      "bytes": 31991,
+      "mode": "0o644"
+    },
+    {
+      "path": "SOURCE/test/membership_wallet_visual_test.dart",
+      "sha256": "59054e952c485c6045acb403a019dacf493370f51f2cc3d3f20d29484bd7e56c",
+      "baseline_sha256": "64fd56d43fc6b055f36e6acc1a9b263986daed6b6a7336841ebec4475b212d51",
+      "bytes": 36249,
+      "mode": "0o644"
+    },
+    {
+      "path": "SOURCE/test/line151_launch_store_test.dart",
+      "sha256": "beb48ebd052ec00b09043b2ac9869417b178049f90ed7b0b88965a0d945c7019",
+      "baseline_sha256": "2926a8156084605dbb40ced9ed95cadd8b08ff90d34ae9d136dab9e38dd66403",
+      "bytes": 8260,
+      "mode": "0o644"
+    },
+    {
+      "path": "SOURCE/test/visual/line151_store_capture_test.dart",
+      "sha256": "7e1de4813fc51d14105cfdbbb5c1cc9905de3feeadc6f479ef806c9b3fd5459c",
+      "baseline_sha256": "206d5a615aae303dabfefd83d406b37cc223245285a3b3537c96ced74969b7e1",
+      "bytes": 6906,
+      "mode": "0o644"
+    },
+    {
+      "path": "SOURCE/test/visual/line126_remaining_routes_test.dart",
+      "sha256": "b8d9184a449b20233ea0b03b557e95207bfdfe1930539175e2fb1b783b90ef6f",
+      "baseline_sha256": "fa622372072b27c3d096016c6b7774733b272d200ebd38af950fc9e49c7d2328",
+      "bytes": 30011,
+      "mode": "0o644"
+    }
+  ],
+  "candidate_source_commit": null,
+  "implementation_published": false,
+  "reason": "Required CI run46165759973 shards0 and2 failed; line151 QUESTION Q245, no PF7 candidate pushed; no duplicate question."
+}

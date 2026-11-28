@@ -1,0 +1,522 @@
+{
+  "files_checked": 150,
+  "scanner_exit_code": 1,
+  "text_hits": [
+    {
+      "hit": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/pf7_375_1_3_heights.json:1: wording",
+      "disposition": "reviewed false positive",
+      "reason": "Exact canonical area label explicitly required by Founder; fixture/measured data only."
+    },
+    {
+      "hit": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/pf7_430_1_0_heights.json:1: wording",
+      "disposition": "reviewed false positive",
+      "reason": "Exact canonical area label explicitly required by Founder; fixture/measured data only."
+    },
+    {
+      "hit": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/pf7_375_1_0_heights.json:1: wording",
+      "disposition": "reviewed false positive",
+      "reason": "Exact canonical area label explicitly required by Founder; fixture/measured data only."
+    },
+    {
+      "hit": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/pf7_430_1_3_heights.json:1: wording",
+      "disposition": "reviewed false positive",
+      "reason": "Exact canonical area label explicitly required by Founder; fixture/measured data only."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/README.md:91: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/README.md:96: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/membership_wallet_visual_test.dart:533: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/membership_wallet_visual_test.dart:534: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/membership_wallet_visual_test.dart:551: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/membership_wallet_visual_test.dart:564: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/membership_wallet_visual_test.dart:586: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/membership_wallet_visual_test.dart:651: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/membership_wallet_visual_test.dart:685: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart:72: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart:93: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart:94: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart:112: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/test/support/zyra_store_pf7_fixture.dart:17: wording",
+      "disposition": "reviewed false positive",
+      "reason": "Exact canonical area label explicitly required by Founder; fixture/measured data only."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart:668: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/files/SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart:674: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/candidate.patch:585: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing approved member catalogue text/assertion or layout term; no private business material added."
+    },
+    {
+      "hit": "ZYRA/SOURCE/build/held/LINE152/2026-11-28_PF7_AFTER151_Q245/candidate.patch:667: wording",
+      "disposition": "reviewed false positive",
+      "reason": "Exact canonical area label explicitly required by Founder; fixture/measured data only."
+    },
+    {
+      "hit": "ZYRA/PRODUCT/APPROVED/BUILD_QUEUE.md:169: money",
+      "disposition": "reviewed false positive",
+      "reason": "Existing queue content outside152; the owned152note adds no such content."
+    }
+  ],
+  "binary_PNG_false_positives": [
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page1.png",
+      "counts": {
+        "money": 31
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page10.png",
+      "counts": {
+        "money": 33
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page11.png",
+      "counts": {
+        "money": 35
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page12.png",
+      "counts": {
+        "money": 39
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page13.png",
+      "counts": {
+        "money": 45
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page14.png",
+      "counts": {
+        "money": 32
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page2.png",
+      "counts": {
+        "money": 26
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page3.png",
+      "counts": {
+        "money": 41
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page4.png",
+      "counts": {
+        "money": 38
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page5.png",
+      "counts": {
+        "money": 43
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page6.png",
+      "counts": {
+        "money": 41
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page7.png",
+      "counts": {
+        "money": 32
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page8.png",
+      "counts": {
+        "money": 43
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_0_page9.png",
+      "counts": {
+        "money": 39
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page1.png",
+      "counts": {
+        "money": 63
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page10.png",
+      "counts": {
+        "money": 42
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page11.png",
+      "counts": {
+        "money": 52
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page12.png",
+      "counts": {
+        "money": 52
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page13.png",
+      "counts": {
+        "money": 49
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page14.png",
+      "counts": {
+        "money": 52
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page2.png",
+      "counts": {
+        "money": 46,
+        "legal/company": 1
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page3.png",
+      "counts": {
+        "money": 53
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page4.png",
+      "counts": {
+        "money": 55
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page5.png",
+      "counts": {
+        "money": 55
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page6.png",
+      "counts": {
+        "money": 50
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page7.png",
+      "counts": {
+        "money": 52
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page8.png",
+      "counts": {
+        "money": 51
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_375_1_3_page9.png",
+      "counts": {
+        "money": 43
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page1.png",
+      "counts": {
+        "money": 41,
+        "legal/company": 1
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page10.png",
+      "counts": {
+        "money": 46
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page11.png",
+      "counts": {
+        "money": 49
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page12.png",
+      "counts": {
+        "money": 46
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page13.png",
+      "counts": {
+        "money": 37
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page14.png",
+      "counts": {
+        "money": 38
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page2.png",
+      "counts": {
+        "money": 53
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page3.png",
+      "counts": {
+        "money": 38
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page4.png",
+      "counts": {
+        "money": 50
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page5.png",
+      "counts": {
+        "money": 36,
+        "legal/company": 1
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page6.png",
+      "counts": {
+        "money": 46
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page7.png",
+      "counts": {
+        "money": 50
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page8.png",
+      "counts": {
+        "money": 49
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_0_page9.png",
+      "counts": {
+        "money": 49
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page1.png",
+      "counts": {
+        "money": 58
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page10.png",
+      "counts": {
+        "money": 64
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page11.png",
+      "counts": {
+        "money": 55
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page12.png",
+      "counts": {
+        "money": 66
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page13.png",
+      "counts": {
+        "money": 56
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page14.png",
+      "counts": {
+        "money": 66
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page2.png",
+      "counts": {
+        "money": 58
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page3.png",
+      "counts": {
+        "money": 58,
+        "legal/company": 1
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page4.png",
+      "counts": {
+        "money": 74
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page5.png",
+      "counts": {
+        "money": 48
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page6.png",
+      "counts": {
+        "money": 66
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page7.png",
+      "counts": {
+        "money": 57
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page8.png",
+      "counts": {
+        "money": 64
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/store/screens/pf7_430_1_3_page9.png",
+      "counts": {
+        "money": 59
+      },
+      "disposition": "Scanner decoded compressed PNG bytes as text; known generated real-route screenshot, no document data. Secret scan0; actual page content is the fixed sample catalogue."
+    }
+  ],
+  "unresolved_hits": 0,
+  "queue_scope": "Only152note edited; mixed queue not staged or committed.",
+  "source_scope": "Exact nine owned held files and scoped patch scanned."
+}

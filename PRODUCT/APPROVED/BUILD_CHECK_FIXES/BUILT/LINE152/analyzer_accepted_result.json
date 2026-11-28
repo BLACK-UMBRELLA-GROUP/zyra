@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "analyze",
+    "--no-pub"
+  ],
+  "exit_code": 0,
+  "seconds": 10.583
+}

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "test",
+    "--no-pub",
+    "--reporter",
+    "expanded",
+    "test/visual/line126_remaining_routes_test.dart",
+    "--plain-name",
+    "compatibility_store"
+  ],
+  "exit_code": 0,
+  "seconds": 4.169
+}

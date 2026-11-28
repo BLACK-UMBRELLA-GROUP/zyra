@@ -1,0 +1,31 @@
+{
+  "start_pack_bytes": 16204,
+  "start_pack": "success with absolute script path after one relative invocation refusal; no unsafe fallback",
+  "conversation": "new (started16:54 UK)",
+  "source_taken_at": "2026-11-28T16:56:03.251662+00:00",
+  "startup_exception": "User required initial whole short lessons page read; pack printed only dated delta; disclosed, not repeated",
+  "named_reads": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-28_PHONE_PF7.md",
+      "bytes": 1361,
+      "sha256": "d7f6f26f9292c7ec89315b29ae5554c70cf6bf4117807dcf67ee067d346ce0ed"
+    },
+    {
+      "path": "PRODUCT/APPROVED/UNITY_PASS/RECORD/UNITY_PASS_SPEC_CURRENT_VERSION_V7.md",
+      "bytes": 13258,
+      "sha256": "01cde410853f36639855116f3b68146ddfd3e90aafa199cafd730eb8d795de59"
+    },
+    {
+      "path": "PRODUCT/APPROVED/UNITY_PASS/RECORD/LOCK_RECORD.md",
+      "bytes": 3737,
+      "sha256": "50e004163355f69aa5c413d9250d1dd6bdfac3d92ba1d1db392083a867accb3c"
+    },
+    {
+      "path": "PRODUCT/APPROVED/COMPATIBILITY_TOPICS/RECORD/COMPATIBILITY_TOPICS_SPEC_CURRENT_VERSION_V3.md",
+      "bytes": 7795,
+      "sha256": "92d50c0c4b3ad2637f82cd40b94c06f39a21170afa86ab5cea28ae93e4ce9c8e"
+    }
+  ],
+  "prototype": "fixed local V388 scoped UNL_PAGES/AREAS/storeMono only",
+  "prototype_sha256": "c27ab5980ec84bc12448c0aa55946f1e10534e21d24b37b52d3d7f0b39113117"
+}
