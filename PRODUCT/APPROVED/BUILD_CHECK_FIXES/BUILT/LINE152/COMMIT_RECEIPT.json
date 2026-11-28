@@ -1,0 +1,13 @@
+{
+  "evidence_commit": "953ad73f1bad076fa092ec7987e8095a5426039f",
+  "source_candidate_commit": null,
+  "implementation_published": false,
+  "queue152": "WAITING",
+  "required_gate": "baseline red; no PF7 candidate hosted run",
+  "source_and_CI_clean": true,
+  "foreign_staged_snapshot_count": 7,
+  "source_released": true,
+  "next_owner": "coordinator selects next eligible line; future152owner follows MAINTAINER_RESTART.json",
+  "source_patch_sha256": "6dd15ff14cd68bc2a4c7b63a30bf1a725b1ffd0c79515e40e7943328f71be958",
+  "PF7_questions": []
+}

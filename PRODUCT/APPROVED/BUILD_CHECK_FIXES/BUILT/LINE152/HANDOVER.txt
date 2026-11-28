@@ -62,7 +62,7 @@ were written back through normal file operations. No unsupported git writes.
 Seven staged snapshots, five line138working files and all3691priorBUILT
 files remain exact. No source trees or compiled apps copied into evidence.
 Queue152keptWAITING with actual receipt; mixed queue not committed here.
-No unrelated151records pushed. Records-only local commit follows this receipt.
+No unrelated151records pushed. Records-only local evidence commit: 953ad73f1bad076fa092ec7987e8095a5426039f.
 
 MAINTAINER RESTART
 New line152 owner after accepted source/required gate clearance. Verify manifest

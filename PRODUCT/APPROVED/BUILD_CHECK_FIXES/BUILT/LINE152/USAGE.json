@@ -1,12 +1,12 @@
 {
-  "snapshot_at": "2026-11-28T17:06:45.329203+00:00",
+  "snapshot_at": "2026-11-28T17:09:10.874326+00:00",
   "scope": "count-only exact task cwd; no chat contents",
   "threads": [
     {
       "thread_id": "01a22314-87cc-7720-b7f1-dbedc3562ebb",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "tokens": 7206131,
+      "tokens": 8516615,
       "created_at_ms": 1795884877782
     },
     {
@@ -17,5 +17,5 @@
       "created_at_ms": 1795884912437
     }
   ],
-  "tokens_total": 8848325
+  "tokens_total": 10158809
 }
