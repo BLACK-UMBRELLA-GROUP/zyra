@@ -1,6 +1,6 @@
 {
-  "snapshot_at": "2026-11-28T21:44:39.991899+00:00",
-  "scope": "count-only exact owner/helper IDs; no chat content emitted",
+  "snapshot_at": "2026-11-28T22:04:56.263354+00:00",
+  "scope": "count-only exact owner/helper IDs near completion; no chat content emitted",
   "threads": [
     {
       "thread_id": "01a22418-2811-72f0-a263-832a873dc625",
@@ -8,12 +8,12 @@
       "model": "gpt-6.1-sol",
       "effort": "ultra",
       "usage": {
-        "input_tokens": 4180437,
-        "cached_input_tokens": 4059264,
+        "input_tokens": 11254136,
+        "cached_input_tokens": 11120128,
         "cache_write_input_tokens": 0,
-        "output_tokens": 17803,
-        "reasoning_output_tokens": 5091,
-        "total_tokens": 4198240
+        "output_tokens": 57189,
+        "reasoning_output_tokens": 30648,
+        "total_tokens": 11311325
       }
     },
     {
@@ -22,14 +22,14 @@
       "model": "gpt-6.1-sol",
       "effort": "ultra",
       "usage": {
-        "input_tokens": 775052,
-        "cached_input_tokens": 734464,
+        "input_tokens": 1573835,
+        "cached_input_tokens": 1508096,
         "cache_write_input_tokens": 0,
-        "output_tokens": 2577,
-        "reasoning_output_tokens": 207,
-        "total_tokens": 777629
+        "output_tokens": 5252,
+        "reasoning_output_tokens": 642,
+        "total_tokens": 1579087
       }
     }
   ],
-  "total_tokens": 4975869
+  "total_tokens": 12890412
 }

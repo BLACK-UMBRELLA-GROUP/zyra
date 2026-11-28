@@ -1,0 +1,16 @@
+{
+  "source_commit": "8090dd52d96762649179f9d9b329b2002df048d8",
+  "records_commit": "e10622034b9f807b24253a230102443223ba9fe8",
+  "required_run": 46193061527,
+  "required_flutter_shards_green": 3,
+  "all_hosted_jobs_green": 24,
+  "records_diff_verified": "143 owned paths: new FINAL_POST151 receipt plus one added queue152row only",
+  "source_ci_tree_unchanged": true,
+  "staged_raw_snapshots_exact": 7,
+  "LINE138_all_files_exact": 71,
+  "prior_BUILT_evidence_files_exact": 4125,
+  "original_candidate_seals_exact": true,
+  "source_and_records_revision_scan_exit": 0,
+  "records_publication": "push with final companion; source already published",
+  "usage_snapshot": "2026-11-28T22:04:56.263354+00:00"
+}
