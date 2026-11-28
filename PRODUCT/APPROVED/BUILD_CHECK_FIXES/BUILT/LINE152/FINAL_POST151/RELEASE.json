@@ -1,0 +1,14 @@
+{
+  "line": 152,
+  "queue_status": "BUILT",
+  "date": "2026-11-28",
+  "source_commit": "8090dd52d96762649179f9d9b329b2002df048d8",
+  "required_run": 46193061527,
+  "required_success": true,
+  "released_at": "2026-11-28T22:03:06.304858+00:00",
+  "SOURCE_CI_clean": true,
+  "preservation": "seven staged raw blobs, five LINE138 working files/all71 LINE138 files, all4125prior BUILT files and original sealed candidate exact",
+  "old_receipt": "retained exact as historical local hold receipt; FINAL_POST151 is current for accepted merge",
+  "next_owner": "coordinator: separate Founder-present phone/cold-start proof and later queue dispatch",
+  "live": false
+}

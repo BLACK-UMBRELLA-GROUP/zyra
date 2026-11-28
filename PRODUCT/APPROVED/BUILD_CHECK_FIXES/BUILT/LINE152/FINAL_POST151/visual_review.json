@@ -1,0 +1,6 @@
+{
+  "image": "store/screens/pf7_375_1_3_page13.png",
+  "observation": "Actual bundled font page 13 title wraps at whole words; band and 13 / 14 counter legible and inside row; capture is scrolled to row, so top ring is intentionally above viewport. All56 exact row geometry/audit reports pass.",
+  "master": "brief says no separate14row master; existing x02/x03 frame unchanged except lockedPF7 row",
+  "scope": "PF7 sample row only; no whole-page pixel-match or Founder approval claim"
+}

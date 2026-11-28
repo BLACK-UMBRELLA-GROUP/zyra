@@ -1,0 +1,50 @@
+{
+  "analyzer_issues": 0,
+  "focused_pass": 169,
+  "four_role_replay_pass": 4,
+  "actual_raster_pass": 4,
+  "page_size_reports": 56,
+  "audited_text_runs": 1162,
+  "findings": 0,
+  "PNG_count": 56,
+  "geometry": {
+    "pf7_375_1_0_heights": {
+      "height": 108.0,
+      "text_width": 269.0,
+      "counter_width": 36.64599609375,
+      "pages": 14,
+      "runs": 294
+    },
+    "pf7_375_1_3_heights": {
+      "height": 143.0,
+      "text_width": 269.0,
+      "counter_width": 47.11480712890625,
+      "pages": 14,
+      "runs": 280
+    },
+    "pf7_430_1_0_heights": {
+      "height": 80.0,
+      "text_width": 193.35400390625,
+      "counter_width": 36.64599609375,
+      "pages": 14,
+      "runs": 294
+    },
+    "pf7_430_1_3_heights": {
+      "height": 118.0,
+      "text_width": 324.0,
+      "counter_width": 47.11480712890625,
+      "pages": 14,
+      "runs": 294
+    }
+  },
+  "local_whole_app_gate_runs": 0,
+  "hosted_gate": {
+    "run": 46193061527,
+    "head_sha": "8090dd52d96762649179f9d9b329b2002df048d8",
+    "required_success": true,
+    "failed_full_gate_runs": 0,
+    "source_gate_attempts": 1
+  },
+  "raw_observations": "store_replay_observations.json",
+  "supplemental_pass": 38
+}

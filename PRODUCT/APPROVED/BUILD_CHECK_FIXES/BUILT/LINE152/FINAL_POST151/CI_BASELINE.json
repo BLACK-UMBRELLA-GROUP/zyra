@@ -1,0 +1,15 @@
+{
+  "release_commit": "c1daa6d922e06b6cb3052092e1e21b091fbd66af",
+  "tested_app_commit": "8256369c64eebfda6c502bbdb56dc46bb70c0a33",
+  "source_ci_tree_identical_between_release_and_tested_app": true,
+  "run": 46190787732,
+  "conclusion": "success",
+  "required_flutter_shards": [
+    0,
+    1,
+    2
+  ],
+  "all_jobs_green": 24,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46190787732",
+  "verification": "connected GitHub jobs read plus exact run headSha via gh"
+}

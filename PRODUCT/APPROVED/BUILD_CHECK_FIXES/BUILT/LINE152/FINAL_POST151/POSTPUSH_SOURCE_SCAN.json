@@ -1,0 +1,15 @@
+{
+  "command": [
+    "gitleaks",
+    "detect",
+    "--source",
+    ".",
+    "--log-opts=origin/main..HEAD",
+    "--redact",
+    "--no-banner"
+  ],
+  "exit_code": 0,
+  "timestamp": "2026-11-28T21:53:37.387798+00:00",
+  "scope": "source push postcheck; origin/main equals accepted PF7 source commit",
+  "redacted": true
+}

@@ -1,0 +1,29 @@
+{
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "test",
+    "--no-pub",
+    "--reporter",
+    "expanded",
+    "test/zyra_draft_compatibility_store_presentation_test.dart",
+    "test/profile_membership_consistency_test.dart",
+    "test/membership_wallet_visual_test.dart",
+    "test/line151_launch_store_test.dart",
+    "test/zyra_draft_compatibility_route_test.dart",
+    "test/line147_family_introduction_test.dart",
+    "test/line147_admission_test.dart",
+    "test/line147_q227_test.dart",
+    "test/zyra_wordmark_test.dart",
+    "test/zyra_wordmark_colour_test.dart",
+    "test/legal_document_destinations_test.dart",
+    "test/line149_accepted_integration_test.dart",
+    "--dart-define=ZYRA_LINE151_OUTPUT=/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/FINAL_POST151",
+    "--dart-define=ZYRA_LINE152_OUTPUT=/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/FINAL_POST151"
+  ],
+  "cwd": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE",
+  "exit_code": 0,
+  "seconds": 39.181,
+  "timestamp": "2026-11-28T21:41:12.920130+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "reviewer": "independent read-only subagent pf7_review",
+  "base_commit": "c1daa6d922e06b6cb3052092e1e21b091fbd66af",
+  "result": "PASS",
+  "owned_paths": 10,
+  "findings": [],
+  "preserved": [
+    "Q245 Welcome/inactive and output assertions",
+    "Splash/privacy/admission wording",
+    "320/2.0 viewports and valid assertions",
+    "legacy capture flag and output fallback",
+    "paid disclosure, actions, access and legal wording"
+  ],
+  "evidence_review": "PASS: 56 audits,1162 runs,0 findings;56 valid DPR3 PNGs;60 raw role observations; manifest before/after hashes match commits",
+  "receipt_consistency_correction": "Added supplemental_pass38 to machine summary under OA-ZYRA-371"
+}

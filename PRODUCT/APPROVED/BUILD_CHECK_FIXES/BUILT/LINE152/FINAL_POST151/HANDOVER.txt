@@ -1,0 +1,105 @@
+LINE 152 — PF7 FINAL POST-151 — 28 NOV 2026
+
+Current: BUILT in the Founder preview; source committed and pushed.
+Required same-head hosted gate passed.
+Live: no. This is a Founder preview change. No phone or native build ran.
+
+Authority and accepted baseline
+Founder GO and 28 Nov “yes”; queue 152 PF7 brief; UNITY_PASS V7 PF7 correction
+and LOCK 22 record; COMPATIBILITY_TOPICS V3; fixed local V388.
+Trace: OA-ZYRA-371 / DR-ZYRA-276 / DOC-ZYRA-0434 / DOC-ZYRA-0461.
+Pre-lease HEAD: c1daa6d922e06b6cb3052092e1e21b091fbd66af. Its SOURCE/CI tree
+is identical to final Q245 app 8256369c. Required baseline run 46190787732
+passed all three Flutter shards and all 24 jobs.
+PF7 source commit: 8090dd52d96762649179f9d9b329b2002df048d8.
+
+Sealed candidate and current merge
+All nine held files, patch and manifest hashes were verified before edits.
+Patch SHA256: 6dd15ff14cd68bc2a4c7b63a30bf1a725b1ffd0c79515e40e7943328f71be958.
+Manifest SHA256: a0b7e4c5a413fb6d6a97fd1881eeadaabab841a72934685c309674924f33a7ad.
+The original held candidate remains exact. Each PF7 hunk matched unique exact
+context. The capture import/config hunk was reconciled explicitly: retain the
+PF7 fixture, 14-page loop and PF7 evidence names, both capture flags, and
+ZYRA_LINE152_OUTPUT with ZYRA_LINE151_OUTPUT fallback. The launch/store test
+keeps Q245's Welcome, inactive cover and output assertions. Both READMEs now
+say 14 pages while retaining Q245 startup/privacy wording. source_manifest.json
+lists all ten owned paths and their current before/after hashes. No older full
+file overwrote a newer line 151 file.
+
+Behaviour, architecture and boundaries
+The actual store pager shows the exact introduction, Overall 76%, then the
+12 canonical area names in their locked order with the V388 sample bands.
+Existing area/band enums supply the labels. Samples remain fixed local content;
+there is no scoring, member-result load, persistence or server call.
+
+The counter reserves the actual styled “14 / 14” width, including inherited
+letter spacing and tabular figures. It stays on one line. Existing PF3 sizing
+measures the tallest actual title/subtitle pair at the current width and text
+scale. Row height, text column and counter width remain fixed through all
+14 pages and transitions, including 9→10. The measured PF7 row has no clipping,
+ellipsis or unhyphenated word split. Whole words wrap.
+
+The existing caller and pager still own balance, result access, lifetime and
+navigation. Actual actions, paid disclosure, disabled purchase, other visible
+page styles and exact legal wording remain as released. Q245 R1–R5, Splash,
+photo/roster, lease and access guards remain intact. Family, limits, wordmark
+and legal checks retain their valid assertions. Old eight-page expectations
+change only for PF7. Controlled 320/2.0 fixtures retain their geometry and
+assertions, using the prior receipt's bundled Poppins font substitution.
+No new developer control, migration, live data or application-side authority.
+
+Local verification of the exact committed source
+Protected pinned Flutter 3.44.2, --no-pub throughout:
+- Analyzer: zero issues.
+- Twelve focused suites: 169 pass, including eight newer Q245 admission cases.
+- Four supplemental startup/card/limits suites: 38 pass.
+- Actual store replay: four role tests pass; all 14 pages per role.
+- Actual store raster: four tests pass; 56 page/size reports and 56 PNGs.
+- Rendered text: 1,162 audited runs, zero findings.
+
+Heights at width/text scale: 375/1.0 = 108 pt; 375/1.3 = 143 pt;
+430/1.0 = 80 pt; 430/1.3 = 118 pt. Counter widths are 36.645996 pt at 1.0
+and 47.114807 pt at 1.3. Each setting has one row height, text width and counter
+width across all 14 pages. Final “14 / 14” width equals its actual styled
+intrinsic width. Transition height/counter checks pass.
+
+The raster proof uses the protected actual Founder route, real pager, bundled
+fonts and existing auditor. Raw replay retains 60 observations (14 pages plus
+route for each role); it honestly marks direct fixture dimensions separately
+from the four raster settings. The pre-existing raw observation was restored
+exactly. Earlier evidence and raw audit findings were not rewritten. No local
+whole-app gate ran. Exact commands/timings are in the five result receipts.
+
+Independent source and evidence reviews passed. Actual 375/1.3 page 13 was
+visually inspected: whole-word title wrap, band and counter fit. Its screenshot
+is scrolled to the row, so the top ring is above the viewport. The brief names
+no separate row master; this proves the PF7 row against V388, not whole-page
+pixel identity or Founder approval. Coordinator owns the separate later
+Founder-present iPhone cold-start proof from line 151. No installation, signing,
+backend, payment or live action was attempted.
+
+Hosted verification
+PASS: required exact-code run 46193061527 at 8090dd52d96762649179f9d9b329b2002df048d8.
+All three required Flutter shards passed. All 24 jobs passed.
+Records-only CI is not the source gate. CI_RESULT.json lists exact jobs and head.
+
+Preservation and release
+Seven staged raw snapshots, all 71 LINE138 files (including the five working
+files), all 4,125 prior BUILT evidence files and the sealed candidate remain
+exact. Concurrent foreign queue/question edits are retained untouched.
+Only the owned line 152 row may be recorded; line 153 is outside this task.
+The earlier line 152 receipt stays exact as history. This FINAL_POST151 receipt
+is current for this accepted merge.
+No older hold record, raw evidence or PNG entered the source commit.
+SOURCE and .github are clean. Source released 2026-11-28T22:03:06.304858+00:00.
+
+Public checks and next owner
+A: scoped source revision scan zero leaks. B: source's 16 hits were reviewed
+as existing catalogue assertions and the exact locked canonical area name.
+Evidence scan: four canonical-name text hits and 2,714 binary PNG false positives;
+56 PNGs have no text/EXIF metadata. No unresolved material; secret scan zero.
+C: no roadmap completion. D: version unchanged, no release. E: exact locked
+wording retained; other prose neutral. F: both READMEs updated.
+Final changed-file public check completed; scoped revision scan is the pre-push check.
+No new PF7 question or unresolved finding. Coordinator owns separate phone
+delivery, daily-report copy of the five-line task note, and later queue dispatch.

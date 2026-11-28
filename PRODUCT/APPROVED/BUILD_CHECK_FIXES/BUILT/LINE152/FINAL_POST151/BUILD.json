@@ -1,0 +1,15 @@
+{
+  "commit_sha": "8090dd52d96762649179f9d9b329b2002df048d8",
+  "baseline_commit": "c1daa6d922e06b6cb3052092e1e21b091fbd66af",
+  "flutter_version": "3.44.2",
+  "build_mode": "protected Flutter widget/raster tests; no native build",
+  "timestamp": "2026-11-28T21:43:45.875318+00:00",
+  "line": 152,
+  "queue_status": "BUILT",
+  "live": false,
+  "source_manifest": "source_manifest.json",
+  "accepted_at": "2026-11-28T22:03:06.304858+00:00",
+  "source_released_at": "2026-11-28T22:03:06.304858+00:00",
+  "hosted_run": 46193061527,
+  "required_hosted_success": true
+}

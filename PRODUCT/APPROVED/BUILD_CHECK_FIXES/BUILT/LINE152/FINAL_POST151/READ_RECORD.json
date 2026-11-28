@@ -1,0 +1,18 @@
+{
+  "conversation": "new (started 2026-11-28T21:38:12.628Z); source acquisition 2026-11-28T21:39:38.779798+00:00",
+  "start_pack_bytes": 18032,
+  "start_pack": "absolute script succeeded after relative-path refusal",
+  "initial_lessons_read": "whole short page read once as user explicitly required; no repeated whole lessons/MAP/register read",
+  "prescribed_inputs": [
+    "AGENTS.md",
+    "UNITY_PASS V7 PF7 correction and LOCK record",
+    "COMPATIBILITY_TOPICS V3",
+    "fixed local V388 UNL_PAGES/AREAS/storeMono",
+    "line152 old handover and sealed candidate/manifest",
+    "line151 released Q245 test/source baseline"
+  ],
+  "prototype_sha256": "c27ab5980ec84bc12448c0aa55946f1e10534e21d24b37b52d3d7f0b39113117",
+  "candidate_patch_sha256": "6dd15ff14cd68bc2a4c7b63a30bf1a725b1ffd0c79515e40e7943328f71be958",
+  "manifest_sha256": "a0b7e4c5a413fb6d6a97fd1881eeadaabab841a72934685c309674924f33a7ad",
+  "source_taken_at": "2026-11-28T21:39:38.779798+00:00"
+}

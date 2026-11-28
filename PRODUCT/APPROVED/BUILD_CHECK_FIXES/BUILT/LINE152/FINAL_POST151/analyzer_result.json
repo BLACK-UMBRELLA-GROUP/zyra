@@ -1,0 +1,13 @@
+{
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "analyze",
+    "--no-pub"
+  ],
+  "cwd": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE",
+  "exit_code": 0,
+  "seconds": 12.265,
+  "timestamp": "2026-11-28T21:40:34.844994+00:00"
+}

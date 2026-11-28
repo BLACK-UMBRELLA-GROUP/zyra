@@ -1,0 +1,1869 @@
+{
+  "status": "Route observations; the test runner determines completion",
+  "action": "OA-ZYRA-371",
+  "fresh_rebuild": true,
+  "all_dimensions_registered": false,
+  "dimension_scope": "Fixture geometry only; the shared raster audit separately measures the four locked viewport/scale combinations",
+  "observations": [
+    {
+      "state": "store_1",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_2",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_3",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_4",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_5",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_6",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_7",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_8",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_9",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_10",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_11",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_12",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_13",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_14",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "compatibility_store",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_one_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_1",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_2",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_3",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_4",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_5",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_6",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_7",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_8",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_9",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_10",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_11",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_12",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_13",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_14",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "compatibility_store",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_seeker_basic_compatibility_store",
+      "guardian": false,
+      "plan": "Seeker Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_1",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_2",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_3",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_4",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_5",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_6",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_7",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_8",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_9",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_10",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_11",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_12",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_13",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_14",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "compatibility_store",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_one_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian One",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_1",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_2",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_3",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_4",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_5",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_6",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_7",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_8",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_9",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_10",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_11",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_12",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_13",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "store_14",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    },
+    {
+      "state": "compatibility_store",
+      "kind": "shell_route",
+      "group": "line126_remaining_430x932_1.0_guardian_basic_compatibility_store",
+      "guardian": true,
+      "plan": "Guardian Basic",
+      "tab": 4,
+      "pages": [
+        "compatibility_store"
+      ],
+      "logical_size": [
+        430.0,
+        932.0
+      ],
+      "text_scale": 1.0,
+      "presenters": [
+        "ZyraBackNavigationPreview",
+        "ZyraDeveloperTitle",
+        "ZyraDraftCompatibilityStorePresentation",
+        "ZyraFloatingSurface",
+        "ZyraFounderLaunchPageStyle",
+        "ZyraOneJourneyConceptShell",
+        "ZyraPullDownBackScope",
+        "ZyraPullDownCloseCue",
+        "ZyraPurchaseFinePrint",
+        "ZyraShadowScrollView",
+        "ZyraSwipeGesture",
+        "ZyraSwipeTrack",
+        "ZyraTapFeedback"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source_files_checked": 10,
+  "source_hits_reviewed": 16,
+  "evidence_files_checked": 141,
+  "evidence_text_hits": [
+    "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/FINAL_POST151/store/pf7_375_1_0_heights.json:1: wording",
+    "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/FINAL_POST151/store/pf7_375_1_3_heights.json:1: wording",
+    "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/FINAL_POST151/store/pf7_430_1_0_heights.json:1: wording",
+    "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/FINAL_POST151/store/pf7_430_1_3_heights.json:1: wording"
+  ],
+  "text_disposition": "Exact locked canonical name in actual height reports.",
+  "PNG_hits": 2714,
+  "PNG_disposition": "Same56 protected local sample-store PNGs; binary UTF-8 matches, no text/EXIF metadata; reviewed with actual capture provenance and image inspection.",
+  "unresolved": 0,
+  "source_and_evidence_secret_scans": 0,
+  "revision_source_scan": 0,
+  "final_records_revision_scan": "pre-push after records commit",
+  "public_A_F": {
+    "A": "scoped source/evidence zero leaks; final commit revision scan before push",
+    "B": "all source/evidence hits reviewed; no private material",
+    "C": "none",
+    "D": "none",
+    "E": "exact locked area name retained",
+    "F": "both README count descriptions updated"
+  }
+}

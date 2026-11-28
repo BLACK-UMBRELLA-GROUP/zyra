@@ -1,0 +1,459 @@
+{
+  "files_scanned": 136,
+  "text_hits": 4,
+  "text_disposition": "Exact canonical locked area name in four actual geometry reports; required PF7 fixture wording, not a private document.",
+  "binary_PNG_hits": 2714,
+  "binary_disposition": "Public checker reads PNG bytes as UTF-8; random binary matches. All56 generated protected sample-store screenshots contain the locked sample row and existing public catalogue only. No text/EXIF metadata chunks.",
+  "png_checks": [
+    {
+      "file": "store/screens/pf7_375_1_0_page1.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page10.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page11.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page12.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page13.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page14.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page2.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page3.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page4.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page5.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page6.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page7.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page8.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_0_page9.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page1.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page10.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page11.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page12.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page13.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page14.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page2.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page3.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page4.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page5.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page6.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page7.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page8.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_375_1_3_page9.png",
+      "size": [
+        1125,
+        2001
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page1.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page10.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page11.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page12.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page13.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page14.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page2.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page3.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page4.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page5.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page6.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page7.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page8.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_0_page9.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page1.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page10.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page11.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page12.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page13.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page14.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page2.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page3.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page4.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page5.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page6.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page7.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page8.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    },
+    {
+      "file": "store/screens/pf7_430_1_3_page9.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "text_or_exif_chunks": []
+    }
+  ],
+  "unresolved": 0,
+  "secret_scan_exit": 0
+}

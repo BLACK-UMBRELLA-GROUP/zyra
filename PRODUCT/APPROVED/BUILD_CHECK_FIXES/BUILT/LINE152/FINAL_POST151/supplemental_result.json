@@ -1,0 +1,18 @@
+{
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "test",
+    "--no-pub",
+    "--reporter",
+    "expanded",
+    "test/line151_card_rows_test.dart",
+    "test/zyra_startup_routing_test.dart",
+    "test/global_dev_overlay_test.dart",
+    "test/line146_limits_test.dart",
+    "--dart-define=ZYRA_LINE151_OUTPUT=/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/FINAL_POST151"
+  ],
+  "exit_code": 0,
+  "seconds": 20.568
+}

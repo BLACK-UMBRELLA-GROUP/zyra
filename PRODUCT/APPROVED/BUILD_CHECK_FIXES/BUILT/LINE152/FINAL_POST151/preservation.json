@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-11-28T22:03:08.435740+00:00",
+  "staged_snapshots": 7,
+  "staged_raw_exact": true,
+  "line138_all_files": 71,
+  "line138_exact": true,
+  "prior_BUILT_evidence_files": 4125,
+  "prior_BUILT_evidence_exact": true,
+  "sealed_candidate_exact": true,
+  "other_foreign_work_exact": true,
+  "concurrent_foreign_record_changes_left_untouched": [
+    "PRODUCT/APPROVED/BUILD_QUEUE.md",
+    "PRODUCT/APPROVED/QUESTIONS.md"
+  ],
+  "head": "8090dd52d96762649179f9d9b329b2002df048d8"
+}

@@ -1,0 +1,103 @@
+{
+  "files": 10,
+  "hits": [
+    {
+      "path": "README.md",
+      "line": 91,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "README.md",
+      "line": 96,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "line": 668,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "line": 674,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/membership_wallet_visual_test.dart",
+      "line": 533,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/membership_wallet_visual_test.dart",
+      "line": 534,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/membership_wallet_visual_test.dart",
+      "line": 551,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/membership_wallet_visual_test.dart",
+      "line": 564,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/membership_wallet_visual_test.dart",
+      "line": 586,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/membership_wallet_visual_test.dart",
+      "line": 651,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/membership_wallet_visual_test.dart",
+      "line": 685,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart",
+      "line": 72,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart",
+      "line": 93,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart",
+      "line": 94,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart",
+      "line": 112,
+      "kind": "money",
+      "disposition": "unchanged existing app/catalogue/test/readme line; no private business material added"
+    },
+    {
+      "path": "SOURCE/test/support/zyra_store_pf7_fixture.dart",
+      "line": 17,
+      "kind": "wording",
+      "disposition": "exact canonical locked area name required by Founder PF7 brief and COMPATIBILITY_TOPICS V3; app fixture, no private document"
+    }
+  ],
+  "reviewed_false_positives": 16,
+  "unresolved": 0
+}

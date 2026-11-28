@@ -1,0 +1,19 @@
+{
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "test",
+    "--no-pub",
+    "--reporter",
+    "expanded",
+    "--dart-define=ZYRA_LINE152_CAPTURE=true",
+    "test/visual/line151_store_capture_test.dart",
+    "--dart-define=ZYRA_LINE151_OUTPUT=/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/FINAL_POST151",
+    "--dart-define=ZYRA_LINE152_OUTPUT=/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/FINAL_POST151"
+  ],
+  "cwd": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE",
+  "exit_code": 0,
+  "seconds": 69.1,
+  "timestamp": "2026-11-28T21:42:28.913612+00:00"
+}
