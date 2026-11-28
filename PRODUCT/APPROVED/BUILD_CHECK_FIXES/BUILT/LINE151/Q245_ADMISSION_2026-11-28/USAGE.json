@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-11-28T21:33:25.099Z",
+  "usage": {
+    "input_tokens": 15354418,
+    "cached_input_tokens": 15196416,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 42753,
+    "reasoning_output_tokens": 18138,
+    "total_tokens": 15397171
+  },
+  "scope": "Actual root count only; helper/reviewer usage excluded, no estimate"
+}

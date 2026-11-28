@@ -1,0 +1,33 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:01 +1: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:02 +2: Q245 actual profile Compatibility rejects lost visibility
+00:02 +3: Q245 actual profile Compatibility rejects lost origin
+00:03 +4: Q245 actual circle Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:03 +5: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:04 +6: Q245 actual circle Compatibility rejects lost visibility
+00:05 +7: Q245 actual circle Compatibility rejects lost origin
+00:05 +8: LOCK49 ordinary card honors Basic 5 full cap
+00:05 +9: LOCK49 ordinary card honors Basic 5 one free slot
+00:06 +10: LOCK49 ordinary profile honors Basic 5 full cap
+00:06 +11: LOCK49 ordinary profile honors Basic 5 one free slot
+00:06 +12: LOCK49 ordinary circle honors Basic 5 full cap
+00:07 +13: LOCK49 ordinary circle honors Basic 5 one free slot
+00:07 +14: LOCK49 ordinary card honors One 20 full cap
+00:07 +15: LOCK49 ordinary card honors One 20 one free slot
+00:08 +16: LOCK49 ordinary profile honors One 20 full cap
+00:08 +17: LOCK49 ordinary profile honors One 20 one free slot
+00:08 +18: LOCK49 ordinary circle honors One 20 full cap
+00:09 +19: LOCK49 ordinary circle honors One 20 one free slot
+00:09 +20: LOCK49 Circle ordinary callback rejects Pause state
+00:09 +21: LOCK49 Circle ordinary callback rejects Block state
+00:10 +22: LOCK49 Circle ordinary callback rejects departed state
+00:10 +23: LOCK49 Circle ordinary callback rejects covered state
+00:10 +24: LOCK49 Circle ordinary callback rejects account state
+00:11 +25: LOCK49 family Circle both yes does not spend a waiting-send place
+00:11 +26: LOCK49 family Circle any no does not spend a waiting-send place
+00:11 +27: LOCK49 retained Main reply rejects a changed role
+00:12 +28: LOCK49 retained Main reply rejects a changed account
+00:12 +29: (tearDownAll)
+00:12 +29: All tests passed!

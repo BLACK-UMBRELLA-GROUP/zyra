@@ -1,0 +1,184 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: MappedIterable<Element, ZyraDraftCompatibilityPresentation>:[
+            ZyraDraftCompatibilityPresentation:ZyraDraftCompatibilityPresentation
+          ]
+Revoked sample admission must supply no fixture data. Remaining presentations: Noor,
+unverifiedViewer=false
+
+When the exception was thrown, this was the stack:
+#4      main.expectNoCompatibilityIdentity (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart:254:5)
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart:328:9)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart line 254
+The test description was:
+  Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account
+  sample lease
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease [E]
+  Test failed. See exception logs above.
+  The test description was: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+  
+00:01 +0 -1: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: MappedIterable<Element, ZyraDraftCompatibilityPresentation>:[
+            ZyraDraftCompatibilityPresentation:ZyraDraftCompatibilityPresentation
+          ]
+Revoked sample admission must supply no fixture data. Remaining presentations: Noor,
+unverifiedViewer=false
+
+When the exception was thrown, this was the stack:
+#4      main.expectNoCompatibilityIdentity (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart:254:5)
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart:328:9)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart line 254
+The test description was:
+  Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account
+  sample lease
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -2: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease [E]
+  Test failed. See exception logs above.
+  The test description was: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+  
+00:02 +0 -2: Q245 actual profile Compatibility rejects lost visibility
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: MappedIterable<Element, ZyraDraftCompatibilityPresentation>:[
+            ZyraDraftCompatibilityPresentation:ZyraDraftCompatibilityPresentation
+          ]
+Revoked sample admission must supply no fixture data. Remaining presentations: Noor,
+unverifiedViewer=false
+
+When the exception was thrown, this was the stack:
+#4      main.expectNoCompatibilityIdentity (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart:254:5)
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart:368:9)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart line 254
+The test description was:
+  Q245 actual profile Compatibility rejects lost visibility
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -3: Q245 actual profile Compatibility rejects lost visibility [E]
+  Test failed. See exception logs above.
+  The test description was: Q245 actual profile Compatibility rejects lost visibility
+  
+00:03 +0 -3: Q245 actual profile Compatibility rejects lost origin
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: false
+  Actual: <true>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart:367:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart line 367
+The test description was:
+  Q245 actual profile Compatibility rejects lost origin
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -4: Q245 actual profile Compatibility rejects lost origin [E]
+  Test failed. See exception logs above.
+  The test description was: Q245 actual profile Compatibility rejects lost origin
+  
+00:03 +0 -4: Q245 actual circle Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:04 +1 -4: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:05 +2 -4: Q245 actual circle Compatibility rejects lost visibility
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: MappedIterable<Element, ZyraDraftCompatibilityPresentation>:[
+            ZyraDraftCompatibilityPresentation:ZyraDraftCompatibilityPresentation
+          ]
+Revoked sample admission must supply no fixture data. Remaining presentations: Noor,
+unverifiedViewer=false
+
+When the exception was thrown, this was the stack:
+#4      main.expectNoCompatibilityIdentity (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart:254:5)
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart:368:9)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart line 254
+The test description was:
+  Q245 actual circle Compatibility rejects lost visibility
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +2 -5: Q245 actual circle Compatibility rejects lost visibility [E]
+  Test failed. See exception logs above.
+  The test description was: Q245 actual circle Compatibility rejects lost visibility
+  
+00:05 +2 -5: Q245 actual circle Compatibility rejects lost origin
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+'package:flutter/src/widgets/navigator.dart': Failed assertion: line 5699 pos 12:
+'route._isInstalledIn(this)': is not true.
+
+When the exception was thrown, this was the stack:
+#2      NavigatorState.removeRoute (package:flutter/src/widgets/navigator.dart:5699:12)
+#3      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart:360:35)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from class _AssertionError and package:stack_trace)
+
+The test description was:
+  Q245 actual circle Compatibility rejects lost origin
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +2 -6: Q245 actual circle Compatibility rejects lost origin [E]
+  Test failed. See exception logs above.
+  The test description was: Q245 actual circle Compatibility rejects lost origin
+  
+00:06 +2 -6: (tearDownAll)
+00:06 +2 -6: Some tests failed.
+
+Failing tests:
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility rejects lost origin
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility rejects lost visibility
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+  ... and 2 more

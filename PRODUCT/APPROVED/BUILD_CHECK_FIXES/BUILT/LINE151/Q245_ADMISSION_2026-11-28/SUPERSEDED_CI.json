@@ -1,0 +1,7 @@
+{
+  "id": 46190314923,
+  "head_sha": "cf604e23740d5775ad1d28334a187730e6cf38c3",
+  "status": "completed",
+  "conclusion": "cancelled",
+  "disposition": "Cancelled by final corrected source push; not a failed gate and not final acceptance."
+}

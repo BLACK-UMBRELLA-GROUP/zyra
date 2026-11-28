@@ -1,0 +1,20 @@
+{
+  "conversation": "new; started 2026-11-28 21:06:42 UK",
+  "authority": "Founder ongoing GO; Q245 ANSWERED R1-R5; narrow existing-lock R3/R4 follow-up, no new design",
+  "start_pack_bytes": 18810,
+  "startup": "Absolute start_pack invocation succeeded after relative invocation retained parent components and was refused. User explicitly required the full short lessons file before work; read once.",
+  "reads": [
+    "ZYRA AGENTS and prescribed bounded start pack",
+    "Exact Q245 answer and line151 queue row",
+    "Original phone batch1 brief",
+    "Newest Q245_RESTART HANDOVER and task note",
+    "FULL_PROFILE V2 unverified rule and COMPATIBILITY_TOPICS V3 28Nov addendum, relevant sections",
+    "Existing sample admission/caller APIs and actual route harness",
+    "Accepted focused command, preservation and CI receipts",
+    "Implementation handover standard and ZYRA rules"
+  ],
+  "scope": "Only sample Compatibility helper, route harness and two README paragraphs; all other source/native/CI/store inputs unchanged.",
+  "bounded_owner": "6 hours or3 failed full hosted gates; no failed full hosted gate, one superseded push run and one final exact-head run; no full local app gate",
+  "known_tool_iterations": "Stopped an inefficient preservation loop before mutation and used exact-path capture. Stopped an invalid multiple-path directory scanner invocation; corrected to exact-file stdin scans and scoped commit range scans, all clean. Public-hit expected count corrected to validate actual matching raw lines rather than assume a progress-log count.",
+  "timestamp": "2026-11-28T21:26:09.267350+00:00"
+}

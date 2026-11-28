@@ -1,0 +1,68 @@
+{
+  "source_commit": "8256369c64eebfda6c502bbdb56dc46bb70c0a33",
+  "analyzer": {
+    "issues": 0,
+    "duration_seconds": 11.4,
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "raw": "final_analyzer.log"
+  },
+  "focused": {
+    "files": 33,
+    "passed": 632,
+    "failed": 0,
+    "new_route_regressions": 8,
+    "raw": "final_focused.log",
+    "command_record": "final_focused.json"
+  },
+  "baseline": {
+    "source": "0b9a7eddde8f341dae3fafb4c4d7043b0a793cc7",
+    "passed": 2,
+    "failed": 6,
+    "raw": "baseline_route.log",
+    "confirmed_failure": "Actual unverified Introductions route retained Noor with unverifiedViewer=false after same-account clear. Initial blurred portrait and disabled zero-Unlock action passed before clear.",
+    "test_tool_fault": "One of the six baseline failures was Circle origin removal via the outer navigator. Corrected the harness to use its actual captured nested Navigator before final focused checks; no assertion relaxed."
+  },
+  "independent_review": {
+    "result": "PASS",
+    "scope": "Opening lease, active original route, existing child-valid caller predicate, person visibility gate fixtures and retained actions. R2, universal R3, PF7 and other source unchanged."
+  },
+  "full_local_app_gate_runs": 0,
+  "fresh_failed_full_hosted_runs": 0,
+  "prior_rasters": "Unchanged accepted Q245_RESTART captures and raw reports retained; no visual change in admitted route. Existing focused visual suites pass.",
+  "public_source": {
+    "secrets": "4 exact files stdin scanned zero; exact one-commit pre/post-push range zero",
+    "private_material": "2 unchanged README locked purchase-label references at86/91; reviewed false positives, no new monetary values or private material"
+  },
+  "preservation": "7 staged blobs and5 line138 working hashes exact; source/owned index clean",
+  "remaining_phone": "Real iPhone cold-start PENDING for later Founder-present update per Q245; no phone/native/signing/install/live action",
+  "retained_callback": {
+    "passed": 29,
+    "failed": 0,
+    "raw": "retained_callback.log",
+    "reason": "Move existing foreground/mounted check before original-route lookup; invoke retained real callback after revoked visibility/origin."
+  },
+  "superseded_hosted": {
+    "id": 46190314923,
+    "head_sha": "cf604e23740d5775ad1d28334a187730e6cf38c3",
+    "status": "completed",
+    "required": "canonical push-triggered exact-head check, one attempt",
+    "disposition": "Superseded by final callback lookup ordering correction, not an accepted final gate. No red hosted retry.",
+    "conclusion": "cancelled"
+  },
+  "hosted": {
+    "id": 46190787732,
+    "head_sha": "8256369c64eebfda6c502bbdb56dc46bb70c0a33",
+    "status": "completed",
+    "conclusion": "success",
+    "required_shards": 3,
+    "all_jobs": 24,
+    "run_attempt": 1
+  },
+  "public_records": "PUBLIC_REVIEW.json lists reviewed raw test-name false positives; no unresolved finding"
+}

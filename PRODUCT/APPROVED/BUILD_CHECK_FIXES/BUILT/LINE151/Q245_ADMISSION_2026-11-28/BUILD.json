@@ -1,0 +1,9 @@
+{
+  "source_commit": "8256369c64eebfda6c502bbdb56dc46bb70c0a33",
+  "flutter_version": "3.44.2",
+  "build_mode": "Widget tests only; no native build",
+  "timestamp": "2026-11-28T21:33:25.069436+00:00",
+  "live": false,
+  "hosted": "PASS; final run 46190787732, all3 required shards and24 jobs successful",
+  "evidence": "Text/JSON/raw test logs; no compiled product or source copy"
+}

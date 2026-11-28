@@ -1,4 +1,14 @@
-CURRENT — Q245 R1–R5 RESTART, 28 NOV 2026
+CURRENT — Q245 R3/R4 SAMPLE ADMISSION REPAIR, 28 NOV 2026
+
+BUILT (Preview). Final source 8256369c64eebfda6c502bbdb56dc46bb70c0a33; run 46190787732 passed all 3 required shards and all 24 jobs. Protected analyzer 0; 632 focused tests pass, including 8 actual Introductions/Circle regressions and retained callbacks.
+
+Current complete handover and exact proof: Q245_ADMISSION_2026-11-28/HANDOVER.txt. Sample Compatibility withdraws fixture identities, portraits and controls when opening lease, active origin, existing caller admission or person visibility ends. Valid verified and unverified privacy, zero Unlocks, universal R3 and configured Splash remain.
+
+Seven unrelated staged entries and five line 138 working files preserved exactly. Only 151 becomes BUILT again; source/index released to coordinator for 152. Real-iPhone cold start stays PENDING for the later Founder-present update under Q245/OA-ZYRA-317. No native/sign/phone/install/live/local dependency-download action. Live: no.
+
+--- Prior accepted handover (historical; superseded above) ---
+
+Previous accepted Q245 R1–R5 restart, 28 NOV 2026
 
 BUILT (Preview). App source 0f18f7a8341ae53edd022d4b741acd7c25d8a142; required hosted run 46187073555 succeeded on all three shards (8,193 pass / 251 skip / 0 fail). Analyzer 0; 624 focused + 10 raster tests; 56 strict reports / 1,054 text runs / zero findings.
 
@@ -33,7 +43,7 @@ entitlements and stale-action checks kept. Only sample callers supply fictional
 families; shared/live defaults invent no identities.
 
 FILES AND BOUNDARIES
-SOURCE_MANIFEST.json lists all32app/README paths/hashes. Shared compatibility
+SOURCE_MANIFEST.json lists all 32app/README paths/hashes. Shared compatibility
 renderers are display-only; shell/access-store owns result, wallet, role/account
 and callback lifetime. New sample helper admits only canonical sample objects.
 No migrations, backend, payments, live accounts or deployment.

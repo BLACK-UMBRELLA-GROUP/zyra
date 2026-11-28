@@ -1,0 +1,23 @@
+{
+  "source_commit": "8256369c64eebfda6c502bbdb56dc46bb70c0a33",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "b8b788ed29f3fb97a1c4670dbecdd9a7001b7a2df7f00d695366ad9a7e7590fc"
+    },
+    {
+      "path": "SOURCE/README.md",
+      "sha256": "dcfe214b5972ab07f24deb248691657d6ffdd1dc09f855246c5c746706d067ee"
+    },
+    {
+      "path": "SOURCE/lib/screens/connections/zyra_sample_activity.dart",
+      "sha256": "798b03dafc76ff8bb66f76c107c4195d4ae4973186756f0d6ee7507d54f72b60"
+    },
+    {
+      "path": "SOURCE/test/line147_admission_test.dart",
+      "sha256": "fadd0095e5beccc1f25908d5e059eb86566a0b8e2d53e6c992d12b58d844295a"
+    }
+  ],
+  "other_source_unchanged": true,
+  "base": "0b9a7eddde8f341dae3fafb4c4d7043b0a793cc7"
+}

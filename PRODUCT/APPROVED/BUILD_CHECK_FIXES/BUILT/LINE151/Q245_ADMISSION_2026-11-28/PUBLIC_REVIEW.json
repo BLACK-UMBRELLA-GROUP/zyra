@@ -1,0 +1,25 @@
+{
+  "source_files": 4,
+  "source_fable_hits": 2,
+  "source_disposition": "Unchanged root README lines86/91 describe locked purchase labels without values or private material; reviewed false positives. App/test authored changes have zero hits.",
+  "record_files": 20,
+  "record_fable_exit": 1,
+  "record_hits": 25,
+  "record_disposition": "Every hit checked against the exact raw line: progress names for catalog prices or the existing Circle Family price legal-return test. No values or private commercial content. Reviewed false positives; raw logs retained.",
+  "record_secret_scan_exit": 0,
+  "source_exact_file_secret_scans": "4 files clean",
+  "source_range_scans": "Both scoped source commits pre/post-push clean",
+  "C": "No roadmap row completed",
+  "D": "No version change",
+  "E": "Neutral authored prose; locked app labels retained",
+  "F": "Both READMEs updated",
+  "timestamp": "2026-11-28T21:19:17.064357+00:00",
+  "final": {
+    "files": 32,
+    "fable_exit": 1,
+    "reviewed_hits": 28,
+    "secret_exit": 0,
+    "queue_changed_row_hits": 0,
+    "queue_other_lines": "byte-preserved; existing non-owned register hits remain outside this scoped task"
+  }
+}

@@ -1,0 +1,27 @@
+LINE 151 — Q245 R3/R4 SAMPLE ADMISSION REPAIR — 28 NOV 2026
+
+Current: BUILT (Preview). Final required exact-head hosted run 46190787732 passed all three required shards and all 24 jobs, attempt 1. Source 8256369c64eebfda6c502bbdb56dc46bb70c0a33; final canonical push run 46190787732, attempt 1.
+
+Authority: ongoing Founder GO, line151 phone batch1 brief, Q245 ANSWERED R1–R5 and existing LOCK22/27/41 plus SIGN_UP V2. The confirmed admission defect is covered by OA-ZYRA-371/317; DR-ZYRA-276. No design change.
+
+Confirmed defect and repair
+The real Founder My ZYRA → Introductions → Noor → View profile → Compatibility route initially blurred the other portrait and disabled its zero-Unlock action. Clearing the same-account sample lease while the child stayed open left old code supplying Noor with unverifiedViewer=false. baseline_route.log retains this reproduction. Circle already withdrew on clear through its caller; its valid controls, visibility and origin lifetime remain covered.
+_sampleCompatibility now captures the opening generation and original active profile route. The existing foreground/mounted check runs before reading the original route, so a retained callback from a disposed profile exits safely. At opening and every sample rebuild it requires that context mounted, that route still active, the original sample lease current, the existing child-valid caller predicate and the person visible. Failed admission returns the adjacent _SampleBack before any fixture photo, name, roster or score is supplied. Retained actions use the same predicate. No automatic pop is added.
+Introductions retains present; Circle retains available and its owned navigator admission. A profile remains active beneath its own child, so using isCurrent here would reject valid navigation. Verified admitted routes stay clear; still-admitted unverified routes retain Gaussian 14 blur, first name and initial/relation masking. Balance stays 0, Reveal/Get more stay disabled, existing disclosure and account/role guards remain. The shared universal revealed reader, configured first-frame Splash, PF2/3/5 and exact eight original store examples are unchanged. PF7/line 152 and line 153 are excluded.
+
+Files and data boundaries
+SOURCE/lib/screens/connections/zyra_sample_activity.dart changes only the sample Compatibility helper. SOURCE/test/line147_admission_test.dart adds 8 actual route regressions using the existing panel fixture authority. Both READMEs describe withdrawal. source_manifest.json contains exact hashes. No persistence, server contract, migration, package, native configuration or product copy changes. All traffic in the route harness is synthetic and intercepted.
+
+Measured locally
+Protected pinned Flutter 3.44.2; --no-pub analyzer 0; 632 passes in 33 focused files including the 8 new actual Introductions/Circle cases and retained callback invocation after revocation, prior Q245/R2 navigation, disclosure, zero-Unlock and visual suites. The baseline is 2 passed / 6 failed; one failure is an origin-test navigator mistake corrected in the working test before final checks. Final focused suite has 0 failures. Independent source/test review PASS before commit. No whole-app local gate, new raster corpus gate, auditor or threshold change. Accepted prior raw/capture evidence remains in Q245_RESTART_2026-11-28; its report-only 980 findings remain open in the existing audit workstream, not erased or claimed zero here.
+
+Preservation and delivery
+All 7 unrelated staged entries and 5 line138 working hashes match the incoming preservation receipt. Only the 4 owned app/test/README paths entered the source commit. SOURCE/.github outside those paths is byte-identical to 0b9a7edd. Pre/post-push range scans and exact-file source scans report 0 leaks; two unchanged root README purchase-label matches are reviewed false positives. Task record scans are complete with reviewed test-name false positives and zero secret findings. Final hosted proof is in FINAL_CI.json.
+Real-iPhone cold-start proof remains PENDING for the later Founder-present update under Q245/OA-ZYRA-317. No native build, signing, install, phone, live call or local dependency download occurred. Members do not receive these preview changes yet. Live: no.
+
+Next owner
+Only line 151 is BUILT again. Source and the owned index are released after the scoped records publication; coordinator takes independent line 152 immediately. No records-only CI wait.
+
+Hosted history: initial source cf604e23 triggered run 46190314923. Final review moved the existing mounted/foreground guard before route lookup and strengthened retained-callback assertions. Final analyzer and all 632 focused tests passed again. Source 8256369c supersedes the initial run; no red hosted run is retried. Both local raw runs are retained.
+
+Final verification 2026-11-28T21:33:25.069436+00:00: all required software checks green. Full workflow24 jobs succeeded; this is not a product-wide zero-findings assertion. Prior raw reports remain intact. The final corrected head had one hosted run; the earlier run is explicitly superseded/cancelled.

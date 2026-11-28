@@ -1,0 +1,819 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: AuthChangeEvent.initialSession joins the route refresh without losing its result
+00:00 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: AuthChangeEvent.signedIn joins the route refresh without losing its result
+00:00 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: a different member removes the old member’s complete route stack
+00:00 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: member Introductions navigation retains route epochs without developer dispatch
+00:01 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: an auth stream error clears authority and removes guarded routes
+ZYRA Developer Access authorization cleared after an auth stream failure.
+00:01 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:01 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+ZYRA: fetchCandidates — 0 male candidates match.
+00:01 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:02 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:02 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:02 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:02 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:02 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:02 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+00:02 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: explicit centreDraw keeps the shared 3.05s lifecycle
+00:02 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with reduced motion
+00:02 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with reduced motion
+00:02 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with reduced motion
+00:02 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with reduced motion
+00:02 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with reduced motion
+ZYRA: fetchCandidates — 0 male candidates match.
+00:02 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: hung profile read recovers and late response cannot hydrate the account
+ZYRA resolveHome failed [ZY-IWTO] (TimeoutException) — recovery page required.
+00:03 +32: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:03 +33: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: timed-out subscription response cannot later publish a paid plan
+ZYRA plan fetch failed (TimeoutException).
+00:03 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +36: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +37: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +38: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +39: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +40: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +41: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +41: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: account change during /rest/v1/rpc/zyra_my_onboarding_progress cannot publish or return old state
+ZYRA: own onboarding photos could not be restored — Bad state: Account changed.
+ZYRA decision hydration did not complete for its account.
+00:03 +42: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +43: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +43: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: late background decisions cannot erase the next account’s choices
+ZYRA decision hydration did not complete for its account.
+00:03 +44: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all eight included pages keep height at 375.0 scale 1.0
+00:03 +45: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:03 +46: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:03 +47: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:03 +48: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +49: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +50: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +51: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +52: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +53: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +54: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +55: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +56: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +57: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +58: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +59: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +60: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +61: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +62: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +63: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +64: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +65: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +66: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +67: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +67: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: healthy same-owner events do not restart routing
+ZYRA: fetchCandidates — 0 male candidates match.
+00:04 +67: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:04 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: AuthChangeEvent.tokenRefreshed recovers a same-owner stream failure once
+ZYRA: fetchCandidates — 0 male candidates match.
+00:05 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: returning member hydrates the first photo before opening Profile
+ZYRA: unlock auth lifetime could not be confirmed.
+00:05 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: AuthChangeEvent.tokenRefreshed recovers a same-owner stream failure once
+ZYRA route failed [ZY-L7ZS] (ClientException).
+00:05 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:05 +69: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:05 +70: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:05 +70: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: AuthChangeEvent.tokenRefreshed recovers a same-owner stream failure once
+ZYRA: fetchCandidates — 0 male candidates match.
+00:05 +71: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:05 +72: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:05 +73: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:05 +74: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:05 +74: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: AuthChangeEvent.signedIn recovers a same-owner stream failure once
+ZYRA: fetchCandidates — 0 male candidates match.
+00:05 +74: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: returning member hydrates the first photo before opening Profile
+ZYRA: unlock auth lifetime could not be confirmed.
+00:05 +74: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: AuthChangeEvent.signedIn recovers a same-owner stream failure once
+ZYRA route failed [ZY-FG7J] (ClientException).
+ZYRA: fetchCandidates — 0 male candidates match.
+00:06 +75: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:06 +76: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:06 +76: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: fast retry failure changes words on the same AuthGate page
+ZYRA: fetchCandidates — 0 male candidates match.
+00:06 +76: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: returning member hydrates the first photo before opening Profile
+ZYRA: unlock auth lifetime could not be confirmed.
+00:06 +76: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: fast retry failure changes words on the same AuthGate page
+ZYRA route failed [ZY-K77O] (ClientException).
+ZYRA resolveHome failed [ZY-0NBH] (PostgrestException) — recovery page required.
+ZYRA route failed [ZY-0NBH] (PostgrestException).
+00:06 +77: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:06 +78: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:06 +78: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: Help returns to the same AuthGate error without retrying
+ZYRA: fetchCandidates — 0 male candidates match.
+00:06 +79: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:06 +79: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: returning member hydrates the first photo before opening Profile
+ZYRA: unlock auth lifetime could not be confirmed.
+00:06 +79: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: Help returns to the same AuthGate error without retrying
+ZYRA route failed [ZY-19U8] (ClientException).
+00:06 +80: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:06 +81: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +82: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +83: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +83: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: non-success and wrong-session events keep recovery held
+ZYRA: fetchCandidates — 0 male candidates match.
+00:07 +83: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: returning member hydrates the first photo before opening Profile
+ZYRA: unlock auth lifetime could not be confirmed.
+00:07 +83: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: non-success and wrong-session events keep recovery held
+ZYRA route failed [ZY-77RO] (ClientException).
+00:07 +83: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +84: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +85: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +86: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +87: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +88: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +89: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +90: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +91: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +91: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: replacement owner routes itself and old callbacks stay inert
+ZYRA: fetchCandidates — 0 male candidates match.
+00:07 +92: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +93: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +94: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +95: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +95: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: returning member hydrates the first photo before opening Profile
+ZYRA: unlock auth lifetime could not be confirmed.
+00:07 +96: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +96: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: replacement owner routes itself and old callbacks stay inert
+ZYRA route failed [ZY-5VAF] (ClientException).
+ZYRA: fetchCandidates — 0 male candidates match.
+00:08 +97: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +98: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +99: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +99: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: disposed recovery ignores later events and retained actions
+ZYRA: fetchCandidates — 0 male candidates match.
+00:08 +100: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +100: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: returning member hydrates the first photo before opening Profile
+ZYRA: unlock auth lifetime could not be confirmed.
+00:08 +100: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: disposed recovery ignores later events and retained actions
+ZYRA route failed [ZY-3F4F] (ClientException).
+00:08 +101: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +102: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +103: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +103: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: recovery still requires fresh proof and cannot admit preview
+ZYRA route failed [ZY-EXDG] (ZyraPreviewAuthorizationException).
+00:08 +103: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: returning member hydrates the first photo before opening Profile
+ZYRA: unlock auth lifetime could not be confirmed.
+00:08 +103: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/auth_gate_recovery_test.dart: recovery still requires fresh proof and cannot admit preview
+ZYRA route failed [ZY-0MB4] (ClientException).
+00:08 +104: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +105: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +106: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +107: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +108: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +109: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +110: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:08 +111: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +112: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +113: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +114: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +115: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +116: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +117: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +118: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +119: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +120: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +121: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +122: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +123: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +124: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +125: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +126: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +126: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/startup_preparation_handoff_test.dart: denied refresh during quiet waiting never commits
+ZYRA route failed [ZY-AZG2] (ZyraPreviewAuthorizationException).
+00:09 +127: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:09 +127: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/startup_preparation_handoff_test.dart: refresh timeout during quiet waiting never commits
+ZYRA route failed [ZY-AZG2] (ZyraPreviewAuthorizationException).
+00:09 +128: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:10 +128: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/startup_preparation_handoff_test.dart: proof retraction during quiet waiting never commits
+ZYRA route failed [ZY-AZG2] (ZyraPreviewAuthorizationException).
+00:10 +129: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:10 +129: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/startup_preparation_handoff_test.dart: slow startup background withdrawal restarts fresh without replaying splash
+ZYRA route failed [ZY-AZG2] (ZyraPreviewAuthorizationException).
+00:10 +130: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:10 +131: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/startup_preparation_handoff_test.dart: initial hidden mount preserves the first foreground cold splash
+00:10 +131: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: denied preview opens one error without a card or member traffic
+ZYRA route failed [ZY-APB7] (ZyraPreviewAuthorizationException).
+00:10 +132: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: denied preview opens one error without a card or member traffic
+00:10 +132: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/startup_preparation_handoff_test.dart: interrupted startup at 500ms moving returns quietly while fresh authorization remains pending
+ZYRA route failed [ZY-AZG2] (ZyraPreviewAuthorizationException).
+00:10 +133: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/startup_preparation_handoff_test.dart: interrupted startup at 500ms moving returns quietly while fresh authorization remains pending
+00:10 +134: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:10 +134: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/startup_preparation_handoff_test.dart: interrupted startup at 3051ms moving returns quietly while fresh authorization remains pending
+ZYRA route failed [ZY-AZG2] (ZyraPreviewAuthorizationException).
+00:10 +135: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:10 +135: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/startup_preparation_handoff_test.dart: interrupted startup at 500ms still returns quietly while fresh authorization remains pending
+ZYRA route failed [ZY-AZG2] (ZyraPreviewAuthorizationException).
+00:10 +135: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:10 +136: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:10 +136: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/startup_preparation_handoff_test.dart: interrupted startup at 3051ms still returns quietly while fresh authorization remains pending
+ZYRA route failed [ZY-AZG2] (ZyraPreviewAuthorizationException).
+00:10 +136: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+ZYRA resolveHome failed [ZY-698T] (PostgrestException) — recovery page required.
+ZYRA route failed [ZY-698T] (PostgrestException).
+00:11 +137: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +138: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +139: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +140: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +141: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +142: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +143: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +144: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+ZYRA: fetchCandidates — 0 male candidates match.
+00:11 +145: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +146: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +147: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +148: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +149: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+ZYRA: fetchCandidates — 0 male candidates match.
+00:11 +150: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+00:11 +151: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+00:11 +152: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+00:11 +153: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+00:11 +154: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+00:11 +155: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+00:12 +156: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+00:12 +157: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+00:12 +158: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+00:12 +159: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: Overall and band-only areas use the locked presentation
+00:12 +160: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: Overall and band-only areas use the locked presentation
+00:13 +161: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +162: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +163: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +164: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +165: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +166: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +167: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +168: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +169: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +170: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +171: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +172: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +173: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +174: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +175: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +176: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:13 +177: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +178: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +179: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +180: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +181: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +182: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +183: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +184: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +185: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +186: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +187: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +188: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +189: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +190: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +191: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +192: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +193: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +194: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +195: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +196: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:14 +197: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:15 +198: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:15 +199: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: one action opens the fixed Halo reader once and keeps the peer selected
+00:15 +200: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: all My ZYRA presets include LOCK 34 setup continuation where required
+00:15 +201: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: all My ZYRA presets include LOCK 34 setup continuation where required
+00:15 +202: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: all My ZYRA presets include LOCK 34 setup continuation where required
+00:16 +203: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: all My ZYRA presets include LOCK 34 setup continuation where required
+00:16 +204: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: all My ZYRA presets include LOCK 34 setup continuation where required
+00:16 +205: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: global account store never targets the last browsed peer
+00:16 +205: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: missing membership uses local Seeker One and Clear returns to it
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:16 +206: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: missing membership uses local Seeker One and Clear returns to it
+00:16 +207: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: missing membership uses local Seeker One and Clear returns to it
+00:17 +208: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: missing membership uses local Seeker One and Clear returns to it
+00:17 +209: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: missing membership uses local Seeker One and Clear returns to it
+00:17 +210: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: normal phone Size(375.0, 812.0) fits scores and the full Halo focus catalogue without scrolling
+00:17 +211: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:17 +212: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:17 +213: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +214: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +215: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +216: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +217: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +218: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +219: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +220: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +221: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +222: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +223: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +224: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +225: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +226: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +227: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +228: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +229: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:18 +230: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart: balance 0 and membership One=false, default three and catalog prices
+00:18 +231: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart: balance 0 and membership One=false, default three and catalog prices
+00:18 +232: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:18 +233: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:18 +234: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +235: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +236: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +237: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +238: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +239: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +240: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +241: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +242: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +243: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +244: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +245: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +246: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +247: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +248: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +249: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +250: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +251: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +252: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:19 +253: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart: all eight retained included examples, forward and backward
+00:19 +254: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 an Additional Guardian sends for Main approval before a reply
+00:19 +255: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 an Additional Guardian sends for Main approval before a reply
+00:19 +256: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 an Additional Guardian sends for Main approval before a reply
+00:19 +257: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 an Additional Guardian sends for Main approval before a reply
+00:19 +258: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 an Additional Guardian sends for Main approval before a reply
+00:20 +259: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_store_presentation_test.dart: reachable packs, pager and terms at Size(430.0, 932.0) text1.0
+00:20 +260: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: panel proof and View as preserve unselected native request state
+00:20 +261: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: panel proof and View as preserve unselected native request state
+00:20 +262: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: panel proof and View as preserve unselected native request state
+00:20 +263: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: panel proof and View as preserve unselected native request state
+00:20 +264: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: panel proof and View as preserve unselected native request state
+00:20 +265: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +266: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +267: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +268: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +269: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +270: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +271: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +272: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +272: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: uncertain acknowledgement {status: not_a_known_ack} requires read-only recovery
+ZYRA: unlock acknowledgement requires recovery.
+00:20 +273: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +273: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: uncertain acknowledgement {} requires read-only recovery
+ZYRA: unlock acknowledgement requires recovery.
+00:20 +274: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +274: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: transport loss requires recovery and never retries the debit
+ZYRA: unlock acknowledgement could not be confirmed.
+00:20 +275: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +276: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +277: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +278: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +279: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:20 +280: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:20 +281: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:20 +281: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: unknown ownership never requests a numeric score
+ZYRA: existing profile access could not be confirmed.
+00:20 +282: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:20 +283: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:20 +284: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:20 +285: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:20 +286: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:20 +287: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:20 +288: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:20 +289: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:20 +290: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +291: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +292: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +293: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +294: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +295: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +296: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +297: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +298: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +299: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +300: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+00:21 +301: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: failed ledger read remains unknown rather than none left
+ZYRA: unlock balance is unavailable.
+00:21 +302: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +302: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: a genuine empty ledger succeeds with zero, unlike a failed read
+ZYRA: unlock balance is unavailable.
+00:21 +303: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +303: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: malformed ledger null is unknown, not zero
+ZYRA: unlock balance is unavailable.
+00:21 +304: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +304: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: malformed ledger [{tier: paid_single, balance: -1}] is unknown, not zero
+ZYRA: unlock balance is unavailable.
+00:21 +305: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +305: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: malformed ledger [{tier: paid_single, balance: 1.5}] is unknown, not zero
+ZYRA: unlock balance is unavailable.
+00:21 +306: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +306: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: malformed ledger [{tier: paid_single, balance: 3}] is unknown, not zero
+ZYRA: unlock balance is unavailable.
+00:21 +307: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +307: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: malformed ledger [{tier: unknown, balance: 3}] is unknown, not zero
+ZYRA: unlock balance is unavailable.
+00:21 +308: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +308: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: malformed ledger [{tier: paid_single, balance: 1}, {tier: paid_single, balance: 2}] is unknown, not zero
+ZYRA: unlock balance is unavailable.
+00:21 +309: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +310: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +311: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +312: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +313: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +314: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +315: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +316: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +317: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +317: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: paid_single permanently grants Standard without a repeat debit
+ZYRA: unlock auth lifetime could not be confirmed.
+00:21 +318: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:21 +318: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_recovery_test.dart: covered full-product route rejects a retained read callback
+ZYRA: unlock balance is unavailable.
+00:22 +319: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:22 +320: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:22 +321: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: paid result checks both owner lists and rereads its saved score
+00:22 +321: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: ordinary Seeker title opens the Basic panel after explicit refresh
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:22 +322: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_unlock_breakdown_test.dart: real area rows show locked or unavailable without scores
+00:22 +323: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_unlock_breakdown_test.dart: real area rows show locked or unavailable without scores
+00:22 +324: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: ordinary Seeker title opens the Basic panel after explicit refresh
+00:22 +325: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: ordinary Seeker title opens the Basic panel after explicit refresh
+00:22 +326: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: ordinary Seeker title opens the Basic panel after explicit refresh
+00:22 +327: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: ordinary Seeker title opens the Basic panel after explicit refresh
+00:23 +328: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: ordinary Seeker title opens the Basic panel after explicit refresh
+00:23 +329: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: Q245 actual member Compatibility masks Guardian for failure identity
+00:23 +329: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: offstage and covered title callbacks cannot open the panel
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:23 +330: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: offstage and covered title callbacks cannot open the panel
+00:23 +331: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: Q245 actual member Compatibility masks Guardian for late generation identity
+00:23 +332: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Guardian role has no title affordance even with the pinned claim
+00:23 +333: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:23 +333: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sign-out intent clears the overlay and removes only its sheet
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:23 +334: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:24 +335: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:24 +336: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:24 +337: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:24 +337: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: unknown grant can be checked using existing read-only recovery
+ZYRA: existing profile access could not be confirmed.
+00:24 +338: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:24 +339: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:24 +339: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sample Journey requests title opens after a delayed refresh
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:24 +340: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:24 +341: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:24 +342: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:25 +343: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:25 +343: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sample Journey title opens after a delayed refresh
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:25 +344: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:25 +345: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:25 +346: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sample Journey title opens after a delayed refresh
+00:25 +347: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sample Journey title opens after a delayed refresh
+00:25 +348: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line146_limits_test.dart: LOCK48 introduction tile and full profile ask before sending
+00:25 +348: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sample requests lose access on title refresh timeout until explicit reproof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:25 +349: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line146_limits_test.dart: LOCK48 introduction tile and full profile ask before sending
+00:26 +350: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line146_limits_test.dart: LOCK48 introduction tile and full profile ask before sending
+00:26 +351: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line146_limits_test.dart: LOCK48 introduction tile and full profile ask before sending
+00:26 +352: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line146_limits_test.dart: LOCK48 introduction tile and full profile ask before sending
+00:26 +353: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line146_limits_test.dart: LOCK48 introduction tile and full profile ask before sending
+00:26 +353: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sample requests lose access when the old proof expires during refresh
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:26 +354: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:26 +355: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:26 +356: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:26 +356: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: App Lock teardown restores choices only after same-session proof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:27 +357: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:27 +357: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: App Lock teardown restores choices only after same-session proof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:27 +358: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:27 +358: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: unlock waits for a retired refresh then reproofs once
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:27 +359: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:27 +359: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: unlock waits for a retired refresh then reproofs once
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:27 +360: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:27 +361: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps verified disclosure and revokes an open same-account sample lease
+00:27 +361: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: temporary refresh error suspends choices until explicit reproof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:28 +362: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_q227_test.dart: Q227 Change my answer resaves privately 430-normal
+00:28 +362: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+ZYRA: unlock auth lifetime could not be confirmed.
+00:28 +363: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_q227_test.dart: Q227 Change my answer resaves privately 430-normal
+00:28 +364: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +364: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: claim denial empties choices even after same-session reproof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:28 +365: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +366: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +367: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +368: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +368: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sign-out from App Lock wipes choices even after same-session proof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:28 +369: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +370: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +371: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +372: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +373: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +374: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +375: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +376: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +377: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +378: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +379: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +380: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +381: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:28 +382: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:29 +382: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sign-out from App Lock wipes choices even after same-session proof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:29 +383: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:29 +383: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: same-account SDK session replacement while locked wipes choices
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:29 +384: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_family_introduction_test.dart: fi05 and fi06 show the fixed-rule confirmation wording
+00:29 +384: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: same-account SDK session replacement while locked wipes choices
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:29 +385: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_family_introduction_test.dart: fi05 and fi06 show the fixed-rule confirmation wording
+00:29 +385: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: pinned Seeker without claim has no Developer UI
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:29 +386: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +387: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +387: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: other Seeker with claim has no Developer UI
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:29 +388: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +389: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +390: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +391: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +392: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +393: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +394: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +395: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +396: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +397: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +398: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +399: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +400: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual profile Compatibility rejects lost visibility
+00:29 +400: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Seeker first entry visits every page once and Replay returns to Settings
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:29 +401: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_family_introduction_test.dart: fi01 and fi03 keep answers private and use a paired footer
+00:30 +402: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Seeker first entry visits every page once and Replay returns to Settings
+00:30 +403: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Seeker first entry visits every page once and Replay returns to Settings
+00:30 +404: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Seeker first entry visits every page once and Replay returns to Settings
+00:30 +405: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Seeker first entry visits every page once and Replay returns to Settings
+00:30 +406: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Seeker first entry visits every page once and Replay returns to Settings
+00:31 +407: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Seeker first entry visits every page once and Replay returns to Settings
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:31 +408: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Seeker first entry visits every page once and Replay returns to Settings
+00:31 +409: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Seeker first entry visits every page once and Replay returns to Settings
+00:32 +410: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +411: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +411: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Guardian first entry visits every page once and Replay returns to Settings
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:32 +412: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +413: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +414: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +415: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +416: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +417: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +418: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +419: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +420: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +421: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: Q245 actual circle Compatibility keeps unverified disclosure and revokes an open same-account sample lease
+00:32 +422: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Guardian first entry visits every page once and Replay returns to Settings
+00:33 +423: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Guardian first entry visits every page once and Replay returns to Settings
+00:33 +424: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Guardian first entry visits every page once and Replay returns to Settings
+00:33 +425: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Guardian first entry visits every page once and Replay returns to Settings
+00:33 +426: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Guardian first entry visits every page once and Replay returns to Settings
+00:33 +427: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Guardian first entry visits every page once and Replay returns to Settings
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:33 +428: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Guardian first entry visits every page once and Replay returns to Settings
+00:33 +429: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Guardian first entry visits every page once and Replay returns to Settings
+00:33 +430: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:34 +431: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:34 +432: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:34 +433: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:34 +434: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:34 +435: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:35 +435: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:35 +436: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:35 +437: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:35 +438: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:35 +439: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:35 +440: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:35 +441: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:35 +442: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle Family price legal return retains the existing family attachment and local state
+00:35 +443: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +444: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +445: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +446: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +447: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +448: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +449: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +450: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +451: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +452: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +453: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +454: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:35 +455: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+00:36 +456: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revoke while legal open removes exact owned children
+00:36 +456: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 retired owner cannot advance a captured tour callback
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:36 +457: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revoke while legal open removes exact owned children
+00:36 +458: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revoke while legal open removes exact owned children
+00:36 +459: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revoke while legal open removes exact owned children
+00:36 +460: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revoke while legal open removes exact owned children
+00:36 +461: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revoke while legal open removes exact owned children
+00:36 +462: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 ordinary profile honors Basic 5 one free slot
+00:37 +463: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 ordinary profile honors Basic 5 one free slot
+00:37 +464: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 Start sign-up is local and paused accounts are gated
+00:37 +465: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 Start sign-up is local and paused accounts are gated
+00:37 +466: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 Start sign-up is local and paused accounts are gated
+00:37 +467: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 Start sign-up is local and paused accounts are gated
+00:37 +468: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revoke while legal open preserves unrelated route
+00:37 +469: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 ordinary circle honors Basic 5 full cap
+00:37 +470: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 ordinary circle honors Basic 5 full cap
+00:37 +471: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Q245 actual unverified Profiles Compatibility preserves privacy before and after reveal
+00:37 +472: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Q245 actual unverified Profiles Compatibility preserves privacy before and after reveal
+00:38 +473: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Q245 actual unverified Profiles Compatibility preserves privacy before and after reveal
+00:38 +474: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Q245 actual unverified Profiles Compatibility preserves privacy before and after reveal
+00:38 +475: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Q245 actual unverified Profiles Compatibility preserves privacy before and after reveal
+00:38 +476: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with all sections open
+00:38 +477: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with all sections open
+00:38 +477: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:38 +478: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with all sections open
+00:38 +479: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with all sections open
+00:38 +480: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with all sections open
+00:38 +481: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with all sections open
+00:38 +482: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with all sections open
+00:38 +483: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with all sections open
+00:38 +484: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:38 +485: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:38 +486: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:38 +487: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:38 +488: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:38 +489: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:38 +490: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +491: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +492: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +493: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +494: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +495: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +496: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +497: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +498: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +499: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +500: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +501: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+00:39 +502: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with signed-in support open
+00:39 +503: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with signed-in support open
+00:39 +503: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:39 +504: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line149_accepted_integration_test.dart: LOCK51 actual owned Circle revokes reader with signed-in support open
+00:39 +505: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 ordinary profile honors One 20 full cap
+00:39 +506: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 ordinary profile honors One 20 full cap
+00:39 +507: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 ordinary profile honors One 20 full cap
+00:39 +508: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 ordinary profile honors One 20 full cap
+00:39 +509: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 ordinary profile honors One 20 full cap
+00:39 +510: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 ordinary profile honors One 20 full cap
+00:39 +511: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:39 +512: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +513: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +514: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +515: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +516: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +517: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +518: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +519: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +520: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +521: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +522: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +523: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +524: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +525: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +526: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +527: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +528: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +529: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +530: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:40 +531: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:41 +532: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+00:41 +533: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:41 +533: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Guardian Apple backup retains its signup provider and rejects stale actions
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:41 +534: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:41 +535: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:41 +536: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:41 +537: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:41 +538: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:41 +539: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:41 +540: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:41 +541: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:42 +542: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:42 +543: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:42 +544: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:42 +544: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Guardian Google backup retains its signup provider and rejects stale actions
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:42 +545: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:43 +546: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:43 +547: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:43 +548: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:43 +549: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:44 +550: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:44 +551: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:44 +552: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:44 +553: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:44 +554: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:44 +555: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:45 +556: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:45 +557: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:45 +558: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:45 +559: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:45 +560: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:45 +561: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line147_admission_test.dart: LOCK49 family Circle any no does not spend a waiting-send place
+00:45 +562: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 unfinished setup also blocks an eligible Journey restart
+00:46 +563: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 2.0
+00:46 +564: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 2.0
+00:46 +565: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 2.0
+00:46 +566: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 2.0
+00:47 +567: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 2.0
+00:47 +568: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 2.0
+00:48 +569: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 2.0
+00:48 +570: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration LOCK22 V4 actual Settings and Edit profile routes at 2.0
+00:49 +571: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Apple backup 375_text100
+00:49 +572: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 Guardian pause keeps its own About text on resume
+00:49 +573: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=false
+00:49 +574: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=false
+00:49 +575: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=false
+00:50 +576: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=false
+00:50 +577: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=false
+00:51 +578: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Apple backup 375_text130
+00:51 +579: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=true
+00:52 +580: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=true
+00:53 +581: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=true
+00:53 +582: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=true
+00:54 +583: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=true
+00:54 +584: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=false smooth=true
+00:55 +585: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text100
+00:55 +586: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=true smooth=false
+00:55 +587: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=true smooth=false
+00:56 +588: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=true smooth=false
+00:56 +589: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Google backup 430_text100
+00:56 +590: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=true smooth=true
+00:57 +591: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=true smooth=true
+00:57 +592: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=true smooth=true
+00:58 +593: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=true smooth=true
+00:58 +594: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration Settings retains every row action guardian=true smooth=true
+00:59 +595: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +596: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +597: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +598: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +599: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +600: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +601: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +602: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +603: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +604: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +605: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +606: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +607: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +608: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +609: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +610: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +611: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +612: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +613: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +614: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +615: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +616: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:59 +617: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration cold image first frame covers the actual closed action tray
+00:59 +618: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_430_text200
+00:59 +619: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_430_text200
+01:00 +620: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_430_text200
+01:00 +621: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_430_text200
+01:00 +622: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_430_text200
+01:00 +623: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration actual nested native notifier during once-only readiness settles before capture
+01:00 +624: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Apple backup 430_text200
+01:00 +625: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Apple backup 430_text200
+01:01 +626: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_rendered_text_audit_controls_test.dart: audit harness restoration pending async notifier builds before sliver raster layout
+01:01 +627: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Google backup 430_text200
+01:01 +628: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Google backup 430_text200
+01:02 +629: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_375_text200_height500
+01:02 +630: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_375_text200_height500
+01:03 +631: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 backup stays with its role across LOCK46 Switch profile
+01:03 +632: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: (tearDownAll)
+01:03 +632: All tests passed!
