@@ -1,0 +1,14 @@
+{
+  "result": "no remaining actionable static finding",
+  "reviewed_paths": 18,
+  "reviewer_manifest_digest": "69d5c5f849cd8b4008d18a8e6f455f9a3decf4a0c693b7b702aa67313b346b3e",
+  "critical_hashes": {
+    "SOURCE/lib/screens/subscription/profile_unlock_screen.dart": "4bfa6d1858921b3541e00f0a2e67143284574e3351bd8b414a22500d5174e78b",
+    "SOURCE/test/zyra_unlock_score_disclosure_test.dart": "09d0e0bfb4d4245b3531386e71a3220e59db516887c1a680a89ee3876d7ce9c5",
+    "SOURCE/test/zyra_startup_routing_test.dart": "e9bacfadc11d8613dcecf0f90bd9ee9dc1a61fc0042400d8e1d92b1bfdb63a1b"
+  },
+  "finding_resolved": "R4realUUIDviewer previously defaulted verified. Canonical existing caller-scoped identity read now masks unknown/pending/failure, only allowsApp clears after owner/generation/profile/matchlifetime checks; sampleauthority separate; lateowner/gen testsretainmask",
+  "other_review": "R1disabledguard/splitpill; R2existingSplashwithoutcover/authbypass, privacy/warmresume; R3universal/no-roster/monogram/page2; PF3/PF5 preserved",
+  "pending": "fresh focusedruntime/raster/master comparison and same-source requiredhostedgate",
+  "at": "2026-11-28T20:29:18.787899+00:00"
+}

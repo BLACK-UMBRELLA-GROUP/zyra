@@ -1,0 +1,19 @@
+{
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "test",
+    "--no-pub",
+    "--reporter",
+    "expanded",
+    "--dart-define=ZYRA_LINE151_CAPTURE=true",
+    "--dart-define=ZYRA_LINE151_OUTPUT=build/line151/q245_restart",
+    "test/visual/line151_phone_batch_capture_test.dart",
+    "test/visual/line151_store_capture_test.dart"
+  ],
+  "started_utc": "2026-11-28T20:29:55.917875+00:00",
+  "duration_seconds": 44.53,
+  "exit_code": 0,
+  "log": "raster.log"
+}

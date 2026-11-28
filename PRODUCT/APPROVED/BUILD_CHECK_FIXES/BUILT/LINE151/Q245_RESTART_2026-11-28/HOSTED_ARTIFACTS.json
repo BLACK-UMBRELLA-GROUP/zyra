@@ -1,0 +1,384 @@
+{
+  "artifacts": [
+    {
+      "id": 15280861385,
+      "name": "zyra-text-audit-union-proof-attempt-1",
+      "size_in_bytes": 18708,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280861385",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280861385/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:48:29Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:48:29Z",
+      "digest": "sha256:c4543fe3dd87558945cf765dc960e6171c973f47e3855b1bee0d57bc17bc76a4",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280825488,
+      "name": "zyra-text-audit-large-430-3-attempt-1",
+      "size_in_bytes": 125290,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280825488",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280825488/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:42:46Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:42:46Z",
+      "digest": "sha256:f58d13d41400baa2b3c3c3256bf68cdc3939ae4d06af4408d5775dd8e78e1484",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280700318,
+      "name": "zyra-text-audit-normal-430-1-attempt-1",
+      "size_in_bytes": 82994,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280700318",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280700318/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:42:49Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:42:49Z",
+      "digest": "sha256:e579946cca71e83a696d3498de53289c3cb6039cc17b618f68b86443ec104254",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280580833,
+      "name": "zyra-text-audit-large-430-1-attempt-1",
+      "size_in_bytes": 97942,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280580833",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280580833/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:44:01Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:44:01Z",
+      "digest": "sha256:312c2d46e5be9976369ffa9dd12a31d55fa43a77930623f0f4edd72009180124",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280401582,
+      "name": "zyra-text-audit-large-375-1-attempt-1",
+      "size_in_bytes": 220360,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280401582",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280401582/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:47:41Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:47:41Z",
+      "digest": "sha256:cb8f88f940989c989440901e832d1d832cc67df2a34446437e872a11dd552561",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280356060,
+      "name": "zyra-text-audit-large-430-4-attempt-1",
+      "size_in_bytes": 99393,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280356060",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280356060/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:40:41Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:40:41Z",
+      "digest": "sha256:40c917835685330f920bcb0b1320a6060d50fd7a2c4b1b9559f2078b1c492d09",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280342050,
+      "name": "zyra-text-audit-normal-430-3-attempt-1",
+      "size_in_bytes": 108378,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280342050",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280342050/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:41:16Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:41:16Z",
+      "digest": "sha256:235294aa36254b71b59cb6933899efaa047d6aa71802db82bbdc24076a0f06ea",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280301308,
+      "name": "zyra-text-audit-large-430-5-attempt-1",
+      "size_in_bytes": 103611,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280301308",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280301308/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:41:50Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:41:50Z",
+      "digest": "sha256:960de41a4325dac97fef0d37be9be19a5c10c088433b25af5cedc3dcd97fc5ae",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280291845,
+      "name": "zyra-text-audit-normal-430-2-attempt-1",
+      "size_in_bytes": 94479,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280291845",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280291845/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:39:57Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:39:57Z",
+      "digest": "sha256:35ed275d01d6ae3a6e19e1669701856303994c9f5154d14cb5acd995cded56e7",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280286102,
+      "name": "zyra-text-audit-normal-375-2-attempt-1",
+      "size_in_bytes": 129869,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280286102",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280286102/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:40:15Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:40:15Z",
+      "digest": "sha256:38832bebd84bc07b07408ba8e701013921bf5f3ca47516244b05abeef71ba99d",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280281279,
+      "name": "zyra-text-audit-normal-430-4-attempt-1",
+      "size_in_bytes": 83255,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280281279",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280281279/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:41:18Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:41:18Z",
+      "digest": "sha256:73c1f36697a48890e29af9aff564acb8806bf95d12c49af8b25bb256f2450031",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280206416,
+      "name": "zyra-text-audit-normal-375-5-attempt-1",
+      "size_in_bytes": 104662,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280206416",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280206416/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:40:55Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:40:55Z",
+      "digest": "sha256:28c19687276b336fbf807e887d79d640eb85fe6a2432e040d77b87eb98edbeb7",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280206389,
+      "name": "zyra-text-audit-normal-430-5-attempt-1",
+      "size_in_bytes": 88370,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280206389",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280206389/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:40:43Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:40:43Z",
+      "digest": "sha256:48ad507d25d987f01135678c961e3a84f84abcd0f9088c80c44f1c1975a897d5",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280118072,
+      "name": "zyra-text-audit-large-375-2-attempt-1",
+      "size_in_bytes": 126803,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280118072",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280118072/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:42:54Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:42:54Z",
+      "digest": "sha256:385359cd3ff0d30080678e1ecf0daf8c660f6fbc2c66b3069fe28043d4152514",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280068077,
+      "name": "zyra-text-audit-large-375-3-attempt-1",
+      "size_in_bytes": 124303,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280068077",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280068077/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:41:19Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:41:19Z",
+      "digest": "sha256:9b55803ae161ae81d465b0aacfc5f99bec50f6909772db8bb36e20e8476f887f",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15280048356,
+      "name": "zyra-text-audit-normal-375-1-attempt-1",
+      "size_in_bytes": 109797,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280048356",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15280048356/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:41:40Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:41:40Z",
+      "digest": "sha256:013fb597b05c4cebc489c973ac0cc3b05619322843301e293222729a3ac710c1",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15279927989,
+      "name": "zyra-text-audit-large-375-4-attempt-1",
+      "size_in_bytes": 170522,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15279927989",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15279927989/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:43:26Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:43:26Z",
+      "digest": "sha256:564337d0f9ee634150e17486c99524c2623a815587e3248e1586c578515a1032",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15279927748,
+      "name": "zyra-text-audit-large-430-2-attempt-1",
+      "size_in_bytes": 116610,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15279927748",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15279927748/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:41:18Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:41:18Z",
+      "digest": "sha256:4941cc1dc398165ac426f84cf2107daeec5cd0625296d4c55957268198ac2f6a",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15279924259,
+      "name": "zyra-text-audit-normal-375-4-attempt-1",
+      "size_in_bytes": 108719,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15279924259",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15279924259/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:41:19Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:41:19Z",
+      "digest": "sha256:873771312be9f4c10e97c278570f9a01d349030e622acf97db30918dba114075",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    },
+    {
+      "id": 15279879463,
+      "name": "zyra-text-audit-normal-375-3-attempt-1",
+      "size_in_bytes": 142791,
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15279879463",
+      "archive_download_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/artifacts/15279879463/zip",
+      "expired": false,
+      "created_at": "2026-11-28T20:41:12Z",
+      "expires_at": "2027-02-26T20:34:04Z",
+      "updated_at": "2026-11-28T20:41:12Z",
+      "digest": "sha256:931cf3cfe48cb1096d6d4bf90edfbf31da7e229fd8cb387a67688acf60be7cd8",
+      "workflow_run": {
+        "id": 46187073555,
+        "repository_id": 1331848080,
+        "head_repository_id": 1331848080,
+        "head_branch": "main",
+        "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142"
+      }
+    }
+  ]
+}

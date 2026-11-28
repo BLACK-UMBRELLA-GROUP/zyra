@@ -1,0 +1,33 @@
+{
+  "files": [
+    "README.md",
+    "SOURCE/README.md",
+    "SOURCE/lib/dev/zyra_compatibility_artwork.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_score_designs.dart",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+    "SOURCE/lib/main.dart",
+    "SOURCE/lib/screens/connections/zyra_sample_activity.dart",
+    "SOURCE/lib/screens/subscription/profile_unlock_screen.dart",
+    "SOURCE/test/line151_card_rows_test.dart",
+    "SOURCE/test/line151_launch_store_test.dart",
+    "SOURCE/test/visual/line151_phone_batch_capture_test.dart",
+    "SOURCE/test/visual/line151_store_capture_test.dart",
+    "SOURCE/test/visual/zyra_compatibility_choices_visual_test.dart",
+    "SOURCE/test/zyra_developer_panel_entry_test.dart",
+    "SOURCE/test/zyra_draft_compatibility_score_designs_test.dart",
+    "SOURCE/test/zyra_startup_routing_test.dart",
+    "SOURCE/test/zyra_unlock_score_disclosure_test.dart"
+  ],
+  "scanner_exit": 1,
+  "hits": 10,
+  "new_hits": 0,
+  "disposition": "All10hits are exact lines already in HEAD: established README purchase descriptions, Dart tuple access such as fact.$1/data.$1, existing price/snackbar comment, historic Guardian compliance comment, and exact locked canonical area label. No new private prose or unresolved hit.",
+  "checks": {
+    "C": "none",
+    "D": "none;1.0.0+5 unchanged",
+    "E": "neutral newly authored documentation; exact locked app copy retained",
+    "F": "both READMEs corrected for first Flutter Splash, universal layout and viewer masking"
+  },
+  "reviewed_utc": "2026-11-28T20:28:49.807801+00:00"
+}

@@ -1,3 +1,13 @@
+CURRENT — Q245 R1–R5 RESTART, 28 NOV 2026
+
+BUILT (Preview). App source 0f18f7a8341ae53edd022d4b741acd7c25d8a142; required hosted run 46187073555 succeeded on all three shards (8,193 pass / 251 skip / 0 fail). Analyzer 0; 624 focused + 10 raster tests; 56 strict reports / 1,054 text runs / zero findings.
+
+Current complete implementation handover, source/CI proof, fresh captures, raw logs, review and preservation receipts: Q245_RESTART_2026-11-28/HANDOVER.txt. Q245 fixes the styled first Flutter Splash, universal revealed layout and unverified masking, retains all action/data guards, and repairs both original red regressions. Only queue line 151 is marked BUILT/date in the working queue; mixed staged queue/questions remain untouched.
+
+Real-iPhone cold-start proof is PENDING for a later Founder-present phone update, explicitly outside the software BUILT hold in Q245. No native build/sign/install/phone action, local dependency fetch or live change. Do not reuse line 150 products as launch proof. Line 152/PF7 is independent and unchanged. Members do not receive these preview changes yet. Live: no.
+
+--- Earlier parked candidate handover (historical; superseded above) ---
+
 LINE 151 — IMPLEMENTATION HANDOVER — 28 NOV 2026
 
 CURRENT: QUESTION Q245. Local checks passed; required hosted shard0 is red.
@@ -58,3 +68,5 @@ not staged/committed. Evidence adds no governed spec; MAP not regenerated over
 preexisting unrelated edits. Source required hosted shard0 failed: see CI_FAILURE.json. At the third failed gate the owner stopped. No fourth run. Records are committed locally but not pushed: the three network attempts were used for source publication, status and diagnosis.
 
 Q245 RESTART: Fable gives a fresh-owner route from published a59c711c. At test/visual/zyra_compatibility_choices_visual_test.dart:205 the old expectation is 0 Unlocks left; approved PF4 now renders 0 Unlocks. The preceding onPressed-null guard passed. Update only superseded wording, retain all disabled/no-score assertions, rerun focused/required hosted checks. No fourth run or test edit was made here. Committed candidate is parked by reference in SOURCE/build/held/LINE151/2026-11-28_CI_Q245, without copying source or compiled products. No other line started because ownership was151only; source checkout released.
+
+Report-only audit limit: hosted union proof passes complete coverage, with 980 raw findings (normal375:682; normal430:76; large375:138; large430:84). Its product_colour_gate is “not asserted”. Raw reports and unchanged thresholds are preserved; this does not claim product-wide zero findings. Further whole-corpus repairs are refused in this151-only task and remain with the coordinator’s existing audit workstream.

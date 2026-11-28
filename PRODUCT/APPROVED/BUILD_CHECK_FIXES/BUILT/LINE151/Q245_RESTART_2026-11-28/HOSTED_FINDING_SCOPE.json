@@ -1,0 +1,29 @@
+{
+  "raw_findings": 980,
+  "route_counts": {
+    "help_contact": 192,
+    "null": 597,
+    "guardian_connect": 3,
+    "signup": 24,
+    "ended": 12,
+    "help_contact_sent": 48,
+    "help_data": 32,
+    "help_delete": 32,
+    "help_closed": 32,
+    "guardian_compatibility_upgrade": 8
+  },
+  "compatibility_related": [
+    {
+      "route": "guardian_compatibility_upgrade",
+      "group": "line88_guardian_compatibility_430x932",
+      "findings": 4
+    },
+    {
+      "route": "guardian_compatibility_upgrade",
+      "group": "line88_guardian_compatibility_375x667",
+      "findings": 4
+    }
+  ],
+  "changed_score_routes_findings": 0,
+  "scope_note": "Compatibility-associated raw findings are existing upgrade-page fine print, outside151 score/store rendering. This is route-level triage only, not a finding dismissal or product-wide repair."
+}

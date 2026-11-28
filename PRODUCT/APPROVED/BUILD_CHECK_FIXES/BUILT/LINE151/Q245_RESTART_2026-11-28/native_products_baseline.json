@@ -1,0 +1,18 @@
+{
+  "SOURCE/build/ios/iphoneos/Runner.app/Runner": {
+    "bytes": 2940864,
+    "sha256": "16abb9f1d47e858924a12e3e9a2600e444cc648f0572963afd23d7f3be613e5e"
+  },
+  "SOURCE/build/ios/iphoneos/Runner.app/Frameworks/App.framework/App": {
+    "bytes": 20196224,
+    "sha256": "28926a921f2eeada527461f6d3ea5510f8968c549ca696835f7c5d139f509fe9"
+  },
+  "SOURCE/build/ios/iphoneos/Runner.app/Frameworks/Flutter.framework/Flutter": {
+    "bytes": 14976000,
+    "sha256": "34ec65fa78990ac84338125917e9703b3c118544c77e0e1afa1cbc3242fc9f73"
+  },
+  "SOURCE/build/ios/iphoneos/Runner.app/Info.plist": {
+    "bytes": 3338,
+    "sha256": "698429b7b79393abb0c95b28b769b7d6748d936505273d0ff4e9f07afa21c90b"
+  }
+}

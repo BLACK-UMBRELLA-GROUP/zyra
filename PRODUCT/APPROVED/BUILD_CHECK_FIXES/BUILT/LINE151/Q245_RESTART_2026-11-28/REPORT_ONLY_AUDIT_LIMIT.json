@@ -1,0 +1,34 @@
+{
+  "run": 46187073555,
+  "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+  "coverage_status": "pass",
+  "product_colour_gate": "not asserted",
+  "per_setting": {
+    "large-375": {
+      "frames": 9758,
+      "raw_findings": 138,
+      "coverage_gaps": []
+    },
+    "large-430": {
+      "frames": 6576,
+      "raw_findings": 84,
+      "coverage_gaps": []
+    },
+    "normal-375": {
+      "frames": 7858,
+      "raw_findings": 682,
+      "coverage_gaps": []
+    },
+    "normal-430": {
+      "frames": 5332,
+      "raw_findings": 76,
+      "coverage_gaps": []
+    }
+  },
+  "total_raw_findings": 980,
+  "disposition": "Written refusal to expand line151: these untriaged report-only whole-corpus findings are preserved for the existing audit workstream/coordinator. They are not erased, reclassified as zero or fixed in this151-only task. Q245 explicitly gates151on requiredsoftware shards plus namedscoped checks. No new full local app gate or auditor/threshold change.",
+  "local151strict_reports": 56,
+  "local151strict_findings": 0,
+  "full_raw_records": "hosted_raw/:59exactJSONfiles,97,540,778bytes; original artifacts/digests in HOSTED_ARTIFACTS.json",
+  "final_claim": "Requiredsoftwaretests/coveragegreen does not assert a zero-findings fullproductcolourgate."
+}

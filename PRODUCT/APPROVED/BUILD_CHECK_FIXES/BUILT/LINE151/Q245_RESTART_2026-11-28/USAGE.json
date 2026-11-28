@@ -1,0 +1,32 @@
+{
+  "snapshot_utc": "2026-11-28T20:56:08.892110+00:00",
+  "count_only": {
+    "root": {
+      "input_tokens": 31977039,
+      "cached_input_tokens": 31698560,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 77742,
+      "reasoning_output_tokens": 37290,
+      "total_tokens": 32054781
+    },
+    "startup_agent": {
+      "input_tokens": 6741617,
+      "cached_input_tokens": 6662400,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 14839,
+      "reasoning_output_tokens": 5134,
+      "total_tokens": 6756456
+    },
+    "compatibility_agent": {
+      "input_tokens": 12109690,
+      "cached_input_tokens": 11988736,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23938,
+      "reasoning_output_tokens": 7517,
+      "total_tokens": 12133628
+    }
+  },
+  "known_total_tokens": 50944865,
+  "scope": "Root and two implementation agents; independent reviewer usage unavailable, excluded. Counts include cached input; no estimate. Snapshot excludes later completion/publication turns.",
+  "conversation": "new, started20:18UK; source taken20:19UK"
+}

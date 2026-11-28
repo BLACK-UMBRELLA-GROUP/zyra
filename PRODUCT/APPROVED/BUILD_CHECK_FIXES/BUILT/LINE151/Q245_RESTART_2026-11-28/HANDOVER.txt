@@ -1,0 +1,30 @@
+LINE 151 — Q245 RESTART — SOFTWARE HANDOVER
+
+Current: BUILT (Preview), 28 Nov 2026. Published app source 0f18f7a8341ae53edd022d4b741acd7c25d8a142 passed required hosted run 46187073555, attempt 1: all three shards, 8,193 passed / 251 skipped / 0 failed. All 24 workflow jobs, including existing text-audit union proof, succeeded. One hosted run; no rerun. Real-iPhone cold-start proof stays with the later Founder-present phone update under Q245. Live: no.
+
+Authority: Founder GO; Q245 ANSWERED R1–R5 (28 Nov, 20:15 UK); the original phone batch 1 brief, LOCK 22/27/41 and their named 28 Nov corrections. R3 makes the new revealed layout universal and supersedes the older coordinator assumption. No new design decision.
+
+What changed
+R1: the actual split pill uses “0 Unlocks”, “1 Unlock” and “n Unlocks”. The existing zero-balance FilledButton.onPressed-null and all action/disclosure assertions remain.
+R2/R5: main.dart loses only the temporary first-frame cover. Normal configured ZyraApp first-pump proof uses the existing StartupGate/AuthGate/Splash and bundled Syne/Poppins fonts. Normal motion begins at its approved progress 0: text is initially transparent over the real Splash gradient, then arrives through the existing animation. Reduced motion paints the completed styled artwork immediately. There is no extra cover, second Splash, auth bypass or animation change. The original Member details navigation/return/no-developer-controls test reproduced red on a59c711c and passes unchanged after cover removal. No hit-test warning was suppressed. Native and app-switcher ivory remain; privacy, invalid identity, error/recovery, unconfigured Welcome, playSplash:false and warm resume are retained.
+R3/R4: the new revealed page 1 is the default for Profiles and Journey. Missing roster omits the whole Guardian card; missing photos use monograms. Fictional identities enter only through existing explicit Founder preview admission. Unverified viewers see the other portrait with the existing Gaussian 14 blur, first name only and Guardian initial plus relation without surname. Verified admitted samples retain ct01. The legacy ProfileUnlock route reads its existing canonical caller-scoped identity state: unknown, pending, failed or stale responses remain masked; only verified state may clear masking under the existing principal/generation/profile/match lifetime. This display flag grants no result, area or Guardian access and spends no credit. Page 2 and LOCK 27 Basic Overall-only restrictions remain.
+PF2/3/5: Main Guardian remains two permitted text lines with no badge, chevron, action or photo-index effect. Ordinary photo and Compatibility controls work. Shared ivory surfaces/shadows and the exact eight original store examples remain. Independent held line 152/PF7 is excluded.
+
+Validation
+Protected Flutter 3.44.2, --no-pub: analyzer 0; 624 tests in 33 named files; 10 raster replay tests. Fresh 56 strict reports measured 1,054 text runs with zero findings. All eight PF3 pages share a height at each setting: 108/141/78/118 pt for 375@1.0, 375@1.3, 430@1.0 and 430@1.3.
+x01/x01b/ct01 were captured at 430×932 and 375×667, text scale 1.0 and 1.3, with real shadows and complete top/scroll frames. Layout/content MATCH follows existing shared typography and token rules; it is not a pixel-identical golden or Founder approval. The comparison keeps the standing shared 26 pt/w200 title, existing 13 pt espresso pager and V9 ink/weight behavior. All 24 fresh settled compatibility/profile PNGs are byte-identical to the previously retained reviewed rasters. No auditor, coverage, exemption or threshold changed. Raw baseline reds, development fixture failures and accepted outputs are retained separately.
+
+Architecture and data
+Callers own sample admission, authorization, result/area grants, wallet and action lifetime. Shared widgets present passed data. The canonical identity read affects masking only and uses the existing helper/RPC; tests intercept synthetic traffic. There are no migrations, server changes, payments, deployments or live member exposure. source_manifest.json lists the 18 owned source/README paths and their hashes.
+
+Preservation and publication
+Seven preexisting staged snapshots and five line 138 working files remain exact. Other mixed queue/questions content is never staged or committed here. Existing held candidates and native products remain. All nine native/config/version paths from the parked source are unchanged. Prior local commits 1131bcc3, 953ad73f and 2f9d98b3 were individually reviewed and range-scanned before traveling with this push: they contain only line 151/152 evidence and receipts, with no PF7 source. Public scans and dispositions are recorded separately.
+No native build, signing, phone install/launch, screen recording, local dependency fetch or live service operation occurred. Network use was documentation reads, source publication and CI readback.
+
+Remaining phone proof
+Real iPhone cold start is PENDING — not measured. Q245 explicitly assigns it to the later, separately authorized Founder-present phone update under DOC-ZYRA-0514/OA-ZYRA-317, so it does not hold software BUILT after the required shards pass. Line 150 compiled products cannot prove line 151’s native launch changes. Coordinator follows with independent line 152 after release, then the authorized phone update.
+
+Trace
+read_record.json; source_manifest.json; baseline_reproductions/raw; independent_review.json; visual_review.json and captures; CHECK_RESULTS.json; preservation; public scans; CI proof; task note and count-only usage. Findings are covered by OA-ZYRA-371/317 and Q245. Members do not receive these preview changes yet. Live: no.
+
+Report-only audit limit: hosted union proof passes complete coverage, with 980 raw findings (normal375:682; normal430:76; large375:138; large430:84). Its product_colour_gate is “not asserted”. Raw reports and unchanged thresholds are preserved; this does not claim product-wide zero findings. Further whole-corpus repairs are refused in this151-only task and remain with the coordinator’s existing audit workstream.

@@ -1,0 +1,2495 @@
+{
+  "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+  "jobs": [
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261086",
+      "completed_at": "2026-11-28T20:34:40Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261086",
+      "id": 141109261086,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Select Flutter tests",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sRzHg",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001174,
+      "runner_name": "GitHub Actions 1000001174",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:08Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:37Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:37Z",
+          "conclusion": "success",
+          "name": "Select affected tests or full suite shards",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:37Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:38Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 6,
+          "started_at": "2026-11-28T20:34:37Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:38Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 7,
+          "started_at": "2026-11-28T20:34:38Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261086",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261314",
+      "completed_at": "2026-11-28T20:40:58Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261314",
+      "id": 141109261314,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (normal-375-5)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR0Ag",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001175,
+      "runner_name": "GitHub Actions 1000001175",
+      "started_at": "2026-11-28T20:34:07Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:10Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:41Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:10Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:35Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:41Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:35Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:35Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:48Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:35Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:53Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:48Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:53Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:40:53Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:55Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:40:53Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:55Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:40:55Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:55Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:40:55Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261314",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261431",
+      "completed_at": "2026-11-28T20:40:17Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261431",
+      "id": 141109261431,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (normal-375-2)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR0dw",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001176,
+      "runner_name": "GitHub Actions 1000001176",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:08Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:34Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:25Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:34Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:25Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:25Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:37Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:25Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:14Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:37Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:14Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:40:14Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:15Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:40:14Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:16Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:40:15Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:16Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:40:16Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261431",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261458",
+      "completed_at": "2026-11-28T20:47:45Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261458",
+      "id": 141109261458,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (large-375-1)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR0kg",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001178,
+      "runner_name": "GitHub Actions 1000001178",
+      "started_at": "2026-11-28T20:34:07Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:10Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:57Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:10Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:54Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:57Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:54Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:54Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:36:06Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:54Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:47:39Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:36:06Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:47:40Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:47:39Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:47:42Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:47:40Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:47:42Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:47:42Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:47:42Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:47:42Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261458",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261483",
+      "completed_at": "2026-11-28T20:40:45Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261483",
+      "id": 141109261483,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (normal-430-5)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR0qw",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001177,
+      "runner_name": "GitHub Actions 1000001177",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:09Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:34Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:09Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:29Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:34Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:29Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:29Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:40Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:29Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:42Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:40Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:42Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:40:42Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:43Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:40:42Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:43Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:40:43Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:43Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:40:43Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261483",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261502",
+      "completed_at": "2026-11-28T20:42:52Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261502",
+      "id": 141109261502,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (normal-430-1)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR0vg",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001179,
+      "runner_name": "GitHub Actions 1000001179",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:08Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:35Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:32Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:35Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:32Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:32Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:51Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:32Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:48Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:51Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:49Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:42:48Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:49Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:42:49Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:50Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:42:49Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:50Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:42:50Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261502",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261503",
+      "completed_at": "2026-11-28T20:41:21Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261503",
+      "id": 141109261503,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (large-430-2)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR0vw",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001182,
+      "runner_name": "GitHub Actions 1000001182",
+      "started_at": "2026-11-28T20:34:07Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:10Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:41Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:10Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:44Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:41Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:44Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:44Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:57Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:44Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:16Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:57Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:16Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:41:16Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:18Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:41:16Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:18Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:41:18Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:18Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:41:18Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261503",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261514",
+      "completed_at": "2026-11-28T20:41:16Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261514",
+      "id": 141109261514,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (normal-375-3)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR0yg",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001181,
+      "runner_name": "GitHub Actions 1000001181",
+      "started_at": "2026-11-28T20:34:07Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:10Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:59Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:10Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:51Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:59Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:51Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:51Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:36:04Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:51Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:10Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:36:04Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:11Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:41:10Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:12Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:41:11Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:13Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:41:12Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:13Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:41:13Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261514",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261519",
+      "completed_at": "2026-11-28T20:43:28Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261519",
+      "id": 141109261519,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (large-375-4)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR0zw",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001180,
+      "runner_name": "GitHub Actions 1000001180",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:09Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:34Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:09Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:25Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:34Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:25Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:25Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:36Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:25Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:43:25Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:36Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:43:26Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:43:25Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:43:26Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:43:26Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:43:27Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:43:26Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:43:27Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:43:27Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261519",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261537",
+      "completed_at": "2026-11-28T20:40:01Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261537",
+      "id": 141109261537,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (normal-430-2)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR04Q",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001183,
+      "runner_name": "GitHub Actions 1000001183",
+      "started_at": "2026-11-28T20:34:07Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:10Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:49Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:10Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:43Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:49Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:43Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:43Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:55Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:43Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:39:56Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:55Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:39:56Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:39:56Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:39:57Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:39:56Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:39:58Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:39:57Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:39:58Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:39:58Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261537",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261547",
+      "completed_at": "2026-11-28T20:40:43Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:04Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261547",
+      "id": 141109261547,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (large-430-4)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR06w",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001184,
+      "runner_name": "GitHub Actions 1000001184",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:09Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:34Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:09Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:26Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:34Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:26Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:26Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:37Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:26Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:40Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:37Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:40Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:40:40Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:41Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:40:40Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:41Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:40:41Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:41Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:40:41Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261547",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261549",
+      "completed_at": "2026-11-28T20:41:42Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:05Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261549",
+      "id": 141109261549,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (normal-375-1)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR07Q",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001185,
+      "runner_name": "GitHub Actions 1000001185",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:09Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:34Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:09Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:24Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:34Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:24Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:24Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:35Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:24Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:39Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:35Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:39Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:41:39Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:40Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:41:39Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:40Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:41:40Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:40Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:41:40Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261549",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261577",
+      "completed_at": "2026-11-28T20:41:22Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:05Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261577",
+      "id": 141109261577,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (normal-430-4)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR1CQ",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001187,
+      "runner_name": "GitHub Actions 1000001187",
+      "started_at": "2026-11-28T20:34:07Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:08Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:37Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:36Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:37Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:36Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:36Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:55Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:36Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:17Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:55Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:17Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:41:17Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:18Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:41:17Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:19Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:41:18Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:19Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:41:19Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261577",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261585",
+      "completed_at": "2026-11-28T20:41:19Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:05Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261585",
+      "id": 141109261585,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (normal-430-3)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR1EQ",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001192,
+      "runner_name": "GitHub Actions 1000001192",
+      "started_at": "2026-11-28T20:34:07Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:10Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:55Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:10Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:44Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:55Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:44Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:44Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:57Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:44Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:14Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:57Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:14Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:41:14Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:16Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:41:14Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:17Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:41:16Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:17Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:41:17Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261585",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261587",
+      "completed_at": "2026-11-28T20:42:49Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:05Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261587",
+      "id": 141109261587,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (large-430-3)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR1Ew",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001186,
+      "runner_name": "GitHub Actions 1000001186",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:07Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:36Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:22Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:36Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:23Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:22Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:39Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:23Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:44Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:39Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:45Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:42:44Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:46Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:42:45Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:46Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:42:46Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:46Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:42:46Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261587",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261588",
+      "completed_at": "2026-11-28T20:41:21Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:05Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261588",
+      "id": 141109261588,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (large-375-3)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR1FA",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001190,
+      "runner_name": "GitHub Actions 1000001190",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:08Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:35Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:25Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:35Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:26Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:25Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:37Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:26Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:18Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:37Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:18Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:41:18Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:19Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:41:18Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:19Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:41:19Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:19Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:41:19Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261588",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261607",
+      "completed_at": "2026-11-28T20:41:21Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:05Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261607",
+      "id": 141109261607,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (normal-375-4)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR1Jw",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001191,
+      "runner_name": "GitHub Actions 1000001191",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:08Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:35Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:30Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:35Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:30Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:30Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:49Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:30Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:18Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:49Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:19Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:41:18Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:20Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:41:19Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:20Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:41:20Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:20Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:41:20Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261607",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261613",
+      "completed_at": "2026-11-28T20:42:57Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:05Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261613",
+      "id": 141109261613,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (large-375-2)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR1LQ",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001189,
+      "runner_name": "GitHub Actions 1000001189",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:08Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:36Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:32Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:36Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:32Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:32Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:52Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:32Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:53Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:52Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:53Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:42:53Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:54Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:42:53Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:54Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:42:54Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:54Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:42:54Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261613",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261629",
+      "completed_at": "2026-11-28T20:41:51Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:05Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261629",
+      "id": 141109261629,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (large-430-5)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR1PQ",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001188,
+      "runner_name": "GitHub Actions 1000001188",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:08Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:34Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:23Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:34Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:23Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:23Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:35Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:23Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:49Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:35:35Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:49Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:41:49Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:50Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:41:49Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:50Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:41:50Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:50Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:41:50Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261629",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109261715",
+      "completed_at": "2026-11-28T20:44:03Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:05Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109261715",
+      "id": 141109261715,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (large-430-1)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sR1kw",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001193,
+      "runner_name": "GitHub Actions 1000001193",
+      "started_at": "2026-11-28T20:34:06Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:08Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:34:41Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:08Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:47Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:34:41Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:47Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:47Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:36:07Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:47Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:43:59Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "started_at": "2026-11-28T20:36:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:44:00Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "started_at": "2026-11-28T20:43:59Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:44:01Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "started_at": "2026-11-28T20:44:00Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:44:01Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "started_at": "2026-11-28T20:44:01Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:44:01Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-11-28T20:44:01Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109261715",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109425725",
+      "completed_at": null,
+      "conclusion": null,
+      "created_at": "2026-11-28T20:34:40Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109425725",
+      "id": 141109425725,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Flutter checks (shard 0)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sb2PQ",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001195,
+      "runner_name": "GitHub Actions 1000001195",
+      "started_at": "2026-11-28T20:40:02Z",
+      "status": "in_progress",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:40:04Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:40:03Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:32Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:40:04Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:54Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:40:32Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:54Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:41:54Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:05Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:41:54Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:30Z",
+          "conclusion": "success",
+          "name": "Analyze",
+          "number": 6,
+          "started_at": "2026-11-28T20:42:05Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": null,
+          "conclusion": null,
+          "name": "Run the assigned Flutter tests",
+          "number": 7,
+          "started_at": "2026-11-28T20:42:30Z",
+          "status": "in_progress"
+        },
+        {
+          "completed_at": null,
+          "conclusion": null,
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 14,
+          "started_at": null,
+          "status": "pending"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109425725",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109425731",
+      "completed_at": "2026-11-28T20:45:20Z",
+      "conclusion": "success",
+      "created_at": "2026-11-28T20:34:40Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109425731",
+      "id": 141109425731,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Flutter checks (shard 2)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sb2Qw",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001194,
+      "runner_name": "GitHub Actions 1000001194",
+      "started_at": "2026-11-28T20:34:42Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:34:43Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:34:43Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:01Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:34:43Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:58Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:35:01Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:35:58Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:35:58Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:36:18Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:35:58Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:36:50Z",
+          "conclusion": "success",
+          "name": "Analyze",
+          "number": 6,
+          "started_at": "2026-11-28T20:36:18Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:45:17Z",
+          "conclusion": "success",
+          "name": "Run the assigned Flutter tests",
+          "number": 7,
+          "started_at": "2026-11-28T20:36:50Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:45:18Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 14,
+          "started_at": "2026-11-28T20:45:17Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:45:18Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 15,
+          "started_at": "2026-11-28T20:45:18Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109425731",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141109425937",
+      "completed_at": null,
+      "conclusion": null,
+      "created_at": "2026-11-28T20:34:40Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141109425937",
+      "id": 141109425937,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Flutter checks (shard 1)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2sb3EQ",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001196,
+      "runner_name": "GitHub Actions 1000001196",
+      "started_at": "2026-11-28T20:40:18Z",
+      "status": "in_progress",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:40:20Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:40:19Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:40:49Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:40:20Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:47Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "started_at": "2026-11-28T20:40:49Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:41:47Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "started_at": "2026-11-28T20:41:47Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:03Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "started_at": "2026-11-28T20:41:47Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:42:27Z",
+          "conclusion": "success",
+          "name": "Analyze",
+          "number": 6,
+          "started_at": "2026-11-28T20:42:03Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": null,
+          "conclusion": null,
+          "name": "Run the assigned Flutter tests",
+          "number": 7,
+          "started_at": "2026-11-28T20:42:27Z",
+          "status": "in_progress"
+        },
+        {
+          "completed_at": null,
+          "conclusion": null,
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 14,
+          "started_at": null,
+          "status": "pending"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141109425937",
+      "workflow_name": "ZYRA CI"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/check-runs/141112918584",
+      "completed_at": null,
+      "conclusion": null,
+      "created_at": "2026-11-28T20:47:45Z",
+      "head_branch": "main",
+      "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+      "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555/job/141112918584",
+      "id": 141112918584,
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "name": "Full text audit (strict union proof)",
+      "node_id": "CR_kwDOT2JjkM8AAAAg2vxCOA",
+      "run_attempt": 1,
+      "run_id": 46187073555,
+      "run_url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46187073555",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000001197,
+      "runner_name": "GitHub Actions 1000001197",
+      "started_at": "2026-11-28T20:47:47Z",
+      "status": "in_progress",
+      "steps": [
+        {
+          "completed_at": "2026-11-28T20:47:51Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-11-28T20:47:48Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:48:23Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "started_at": "2026-11-28T20:47:51Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-11-28T20:48:25Z",
+          "conclusion": "success",
+          "name": "Run actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
+          "number": 3,
+          "started_at": "2026-11-28T20:48:23Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": null,
+          "conclusion": null,
+          "name": "Collect completed shard job timings",
+          "number": 4,
+          "started_at": "2026-11-28T20:48:25Z",
+          "status": "in_progress"
+        },
+        {
+          "completed_at": null,
+          "conclusion": null,
+          "name": "Prove all four complete corpus unions",
+          "number": 5,
+          "started_at": null,
+          "status": "pending"
+        },
+        {
+          "completed_at": null,
+          "conclusion": null,
+          "name": "Upload strict union proof",
+          "number": 6,
+          "started_at": null,
+          "status": "pending"
+        },
+        {
+          "completed_at": null,
+          "conclusion": null,
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 12,
+          "started_at": null,
+          "status": "pending"
+        }
+      ],
+      "url": "https://api.github.com/repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/141112918584",
+      "workflow_name": "ZYRA CI"
+    }
+  ],
+  "run_attempt": "1",
+  "run_id": "46187073555"
+}

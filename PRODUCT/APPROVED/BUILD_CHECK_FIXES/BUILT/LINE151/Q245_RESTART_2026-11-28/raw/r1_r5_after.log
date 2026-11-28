@@ -1,0 +1,27 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_compatibility_choices_visual_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_compatibility_choices_visual_test.dart: locked Halo compact=false
+00:00 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_compatibility_choices_visual_test.dart: locked Halo compact=false
+00:00 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_compatibility_choices_visual_test.dart: locked Halo compact=false
+00:00 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: a different member removes the old member’s complete route stack
+00:00 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_compatibility_choices_visual_test.dart: locked Halo compact=true
+00:00 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: member Introductions navigation retains route epochs without developer dispatch
+00:00 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: member Introductions navigation retains route epochs without developer dispatch
+00:00 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: member Introductions navigation retains route epochs without developer dispatch
+00:00 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: member Introductions navigation retains route epochs without developer dispatch
+00:00 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: member Introductions navigation retains route epochs without developer dispatch
+00:00 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: member Introductions navigation retains route epochs without developer dispatch
+00:01 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: member Introductions navigation retains route epochs without developer dispatch
+00:01 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: entry and sign-up pages retain content without developer doors
+00:01 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: holds on a pushed route cannot expose developer controls
+00:01 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: a successful resume refresh preserves a permission-screen route
+00:01 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: developer capability changes cannot insert an app-wide rail
+00:01 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: a refreshed session that loses authority removes guarded routes
+00:01 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: userUpdated cannot restore authority without a real refresh
+00:01 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: sign-out removes an already-open guarded route
+00:01 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: an auth stream error clears authority and removes guarded routes
+ZYRA Developer Access authorization cleared after an auth stream failure.
+00:01 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: unauthorized entry cannot navigate to a retired developer sign-up route
+00:01 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: member role changes retain drafts without inserting developer panels
+00:01 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/global_dev_overlay_test.dart: entry navigation has no developer Home or Exit onboarding action
+00:01 +23: All tests passed!

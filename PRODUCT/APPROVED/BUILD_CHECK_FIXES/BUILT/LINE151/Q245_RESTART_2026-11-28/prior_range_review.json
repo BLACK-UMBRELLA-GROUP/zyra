@@ -1,0 +1,23 @@
+{
+  "range": "a59c711c..2f9d98b3",
+  "commits": {
+    "1131bcc3": "155 LINE151 evidence paths only",
+    "953ad73f": "138 LINE152 held-evidence paths only",
+    "2f9d98b3": "4 LINE152 record receipts only"
+  },
+  "gitleaks_findings": 0,
+  "public_scan_exit": 1,
+  "public_hits": 5872,
+  "hit_kinds": {
+    "money": 5859,
+    "email": 1,
+    "legal/company": 8,
+    "wording": 4
+  },
+  "disposition": {
+    "binary": "5868 hits from PNG binary decoded as text; signatures and actual x01/x01b/ct01 content inspected; prior individual review verified evidence-only PNGs",
+    "text": "4 exact canonical locked area-title wording in historical held PF7 height reports; no source PF7 changes, no new commercial/private prose"
+  },
+  "independent_review": "All180text blobs of3individualcommits reviewed; no unresolved privacy flags; no compiled artifacts, source copies or oversized files; max1036849bytes",
+  "reviewed_at_utc": "2026-11-28T20:25:31.088164+00:00"
+}

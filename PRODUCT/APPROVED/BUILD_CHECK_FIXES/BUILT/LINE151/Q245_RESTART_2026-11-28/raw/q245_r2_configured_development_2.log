@@ -1,0 +1,54 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: configured ZyraApp first raster is styled Splash with normal motion
+ZYRA: fetchCandidates — 0 male candidates match.
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The value of a foundation debug variable was changed by the test.
+
+When the exception was thrown, this was the stack:
+#0      debugAssertAllFoundationVarsUnset.<anonymous closure> (package:flutter/src/foundation/debug.dart:45:7)
+#1      debugAssertAllFoundationVarsUnset (package:flutter/src/foundation/debug.dart:48:4)
+#2      TestWidgetsFlutterBinding._verifyInvariants (package:flutter_test/src/binding.dart:1995:7)
+#3      AutomatedTestWidgetsFlutterBinding._verifyInvariants (package:flutter_test/src/binding.dart:2524:11)
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1973:7)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  configured ZyraApp first raster is styled Splash with normal motion
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: configured ZyraApp first raster is styled Splash with normal motion [E]
+  Test failed. See exception logs above.
+  The test description was: configured ZyraApp first raster is styled Splash with normal motion
+  
+00:01 +0 -1: configured ZyraApp first raster is styled Splash with reduced motion
+ZYRA: fetchCandidates — 0 male candidates match.
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The value of a foundation debug variable was changed by the test.
+
+When the exception was thrown, this was the stack:
+#0      debugAssertAllFoundationVarsUnset.<anonymous closure> (package:flutter/src/foundation/debug.dart:45:7)
+#1      debugAssertAllFoundationVarsUnset (package:flutter/src/foundation/debug.dart:48:4)
+#2      TestWidgetsFlutterBinding._verifyInvariants (package:flutter_test/src/binding.dart:1995:7)
+#3      AutomatedTestWidgetsFlutterBinding._verifyInvariants (package:flutter_test/src/binding.dart:2524:11)
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1973:7)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  configured ZyraApp first raster is styled Splash with reduced motion
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -2: configured ZyraApp first raster is styled Splash with reduced motion [E]
+  Test failed. See exception logs above.
+  The test description was: configured ZyraApp first raster is styled Splash with reduced motion
+  
+00:01 +0 -2: (tearDownAll)
+00:01 +0 -2: Some tests failed.
+
+Failing tests:
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with reduced motion

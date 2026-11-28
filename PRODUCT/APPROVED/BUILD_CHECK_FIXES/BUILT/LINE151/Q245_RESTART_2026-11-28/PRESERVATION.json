@@ -1,0 +1,17 @@
+{
+  "staged_snapshots": 7,
+  "staged_blobs_exact": true,
+  "line138_working_files": 5,
+  "line138_hashes_exact": true,
+  "native_products_sampled": 4,
+  "native_product_hashes_exact": true,
+  "native_config_version_paths": 9,
+  "native_config_version_exact": true,
+  "source_and_ci_clean": true,
+  "source_commit": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+  "queue_questions": "working line151 BUILT/date/note only; original7staged snapshots preserved; Q245 ANSWERED unchanged",
+  "held151marker": "unchanged; source parked base verified before edits",
+  "PF7held": "not applied; source store remains eight pages",
+  "at": "2026-11-28T20:36:24.902161+00:00",
+  "source_required_hosted": "same exact0f18f7a8 green"
+}

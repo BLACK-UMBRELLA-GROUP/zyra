@@ -1,0 +1,13 @@
+{
+  "scanner_exit": 1,
+  "files_scanned": 179,
+  "hits": 3190,
+  "binary_png_hits": 3180,
+  "text_hits": 10,
+  "disposition": "Encoded PNG patterns are binary false positives in inspected synthetic screenshots. Ten text hits are the source scan-disposition report and names of passed, existing UI tests about approved purchase wording. No private business prose or unresolved finding. Original logs and full scan output retained.",
+  "gitleaks_text_files": 113,
+  "gitleaks_findings": 0,
+  "source_public": "18sourcefiles;10unchangedlinehitsreviewed;newhits0",
+  "prior_range": "3individualrecordcommitsscopevetted;range4commitssource+records0gitleaksfindings",
+  "timestamp": "2026-11-28T20:35:55.318326+00:00"
+}

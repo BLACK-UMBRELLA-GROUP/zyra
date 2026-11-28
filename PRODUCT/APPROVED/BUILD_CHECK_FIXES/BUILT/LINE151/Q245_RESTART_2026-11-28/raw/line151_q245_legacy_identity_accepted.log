@@ -1,0 +1,39 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: unowned target never requests a numeric score
+00:00 +1: unknown ownership never requests a numeric score
+ZYRA: existing profile access could not be confirmed.
+00:00 +2: paid_single ownership is checked before the numeric endpoint
+00:00 +3: paid_bundle ownership is checked before the numeric endpoint
+00:00 +4: paid_plus_bundle ownership is checked before the numeric endpoint
+00:00 +5: malformed numeric result [] is withheld
+00:00 +6: malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: 77}] is withheld
+00:00 +7: malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: -1}] is withheld
+00:00 +8: malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: 101}] is withheld
+00:00 +9: malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: 77}, {candidate_id: 00000000-0000-4000-8000-000000004503, score: 88}] is withheld
+00:00 +10: malformed numeric result [{score: 77}] is withheld
+00:00 +11: malformed numeric result [{candidate_id: null, score: 77}] is withheld
+00:00 +12: malformed numeric result [{candidate_id: 77, score: 77}] is withheld
+00:00 +13: malformed numeric result [{candidate_id: not-a-uuid, score: 77}] is withheld
+00:00 +14: malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004502, score: 77}] is withheld
+00:00 +15: candidate UUID comparison accepts matching normalized case
+00:00 +16: late numeric response is withdrawn after owner change
+00:00 +17: late numeric response is withdrawn after generation change
+00:00 +18: late numeric response is withdrawn after ABA change
+00:00 +19: late numeric response is withdrawn after epoch restored change
+00:00 +20: sample and signed-out callers request no numeric data
+00:00 +21: Journey flag and five credits are not numeric-read authority
+00:00 +22: paid grant loads when initial full-cache hydration is absent
+00:00 +23: paid result checks both owner lists and rereads its saved score
+00:00 +24: Q115 Profiles retry shows readiness and keeps Guardian text legible
+00:01 +25: Q245 actual member Compatibility masks Guardian for retry_required identity
+00:01 +26: Q245 actual member Compatibility masks Guardian for unknown identity
+00:01 +27: Q245 actual member Compatibility masks Guardian for failure identity
+00:01 +28: Q245 actual member Compatibility masks Guardian for late generation identity
+00:01 +29: Q245 actual member Compatibility masks Guardian for late owner identity
+00:01 +30: Q116 paid result check saves an unset sect light only after a tap and Done
+00:01 +31: Q116 unavailable paid result has no score, bands or spend
+00:01 +32: unknown grant can be checked using existing read-only recovery
+ZYRA: existing profile access could not be confirmed.
+00:02 +33: (tearDownAll)
+00:02 +33: All tests passed!

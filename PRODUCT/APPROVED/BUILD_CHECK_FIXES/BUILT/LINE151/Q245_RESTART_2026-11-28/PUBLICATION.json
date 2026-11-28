@@ -1,0 +1,16 @@
+{
+  "source_commit": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+  "source_push": "success; a59c711c..0f18f7a8 on origin/main",
+  "source_required_run": 46187073555,
+  "required_conclusion": "success",
+  "source_equal_reviewed_and_tested": true,
+  "same_source_in_final_records_commit": "must be verified after record commit; no source changes authorized",
+  "staged7_exact": true,
+  "line138_5_exact": true,
+  "local_hotspot_failures": 0,
+  "source_push_attempts": 1,
+  "records_push": "pending",
+  "records_ci": "no wait; use exact source gate already green",
+  "status": "line151onlyBUILT;phoneprooflater",
+  "at": "2026-11-28T20:56:37.765201+00:00"
+}

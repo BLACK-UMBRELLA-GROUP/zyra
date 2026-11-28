@@ -1,0 +1,76 @@
+{
+  "source_commit": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+  "protected_flutter": "3.44.2",
+  "commands": "raw/analyzer_accepted.json, raw/focused.json, raw/raster.json",
+  "analyzer": {
+    "issues": 0,
+    "exit": 0
+  },
+  "focused": {
+    "files": 33,
+    "pass": 624,
+    "fail": 0,
+    "duration_seconds": 75.0
+  },
+  "raster": {
+    "test_files": 2,
+    "pass": 10,
+    "fail": 0,
+    "duration_seconds": 44.53,
+    "strict_reports": 56,
+    "text_runs": 1054,
+    "findings": 0
+  },
+  "original_two_reds": "both reproduced on exacta59c711c before edits; originalglobal_dev_overlay assertions unchanged and passed after actualcoverremoval",
+  "development_failures": "Baseline2expectedreds; startupsyntheticfixtureordering/stylefinder/platformiterations and canonical/previewwalletfixtureiterations retained inraw logs;1analyzer unnecessaryimport fixed. No appauthority or assertion loosening. Final focused/raster green.",
+  "full_local_app_runs": 0,
+  "fresh_failed_full_gate_runs": 0,
+  "required_hosted": {
+    "run": 46187073555,
+    "head": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+    "conclusion": "success",
+    "required_shards": 3,
+    "passed": 8193,
+    "skipped": 251,
+    "failed": 0,
+    "whole_workflow": "24jobs allsuccess including existing report-only textauditunion"
+  },
+  "PF7": "excluded; exact8storeexamples retained",
+  "restrictions": "No nativebuild/phone/sign/install/live/publicmember/store/backendchange/local dependency fetch. Docs-only Supabase reference read; fixture interception only.",
+  "real_iphone": "PENDING\u2014later Founder-presentphoneupdate; not a BUILT hold aftersoftwaregates perQ245",
+  "timestamp": "2026-11-28T20:33:24.175014+00:00",
+  "report_only_full_corpus": {
+    "run": 46187073555,
+    "head_sha": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+    "coverage_status": "pass",
+    "product_colour_gate": "not asserted",
+    "per_setting": {
+      "large-375": {
+        "frames": 9758,
+        "raw_findings": 138,
+        "coverage_gaps": []
+      },
+      "large-430": {
+        "frames": 6576,
+        "raw_findings": 84,
+        "coverage_gaps": []
+      },
+      "normal-375": {
+        "frames": 7858,
+        "raw_findings": 682,
+        "coverage_gaps": []
+      },
+      "normal-430": {
+        "frames": 5332,
+        "raw_findings": 76,
+        "coverage_gaps": []
+      }
+    },
+    "total_raw_findings": 980,
+    "disposition": "Written refusal to expand line151: these untriaged report-only whole-corpus findings are preserved for the existing audit workstream/coordinator. They are not erased, reclassified as zero or fixed in this151-only task. Q245 explicitly gates151on requiredsoftware shards plus namedscoped checks. No new full local app gate or auditor/threshold change.",
+    "local151strict_reports": 56,
+    "local151strict_findings": 0,
+    "full_raw_records": "hosted_raw/ (download in progress); original artifacts/digests in HOSTED_ARTIFACTS.json",
+    "final_claim": "Requiredsoftwaretests/coveragegreen does not assert a zero-findings fullproductcolourgate."
+  }
+}

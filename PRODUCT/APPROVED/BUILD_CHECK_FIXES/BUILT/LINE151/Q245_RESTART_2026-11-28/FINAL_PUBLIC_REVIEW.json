@@ -1,0 +1,35 @@
+{
+  "exit": 1,
+  "files": 261,
+  "hits": 4464,
+  "groups": {
+    "png_binary": 3180,
+    "other_text": 10,
+    "hosted_raw": 1255,
+    "hosted_logs": 19
+  },
+  "kinds": {
+    "money": 4030,
+    "legal/company": 4,
+    "email": 1,
+    "wording": 429
+  },
+  "sensitive": [
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE151/Q245_RESTART_2026-11-28/captures/screens/ct01_375_10.png",
+      "line": 5806,
+      "kind": "email",
+      "group": "png_binary"
+    }
+  ],
+  "seconds": 39.94,
+  "disposition": {
+    "png_binary": "3180patternhits in encoded PNG bytes; actual synthetic images inspected, validPNG signatures, no textualprivatepayload.",
+    "hosted_raw": "1255hits in exact immutable hosted offline UI/audit JSON; canonical locked catalogue labels and public app amount/disclosure/advice text. No private business document or real-member input. Provenance and raw hashes retained.",
+    "hosted_logs": "19existing test-name/standardrunnerdiagnostic hits; offline synthetic tests, no private prose.",
+    "other_text": "10already reviewed scan-report and existingtest-name hits.",
+    "sensitive": "Single email-like pattern is inside encodedPNG bytes; zero textual email/key hits.",
+    "secret_scans": "Final195textfiles plus handover:0gitleaksfindings; source/historyscans0."
+  },
+  "timestamp": "2026-11-28T20:57:19.457611+00:00"
+}

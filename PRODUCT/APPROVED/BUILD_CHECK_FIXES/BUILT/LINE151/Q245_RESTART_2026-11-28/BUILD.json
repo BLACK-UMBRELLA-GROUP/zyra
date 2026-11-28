@@ -1,0 +1,14 @@
+{
+  "source_commit": "0f18f7a8341ae53edd022d4b741acd7c25d8a142",
+  "parked_base": "a59c711cc9a2c6b1ac87011953730d91fccf4e32",
+  "flutter_version": "3.44.2",
+  "build_mode": "protected widget tests; no native build",
+  "timestamp": "2026-11-28T20:52:27.560118+00:00",
+  "queue_line": 151,
+  "version": "1.0.0+5 unchanged",
+  "state": "BUILT\u2014Q245requiredsoftwaregatesPASS;phoneprooflater",
+  "hosted_run": 46187073555,
+  "live": "no",
+  "phone_proof": "PENDING\u2014later Founder-present phone update per Q245",
+  "hosted_conclusion": "success"
+}

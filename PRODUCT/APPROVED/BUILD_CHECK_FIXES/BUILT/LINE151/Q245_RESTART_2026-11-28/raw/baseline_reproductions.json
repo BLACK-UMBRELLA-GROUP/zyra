@@ -1,0 +1,25 @@
+{
+  "source": "a59c711cc9a2c6b1ac87011953730d91fccf4e32",
+  "baseline_source_matches": true,
+  "R1": {
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter expanded test/visual/zyra_compatibility_choices_visual_test.dart --plain-name \"locked Halo zero-credit action remains visibly unavailable\"",
+    "result": "expected baseline failure at obsolete 0 Unlocks left; onPressed isNull already passed",
+    "raw": "r1_baseline.log"
+  },
+  "R5": {
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter expanded test/global_dev_overlay_test.dart --plain-name \"entry navigation has no developer Home or Exit onboarding action\"",
+    "result": "expected baseline failure with hit-test miss at 110.7,24 and Member details missing",
+    "raw": "r5_baseline.log"
+  },
+  "after_cover_removal_and_R1_wording": {
+    "suites": [
+      "test/global_dev_overlay_test.dart",
+      "test/visual/zyra_compatibility_choices_visual_test.dart"
+    ],
+    "pass": 23,
+    "fail": 0,
+    "raw": "r1_r5_after.log",
+    "global_overlay_test_changed": false
+  },
+  "new_full_gate_failures": 0
+}

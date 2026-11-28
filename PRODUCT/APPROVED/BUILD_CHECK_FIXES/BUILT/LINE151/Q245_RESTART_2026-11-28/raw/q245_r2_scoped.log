@@ -1,0 +1,48 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: production and preview share 2.4s motion and 0.65s hold
+00:00 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: Bloom + Draw stages bloom before the centred line
+00:00 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: default production splash is Quiet Horizon with gold ZYRA
+00:00 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: hung profile read recovers and late response cannot hydrate the account
+ZYRA resolveHome failed [ZY-4MT7] (TimeoutException) — recovery page required.
+00:00 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: default production splash is Quiet Horizon with gold ZYRA
+00:00 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: timed-out subscription response cannot later publish a paid plan
+ZYRA plan fetch failed (TimeoutException).
+00:00 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: timed-out subscription response cannot later publish a paid plan
+00:00 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: rebuilding the splash never resets or repeats completion
+00:00 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: rebuilding the splash never resets or repeats completion
+00:00 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: rebuilding the splash never resets or repeats completion
+00:00 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: rebuilding the splash never resets or repeats completion
+00:00 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: rebuilding the splash never resets or repeats completion
+00:00 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: rebuilding the splash never resets or repeats completion
+00:00 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: rebuilding the splash never resets or repeats completion
+00:00 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: rebuilding the splash never resets or repeats completion
+00:00 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: account change during /rest/v1/rpc/zyra_my_onboarding_progress cannot publish or return old state
+ZYRA: own onboarding photos could not be restored — Bad state: Account changed.
+ZYRA decision hydration did not complete for its account.
+00:00 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: disposing before completion cancels the pending callback
+00:00 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/splash_motion_test.dart: disposing before completion cancels the pending callback
+00:00 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: late background decisions cannot erase the next account’s choices
+ZYRA decision hydration did not complete for its account.
+00:00 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: late background decisions cannot erase the next account’s choices
+00:00 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: late background decisions cannot erase the next account’s choices
+00:00 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: native iOS and Android launch canvases use approved plain ivory
+00:00 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: native iOS and Android launch canvases use approved plain ivory
+00:00 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:00 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:00 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:00 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:00 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:00 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:01 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:01 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:01 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:01 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:01 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: a cached member role never rescues a switched-account failure
+00:07 +32: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: denied preview opens one error without a card or member traffic
+ZYRA route failed [ZY-5OLH] (ZyraPreviewAuthorizationException).
+00:08 +33: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: ordinary service recovery Retry and reopening restore the same member shell
+ZYRA resolveHome failed [ZY-I9F7] (PostgrestException) — recovery page required.
+ZYRA route failed [ZY-I9F7] (PostgrestException).
+ZYRA: fetchCandidates — 0 male candidates match.
+ZYRA: fetchCandidates — 0 male candidates match.
+00:09 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart: configured ZyraApp first raster is styled Splash with normal motion

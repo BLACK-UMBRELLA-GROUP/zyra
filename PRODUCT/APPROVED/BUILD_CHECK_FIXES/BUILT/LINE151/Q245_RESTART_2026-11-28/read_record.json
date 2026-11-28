@@ -1,0 +1,67 @@
+{
+  "start_pack_bytes": 18810,
+  "start_pack_command": "absolute safe paths, successful after relative path refusal",
+  "conversation": "new; started2026-11-28T20:18:19UK",
+  "source_taken_utc": "2026-11-28T20:19:27.338921+00:00",
+  "fresh_L49_limit": "6hours or3failedfullgates; one required hostedrun at end",
+  "source_matches_parked": true,
+  "parked_commit": "a59c711cc9a2c6b1ac87011953730d91fccf4e32",
+  "authority": "FounderGO; Q245ANSWEREDR1-R5; R3universal default supersedes coordinator old assumption",
+  "q245_answered_sha256": "f2bd3f5d1a73e63f6f8d8af76a88ea5fd8cb450517e09c2812da4416f01b7fbc",
+  "reads": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-28_PHONE_BATCH_1.md",
+      "bytes": 3967,
+      "sha256": "74c1710e8aaad8343836acbabfdb989ea2a4a4f2335f9a160acd29eafb2285c4"
+    },
+    {
+      "path": "PRODUCT/APPROVED/PROFILES_DETAILS_CARD/RECORD/PROFILES_DETAILS_CARD_SPEC_CURRENT_VERSION_V5.md",
+      "bytes": 5169,
+      "sha256": "41201fc6955527ba419a19f8713cbfe162fd9f7b5fbb04a344c1cc9437f2764f"
+    },
+    {
+      "path": "PRODUCT/APPROVED/FULL_PROFILE/RECORD/FULL_PROFILE_SPEC_CURRENT_VERSION_V2.md",
+      "bytes": 6075,
+      "sha256": "11ea7ee9337bec70acfbc98d3588f444ea88c73f9ef830eb88d40d20a3d2daaa"
+    },
+    {
+      "path": "PRODUCT/APPROVED/UNITY_PASS/RECORD/UNITY_PASS_SPEC_CURRENT_VERSION_V7.md",
+      "bytes": 13258,
+      "sha256": "01cde410853f36639855116f3b68146ddfd3e90aafa199cafd730eb8d795de59"
+    },
+    {
+      "path": "PRODUCT/APPROVED/COMPATIBILITY_TOPICS/RECORD/COMPATIBILITY_TOPICS_SPEC_CURRENT_VERSION_V3.md",
+      "bytes": 7795,
+      "sha256": "92d50c0c4b3ad2637f82cd40b94c06f39a21170afa86ab5cea28ae93e4ce9c8e"
+    },
+    {
+      "path": "PRODUCT/APPROVED/SIGN_UP/RECORD/SIGN_UP_SPEC_CURRENT_VERSION_V2.md",
+      "bytes": 14263,
+      "sha256": "c9ca5b4c35fdad25e7d78ec3dfabdae1378fabe29ce28bb69a795c150e0aba46"
+    },
+    {
+      "path": "PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V9.md",
+      "bytes": 17784,
+      "sha256": "b2905f998c05430c40b8fb7bdf153e321d046345f366c51abbafef71178ca80b"
+    },
+    {
+      "path": "PRODUCT/APPROVED/UNITY_PASS/MASTERS/x01_compatibility__locked.png",
+      "bytes": 1096287,
+      "sha256": "8270ca3b105741168ecd544b19d7c37f1e4b392e6f04b33a6648df7f54b9fb1b"
+    },
+    {
+      "path": "PRODUCT/APPROVED/UNITY_PASS/MASTERS/x01b_compatibility__locked_seeker_basic.png",
+      "bytes": 1098008,
+      "sha256": "fe868e85f58bad8f7a7d13bc8af0467a38f679a7c08ca8c9d7f8879e495f5736"
+    },
+    {
+      "path": "PRODUCT/APPROVED/COMPATIBILITY_TOPICS/MASTERS/ct01_compatibility_revealed__page1.png",
+      "bytes": 715936,
+      "sha256": "4c6c8c9c8135d2b079f478a910c8c53a399743744b3a262cd11a88ffb84a69f0"
+    }
+  ],
+  "startup_exception": "User explicitly required full short lessons read before work; read once. start_pack used bounded slices. No other whole-register read.",
+  "supporting_skill": "SupabaseSKILL read only for existing canonical viewer-state boundary; current docs via changelog and connected DartRPC search; no live query permitted; fixture interception only",
+  "read_by_team": "root plus disjoint source owners and independent master/source reviewer",
+  "timestamp": "2026-11-28T20:26:20.052132+00:00"
+}

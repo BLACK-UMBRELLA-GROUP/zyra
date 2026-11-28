@@ -1,0 +1,415 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: configured ZyraApp first raster is styled Splash with normal motion
+══╡ EXCEPTION CAUGHT BY FOUNDATION LIBRARY ╞════════════════════════════════════════════════════════
+The following assertion was thrown while dispatching notifications for AppState:
+setState() or markNeedsBuild() called during build.
+This ListenableBuilder widget cannot be marked as needing to build because the framework is already
+in the process of building widgets. A widget can be marked as needing to be built during the build
+phase only if one of its ancestors is currently building. This exception is allowed because the
+framework builds parent widgets before children, which means a dirty descendant will always be
+built. Otherwise, the framework might not visit this widget during this build phase.
+The widget on which setState() or markNeedsBuild() was called was:
+  ListenableBuilder
+The widget which was currently being built when the offending call was made was:
+  ZyraStartupGate
+
+When the exception was thrown, this was the stack:
+#0      Element.markNeedsBuild.<anonymous closure> (package:flutter/src/widgets/framework.dart:5373:9)
+#1      Element.markNeedsBuild (package:flutter/src/widgets/framework.dart:5385:6)
+#2      State.setState (package:flutter/src/widgets/framework.dart:1219:15)
+#3      _AnimatedState._handleChange (package:flutter/src/widgets/transitions.dart:133:5)
+#4      ChangeNotifier.notifyListeners (package:flutter/src/foundation/change_notifier.dart:435:24)
+#5      AppState.resetForAccountChange (package:zyra/state/app_state.dart:129:5)
+#6      ZyraAccountState._changeAccount (package:zyra/services/zyra_account_state.dart:91:23)
+#7      ZyraAccountState.synchronize (package:zyra/services/zyra_account_state.dart:68:12)
+#8      _AuthGateState._resolve (package:zyra/screens/auth_gate.dart:202:22)
+#9      _AuthGateState.initState (package:zyra/screens/auth_gate.dart:124:19)
+#10     StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5950:55)
+#11     ComponentElement.mount (package:flutter/src/widgets/framework.dart:5793:5)
+...     Normal element mounting (242 frames)
+#253    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#254    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7264:36)
+#255    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7279:32)
+...     Normal element mounting (111 frames)
+#366    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#367    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7264:36)
+#368    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7279:32)
+...     Normal element mounting (45 frames)
+#413    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#414    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7264:36)
+#415    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7279:32)
+...     Normal element mounting (433 frames)
+#848    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#849    Element.updateChild (package:flutter/src/widgets/framework.dart:4053:20)
+#850    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#851    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#852    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#853    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#854    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#855    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#856    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#857    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#858    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#859    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#860    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#861    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#862    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#863    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#864    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#865    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#866    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#867    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#868    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#869    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#870    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#871    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#872    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#873    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#874    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#875    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#876    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#877    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#878    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#879    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#880    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#881    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#882    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#883    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#884    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#885    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#886    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#887    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#888    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#889    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#890    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#891    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#892    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#893    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#894    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#895    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#896    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#897    StatelessElement.update (package:flutter/src/widgets/framework.dart:5895:5)
+#898    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#899    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#900    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#901    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#902    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#903    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#904    RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#905    RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#906    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#907    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#908    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2750:15)
+#909    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2807:11)
+#910    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3111:18)
+#911    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2431:19)
+#912    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:509:5)
+#913    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#914    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#915    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2260:9)
+#918    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#919    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2249:27)
+#920    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#923    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#924    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#925    main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart:617:20)
+<asynchronous suspension>
+#926    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#927    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The AppState sending notification was:
+  Instance of 'AppState'
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FOUNDATION LIBRARY ╞════════════════════════════════════════════════════════
+The following assertion was thrown while dispatching notifications for ZyraAppLock:
+setState() or markNeedsBuild() called during build.
+This ListenableBuilder widget cannot be marked as needing to build because the framework is already
+in the process of building widgets. A widget can be marked as needing to be built during the build
+phase only if one of its ancestors is currently building. This exception is allowed because the
+framework builds parent widgets before children, which means a dirty descendant will always be
+built. Otherwise, the framework might not visit this widget during this build phase.
+The widget on which setState() or markNeedsBuild() was called was:
+  ListenableBuilder
+The widget which was currently being built when the offending call was made was:
+  ZyraStartupGate
+
+When the exception was thrown, this was the stack:
+#0      Element.markNeedsBuild.<anonymous closure> (package:flutter/src/widgets/framework.dart:5373:9)
+#1      Element.markNeedsBuild (package:flutter/src/widgets/framework.dart:5385:6)
+#2      State.setState (package:flutter/src/widgets/framework.dart:1219:15)
+#3      _AnimatedState._handleChange (package:flutter/src/widgets/transitions.dart:133:5)
+#4      ChangeNotifier.notifyListeners (package:flutter/src/foundation/change_notifier.dart:435:24)
+#5      ZyraAppLock.clearForSignOut (package:zyra/services/zyra_app_lock.dart:245:5)
+#6      ZyraAccountState._changeAccount (package:zyra/services/zyra_account_state.dart:97:26)
+#7      ZyraAccountState.synchronize (package:zyra/services/zyra_account_state.dart:68:12)
+#8      _AuthGateState._resolve (package:zyra/screens/auth_gate.dart:202:22)
+#9      _AuthGateState.initState (package:zyra/screens/auth_gate.dart:124:19)
+#10     StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5950:55)
+#11     ComponentElement.mount (package:flutter/src/widgets/framework.dart:5793:5)
+...     Normal element mounting (242 frames)
+#253    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#254    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7264:36)
+#255    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7279:32)
+...     Normal element mounting (111 frames)
+#366    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#367    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7264:36)
+#368    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7279:32)
+...     Normal element mounting (45 frames)
+#413    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#414    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7264:36)
+#415    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7279:32)
+...     Normal element mounting (433 frames)
+#848    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#849    Element.updateChild (package:flutter/src/widgets/framework.dart:4053:20)
+#850    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#851    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#852    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#853    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#854    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#855    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#856    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#857    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#858    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#859    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#860    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#861    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#862    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#863    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#864    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#865    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#866    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#867    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#868    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#869    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#870    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#871    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#872    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#873    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#874    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#875    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#876    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#877    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#878    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#879    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#880    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#881    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#882    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#883    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#884    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#885    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#886    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#887    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#888    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#889    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#890    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#891    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#892    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#893    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#894    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#895    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#896    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#897    StatelessElement.update (package:flutter/src/widgets/framework.dart:5895:5)
+#898    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#899    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#900    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#901    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#902    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#903    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#904    RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#905    RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#906    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#907    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#908    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2750:15)
+#909    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2807:11)
+#910    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3111:18)
+#911    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2431:19)
+#912    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:509:5)
+#913    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#914    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#915    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2260:9)
+#918    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#919    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2249:27)
+#920    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#923    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#924    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#925    main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart:617:20)
+<asynchronous suspension>
+#926    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#927    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The ZyraAppLock sending notification was:
+  Instance of 'ZyraAppLock'
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FOUNDATION LIBRARY ╞════════════════════════════════════════════════════════
+The following assertion was thrown while dispatching notifications for ZyraAppLock:
+dependOnInheritedWidgetOfExactType<_ModalScopeStatus>() or dependOnInheritedElement() was called
+before _AuthGateState.initState() completed.
+When an inherited widget changes, for example if the value of Theme.of() changes, its dependent
+widgets are rebuilt. If the dependent widget's reference to the inherited widget is in a constructor
+or an initState() method, then the rebuilt dependent widget will not reflect the changes in the
+inherited widget.
+Typically references to inherited widgets should occur in widget build() methods. Alternatively,
+initialization based on inherited widgets can be placed in the didChangeDependencies method, which
+is called after initState and whenever the dependencies change thereafter.
+
+When the exception was thrown, this was the stack:
+#0      StatefulElement.dependOnInheritedElement.<anonymous closure> (package:flutter/src/widgets/framework.dart:6054:9)
+#1      StatefulElement.dependOnInheritedElement (package:flutter/src/widgets/framework.dart:6101:6)
+#2      Element.dependOnInheritedWidgetOfExactType (package:flutter/src/widgets/framework.dart:5085:14)
+#3      InheritedModel.inheritFrom (package:flutter/src/widgets/inherited_model.dart:194:22)
+#4      ModalRoute._of (package:flutter/src/widgets/routes.dart:1317:27)
+#5      ModalRoute.of (package:flutter/src/widgets/routes.dart:1313:12)
+#6      _AuthGateState._foreground (package:zyra/screens/auth_gate.dart:276:19)
+#7      _AuthGateState._foregroundChanged (package:zyra/screens/auth_gate.dart:320:24)
+#8      ChangeNotifier.notifyListeners (package:flutter/src/foundation/change_notifier.dart:435:24)
+#9      ZyraAppLock.clearForSignOut (package:zyra/services/zyra_app_lock.dart:245:5)
+#10     ZyraAccountState._changeAccount (package:zyra/services/zyra_account_state.dart:97:26)
+#11     ZyraAccountState.synchronize (package:zyra/services/zyra_account_state.dart:68:12)
+#12     _AuthGateState._resolve (package:zyra/screens/auth_gate.dart:202:22)
+#13     _AuthGateState.initState (package:zyra/screens/auth_gate.dart:124:19)
+#14     StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5950:55)
+#15     ComponentElement.mount (package:flutter/src/widgets/framework.dart:5793:5)
+...     Normal element mounting (242 frames)
+#257    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#258    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7264:36)
+#259    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7279:32)
+...     Normal element mounting (111 frames)
+#370    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#371    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7264:36)
+#372    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7279:32)
+...     Normal element mounting (45 frames)
+#417    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#418    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7264:36)
+#419    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7279:32)
+...     Normal element mounting (433 frames)
+#852    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4587:20)
+#853    Element.updateChild (package:flutter/src/widgets/framework.dart:4053:20)
+#854    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#855    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#856    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#857    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#858    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#859    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#860    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#861    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#862    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#863    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#864    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#865    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#866    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#867    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#868    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#869    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#870    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#871    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#872    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#873    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#874    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#875    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#876    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#877    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#878    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#879    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#880    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#881    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#882    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#883    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#884    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#885    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#886    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#887    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#888    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#889    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#890    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#891    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#892    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#893    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#894    ProxyElement.update (package:flutter/src/widgets/framework.dart:6149:5)
+#895    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#896    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:481:16)
+#897    _RawViewElement.update (package:flutter/src/widgets/view.dart:568:5)
+#898    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#899    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#900    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#901    StatelessElement.update (package:flutter/src/widgets/framework.dart:5895:5)
+#902    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#903    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5841:16)
+#904    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#905    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#906    StatefulElement.update (package:flutter/src/widgets/framework.dart:6007:5)
+#907    Element.updateChild (package:flutter/src/widgets/framework.dart:4037:15)
+#908    RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#909    RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#910    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#911    Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#912    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2750:15)
+#913    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2807:11)
+#914    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3111:18)
+#915    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2431:19)
+#916    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:509:5)
+#917    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#918    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#919    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2260:9)
+#922    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#923    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2249:27)
+#924    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#927    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#928    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#929    main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart:617:20)
+<asynchronous suspension>
+#930    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#931    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The ZyraAppLock sending notification was:
+  Instance of 'ZyraAppLock'
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly 2 matching candidates
+  Actual: _DescendantWidgetFinder:<Found 1 widget with type "Text" descending from widget with type
+"SplashScreen": [
+            Text("Connecting Through Trust", inherit: true, color: Color(alpha: 1.0000, red: 0.4314,
+green: 0.3843, blue: 0.3412, colorSpace: ColorSpace.sRGB), family: Poppins, size: 12.5, weight: 400,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is not enough
+
+When the exception was thrown, this was the stack:
+#4      _expectStyledSplash (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart:70:3)
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart:622:7)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_startup_routing_test.dart line 70
+The test description was:
+  configured ZyraApp first raster is styled Splash with normal motion
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (4) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -1: configured ZyraApp first raster is styled Splash with normal motion [E]
+  Test failed. See exception logs above.
+  The test description was: configured ZyraApp first raster is styled Splash with normal motion
+  
+00:00 +0 -1: configured ZyraApp first raster is styled Splash with reduced motion
