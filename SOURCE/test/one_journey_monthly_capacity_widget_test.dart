@@ -251,12 +251,7 @@ Future<void> _selectPlace(WidgetTester tester, String id) async {
   final places = _places(tester);
   final index = places.journeys.indexWhere((entry) => entry.id == id);
   expect(index, greaterThanOrEqualTo(0));
-  for (var step = 0; step < (index - places.index).abs(); step++) {
-    await _press(
-      tester,
-      index > places.index ? 'journey_tab_next' : 'journey_tab_previous',
-    );
-  }
+  await _press(tester, 'journey_tab_dot_target_$index');
   expect(_places(tester).index, index);
 }
 
@@ -556,7 +551,8 @@ void main() {
       await _nav(tester, 1);
       _expectJourneys(tester, 1);
       expect(_places(tester).capacity, 1);
-      expect(_action(tester, 'journey_tab_next'), isNull);
+      expect(_key('journey_tab_dot_target_1'), findsNothing);
+      expect(_key('journey_tab_dot_target_2'), findsNothing);
       await closeZyraDevControls(tester);
       await _nav(tester, 0);
       expect(find.byType(ZyraOneJourneyBrowseDesigns), findsNothing);
@@ -836,7 +832,7 @@ void main() {
         find.byType(ZyraConceptJourneyOptions),
       );
       await returnZyraPreviewPage(tester);
-      await _press(tester, 'journey_tab_next');
+      await _press(tester, 'journey_tab_dot_target_1');
       final before = owner.latest!.model;
       sara.onContinue();
       sara.onOptions();

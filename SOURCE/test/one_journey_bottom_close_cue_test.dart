@@ -400,7 +400,7 @@ void main() {
     (tester) async {
       final owner = _Owner();
       await owner.mount(tester, tab: 1);
-      await _press(tester, 'journey_tab_next');
+      await _press(tester, 'journey_tab_dot_target_1');
       await _press(tester, 'draft_journey_options_draft-aisha');
       expect(find.byType(ZyraOneJourneyOptionsPage), findsOneWidget);
       expect(owner.latest.pages, ['journey_options']);

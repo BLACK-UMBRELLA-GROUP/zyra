@@ -134,7 +134,7 @@ void main() {
         expect(card.right, closeTo(size.width - inset, .01));
         final last = switch (route) {
           _Route.profiles || _Route.guardian => clip,
-          _Route.journey => harness.key('concept_request_row_surface'),
+          _Route.journey => clip,
           _Route.seekerMyZyra => harness.key('focus-notifications'),
           _Route.guardianMyZyra => harness.key('guardian_notifications'),
           _Route.filters => null,

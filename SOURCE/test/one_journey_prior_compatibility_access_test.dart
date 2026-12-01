@@ -357,7 +357,7 @@ void main() {
     final current = owner(balance: 5);
     expect(current.access.unlock(_sara), isTrue);
     await current.mount(tester, checkpoint: _seed());
-    await _press(tester, 'journey_tab_next');
+    await _press(tester, 'journey_tab_dot_target_1');
     await _press(tester, 'draft_journey_options_$_aisha');
     final menu = tester.widget<ZyraConceptJourneyOptions>(
       find.byType(ZyraConceptJourneyOptions),

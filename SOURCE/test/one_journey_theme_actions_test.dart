@@ -27,9 +27,9 @@ import 'package:zyra/widgets/zyra_shell_navigation.dart';
 import 'support/zyra_hidden_dev_controls_driver.dart';
 
 const _people = [
-  (id: 'draft-sara', name: 'Sara'),
-  (id: 'draft-aisha', name: 'Aisha'),
-  (id: 'draft-maryam', name: 'Maryam'),
+  (id: 'draft-sara', name: 'Sara', fullName: 'Sara Ahmed'),
+  (id: 'draft-aisha', name: 'Aisha', fullName: 'Aisha Khan'),
+  (id: 'draft-maryam', name: 'Maryam', fullName: 'Maryam Hussain'),
 ];
 
 Finder _key(String id) => find.byKey(ValueKey(id));
@@ -201,12 +201,8 @@ Future<void> _selectPlace(WidgetTester tester, String id) async {
   final places = _places(tester);
   final index = places.journeys.indexWhere((person) => person.id == id);
   expect(index, greaterThanOrEqualTo(0));
-  final start = places.index;
-  for (var step = 0; step < (start - index).abs(); step++) {
-    await _press(
-      tester,
-      start < index ? 'journey_tab_next' : 'journey_tab_previous',
-    );
+  if (places.index != index) {
+    await _press(tester, 'journey_tab_dot_target_$index');
   }
   expect(_places(tester).index, index);
   expect(_places(tester).journeys[index].id, id);
@@ -351,7 +347,15 @@ void main() {
           final selected = _places(tester);
           final card = selected.journeys[selected.index];
           expect(card.photo, isNotNull);
-          expect(find.text(person.name), findsOneWidget);
+          expect(card.displayName, person.fullName);
+          expect(find.text(person.fullName), findsOneWidget);
+          final portrait = tester.widget<Image>(
+            find.descendant(
+              of: _key('journey_tab_photo_${person.id}'),
+              matching: find.byType(Image),
+            ),
+          );
+          expect(portrait.image, card.photo);
           expect(_key('journey_tab_card'), findsOneWidget);
           expect(_key('journey_tab_continue').hitTestable(), findsOneWidget);
           expect(find.text('Continue Journey'), findsOneWidget);

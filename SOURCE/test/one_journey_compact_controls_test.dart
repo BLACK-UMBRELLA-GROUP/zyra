@@ -124,6 +124,7 @@ VoidCallback? _action(WidgetTester tester, String id) {
   final widget = tester.widget<Widget>(_key(id));
   if (widget is ButtonStyleButton) return widget.onPressed;
   if (widget is InkWell) return widget.onTap;
+  if (widget is GestureDetector) return widget.onTap;
   final ink = find.descendant(of: _key(id), matching: find.byType(InkWell));
   expect(ink, findsOneWidget, reason: '$id has one real touch target');
   return tester.widget<InkWell>(ink).onTap;
@@ -465,15 +466,16 @@ void main() {
       final tab = find.byType(ZyraOneJourneyTab);
       expect(tester.widget<ZyraOneJourneyTab>(tab).journeys, hasLength(1));
       expect(tester.widget<ZyraOneJourneyTab>(tab).capacity, 1);
-      expect(_action(tester, 'journey_tab_next'), isNull);
-      expect(_action(tester, 'journey_tab_previous'), isNull);
+      expect(_key('journey_tab_dot_target_1'), findsNothing);
+      expect(_key('journey_tab_dot_target_2'), findsNothing);
       await _controls(tester, page: 'Profile');
       await _press(tester, 'draft_membership_seeker_one');
       await _controls(tester, page: 'Journey');
       expect(_action(tester, 'concept_journey_preview_3'), isNotNull);
       await _press(tester, 'concept_journey_preview_3');
       expect(tester.widget<ZyraOneJourneyTab>(tab).journeys, hasLength(3));
-      expect(_action(tester, 'journey_tab_next'), isNotNull);
+      expect(_action(tester, 'journey_tab_dot_target_1'), isNotNull);
+      expect(_action(tester, 'journey_tab_dot_target_2'), isNotNull);
       final before = zyraShellFixtureFor(tester).latest!.model;
       expect(zyraShellFixtureFor(tester).setSeekerBasic(true), isFalse);
       await tester.pumpAndSettle();
@@ -608,7 +610,7 @@ void main() {
       hasLength(3),
     );
     await closeZyraDevControls(tester);
-    await _press(tester, 'journey_tab_next');
+    await _press(tester, 'journey_tab_dot_target_1');
     await _press(tester, 'draft_journey_options_draft-aisha');
     expect(find.byType(ZyraOneJourneyOptionsPage), findsOneWidget);
     final end = _key('draft_options_end_draft-aisha');

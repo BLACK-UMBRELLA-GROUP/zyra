@@ -174,14 +174,31 @@ ZyraOneJourneyTab _places(WidgetTester tester) =>
 ZyraConceptJourneyOptions _options(WidgetTester tester) =>
     tester.widget(find.byType(ZyraConceptJourneyOptions));
 
-void _expectPlace(WidgetTester tester, String id) {
+Future<void> _expectPlace(WidgetTester tester, String id) async {
   final places = _places(tester);
   expect(places.journeys[places.index].id, id);
   expect(_key('draft_journey_options_$id'), findsOneWidget);
-  expect(_key('journey_tab_continue').hitTestable(), findsOneWidget);
+  final action = _key('journey_tab_continue');
+  final viewport = tester.getRect(_key('journey_tab_card'));
+  await tester.ensureVisible(action);
+  await tester.pumpAndSettle();
+  final shown = tester.getRect(action);
+  expect(shown.width, greaterThanOrEqualTo(44));
+  expect(shown.height, greaterThanOrEqualTo(44));
+  expect(shown.top, greaterThanOrEqualTo(viewport.top));
+  expect(shown.bottom, lessThanOrEqualTo(viewport.bottom));
+  expect(action.hitTestable(), findsOneWidget);
+  expect(tester.getRect(_key('journey_tab_card')), viewport);
+  expect(_places(tester).journeys[_places(tester).index].id, id);
   for (final other in _people.where((person) => person != id)) {
     expect(_key('draft_journey_options_$other'), findsNothing);
   }
+}
+
+Future<void> _selectPlace(WidgetTester tester, int index) async {
+  // B's dots use the same live carousel as a swipe; the old arrow pill is gone.
+  await _tap(tester, 'journey_tab_dot_target_$index');
+  expect(_places(tester).index, index);
 }
 
 Future<void> _expectOptionsReachable(
@@ -209,7 +226,7 @@ Future<void> _expectOptionsReachable(
     }
   }
   await returnZyraPreviewPage(tester);
-  _expectPlace(tester, id);
+  await _expectPlace(tester, id);
 }
 
 void main() {
@@ -295,7 +312,7 @@ void main() {
         );
         for (var index = 0; index < count; index++) {
           final id = _people[index];
-          _expectPlace(tester, id);
+          await _expectPlace(tester, id);
           await _tap(tester, 'draft_journey_options_$id');
           expect(owner.latest.pages, ['journey_options']);
           expect(owner.latest.personId, id);
@@ -306,9 +323,9 @@ void main() {
           expect(owner.latest.journeyPlaceIndex, index);
           expect(owner.latest.model.states, before.states);
           expect(owner.latest.model.progress, before.progress);
-          _expectPlace(tester, id);
+          await _expectPlace(tester, id);
           if (index + 1 < count) {
-            await _tap(tester, 'journey_tab_next');
+            await _selectPlace(tester, index + 1);
           }
         }
       },
@@ -358,7 +375,7 @@ void main() {
     await returnZyraPreviewPage(tester);
     expect(owner.latest.pages, ['journey_options']);
     await returnZyraPreviewPage(tester);
-    _expectPlace(tester, 'draft-sara');
+    await _expectPlace(tester, 'draft-sara');
   });
 
   // QUESTIONS Q19: return, remount and Reset all use the current reader.
@@ -367,26 +384,26 @@ void main() {
     (tester) async {
       final owner = _Owner();
       await owner.mount(tester, checkpoint: _seed());
-      await _tap(tester, 'journey_tab_next');
+      await _selectPlace(tester, 1);
       await _nav(tester, 0);
       await _nav(tester, 1);
-      _expectPlace(tester, 'draft-aisha');
+      await _expectPlace(tester, 'draft-aisha');
       final saved = owner.latest;
       final resumed = _Owner();
       await resumed.mount(tester, checkpoint: saved);
-      _expectPlace(tester, 'draft-aisha');
+      await _expectPlace(tester, 'draft-aisha');
       expect(resumed.latest.model.states, saved.model.states);
       final fresh = _Owner();
       await fresh.mount(tester);
       await _nav(tester, 1);
       await _chooseSample(tester, 3);
-      _expectPlace(tester, 'draft-sara');
+      await _expectPlace(tester, 'draft-sara');
       await openZyraDevControls(tester);
       await _tap(tester, 'draft_reset');
       await closeZyraDevControls(tester);
       await _nav(tester, 1);
       await _chooseSample(tester, 3);
-      _expectPlace(tester, 'draft-sara');
+      await _expectPlace(tester, 'draft-sara');
     },
   );
 

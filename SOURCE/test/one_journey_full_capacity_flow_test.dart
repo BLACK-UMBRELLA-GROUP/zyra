@@ -124,16 +124,11 @@ Future<void> _press(WidgetTester tester, String id) async {
     final peer = id.substring('draft_journey_options_'.length);
     final index = tab.journeys.indexWhere((p) => p.id == peer);
     if (index >= 0) {
-      for (var n = 0; n < 3; n++) {
-        final current = tester
-            .widget<ZyraOneJourneyTab>(find.byType(ZyraOneJourneyTab))
-            .index;
-        if (current == index) break;
-        await _press(
-          tester,
-          current < index ? 'journey_tab_next' : 'journey_tab_previous',
-        );
-      }
+      await _press(tester, 'journey_tab_dot_target_$index');
+      expect(
+        tester.widget<ZyraOneJourneyTab>(find.byType(ZyraOneJourneyTab)).index,
+        index,
+      );
     }
   }
   if (target.evaluate().isEmpty) {
