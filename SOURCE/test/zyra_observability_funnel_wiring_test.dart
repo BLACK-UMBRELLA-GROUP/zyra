@@ -60,7 +60,7 @@ void main() {
 
   test('identity actions use the closed telemetry API', () {
     final identity = File(
-      'lib/screens/onboarding/identity_verification_screen.dart',
+      'lib/dev/zyra_planned_identity_verification_screen.dart',
     ).readAsStringSync();
 
     expect(identity, contains('ZyraTelemetryFeature.identityCheck'));

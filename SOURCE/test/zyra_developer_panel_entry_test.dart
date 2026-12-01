@@ -39,7 +39,7 @@ import 'package:zyra/widgets/zyra_shell_navigation.dart';
 import 'package:zyra/widgets/zyra_photo_card_header.dart';
 import 'package:zyra/main.dart' show supabase, ZyraApp;
 import 'package:zyra/dev/zyra_planned_edit_profile_screen.dart';
-import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
+import 'package:zyra/dev/zyra_planned_identity_verification_screen.dart';
 import 'package:zyra/widgets/zyra_pull_down_back_scope.dart';
 import 'package:zyra/screens/home/home_shell.dart';
 import 'package:zyra/screens/wali/wali_home_shell.dart';

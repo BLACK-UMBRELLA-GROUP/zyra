@@ -8,7 +8,7 @@ import 'package:zyra/services/zyra_identity_verification_service.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/models/zyra_identity_verification.dart';
-import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
+import 'package:zyra/dev/zyra_planned_identity_verification_screen.dart';
 import 'package:zyra/screens/onboarding/onboarding_flow.dart';
 import 'package:zyra/screens/profile/zyra_photo_batch_flow.dart';
 import 'package:zyra/screens/wali/wali_onboarding_flow.dart';

@@ -10,7 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/main.dart' show supabase;
 import 'package:zyra/models/zyra_identity_verification.dart';
-import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
+import 'package:zyra/dev/zyra_planned_identity_verification_screen.dart';
 import 'package:zyra/screens/welcome_screen.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_developer_access.dart';

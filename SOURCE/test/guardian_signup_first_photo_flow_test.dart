@@ -16,7 +16,7 @@ import 'package:sqflite/sqflite.dart' as sqflite;
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/models/zyra_initial_signup_draft.dart';
 import 'package:zyra/models/zyra_signup_membership_choice.dart';
-import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
+import 'package:zyra/dev/zyra_planned_identity_verification_screen.dart';
 import 'package:zyra/screens/onboarding/signup_membership_choice_screen.dart';
 import 'package:zyra/screens/profile/zyra_photo_batch_flow.dart';
 import 'package:zyra/screens/wali/wali_onboarding_flow.dart';

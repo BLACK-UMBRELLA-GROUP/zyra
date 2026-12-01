@@ -4,7 +4,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/models/zyra_identity_verification.dart';
-import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
+import 'package:zyra/dev/zyra_planned_identity_verification_screen.dart';
 import 'package:zyra/widgets/zyra_onboarding_continue_action.dart';
 import 'package:zyra/widgets/zyra_onboarding_direction_style.dart';
 

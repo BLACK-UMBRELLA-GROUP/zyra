@@ -16,7 +16,7 @@ import 'support/queue44_onboarding_story_fixture.dart';
 import 'package:zyra/screens/auth/role_selection_screen.dart';
 import 'package:zyra/screens/onboarding/account_path_overview_screen.dart';
 import 'package:zyra/screens/onboarding/chapter2_flow.dart';
-import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
+import 'package:zyra/dev/zyra_planned_identity_verification_screen.dart';
 import 'package:zyra/screens/onboarding/onboarding_flow.dart';
 import 'package:zyra/screens/onboarding/signup_membership_choice_screen.dart';
 import 'package:zyra/screens/onboarding/transition_screen.dart';

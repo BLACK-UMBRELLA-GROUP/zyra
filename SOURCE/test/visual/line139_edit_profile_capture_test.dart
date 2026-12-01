@@ -14,7 +14,7 @@ import 'package:zyra/dev/zyra_signup_preview.dart';
 import 'package:zyra/dev/zyra_signup_preview_controller.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/onboarding_question.dart';
-import 'package:zyra/screens/onboarding/bio_onboarding_flow.dart';
+import 'package:zyra/dev/zyra_planned_bio_onboarding_flow.dart';
 import 'package:zyra/screens/onboarding/traffic_light_question_screen.dart';
 import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import 'package:zyra/dev/zyra_planned_edit_photos_screen.dart';

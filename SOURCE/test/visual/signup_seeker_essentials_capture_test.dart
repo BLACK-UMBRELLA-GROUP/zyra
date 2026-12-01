@@ -12,7 +12,7 @@ import 'package:zyra/models/zyra_signup_membership_choice.dart';
 import 'package:zyra/screens/home/home_shell.dart';
 import 'package:zyra/screens/home/seeker_dashboard_screen.dart';
 import 'package:zyra/screens/onboarding/account_path_overview_screen.dart';
-import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
+import 'package:zyra/dev/zyra_planned_identity_verification_screen.dart';
 import 'package:zyra/screens/onboarding/onboarding_flow.dart';
 import 'package:zyra/screens/onboarding/signup_membership_choice_screen.dart';
 import 'package:zyra/screens/profile/zyra_photo_batch_flow.dart';

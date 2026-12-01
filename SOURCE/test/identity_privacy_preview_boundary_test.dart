@@ -8,7 +8,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/dev/zyra_one_journey_settings_details.dart';
-import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
+import 'package:zyra/dev/zyra_planned_identity_verification_screen.dart';
 import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/dev/zyra_help_safety_preview.dart';
 import 'package:zyra/screens/settings/legal_document_screen.dart';

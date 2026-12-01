@@ -10,7 +10,7 @@ import 'package:zyra/models/journey_bio.dart';
 import 'package:zyra/models/onboarding_question.dart';
 import 'package:zyra/screens/home/home_shell.dart';
 import 'package:zyra/screens/onboarding/article9_consent_screen.dart';
-import 'package:zyra/screens/onboarding/bio_onboarding_flow.dart';
+import 'package:zyra/dev/zyra_planned_bio_onboarding_flow.dart';
 import 'package:zyra/screens/onboarding/chapter2_flow.dart';
 import 'package:zyra/screens/onboarding/onboarding_stage_intro_screen.dart';
 import 'package:zyra/screens/onboarding/profile_ready_screen.dart';

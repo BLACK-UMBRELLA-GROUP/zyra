@@ -14,7 +14,7 @@ import 'package:zyra/models/zyra_initial_signup_draft.dart';
 import 'package:zyra/models/zyra_signup_membership_choice.dart';
 import 'package:zyra/screens/auth/role_selection_screen.dart';
 import 'package:zyra/screens/onboarding/account_path_overview_screen.dart';
-import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
+import 'package:zyra/dev/zyra_planned_identity_verification_screen.dart';
 import 'package:zyra/screens/onboarding/onboarding_flow.dart';
 import 'package:zyra/screens/welcome_screen.dart';
 import 'package:zyra/screens/wali/wali_onboarding_flow.dart';

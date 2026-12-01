@@ -9,7 +9,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/data/chapter3_categories.dart';
 import 'package:zyra/main.dart' show supabase;
-import 'package:zyra/screens/onboarding/bio_onboarding_flow.dart';
+import 'package:zyra/dev/zyra_planned_bio_onboarding_flow.dart';
 import 'package:zyra/screens/onboarding/chapter2_flow.dart';
 import 'package:zyra/screens/onboarding/onboarding_stage_intro_screen.dart';
 import 'package:zyra/screens/onboarding/profile_ready_screen.dart';

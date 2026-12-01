@@ -78,7 +78,7 @@ void main() {
     for (final path in const [
       'lib/screens/onboarding/onboarding_flow.dart',
       'lib/screens/onboarding/chapter2_flow.dart',
-      'lib/screens/onboarding/bio_onboarding_flow.dart',
+      'lib/dev/zyra_planned_bio_onboarding_flow.dart',
       'lib/screens/onboarding/values_preferences_flow.dart',
       'lib/screens/onboarding/profile_ready_screen.dart',
       'lib/screens/onboarding/account_path_overview_screen.dart',
@@ -105,7 +105,7 @@ void main() {
     }
 
     final identity = File(
-      'lib/screens/onboarding/identity_verification_screen.dart',
+      'lib/dev/zyra_planned_identity_verification_screen.dart',
     ).readAsStringSync();
     expect(identity, contains('bool get _isDevPreview => _previewMode;'));
     expect(
