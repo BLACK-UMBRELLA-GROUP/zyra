@@ -1,0 +1,590 @@
+{
+  "schema": 1,
+  "utc": "2026-12-01T09:17:56.924630+00:00",
+  "scope": {
+    "roots": [
+      "SOURCE",
+      ".github"
+    ],
+    "top_level": [
+      "AGENTS.md",
+      "README.md"
+    ],
+    "source_readme_included": true,
+    "pruned_build_or_cache_directory_names": [
+      ".cache",
+      ".dart_tool",
+      ".git",
+      ".gradle",
+      ".swiftpm",
+      ".symlinks",
+      "App.framework",
+      "DerivedData",
+      "Flutter.framework",
+      "Pods",
+      "build",
+      "ephemeral",
+      "node_modules"
+    ],
+    "protected_names_filtered_before_traversal": true,
+    "regular_files_seen": 5409,
+    "utf8_text_files_scanned": 1717,
+    "binary_or_non_utf8_files_omitted": 3692
+  },
+  "candidate_files": [
+    {
+      "path": "SOURCE/tools/line77_wifi_delivery.mjs",
+      "sha256": "5820fd91beb7b858fc2145323bc66c10f22ef1a906e8323bcf684a6d7cdb9504",
+      "lines": 127
+    },
+    {
+      "path": "SOURCE/tools/line78_wifi_delivery.mjs",
+      "sha256": "a75ad5c8ee8a2ae60440a7b00810c00b5f692c5a9f90ed791c8c591eca89fb40",
+      "lines": 127
+    },
+    {
+      "path": "SOURCE/tools/line79_wifi_delivery.mjs",
+      "sha256": "ba272d8a61688a27ccc705c9734506687dca29e96f8a0f953619510a07d13248",
+      "lines": 127
+    },
+    {
+      "path": "SOURCE/tools/line80_wifi_delivery.mjs",
+      "sha256": "f1ad8f34275bae35f90dd2e6cb3fd855d4e06d601001ce5cbf4deb94c66be9d6",
+      "lines": 127
+    },
+    {
+      "path": "SOURCE/tools/line81_wifi_delivery.mjs",
+      "sha256": "437c76d3122dc68cecc65c50c54c0623a944c9f11c3f85d07b71418ef285b829",
+      "lines": 127
+    },
+    {
+      "path": "SOURCE/tools/line86_wifi_delivery.mjs",
+      "sha256": "5d0249ff72285a7418fa16c08adb5adc44fba6afa410b794b6a64ded98abbbb1",
+      "lines": 127
+    },
+    {
+      "path": "SOURCE/tools/line88_wifi_delivery.mjs",
+      "sha256": "2a0366ffb5dd1d2bf96007dc06da7644084c50d2262971d46e8dd507e5e417a9",
+      "lines": 127
+    }
+  ],
+  "reference_hits": [
+    {
+      "path": "SOURCE/tools/line77_wifi_delivery.mjs",
+      "line": 45
+    },
+    {
+      "path": "SOURCE/tools/line77_wifi_delivery.mjs",
+      "line": 82
+    },
+    {
+      "path": "SOURCE/tools/line77_wifi_delivery.mjs",
+      "line": 95
+    },
+    {
+      "path": "SOURCE/tools/line78_wifi_delivery.mjs",
+      "line": 45
+    },
+    {
+      "path": "SOURCE/tools/line78_wifi_delivery.mjs",
+      "line": 82
+    },
+    {
+      "path": "SOURCE/tools/line78_wifi_delivery.mjs",
+      "line": 95
+    },
+    {
+      "path": "SOURCE/tools/line79_wifi_delivery.mjs",
+      "line": 45
+    },
+    {
+      "path": "SOURCE/tools/line79_wifi_delivery.mjs",
+      "line": 82
+    },
+    {
+      "path": "SOURCE/tools/line79_wifi_delivery.mjs",
+      "line": 95
+    },
+    {
+      "path": "SOURCE/tools/line80_wifi_delivery.mjs",
+      "line": 45
+    },
+    {
+      "path": "SOURCE/tools/line80_wifi_delivery.mjs",
+      "line": 82
+    },
+    {
+      "path": "SOURCE/tools/line80_wifi_delivery.mjs",
+      "line": 95
+    },
+    {
+      "path": "SOURCE/tools/line81_wifi_delivery.mjs",
+      "line": 45
+    },
+    {
+      "path": "SOURCE/tools/line81_wifi_delivery.mjs",
+      "line": 82
+    },
+    {
+      "path": "SOURCE/tools/line81_wifi_delivery.mjs",
+      "line": 95
+    },
+    {
+      "path": "SOURCE/tools/line86_wifi_delivery.mjs",
+      "line": 45
+    },
+    {
+      "path": "SOURCE/tools/line86_wifi_delivery.mjs",
+      "line": 82
+    },
+    {
+      "path": "SOURCE/tools/line86_wifi_delivery.mjs",
+      "line": 95
+    },
+    {
+      "path": "SOURCE/tools/line88_wifi_delivery.mjs",
+      "line": 45
+    },
+    {
+      "path": "SOURCE/tools/line88_wifi_delivery.mjs",
+      "line": 82
+    },
+    {
+      "path": "SOURCE/tools/line88_wifi_delivery.mjs",
+      "line": 95
+    }
+  ],
+  "line_number_reference_hits": [
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 195
+    },
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 201
+    },
+    {
+      "path": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+      "line": 26
+    },
+    {
+      "path": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+      "line": 404
+    },
+    {
+      "path": "SOURCE/test/visual/line81_compatibility_topics_test.dart",
+      "line": 20
+    },
+    {
+      "path": "SOURCE/test/visual/line81_compatibility_topics_test.dart",
+      "line": 351
+    },
+    {
+      "path": "SOURCE/test/visual/line81_compatibility_topics_test.dart",
+      "line": 374
+    },
+    {
+      "path": "SOURCE/test/visual/line81_compatibility_topics_test.dart",
+      "line": 391
+    },
+    {
+      "path": "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+      "line": 14
+    },
+    {
+      "path": "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+      "line": 57
+    },
+    {
+      "path": "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+      "line": 199
+    },
+    {
+      "path": "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+      "line": 236
+    },
+    {
+      "path": "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+      "line": 286
+    },
+    {
+      "path": "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+      "line": 320
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 25
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 261
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 433
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 477
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 507
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 526
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 556
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 587
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 617
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 677
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "line": 759
+    },
+    {
+      "path": "SOURCE/test/visual/lock24_tab_spacing_test.dart",
+      "line": 25
+    },
+    {
+      "path": "SOURCE/tooling/verified_host_profile.mjs",
+      "line": 358
+    },
+    {
+      "path": "SOURCE/tools/line77_wifi_delivery.mjs",
+      "line": 9
+    },
+    {
+      "path": "SOURCE/tools/line78_wifi_delivery.mjs",
+      "line": 9
+    },
+    {
+      "path": "SOURCE/tools/line79_wifi_delivery.mjs",
+      "line": 9
+    },
+    {
+      "path": "SOURCE/tools/line80_wifi_delivery.mjs",
+      "line": 9
+    },
+    {
+      "path": "SOURCE/tools/line81_wifi_delivery.mjs",
+      "line": 9
+    },
+    {
+      "path": "SOURCE/tools/line86_wifi_delivery.mjs",
+      "line": 9
+    },
+    {
+      "path": "SOURCE/tools/line88_wifi_delivery.mjs",
+      "line": 9
+    }
+  ],
+  "retained_dynamic_invocation_candidates": [
+    {
+      "path": "SOURCE/lib/dev/zyra_email_templates.dart",
+      "line": 1
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_developer_access.dart",
+      "line": 1
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_notification_privacy.dart",
+      "line": 1
+    },
+    {
+      "path": "SOURCE/tooling/verified_phone_delivery.test.mjs",
+      "line": 61
+    },
+    {
+      "path": "SOURCE/tooling/zyra_xcode_backend.sh",
+      "line": 15
+    },
+    {
+      "path": "SOURCE/tools/zyra_visual_gate.py",
+      "line": 482
+    },
+    {
+      "path": "SOURCE/tools/zyra_visual_gate.py",
+      "line": 483
+    },
+    {
+      "path": "SOURCE/tools/zyra_visual_gate.py",
+      "line": 491
+    },
+    {
+      "path": "SOURCE/tools/zyra_visual_gate.py",
+      "line": 493
+    },
+    {
+      "path": "AGENTS.md",
+      "line": 135
+    },
+    {
+      "path": "README.md",
+      "line": 274
+    },
+    {
+      "path": "README.md",
+      "line": 324
+    }
+  ],
+  "constant_refs": [
+    {
+      "path": "SOURCE/lib/data/zyra_journey_life_snapshot.dart",
+      "line": 43
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_journey_bio_presentation.dart",
+      "line": 107
+    },
+    {
+      "path": "SOURCE/lib/screens/journey/journey_flow_screen.dart",
+      "line": 1197
+    },
+    {
+      "path": "SOURCE/lib/screens/journey/journey_flow_screen.dart",
+      "line": 1368
+    },
+    {
+      "path": "SOURCE/lib/screens/journey/journey_flow_screen.dart",
+      "line": 6533
+    },
+    {
+      "path": "SOURCE/lib/screens/journey/journey_flow_screen.dart",
+      "line": 6597
+    },
+    {
+      "path": "SOURCE/test/journey_life_snapshot_test.dart",
+      "line": 26
+    },
+    {
+      "path": "SOURCE/test/journey_life_snapshot_test.dart",
+      "line": 27
+    },
+    {
+      "path": "SOURCE/test/journey_life_snapshot_test.dart",
+      "line": 32
+    },
+    {
+      "path": "SOURCE/test/journey_life_snapshot_test.dart",
+      "line": 37
+    }
+  ],
+  "conclusion": "PASS: all seven exact delivery scripts have zero retained named/export references across SOURCE, .github, AGENTS.md and both READMEs. Reviewed dynamic traversal/invocation sites do not discover or execute candidate scripts. Unused bioCharacterLimit has declaration-only reference; remove that line only. No real retained consumer found.",
+  "expanded_dynamic_hits": [
+    {
+      "path": "SOURCE/tooling/local_ios_overlay.mjs",
+      "line": 6
+    },
+    {
+      "path": "SOURCE/tooling/local_ios_overlay.mjs",
+      "line": 17
+    },
+    {
+      "path": "SOURCE/tooling/local_ios_overlay.mjs",
+      "line": 108
+    },
+    {
+      "path": "SOURCE/tooling/local_ios_overlay.mjs",
+      "line": 138
+    },
+    {
+      "path": "SOURCE/tooling/local_ios_overlay.mjs",
+      "line": 204
+    },
+    {
+      "path": "SOURCE/tooling/no_git_driver.mjs",
+      "line": 6
+    },
+    {
+      "path": "SOURCE/tooling/review_workspace.test.mjs",
+      "line": 6
+    },
+    {
+      "path": "SOURCE/tooling/review_workspace.test.mjs",
+      "line": 7
+    },
+    {
+      "path": "SOURCE/tooling/review_workspace.test.mjs",
+      "line": 39
+    },
+    {
+      "path": "SOURCE/tooling/review_workspace.test.mjs",
+      "line": 49
+    },
+    {
+      "path": "SOURCE/tooling/review_workspace.test.mjs",
+      "line": 50
+    },
+    {
+      "path": "SOURCE/tooling/review_workspace.test.mjs",
+      "line": 104
+    },
+    {
+      "path": "SOURCE/tooling/verified_host_profile.mjs",
+      "line": 9
+    },
+    {
+      "path": "SOURCE/tooling/verified_host_profile.mjs",
+      "line": 10
+    },
+    {
+      "path": "SOURCE/tooling/verified_host_profile.mjs",
+      "line": 138
+    },
+    {
+      "path": "SOURCE/tooling/verified_host_profile.mjs",
+      "line": 192
+    },
+    {
+      "path": "SOURCE/tooling/verified_host_profile.mjs",
+      "line": 623
+    },
+    {
+      "path": "SOURCE/tooling/verified_host_profile.mjs",
+      "line": 790
+    },
+    {
+      "path": "SOURCE/tooling/verified_host_profile.test.mjs",
+      "line": 6
+    },
+    {
+      "path": "SOURCE/tooling/verified_phone_delivery.test.mjs",
+      "line": 61
+    },
+    {
+      "path": "SOURCE/tools/zyra_check.py",
+      "line": 133
+    },
+    {
+      "path": "SOURCE/tools/zyra_check.py",
+      "line": 351
+    },
+    {
+      "path": "SOURCE/tools/zyra_ui_gate.py",
+      "line": 110
+    },
+    {
+      "path": "SOURCE/tools/zyra_ui_inventory.py",
+      "line": 126
+    },
+    {
+      "path": "SOURCE/tools/zyra_ui_inventory.py",
+      "line": 186
+    },
+    {
+      "path": "SOURCE/tools/zyra_ui_inventory.py",
+      "line": 189
+    },
+    {
+      "path": "SOURCE/tools/zyra_ui_inventory.py",
+      "line": 238
+    },
+    {
+      "path": "SOURCE/tools/zyra_ui_inventory.py",
+      "line": 285
+    },
+    {
+      "path": "SOURCE/tools/zyra_visual_gate.py",
+      "line": 65
+    },
+    {
+      "path": "SOURCE/tools/zyra_visual_gate.py",
+      "line": 66
+    },
+    {
+      "path": "SOURCE/tools/zyra_visual_gate.py",
+      "line": 67
+    },
+    {
+      "path": "SOURCE/tools/zyra_visual_gate.py",
+      "line": 135
+    },
+    {
+      "path": "SOURCE/tools/compatibility_stage2/run_stage2.rb",
+      "line": 122
+    },
+    {
+      "path": ".github/scripts/zyra_test_shard.py",
+      "line": 34
+    },
+    {
+      "path": ".github/scripts/zyra_text_audit_proof.py",
+      "line": 77
+    },
+    {
+      "path": ".github/scripts/zyra_text_audit_proof.py",
+      "line": 84
+    }
+  ],
+  "retained_exact_or_export_reference_hits": [],
+  "dynamic_review": [
+    {
+      "location": "SOURCE/tooling/verified_host_profile.mjs:118-186",
+      "conclusion": "validSourcePath excludes tools; native/source seal and inventory traversal hashes lib/test/assets/tooling, not tools scripts. Imports fixed tooling helpers. LINE88 plan regex at358 names evidence packet, not script."
+    },
+    {
+      "location": "SOURCE/tooling/verified_host_profile.mjs:190-202,623,790",
+      "conclusion": "artifact directory, attempt and native-assets inventory; no source tools discovery/invocation"
+    },
+    {
+      "location": "SOURCE/tooling/local_ios_overlay.mjs:13-31,108,138,204",
+      "conclusion": "package/cache and overlay manifest inventory; no source tools invocation"
+    },
+    {
+      "location": "SOURCE/tools/compatibility_stage2/run_stage2.rb:14,121-126",
+      "conclusion": "ROOT is __dir__ (compatibility_stage2); only hashes its own candidate files, not sibling delivery scripts"
+    },
+    {
+      "location": "SOURCE/tools/zyra_check.py:133,351; SOURCE/tools/zyra_ui_gate.py:110; SOURCE/tools/zyra_ui_inventory.py:126,186,189,238,285; SOURCE/tools/zyra_visual_gate.py:65-67,135",
+      "conclusion": "Dart/assets/document/scoped PNG inspections only; no mjs discovery or execution"
+    },
+    {
+      "location": ".github/scripts/zyra_test_shard.py:34; .github/scripts/zyra_text_audit_proof.py:77,84",
+      "conclusion": "Dart tests and named build audit JSON only"
+    },
+    {
+      "location": "README.md:314-331",
+      "conclusion": "delivery route names retained SOURCE/tooling/verified_host_profile.mjs and --wireless option; no candidate script"
+    }
+  ],
+  "constant_review": {
+    "exact_identifier_hits": [
+      {
+        "path": "SOURCE/lib/data/zyra_journey_life_snapshot.dart",
+        "line": 43
+      }
+    ],
+    "retained_other_mock_uses": "Other retained member accesses use fields/defaultVisibleFieldIds/toggle/bio only. Dart has no class-static dynamic property lookup for this name. Existing journey_life_snapshot_test asserts literal bio length <=1000, not constant, so preserve whole test.",
+    "safe_removal": "Only static const int bioCharacterLimit = 1000; line, not class or sample text",
+    "retained_limit_files": [
+      {
+        "path": "SOURCE/lib/models/journey_bio.dart",
+        "sha256": "bbca078bb5d812c4d6b8fec5be40e6df98d26883a7bb8de3797938d53248e781"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+        "sha256": "6696692a3a18d526b68e87264f90c6edbd8f0810d0da7f0ae2b05c47d5f82bbd"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_signup_preview_controller.dart",
+        "sha256": "0957b9f15e562cc1c23b9a50099e420f4c502368643360a93fdec8d7a70bc6b5"
+      }
+    ],
+    "retained_limits": "Signup preview input1736/counter1742 use300. JourneyBio.characterLimit remains400 in old-app model8."
+  }
+}

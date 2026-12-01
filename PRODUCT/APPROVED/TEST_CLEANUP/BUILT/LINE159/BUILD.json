@@ -1,0 +1,30 @@
+{
+  "line": 159,
+  "authority": "DOC-ZYRA-0536 / OA-ZYRA-316",
+  "base_commit": "4152a6cbcf4ae18f43ff6fb94a1b9e875e5a84b5",
+  "source_commit": "2bde19a21ee87647bd93ceff0ac4d30c3d927a1f",
+  "flutter_version": "3.44.2",
+  "build_mode": "protected analyzer and Flutter test only",
+  "timestamp_utc": "2026-12-01T09:25:00.966089+00:00",
+  "phone_action": false,
+  "live": false,
+  "start_pack_bytes": 21196,
+  "conversation": "new; SOURCE ownership started09:16:11 UK",
+  "budget_deadline_utc": "2026-12-01T15:16:11Z",
+  "token_usage": "Actual per-task count unavailable from exposed tools; no estimate.",
+  "read_inputs": [
+    "approved start pack",
+    "DOC-ZYRA-0536 including corrected7b",
+    "UPGRADE_PAGES V5 sections3-4 and LOCK record",
+    "corrected DR-ZYRA-418 entry",
+    "SOURCE README/protected driver",
+    "exact candidate code/tests/support/tools and their retained callers",
+    "code_size.py and scoped tracker",
+    "public-check and handover/rules instructions"
+  ],
+  "private_deep_review_read": false,
+  "retirement_move_method": "mv -n with absent-target checks and before/after SHA256. Health file temporarily moved within sole destination; original screens/dev verified empty, moved to exact relative destination, then health file moved into it. Transient absent afterward. Notifications verified empty and moved. No deletion, clobber or source backup.",
+  "status": "BUILT",
+  "q252": "ANSWERED09:55 UTC - keep both; corrected scope implemented",
+  "completed_utc": "2026-12-01T09:56:55.534757+00:00"
+}

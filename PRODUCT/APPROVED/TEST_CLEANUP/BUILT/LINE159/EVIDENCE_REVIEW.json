@@ -1,0 +1,90 @@
+{
+  "task": "DOC-ZYRA-0536 / OA-ZYRA-316 line159 final evidence review",
+  "reviewed_utc": "2026-12-01T09:31:14.590167+00:00",
+  "review_scope": "10 JSON evidence files, actual SOURCE diff, live scoped queue/question/tracker rows, preflight dependency proof and source hashes. Read-only repo review; no analyzer/test/build/CI commands executed.",
+  "verdict": "PASS after two numeric evidence descriptions are corrected; full local/exact hosted checks and final commit-range scan remain pending owner completion.",
+  "findings": [
+    {
+      "priority": "P3",
+      "file": "PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE159/TEST_DEPENDENCY_PROOF.json",
+      "field": "records[privacy].reason",
+      "issue": "Privacy case retains six preferences assertions; eight was its original total including two retired formatter expectations.",
+      "required_fix": "Replace eight with six in this evidence description. No source or test assertion edit needed.",
+      "actual_retained_preferences_assertions": 6
+    },
+    {
+      "priority": "P3",
+      "file": "PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE159/INDEPENDENT_REVIEW.json",
+      "field": "retained_tests.privacy",
+      "issue": "Privacy case retains six preferences assertions; eight was its original total including two retired formatter expectations.",
+      "required_fix": "Replace eight with six in this evidence description. No source or test assertion edit needed.",
+      "actual_retained_preferences_assertions": 6
+    }
+  ],
+  "source_counts": {
+    "changed_paths": 17,
+    "insertions": 3,
+    "deletions": 1425,
+    "net_lines_removed": 1422,
+    "app_net_lines_removed": 476,
+    "test_net_lines_removed": 57,
+    "scripts_removed_lines": 889,
+    "retired_app_files": 4,
+    "retired_scripts": 7,
+    "wholly_retired_test_support_files": 0,
+    "removed_widget_cases": 17,
+    "retained_mixed_test_cases": 15,
+    "actual_privacy_preferences_assertions": 6,
+    "deltas_and_hashes_match": true
+  },
+  "code_size": {
+    "before_table_matches_owner_receipt": true,
+    "after_table_matches_owner_receipt": true,
+    "independent_after_code_size_command": "python3 SYSTEM/tools/blueprint/code_size.py",
+    "independent_after_table_matches": true,
+    "old_pause_files": 41,
+    "old_restart_files": 1
+  },
+  "tests": {
+    "all_exact_removal_ranges_match_actual_diff": true,
+    "all_nine_other_named_test_support_files_unchanged": true,
+    "retained_real_signup_support_chain_verified": true,
+    "q252_source_line_chain_verified": true,
+    "no_weaker_assertions_new_skips_or_new_tests": true
+  },
+  "footnotes": {
+    "only_two_nonFounder_branches_lose_retired_Apple_sentence": true,
+    "Founder_expressions_and_visible_strings_byte_preserved": true,
+    "locked_spec_current_V5_sections3_and4_agree": true
+  },
+  "scoped_rows": {
+    "queue": true,
+    "question": true,
+    "tracker": true,
+    "status": "QUESTION / Q252 OPEN",
+    "mixed_working_files_not_to_be_blanket_staged": true
+  },
+  "public_written_receipt": {
+    "matches_local_review_json": true,
+    "hits": 16,
+    "unresolved": 0,
+    "classification": "16 inherited unchanged money-pattern lines outside owned additions; scoped new rows clean."
+  },
+  "public_evidence_receipt": {
+    "matches_local_review_json": true,
+    "hits": 444,
+    "unresolved": 0,
+    "classification": "443 false email matches on iOS scale-suffixed icon filenames; one technical prohibition on private-material publication. No values or private excerpts."
+  },
+  "public_A_F_status": "A source/evidence diff scanners exit0; final commit-range A pending. B reviewed receipts unresolved0. C no roadmap completion. D no version change. E new neutral wording. F stale README retirement sentence corrected.",
+  "material_review": {
+    "new_evidence_contains_technical_paths_hashes_counts_and_review_results": true,
+    "no_private_review_excerpts_found": true,
+    "no_handcopied_source_tree_or_full_source_payload_found": true,
+    "no_secret_or_privatekey_payload_found": true,
+    "protected_hashes_scope_qualified": true,
+    "supplemental_ignored_pngs_do_not_claim_initial_cryptographic_baseline": true
+  },
+  "verification_claims": "BUILD/HANDOVER honestly mark source commit, ordinary full and exact hosted CI pending. Independent reviewer does not claim to have run them. Owner-reported analyzer/focused129 are not independently executed by this reviewer. Final evidence scan should include CHECKS and final edits.",
+  "owner_resolution": "Corrected both published descriptions to six retained preferences assertions; source assertions and all test cases unchanged."
+}

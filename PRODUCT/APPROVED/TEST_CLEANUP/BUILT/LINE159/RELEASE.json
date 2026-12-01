@@ -1,0 +1,29 @@
+{
+  "status": "BUILT",
+  "q252": "ANSWERED - retained candidates explicitly kept by corrected brief7c",
+  "source_commit": "2bde19a21ee87647bd93ceff0ac4d30c3d927a1f",
+  "source_ci": {
+    "attempt": 1,
+    "conclusion": "success",
+    "createdAt": "2026-12-01T09:34:25Z",
+    "databaseId": 46617814093,
+    "headSha": "2bde19a21ee87647bd93ceff0ac4d30c3d927a1f",
+    "status": "completed",
+    "updatedAt": "2026-12-01T09:52:53Z",
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46617814093"
+  },
+  "source_workflow_clean": true,
+  "prior_index_preserved": true,
+  "outside_intake_dirty_paths": 590,
+  "mixed_queue_question_tracker": "Owned rows only; concurrent Fable corrections preserved. Exact receipts published instead of committing mixed files.",
+  "retirement_destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/",
+  "held_candidate": "none",
+  "open_question": "none",
+  "line160": "untouched; coordinator may proceed after final evidence commit/push",
+  "daily_note": "1Dec own section under4KB; previous content unchanged",
+  "full_gate_runs": 1,
+  "failed_full_gate_runs": 0,
+  "failed_network_attempts": 0,
+  "live": false,
+  "device_action": false
+}

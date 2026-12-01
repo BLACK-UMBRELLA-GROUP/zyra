@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "SOURCE/test/onboarding_structure_test.dart",
+      "initial_sha256": "d50c157361734f2275117df98fd02afeba44f95fb7a933ca5f2ec526d6b8a7f4",
+      "current_sha256": "d50c157361734f2275117df98fd02afeba44f95fb7a933ca5f2ec526d6b8a7f4",
+      "action": "retain_unchanged"
+    },
+    {
+      "path": "SOURCE/test/support/queue44_welcome_motion_fixture.dart",
+      "initial_sha256": "913088ffbae022100f33d8f30e34635440097a636158e7340e1264310db7590e",
+      "current_sha256": "913088ffbae022100f33d8f30e34635440097a636158e7340e1264310db7590e",
+      "action": "retain_unchanged"
+    },
+    {
+      "path": "SOURCE/test/zyra_email_preview_test.dart",
+      "initial_sha256": "5ae1ca62d2b98735f79854fc6825a0f3a3db38f3e844ebc458384ef1925587a8",
+      "current_sha256": "28a58c141ae62349a763cdab5ce99bc01d1bc9fb25e5885248ab688435c23e9f",
+      "action": "edit_exact_retired_cases"
+    },
+    {
+      "path": "SOURCE/test/zyra_product_telemetry_test.dart",
+      "initial_sha256": "716b1ae442b58450b77087d5891845fb432aed09b7018c9697119a80156091d3",
+      "current_sha256": "22cf43b171f6450e5ed2fac47205a648b8ab5bad3b7ee1129bf44d67484007d3",
+      "action": "edit_exact_retired_cases"
+    },
+    {
+      "path": "SOURCE/test/zyra_privacy_security_preview_test.dart",
+      "initial_sha256": "c054e333aebe7d9b6c35d341650a0b3e825d41023fa0fc8f2e5cb96d154cee6d",
+      "current_sha256": "122ceec25d58082475603ce5c47ef682530a7246f057abb419a63d32d3ccb306",
+      "action": "edit_exact_retired_assertions"
+    },
+    {
+      "path": "SOURCE/test/dev_onboarding_directions_test.dart",
+      "initial_sha256": "6514c761b08af477d5ce639d9459facc70c32eb265eccf344cfbd009811a8285",
+      "current_sha256": "6514c761b08af477d5ce639d9459facc70c32eb265eccf344cfbd009811a8285",
+      "action": "retain_unchanged"
+    },
+    {
+      "path": "SOURCE/test/dev_onboarding_transition_test.dart",
+      "initial_sha256": "5befe3de8dacd3cbe379b9e24f42cdeb929e80479a397a51fe2304ee90775430",
+      "current_sha256": "5befe3de8dacd3cbe379b9e24f42cdeb929e80479a397a51fe2304ee90775430",
+      "action": "retain_unchanged"
+    },
+    {
+      "path": "SOURCE/test/zyra_developer_access_test.dart",
+      "initial_sha256": "4cb905d73a354848841e25561ec65d0a24c1013bcb9cb29d03f62c60fc044fe2",
+      "current_sha256": "4cb905d73a354848841e25561ec65d0a24c1013bcb9cb29d03f62c60fc044fe2",
+      "action": "retain_unchanged"
+    },
+    {
+      "path": "SOURCE/test/support/queue44_home_fixture_catalog.dart",
+      "initial_sha256": "cf0b19f67455553976c4a8c44f80e2b39f73a4cc1d9e71d87a2f868e51f75027",
+      "current_sha256": "cf0b19f67455553976c4a8c44f80e2b39f73a4cc1d9e71d87a2f868e51f75027",
+      "action": "retain_unchanged"
+    },
+    {
+      "path": "SOURCE/test/support/queue44_signup_flow_fixture.dart",
+      "initial_sha256": "b984df0538bd3b223b70bd9198f07871e53a5eda29418c2f164fbff6bee4a23a",
+      "current_sha256": "b984df0538bd3b223b70bd9198f07871e53a5eda29418c2f164fbff6bee4a23a",
+      "action": "retain_unchanged"
+    },
+    {
+      "path": "SOURCE/test/support/queue44_onboarding_story_fixture.dart",
+      "initial_sha256": "95ce59f0b6ea187a6a54a0324c83fbf4989e8f66e2f87186b9403964ed993c8f",
+      "current_sha256": "95ce59f0b6ea187a6a54a0324c83fbf4989e8f66e2f87186b9403964ed993c8f",
+      "action": "retain_unchanged"
+    },
+    {
+      "path": "SOURCE/test/support/queue44_onboarding_opening_fixture.dart",
+      "initial_sha256": "6e973cfe0f9afe621fd7544e7b524014db2b1df49f3ebcbf184ceb3b2fabe1c5",
+      "current_sha256": "6e973cfe0f9afe621fd7544e7b524014db2b1df49f3ebcbf184ceb3b2fabe1c5",
+      "action": "retain_unchanged"
+    }
+  ],
+  "wholly_retired_tests": [],
+  "retained_pref_assertions": 6,
+  "mixed_cases_retained": 15,
+  "new_skip_directives": 0
+}

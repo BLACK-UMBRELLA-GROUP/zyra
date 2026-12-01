@@ -1,0 +1,47 @@
+{
+  "task": "ZYRA159 / DOC-ZYRA-0536 / OA-ZYRA-316",
+  "reviewed_utc": "2026-12-01T09:57:25.139552+00:00",
+  "verdict": "PASS: Q252 is resolved; line159 can be marked BUILT after final scoped documentation/publication checks. No additional source edit or test run is needed.",
+  "authority": {
+    "brief": "PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/CODE_CLEANUP_BRIEF_2026-12-01.md",
+    "sha256": "49954501f426305002138ed1d6e8ed44e3cfc6e84cfd50c2dc43e3bd016a44ea",
+    "scope": "Item1 names exactly the four already-retired app files; item2 names exactly the three edited mixed suites. Item7b keeps bank contract/parity test; item7c keeps study/motion and every dependent test/support file unchanged.",
+    "q252_sha256": "1814a5ef13289e22983165bef0a39bf4d4d1d879f54a14f5650f9965d5b38087",
+    "q252_status": "ANSWERED, Fable 1Dec09:55 UTC Founder relayed; keep both files and defer fixture separation.",
+    "queue159_sha256": "12d484030451f57357ab075569be983b7915e6dda80ed9de1543ffaa8e7c4d44",
+    "queue_status_at_review": "BUILT",
+    "same_active_owner_explicitly_authorized_to_finish": true
+  },
+  "source_evidence": {
+    "checked_commit": "2bde19a21ee87647bd93ceff0ac4d30c3d927a1f",
+    "source_and_workflow_diff_from_checked_commit_empty": true,
+    "retained_candidate_tool_test_and_dependent_files_checked": 38,
+    "all_retained_hashes_match_prechange_snapshot": true,
+    "source_review": "Four app files and7 scripts moved, three mixed-suite edits, unused constant, exact LOCK38 footnotes and README independently reviewed earlier. Resolution approves implemented keep decisions and adds no code requirement."
+  },
+  "existing_check_receipts": {
+    "analyzer": "No issues found (work/analyze.log).",
+    "focused": {
+      "passed": 129,
+      "skipped": 0,
+      "failed": 0
+    },
+    "ordinary_full": {
+      "passed": 8301,
+      "skipped": 253,
+      "failed": 0,
+      "exit": 0
+    },
+    "hosted": {
+      "run": 46617814093,
+      "head_sha": "2bde19a21ee87647bd93ceff0ac4d30c3d927a1f",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": 24,
+      "all_jobs_success": true
+    },
+    "verification_limit": "Reviewer inspected saved exact-head check receipts and unchanged current source; did not rerun tests or repeat the network query."
+  },
+  "rerun_decision": "No test rerun warranted: only brief/question/queue authority changed, and SOURCE/.github exactly match already checked commit.",
+  "mutations_by_this_review": "Only this local review receipt; source, registers and concurrent Fable corrections untouched."
+}

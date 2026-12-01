@@ -1,0 +1,66 @@
+{
+  "protected_tooling": {
+    "flutter": "3.44.2",
+    "pins": 5,
+    "exec_denial": "PASS",
+    "nested_exec_denial": "PASS",
+    "local_no_pub_fetch": true
+  },
+  "analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "exit": 0,
+    "issues": 0,
+    "log_sha256": "be1b18b11711e7ca3c40f3b9b68e190bb7c8a43f3831f1fa19751a0bb0a5856a"
+  },
+  "focused": {
+    "passed": 129,
+    "skipped": 0,
+    "failed": 0,
+    "suite_count": 9,
+    "suite_names": [
+      "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_email_preview_test.dart",
+      "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_product_telemetry_test.dart",
+      "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_security_preview_test.dart",
+      "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart",
+      "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_fit_test.dart",
+      "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_life_snapshot_test.dart",
+      "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/onboarding_structure_test.dart",
+      "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart",
+      "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_process_test.dart"
+    ],
+    "edited_retained_test_dependents": [],
+    "log_sha256": "8d026471ae52bc62cd72196ea7716ed04547da062c9ecb69a8d747b21a7cc366"
+  },
+  "ordinary_full": {
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json",
+    "exit": 0,
+    "passed": 8301,
+    "skipped": 253,
+    "failed": 0,
+    "duration_ms": 695603,
+    "log_sha256": "d7280637945b71e2306ac2a749182b334f2238e7a870c1c720beba9e1e445242",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "full_gate_runs": 1,
+  "failed_full_gate_runs": 0,
+  "failed_network_attempts": 0,
+  "hosted": {
+    "run": {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-01T09:34:25Z",
+      "databaseId": 46617814093,
+      "headSha": "2bde19a21ee87647bd93ceff0ac4d30c3d927a1f",
+      "status": "completed",
+      "updatedAt": "2026-12-01T09:52:53Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46617814093"
+    },
+    "required_selector": "PASS",
+    "required_shards": 3,
+    "required_shards_passed": 3,
+    "all_jobs_passed": 24
+  },
+  "no_new_tests_or_skips": true,
+  "no_capture_defines_or_update_goldens": true,
+  "hosted_workflow_scope": "Existing hosted workflow unchanged; local analyzer/tests ran only through protected driver with --no-pub."
+}

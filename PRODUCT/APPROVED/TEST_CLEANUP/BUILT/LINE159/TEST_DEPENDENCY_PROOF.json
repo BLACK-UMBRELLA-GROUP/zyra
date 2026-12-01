@@ -1,0 +1,2518 @@
+{
+  "objective": "DOC-ZYRA-0536 / OA-ZYRA-316 line159 test/support dependency audit",
+  "created_utc": "2026-12-01T09:19:25.587524+00:00",
+  "method": "Read entire contents of every named test/support file; parse imports/exports/parts across all SOURCE/test Dart files; enumerate top-level declarations and lexical references without filtering callback use; inspect real route callback chain and mixed case assertions. No tests or repo mutations performed.",
+  "brief_revision": "Live section 7b retains onboarding_bank_contract.dart and onboarding_structure_test.dart. Study+welcome-motion removal remains blocked by retained first-use regressions.",
+  "whole_file_moves": [],
+  "records": [
+    {
+      "path": "SOURCE/test/onboarding_structure_test.dart",
+      "sha256": "d50c157361734f2275117df98fd02afeba44f95fb7a933ca5f2ec526d6b8a7f4",
+      "lines": 136,
+      "imports_exports_parts": [
+        {
+          "kind": "import",
+          "line": 4,
+          "target": "SOURCE/lib/data/onboarding_bank_contract.dart"
+        },
+        {
+          "kind": "import",
+          "line": 5,
+          "target": "SOURCE/lib/data/chapter3_categories.dart"
+        },
+        {
+          "kind": "import",
+          "line": 6,
+          "target": "SOURCE/lib/data/onboarding_category_guidance.dart"
+        },
+        {
+          "kind": "import",
+          "line": 7,
+          "target": "SOURCE/lib/models/journey_bio.dart"
+        },
+        {
+          "kind": "import",
+          "line": 8,
+          "target": "SOURCE/lib/models/onboarding_question.dart"
+        },
+        {
+          "kind": "import",
+          "line": 9,
+          "target": "SOURCE/lib/services/zyra_onboarding_answers_service.dart"
+        }
+      ],
+      "declared_top_level_symbols": [],
+      "symbol_references": {},
+      "direct_dependents": [],
+      "transitive_test_suites": [],
+      "action": "retain_unchanged",
+      "reason": "Current brief section 7b explicitly retains this whole file; generator and SQL parity assertions use retained onboarding bank."
+    },
+    {
+      "path": "SOURCE/test/support/queue44_welcome_motion_fixture.dart",
+      "sha256": "913088ffbae022100f33d8f30e34635440097a636158e7340e1264310db7590e",
+      "lines": 123,
+      "imports_exports_parts": [
+        {
+          "kind": "import",
+          "line": 3,
+          "target": "SOURCE/lib/services/zyra_account_state.dart"
+        },
+        {
+          "kind": "import",
+          "line": 4,
+          "target": "SOURCE/lib/services/zyra_developer_access.dart"
+        },
+        {
+          "kind": "import",
+          "line": 5,
+          "target": "SOURCE/lib/dev/dev_onboarding_welcome_motion.dart"
+        },
+        {
+          "kind": "export",
+          "line": 6,
+          "target": "SOURCE/lib/dev/dev_onboarding_welcome_motion.dart"
+        }
+      ],
+      "declared_top_level_symbols": [
+        {
+          "symbol": "ZyraDevWelcomeTextMotion",
+          "line": 8
+        },
+        {
+          "symbol": "ZyraDevWelcomePulseIntensity",
+          "line": 43
+        },
+        {
+          "symbol": "ZyraDevWelcomePulseDesign",
+          "line": 91
+        }
+      ],
+      "symbol_references": {
+        "ZyraDevWelcomeTextMotion": [
+          {
+            "file": "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+            "line": 87
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+            "line": 92
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+            "line": 155
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+            "line": 367
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+            "line": 181
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+            "line": 187
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+            "line": 271
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 17
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 23
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 51
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 53
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 57
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 61
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 64
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 72
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 83
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 101
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 203
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 285
+          },
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 261
+          },
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 395
+          },
+          {
+            "file": "SOURCE/test/support/queue44_home_fixture_catalog.dart",
+            "line": 86
+          },
+          {
+            "file": "SOURCE/test/support/queue44_onboarding_opening_fixture.dart",
+            "line": 104
+          },
+          {
+            "file": "SOURCE/test/support/queue44_onboarding_opening_fixture.dart",
+            "line": 108
+          },
+          {
+            "file": "SOURCE/test/support/queue44_onboarding_opening_fixture.dart",
+            "line": 579
+          }
+        ],
+        "ZyraDevWelcomePulseIntensity": [
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 80
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 91
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 110
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 18
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 24
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 226
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 227
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 228
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 229
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 230
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 231
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 232
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 233
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 234
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 235
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 236
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 238
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 240
+          }
+        ],
+        "ZyraDevWelcomePulseDesign": [
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 81
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 88
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 111
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 123
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 135
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 146
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 534
+          }
+        ]
+      },
+      "direct_dependents": [
+        "SOURCE/test/dev_onboarding_gold_design_test.dart",
+        "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+        "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+        "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+        "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+        "SOURCE/test/support/queue44_home_fixture_catalog.dart",
+        "SOURCE/test/support/queue44_onboarding_opening_fixture.dart"
+      ],
+      "transitive_test_suites": [
+        "SOURCE/test/dev_onboarding_directions_test.dart",
+        "SOURCE/test/dev_onboarding_gold_design_test.dart",
+        "SOURCE/test/dev_onboarding_home_integration_test.dart",
+        "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+        "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+        "SOURCE/test/dev_onboarding_transition_test.dart",
+        "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+        "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+        "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+        "SOURCE/test/dev_signup_process_test.dart",
+        "SOURCE/test/dev_signup_toggle_options_test.dart",
+        "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+        "SOURCE/test/guardian_onboarding_dev_skip_test.dart",
+        "SOURCE/test/onboarding_cta_coverage_test.dart",
+        "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+        "SOURCE/test/visual/dev_home_navigation_visual_test.dart",
+        "SOURCE/test/visual/onboarding_directions_visual_test.dart",
+        "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+        "SOURCE/test/visual/onboarding_hint_cleanup_visual_test.dart",
+        "SOURCE/test/visual/onboarding_transition_visual_test.dart",
+        "SOURCE/test/visual/purpose_led_opening_visual_test.dart",
+        "SOURCE/test/visual/signup_entry_guardian_capture_test.dart",
+        "SOURCE/test/visual/signup_identity_states_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_essentials_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_extended_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_overview_capture_test.dart",
+        "SOURCE/test/zyra_developer_access_test.dart"
+      ],
+      "action": "retain_unchanged",
+      "reason": "Opening fixture reads ZyraDevWelcomeTextMotion current/default/changes. Other test suites exercise retained motion/gold fixture behavior. Cannot remove while retained opening users exist."
+    },
+    {
+      "path": "SOURCE/test/zyra_email_preview_test.dart",
+      "sha256": "5ae1ca62d2b98735f79854fc6825a0f3a3db38f3e844ebc458384ef1925587a8",
+      "lines": 325,
+      "imports_exports_parts": [
+        {
+          "kind": "import",
+          "line": 9,
+          "target": "SOURCE/lib/dev/zyra_email_settings_preview.dart"
+        },
+        {
+          "kind": "import",
+          "line": 10,
+          "target": "SOURCE/lib/dev/zyra_email_template_preview.dart"
+        },
+        {
+          "kind": "import",
+          "line": 11,
+          "target": "SOURCE/lib/dev/zyra_email_templates.dart"
+        },
+        {
+          "kind": "import",
+          "line": 12,
+          "target": "SOURCE/lib/dev/zyra_request_account_session.dart"
+        },
+        {
+          "kind": "import",
+          "line": 13,
+          "target": "SOURCE/lib/theme/zyra_colors.dart"
+        },
+        {
+          "kind": "import",
+          "line": 14,
+          "target": "SOURCE/lib/theme/zyra_interaction_style.dart"
+        },
+        {
+          "kind": "import",
+          "line": 15,
+          "target": "SOURCE/lib/theme/zyra_text.dart"
+        }
+      ],
+      "declared_top_level_symbols": [],
+      "symbol_references": {},
+      "direct_dependents": [],
+      "transitive_test_suites": [],
+      "action": "edit_exact_retired_cases",
+      "remove_original_line_ranges": [
+        [
+          10,
+          10
+        ],
+        [
+          198,
+          214
+        ]
+      ],
+      "reason": "Only template-widget import and 16 generated template-widget cases go. Five template/settings/data tests and three em90 widget tests stay byte-for-byte; retained source templates are not retired.",
+      "retained_case_count": 8,
+      "removed_case_count": 16
+    },
+    {
+      "path": "SOURCE/test/zyra_product_telemetry_test.dart",
+      "sha256": "716b1ae442b58450b77087d5891845fb432aed09b7018c9697119a80156091d3",
+      "lines": 81,
+      "imports_exports_parts": [
+        {
+          "kind": "import",
+          "line": 3,
+          "target": "SOURCE/lib/screens/dev/zyra_health_usage_screen.dart"
+        },
+        {
+          "kind": "import",
+          "line": 4,
+          "target": "SOURCE/lib/services/zyra_product_telemetry.dart"
+        }
+      ],
+      "declared_top_level_symbols": [],
+      "symbol_references": {},
+      "direct_dependents": [],
+      "transitive_test_suites": [],
+      "action": "edit_exact_retired_cases",
+      "remove_original_line_ranges": [
+        [
+          2,
+          3
+        ],
+        [
+          59,
+          80
+        ]
+      ],
+      "reason": "Remove retired health widget case and its two now-unused widget/material imports only. All three telemetry service/data assertions, setup/teardown remain.",
+      "retained_case_count": 3,
+      "removed_case_count": 1
+    },
+    {
+      "path": "SOURCE/test/zyra_privacy_security_preview_test.dart",
+      "sha256": "c054e333aebe7d9b6c35d341650a0b3e825d41023fa0fc8f2e5cb96d154cee6d",
+      "lines": 147,
+      "imports_exports_parts": [
+        {
+          "kind": "import",
+          "line": 4,
+          "target": "SOURCE/lib/dev/zyra_privacy_security_preview.dart"
+        },
+        {
+          "kind": "import",
+          "line": 5,
+          "target": "SOURCE/lib/services/zyra_local_prefs.dart"
+        },
+        {
+          "kind": "import",
+          "line": 6,
+          "target": "SOURCE/lib/services/zyra_notification_privacy.dart"
+        }
+      ],
+      "declared_top_level_symbols": [],
+      "symbol_references": {},
+      "direct_dependents": [],
+      "transitive_test_suites": [],
+      "action": "edit_exact_retired_assertions",
+      "remove_original_line_ranges": [
+        [
+          6,
+          6
+        ],
+        [
+          122,
+          128
+        ],
+        [
+          131,
+          137
+        ]
+      ],
+      "reason": "Last case is mixed. Remove only the two notification formatting expectations and direct import; preserve all six local-prefs owner/persistence assertions plus init/bind/set steps and all three preview-widget cases. Case title may accurately drop the redaction suffix, but no retained assertions/case is removed.",
+      "retained_case_count": 4,
+      "removed_case_count": 0
+    },
+    {
+      "path": "SOURCE/test/dev_onboarding_directions_test.dart",
+      "sha256": "6514c761b08af477d5ce639d9459facc70c32eb265eccf344cfbd009811a8285",
+      "lines": 491,
+      "imports_exports_parts": [
+        {
+          "kind": "import",
+          "line": 7,
+          "target": "SOURCE/test/support/queue44_onboarding_interaction_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 8,
+          "target": "SOURCE/test/support/queue44_gold_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 9,
+          "target": "SOURCE/test/support/queue44_onboarding_story_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 10,
+          "target": "SOURCE/lib/screens/onboarding/onboarding_stage_intro_screen.dart"
+        },
+        {
+          "kind": "import",
+          "line": 11,
+          "target": "SOURCE/lib/screens/splash_screen.dart"
+        },
+        {
+          "kind": "import",
+          "line": 12,
+          "target": "SOURCE/lib/services/zyra_developer_access.dart"
+        },
+        {
+          "kind": "import",
+          "line": 13,
+          "target": "SOURCE/lib/theme/zyra_colors.dart"
+        },
+        {
+          "kind": "import",
+          "line": 14,
+          "target": "SOURCE/lib/theme/zyra_text.dart"
+        },
+        {
+          "kind": "import",
+          "line": 15,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_continue_action.dart"
+        },
+        {
+          "kind": "import",
+          "line": 16,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_study.dart"
+        },
+        {
+          "kind": "import",
+          "line": 17,
+          "target": "SOURCE/lib/widgets/zyra_splash_artwork.dart"
+        }
+      ],
+      "declared_top_level_symbols": [
+        {
+          "symbol": "_study",
+          "line": 23
+        },
+        {
+          "symbol": "_revealCard",
+          "line": 26
+        },
+        {
+          "symbol": "_advanceButton",
+          "line": 37
+        },
+        {
+          "symbol": "_open",
+          "line": 47
+        }
+      ],
+      "symbol_references": {
+        "_study": [],
+        "_revealCard": [
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 25
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 413
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 451
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 512
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 515
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 714
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 751
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 758
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 761
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 768
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 782
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 804
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 830
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 865
+          }
+        ],
+        "_advanceButton": [],
+        "_open": [
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 18
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 72
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 117
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 162
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 205
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 250
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 291
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 316
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 338
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 367
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 387
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 420
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 434
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 46
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 179
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 212
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 210
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 361
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 379
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 386
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 393
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 425
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 485
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 520
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 551
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 585
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 624
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 661
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 732
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 849
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+            "line": 951
+          },
+          {
+            "file": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+            "line": 72
+          },
+          {
+            "file": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+            "line": 176
+          },
+          {
+            "file": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+            "line": 190
+          },
+          {
+            "file": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+            "line": 217
+          },
+          {
+            "file": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+            "line": 243
+          },
+          {
+            "file": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+            "line": 269
+          },
+          {
+            "file": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+            "line": 372
+          },
+          {
+            "file": "SOURCE/test/visual/line82_swipe_edges_test.dart",
+            "line": 30
+          },
+          {
+            "file": "SOURCE/test/visual/line82_swipe_edges_test.dart",
+            "line": 114
+          },
+          {
+            "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+            "line": 200
+          },
+          {
+            "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+            "line": 249
+          },
+          {
+            "file": "SOURCE/test/visual/lock16_journey_block_hide_v2_test.dart",
+            "line": 61
+          },
+          {
+            "file": "SOURCE/test/visual/lock16_journey_block_hide_v2_test.dart",
+            "line": 132
+          },
+          {
+            "file": "SOURCE/test/visual/lock16_journey_block_hide_v2_test.dart",
+            "line": 154
+          },
+          {
+            "file": "SOURCE/test/visual/lock16_journey_block_hide_v2_test.dart",
+            "line": 191
+          },
+          {
+            "file": "SOURCE/test/visual/lock16_journey_block_hide_v2_test.dart",
+            "line": 219
+          },
+          {
+            "file": "SOURCE/test/visual/lock16_journey_block_hide_v2_test.dart",
+            "line": 240
+          },
+          {
+            "file": "SOURCE/test/visual/lock16_journey_block_hide_v2_test.dart",
+            "line": 293
+          },
+          {
+            "file": "SOURCE/test/visual/lock16_journey_block_hide_v2_test.dart",
+            "line": 364
+          },
+          {
+            "file": "SOURCE/test/zyra_developer_panel_test.dart",
+            "line": 140
+          },
+          {
+            "file": "SOURCE/test/zyra_developer_panel_test.dart",
+            "line": 143
+          },
+          {
+            "file": "SOURCE/test/zyra_developer_panel_test.dart",
+            "line": 351
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 114
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 337
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 381
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 395
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 406
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 427
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 440
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 447
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 459
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 506
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 526
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 552
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 563
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 573
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 581
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 592
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 597
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 609
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 667
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 676
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 713
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 746
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 764
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 857
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 882
+          },
+          {
+            "file": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+            "line": 901
+          }
+        ]
+      },
+      "direct_dependents": [],
+      "transitive_test_suites": [],
+      "action": "retain_unchanged",
+      "reason": "Candidate study is retained due real signup dependency. This file also asserts retained main splash/default palette and real onboarding allowPreviewScrolling owner guards (lines 100-116, 450-488). Preserve unchanged."
+    },
+    {
+      "path": "SOURCE/test/dev_onboarding_transition_test.dart",
+      "sha256": "5befe3de8dacd3cbe379b9e24f42cdeb929e80479a397a51fe2304ee90775430",
+      "lines": 871,
+      "imports_exports_parts": [
+        {
+          "kind": "import",
+          "line": 3,
+          "target": "SOURCE/test/support/queue44_gold_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 4,
+          "target": "SOURCE/test/support/queue44_onboarding_interaction_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 5,
+          "target": "SOURCE/test/support/queue44_onboarding_story_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 6,
+          "target": "SOURCE/test/support/queue44_onboarding_transition_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 7,
+          "target": "SOURCE/lib/services/zyra_account_state.dart"
+        },
+        {
+          "kind": "import",
+          "line": 8,
+          "target": "SOURCE/lib/services/zyra_developer_access.dart"
+        },
+        {
+          "kind": "import",
+          "line": 9,
+          "target": "SOURCE/lib/theme/zyra_text.dart"
+        },
+        {
+          "kind": "import",
+          "line": 10,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_continue_action.dart"
+        },
+        {
+          "kind": "import",
+          "line": 11,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_study.dart"
+        }
+      ],
+      "declared_top_level_symbols": [
+        {
+          "symbol": "_noOp",
+          "line": 17
+        },
+        {
+          "symbol": "_story",
+          "line": 19
+        },
+        {
+          "symbol": "_revealCard",
+          "line": 25
+        },
+        {
+          "symbol": "_swipeCard",
+          "line": 32
+        },
+        {
+          "symbol": "_openStory",
+          "line": 37
+        }
+      ],
+      "symbol_references": {
+        "_noOp": [
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 13
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 354
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 462
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 210
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 252
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 292
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 334
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 417
+          }
+        ],
+        "_story": [
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 12
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 44
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 49
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 253
+          }
+        ],
+        "_revealCard": [
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 26
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 42
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 173
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 197
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 227
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 244
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 266
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 291
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 300
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 404
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 412
+          }
+        ],
+        "_swipeCard": [],
+        "_openStory": []
+      },
+      "direct_dependents": [],
+      "transitive_test_suites": [],
+      "action": "retain_unchanged",
+      "reason": "Candidate study/motion remain; file also directly exercises retained Queue44 transition frames and developer/session isolation independent of study (lines 88-119,165-402). Preserve unchanged."
+    },
+    {
+      "path": "SOURCE/test/zyra_developer_access_test.dart",
+      "sha256": "4cb905d73a354848841e25561ec65d0a24c1013bcb9cb29d03f62c60fc044fe2",
+      "lines": 686,
+      "imports_exports_parts": [
+        {
+          "kind": "import",
+          "line": 9,
+          "target": "SOURCE/lib/config/zyra_app_variant.dart"
+        },
+        {
+          "kind": "import",
+          "line": 10,
+          "target": "SOURCE/lib/config/zyra_internal_founder_policy.dart"
+        },
+        {
+          "kind": "import",
+          "line": 11,
+          "target": "SOURCE/lib/dev/dev_discovery_directions.dart"
+        },
+        {
+          "kind": "import",
+          "line": 12,
+          "target": "SOURCE/lib/dev/zyra_dev_local_preview.dart"
+        },
+        {
+          "kind": "import",
+          "line": 13,
+          "target": "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart"
+        },
+        {
+          "kind": "import",
+          "line": 14,
+          "target": "SOURCE/lib/models/zyra_signup_membership_choice.dart"
+        },
+        {
+          "kind": "import",
+          "line": 15,
+          "target": "SOURCE/lib/screens/auth/role_selection_screen.dart"
+        },
+        {
+          "kind": "import",
+          "line": 16,
+          "target": "SOURCE/lib/screens/onboarding/account_path_overview_screen.dart"
+        },
+        {
+          "kind": "import",
+          "line": 17,
+          "target": "SOURCE/lib/screens/onboarding/onboarding_flow.dart"
+        },
+        {
+          "kind": "import",
+          "line": 18,
+          "target": "SOURCE/lib/screens/wali/wali_onboarding_flow.dart"
+        },
+        {
+          "kind": "import",
+          "line": 19,
+          "target": "SOURCE/lib/screens/welcome_screen.dart"
+        },
+        {
+          "kind": "import",
+          "line": 20,
+          "target": "SOURCE/lib/services/zyra_developer_access.dart"
+        },
+        {
+          "kind": "import",
+          "line": 21,
+          "target": "SOURCE/lib/services/zyra_internal_preview_client.dart"
+        },
+        {
+          "kind": "import",
+          "line": 22,
+          "target": "SOURCE/lib/services/zyra_account_state.dart"
+        },
+        {
+          "kind": "import",
+          "line": 23,
+          "target": "SOURCE/lib/services/zyra_wali_link_service.dart"
+        },
+        {
+          "kind": "import",
+          "line": 24,
+          "target": "SOURCE/lib/screens/home/home_shell.dart"
+        },
+        {
+          "kind": "import",
+          "line": 25,
+          "target": "SOURCE/lib/screens/wali/wali_home_shell.dart"
+        },
+        {
+          "kind": "import",
+          "line": 26,
+          "target": "SOURCE/lib/screens/settings/settings_screen.dart"
+        },
+        {
+          "kind": "import",
+          "line": 27,
+          "target": "SOURCE/lib/state/app_state.dart"
+        },
+        {
+          "kind": "import",
+          "line": 28,
+          "target": "SOURCE/lib/theme/zyra_text.dart"
+        },
+        {
+          "kind": "import",
+          "line": 29,
+          "target": "SOURCE/lib/widgets/zyra_account_session_host.dart"
+        },
+        {
+          "kind": "import",
+          "line": 30,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_study.dart"
+        },
+        {
+          "kind": "import",
+          "line": 31,
+          "target": "SOURCE/lib/widgets/zyra_shell_navigation.dart"
+        },
+        {
+          "kind": "import",
+          "line": 33,
+          "target": "SOURCE/test/support/queue44_gold_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 34,
+          "target": "SOURCE/test/support/queue44_onboarding_opening_fixture.dart"
+        }
+      ],
+      "declared_top_level_symbols": [
+        {
+          "symbol": "_prepare",
+          "line": 51
+        },
+        {
+          "symbol": "_screen",
+          "line": 68
+        },
+        {
+          "symbol": "_render",
+          "line": 78
+        },
+        {
+          "symbol": "_noRetiredEntry",
+          "line": 106
+        }
+      ],
+      "symbol_references": {
+        "_prepare": [
+          {
+            "file": "SOURCE/test/guardian_paid_additional_consent_test.dart",
+            "line": 12
+          },
+          {
+            "file": "SOURCE/test/guardian_paid_additional_consent_test.dart",
+            "line": 18
+          },
+          {
+            "file": "SOURCE/test/guardian_paid_additional_consent_test.dart",
+            "line": 45
+          },
+          {
+            "file": "SOURCE/test/journey_block_hide_v2_model_test.dart",
+            "line": 61
+          },
+          {
+            "file": "SOURCE/test/journey_block_hide_v2_model_test.dart",
+            "line": 67
+          },
+          {
+            "file": "SOURCE/test/journey_block_hide_v2_model_test.dart",
+            "line": 91
+          }
+        ],
+        "_screen": [
+          {
+            "file": "SOURCE/test/guardian_circle_topics_source_test.dart",
+            "line": 25
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_topics_source_test.dart",
+            "line": 27
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_topics_source_test.dart",
+            "line": 103
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_topics_source_test.dart",
+            "line": 197
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_topics_source_test.dart",
+            "line": 240
+          },
+          {
+            "file": "SOURCE/test/guardian_circle_topics_source_test.dart",
+            "line": 259
+          }
+        ],
+        "_render": [
+          {
+            "file": "SOURCE/test/request_capacity_v2_flow_test.dart",
+            "line": 18
+          },
+          {
+            "file": "SOURCE/test/request_capacity_v2_flow_test.dart",
+            "line": 81
+          },
+          {
+            "file": "SOURCE/test/visual/lock16_journey_block_hide_v2_test.dart",
+            "line": 18
+          },
+          {
+            "file": "SOURCE/test/visual/lock16_journey_block_hide_v2_test.dart",
+            "line": 50
+          },
+          {
+            "file": "SOURCE/test/visual/lock22_report_v2_capture_test.dart",
+            "line": 17
+          },
+          {
+            "file": "SOURCE/test/visual/lock22_report_v2_capture_test.dart",
+            "line": 34
+          }
+        ],
+        "_noRetiredEntry": []
+      },
+      "direct_dependents": [],
+      "transitive_test_suites": [],
+      "action": "retain_unchanged",
+      "reason": "Whole file covers retained member shells/local preparation/authorization/Welcome/provider/real role/onboarding routes. Concrete real route case lines 394-548 depends on study/motion through opening fixture. No four removed-candidate references."
+    },
+    {
+      "path": "SOURCE/test/support/queue44_home_fixture_catalog.dart",
+      "sha256": "cf0b19f67455553976c4a8c44f80e2b39f73a4cc1d9e71d87a2f868e51f75027",
+      "lines": 123,
+      "imports_exports_parts": [
+        {
+          "kind": "import",
+          "line": 3,
+          "target": "SOURCE/lib/widgets/zyra_splash_artwork.dart"
+        },
+        {
+          "kind": "import",
+          "line": 4,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_study.dart"
+        },
+        {
+          "kind": "import",
+          "line": 5,
+          "target": "SOURCE/test/support/queue44_dashboard_fixture_catalog.dart"
+        },
+        {
+          "kind": "import",
+          "line": 6,
+          "target": "SOURCE/test/support/queue44_gold_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 7,
+          "target": "SOURCE/test/support/queue44_onboarding_interaction_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 8,
+          "target": "SOURCE/test/support/queue44_onboarding_transition_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 9,
+          "target": "SOURCE/test/support/queue44_welcome_motion_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 10,
+          "target": "SOURCE/test/support/queue44_settings_fixture.dart"
+        }
+      ],
+      "declared_top_level_symbols": [
+        {
+          "symbol": "Queue44HomeCatalog",
+          "line": 12
+        },
+        {
+          "symbol": "queue44MotionChoices",
+          "line": 76
+        }
+      ],
+      "symbol_references": {
+        "Queue44HomeCatalog": [
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 142
+          },
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 143
+          },
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 299
+          },
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 311
+          },
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 330
+          },
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 381
+          },
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 425
+          },
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 480
+          },
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 531
+          }
+        ],
+        "queue44MotionChoices": [
+          {
+            "file": "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+            "line": 355
+          }
+        ]
+      },
+      "direct_dependents": [
+        "SOURCE/test/dev_toggle_subtext_cleanup_test.dart"
+      ],
+      "transitive_test_suites": [
+        "SOURCE/test/dev_toggle_subtext_cleanup_test.dart"
+      ],
+      "action": "retain_unchanged",
+      "reason": "Retained dev_toggle_subtext_cleanup_test uses catalog/callback inventory and queue44MotionChoices for splash/settings/account and onboarding, so cannot retire whole support."
+    },
+    {
+      "path": "SOURCE/test/support/queue44_signup_flow_fixture.dart",
+      "sha256": "b984df0538bd3b223b70bd9198f07871e53a5eda29418c2f164fbff6bee4a23a",
+      "lines": 284,
+      "imports_exports_parts": [
+        {
+          "kind": "export",
+          "line": 1,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_study.dart"
+        },
+        {
+          "kind": "import",
+          "line": 4,
+          "target": "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart"
+        },
+        {
+          "kind": "import",
+          "line": 9,
+          "target": "SOURCE/test/support/queue44_gold_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 10,
+          "target": "SOURCE/lib/screens/auth/role_selection_screen.dart"
+        },
+        {
+          "kind": "import",
+          "line": 11,
+          "target": "SOURCE/lib/services/zyra_developer_access.dart"
+        },
+        {
+          "kind": "import",
+          "line": 12,
+          "target": "SOURCE/lib/services/zyra_internal_preview_client.dart"
+        },
+        {
+          "kind": "import",
+          "line": 13,
+          "target": "SOURCE/lib/theme/zyra_colors.dart"
+        },
+        {
+          "kind": "import",
+          "line": 14,
+          "target": "SOURCE/lib/state/app_state.dart"
+        },
+        {
+          "kind": "import",
+          "line": 15,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_direction_style.dart"
+        },
+        {
+          "kind": "import",
+          "line": 16,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_continue_action.dart"
+        },
+        {
+          "kind": "import",
+          "line": 17,
+          "target": "SOURCE/test/support/queue44_onboarding_interaction_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 18,
+          "target": "SOURCE/test/support/queue44_onboarding_story_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 19,
+          "target": "SOURCE/test/support/queue44_onboarding_transition_fixture.dart"
+        }
+      ],
+      "declared_top_level_symbols": [
+        {
+          "symbol": "SignupFlowFixture",
+          "line": 21
+        },
+        {
+          "symbol": "_SignupFlowFixtureState",
+          "line": 33
+        },
+        {
+          "symbol": "OnboardingFixtureController",
+          "line": 201
+        },
+        {
+          "symbol": "OnboardingFixtureLauncher",
+          "line": 263
+        }
+      ],
+      "symbol_references": {
+        "SignupFlowFixture": [
+          {
+            "file": "SOURCE/test/dev_onboarding_home_integration_test.dart",
+            "line": 58
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_home_integration_test.dart",
+            "line": 66
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_home_integration_test.dart",
+            "line": 228
+          },
+          {
+            "file": "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+            "line": 98
+          },
+          {
+            "file": "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+            "line": 107
+          },
+          {
+            "file": "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+            "line": 350
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 215
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 367
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 514
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 573
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 582
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1196
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1463
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1912
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2233
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2349
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2497
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2912
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 3228
+          },
+          {
+            "file": "SOURCE/test/dev_signup_toggle_options_test.dart",
+            "line": 86
+          },
+          {
+            "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+            "line": 77
+          },
+          {
+            "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+            "line": 611
+          },
+          {
+            "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+            "line": 74
+          },
+          {
+            "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+            "line": 307
+          },
+          {
+            "file": "SOURCE/test/visual/dev_home_navigation_visual_test.dart",
+            "line": 147
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+            "line": 3
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+            "line": 149
+          },
+          {
+            "file": "SOURCE/test/visual/signup_entry_guardian_capture_test.dart",
+            "line": 142
+          }
+        ],
+        "_SignupFlowFixtureState": [],
+        "OnboardingFixtureController": [
+          {
+            "file": "SOURCE/test/dev_onboarding_home_integration_test.dart",
+            "line": 60
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_home_integration_test.dart",
+            "line": 64
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_home_integration_test.dart",
+            "line": 77
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_home_integration_test.dart",
+            "line": 80
+          },
+          {
+            "file": "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+            "line": 117
+          },
+          {
+            "file": "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+            "line": 159
+          },
+          {
+            "file": "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+            "line": 177
+          },
+          {
+            "file": "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+            "line": 190
+          },
+          {
+            "file": "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+            "line": 347
+          },
+          {
+            "file": "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+            "line": 352
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 218
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 551
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 570
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 571
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 579
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 757
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 774
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1038
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1511
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1782
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2217
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2303
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2340
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2465
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 3047
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 3194
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 3221
+          },
+          {
+            "file": "SOURCE/test/dev_signup_toggle_options_test.dart",
+            "line": 30
+          },
+          {
+            "file": "SOURCE/test/dev_signup_toggle_options_test.dart",
+            "line": 33
+          },
+          {
+            "file": "SOURCE/test/dev_signup_toggle_options_test.dart",
+            "line": 76
+          },
+          {
+            "file": "SOURCE/test/dev_signup_toggle_options_test.dart",
+            "line": 89
+          },
+          {
+            "file": "SOURCE/test/guardian_onboarding_dev_skip_test.dart",
+            "line": 78
+          },
+          {
+            "file": "SOURCE/test/guardian_onboarding_dev_skip_test.dart",
+            "line": 93
+          },
+          {
+            "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+            "line": 371
+          },
+          {
+            "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+            "line": 382
+          },
+          {
+            "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+            "line": 229
+          },
+          {
+            "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+            "line": 242
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+            "line": 103
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+            "line": 118
+          },
+          {
+            "file": "SOURCE/test/visual/signup_capture_support.dart",
+            "line": 25
+          },
+          {
+            "file": "SOURCE/test/visual/signup_capture_support.dart",
+            "line": 34
+          },
+          {
+            "file": "SOURCE/test/visual/signup_entry_guardian_capture_test.dart",
+            "line": 511
+          }
+        ],
+        "OnboardingFixtureLauncher": [
+          {
+            "file": "SOURCE/test/dev_onboarding_home_integration_test.dart",
+            "line": 56
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_home_integration_test.dart",
+            "line": 226
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 181
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 182
+          },
+          {
+            "file": "SOURCE/test/dev_signup_toggle_options_test.dart",
+            "line": 69
+          }
+        ]
+      },
+      "direct_dependents": [
+        "SOURCE/test/dev_onboarding_home_integration_test.dart",
+        "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+        "SOURCE/test/dev_signup_process_test.dart",
+        "SOURCE/test/dev_signup_toggle_options_test.dart",
+        "SOURCE/test/guardian_onboarding_dev_skip_test.dart",
+        "SOURCE/test/onboarding_cta_coverage_test.dart",
+        "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+        "SOURCE/test/visual/dev_home_navigation_visual_test.dart",
+        "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+        "SOURCE/test/visual/signup_capture_support.dart",
+        "SOURCE/test/visual/signup_entry_guardian_capture_test.dart"
+      ],
+      "transitive_test_suites": [
+        "SOURCE/test/dev_onboarding_home_integration_test.dart",
+        "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+        "SOURCE/test/dev_signup_process_test.dart",
+        "SOURCE/test/dev_signup_toggle_options_test.dart",
+        "SOURCE/test/guardian_onboarding_dev_skip_test.dart",
+        "SOURCE/test/onboarding_cta_coverage_test.dart",
+        "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+        "SOURCE/test/visual/dev_home_navigation_visual_test.dart",
+        "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+        "SOURCE/test/visual/signup_entry_guardian_capture_test.dart",
+        "SOURCE/test/visual/signup_identity_states_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_essentials_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_extended_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_overview_capture_test.dart"
+      ],
+      "action": "retain_unchanged",
+      "reason": "Real first-use route regressions use SignupFlowFixture, launcher/controller callbacks and retained RoleSelectionScreen, OnboardingFlow, GuardianOnboardingOverviewScreen/WaliOnboardingFlow; cannot retire this support."
+    },
+    {
+      "path": "SOURCE/test/support/queue44_onboarding_story_fixture.dart",
+      "sha256": "95ce59f0b6ea187a6a54a0324c83fbf4989e8f66e2f87186b9403964ed993c8f",
+      "lines": 474,
+      "imports_exports_parts": [
+        {
+          "kind": "export",
+          "line": 1,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_study.dart"
+        },
+        {
+          "kind": "export",
+          "line": 9,
+          "target": "SOURCE/test/support/queue44_onboarding_opening_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 12,
+          "target": "SOURCE/lib/services/zyra_developer_access.dart"
+        },
+        {
+          "kind": "import",
+          "line": 13,
+          "target": "SOURCE/lib/theme/zyra_colors.dart"
+        },
+        {
+          "kind": "import",
+          "line": 14,
+          "target": "SOURCE/lib/theme/zyra_text.dart"
+        },
+        {
+          "kind": "import",
+          "line": 15,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_continue_action.dart"
+        },
+        {
+          "kind": "import",
+          "line": 16,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_edge_swipe.dart"
+        },
+        {
+          "kind": "import",
+          "line": 17,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_study.dart"
+        },
+        {
+          "kind": "import",
+          "line": 18,
+          "target": "SOURCE/test/support/queue44_gold_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 19,
+          "target": "SOURCE/test/support/queue44_onboarding_interaction_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 20,
+          "target": "SOURCE/test/support/queue44_onboarding_opening_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 21,
+          "target": "SOURCE/test/support/queue44_onboarding_transition_fixture.dart"
+        }
+      ],
+      "declared_top_level_symbols": [
+        {
+          "symbol": "OnboardingStoryFixture",
+          "line": 24
+        },
+        {
+          "symbol": "_OnboardingWalkthrough",
+          "line": 80
+        },
+        {
+          "symbol": "_OnboardingWalkthroughState",
+          "line": 89
+        },
+        {
+          "symbol": "OnboardingIntroductionFixture",
+          "line": 436
+        },
+        {
+          "symbol": "_OnboardingIntroductionFixtureState",
+          "line": 457
+        },
+        {
+          "symbol": "storyFixtureSkipCallback",
+          "line": 469
+        }
+      ],
+      "symbol_references": {
+        "OnboardingStoryFixture": [
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 69
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 120
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 165
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 361
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_directions_test.dart",
+            "line": 458
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 34
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 57
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 133
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 544
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 220
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2231
+          },
+          {
+            "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+            "line": 106
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_directions_visual_test.dart",
+            "line": 38
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_transition_visual_test.dart",
+            "line": 123
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_transition_visual_test.dart",
+            "line": 188
+          }
+        ],
+        "_OnboardingWalkthrough": [],
+        "_OnboardingWalkthroughState": [],
+        "OnboardingIntroductionFixture": [
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 352
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 403
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_gold_design_test.dart",
+            "line": 460
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+            "line": 44
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 558
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+            "line": 59
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 75
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 208
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 250
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 290
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+            "line": 332
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 371
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 374
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 802
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 883
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 959
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 995
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1056
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1229
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1418
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1485
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1835
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1851
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1923
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2229
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2314
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2369
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2370
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2392
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2407
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 2408
+          },
+          {
+            "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+            "line": 236
+          },
+          {
+            "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+            "line": 617
+          },
+          {
+            "file": "SOURCE/test/support/queue44_signup_flow_fixture.dart",
+            "line": 105
+          },
+          {
+            "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+            "line": 312
+          },
+          {
+            "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+            "line": 354
+          },
+          {
+            "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+            "line": 366
+          },
+          {
+            "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+            "line": 389
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+            "line": 171
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+            "line": 192
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+            "line": 222
+          },
+          {
+            "file": "SOURCE/test/visual/onboarding_hint_cleanup_visual_test.dart",
+            "line": 110
+          },
+          {
+            "file": "SOURCE/test/visual/purpose_led_opening_visual_test.dart",
+            "line": 85
+          }
+        ],
+        "_OnboardingIntroductionFixtureState": [],
+        "storyFixtureSkipCallback": [
+          {
+            "file": "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+            "line": 166
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 107
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 356
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+            "line": 371
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 453
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 479
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_transition_test.dart",
+            "line": 519
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+            "line": 350
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+            "line": 353
+          },
+          {
+            "file": "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+            "line": 386
+          },
+          {
+            "file": "SOURCE/test/dev_signup_process_test.dart",
+            "line": 1419
+          }
+        ]
+      },
+      "direct_dependents": [
+        "SOURCE/test/dev_onboarding_directions_test.dart",
+        "SOURCE/test/dev_onboarding_gold_design_test.dart",
+        "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+        "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+        "SOURCE/test/dev_onboarding_transition_test.dart",
+        "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+        "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+        "SOURCE/test/dev_signup_process_test.dart",
+        "SOURCE/test/onboarding_cta_coverage_test.dart",
+        "SOURCE/test/support/queue44_signup_flow_fixture.dart",
+        "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+        "SOURCE/test/visual/onboarding_directions_visual_test.dart",
+        "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+        "SOURCE/test/visual/onboarding_hint_cleanup_visual_test.dart",
+        "SOURCE/test/visual/onboarding_transition_visual_test.dart",
+        "SOURCE/test/visual/purpose_led_opening_visual_test.dart"
+      ],
+      "transitive_test_suites": [
+        "SOURCE/test/dev_onboarding_directions_test.dart",
+        "SOURCE/test/dev_onboarding_gold_design_test.dart",
+        "SOURCE/test/dev_onboarding_home_integration_test.dart",
+        "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+        "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+        "SOURCE/test/dev_onboarding_transition_test.dart",
+        "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+        "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+        "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+        "SOURCE/test/dev_signup_process_test.dart",
+        "SOURCE/test/dev_signup_toggle_options_test.dart",
+        "SOURCE/test/guardian_onboarding_dev_skip_test.dart",
+        "SOURCE/test/onboarding_cta_coverage_test.dart",
+        "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+        "SOURCE/test/visual/dev_home_navigation_visual_test.dart",
+        "SOURCE/test/visual/onboarding_directions_visual_test.dart",
+        "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+        "SOURCE/test/visual/onboarding_hint_cleanup_visual_test.dart",
+        "SOURCE/test/visual/onboarding_transition_visual_test.dart",
+        "SOURCE/test/visual/purpose_led_opening_visual_test.dart",
+        "SOURCE/test/visual/signup_entry_guardian_capture_test.dart",
+        "SOURCE/test/visual/signup_identity_states_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_essentials_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_extended_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_overview_capture_test.dart"
+      ],
+      "action": "retain_unchanged",
+      "reason": "OnboardingIntroductionFixture is used by retained signup flow; delegates onContinue/onBackToProvider into opening fixture and re-exports two callback helpers. Other test consumers use standalone story; preserve entire support."
+    },
+    {
+      "path": "SOURCE/test/support/queue44_onboarding_opening_fixture.dart",
+      "sha256": "6e973cfe0f9afe621fd7544e7b524014db2b1df49f3ebcbf184ceb3b2fabe1c5",
+      "lines": 720,
+      "imports_exports_parts": [
+        {
+          "kind": "import",
+          "line": 10,
+          "target": "SOURCE/lib/services/zyra_developer_access.dart"
+        },
+        {
+          "kind": "import",
+          "line": 11,
+          "target": "SOURCE/lib/theme/zyra_colors.dart"
+        },
+        {
+          "kind": "import",
+          "line": 12,
+          "target": "SOURCE/lib/theme/zyra_text.dart"
+        },
+        {
+          "kind": "import",
+          "line": 13,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_continue_action.dart"
+        },
+        {
+          "kind": "import",
+          "line": 14,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_edge_swipe.dart"
+        },
+        {
+          "kind": "import",
+          "line": 15,
+          "target": "SOURCE/lib/widgets/zyra_onboarding_study.dart"
+        },
+        {
+          "kind": "import",
+          "line": 16,
+          "target": "SOURCE/test/support/queue44_gold_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 17,
+          "target": "SOURCE/test/support/queue44_onboarding_interaction_fixture.dart"
+        },
+        {
+          "kind": "import",
+          "line": 18,
+          "target": "SOURCE/test/support/queue44_welcome_motion_fixture.dart"
+        }
+      ],
+      "declared_top_level_symbols": [
+        {
+          "symbol": "_OpeningPage",
+          "line": 22
+        },
+        {
+          "symbol": "OnboardingOpeningFixture",
+          "line": 24
+        },
+        {
+          "symbol": "_OnboardingOpeningFixtureState",
+          "line": 43
+        },
+        {
+          "symbol": "openingFixtureSkipCallback",
+          "line": 708
+        },
+        {
+          "symbol": "setOpeningQuoteFixtureFromCode",
+          "line": 715
+        }
+      ],
+      "symbol_references": {
+        "_OpeningPage": [],
+        "OnboardingOpeningFixture": [
+          {
+            "file": "SOURCE/test/support/queue44_onboarding_story_fixture.dart",
+            "line": 460
+          },
+          {
+            "file": "SOURCE/test/zyra_developer_access_test.dart",
+            "line": 417
+          }
+        ],
+        "_OnboardingOpeningFixtureState": [],
+        "openingFixtureSkipCallback": [
+          {
+            "file": "SOURCE/test/support/queue44_onboarding_story_fixture.dart",
+            "line": 10
+          },
+          {
+            "file": "SOURCE/test/support/queue44_onboarding_story_fixture.dart",
+            "line": 471
+          }
+        ],
+        "setOpeningQuoteFixtureFromCode": [
+          {
+            "file": "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+            "line": 262
+          },
+          {
+            "file": "SOURCE/test/support/queue44_onboarding_story_fixture.dart",
+            "line": 10
+          },
+          {
+            "file": "SOURCE/test/visual/purpose_led_opening_visual_test.dart",
+            "line": 150
+          }
+        ]
+      },
+      "direct_dependents": [
+        "SOURCE/test/support/queue44_onboarding_story_fixture.dart",
+        "SOURCE/test/zyra_developer_access_test.dart"
+      ],
+      "transitive_test_suites": [
+        "SOURCE/test/dev_onboarding_directions_test.dart",
+        "SOURCE/test/dev_onboarding_gold_design_test.dart",
+        "SOURCE/test/dev_onboarding_home_integration_test.dart",
+        "SOURCE/test/dev_onboarding_story_navigation_test.dart",
+        "SOURCE/test/dev_onboarding_story_reveal_test.dart",
+        "SOURCE/test/dev_onboarding_transition_test.dart",
+        "SOURCE/test/dev_onboarding_verification_copy_test.dart",
+        "SOURCE/test/dev_onboarding_welcome_motion_test.dart",
+        "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+        "SOURCE/test/dev_signup_process_test.dart",
+        "SOURCE/test/dev_signup_toggle_options_test.dart",
+        "SOURCE/test/guardian_onboarding_dev_skip_test.dart",
+        "SOURCE/test/onboarding_cta_coverage_test.dart",
+        "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+        "SOURCE/test/visual/dev_home_navigation_visual_test.dart",
+        "SOURCE/test/visual/onboarding_directions_visual_test.dart",
+        "SOURCE/test/visual/onboarding_down_handoff_visual_test.dart",
+        "SOURCE/test/visual/onboarding_hint_cleanup_visual_test.dart",
+        "SOURCE/test/visual/onboarding_transition_visual_test.dart",
+        "SOURCE/test/visual/purpose_led_opening_visual_test.dart",
+        "SOURCE/test/visual/signup_entry_guardian_capture_test.dart",
+        "SOURCE/test/visual/signup_identity_states_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_essentials_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_extended_capture_test.dart",
+        "SOURCE/test/visual/signup_seeker_overview_capture_test.dart",
+        "SOURCE/test/zyra_developer_access_test.dart"
+      ],
+      "action": "retain_unchanged",
+      "reason": "Retained real signup route tests construct this fixture and use candidate study direction and welcome-motion enum indirectly. onContinue/onBackToProvider callbacks retain route regressions."
+    }
+  ],
+  "proposed_replays": [
+    "SOURCE/test/zyra_email_preview_test.dart",
+    "SOURCE/test/zyra_product_telemetry_test.dart",
+    "SOURCE/test/zyra_privacy_security_preview_test.dart"
+  ],
+  "edited_test_dependents": [],
+  "kept_app_files_needed_by_retained_tests": [
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_study.dart",
+      "concrete_retained_user": "SOURCE/test/zyra_developer_access_test.dart:418",
+      "chain": [
+        "SOURCE/test/zyra_developer_access_test.dart:399-548 real Welcome/role/Seeker/Guardian setup regression",
+        "SOURCE/test/support/queue44_signup_flow_fixture.dart:24-27 direction/default, :105 real opening introduction callback",
+        "SOURCE/test/support/queue44_onboarding_story_fixture.dart:436-466 OnboardingIntroductionFixture forwards route callbacks",
+        "SOURCE/test/support/queue44_onboarding_opening_fixture.dart:33 direction, :372 story artwork"
+      ]
+    },
+    {
+      "path": "SOURCE/lib/dev/dev_onboarding_welcome_motion.dart",
+      "concrete_retained_user": "SOURCE/test/support/queue44_welcome_motion_fixture.dart:9",
+      "chain": [
+        "SOURCE/test/zyra_developer_access_test.dart:417 constructs opening fixture in real setup route regression",
+        "SOURCE/test/support/queue44_onboarding_opening_fixture.dart:103-109 reads motion enum through welcome fixture; :579 listens to changes",
+        "SOURCE/test/support/queue44_welcome_motion_fixture.dart:4-6 imports/exports motion source and :9-18 uses enum/default/current"
+      ]
+    }
+  ],
+  "retained_bank_users": [
+    {
+      "path": "SOURCE/tool/generate_onboarding_bank_sql_values.dart",
+      "lines": [
+        3,
+        6
+      ]
+    },
+    {
+      "path": "SOURCE/test/onboarding_structure_test.dart",
+      "lines": [
+        4,
+        81,
+        82,
+        92
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "after_ordinary_full": "PASS",
+  "png_scope": [
+    "SOURCE/test",
+    "PRODUCT/APPROVED"
+  ],
+  "png_count": 6848,
+  "png_hash_size_mtime_mismatches": [],
+  "prior_evidence_paths": 4900,
+  "prior_evidence_mismatches": [],
+  "source_workflow_clean": true,
+  "owned_commit": "2bde19a21ee87647bd93ceff0ac4d30c3d927a1f"
+}

@@ -1,0 +1,136 @@
+{
+  "line": 159,
+  "status": "BUILT - corrected brief and Q252 answer implemented",
+  "source_scope": "Four unused app files, seven unused scripts, one unused mock constant, two LOCK38 footnotes and exact retired-code test slices. README retirement sentence updated.",
+  "retained": "All test/support files remain. Bank contract retained per7b; study and welcome-motion files and every dependent retained regression/fixture unchanged per7c/Q252 ANSWERED. No further source change needed for the answer.",
+  "live_files": [
+    {
+      "path": "SOURCE/README.md",
+      "added_lines": 1,
+      "removed_lines": 1,
+      "before_sha256": "c475b0499bcd66dc2a155c06ad95e63f78db86551516c82748f211f1c7671d98",
+      "after_sha256": "e389f60e9474befc4954650cf6132a7091b609443d07b0b49b181c6f9a67f855"
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_journey_life_snapshot.dart",
+      "added_lines": 0,
+      "removed_lines": 1,
+      "before_sha256": "722041eac1501769b7e2bb8c9b26dce0aa9cf08b60c58d8a02798a62fc533586",
+      "after_sha256": "08e3016ed604111b96089b294d56b414050c5191f5e403dac86f40292465723e"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_email_template_preview.dart",
+      "added_lines": 0,
+      "removed_lines": 124,
+      "before_sha256": "ff223786a1064ee8ed0cc4e2383d11e563a90f7db73ee8524cf2f04ad0163dca",
+      "after_sha256": null
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_request_help_content.dart",
+      "added_lines": 0,
+      "removed_lines": 63,
+      "before_sha256": "2b52a88d49042d243362a09913b4b7874c01ec19ef4274d5caab79090cc88d7b",
+      "after_sha256": null
+    },
+    {
+      "path": "SOURCE/lib/screens/dev/zyra_health_usage_screen.dart",
+      "added_lines": 0,
+      "removed_lines": 282,
+      "before_sha256": "67382795db3c3c720d6664af5c519af2a800832edb72bcb7c140bfe2bf6f035b",
+      "after_sha256": null
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+      "added_lines": 2,
+      "removed_lines": 2,
+      "before_sha256": "657998eb4901a1dfd7fb635cc044a1d7c56aaedd6c99c8877d57f24aaf563825",
+      "after_sha256": "de6861357b56e87cc25ac3e5c5802e62e4f58a6eb395aaef73c5a42953dfac64"
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_notification_privacy.dart",
+      "added_lines": 0,
+      "removed_lines": 6,
+      "before_sha256": "6d00daa9497bebd785f40b560c30b68a915559ddbaab59e8b3ed6445097ad460",
+      "after_sha256": null
+    },
+    {
+      "path": "SOURCE/test/zyra_email_preview_test.dart",
+      "added_lines": 0,
+      "removed_lines": 18,
+      "before_sha256": "5ae1ca62d2b98735f79854fc6825a0f3a3db38f3e844ebc458384ef1925587a8",
+      "after_sha256": "28a58c141ae62349a763cdab5ce99bc01d1bc9fb25e5885248ab688435c23e9f"
+    },
+    {
+      "path": "SOURCE/test/zyra_privacy_security_preview_test.dart",
+      "added_lines": 0,
+      "removed_lines": 15,
+      "before_sha256": "c054e333aebe7d9b6c35d341650a0b3e825d41023fa0fc8f2e5cb96d154cee6d",
+      "after_sha256": "122ceec25d58082475603ce5c47ef682530a7246f057abb419a63d32d3ccb306"
+    },
+    {
+      "path": "SOURCE/test/zyra_product_telemetry_test.dart",
+      "added_lines": 0,
+      "removed_lines": 24,
+      "before_sha256": "716b1ae442b58450b77087d5891845fb432aed09b7018c9697119a80156091d3",
+      "after_sha256": "22cf43b171f6450e5ed2fac47205a648b8ab5bad3b7ee1129bf44d67484007d3"
+    },
+    {
+      "path": "SOURCE/tools/line77_wifi_delivery.mjs",
+      "added_lines": 0,
+      "removed_lines": 127,
+      "before_sha256": "5820fd91beb7b858fc2145323bc66c10f22ef1a906e8323bcf684a6d7cdb9504",
+      "after_sha256": null
+    },
+    {
+      "path": "SOURCE/tools/line78_wifi_delivery.mjs",
+      "added_lines": 0,
+      "removed_lines": 127,
+      "before_sha256": "a75ad5c8ee8a2ae60440a7b00810c00b5f692c5a9f90ed791c8c591eca89fb40",
+      "after_sha256": null
+    },
+    {
+      "path": "SOURCE/tools/line79_wifi_delivery.mjs",
+      "added_lines": 0,
+      "removed_lines": 127,
+      "before_sha256": "ba272d8a61688a27ccc705c9734506687dca29e96f8a0f953619510a07d13248",
+      "after_sha256": null
+    },
+    {
+      "path": "SOURCE/tools/line80_wifi_delivery.mjs",
+      "added_lines": 0,
+      "removed_lines": 127,
+      "before_sha256": "f1ad8f34275bae35f90dd2e6cb3fd855d4e06d601001ce5cbf4deb94c66be9d6",
+      "after_sha256": null
+    },
+    {
+      "path": "SOURCE/tools/line81_wifi_delivery.mjs",
+      "added_lines": 0,
+      "removed_lines": 127,
+      "before_sha256": "437c76d3122dc68cecc65c50c54c0623a944c9f11c3f85d07b71418ef285b829",
+      "after_sha256": null
+    },
+    {
+      "path": "SOURCE/tools/line86_wifi_delivery.mjs",
+      "added_lines": 0,
+      "removed_lines": 127,
+      "before_sha256": "5d0249ff72285a7418fa16c08adb5adc44fba6afa410b794b6a64ded98abbbb1",
+      "after_sha256": null
+    },
+    {
+      "path": "SOURCE/tools/line88_wifi_delivery.mjs",
+      "added_lines": 0,
+      "removed_lines": 127,
+      "before_sha256": "2a0366ffb5dd1d2bf96007dc06da7644084c50d2262971d46e8dd507e5e417a9",
+      "after_sha256": null
+    }
+  ],
+  "architecture_and_data_flow": "No new entry, route, state, persistence, service or developer control. Existing retained guarded flows and local samples keep their previous owners. Footnotes now match LOCK38 in both roles; Founder preview text unchanged.",
+  "limits": "Sign-up300 and JourneyBio.characterLimit400 unchanged per corrected DR-ZYRA-418. Only unused mock1000 declaration removed.",
+  "migrations": "none",
+  "device_and_production": "none; Live:no",
+  "next_owner": "Line160 coordinator may take released SOURCE after publication. Fable owns mixed-record sweep; fixture separation is a later line per Q252, outside159. No open question or held candidate for159.",
+  "publication": "Source and new evidence only are commit candidates. Exact scoped tracker/queue/question rows are published in SCOPED_ROWS.json; their mixed working files retain unrelated staging for sweep.",
+  "verification_status": "Protected tooling PASS; analyzer0issues;129 focused cases PASS/0skip/0fail; ordinary full8,301 passed/253 existing skips/0fail in695.603s. Exact source CI46617814093 SUCCESS, all24 jobs including selector/three required regression shards.",
+  "evidence_timing": "Initial cryptographic snapshot covers tracked/nonignored source, workflows, prior evidence and outside dirty/index metadata. Supplemental PNG manifest covers SOURCE/test and PRODUCT/APPROVED during tests; every file has unchanged preownership mtime and all originally hashed images match. No initial-hash claim for ignored images first hashed later.",
+  "release": "SOURCE/.github clean at verified source commit; final owned evidence publication remains. Only159 taken;160 unchanged."
+}

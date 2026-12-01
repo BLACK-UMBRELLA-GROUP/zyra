@@ -1,0 +1,416 @@
+{
+  "schema": 1,
+  "task": "ZYRA queue159 / OA-ZYRA-316 / DOC-ZYRA-0536",
+  "reviewer": "independent production_proof agent",
+  "utc": "2026-12-01T09:23:35.283063+00:00",
+  "verdict": "PASS scoped implementation and preservation review; analyzer/focused/full/hosted results are owned by root and must pass the required gates before final release. Retained onboarding item remains Q252 for Fable.",
+  "findings": [],
+  "checked_source_changes": [
+    {
+      "path": "SOURCE/README.md",
+      "before_sha256": "c475b0499bcd66dc2a155c06ad95e63f78db86551516c82748f211f1c7671d98",
+      "after_sha256": "e389f60e9474befc4954650cf6132a7091b609443d07b0b49b181c6f9a67f855",
+      "owned": true
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_journey_life_snapshot.dart",
+      "before_sha256": "722041eac1501769b7e2bb8c9b26dce0aa9cf08b60c58d8a02798a62fc533586",
+      "after_sha256": "08e3016ed604111b96089b294d56b414050c5191f5e403dac86f40292465723e",
+      "owned": true
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_email_template_preview.dart",
+      "before_sha256": "ff223786a1064ee8ed0cc4e2383d11e563a90f7db73ee8524cf2f04ad0163dca",
+      "after_sha256": null,
+      "owned": true
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_request_help_content.dart",
+      "before_sha256": "2b52a88d49042d243362a09913b4b7874c01ec19ef4274d5caab79090cc88d7b",
+      "after_sha256": null,
+      "owned": true
+    },
+    {
+      "path": "SOURCE/lib/screens/dev/zyra_health_usage_screen.dart",
+      "before_sha256": "67382795db3c3c720d6664af5c519af2a800832edb72bcb7c140bfe2bf6f035b",
+      "after_sha256": null,
+      "owned": true
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+      "before_sha256": "657998eb4901a1dfd7fb635cc044a1d7c56aaedd6c99c8877d57f24aaf563825",
+      "after_sha256": "de6861357b56e87cc25ac3e5c5802e62e4f58a6eb395aaef73c5a42953dfac64",
+      "owned": true
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_notification_privacy.dart",
+      "before_sha256": "6d00daa9497bebd785f40b560c30b68a915559ddbaab59e8b3ed6445097ad460",
+      "after_sha256": null,
+      "owned": true
+    },
+    {
+      "path": "SOURCE/test/zyra_email_preview_test.dart",
+      "before_sha256": "5ae1ca62d2b98735f79854fc6825a0f3a3db38f3e844ebc458384ef1925587a8",
+      "after_sha256": "28a58c141ae62349a763cdab5ce99bc01d1bc9fb25e5885248ab688435c23e9f",
+      "owned": true
+    },
+    {
+      "path": "SOURCE/test/zyra_privacy_security_preview_test.dart",
+      "before_sha256": "c054e333aebe7d9b6c35d341650a0b3e825d41023fa0fc8f2e5cb96d154cee6d",
+      "after_sha256": "122ceec25d58082475603ce5c47ef682530a7246f057abb419a63d32d3ccb306",
+      "owned": true
+    },
+    {
+      "path": "SOURCE/test/zyra_product_telemetry_test.dart",
+      "before_sha256": "716b1ae442b58450b77087d5891845fb432aed09b7018c9697119a80156091d3",
+      "after_sha256": "22cf43b171f6450e5ed2fac47205a648b8ab5bad3b7ee1129bf44d67484007d3",
+      "owned": true
+    },
+    {
+      "path": "SOURCE/tools/line77_wifi_delivery.mjs",
+      "before_sha256": "5820fd91beb7b858fc2145323bc66c10f22ef1a906e8323bcf684a6d7cdb9504",
+      "after_sha256": null,
+      "owned": true
+    },
+    {
+      "path": "SOURCE/tools/line78_wifi_delivery.mjs",
+      "before_sha256": "a75ad5c8ee8a2ae60440a7b00810c00b5f692c5a9f90ed791c8c591eca89fb40",
+      "after_sha256": null,
+      "owned": true
+    },
+    {
+      "path": "SOURCE/tools/line79_wifi_delivery.mjs",
+      "before_sha256": "ba272d8a61688a27ccc705c9734506687dca29e96f8a0f953619510a07d13248",
+      "after_sha256": null,
+      "owned": true
+    },
+    {
+      "path": "SOURCE/tools/line80_wifi_delivery.mjs",
+      "before_sha256": "f1ad8f34275bae35f90dd2e6cb3fd855d4e06d601001ce5cbf4deb94c66be9d6",
+      "after_sha256": null,
+      "owned": true
+    },
+    {
+      "path": "SOURCE/tools/line81_wifi_delivery.mjs",
+      "before_sha256": "437c76d3122dc68cecc65c50c54c0623a944c9f11c3f85d07b71418ef285b829",
+      "after_sha256": null,
+      "owned": true
+    },
+    {
+      "path": "SOURCE/tools/line86_wifi_delivery.mjs",
+      "before_sha256": "5d0249ff72285a7418fa16c08adb5adc44fba6afa410b794b6a64ded98abbbb1",
+      "after_sha256": null,
+      "owned": true
+    },
+    {
+      "path": "SOURCE/tools/line88_wifi_delivery.mjs",
+      "before_sha256": "2a0366ffb5dd1d2bf96007dc06da7644084c50d2262971d46e8dd507e5e417a9",
+      "after_sha256": null,
+      "owned": true
+    }
+  ],
+  "unchanged_nonowned_source_files": 2378,
+  "workflow_files_unchanged": 6,
+  "original_index_unchanged_at_review": true,
+  "retirement": {
+    "checks": [
+      {
+        "path": "SOURCE/lib/dev/zyra_email_template_preview.dart",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/lib/dev/zyra_email_template_preview.dart",
+        "before": "ff223786a1064ee8ed0cc4e2383d11e563a90f7db73ee8524cf2f04ad0163dca",
+        "manifest": "ff223786a1064ee8ed0cc4e2383d11e563a90f7db73ee8524cf2f04ad0163dca",
+        "destination_sha256": "ff223786a1064ee8ed0cc4e2383d11e563a90f7db73ee8524cf2f04ad0163dca",
+        "matches": true,
+        "original_absent": true
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_request_help_content.dart",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/lib/dev/zyra_request_help_content.dart",
+        "before": "2b52a88d49042d243362a09913b4b7874c01ec19ef4274d5caab79090cc88d7b",
+        "manifest": "2b52a88d49042d243362a09913b4b7874c01ec19ef4274d5caab79090cc88d7b",
+        "destination_sha256": "2b52a88d49042d243362a09913b4b7874c01ec19ef4274d5caab79090cc88d7b",
+        "matches": true,
+        "original_absent": true
+      },
+      {
+        "path": "SOURCE/lib/screens/dev/zyra_health_usage_screen.dart",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/lib/screens/dev/zyra_health_usage_screen.dart",
+        "before": "67382795db3c3c720d6664af5c519af2a800832edb72bcb7c140bfe2bf6f035b",
+        "manifest": "67382795db3c3c720d6664af5c519af2a800832edb72bcb7c140bfe2bf6f035b",
+        "destination_sha256": "67382795db3c3c720d6664af5c519af2a800832edb72bcb7c140bfe2bf6f035b",
+        "matches": true,
+        "original_absent": true
+      },
+      {
+        "path": "SOURCE/lib/services/zyra_notification_privacy.dart",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/lib/services/zyra_notification_privacy.dart",
+        "before": "6d00daa9497bebd785f40b560c30b68a915559ddbaab59e8b3ed6445097ad460",
+        "manifest": "6d00daa9497bebd785f40b560c30b68a915559ddbaab59e8b3ed6445097ad460",
+        "destination_sha256": "6d00daa9497bebd785f40b560c30b68a915559ddbaab59e8b3ed6445097ad460",
+        "matches": true,
+        "original_absent": true
+      },
+      {
+        "path": "SOURCE/tools/line77_wifi_delivery.mjs",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/tools/line77_wifi_delivery.mjs",
+        "before": "5820fd91beb7b858fc2145323bc66c10f22ef1a906e8323bcf684a6d7cdb9504",
+        "manifest": "5820fd91beb7b858fc2145323bc66c10f22ef1a906e8323bcf684a6d7cdb9504",
+        "destination_sha256": "5820fd91beb7b858fc2145323bc66c10f22ef1a906e8323bcf684a6d7cdb9504",
+        "matches": true,
+        "original_absent": true
+      },
+      {
+        "path": "SOURCE/tools/line78_wifi_delivery.mjs",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/tools/line78_wifi_delivery.mjs",
+        "before": "a75ad5c8ee8a2ae60440a7b00810c00b5f692c5a9f90ed791c8c591eca89fb40",
+        "manifest": "a75ad5c8ee8a2ae60440a7b00810c00b5f692c5a9f90ed791c8c591eca89fb40",
+        "destination_sha256": "a75ad5c8ee8a2ae60440a7b00810c00b5f692c5a9f90ed791c8c591eca89fb40",
+        "matches": true,
+        "original_absent": true
+      },
+      {
+        "path": "SOURCE/tools/line79_wifi_delivery.mjs",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/tools/line79_wifi_delivery.mjs",
+        "before": "ba272d8a61688a27ccc705c9734506687dca29e96f8a0f953619510a07d13248",
+        "manifest": "ba272d8a61688a27ccc705c9734506687dca29e96f8a0f953619510a07d13248",
+        "destination_sha256": "ba272d8a61688a27ccc705c9734506687dca29e96f8a0f953619510a07d13248",
+        "matches": true,
+        "original_absent": true
+      },
+      {
+        "path": "SOURCE/tools/line80_wifi_delivery.mjs",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/tools/line80_wifi_delivery.mjs",
+        "before": "f1ad8f34275bae35f90dd2e6cb3fd855d4e06d601001ce5cbf4deb94c66be9d6",
+        "manifest": "f1ad8f34275bae35f90dd2e6cb3fd855d4e06d601001ce5cbf4deb94c66be9d6",
+        "destination_sha256": "f1ad8f34275bae35f90dd2e6cb3fd855d4e06d601001ce5cbf4deb94c66be9d6",
+        "matches": true,
+        "original_absent": true
+      },
+      {
+        "path": "SOURCE/tools/line81_wifi_delivery.mjs",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/tools/line81_wifi_delivery.mjs",
+        "before": "437c76d3122dc68cecc65c50c54c0623a944c9f11c3f85d07b71418ef285b829",
+        "manifest": "437c76d3122dc68cecc65c50c54c0623a944c9f11c3f85d07b71418ef285b829",
+        "destination_sha256": "437c76d3122dc68cecc65c50c54c0623a944c9f11c3f85d07b71418ef285b829",
+        "matches": true,
+        "original_absent": true
+      },
+      {
+        "path": "SOURCE/tools/line86_wifi_delivery.mjs",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/tools/line86_wifi_delivery.mjs",
+        "before": "5d0249ff72285a7418fa16c08adb5adc44fba6afa410b794b6a64ded98abbbb1",
+        "manifest": "5d0249ff72285a7418fa16c08adb5adc44fba6afa410b794b6a64ded98abbbb1",
+        "destination_sha256": "5d0249ff72285a7418fa16c08adb5adc44fba6afa410b794b6a64ded98abbbb1",
+        "matches": true,
+        "original_absent": true
+      },
+      {
+        "path": "SOURCE/tools/line88_wifi_delivery.mjs",
+        "destination": "/Users/shakeelahmad/_to_delete/ZYRA_LINE159_CLEANUP_2026-12-01/SOURCE/tools/line88_wifi_delivery.mjs",
+        "before": "2a0366ffb5dd1d2bf96007dc06da7644084c50d2262971d46e8dd507e5e417a9",
+        "manifest": "2a0366ffb5dd1d2bf96007dc06da7644084c50d2262971d46e8dd507e5e417a9",
+        "destination_sha256": "2a0366ffb5dd1d2bf96007dc06da7644084c50d2262971d46e8dd507e5e417a9",
+        "matches": true,
+        "original_absent": true
+      }
+    ],
+    "all_match_snapshot": true,
+    "destination_file_set_exact": true,
+    "destination_symlinks": [],
+    "whole_tests_moved": false,
+    "empty_notifications_destination_verified": true,
+    "dev_directory_final_exact": true,
+    "original_empty_directories_absent": true,
+    "move_method_owner_record": "Owner reports mv -n health to transient single-destination .line159_health_move, mv -n verified-empty dev directory into exact relative destination, mv -n health to final relative file; notifications moved empty with mv -n. Final destination verified exact and no transient remains."
+  },
+  "retained_tests": {
+    "all_three_edits_match_exact_ranges": true,
+    "exact_edits": [
+      {
+        "path": "SOURCE/test/zyra_email_preview_test.dart",
+        "removed_original_line_ranges": [
+          [
+            10,
+            10
+          ],
+          [
+            198,
+            214
+          ]
+        ],
+        "matches_exact_ranges": true,
+        "before_sha256": "5ae1ca62d2b98735f79854fc6825a0f3a3db38f3e844ebc458384ef1925587a8",
+        "after_sha256": "28a58c141ae62349a763cdab5ce99bc01d1bc9fb25e5885248ab688435c23e9f"
+      },
+      {
+        "path": "SOURCE/test/zyra_privacy_security_preview_test.dart",
+        "removed_original_line_ranges": [
+          [
+            6,
+            6
+          ],
+          [
+            122,
+            128
+          ],
+          [
+            131,
+            137
+          ]
+        ],
+        "matches_exact_ranges": true,
+        "before_sha256": "c054e333aebe7d9b6c35d341650a0b3e825d41023fa0fc8f2e5cb96d154cee6d",
+        "after_sha256": "122ceec25d58082475603ce5c47ef682530a7246f057abb419a63d32d3ccb306"
+      },
+      {
+        "path": "SOURCE/test/zyra_product_telemetry_test.dart",
+        "removed_original_line_ranges": [
+          [
+            2,
+            3
+          ],
+          [
+            59,
+            80
+          ]
+        ],
+        "matches_exact_ranges": true,
+        "before_sha256": "716b1ae442b58450b77087d5891845fb432aed09b7018c9697119a80156091d3",
+        "after_sha256": "22cf43b171f6450e5ed2fac47205a648b8ab5bad3b7ee1129bf44d67484007d3"
+      }
+    ],
+    "email": "Only 16 template-widget cases and direct import removed; all shared template-data and settings assertions retained.",
+    "telemetry": "Only retired view-widget case plus two unused imports removed; three service cases/setup/teardown retained.",
+    "privacy": "Only direct helper import and two helper-format expectations removed; all owner persistence/init/bind/set operations and six prefs assertions retained. No case/title/skip changes.",
+    "whole_test_support_files_preserved": "All other source hashes match snapshot, including named onboarding whole test/support files and their dependent cases."
+  },
+  "constant_exact_line_removal": true,
+  "footnotes_exact_sentence_removal": true,
+  "footnotes_locked_sources": {
+    "path": "PRODUCT/APPROVED/UPGRADE_PAGES/RECORD/UPGRADE_PAGES_SPEC_CURRENT_VERSION_V5.md",
+    "sections": [
+      3,
+      4
+    ],
+    "lines": [
+      46,
+      62
+    ],
+    "sha256": "0bc792325c8eb2b9c34ab9ddb9d561a6f20cc63c2fc147c9c6a285e80bf52a6d",
+    "founder_preview": "Branch expressions and already-correct strings unchanged."
+  },
+  "retained_hashes": [
+    {
+      "path": "SOURCE/lib/data/onboarding_bank_contract.dart",
+      "sha256": "0edaea768f69707f32ad191670bd92492463b8afe78a6e6af8538a86ffd0317a",
+      "unchanged": true
+    },
+    {
+      "path": "SOURCE/test/onboarding_structure_test.dart",
+      "sha256": "d50c157361734f2275117df98fd02afeba44f95fb7a933ca5f2ec526d6b8a7f4",
+      "unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_study.dart",
+      "sha256": "7455caf03cae8af1bd7140d583394c706c79ecfc8dd8f4d135b8d3110ae9d69d",
+      "unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/dev/dev_onboarding_welcome_motion.dart",
+      "sha256": "b35ab2b364422ef07d8666b06ce027f80902b23acf761e954725e1f8676634f3",
+      "unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/models/journey_bio.dart",
+      "sha256": "bbca078bb5d812c4d6b8fec5be40e6df98d26883a7bb8de3797938d53248e781",
+      "unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "sha256": "6696692a3a18d526b68e87264f90c6edbd8f0810d0da7f0ae2b05c47d5f82bbd",
+      "unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview_controller.dart",
+      "sha256": "0957b9f15e562cc1c23b9a50099e420f4c502368643360a93fdec8d7a70bc6b5",
+      "unchanged": true
+    }
+  ],
+  "preservation": {
+    "master_golden_resource_paths": 484,
+    "master_golden_resource_hashes_all_unchanged": true,
+    "prior_evidence_paths": 4900,
+    "prior_evidence_hashes_all_unchanged": true,
+    "source_tooling_packages_assets": "No changed path outside the 17 reviewed owned source paths; all 6 workflows unchanged."
+  },
+  "callers": {
+    "retired_names_current_search": "Independent rg returned no hits for retired four app names, exact seven script basenames, wirelessHelper export, and bioCharacterLimit across SOURCE/.github/AGENTS/README.",
+    "preflight_proof_sha256": "a3d7109d6e639ddffc9790b0d41e4b9ab2caced20fc2ede1e1a0d61aca0b0db9",
+    "preflight_proof_scope": "All 32 original declaration names across original seven files covered. Its initial retire decisions describe production callers only; final keep decisions also follow retained-tool and retained-test dependencies.",
+    "script_proof_sha256": "bd29aaab899cfd3afde1763b3f4322207f2fc7247b1f76594068b7ac7bdedeb4",
+    "test_proof_sha256": "03da7c5b3d32e713461cf0a5bbf3796468634545c9b3ae4172aa58d4f379f910"
+  },
+  "publication": {
+    "source": "Use exact path-scoped add and commit --only path list. Plain commit would consume substantial unrelated staging.",
+    "mixed_registers": "Queue and tracker contain unrelated staged/worktree records; queue159 is absent from both HEAD and index. Do not stage or commit entire mixed registers, and do not reconstruct or temporarily overwrite them. Keep owned working-row edits there and publish exact own row/status/question/tracker receipt in new owned evidence. Leave mixed records and original index entries for authorized sweep/coordinator.",
+    "public_material": "Publish only owned technical proof/results, exact owned hashes and row receipts. Keep full before_snapshot/start_pack and raw unrelated path/index lists local. No private review excerpts, pricing/legal/business data or credentials in new review receipt. Run A-F and fable_public_check on final owned text files before publish.",
+    "proof_labels": "If publishing production_proof unchanged, label it preflight production-reference proof and attach final retained decisions (bank per7b, study/motion Q252); do not present its initial six retire decisions as final."
+  },
+  "checks_not_run_by_reviewer": [
+    "analyzer",
+    "focused tests",
+    "full ordinary suite",
+    "hosted CI",
+    "public scanner"
+  ],
+  "supplemental_png_review": {
+    "reviewed_utc": "2026-12-01T09:27:12.489358+00:00",
+    "manifest": "work/all_png_manifest.json",
+    "manifest_sha256": "a9b73a1edbff1055252b445611da1bfc198f12f8d47c537eda61f6bee6c758ad",
+    "scope": "All PNG files on disk under PRODUCT/APPROVED and SOURCE/test; this is a scoped golden/master/test picture inventory, not all repository PNGs.",
+    "total_pngs": 6848,
+    "approved_pngs": 3787,
+    "source_test_pngs": 3061,
+    "disk_set_matches_manifest": true,
+    "current_hash_bytes_match_every_manifest_row": true,
+    "current_mtime_ns_matches_every_manifest_row": true,
+    "all_mtimes_predate_ownership_utc": "2026-12-01T09:16:11.093701+00:00",
+    "initial_hash_available_count": 2779,
+    "all_available_initial_hashes_match": true,
+    "supplemental_only_hash_count": 4069,
+    "baseline_timing": "Original snapshot covered tracked and nonignored files before mutation. Supplemental PNG manifest was first created during tests (file mtime 2026-12-01T09:23:42.601267+00:00); for 4,069 ignored/historical PNGs it is not a pretest cryptographic baseline. Their exact current supplemental hashes and unchanged preownership mtimes are verified. Owner records capture flags off and no golden-update option; reviewer ran no capture/test command.",
+    "whole_repo_scope_caution": "A broader nonbuild disk enumeration includes historical evidence/assets and yields more PNGs; do not call6848 the entire repository image count."
+  },
+  "mixed_record_preservation_review": {
+    "reviewed_utc": "2026-12-01T09:27:12.498432+00:00",
+    "input_receipt": "work/mixed_record_preservation.json",
+    "records": [
+      {
+        "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+        "method": "Replace only current row159 with exact stored prechange queue_before; snapshot already contained corrected six-file row. No reversal of Fable authored scope correction.",
+        "expected_sha256": "432018ae479dff1cc1bfe133ce0acfd812cacbd34fe6a7b8d068dd3133106818",
+        "reconstructed_sha256": "432018ae479dff1cc1bfe133ce0acfd812cacbd34fe6a7b8d068dd3133106818",
+        "matches": true
+      },
+      {
+        "path": "PRODUCT/APPROVED/QUESTIONS.md",
+        "method": "Remove exact appended separator and own Q252 row only.",
+        "expected_sha256": "b8c3a3c80528170e4707345e37faea6ac43aa28047af9f6b4e34c582b9db4960",
+        "reconstructed_sha256": "b8c3a3c80528170e4707345e37faea6ac43aa28047af9f6b4e34c582b9db4960",
+        "matches": true
+      },
+      {
+        "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+        "method": "Remove exact appended separator and own scoped tracker row only.",
+        "expected_sha256": "69c8830ba71ada8a3b09a7bd7bf9e2973063f66f6ff7fddf3efb36d420d3bef1",
+        "reconstructed_sha256": "69c8830ba71ada8a3b09a7bd7bf9e2973063f66f6ff7fddf3efb36d420d3bef1",
+        "matches": true
+      }
+    ],
+    "all_preexisting_bytes_reconstructed_exact": true,
+    "full_original_index_exact": true,
+    "index_entries": 9222,
+    "method_limit": "Only in-memory reconstruction; reviewer did not rewrite registers or index."
+  },
+  "input_hashes_note": "Reviewer input hashes refer to original local preflight proof versions. Published proofs add final scope labels, strip raw source excerpts, and correct the privacy assertion count to six; final published file hashes are recorded in PUBLICATION_MANIFEST.json."
+}
