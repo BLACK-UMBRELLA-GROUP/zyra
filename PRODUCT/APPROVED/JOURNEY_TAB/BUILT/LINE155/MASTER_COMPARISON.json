@@ -1,0 +1,37 @@
+[
+  {
+    "master": "PRODUCT/APPROVED/JOURNEY_TAB/MASTERS/j02_one__journey_sara.png",
+    "master_sha256": "4c643d868eb3a0a1b760d354bf858b68fec45338381886fd6fb1d285c3c87cde",
+    "app": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/screens/j02_sara_430_10.png",
+    "app_sha256": "7af46226294cec9ebc20c8aace77348eea5e2647db2be716e5786483185fdfdf",
+    "result": "B layout; exact app state retained. Browser/Flutter raster, shared navigation and sample timer differences documented in handover."
+  },
+  {
+    "master": "PRODUCT/APPROVED/JOURNEY_TAB/MASTERS/j03_one__journey_aisha.png",
+    "master_sha256": "fd930faef065560c460958a357edbf8696e56b0cd7c0284b5dbceff7ebba2268",
+    "app": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/screens/j03_aisha_430_10.png",
+    "app_sha256": "5ea070e07dedfcc703eb0f99b8951012b2325b8e570de4ccce75e35fe6323b1c",
+    "result": "B layout; exact app state retained. Browser/Flutter raster, shared navigation and sample timer differences documented in handover."
+  },
+  {
+    "master": "PRODUCT/APPROVED/JOURNEY_TAB/MASTERS/j04_one__free_place.png",
+    "master_sha256": "6d0b3d0b68610acf18b915425aad602bd8d106b661f795fd479cc1814f5416e5",
+    "app": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/screens/j04_free_430_10.png",
+    "app_sha256": "a7afcfd4808dbec34f79bbf418f4576fc9b218c6277b466e09310f183bf85313",
+    "result": "B layout; exact app state retained. Browser/Flutter raster, shared navigation and sample timer differences documented in handover."
+  },
+  {
+    "master": "PRODUCT/APPROVED/JOURNEY_TAB/MASTERS/j05_one__three_journeys_maryam.png",
+    "master_sha256": "e2e090a529b23a0110c6778284aaa541cba8a852e455a561629869a35dd1270e",
+    "app": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/screens/j05_maryam_430_10.png",
+    "app_sha256": "6ac0831a444d826f1c5f6cb6c5a6208a12d4af81c9e384f74b1a39dc28884f5a",
+    "result": "B layout; exact app state retained. Browser/Flutter raster, shared navigation and sample timer differences documented in handover."
+  },
+  {
+    "master": "PRODUCT/APPROVED/JOURNEY_TAB/MASTERS/j07_basic__journey_sara.png",
+    "master_sha256": "bc67facb8ce5fa0326f619a7a424a059f7863fbd79fd6e7f6a2ca11f969a9e4d",
+    "app": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/screens/j07_basic_430_10.png",
+    "app_sha256": "c4a442b89d7f62f59b4bd785ac352d608c3254d624c3c9f78e78aa7f6bd4bd4a",
+    "result": "B layout; exact app state retained. Browser/Flutter raster, shared navigation and sample timer differences documented in handover."
+  }
+]

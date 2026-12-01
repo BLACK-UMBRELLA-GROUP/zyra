@@ -1,0 +1,148 @@
+{
+  "run_id": 46548296497,
+  "head_sha": "9fadd2aa0a0e6f8c7cccbb864b38e54244a2a708",
+  "required_conclusion": "success",
+  "jobs": [
+    {
+      "id": 142304739937,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740388,
+      "name": "Full text audit (normal-430-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740519,
+      "name": "Full text audit (large-375-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740556,
+      "name": "Full text audit (normal-375-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740557,
+      "name": "Full text audit (normal-375-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740566,
+      "name": "Full text audit (large-430-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740570,
+      "name": "Full text audit (large-430-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740585,
+      "name": "Full text audit (normal-430-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740593,
+      "name": "Full text audit (normal-375-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740609,
+      "name": "Full text audit (large-375-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740611,
+      "name": "Full text audit (large-375-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740622,
+      "name": "Full text audit (large-430-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740626,
+      "name": "Full text audit (normal-430-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740628,
+      "name": "Full text audit (normal-430-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740666,
+      "name": "Full text audit (normal-375-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740694,
+      "name": "Full text audit (normal-375-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740725,
+      "name": "Full text audit (large-430-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740734,
+      "name": "Full text audit (normal-430-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740739,
+      "name": "Full text audit (large-430-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304740744,
+      "name": "Full text audit (large-375-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142304970426,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142312187913,
+      "name": "Full text audit (strict union proof)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "log_summary": [
+    "2026-12-01T00:51:30.6625459Z No issues found! (ran in 22.4s)",
+    "2026-12-01T00:58:33.8019893Z 06:46 +1156 ~249: All tests passed!"
+  ],
+  "note": "Required selector and Flutter checks passed. Existing nonblocking audit/report jobs are recorded separately.",
+  "workflow_status": "completed",
+  "workflow_conclusion": "success",
+  "audit_report_jobs_passed": 20,
+  "completed_at": "2026-12-01T01:05:44Z"
+}

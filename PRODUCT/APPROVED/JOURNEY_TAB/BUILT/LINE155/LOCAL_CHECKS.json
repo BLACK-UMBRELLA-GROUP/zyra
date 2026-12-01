@@ -1,0 +1,21 @@
+{
+  "cwd": "ZYRA/SOURCE",
+  "driver_check": "node tooling/no_git_driver.mjs check",
+  "analyzer": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+  "primary": "node tooling/no_git_driver.mjs flutter test --no-pub --dart-define=ZYRA_LINE155_CAPTURE=true test/zyra_developer_panel_entry_test.dart test/visual/lock13_journey_tab_test.dart test/visual/lock24_tab_spacing_test.dart test/zyra_photo_text_fade_test.dart test/zyra_developer_samples_test.dart test/line123_preview_journey_model_test.dart test/journey_block_hide_v2_guard_test.dart test/zyra_rendered_text_audit_controls_test.dart",
+  "legacy": "node tooling/no_git_driver.mjs flutter test --no-pub test/journey_card_layout_choices_test.dart test/one_journey_theme_actions_test.dart test/visual/line82_swipe_edges_test.dart test/one_journey_monthly_capacity_widget_test.dart test/one_journey_full_capacity_flow_test.dart test/one_journey_prior_compatibility_access_test.dart test/one_journey_compact_controls_test.dart test/one_journey_bottom_close_cue_test.dart",
+  "ivory": "node tooling/no_git_driver.mjs flutter test --no-pub test/visual/lock14_ivory_capture_test.dart",
+  "pill": "node tooling/no_git_driver.mjs flutter test --no-pub test/visual/lock10_v7fix_capture_test.dart",
+  "final_capture": "node tooling/no_git_driver.mjs flutter test --no-pub --dart-define=ZYRA_LINE155_CAPTURE=true test/zyra_developer_panel_entry_test.dart --plain-name LINE155",
+  "default_capture_mode": "node tooling/no_git_driver.mjs flutter test --no-pub test/zyra_developer_panel_entry_test.dart --plain-name LINE155",
+  "results": {
+    "primary": 327,
+    "legacy": 126,
+    "ivory": 3,
+    "pill": 1,
+    "unique_total": 457,
+    "final_capture": 7,
+    "default_capture_mode": 7,
+    "failures": 0
+  }
+}

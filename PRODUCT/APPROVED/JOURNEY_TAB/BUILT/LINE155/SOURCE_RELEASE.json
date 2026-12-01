@@ -1,0 +1,153 @@
+{
+  "timestamp_utc": "2026-12-01T01:02:16.818034+00:00",
+  "source_commit": "9fadd2aa0a0e6f8c7cccbb864b38e54244a2a708",
+  "source_status": "clean",
+  "outside_initial_changed_paths": 522,
+  "outside_working_hashes_preserved": 499,
+  "outside_changes_retained": [
+    {
+      "path": "PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V9.md",
+      "before_sha256": "776a59754a3be6235bec6057e12a1ac433f4cb2574d454e8adede23883156f75",
+      "current_sha256": "3b917db684f0aaf2b4b284d6816d16818fbdb022caa8d88d3623fd486cad4b3c",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-12-01_PHONE_BATCH_2.md",
+      "before_sha256": "ff494831fdb611fc6c21729e9d9a0f0a08c0cbfc8de08a475da8d58e5c94e29a",
+      "current_sha256": "65858a13084e3750d2a5aae3c6a87b9245664bebea7feef1e4df6ecfda9aae84",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "before_sha256": "078fd1c575f6b134daa1383edcd7db04bfa36ce788383a26b570e024ec3a2a18",
+      "current_sha256": "7f1b846b7390976f1cd7360b6c03277429fea1f2a55e328b83656b2c1d61c228",
+      "category": "External design changes plus owned row 155 status; all other rows exact"
+    },
+    {
+      "path": "PRODUCT/APPROVED/FAMILY_INTRODUCTION/MASTERS/fi05_connect__confirm_main.png",
+      "before_sha256": "66ca1200666097551b0681d980402ff5c07aa0908081965e6d48453b544bc0a0",
+      "current_sha256": "cb61850d6f9582d519234dbdeca26d9a0c65f15a842edc774e0337c1846b2308",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/FAMILY_INTRODUCTION/MASTERS/fi06_connect__confirm_needs_approval.png",
+      "before_sha256": "9a1bbc7b84b08bd1bfc867089b4f60d8fe8bd620fe9b1ac7b325dfeef252cf0e",
+      "current_sha256": "4a6a6620fa976f11a9218d1812afd51e090ac239446eb2f6466afaf09564b4eb",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/GUARDIAN_CARD_SPEC_CURRENT_VERSION_V13.md",
+      "before_sha256": "dacc07fb6a88f92028bdce76c17d9e9c1e959cb7f86182eaa15de1fc6abb2c69",
+      "current_sha256": "a2f855d3cefb9e75152db22a298897750158227925929e47aa653defa23c8d7c",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/LOCK_RECORD.md",
+      "before_sha256": "66d665348442d8c4527464eb3e25ed55fdbd2ad56563c76438ff6d8e15960932",
+      "current_sha256": "685e844398475ea9b5ed1c2777ada335ce4349a7b00255f883e10444133f6a89",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CIRCLE/RECORD/GUARDIAN_CIRCLE_SPEC_CURRENT_VERSION_V4.md",
+      "before_sha256": "d4cfcaf14e9875362e6998563ecd4b9410dec7a709636c5964313d7fc0ee6c09",
+      "current_sha256": "96bb015382ad8a1754405b482658449ad96f351e0e8abfbdc5f93a905d55ecb7",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CIRCLE/RECORD/LOCK_RECORD.md",
+      "before_sha256": "966e3d62e867c8abb6dd46470e5a89a67d3245cc7fe858af1ba92cbf4022e506",
+      "current_sha256": "5f96b95a921190014b39f74950490e3a8507b7180c7f2b90d49d1f1e5144eb53",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g02_journey_requests__received.png",
+      "before_sha256": "45805457f4a39d3cd24422add1d79ee732de5674bca1268065e22de40b0c370b",
+      "current_sha256": "b87e9d4a02c2a2806060e19d77df0fe8b1151533c305c86da7de2f5a8fd8c3a9",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g03_journey_requests__sent.png",
+      "before_sha256": "cc37da9bd201d655ff625af402b74bf99f1e2442ce4fc7311135a7de53657e36",
+      "current_sha256": "d70256b4436da9381e7914c3d0f2bcc644e888a24adbbfe8f97d85fc6a135c46",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g03b_journey_requests__past.png",
+      "before_sha256": "125f1caf58581c000b28c0b566db88804d4ef2da9ab35be4c3211139edbc8948",
+      "current_sha256": "122df1996225eecbf5966fc8c9aae07529101ad2e0a8c3e92308b6191c295787",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g06_network__for_adam.png",
+      "before_sha256": "087abe7046cd6a69c69ef247af177f5b9b6935d4105f4b72b8222727c5ce5b21",
+      "current_sha256": "d7cd38bf44e273c264b6b90c80a3eaceb5a62f9e2fec35e83309be1d79f4464d",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g06b_network__photo_2.png",
+      "before_sha256": "df01a94eece88fe1210b1a205c6e079855e466931dd6673076cd125f47d1e75c",
+      "current_sha256": "108e35cdc4d0b1e48ab6f431849b8a358df92f377530f998ddb092448a01978c",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g07_introduce_to_adam__confirm.png",
+      "before_sha256": "13c61601554a2b72e9b173eea0ab07151ccfbb897e432b2ee7a4c33bbfd7a813",
+      "current_sha256": "8c92fcae16207900df1abb3852cb8485f96ccbc517e20e9a910aeeed661b15a3",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09_journeys__adam.png",
+      "before_sha256": "92b81e961ef2811ed1c17c9702184f04481ae0caaff4595ffb85a2c85ffebd27",
+      "current_sha256": "81b6e79ca385a63f603d0323f32f226b5b3cacf8114b02de0516d8f29fd47255",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09b_journeys__adam_paused.png",
+      "before_sha256": "52f776723cf09d20206ffb01747c6113cebf904fa96f31ae8cfcd4e7b9ca5fa8",
+      "current_sha256": "dd6d3cf3a47be77903eb3952910d2994c36a219a2aa2c3f770ffdb5820ce11fe",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09c_journeys__adam_guardian_basic.png",
+      "before_sha256": "b2b80311dad45dea6f4c282a49fd5e6c5ff7bdc54b8e9baef3d45e16bfba9ffc",
+      "current_sha256": "58979629b866ee49ebdc2ab4227f78d2b058d46db10cbc7af050d1c64417a544",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g10_seekers__list.png",
+      "before_sha256": "0eedf2ade436132b1f6b8fcd5b4d7df2ed78d5af5b75a448f73433b20b169032",
+      "current_sha256": "9ed409ebb1281cb28cd500e7aab2f47e4228f09b09d654cf68131678be6eabbb",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/RECORD/GUARDIAN_TABS_SPEC_CURRENT_VERSION_V9.md",
+      "before_sha256": "b60adaa64913e4eb3e5097b22f135bfe5386111f21cb1c25aa61851cccc94c9f",
+      "current_sha256": "e3f29e6e0264b02efac8164a4639ac0936ce36af8211dbc461d5ab10175ac6b7",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/RECORD/LOCK_RECORD.md",
+      "before_sha256": "7630051b708f41c712778ada9d18699adb20c56dc2752e63e18947edca26e2fb",
+      "current_sha256": "f5eb6d499af20049d1dc072d221f69dac0cb78e2853631f7aea4f4da8c5293fa",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/MY_ZYRA/RECORD/MY_ZYRA_SPEC_CURRENT_VERSION_V6.md",
+      "before_sha256": "af06a16831cd71ab9e1020ca248b8c4b39f392bf9acc99585004b4db3b1a9d2f",
+      "current_sha256": "feda3e141a75b42beb2d7d3754aa808b50f234077572d87011dbdefcf7fb3da4",
+      "category": "External design update; untouched by this owner"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "before_sha256": "74c10357f25e28bc72587948ff8dd5403f83cb5800ef6cfc28a270c8ef2c63ae",
+      "current_sha256": "3b8ab9c88ffe3ae447d9658cb0fa93f407e8b21cd9ef2a96b7eeea09c722fbd1",
+      "category": "External design update; untouched by this owner"
+    }
+  ],
+  "outside_index_exact": true,
+  "line154_seal12_exact": true,
+  "repo_exclude_change": "Added /held/ to local .git/info/exclude only",
+  "source_released": true,
+  "related_queue_update": "Only working row 155 marked BUILT after required CI passed; QUEUE_UPDATE.json proves all other rows exact. The original staged queue entry is preserved.",
+  "note": "All other changes to pre-existing paths were external design updates. No unrelated path was staged by this owner."
+}

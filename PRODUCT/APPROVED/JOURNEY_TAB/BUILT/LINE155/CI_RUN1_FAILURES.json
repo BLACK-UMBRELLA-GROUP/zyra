@@ -1,0 +1,212 @@
+{
+  "run_id": 46545308857,
+  "head_sha": "47ba8b08f66367b9f813960de67c7a518121f7da",
+  "failed_full_gate_run": 1,
+  "jobs": [
+    {
+      "id": 142294354414,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294354730,
+      "name": "Full text audit (large-375-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355026,
+      "name": "Full text audit (normal-375-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355058,
+      "name": "Full text audit (normal-375-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355093,
+      "name": "Full text audit (normal-375-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355115,
+      "name": "Full text audit (normal-430-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355169,
+      "name": "Full text audit (normal-430-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355173,
+      "name": "Full text audit (normal-375-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355189,
+      "name": "Full text audit (large-430-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355211,
+      "name": "Full text audit (normal-430-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355221,
+      "name": "Full text audit (large-375-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355240,
+      "name": "Full text audit (large-430-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355241,
+      "name": "Full text audit (large-430-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355262,
+      "name": "Full text audit (normal-430-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355265,
+      "name": "Full text audit (normal-430-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355270,
+      "name": "Full text audit (normal-375-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355271,
+      "name": "Full text audit (large-430-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355382,
+      "name": "Full text audit (large-430-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355392,
+      "name": "Full text audit (large-375-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294355466,
+      "name": "Full text audit (large-375-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 142294659468,
+      "name": "Flutter checks (shard 2)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 142294659498,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 142294659506,
+      "name": "Flutter checks (shard 1)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 142302020734,
+      "name": "Full text audit (strict union proof)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "failure_summary": [
+    {
+      "job_id": 142294659468,
+      "summary": "06:39 +2600 ~139 -22: Some tests failed.",
+      "failed_tests": [
+        "SOURCE/test/journey_card_layout_choices_test.dart: pushed Options return to the same place with 2 Journeys",
+        "SOURCE/test/journey_card_layout_choices_test.dart: pushed Options return to the same place with 3 Journeys",
+        "SOURCE/test/journey_card_layout_choices_test.dart: pushed Options remain reachable at Size(320.0, 852.0), 2.0x",
+        "SOURCE/test/journey_card_layout_choices_test.dart: warm return, fresh owner and Reset use the selected place reader",
+        "SOURCE/test/one_journey_theme_actions_test.dart: selected place keeps the actual portrait and addressed Continue action",
+        "SOURCE/test/one_journey_theme_actions_test.dart: Pushed Options single flight and repeated compatibility selection keep one owner",
+        "SOURCE/test/one_journey_theme_actions_test.dart: pushed Options route the actual person and cancel without mutation",
+        "SOURCE/test/one_journey_theme_actions_test.dart: two immediate End callbacks end the addressed Journey only once",
+        "SOURCE/test/one_journey_theme_actions_test.dart: locked card confirmed End affects only its addressed Journey",
+        "SOURCE/test/one_journey_theme_actions_test.dart: simplified active Journey has no Pause action or Paused route",
+        "SOURCE/test/one_journey_theme_actions_test.dart: selected places keep Options and confirmations reachable",
+        "SOURCE/test/one_journey_theme_actions_test.dart: dismissed Options and confirmation delegates cannot act on another person",
+        "SOURCE/test/one_journey_theme_actions_test.dart: pushed options refuses stale actions after revocation",
+        "SOURCE/test/one_journey_theme_actions_test.dart: pushed options refuses stale actions after ABA",
+        "SOURCE/test/one_journey_theme_actions_test.dart: pushed options refuses stale actions after account generation",
+        "SOURCE/test/one_journey_theme_actions_test.dart: confirmation refuses stale actions after revocation",
+        "SOURCE/test/one_journey_theme_actions_test.dart: confirmation refuses stale actions after ABA",
+        "SOURCE/test/one_journey_theme_actions_test.dart: confirmation refuses stale actions after account generation",
+        "SOURCE/test/one_journey_theme_actions_test.dart: authorized role change invalidates a dismissed Options action",
+        "SOURCE/test/one_journey_theme_actions_test.dart: theme and local Journey choices never change member authority or preferences",
+        "SOURCE/test/visual/line82_swipe_edges_test.dart: journey_430x932 full-width swipe and full shadow paint bounds",
+        "SOURCE/test/visual/line82_swipe_edges_test.dart: journey_375x667 full-width swipe and full shadow paint bounds"
+      ]
+    },
+    {
+      "job_id": 142294659506,
+      "summary": "07:12 +2327 ~69 -1: Some tests failed.",
+      "failed_tests": [
+        "SOURCE/test/visual/lock14_ivory_capture_test.dart: LOCK14 c01-c10 and c14 actual routes and locked colour roles"
+      ]
+    },
+    {
+      "job_id": 142294659498,
+      "summary": "07:54 +2448 ~43 -17: Some tests failed.",
+      "failed_tests": [
+        "SOURCE/test/one_journey_bottom_close_cue_test.dart: pushed Journey Options has one edge return to the selected place",
+        "SOURCE/test/one_journey_compact_controls_test.dart: compact membership preserves Basic/Monthly capacity and disabled gates",
+        "SOURCE/test/one_journey_compact_controls_test.dart: compact 200% controls wrap and remain genuinely reachable",
+        "SOURCE/test/one_journey_full_capacity_flow_test.dart: an independently ended selection invalidates its old capacity choice",
+        "SOURCE/test/one_journey_monthly_capacity_widget_test.dart: 2 selected monthly Journeys each open their own person",
+        "SOURCE/test/one_journey_prior_compatibility_access_test.dart: used access for Sara never opens Aisha or spends again",
+        "SOURCE/test/one_journey_monthly_capacity_widget_test.dart: 3 selected monthly Journeys each open their own person",
+        "SOURCE/test/one_journey_monthly_capacity_widget_test.dart: Basic refuses reduction below occupied places and keeps one place",
+        "SOURCE/test/one_journey_monthly_capacity_widget_test.dart: one two and three monthly places at 200% keep every Journey action reachable",
+        "SOURCE/test/one_journey_monthly_capacity_widget_test.dart: monthly Journey progress remains separate for each person",
+        "SOURCE/test/one_journey_monthly_capacity_widget_test.dart: changing places expires Continue, Options and report for the old person",
+        "SOURCE/test/one_journey_monthly_capacity_widget_test.dart: locked portraits and actions remain reachable at 200 percent",
+        "SOURCE/test/one_journey_monthly_capacity_widget_test.dart: selected places preserve actual stages and member data",
+        "SOURCE/test/visual/lock10_v7fix_capture_test.dart: V7FIX actual c01/c02/c06/f01 and 200% footer (variant: TargetPlatform.iOS)",
+        "SOURCE/test/zyra_developer_panel_entry_test.dart: LINE155 B 375 @1.3 fit and text",
+        "SOURCE/test/zyra_developer_panel_entry_test.dart: LINE155 B 430 @1.0 fit and text",
+        "SOURCE/test/zyra_developer_panel_entry_test.dart: LINE155 B 430 @1.3 fit and text"
+      ]
+    }
+  ],
+  "classification": "37 legacy pre-B assumptions and3focused raster fixture scene-identity changes; product code remains unchanged during test migration."
+}

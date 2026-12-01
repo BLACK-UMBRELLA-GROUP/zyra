@@ -1,0 +1,10 @@
+{
+  "line": 155,
+  "status": "BUILT",
+  "date": "2026-12-01",
+  "source": "9fadd2aa0a0e6f8c7cccbb864b38e54244a2a708",
+  "row_before_sha256": "2297bf715c4a5031f9e6a1429b47d461efeb80f73fb40ad4bfea3d44f391072f",
+  "row_after_sha256": "d4da60b5c775fc80351a4fd050e55237788b1c30da07783e4f035af0b7edcbce",
+  "other_rows_exact": true,
+  "index": "Original unrelated staged queue entry preserved; this working-row status is left for the coordinator/admin sweep rather than committing unrelated staged content."
+}

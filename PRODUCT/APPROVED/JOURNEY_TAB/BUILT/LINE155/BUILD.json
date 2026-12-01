@@ -1,0 +1,221 @@
+{
+  "line": 155,
+  "status": "BUILT",
+  "source_commit": "9fadd2aa0a0e6f8c7cccbb864b38e54244a2a708",
+  "flutter_version": "3.44.2",
+  "build_mode": "Flutter widget-test preview only; no native build",
+  "timestamp_utc": "2026-12-01T01:07:39.462626+00:00",
+  "scope": "Design B only; no selector or G/I/E; preview only",
+  "authority": [
+    "Founder GO relayed in dispatch; Founder present confirmed",
+    "DR-ZYRA-410",
+    "Q247 ANSWERED",
+    "Q248 authorized fresh line155 reuse",
+    "1Dec B-only LOCK"
+  ],
+  "candidate_route": "Reused B from exact sealed line154 candidate; removed selector and alternative layouts; sealed12 original files in ignored held/LINE154",
+  "initial_head": "bee185786e5460cb88b0d0375886e9992f6685af",
+  "initial_index_sha256": "4710eb2a6c111951438b53c1147c5bf5926b23f415bf56330b45dc8de3f28dc4",
+  "line154_candidate": {
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "f6423d947f73155690202b2a16457da2c240bde43c00c6f51edfc7afb4d19309",
+    "SOURCE/lib/dev/zyra_one_journey_tab.dart": "f5ef3f25fecaf0e35af1a950caf880ebb93b24e38858fee558c5f34c4eb278cf",
+    "SOURCE/lib/dev/zyra_view_request_draft_model.dart": "2b942c0a965812ba8d756d3e5211fed26fb859c6b85924529ad29afa68e4db9f",
+    "SOURCE/lib/models/zyra_developer_preview.dart": "4246129001cc0458ddd6e590ee906e85a443708287e26fd64a80a1e0248b3ab0",
+    "SOURCE/lib/state/zyra_developer_samples.dart": "9996e68054178485e64350583ebbaee8226d2163a598b582dfd06043053de700",
+    "SOURCE/lib/widgets/zyra_developer_panel.dart": "c2068874a98ee6189b19e5d5a2d5cab9efb884b22c62c1256c8fbee7702d2779",
+    "SOURCE/lib/widgets/zyra_developer_title.dart": "1122aa25465e3d6c8e3fa3e10e57730eb1313b0840899634d1a23efeac75d233",
+    "SOURCE/test/visual/lock13_journey_tab_test.dart": "73ff7c0c93815d9f53ab15d40d170d6ddef2a9313bd33412b789cfb7ce901212",
+    "SOURCE/test/visual/lock24_tab_spacing_test.dart": "fdf684018b9014ffa3b20f2a1104449a8082688d13c998e76ed47708683c1e44",
+    "SOURCE/test/zyra_developer_panel_entry_test.dart": "f98dbe6ee8dc1cdae5e8e2f834c8ffdebdf29a7c0b4844fe63a92eb791938043",
+    "SOURCE/test/zyra_photo_text_fade_test.dart": "43ba058a1662bea049581b489080797c74f8cf83959832588efb9cfec511d07e",
+    "SOURCE/lib/models/zyra_journey_page_design.dart": "c05f701d9768498e3626317f1f5637326298494b45977b57148bb564d76f3d6d"
+  },
+  "source_sha256": {
+    "SOURCE/README.md": "0e5135eb94e9e16de07862a20fdb5d66f43efbee65f960d1e94a56b8f1fc4068",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "b89fdcdf70142efeedc1540374ae25b0295bad8e96dda8f8f64e993b535de7e6",
+    "SOURCE/lib/dev/zyra_one_journey_tab.dart": "71ed857d087730e5fa94701e1528a9e7963f5e9a4fdfa42551900c845f74f905",
+    "SOURCE/lib/dev/zyra_view_request_draft_model.dart": "2b942c0a965812ba8d756d3e5211fed26fb859c6b85924529ad29afa68e4db9f",
+    "SOURCE/lib/widgets/zyra_profiles_components.dart": "98346f913864a9bc756fe66ee65f628f701b9caed6beede5274e1eb2f7c6a6e1",
+    "SOURCE/test/journey_card_layout_choices_test.dart": "f04b786bc34622d6f07cc0fc3b1bf5a6a9b196f7c8d4c05caa4c1b9f5a3b88b0",
+    "SOURCE/test/one_journey_bottom_close_cue_test.dart": "5f7c05f6b87c6179c2b4d9b635e82228dd8ad7b1b616a3fdf0d633b64e36ed98",
+    "SOURCE/test/one_journey_compact_controls_test.dart": "0bd107813e7eefb4a3b63aafc19b7e4ac451b576c470b52e3dd3071451f4df20",
+    "SOURCE/test/one_journey_full_capacity_flow_test.dart": "cdc977c22aac1f849a1d10dd9b58008ce5e781e7e0a107ba3d909ebe92c76629",
+    "SOURCE/test/one_journey_monthly_capacity_widget_test.dart": "9a895c15f093b40a621c17f60da67e56a758e7e7739c3e05d7bd070006f8b980",
+    "SOURCE/test/one_journey_prior_compatibility_access_test.dart": "4eda87c0c1c4f9e4c136702f07667f0894d818912279cb85cef9fc05fe75bc8b",
+    "SOURCE/test/one_journey_theme_actions_test.dart": "27316887bb169453440b1edc71da85c1153a7763c3236568666c57687d5f33e4",
+    "SOURCE/test/visual/line82_swipe_edges_test.dart": "9199d9bb029a33fe308811eab316a61a13c1d549572b4fe92b8f8dc04283807a",
+    "SOURCE/test/visual/lock10_v7fix_capture_test.dart": "dfef8241d529322b47d74dfb17fbebe2cebba7b5eba1f30738d8570a173b515e",
+    "SOURCE/test/visual/lock13_journey_tab_test.dart": "e33627d0cc906e445bd09ba11f0d11f0aaf3d2af369aca19cdcdc6d2364ce56b",
+    "SOURCE/test/visual/lock14_ivory_capture_test.dart": "48fb6629b46fac97a8da35b3f956373354bedc12a303ba0ad0214674ef6fc62c",
+    "SOURCE/test/visual/lock24_tab_spacing_test.dart": "fae062155d0013e4cba4ceb1bbb9a8378355b8f7c5987f73a84d2f88956c3d3b",
+    "SOURCE/test/zyra_developer_panel_entry_test.dart": "243844287f1c391a88b75de22a4f1965827a1acc2fe1b3997ba4aaae683d1ddd",
+    "SOURCE/test/zyra_photo_text_fade_test.dart": "43ba058a1662bea049581b489080797c74f8cf83959832588efb9cfec511d07e"
+  },
+  "inputs_sha256": {
+    "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-29_JOURNEY_TAB_4_DESIGNS.md": "69bd26b3427a6344e2a85245c3e12e1dad92ad9cbc8044aa4d7b208c23607c97",
+    "PRODUCT/APPROVED/JOURNEY_TAB/RECORD/JOURNEY_TAB_SPEC_CURRENT_VERSION_V3.md": "9a93b131172afb46404c96e98235f65c6a785335aac0ebbadea75f4a47ad26c0",
+    "PRODUCT/APPROVED/JOURNEY_TAB/RECORD/LOCK_RECORD.md": "6d927c068560516e510df2b7886c9cbd78c312a3f8bc6439882d725cd946663c",
+    "SOURCE/tooling/no_git_driver.mjs": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+    "SOURCE/tooling/no_git.sb": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d",
+    "SOURCE/tooling/sdk_pins.json": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d",
+    "PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V9.md": "3b917db684f0aaf2b4b284d6816d16818fbdb022caa8d88d3623fd486cad4b3c",
+    "PRODUCT/APPROVED/PROFILES_DETAILS_CARD/RECORD/PROFILES_DETAILS_CARD_SPEC_CURRENT_VERSION_V5.md": "26cbb735ef6de08f4306f2b53589590e470fa9e47cb066c8874db203f200b12b"
+  },
+  "prototype_reference": "Fixed V406,1Dec2026; private reference contents not copied to public repo",
+  "local": {
+    "driver_check": "PASS pins5 execDenial PASS nestedExecDenial PASS",
+    "analyzer": "No issues found; --no-pub;8.5seconds",
+    "focused_tests": 327,
+    "failed": 0,
+    "suite_count": 8,
+    "duration_seconds": 72,
+    "screen_count": 25,
+    "audit_count": 25,
+    "text_runs": 251,
+    "painted_pixels": 190819,
+    "audit_failures": 0,
+    "real_shadows": true,
+    "viewport_text_settings": [
+      [
+        375,
+        812,
+        1.0
+      ],
+      [
+        375,
+        812,
+        1.3
+      ],
+      [
+        430,
+        932,
+        1.0
+      ],
+      [
+        430,
+        932,
+        1.3
+      ]
+    ],
+    "entry": "Admitted preview shell My ZYRA -> actual Seeker Journey navigation",
+    "scrolled_action_proof": true,
+    "readiness_replay": "7passed;23seconds;25capturedstrictauditswithactualsourcephoto-readiness andtwo stablepublicframes",
+    "readiness_frame_passes": [
+      3
+    ],
+    "legacy_tests": 130,
+    "legacy_suite_count": 10,
+    "default_capture_mode_replay": "7passed;19seconds;strict audits with captureflagoff",
+    "unique_focused_test_cases": 457
+  },
+  "independent_review": "PASS before source commit/push; free-card discrepancy fixed and rereviewed",
+  "hosted": {
+    "head_sha": "9fadd2aa0a0e6f8c7cccbb864b38e54244a2a708",
+    "status": "PASS",
+    "run_id": 46548296497,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46548296497",
+    "required_conclusion": "success",
+    "required_jobs": [
+      142304739937,
+      142304970426
+    ],
+    "passed": 1156,
+    "skipped": 249,
+    "failed": 0,
+    "analyzer": "No issues found;22.4seconds",
+    "workflow_status": "completed",
+    "workflow_conclusion": "success",
+    "audit_report_jobs_passed": 20
+  },
+  "screens_sha256": {
+    "screens/j02_sara_375_10.png": "a00a5431db0ae38274e8ed8f44ba12cc83c192a20c0cb0242343f65f60df1e51",
+    "screens/j02_sara_375_13.png": "d8c67b3964b5f4b67d2ac45610da4d7ef46bd64a3ce31f246c94d7f8d17a2728",
+    "screens/j02_sara_375_13_actions.png": "e1aec182521a8d79facd871036fdd2137b45e9e6ef27a9ecf998218d1c4bccda",
+    "screens/j02_sara_430_10.png": "7af46226294cec9ebc20c8aace77348eea5e2647db2be716e5786483185fdfdf",
+    "screens/j02_sara_430_13.png": "eb0f1e2299f422d2dfafeb00fdf0216c6ca3e49e7d0868faf1cedf110491cf44",
+    "screens/j03_aisha_375_10.png": "ccdb20ebbb23a453098c1ae47df0a5037fc89ad338962f9f9ba1c396dff20cab",
+    "screens/j03_aisha_375_13.png": "6811f07fe228cc87f5fc1c99f7fdbc606447f6e22a9f0f42d6f80b4c0acd8203",
+    "screens/j03_aisha_430_10.png": "5ea070e07dedfcc703eb0f99b8951012b2325b8e570de4ccce75e35fe6323b1c",
+    "screens/j03_aisha_430_13.png": "87aa2ab7bc92842293d5f90e4cffe581b9c9b232ef1ac4dc27df06c040b5af9e",
+    "screens/j04_free_375_10.png": "581b10ac9b800f02bb05bb7f1acd08d2884f7dc95e918a568b8e3b043bae9baf",
+    "screens/j04_free_375_13.png": "b835cbee0ee4724dce7409018856fd3a9101e186b90b5224c2a5757a8274465d",
+    "screens/j04_free_430_10.png": "a7afcfd4808dbec34f79bbf418f4576fc9b218c6277b466e09310f183bf85313",
+    "screens/j04_free_430_13.png": "8f085e7c15f0f0181301afbc27b93d8040a184bc5df0f41006ef3bdbc6c04596",
+    "screens/j05_maryam_375_10.png": "6b531e4354d93432d9192103e83722ea69fb4955ef728e2b71be4e3da0d6995c",
+    "screens/j05_maryam_375_13.png": "eb642d43f7f5201ec7353c5bfd42897d168783cacdd3e4494803e2325a43499b",
+    "screens/j05_maryam_430_10.png": "6ac0831a444d826f1c5f6cb6c5a6208a12d4af81c9e384f74b1a39dc28884f5a",
+    "screens/j05_maryam_430_13.png": "6df2419d64e0bb629f695b362245ddc8aaec167e25fe1bbac8c8bf6b71f53196",
+    "screens/j07_basic_375_10.png": "0a50c1049007d6549faaf0a996b99fc10b1a4cba5944d4d86e571d56ecb53491",
+    "screens/j07_basic_375_10_actions.png": "97a81613e196cd41bd907df11e81fe6a1dbc0dcf5f15ee7a9990ddd9b1114da8",
+    "screens/j07_basic_375_13.png": "8f6ff1e2761412ab86b0f27af74b349857c08e05544938279a3f94fca620b0e8",
+    "screens/j07_basic_375_13_actions.png": "25609d311e57360a61b1818bcd7f01169970b4f0c5c9ba0645cd287b7d93fd86",
+    "screens/j07_basic_375_13_plans.png": "46c4f29cb2e564f6230e865ef7653afc6878aa3eb02368801f77a64e4ec89135",
+    "screens/j07_basic_430_10.png": "c4a442b89d7f62f59b4bd785ac352d608c3254d624c3c9f78e78aa7f6bd4bd4a",
+    "screens/j07_basic_430_13.png": "f2cd6274fb8b8e4b88dbbe4e3429ff08b502b5af6bb7954a80ef5aec859aeab0",
+    "screens/j07_basic_430_13_actions.png": "39f50a2c3dd34859fd99203c811631a7cb7a641b8270605b29fa20deea529b67"
+  },
+  "excluded": [
+    "iPhone build/sign/install",
+    "live services/member data",
+    "dependency downloads",
+    "line156"
+  ],
+  "network_failed_attempts": 0,
+  "pf17_start_sha256": "776a59754a3be6235bec6057e12a1ac433f4cb2574d454e8adede23883156f75",
+  "pf17_note": "Concurrent Q249 update concerns disabled buttons for line156. Journey Continue is enabled; its locked active PF17 values are unchanged.",
+  "prototype_sha256": "cb96fffcff2df384e5d69b2acea019bc736e0e81a587a9a9b89e2093ffc0705c",
+  "legacy_test_rebase": {
+    "base_commit": "47ba8b08f66367b9f813960de67c7a518121f7da",
+    "paths": [
+      "SOURCE/test/journey_card_layout_choices_test.dart",
+      "SOURCE/test/one_journey_bottom_close_cue_test.dart",
+      "SOURCE/test/one_journey_compact_controls_test.dart",
+      "SOURCE/test/one_journey_full_capacity_flow_test.dart",
+      "SOURCE/test/one_journey_monthly_capacity_widget_test.dart",
+      "SOURCE/test/one_journey_prior_compatibility_access_test.dart",
+      "SOURCE/test/one_journey_theme_actions_test.dart",
+      "SOURCE/test/visual/line82_swipe_edges_test.dart"
+    ],
+    "before_sha256": {
+      "SOURCE/test/journey_card_layout_choices_test.dart": "aaa76027cc552f596b38d4d4cc8e9641fffb0df21333cdced5bbccc3a85a3b2f",
+      "SOURCE/test/one_journey_bottom_close_cue_test.dart": "13f95e16c3e6c8181b4eb665807fc29db7572ea41d353e325a86911566d060d4",
+      "SOURCE/test/one_journey_compact_controls_test.dart": "21eb93d2a165e758c977d8b684fbc0e073a197f8b975f2bcf31b53206b577429",
+      "SOURCE/test/one_journey_full_capacity_flow_test.dart": "52d16a922e622cdc53e4cc5fd4a826871c964b6a563cd66433db88d33c891d9c",
+      "SOURCE/test/one_journey_monthly_capacity_widget_test.dart": "d36bd6702b863b6c486967c769d1c7f7246afc96330798dad54a388806b10a51",
+      "SOURCE/test/one_journey_prior_compatibility_access_test.dart": "6ee567601333bdaada12671134c0871e058aa5664d1077e124e8411d956f2687",
+      "SOURCE/test/one_journey_theme_actions_test.dart": "ecdb8e72b79c0aadbb7d1b594fc4ab822713803b472200a8f5e6542ae23c5c0c",
+      "SOURCE/test/visual/line82_swipe_edges_test.dart": "bc621b85733139c8b06fddd10abf89981722c8c64a44e9a8aa26cb7754e0ae07"
+    },
+    "after_sha256": {
+      "SOURCE/test/journey_card_layout_choices_test.dart": "f04b786bc34622d6f07cc0fc3b1bf5a6a9b196f7c8d4c05caa4c1b9f5a3b88b0",
+      "SOURCE/test/one_journey_bottom_close_cue_test.dart": "5f7c05f6b87c6179c2b4d9b635e82228dd8ad7b1b616a3fdf0d633b64e36ed98",
+      "SOURCE/test/one_journey_compact_controls_test.dart": "0bd107813e7eefb4a3b63aafc19b7e4ac451b576c470b52e3dd3071451f4df20",
+      "SOURCE/test/one_journey_full_capacity_flow_test.dart": "cdc977c22aac1f849a1d10dd9b58008ce5e781e7e0a107ba3d909ebe92c76629",
+      "SOURCE/test/one_journey_monthly_capacity_widget_test.dart": "9a895c15f093b40a621c17f60da67e56a758e7e7739c3e05d7bd070006f8b980",
+      "SOURCE/test/one_journey_prior_compatibility_access_test.dart": "4eda87c0c1c4f9e4c136702f07667f0894d818912279cb85cef9fc05fe75bc8b",
+      "SOURCE/test/one_journey_theme_actions_test.dart": "27316887bb169453440b1edc71da85c1153a7763c3236568666c57687d5f33e4",
+      "SOURCE/test/visual/line82_swipe_edges_test.dart": "9199d9bb029a33fe308811eab316a61a13c1d549572b4fe92b8f8dc04283807a"
+    },
+    "local_tests": 126,
+    "failed": 0,
+    "duration_seconds": 18,
+    "independent_cross_review": "PASS; original capacity,model,authority,once-only,route and stale-callback assertions retained"
+  },
+  "implementation_commit": "47ba8b08f66367b9f813960de67c7a518121f7da",
+  "test_migration_commits": [
+    "9fadd2aa0a0e6f8c7cccbb864b38e54244a2a708",
+    "016d45a71a254df405b4721e8575cd1fd7d41998"
+  ],
+  "hosted_previous": {
+    "run_id": 46545308857,
+    "head_sha": "47ba8b08f66367b9f813960de67c7a518121f7da",
+    "status": "COMPLETED_REQUIRED_FAILURE",
+    "ordinary_passed": 7375,
+    "ordinary_skipped": 251,
+    "ordinary_failed": 40,
+    "obsolete_assertions": 37,
+    "capture_readiness_failures": 3,
+    "audit_report_jobs_passed": 20,
+    "receipt": "CI_RUN1_FAILURES.json"
+  }
+}
