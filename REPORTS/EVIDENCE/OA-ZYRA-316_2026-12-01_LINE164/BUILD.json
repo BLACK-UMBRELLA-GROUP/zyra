@@ -1,0 +1,18 @@
+{
+  "commit_sha": "c3da79b616a596058c6629d8c83835a87bcb3291",
+  "flutter_version": "3.44.2",
+  "build_mode": "pure source shared move; protected analyzer/focused tests; no app build",
+  "timestamp_utc": "2026-12-01T12:45:35.083959+00:00",
+  "queue_line": 164,
+  "brief": "DOC-ZYRA-0541",
+  "oa": "OA-ZYRA-316",
+  "live": false,
+  "new_library": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+  "old_public_forwarding_export": true,
+  "ordinary_ProfileScreen_constructor_retained": true,
+  "handover": "MOVE_PROOF.json exact declaration/import/line-size proof; CHECKS.json analyzer/local/hosted coverage, public A-F, preservation, architecture and authority.",
+  "required_exact_source_ci": "46645841996 SUCCESS; all24 jobs; 7206 passed/251 existing skips/0 failed",
+  "release_condition": "SOURCE and owned index release after scoped evidence commit pushed and final preservation passes; daily Task164 records actual release timestamp.",
+  "limitations": "C0 and R remain deferred under Q253 until Ivory connection. No next line started; no backend, phone, dependency, SDK, design or tooling action.",
+  "working_receipts": "Only queue164 result/date and one tracker history row; working-only, original index entries preserved outside source/evidence commits."
+}

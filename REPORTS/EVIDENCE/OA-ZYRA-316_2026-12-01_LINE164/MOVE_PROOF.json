@@ -1,0 +1,350 @@
+{
+  "baseline": "17bdc65a0785622a710a4d7a82badf9e9ea54bfe",
+  "pinned_map_source": "ef1fead4ab411938797b447dbfacbff8f9e0ec7b",
+  "old_file": "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+  "new_file": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+  "old_file_lines_before": 2102,
+  "old_file_lines_left": 1,
+  "new_library_lines": 2102,
+  "declaration_lines_moved": 2049,
+  "gap_lines_moved": 14,
+  "imports_and_blank_header_lines": 39,
+  "all_declaration_bodies_byte_identical": true,
+  "entire_implementation_suffix_byte_identical": true,
+  "implementation_sha256": "b22771b9e5ae51423d902639683c1bc6ad244322646eac6eab290d7d03ce62d6",
+  "format_delta": 0,
+  "app_total_delta": 1,
+  "app_delta_reason": "Exactly one public forwarding export line; 39 import/header and2063 body/gap lines relocate, unchanged line count. All import URIs resolve to identical existing libraries. No format pass needed.",
+  "declarations": [
+    {
+      "symbol": "EditPhotosScreen",
+      "old_start": 40,
+      "old_end": 120,
+      "new_start": 40,
+      "new_end": 120,
+      "lines": 81,
+      "byte_identical": true,
+      "sha256": "3569a3f030c0c1cb0b096e4fda4dfa651fa05c24de75d1490b69b74990d698c5"
+    },
+    {
+      "symbol": "_gettingPhotosLabel",
+      "old_start": 122,
+      "old_end": 122,
+      "new_start": 122,
+      "new_end": 122,
+      "lines": 1,
+      "byte_identical": true,
+      "sha256": "29f1800654a784bf76ae62061d877ea7a8d92458a547ca7182ec2a4c3e3ce183"
+    },
+    {
+      "symbol": "_EditPhotosScreenState",
+      "old_start": 124,
+      "old_end": 1366,
+      "new_start": 124,
+      "new_end": 1366,
+      "lines": 1243,
+      "byte_identical": true,
+      "sha256": "efd7cff5793f2dfc8e6964c72c2da83768d60b0498a80af52b1faa5dba453bf1"
+    },
+    {
+      "symbol": "_retainedPhotoImage",
+      "old_start": 1368,
+      "old_end": 1376,
+      "new_start": 1368,
+      "new_end": 1376,
+      "lines": 9,
+      "byte_identical": true,
+      "sha256": "55046745291ee34f1d1ef9ace8294643dcf68e7632fdb3f5df0f410229a18152"
+    },
+    {
+      "symbol": "_PhotoGallery",
+      "old_start": 1378,
+      "old_end": 1437,
+      "new_start": 1378,
+      "new_end": 1437,
+      "lines": 60,
+      "byte_identical": true,
+      "sha256": "481dba823ca8709663278b3687214b1eb27d05bf1e83b30472a51049b2c1ffee"
+    },
+    {
+      "symbol": "_AddPhotoPage",
+      "old_start": 1439,
+      "old_end": 1510,
+      "new_start": 1439,
+      "new_end": 1510,
+      "lines": 72,
+      "byte_identical": true,
+      "sha256": "9cc76050b6950d1266d4afdbda21560d5663de21a06d783d559de5bb934a7a14"
+    },
+    {
+      "symbol": "_LargePhotoCard",
+      "old_start": 1512,
+      "old_end": 1534,
+      "new_start": 1512,
+      "new_end": 1534,
+      "lines": 23,
+      "byte_identical": true,
+      "sha256": "20c8ca9b64554c4281523435a275326c910389ac51ab483954d2ea603f75f74a"
+    },
+    {
+      "symbol": "_LargePhotoCardState",
+      "old_start": 1536,
+      "old_end": 1655,
+      "new_start": 1536,
+      "new_end": 1655,
+      "lines": 120,
+      "byte_identical": true,
+      "sha256": "12b04603fbde6f669c7fff77370ce1b7e0a5f55b1da35c8208afe0cc339ea434"
+    },
+    {
+      "symbol": "_RevealedPhotoActions",
+      "old_start": 1657,
+      "old_end": 1747,
+      "new_start": 1657,
+      "new_end": 1747,
+      "lines": 91,
+      "byte_identical": true,
+      "sha256": "b6e0b27057c9389814f33f8967dbea1fa9ac263533a3c3b4282c462ed3880fc7"
+    },
+    {
+      "symbol": "_CompactPhotoView",
+      "old_start": 1749,
+      "old_end": 1860,
+      "new_start": 1749,
+      "new_end": 1860,
+      "lines": 112,
+      "byte_identical": true,
+      "sha256": "5c42ad84e0ee8ed97ad90c59e882baebbfc407003544cdbc20ebbcad65db89b7"
+    },
+    {
+      "symbol": "_CompactPhotoTile",
+      "old_start": 1862,
+      "old_end": 1941,
+      "new_start": 1862,
+      "new_end": 1941,
+      "lines": 80,
+      "byte_identical": true,
+      "sha256": "6c3663c56092f1ae7961439387ee10d84e4496840aee1cda85434831bdd9cc97"
+    },
+    {
+      "symbol": "_CompactAddTile",
+      "old_start": 1943,
+      "old_end": 1975,
+      "new_start": 1943,
+      "new_end": 1975,
+      "lines": 33,
+      "byte_identical": true,
+      "sha256": "e2bede6a2f5d3d2358404d8494232f5fca402dce5720b7b03141e429a56c84e0"
+    },
+    {
+      "symbol": "_PhotoEmptyState",
+      "old_start": 1977,
+      "old_end": 2028,
+      "new_start": 1977,
+      "new_end": 2028,
+      "lines": 52,
+      "byte_identical": true,
+      "sha256": "cc8a80816c3fe4edf8c36bdf5590be82d8e9cfa6c867dbe800dfa25f0384da34"
+    },
+    {
+      "symbol": "_NineDotGridIcon",
+      "old_start": 2030,
+      "old_end": 2061,
+      "new_start": 2030,
+      "new_end": 2061,
+      "lines": 32,
+      "byte_identical": true,
+      "sha256": "983fce851dde282f1749f4fdd8af99f1777c13677b2ec8ec0eb5a41aef555ec9"
+    },
+    {
+      "symbol": "_WorkingPill",
+      "old_start": 2063,
+      "old_end": 2102,
+      "new_start": 2063,
+      "new_end": 2102,
+      "lines": 40,
+      "byte_identical": true,
+      "sha256": "7d9a2736ce879ee781a04cb36b4d7c5369176343de75dc1fb7c69d8d1291cf81"
+    }
+  ],
+  "import_targets_identical": true,
+  "old_facade": "export '../../dev/zyra_planned_edit_photos_screen.dart' show EditPhotosScreen;",
+  "ordinary_ProfileScreen_unchanged": true,
+  "ordinary_constructor_line": 471,
+  "planned_old_import_matches": [],
+  "caller_imports": [
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/photo_gallery_add_page_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/profile_photo_aperture_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/one_journey_resume_checkpoint_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/edit_photos_opening_owner_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/founder_launch_style_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/retained_account_routes_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/edit_photos_screen_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/retained_photo_editor_reuse_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/visual/line126_remaining_routes_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    },
+    {
+      "path": "SOURCE/test/visual/zyra_retained_account_reuse_visual_test.dart",
+      "import_only": true,
+      "all_other_bytes_identical": true
+    }
+  ],
+  "owned_source_files": [
+    "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+    "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+    "SOURCE/test/photo_gallery_add_page_test.dart",
+    "SOURCE/test/one_journey_back_button_preview_test.dart",
+    "SOURCE/test/profile_photo_aperture_test.dart",
+    "SOURCE/test/one_journey_resume_checkpoint_test.dart",
+    "SOURCE/test/edit_photos_opening_owner_test.dart",
+    "SOURCE/test/founder_launch_style_test.dart",
+    "SOURCE/test/retained_account_routes_test.dart",
+    "SOURCE/test/edit_photos_screen_test.dart",
+    "SOURCE/test/retained_photo_editor_reuse_test.dart",
+    "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+    "SOURCE/test/visual/line126_remaining_routes_test.dart",
+    "SOURCE/test/visual/zyra_retained_account_reuse_visual_test.dart"
+  ],
+  "retained_suites": [
+    "test/edit_photos_opening_owner_test.dart",
+    "test/edit_photos_screen_test.dart",
+    "test/founder_launch_style_test.dart",
+    "test/one_journey_back_button_preview_test.dart",
+    "test/one_journey_resume_checkpoint_test.dart",
+    "test/photo_gallery_add_page_test.dart",
+    "test/profile_photo_aperture_test.dart",
+    "test/retained_account_routes_test.dart",
+    "test/retained_photo_editor_reuse_test.dart",
+    "test/visual/line126_remaining_routes_test.dart",
+    "test/visual/line139_edit_profile_capture_test.dart",
+    "test/visual/zyra_retained_account_reuse_visual_test.dart"
+  ],
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 198,725 lines in 391 files |\n| Developer and preview code inside it | 72,811 lines in 110 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,554 lines in 679 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 198,726 lines in 392 files |\n| Developer and preview code inside it | 74,913 lines in 111 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,554 lines in 679 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n",
+  "architecture": "Same single Dart library retains all private names, callbacks, defaults, preview/ordinary ownership gates, mount/dispose lifecycle, late completion protections, error handling, crop/avatar/batch/video and network safeguards. No source/test whole file removed. C0/R/Q253 unchanged; live no.",
+  "file_hashes": [
+    {
+      "path": "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+      "sha256": "28a99002d632b5c694bf8c0d5b308a0c368ae20fb382c7bee2b087797afede1f"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+      "sha256": "9f3062c245e5fcf54ac46cb6a13f0c1531a2fed76c98079b8e21e83aea321bbe"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "453a4bf031a62ddd63aefca0700f413ec72c992ee50264d3d196431e956d1c05"
+    },
+    {
+      "path": "SOURCE/test/photo_gallery_add_page_test.dart",
+      "sha256": "9e016c2466b08905408dd01d33c30a82b38143cfe9c6ff5bb2b195c397a3f319"
+    },
+    {
+      "path": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "sha256": "1e4305e08690e14a400707b838b6f60a043efd7ff916204183e81e6bc211194f"
+    },
+    {
+      "path": "SOURCE/test/profile_photo_aperture_test.dart",
+      "sha256": "7c8ff8a732a17adcbde3831a7e4aac9c58258a8d1b933e6a497d75c76b0369f1"
+    },
+    {
+      "path": "SOURCE/test/one_journey_resume_checkpoint_test.dart",
+      "sha256": "0f6a065f3ff86d0fabd1ab5186d53efa7a1309d2ce03596f526064215cf0ce13"
+    },
+    {
+      "path": "SOURCE/test/edit_photos_opening_owner_test.dart",
+      "sha256": "cf1bbdb32abc844080f6aa398610ed7c8903bcff389350d5660cf07670b5c2c9"
+    },
+    {
+      "path": "SOURCE/test/founder_launch_style_test.dart",
+      "sha256": "4a3c9f4a9c9921565edee64d5834115415f9e8b38390d0a819f60ec3e52e7c9f"
+    },
+    {
+      "path": "SOURCE/test/retained_account_routes_test.dart",
+      "sha256": "5bd3098b24c9e89c74bdc532333fc696459f5039f27448834fb86f2beb4b6588"
+    },
+    {
+      "path": "SOURCE/test/edit_photos_screen_test.dart",
+      "sha256": "8155afd68f8bd46cc3b4cdecff643e212554a7fc7d8adeb97bb3a45ac07b6f29"
+    },
+    {
+      "path": "SOURCE/test/retained_photo_editor_reuse_test.dart",
+      "sha256": "17e6c6a3d0ecc4463e1b0f844ab37e943fab446f0da97767ff2de7e897b60a0f"
+    },
+    {
+      "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "sha256": "7abe62d41ac5983c3397d7e6d36d9af8ee81f373df3860600472efcd221848c0"
+    },
+    {
+      "path": "SOURCE/test/visual/line126_remaining_routes_test.dart",
+      "sha256": "e537b752310751df32f01b824372031dba1f8aa6d7483e828e74c15d9c1414b4"
+    },
+    {
+      "path": "SOURCE/test/visual/zyra_retained_account_reuse_visual_test.dart",
+      "sha256": "9e1fe75008165a4bcf5bdee32b6bbd8990abfd583126e7577eb1151b0cc73027"
+    }
+  ],
+  "source_commit": "c3da79b616a596058c6629d8c83835a87bcb3291",
+  "preservation_baseline": {
+    "total_protected_files": 34365,
+    "index_entries": 9247,
+    "index_sha256": "0cab3dfbd5ffb43c8ab2f7d6646862f6acfd5460447167f48a242c156d08ec51",
+    "full_manifest_sha256": "082ea26af62421ee1d41c052525bd11c7e3c86947fb1b657049cc94496c63c70",
+    "png_count": 9827,
+    "png_manifest_sha256": "21c725b03d58e4f2e36caafe7cd71a3bb574bd5e4c7a77157afb890a514d29a1",
+    "prior_evidence_count": 13419,
+    "prior_evidence_manifest_sha256": "730521869bc66030f161d364e1dab335ddf9ddef0a6c13a05d9f6a81e7cc2443",
+    "includes": "Tracked SOURCE/.github, all prior evidence, inherited dirty/untracked paths and test/build PNG/JSON artifacts; metadata hashes only, no source or compiled-app backups."
+  }
+}

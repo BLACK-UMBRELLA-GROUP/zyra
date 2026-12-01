@@ -1,0 +1,552 @@
+{
+  "analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "issues": 0,
+    "exit": 0,
+    "seconds": 16.1
+  },
+  "focused": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--dart-define=ZYRA_BASELINE_COMPARE_ONLY=true",
+      "--reporter",
+      "expanded",
+      "test/edit_photos_opening_owner_test.dart",
+      "test/edit_photos_screen_test.dart",
+      "test/founder_launch_style_test.dart",
+      "test/one_journey_back_button_preview_test.dart",
+      "test/one_journey_resume_checkpoint_test.dart",
+      "test/photo_gallery_add_page_test.dart",
+      "test/profile_photo_aperture_test.dart",
+      "test/retained_account_routes_test.dart",
+      "test/retained_photo_editor_reuse_test.dart",
+      "test/visual/line139_edit_profile_capture_test.dart",
+      "test/visual/zyra_retained_account_reuse_visual_test.dart"
+    ],
+    "suites": 11,
+    "passed": 261,
+    "existing_skips": 4,
+    "failed": 0,
+    "exit": 0,
+    "seconds": 52
+  },
+  "hosted_reason": "Existing full broad route audit reserved for required exact-source hosted CI per no whole-app local gate. No new skip.",
+  "driver": {
+    "version": "3.44.2",
+    "pins": 5,
+    "exec_denial": "PASS",
+    "nested_exec_denial": "PASS"
+  },
+  "independent_code_review": "PASS read-only E4 reviewer; no findings",
+  "preservation": {
+    "protected_unowned_checked": 34349,
+    "protected_changes": [],
+    "unrelated_index_exact": true,
+    "unrelated_index_entries": 9233,
+    "pngs_checked": 9827
+  },
+  "public_checks": {
+    "A": "PASS owned source/evidence stdin and exact named committed ranges pre/post push; zero findings; named paths selected before traversal",
+    "B": "16 inherited source/test hits exact baseline lines,3 working receipt hits original index lines; finalized3 evidence JSON files0 hits; no new private material",
+    "C": "none, no roadmap row completed",
+    "D": "none, no version change",
+    "E": "authored wording neutral; existing app wording exact",
+    "F": "none, source relocation only; behavior and run steps unchanged"
+  },
+  "full_failed_runs": 0,
+  "network_failures": 0,
+  "source_commit": "c3da79b616a596058c6629d8c83835a87bcb3291",
+  "independent_evidence_review": "PASS two read-only reviewers, raw analyzer/test/byte proof/public scans and hashes checked before source staging; no findings. Index count strengthened from9231 to9233 by including original queue/tracker entries.",
+  "public_B_inherited_source_hits": {
+    "source_hits": [
+      {
+        "path": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+        "line": 187,
+        "kind": "money",
+        "baseline_path": "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "b5fe7bbf3740d323b49abc24955ad8c507ed693463b66f727c9920f5ae34ba6b"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+        "line": 215,
+        "kind": "money",
+        "baseline_path": "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "f3cb5b577ee87f2a006af7107ab47b126830deebf51a37e61f0d22cb6bf5f9e8"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+        "line": 216,
+        "kind": "money",
+        "baseline_path": "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "f8edd2daa1d77d619265bac4823654a787fda85e73ec8dfe3e46ba650674dbab"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+        "line": 220,
+        "kind": "money",
+        "baseline_path": "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "0c3cbc91c0a9921a2cf16a40e44d422eef8ffd06956bab511fbddcd90d60830e"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+        "line": 227,
+        "kind": "money",
+        "baseline_path": "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "8359906705bb7b1e02cdc7cedc333cb8839fe29b3ac2b58652d51e534869cab8"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+        "line": 454,
+        "kind": "money",
+        "baseline_path": "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "8a8975eda2b5567a150a41f1a8674f18af0d4576f3b1b92b602dc04a20163d28"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+        "line": 541,
+        "kind": "money",
+        "baseline_path": "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "6757778563c91143ea0115f023e00e790ad04ccbcf6f11e8813885fdfeee913f"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 3036,
+        "kind": "money",
+        "baseline_path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "43ce68bc397ce53879c280a1ec36430304c158bb812387c74b217a242d729f9f"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 11731,
+        "kind": "money",
+        "baseline_path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "2c20d8feb99937b46f186d4f27448508e9cd63e27895ca175622c4e5445fa327"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 11732,
+        "kind": "money",
+        "baseline_path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "9b988ca2d033a44d5969f56ef99aa30b668684acc0f463c4b7dbf9f8ce21e11c"
+      },
+      {
+        "path": "SOURCE/test/founder_launch_style_test.dart",
+        "line": 128,
+        "kind": "email",
+        "baseline_path": "SOURCE/test/founder_launch_style_test.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "2abdd32c7c750497af743c0160095f51f5d0bd0ee1f9b5d5a265465832147b3d"
+      },
+      {
+        "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "line": 217,
+        "kind": "money",
+        "baseline_path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "1d5d0db1c975392c7cbc5bbac8c7b73ba778b9f6bca217390e3d7dfaf1986dd8"
+      },
+      {
+        "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "line": 223,
+        "kind": "money",
+        "baseline_path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "2292f5f159ae44a3a5cbb953f7046370d9dca7b2e3adb6451a6ecd0723a17cb3"
+      },
+      {
+        "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "line": 225,
+        "kind": "money",
+        "baseline_path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "5000f38084839901d54cf702401ef95d4ee47f86b10d56210ea53da526363cd4"
+      },
+      {
+        "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "line": 230,
+        "kind": "money",
+        "baseline_path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "2d8c45ceccf03a3e7632f12ab3f8de2ef2f70fc08efdceef625f9261ba80b3dd"
+      },
+      {
+        "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "line": 256,
+        "kind": "money",
+        "baseline_path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "inherited_exact_line": true,
+        "line_sha256": "fe824a664bb8a11a680ca9d80a95908198e399a7517642398e614ece33aa3343"
+      }
+    ],
+    "all_inherited_exact_lines": true,
+    "new_private_material": false
+  },
+  "public_B_inherited_receipt_hits": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "line": 169,
+      "kind": "money",
+      "inherited_index_line_exact": true
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 480,
+      "kind": "money",
+      "inherited_index_line_exact": true
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 624,
+      "kind": "money",
+      "inherited_index_line_exact": true
+    }
+  ],
+  "local_test_command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "test",
+    "--no-pub",
+    "--dart-define=ZYRA_BASELINE_COMPARE_ONLY=true",
+    "--reporter",
+    "expanded",
+    "test/edit_photos_opening_owner_test.dart",
+    "test/edit_photos_screen_test.dart",
+    "test/founder_launch_style_test.dart",
+    "test/one_journey_back_button_preview_test.dart",
+    "test/one_journey_resume_checkpoint_test.dart",
+    "test/photo_gallery_add_page_test.dart",
+    "test/profile_photo_aperture_test.dart",
+    "test/retained_account_routes_test.dart",
+    "test/retained_photo_editor_reuse_test.dart",
+    "test/visual/line139_edit_profile_capture_test.dart",
+    "test/visual/zyra_retained_account_reuse_visual_test.dart"
+  ],
+  "local_tests": {
+    "suites": 11,
+    "passed": 261,
+    "existing_skipped": 4,
+    "failed": 0,
+    "elapsed_seconds": 52,
+    "reporter_summary": "00:52 +261 ~4: All tests passed!",
+    "hosted_only_changed_suite": "test/visual/line126_remaining_routes_test.dart; broad route/raster audit deferred to existing hosted CI under no whole-app local restriction"
+  },
+  "exact_source_hosted_ci": {
+    "run_id": 46645841996,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46645841996",
+    "head_sha": "c3da79b616a596058c6629d8c83835a87bcb3291",
+    "status": "completed",
+    "conclusion": "success",
+    "completed_at": "2026-12-01T12:43:57Z",
+    "all_jobs_success": true,
+    "job_count": 24,
+    "jobs": [
+      {
+        "job_id": 142637530027,
+        "name": "Select Flutter tests",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530290,
+        "name": "Full text audit (large-375-3)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530310,
+        "name": "Full text audit (normal-375-3)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530322,
+        "name": "Full text audit (large-430-5)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530327,
+        "name": "Full text audit (large-375-4)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530337,
+        "name": "Full text audit (normal-430-3)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530376,
+        "name": "Full text audit (normal-430-5)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530406,
+        "name": "Full text audit (normal-375-2)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530421,
+        "name": "Full text audit (large-430-2)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530462,
+        "name": "Full text audit (normal-375-4)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530494,
+        "name": "Full text audit (normal-375-5)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530495,
+        "name": "Full text audit (large-430-4)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530501,
+        "name": "Full text audit (normal-430-2)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530509,
+        "name": "Full text audit (normal-375-1)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530523,
+        "name": "Full text audit (large-375-1)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530529,
+        "name": "Full text audit (large-430-1)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530577,
+        "name": "Full text audit (large-430-3)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530586,
+        "name": "Full text audit (normal-430-4)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530587,
+        "name": "Full text audit (normal-430-1)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637530589,
+        "name": "Full text audit (large-375-2)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637986394,
+        "name": "Flutter checks (shard 1)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637986406,
+        "name": "Flutter checks (shard 2)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142637986457,
+        "name": "Flutter checks (shard 0)",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142646112327,
+        "name": "Full text audit (strict union proof)",
+        "conclusion": "success"
+      }
+    ],
+    "flutter_summaries": [
+      {
+        "job_id": 142637986394,
+        "name": "Flutter checks (shard 1)",
+        "passed": 2203,
+        "skipped": 78,
+        "failed": 0,
+        "summary": "2026-12-01T12:43:13.7982143Z 08:02 +2203 ~78: All tests passed!",
+        "analyzer_clean": true
+      },
+      {
+        "job_id": 142637986406,
+        "name": "Flutter checks (shard 2)",
+        "passed": 2344,
+        "skipped": 76,
+        "failed": 0,
+        "summary": "2026-12-01T12:39:31.3993910Z 09:55 +2344 ~76: All tests passed!",
+        "analyzer_clean": true
+      },
+      {
+        "job_id": 142637986457,
+        "name": "Flutter checks (shard 0)",
+        "passed": 2659,
+        "skipped": 97,
+        "failed": 0,
+        "summary": "2026-12-01T12:43:53.5336276Z 09:13 +2659 ~97: All tests passed!",
+        "analyzer_clean": true
+      }
+    ],
+    "totals": {
+      "passed": 7206,
+      "skipped": 251,
+      "failed": 0
+    },
+    "changed_suite_coverage": [
+      {
+        "path": "test/edit_photos_opening_owner_test.dart",
+        "job_ids": [
+          142637986457
+        ]
+      },
+      {
+        "path": "test/retained_photo_editor_reuse_test.dart",
+        "job_ids": [
+          142637986394
+        ]
+      },
+      {
+        "path": "test/edit_photos_screen_test.dart",
+        "job_ids": [
+          142637986394
+        ]
+      },
+      {
+        "path": "test/photo_gallery_add_page_test.dart",
+        "job_ids": [
+          142637986394
+        ]
+      },
+      {
+        "path": "test/profile_photo_aperture_test.dart",
+        "job_ids": [
+          142637986406
+        ]
+      },
+      {
+        "path": "test/one_journey_back_button_preview_test.dart",
+        "job_ids": [
+          142637986457
+        ]
+      },
+      {
+        "path": "test/one_journey_resume_checkpoint_test.dart",
+        "job_ids": [
+          142637986457
+        ]
+      },
+      {
+        "path": "test/founder_launch_style_test.dart",
+        "job_ids": [
+          142637986406
+        ]
+      },
+      {
+        "path": "test/retained_account_routes_test.dart",
+        "job_ids": [
+          142637986457
+        ]
+      },
+      {
+        "path": "test/visual/line126_remaining_routes_test.dart",
+        "job_ids": [
+          142637986406
+        ]
+      },
+      {
+        "path": "test/visual/line139_edit_profile_capture_test.dart",
+        "job_ids": [
+          142637986457
+        ]
+      },
+      {
+        "path": "test/visual/zyra_retained_account_reuse_visual_test.dart",
+        "job_ids": [
+          142637986394
+        ]
+      }
+    ],
+    "changed_suites_covered": 12,
+    "scope": "Required exact-source run all24 successful jobs, including three Flutter shards and strict audit union. Official completed job logs substantiate counts and actual reporter entries for all12 changed-import suites. Later evidence-only automatic CI is not a new source gate."
+  },
+  "raw_local_evidence": [
+    {
+      "path": "analyze.log",
+      "sha256": "bac171065ccc708c637606faf6b7953bcfb513bdc6ee73c77b0992c8c980be5a"
+    },
+    {
+      "path": "focused.log",
+      "sha256": "e0fd32f37c9b809b1114b53366bf15ae7f353a844139f79da9e89664e88f74be"
+    },
+    {
+      "path": "test_command.json",
+      "sha256": "f127571c83b2e2c8c7d9a309fda456bb91697d6c43c0e0bf23a0645233dc72ea"
+    },
+    {
+      "path": "public_source.log",
+      "sha256": "cfc567da0e02325c3a37b209d2ecaa7147f4f8fbfd968135ba91f51d3a67747d"
+    },
+    {
+      "path": "public_evidence_draft.log",
+      "sha256": "eaeda9f035a5332a6baca872d2b0a52e15c5db8348797a3909e9bedd08b1747d"
+    },
+    {
+      "path": "gitleaks_source.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "gitleaks_committed_pre_push.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "gitleaks_source_post_push.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "written_refusal": "Unrelated staging, queue/register/tracker contents and other slices excluded from source/evidence commits. No route, server, phone, tooling or fixture change authorized in E4.",
+  "handover": {
+    "behavior": "Unchanged existing ordinary and preview editor; pure library relocation.",
+    "entry_points": "Planned shell and retained tests import new library; ordinary ProfileScreen constructor471 uses old forwarding export with identical public identity.",
+    "ownership_and_lifetime": "All guards/private helpers/defaults/callbacks/mount-dispose/late-result/error handling unchanged, as proven by exact15 declarations and full implementation suffix.",
+    "data_flow": "Same caller-owned memory draft in preview; same existing ordinary service branches; no services invoked by this move.",
+    "mock_and_live": "Existing fixtures and production paths unchanged. Live no.",
+    "migrations": "none",
+    "authority": "DOC-ZYRA-0541; DOC-ZYRA-0537 pinned map; OA-ZYRA-316; DR-ZYRA-274; AD-AIOS-157",
+    "next_owner": "Fable/coordinator receives E4 result; no next line started; Q253/C0/R remain deferred to Ivory connection.",
+    "map": "Evidence JSON only; no new mapped document or feature; map regeneration not applicable."
+  },
+  "working_receipts": {
+    "queue": "Only row164 status/date/result; original staged blob retained; working-only",
+    "tracker": "One measured Queue164 E4 history row; original staged blob retained; working-only"
+  },
+  "hosted_only_local_deferred": [
+    "test/visual/line126_remaining_routes_test.dart"
+  ],
+  "independent_final_evidence_review": "Reviewed before evidence commit; stale hosted_pending label corrected to hosted_only_local_deferred, since all12 suites are proven in completed exact-source CI. No source/test change.",
+  "hosted_pending": false,
+  "working_receipts_proof": {
+    "queue164_only_authored_row": true,
+    "tracker_reverse_edits_match_intake_working_hash": true,
+    "queue_tracker_original_index_entries_exact": true,
+    "external_concurrent_queue_edit": "Fable added Queue16512:28 preflight after snapshot; preserved in place, outside E4 authored changes. Whole queue worktree hash therefore includes that external change. No queue/tracker path published with source or evidence."
+  },
+  "independent_final_review": "PASS before evidence staging: exact source CI24 jobs,7206 passed251 existing skips0fail, all12 changed suites covered; source hashes,9233 unrelated index entries including queue/tracker,9827 PNGs, prior evidence, source/public-neutral metadata and working receipt scope independently checked. No findings remain."
+}
