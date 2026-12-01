@@ -1,0 +1,827 @@
+{
+  "baseline": "b19a0068dd5ce4a2b7a5f966d4e5a0db083f76ff",
+  "files": [
+    {
+      "old": "SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "new": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "before_lines": 2249,
+      "moved_declaration_lines": 2189,
+      "moved_tail_lines": 2228,
+      "left_lines": 1,
+      "new_lines": 2249,
+      "declarations": [
+        {
+          "name": "showZyraPreferenceToast",
+          "before_start": 22,
+          "before_end": 44,
+          "lines": 23,
+          "sha256": "fa114aa451a9f0dc5653b06fc24d27e12b90a55dd5d84404ff6d5be7ea883862",
+          "after_start": 22,
+          "after_end": 44,
+          "after_sha256": "fa114aa451a9f0dc5653b06fc24d27e12b90a55dd5d84404ff6d5be7ea883862"
+        },
+        {
+          "name": "CompatibilityEditorKind",
+          "before_start": 46,
+          "before_end": 52,
+          "lines": 7,
+          "sha256": "ffe327eefa16379a8d5f518917b9b02f81ce7f8eb760211dbe54849503465e4e",
+          "after_start": 46,
+          "after_end": 52,
+          "after_sha256": "ffe327eefa16379a8d5f518917b9b02f81ce7f8eb760211dbe54849503465e4e"
+        },
+        {
+          "name": "CompatibilityEditorKindUi",
+          "before_start": 54,
+          "before_end": 105,
+          "lines": 52,
+          "sha256": "b762b3371f21b6294493304f559919d7033bd4ceb11a77ccf50b83f9251aa971",
+          "after_start": 54,
+          "after_end": 105,
+          "after_sha256": "b762b3371f21b6294493304f559919d7033bd4ceb11a77ccf50b83f9251aa971"
+        },
+        {
+          "name": "ZyraCompatibilityDraft",
+          "before_start": 107,
+          "before_end": 361,
+          "lines": 255,
+          "sha256": "a401a2522a9d3f79d8feb4ec04d26a5e3b60b67f293a9ad42e268a8fcdcbac54",
+          "after_start": 107,
+          "after_end": 361,
+          "after_sha256": "a401a2522a9d3f79d8feb4ec04d26a5e3b60b67f293a9ad42e268a8fcdcbac54"
+        },
+        {
+          "name": "ZyraPreferenceQuickCheck",
+          "before_start": 363,
+          "before_end": 436,
+          "lines": 74,
+          "sha256": "9a4460da05ae7bb6372bb64d465de2ed47644322fe8c14bff61ca4835757ba59",
+          "after_start": 363,
+          "after_end": 436,
+          "after_sha256": "9a4460da05ae7bb6372bb64d465de2ed47644322fe8c14bff61ca4835757ba59"
+        },
+        {
+          "name": "ZyraSetupPreferenceLights",
+          "before_start": 438,
+          "before_end": 486,
+          "lines": 49,
+          "sha256": "0bc31bbc89779f713d020cca4d3094c97c9b1e59f7251fc69071569e87ad3f6a",
+          "after_start": 438,
+          "after_end": 486,
+          "after_sha256": "0bc31bbc89779f713d020cca4d3094c97c9b1e59f7251fc69071569e87ad3f6a"
+        },
+        {
+          "name": "_copyAnswerValue",
+          "before_start": 488,
+          "before_end": 499,
+          "lines": 12,
+          "sha256": "85d24fa6e59b8458d4afa114903f8402f95e86cec5330dec3b38b839bf140036",
+          "after_start": 488,
+          "after_end": 499,
+          "after_sha256": "85d24fa6e59b8458d4afa114903f8402f95e86cec5330dec3b38b839bf140036"
+        },
+        {
+          "name": "_CompatibilityPreviewOwner",
+          "before_start": 501,
+          "before_end": 562,
+          "lines": 62,
+          "sha256": "9b201d71f0b8b96f3122c9a71b1eab947eb896132fcec5bed8e6dc4b12382ad3",
+          "after_start": 501,
+          "after_end": 562,
+          "after_sha256": "9b201d71f0b8b96f3122c9a71b1eab947eb896132fcec5bed8e6dc4b12382ad3"
+        },
+        {
+          "name": "_editorCurrent",
+          "before_start": 564,
+          "before_end": 574,
+          "lines": 11,
+          "sha256": "29168f0a345411f4fad24a28a3d7da6f49665d725590f4f86daec862c86b3a88",
+          "after_start": 564,
+          "after_end": 574,
+          "after_sha256": "29168f0a345411f4fad24a28a3d7da6f49665d725590f4f86daec862c86b3a88"
+        },
+        {
+          "name": "_preferenceReadingLayout",
+          "before_start": 576,
+          "before_end": 578,
+          "lines": 3,
+          "sha256": "83da71c5e5a4a905da5d4622bf3ac1981804ff0dbdfe37bd779aceae4a2bda05",
+          "after_start": 576,
+          "after_end": 578,
+          "after_sha256": "83da71c5e5a4a905da5d4622bf3ac1981804ff0dbdfe37bd779aceae4a2bda05"
+        },
+        {
+          "name": "categoriesForKind",
+          "before_start": 580,
+          "before_end": 587,
+          "lines": 8,
+          "sha256": "f2d24ba0af2c56b5243a0851d82344a8ed899e56393bfff9de184f8f4d7089f8",
+          "after_start": 580,
+          "after_end": 587,
+          "after_sha256": "f2d24ba0af2c56b5243a0851d82344a8ed899e56393bfff9de184f8f4d7089f8"
+        },
+        {
+          "name": "CompatibilityEditorScreen",
+          "before_start": 589,
+          "before_end": 658,
+          "lines": 70,
+          "sha256": "250ebb66f7eab8738bc9f35aa816e74abad97e168431104ea99ba299fc27c0af",
+          "after_start": 589,
+          "after_end": 658,
+          "after_sha256": "250ebb66f7eab8738bc9f35aa816e74abad97e168431104ea99ba299fc27c0af"
+        },
+        {
+          "name": "_CompatibilityEditorScreenState",
+          "before_start": 660,
+          "before_end": 993,
+          "lines": 334,
+          "sha256": "7b093f2f584ebe854fdb0ba2173179e92cacd34f9ded9608f82d8c6f24871bdc",
+          "after_start": 660,
+          "after_end": 993,
+          "after_sha256": "7b093f2f584ebe854fdb0ba2173179e92cacd34f9ded9608f82d8c6f24871bdc"
+        },
+        {
+          "name": "_AnswerGroups",
+          "before_start": 995,
+          "before_end": 1041,
+          "lines": 47,
+          "sha256": "70cf011109131c95d79aea1a67e5549079d16eeeac8216c3edce4593b04eef22",
+          "after_start": 995,
+          "after_end": 1041,
+          "after_sha256": "70cf011109131c95d79aea1a67e5549079d16eeeac8216c3edce4593b04eef22"
+        },
+        {
+          "name": "_AnswerCategoryEditor",
+          "before_start": 1043,
+          "before_end": 1056,
+          "lines": 14,
+          "sha256": "5bcb7f6e3e34d214f46da91d867e65931275fcab5b121f5d0145e8fb82c9bb3e",
+          "after_start": 1043,
+          "after_end": 1056,
+          "after_sha256": "5bcb7f6e3e34d214f46da91d867e65931275fcab5b121f5d0145e8fb82c9bb3e"
+        },
+        {
+          "name": "_AnswerCategoryEditorState",
+          "before_start": 1058,
+          "before_end": 1099,
+          "lines": 42,
+          "sha256": "a415cc89015c341b80244b00a4f86d93e049eca51a2f7ac3c81e861a325c723d",
+          "after_start": 1058,
+          "after_end": 1099,
+          "after_sha256": "a415cc89015c341b80244b00a4f86d93e049eca51a2f7ac3c81e861a325c723d"
+        },
+        {
+          "name": "_AnswerQuestionEditor",
+          "before_start": 1101,
+          "before_end": 1114,
+          "lines": 14,
+          "sha256": "e32a8d12b7e9d7fdfaf064ccf57e879da071f19766bcd828cd503a173e501463",
+          "after_start": 1101,
+          "after_end": 1114,
+          "after_sha256": "e32a8d12b7e9d7fdfaf064ccf57e879da071f19766bcd828cd503a173e501463"
+        },
+        {
+          "name": "_AnswerQuestionEditorState",
+          "before_start": 1116,
+          "before_end": 1154,
+          "lines": 39,
+          "sha256": "56aa531ea7ee4eb2be403cbdd90ac039e9b28b41188a960004932332d2129751",
+          "after_start": 1116,
+          "after_end": 1154,
+          "after_sha256": "56aa531ea7ee4eb2be403cbdd90ac039e9b28b41188a960004932332d2129751"
+        },
+        {
+          "name": "_PreferenceGroups",
+          "before_start": 1156,
+          "before_end": 1179,
+          "lines": 24,
+          "sha256": "dc58575dcf32c2cdeeebd44f70e4b9f1642a667db618dcb4d0dda941e63babf1",
+          "after_start": 1156,
+          "after_end": 1179,
+          "after_sha256": "dc58575dcf32c2cdeeebd44f70e4b9f1642a667db618dcb4d0dda941e63babf1"
+        },
+        {
+          "name": "_PreferenceGroupsState",
+          "before_start": 1181,
+          "before_end": 1269,
+          "lines": 89,
+          "sha256": "a0828de2356669587e63fd5fbbb489fdca64d4cc794791c0e3119c92bdc542d1",
+          "after_start": 1181,
+          "after_end": 1269,
+          "after_sha256": "a0828de2356669587e63fd5fbbb489fdca64d4cc794791c0e3119c92bdc542d1"
+        },
+        {
+          "name": "_PreferenceCategoryEditor",
+          "before_start": 1271,
+          "before_end": 1289,
+          "lines": 19,
+          "sha256": "6e8f6e90ff51586a7bdcd0563e43449590f9ec5e554209e9a371a52b75560f89",
+          "after_start": 1271,
+          "after_end": 1289,
+          "after_sha256": "6e8f6e90ff51586a7bdcd0563e43449590f9ec5e554209e9a371a52b75560f89"
+        },
+        {
+          "name": "_PreferenceCategoryEditorState",
+          "before_start": 1291,
+          "before_end": 1382,
+          "lines": 92,
+          "sha256": "e350f3417adc7219ed3acb7d2732148b98733a6f3ceaee9a828a36ee968ff9b4",
+          "after_start": 1291,
+          "after_end": 1382,
+          "after_sha256": "e350f3417adc7219ed3acb7d2732148b98733a6f3ceaee9a828a36ee968ff9b4"
+        },
+        {
+          "name": "_openPreferenceQuestion",
+          "before_start": 1384,
+          "before_end": 1411,
+          "lines": 28,
+          "sha256": "fe854b23aa5f2c3a57d20e2c31e36430b8ce46db25218f917c143f0b70ef780f",
+          "after_start": 1384,
+          "after_end": 1411,
+          "after_sha256": "fe854b23aa5f2c3a57d20e2c31e36430b8ce46db25218f917c143f0b70ef780f"
+        },
+        {
+          "name": "_PreferenceEditResult",
+          "before_start": 1413,
+          "before_end": 1418,
+          "lines": 6,
+          "sha256": "05e81e04e82a48aa47d35bb350872b849754e6fc3053413d3f6652ffa6f6e2d8",
+          "after_start": 1413,
+          "after_end": 1418,
+          "after_sha256": "05e81e04e82a48aa47d35bb350872b849754e6fc3053413d3f6652ffa6f6e2d8"
+        },
+        {
+          "name": "_PreferenceQuestionEditor",
+          "before_start": 1420,
+          "before_end": 1438,
+          "lines": 19,
+          "sha256": "1a0e50841246202107f9db8df85d9fbe037c6fd3029753ca41a460196273001e",
+          "after_start": 1420,
+          "after_end": 1438,
+          "after_sha256": "1a0e50841246202107f9db8df85d9fbe037c6fd3029753ca41a460196273001e"
+        },
+        {
+          "name": "_PreferenceQuestionEditorState",
+          "before_start": 1440,
+          "before_end": 1592,
+          "lines": 153,
+          "sha256": "a210e478bc0c412de7d8a5cf540acbc95f4a958356df11589952ce75f5034e10",
+          "after_start": 1440,
+          "after_end": 1592,
+          "after_sha256": "a210e478bc0c412de7d8a5cf540acbc95f4a958356df11589952ce75f5034e10"
+        },
+        {
+          "name": "_HardRequirementsEditor",
+          "before_start": 1594,
+          "before_end": 1693,
+          "lines": 100,
+          "sha256": "f9536537dfd35e84423eac507fb5f315214022ac1386593dfb386f0bc280b267",
+          "after_start": 1594,
+          "after_end": 1693,
+          "after_sha256": "f9536537dfd35e84423eac507fb5f315214022ac1386593dfb386f0bc280b267"
+        },
+        {
+          "name": "_HardQuestionCard",
+          "before_start": 1695,
+          "before_end": 1754,
+          "lines": 60,
+          "sha256": "dc642ac13872c8568674cc2f2bb2f0292b84012c30be975bb717b3953fc52566",
+          "after_start": 1695,
+          "after_end": 1754,
+          "after_sha256": "dc642ac13872c8568674cc2f2bb2f0292b84012c30be975bb717b3953fc52566"
+        },
+        {
+          "name": "_quickCheckInk",
+          "before_start": 1756,
+          "before_end": 1756,
+          "lines": 1,
+          "sha256": "ec78247020d31d04475ed8f400fa74065942e6ed10d63eeede9f8d5e6ea6aaf1",
+          "after_start": 1756,
+          "after_end": 1756,
+          "after_sha256": "ec78247020d31d04475ed8f400fa74065942e6ed10d63eeede9f8d5e6ea6aaf1"
+        },
+        {
+          "name": "_QuickCheckCard",
+          "before_start": 1758,
+          "before_end": 1831,
+          "lines": 74,
+          "sha256": "18f84e8151f9d036cddbab8f03b706b586eb1b4d5057328c639b6f8a4fb50b53",
+          "after_start": 1758,
+          "after_end": 1831,
+          "after_sha256": "18f84e8151f9d036cddbab8f03b706b586eb1b4d5057328c639b6f8a4fb50b53"
+        },
+        {
+          "name": "_MeaningCard",
+          "before_start": 1833,
+          "before_end": 1868,
+          "lines": 36,
+          "sha256": "2cb7444336f6eafe679eea51fdb5035fe21e5c592b78db836cc8b8868434516f",
+          "after_start": 1833,
+          "after_end": 1868,
+          "after_sha256": "2cb7444336f6eafe679eea51fdb5035fe21e5c592b78db836cc8b8868434516f"
+        },
+        {
+          "name": "_LightMeaning",
+          "before_start": 1870,
+          "before_end": 1888,
+          "lines": 19,
+          "sha256": "d66c6ed8cbf687112c70ccb91be6116935e236fc5e2a71189a3473f576130e88",
+          "after_start": 1870,
+          "after_end": 1888,
+          "after_sha256": "d66c6ed8cbf687112c70ccb91be6116935e236fc5e2a71189a3473f576130e88"
+        },
+        {
+          "name": "_CategoryDoor",
+          "before_start": 1890,
+          "before_end": 1968,
+          "lines": 79,
+          "sha256": "870b9362db08896d874a3e762b6d545aec64ec8de73e6dff082cbac84c0ada7d",
+          "after_start": 1890,
+          "after_end": 1968,
+          "after_sha256": "870b9362db08896d874a3e762b6d545aec64ec8de73e6dff082cbac84c0ada7d"
+        },
+        {
+          "name": "_QuestionDoor",
+          "before_start": 1970,
+          "before_end": 2040,
+          "lines": 71,
+          "sha256": "d5501040958ce2ab6843be86713df2b06e6d5ad1c01e2def4a0f7b2ea8d3324d",
+          "after_start": 1970,
+          "after_end": 2040,
+          "after_sha256": "d5501040958ce2ab6843be86713df2b06e6d5ad1c01e2def4a0f7b2ea8d3324d"
+        },
+        {
+          "name": "_EditorScaffold",
+          "before_start": 2042,
+          "before_end": 2154,
+          "lines": 113,
+          "sha256": "c29067d6f9e001ba2ae03b8e0d142b43107fc97c7bd14b0e79c05d0bdcaef562",
+          "after_start": 2042,
+          "after_end": 2154,
+          "after_sha256": "c29067d6f9e001ba2ae03b8e0d142b43107fc97c7bd14b0e79c05d0bdcaef562"
+        },
+        {
+          "name": "_BottomSave",
+          "before_start": 2156,
+          "before_end": 2198,
+          "lines": 43,
+          "sha256": "87ff18140cd5e8b445484ebf47d1840a5ffb0ab05adfbe899c6eeaa2938dd833",
+          "after_start": 2156,
+          "after_end": 2198,
+          "after_sha256": "87ff18140cd5e8b445484ebf47d1840a5ffb0ab05adfbe899c6eeaa2938dd833"
+        },
+        {
+          "name": "_FooterFadePainter",
+          "before_start": 2200,
+          "before_end": 2221,
+          "lines": 22,
+          "sha256": "64e07032204595d50c462490ff760600506d503ad7f7defddd1f00df1dfd6c03",
+          "after_start": 2200,
+          "after_end": 2221,
+          "after_sha256": "64e07032204595d50c462490ff760600506d503ad7f7defddd1f00df1dfd6c03"
+        },
+        {
+          "name": "_answerLabel",
+          "before_start": 2223,
+          "before_end": 2227,
+          "lines": 5,
+          "sha256": "a98bbc72ac8a6de664a48e51fb48bdf534ffaad69aa407ab5efac92d82defcdd",
+          "after_start": 2223,
+          "after_end": 2227,
+          "after_sha256": "a98bbc72ac8a6de664a48e51fb48bdf534ffaad69aa407ab5efac92d82defcdd"
+        },
+        {
+          "name": "_asStringSet",
+          "before_start": 2229,
+          "before_end": 2233,
+          "lines": 5,
+          "sha256": "6ac7ca15c27a437c274e07ca4aacc52d1769e38142b300f9e06acfed81fb9915",
+          "after_start": 2229,
+          "after_end": 2233,
+          "after_sha256": "6ac7ca15c27a437c274e07ca4aacc52d1769e38142b300f9e06acfed81fb9915"
+        },
+        {
+          "name": "_preferenceCategoryStatus",
+          "before_start": 2235,
+          "before_end": 2249,
+          "lines": 15,
+          "sha256": "4998f03c8dd10a1778a40a5b2837c15560e458a420e5f75f4fe57288eae02303",
+          "after_start": 2235,
+          "after_end": 2249,
+          "after_sha256": "4998f03c8dd10a1778a40a5b2837c15560e458a420e5f75f4fe57288eae02303"
+        }
+      ],
+      "tail_sha256": "48f244f873c65f0de0b42637e6a16a8ad01c9c7d53ec0a34dc479c6a0dd7d3d4",
+      "body_exact": true
+    },
+    {
+      "old": "SOURCE/lib/screens/profile/edit_profile_screen.dart",
+      "new": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "before_lines": 728,
+      "moved_declaration_lines": 697,
+      "moved_tail_lines": 701,
+      "left_lines": 1,
+      "new_lines": 728,
+      "declarations": [
+        {
+          "name": "ZyraCompatibilityEditorRepository",
+          "before_start": 28,
+          "before_end": 34,
+          "lines": 7,
+          "sha256": "4c89c07d224a693c8723a24a639a29b5f811d2643156257040d648235083c76c",
+          "after_start": 28,
+          "after_end": 34,
+          "after_sha256": "4c89c07d224a693c8723a24a639a29b5f811d2643156257040d648235083c76c"
+        },
+        {
+          "name": "ZyraPreferenceQuickCheckRepository",
+          "before_start": 36,
+          "before_end": 44,
+          "lines": 9,
+          "sha256": "1a498c11340d8b87fcefdc551c34f86c63b9b19d368a48c8ada0e726907a98f4",
+          "after_start": 36,
+          "after_end": 44,
+          "after_sha256": "1a498c11340d8b87fcefdc551c34f86c63b9b19d368a48c8ada0e726907a98f4"
+        },
+        {
+          "name": "_ServerCompatibilityEditorRepository",
+          "before_start": 46,
+          "before_end": 146,
+          "lines": 101,
+          "sha256": "bf219f95e3ae5674c5ccf14fe655f84fbab7f82a658a563e2bad1a748cb10133",
+          "after_start": 46,
+          "after_end": 146,
+          "after_sha256": "bf219f95e3ae5674c5ccf14fe655f84fbab7f82a658a563e2bad1a748cb10133"
+        },
+        {
+          "name": "EditProfileScreen",
+          "before_start": 148,
+          "before_end": 201,
+          "lines": 54,
+          "sha256": "c840cc24b77da6904ac9e0a632377aed43f73f2ff3d0ada2930b3ac7a5411c53",
+          "after_start": 148,
+          "after_end": 201,
+          "after_sha256": "c840cc24b77da6904ac9e0a632377aed43f73f2ff3d0ada2930b3ac7a5411c53"
+        },
+        {
+          "name": "_EditProfileScreenState",
+          "before_start": 203,
+          "before_end": 728,
+          "lines": 526,
+          "sha256": "802f8c7637db030391eb8d3c7a4fc74f84a443aff5cd9ab6e51ff30180bfbe9a",
+          "after_start": 203,
+          "after_end": 728,
+          "after_sha256": "802f8c7637db030391eb8d3c7a4fc74f84a443aff5cd9ab6e51ff30180bfbe9a"
+        }
+      ],
+      "tail_sha256": "9935ee142fe14a6b3b4a9e6ff61cfbccee6e650b0216e6d662bac283a269f2f9",
+      "body_exact": true
+    },
+    {
+      "old": "SOURCE/lib/screens/profile/my_profile_preview_screen.dart",
+      "new": "SOURCE/lib/dev/zyra_planned_my_profile_preview_screen.dart",
+      "before_lines": 604,
+      "moved_declaration_lines": 574,
+      "moved_tail_lines": 576,
+      "left_lines": 1,
+      "new_lines": 604,
+      "declarations": [
+        {
+          "name": "MyProfilePreviewScreen",
+          "before_start": 29,
+          "before_end": 82,
+          "lines": 54,
+          "sha256": "386586bbc48f97965734b3e232a6e740c7c904acdd666807ca112b7fa7ffbaad",
+          "after_start": 29,
+          "after_end": 82,
+          "after_sha256": "386586bbc48f97965734b3e232a6e740c7c904acdd666807ca112b7fa7ffbaad"
+        },
+        {
+          "name": "_MyProfilePreviewScreenState",
+          "before_start": 84,
+          "before_end": 586,
+          "lines": 503,
+          "sha256": "7a24c7c74791a66532877fb9299e0662af6e32d27e332df799d0496a69193ba0",
+          "after_start": 84,
+          "after_end": 586,
+          "after_sha256": "7a24c7c74791a66532877fb9299e0662af6e32d27e332df799d0496a69193ba0"
+        },
+        {
+          "name": "_OwnProfileEmptyPhoto",
+          "before_start": 588,
+          "before_end": 604,
+          "lines": 17,
+          "sha256": "fb852998779cccb178fa50b1d1e304fe7b5129a8c4cd441c7cbbd2faa3a99199",
+          "after_start": 588,
+          "after_end": 604,
+          "after_sha256": "fb852998779cccb178fa50b1d1e304fe7b5129a8c4cd441c7cbbd2faa3a99199"
+        }
+      ],
+      "tail_sha256": "fb9e8ca19c01603da908a3c5b058c0e3f509d8e75d22088e3e5b773ece3b940a",
+      "body_exact": true
+    }
+  ],
+  "owned_source_files": [
+    "SOURCE/lib/screens/profile/compatibility_editors.dart",
+    "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+    "SOURCE/lib/screens/profile/edit_profile_screen.dart",
+    "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+    "SOURCE/lib/screens/profile/my_profile_preview_screen.dart",
+    "SOURCE/lib/dev/zyra_planned_my_profile_preview_screen.dart",
+    "SOURCE/lib/dev/zyra_signup_preferences_preview.dart",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+    "SOURCE/lib/dev/zyra_request_account_session.dart",
+    "SOURCE/test/zyra_profile_video_view_test.dart",
+    "SOURCE/test/zyra_developer_panel_entry_test.dart",
+    "SOURCE/test/edit_profile_truth_test.dart",
+    "SOURCE/test/one_journey_back_button_preview_test.dart",
+    "SOURCE/test/line121_preference_setup_test.dart",
+    "SOURCE/test/profile_photo_aperture_test.dart",
+    "SOURCE/test/one_journey_resume_checkpoint_test.dart",
+    "SOURCE/test/profile_preview_test.dart",
+    "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+    "SOURCE/test/compatibility_editor_opening_owner_test.dart",
+    "SOURCE/test/one_journey_pull_down_routes_test.dart",
+    "SOURCE/test/compatibility_editors_test.dart",
+    "SOURCE/test/edit_profile_support_destination_test.dart",
+    "SOURCE/test/founder_launch_style_test.dart",
+    "SOURCE/test/line139_profile_edit_session_test.dart",
+    "SOURCE/test/lock15_quick_access_and_swipe_test.dart",
+    "SOURCE/test/line121_signup_account_session_test.dart",
+    "SOURCE/test/retained_profile_editor_reuse_test.dart",
+    "SOURCE/test/retained_account_routes_test.dart",
+    "SOURCE/test/own_profile_browse_preview_test.dart",
+    "SOURCE/test/request_page_options_context_test.dart",
+    "SOURCE/test/retained_photo_editor_reuse_test.dart",
+    "SOURCE/test/edit_profile_owner_safety_test.dart",
+    "SOURCE/test/visual/lock15_focus_capture_test.dart",
+    "SOURCE/test/visual/line92_preference_quick_check_test.dart",
+    "SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart",
+    "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+    "SOURCE/test/visual/line121_signup_capture_test.dart",
+    "SOURCE/test/visual/lock10_filters_capture_test.dart",
+    "SOURCE/test/visual/line92_result_quick_check_test.dart",
+    "SOURCE/test/visual/line126_remaining_routes_test.dart",
+    "SOURCE/test/visual/line126_coverage_entry_routes_test.dart",
+    "SOURCE/test/visual/zyra_retained_account_reuse_visual_test.dart"
+  ],
+  "test_import_users": [
+    "test/zyra_profile_video_view_test.dart",
+    "test/zyra_developer_panel_entry_test.dart",
+    "test/edit_profile_truth_test.dart",
+    "test/one_journey_back_button_preview_test.dart",
+    "test/line121_preference_setup_test.dart",
+    "test/profile_photo_aperture_test.dart",
+    "test/one_journey_resume_checkpoint_test.dart",
+    "test/profile_preview_test.dart",
+    "test/profile_history_sdk_lifetime_test.dart",
+    "test/compatibility_editor_opening_owner_test.dart",
+    "test/one_journey_pull_down_routes_test.dart",
+    "test/compatibility_editors_test.dart",
+    "test/edit_profile_support_destination_test.dart",
+    "test/founder_launch_style_test.dart",
+    "test/line139_profile_edit_session_test.dart",
+    "test/lock15_quick_access_and_swipe_test.dart",
+    "test/line121_signup_account_session_test.dart",
+    "test/retained_profile_editor_reuse_test.dart",
+    "test/retained_account_routes_test.dart",
+    "test/own_profile_browse_preview_test.dart",
+    "test/request_page_options_context_test.dart",
+    "test/retained_photo_editor_reuse_test.dart",
+    "test/edit_profile_owner_safety_test.dart",
+    "test/visual/lock15_focus_capture_test.dart",
+    "test/visual/line92_preference_quick_check_test.dart",
+    "test/visual/lock22_v4_settings_edit_profile_test.dart",
+    "test/visual/line139_edit_profile_capture_test.dart",
+    "test/visual/line121_signup_capture_test.dart",
+    "test/visual/lock10_filters_capture_test.dart",
+    "test/visual/line92_result_quick_check_test.dart",
+    "test/visual/line126_remaining_routes_test.dart",
+    "test/visual/line126_coverage_entry_routes_test.dart",
+    "test/visual/zyra_retained_account_reuse_visual_test.dart"
+  ],
+  "all_declarations_exact": true,
+  "no_planned_old_origin_imports": true,
+  "planned_old_import_search": [],
+  "forwarding": "Full public export in each old file; toast callers journey_flow_screen and profile_unlock_screen retain import show semantics. CompatibilityEditorKindUi stays exported. No private name made public.",
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 198,722 lines in 388 files |\n| Developer and preview code inside it | 69,230 lines in 107 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,554 lines in 679 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 198,725 lines in 391 files |\n| Developer and preview code inside it | 72,811 lines in 110 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,554 lines in 679 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n",
+  "line_delta": "Old files2249+728+604; new libraries2249+728+604. Three old export facades add3 lines. All3 declaration tails and import line counts/gaps unchanged; 6 dev caller import lines and42 test import lines rebased, no line-count change. Founder filename glob excludes new planned names; classifier unchanged.",
+  "preservation_baseline": {
+    "intake_timestamp": "2026-12-01T11:46:23.571261+00:00",
+    "protected_file_count": 7657,
+    "protected_hash_manifest_sha256": "928c8ca4e90a083a32c4ea81111bdd09b084605c68ab71abdb4c164db4c42a3c",
+    "index_manifest_sha256": "62031342a3173f83e7ce801747b5f26ac41245c84c3db1bea649815e6fe23caa",
+    "unrelated_index_entries": 9202,
+    "artifact_file_count": 31834,
+    "artifact_manifest_sha256": "58a8daa2ec9e8570d2a7c11ad490c9b4adf3c84b6c8ea02bf6db1af30df0230c",
+    "includes": "Tracked SOURCE/.github/prior evidence plus607 inherited dirty paths; additional test/build/prior-evidence PNG/JSON artifacts including ignored captures. No source or compiled-app backups."
+  },
+  "ignored_runtime_audit_outputs": {
+    "count": 22,
+    "paths": [
+      "SOURCE/build/line155/audit/j07_basic_375_10.json",
+      "SOURCE/build/line155/audit/j02_sara_430_13.json",
+      "SOURCE/build/line155/audit/j03_aisha_430_10.json",
+      "SOURCE/build/line155/audit/j04_free_375_10.json",
+      "SOURCE/build/line155/audit/j05_maryam_375_13.json",
+      "SOURCE/build/line155/audit/j07_basic_430_10.json",
+      "SOURCE/build/line155/audit/j02_sara_375_13.json",
+      "SOURCE/build/line155/audit/j07_basic_375_13_plans.json",
+      "SOURCE/build/line155/audit/j03_aisha_375_10.json",
+      "SOURCE/build/line155/audit/j05_maryam_430_13.json",
+      "SOURCE/build/line155/audit/j04_free_430_10.json",
+      "SOURCE/build/line155/audit/j07_basic_375_13_actions.json",
+      "SOURCE/build/line155/audit/j05_maryam_430_10.json",
+      "SOURCE/build/line155/audit/j04_free_430_13.json",
+      "SOURCE/build/line155/audit/j02_sara_375_10.json",
+      "SOURCE/build/line155/audit/j03_aisha_375_13.json",
+      "SOURCE/build/line155/audit/j07_basic_430_13.json",
+      "SOURCE/build/line155/audit/j04_free_375_13.json",
+      "SOURCE/build/line155/audit/j05_maryam_375_10.json",
+      "SOURCE/build/line155/audit/j02_sara_430_10.json",
+      "SOURCE/build/line155/audit/j03_aisha_430_13.json",
+      "SOURCE/build/line155/audit/j07_basic_375_13.json"
+    ],
+    "preserved_artifacts": 31812,
+    "png_hashes_preserved": 9101,
+    "published_evidence_unchanged": true,
+    "explanation": "Existing zyra_developer_panel_entry_test.dart line155Frame writes ignored audit JSON unconditionally at2531-2549. line155StableRaster includes per-run identityHashCode values, so scratch hash differs each run even with identical source. PNG write remains guarded by existing ZYRA_LINE155_CAPTURE false."
+  },
+  "source_commit": "6ae0765bb19cf0ba7d95629890fe577dfab8d043",
+  "no_planned_old_origin_imports_search": {
+    "command": "rg -n '^\\s*(import|export) .*screens/profile/(compatibility_editors|edit_profile_screen|my_profile_preview_screen)\\.dart' SOURCE/lib/dev SOURCE/test",
+    "exit": 1,
+    "matches": 0
+  },
+  "owned_source_file_hashes": [
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "sha256": "2b4acc69432add0cdf8b136c88aed676714b123620fd87094342c4c51ffcf2f3"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "sha256": "e70d74559b86f27659bdfff65673c303abc5d3b80c257286663589e1a431da0d"
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/edit_profile_screen.dart",
+      "sha256": "6763514e747393a22f96d4033c8cc1acdacb8cdf8027c780834b613955551e09"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "sha256": "070eb88bf9f465a7c6ed4f840d714c25136c0aa1148f52df82bfda4f5bd4bcb4"
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/my_profile_preview_screen.dart",
+      "sha256": "88d29d66d88c64c226ad35e94f81d1c7f68865ebfe6151598b02dec28ea93f84"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_my_profile_preview_screen.dart",
+      "sha256": "f85abce7a6edc7efba1804028d0129c67f9e74150b0a91e39e9cd599c99dbc7f"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preferences_preview.dart",
+      "sha256": "54d1835d85d8ac6dba25e909fdd458df6a179db2ad25e6cefa556ece828389ea"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "626ec03470b5b0ab2d78e44be066992d12371b0de4af432ca7a55ecc99117067"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_request_account_session.dart",
+      "sha256": "4562167bd52d64d0359afe425a95a62ef512e56beb8cfe72953bdce187e47f4b"
+    },
+    {
+      "path": "SOURCE/test/zyra_profile_video_view_test.dart",
+      "sha256": "26186dbccf3809c58bd04d707dab1a93f3232dc5823dc780686dcb8867d66834"
+    },
+    {
+      "path": "SOURCE/test/zyra_developer_panel_entry_test.dart",
+      "sha256": "939fdb261fddd7cf8a4eb80fd69420a3db1e06b82bf915101d510d4985a0d4ba"
+    },
+    {
+      "path": "SOURCE/test/edit_profile_truth_test.dart",
+      "sha256": "48d718bc02e0686e698d71c8ef71c8276c15fa0bfff1d0373ee448b7c2262409"
+    },
+    {
+      "path": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "sha256": "d690fb483abc4e2980df5c5f082da7136a4a65cccc695cf24cf98003a1ab35ad"
+    },
+    {
+      "path": "SOURCE/test/line121_preference_setup_test.dart",
+      "sha256": "00e32fb8f42a7f20b07770a09e27479acab25d53b585fda607ec2b700df85bf1"
+    },
+    {
+      "path": "SOURCE/test/profile_photo_aperture_test.dart",
+      "sha256": "13b71af602f46823606272fd7984065da2d3c8f6c6e4f5c9a5fc4d2277881d20"
+    },
+    {
+      "path": "SOURCE/test/one_journey_resume_checkpoint_test.dart",
+      "sha256": "80e25c3ca05acf69a16ac6ea89703d9e21b2bf29941f019e6ec4dd8cfe77803f"
+    },
+    {
+      "path": "SOURCE/test/profile_preview_test.dart",
+      "sha256": "f6411edd4d6c6ca038a96026fb73010e50c21c7bc7771396306df32ef3a46121"
+    },
+    {
+      "path": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "sha256": "66fd1769fe9405d7ee8e93a00845c8912a1e87a7c6024e056696e6972499b013"
+    },
+    {
+      "path": "SOURCE/test/compatibility_editor_opening_owner_test.dart",
+      "sha256": "f09783ec96bb4af0427647aa7e550c06852e6f378ecffe169471a94fdc0de729"
+    },
+    {
+      "path": "SOURCE/test/one_journey_pull_down_routes_test.dart",
+      "sha256": "ac404cc2926efe7013ef281beabee82601410a6f98f398dc7a37f67107ac39ee"
+    },
+    {
+      "path": "SOURCE/test/compatibility_editors_test.dart",
+      "sha256": "bca8d41c97e8629d92d63d0adbcb4ba1710064e24f9f8230f4cfc5c21f3cb1b1"
+    },
+    {
+      "path": "SOURCE/test/edit_profile_support_destination_test.dart",
+      "sha256": "1210720bb384d2540759ba64c3dec342d06fb6b3c886fe3c8962ae4cc45fcbb5"
+    },
+    {
+      "path": "SOURCE/test/founder_launch_style_test.dart",
+      "sha256": "3542ddff8d523f01a270182f40a64e7d15968b9549ea865a3a3c02deef9955ca"
+    },
+    {
+      "path": "SOURCE/test/line139_profile_edit_session_test.dart",
+      "sha256": "e82a0a9beeb67086f4fedab680f931c465258611f0900eb890fa4fa629d5ca3c"
+    },
+    {
+      "path": "SOURCE/test/lock15_quick_access_and_swipe_test.dart",
+      "sha256": "6c5507cb472344d66bff57690a7f274da1f34836136d4c4567565b61b86bd67a"
+    },
+    {
+      "path": "SOURCE/test/line121_signup_account_session_test.dart",
+      "sha256": "1b8869c8ca08ae8e9e5eba60a765ad97590827d93239cb891ddeddfcea34eeae"
+    },
+    {
+      "path": "SOURCE/test/retained_profile_editor_reuse_test.dart",
+      "sha256": "625485a48acd71b6bd652c245673092adfb66cfed887afc5b1d717e12adf3e87"
+    },
+    {
+      "path": "SOURCE/test/retained_account_routes_test.dart",
+      "sha256": "990d780c0e02d88bbb66faa0a403876154ca9ff78f66057e24f36a32ee0edaf4"
+    },
+    {
+      "path": "SOURCE/test/own_profile_browse_preview_test.dart",
+      "sha256": "9272ef61ed3289a6e905af8739decacd3ab8d388f04cf780ca23307506699c59"
+    },
+    {
+      "path": "SOURCE/test/request_page_options_context_test.dart",
+      "sha256": "aff26faac387828f919a7e506abeebbed9a1253770b2588e232093403ffef140"
+    },
+    {
+      "path": "SOURCE/test/retained_photo_editor_reuse_test.dart",
+      "sha256": "6de02a5161c1d52efd0d18a7b08e328ea4976eda1064884cfab3c03af909f799"
+    },
+    {
+      "path": "SOURCE/test/edit_profile_owner_safety_test.dart",
+      "sha256": "458972c9e8d79cdb0259a3bcb160bb450cfb3e8463fc3e71eda9e0dd9983bec9"
+    },
+    {
+      "path": "SOURCE/test/visual/lock15_focus_capture_test.dart",
+      "sha256": "69883184c9179394eff33ca60df90bb5e73181879f75d601e6fcc1d1d044498c"
+    },
+    {
+      "path": "SOURCE/test/visual/line92_preference_quick_check_test.dart",
+      "sha256": "81ceb1010e7d4d7beaf4d434ddb8e1e0084129944ba2c7071f8926a18b49531c"
+    },
+    {
+      "path": "SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart",
+      "sha256": "cf8c239bb9ff80638f1a22a40809f9667c2ca16c212e65c7626a5bd713cc97b0"
+    },
+    {
+      "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "sha256": "6ed48a5123f23fa04638aa7c58471314ba1170e3246e161ef906d65e736134c0"
+    },
+    {
+      "path": "SOURCE/test/visual/line121_signup_capture_test.dart",
+      "sha256": "e8a50ba36066ac461db67a02151a03069b4f40e1c18307c28dc8afec3697c74f"
+    },
+    {
+      "path": "SOURCE/test/visual/lock10_filters_capture_test.dart",
+      "sha256": "7689c5629a34fd667e2abb3a8406efbd0937178c4210a44ad4b392a64dc2c151"
+    },
+    {
+      "path": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+      "sha256": "e7dff01b1ffb42473a7c4e694e462dc6c9b478f2bd0b223bb52eef604b1935a7"
+    },
+    {
+      "path": "SOURCE/test/visual/line126_remaining_routes_test.dart",
+      "sha256": "668400d6b1d67b0596ab291ed5a4b5d621d456ba031a603ecbf94369624d2c3b"
+    },
+    {
+      "path": "SOURCE/test/visual/line126_coverage_entry_routes_test.dart",
+      "sha256": "203e9de153a2764f86075d4966a518ae767534c4a1585705fc2c16b389f2487e"
+    },
+    {
+      "path": "SOURCE/test/visual/zyra_retained_account_reuse_visual_test.dart",
+      "sha256": "678a0df6194a0d3f17884d8121866e898c0e68fbc9519ed0acf64e095742e5d5"
+    }
+  ]
+}

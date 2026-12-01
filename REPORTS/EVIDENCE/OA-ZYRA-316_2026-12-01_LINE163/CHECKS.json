@@ -1,0 +1,739 @@
+{
+  "baseline": "b19a0068dd5ce4a2b7a5f966d4e5a0db083f76ff",
+  "protected_driver": {
+    "sdk": "3.44.2",
+    "pins": 5,
+    "execDenial": "PASS",
+    "nestedExecDenial": "PASS",
+    "policySha256": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d"
+  },
+  "analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "exit": 0,
+    "seconds": 17.0,
+    "issues": 0
+  },
+  "focused_suites": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--reporter",
+      "json",
+      "--dart-define=ZYRA_BASELINE_COMPARE_ONLY=true",
+      "test/zyra_profile_video_view_test.dart",
+      "test/zyra_developer_panel_entry_test.dart",
+      "test/edit_profile_truth_test.dart",
+      "test/one_journey_back_button_preview_test.dart",
+      "test/line121_preference_setup_test.dart",
+      "test/profile_photo_aperture_test.dart",
+      "test/one_journey_resume_checkpoint_test.dart",
+      "test/profile_preview_test.dart",
+      "test/profile_history_sdk_lifetime_test.dart",
+      "test/compatibility_editor_opening_owner_test.dart",
+      "test/one_journey_pull_down_routes_test.dart",
+      "test/compatibility_editors_test.dart",
+      "test/edit_profile_support_destination_test.dart",
+      "test/founder_launch_style_test.dart",
+      "test/line139_profile_edit_session_test.dart",
+      "test/lock15_quick_access_and_swipe_test.dart",
+      "test/line121_signup_account_session_test.dart",
+      "test/retained_profile_editor_reuse_test.dart",
+      "test/retained_account_routes_test.dart",
+      "test/own_profile_browse_preview_test.dart",
+      "test/request_page_options_context_test.dart",
+      "test/retained_photo_editor_reuse_test.dart",
+      "test/edit_profile_owner_safety_test.dart",
+      "test/visual/lock15_focus_capture_test.dart",
+      "test/visual/line92_preference_quick_check_test.dart",
+      "test/visual/lock22_v4_settings_edit_profile_test.dart",
+      "test/visual/line139_edit_profile_capture_test.dart",
+      "test/visual/line121_signup_capture_test.dart",
+      "test/visual/lock10_filters_capture_test.dart",
+      "test/visual/line92_result_quick_check_test.dart",
+      "test/visual/zyra_retained_account_reuse_visual_test.dart"
+    ],
+    "hosted_only": [
+      "test/visual/line126_coverage_entry_routes_test.dart",
+      "test/visual/line126_remaining_routes_test.dart"
+    ],
+    "passed": 494,
+    "skipped_existing": [
+      "LOCK45 bounded four-master rendered replay 430.0 scale 1.0",
+      "LOCK45 bounded four-master rendered replay 430.0 scale 1.3",
+      "LOCK45 bounded four-master rendered replay 375.0 scale 1.0",
+      "LOCK45 bounded four-master rendered replay 375.0 scale 1.3",
+      "line121 real presenter s01_splash (variant: TargetPlatform.iOS)",
+      "line121 real presenter s02_welcome__iphone_apple_first (variant: TargetPlatform.iOS)",
+      "line121 real presenter s03_welcome__android_google_first (variant: TargetPlatform.android)",
+      "line121 real presenter s04_role__seeker_card (variant: TargetPlatform.iOS)",
+      "line121 real presenter s05_role__guardian_card (variant: TargetPlatform.iOS)",
+      "line121 real presenter s06_name__filled_from_apple (variant: TargetPlatform.iOS)",
+      "line121 real presenter s07_name__empty_error (variant: TargetPlatform.iOS)",
+      "line121 real presenter s08_dob__empty (variant: TargetPlatform.iOS)",
+      "line121 real presenter s09_dob__filled (variant: TargetPlatform.iOS)",
+      "line121 real presenter s10_dob__year_error (variant: TargetPlatform.iOS)",
+      "line121 real presenter s11_dob__under_18 (variant: TargetPlatform.iOS)",
+      "line121 real presenter s12_gender__none (variant: TargetPlatform.iOS)",
+      "line121 real presenter s13_gender__male_chosen (variant: TargetPlatform.iOS)",
+      "line121 real presenter s14_location__empty (variant: TargetPlatform.iOS)",
+      "line121 real presenter s15_location__chosen (variant: TargetPlatform.iOS)",
+      "line121 real presenter s16_nationality__chosen (variant: TargetPlatform.iOS)",
+      "line121 real presenter s17_ethnicity__several (variant: TargetPlatform.iOS)",
+      "line121 real presenter s18_ethnicity__empty (variant: TargetPlatform.iOS)",
+      "line121 real presenter s19_photos__empty (variant: TargetPlatform.iOS)",
+      "line121 real presenter s20_photos__two (variant: TargetPlatform.iOS)",
+      "line121 real presenter s21_verify (variant: TargetPlatform.iOS)",
+      "line121 real presenter s21_verify__after_do_this_later (variant: TargetPlatform.iOS)",
+      "line121 real presenter s22_plan__seeker_one (variant: TargetPlatform.iOS)",
+      "line121 real presenter s23_plan__seeker_basic (variant: TargetPlatform.iOS)",
+      "line121 real presenter s24_account_ready__verified (variant: TargetPlatform.iOS)",
+      "line121 real presenter s25_account_ready__not_verified (variant: TargetPlatform.iOS)",
+      "line121 real presenter s26_setup__partner_preferences_bar (variant: TargetPlatform.iOS)",
+      "line121 real presenter s27_setup__about_you (variant: TargetPlatform.iOS)",
+      "line121 real presenter s28_setup__add_guardian (variant: TargetPlatform.iOS)",
+      "line121 real presenter s29_setup__all_set (variant: TargetPlatform.iOS)",
+      "line121 real presenter g01_guardian__name (variant: TargetPlatform.iOS)",
+      "line121 real presenter g02_guardian__relationship_empty (variant: TargetPlatform.iOS)",
+      "line121 real presenter g03_guardian__relationship_chosen (variant: TargetPlatform.iOS)",
+      "line121 real presenter g04_guardian__add_seeker (variant: TargetPlatform.iOS)",
+      "line121 real presenter g05_guardian__verify (variant: TargetPlatform.iOS)",
+      "line121 real presenter g06_guardian__account_ready (variant: TargetPlatform.iOS)",
+      "line121 real presenter g07_guardian__setup_about_you (variant: TargetPlatform.iOS)",
+      "line121 real presenter g08_guardian__setup_all_set (variant: TargetPlatform.iOS)",
+      "line121 shared presenter s91_error__offline (variant: TargetPlatform.iOS)",
+      "line121 shared presenter s92_error__server (variant: TargetPlatform.iOS)"
+    ],
+    "failed": 0,
+    "hidden": 65,
+    "done": [
+      {
+        "success": true,
+        "type": "done",
+        "time": 88611
+      }
+    ],
+    "errors": [],
+    "seconds": 89.99,
+    "suites": 31,
+    "exit": 0,
+    "new_skips": 0,
+    "assertions_unchanged": true,
+    "capture_mode": "Existing compare-only helper; no capture/audit/update-goldens flag. Two broad line126 suites hosted-only."
+  },
+  "independent_review": {
+    "verdict": "PASS before scoped add/commit/push",
+    "declarations": 48,
+    "byte_identical_lines": 3460,
+    "source_paths": 42,
+    "test_assertions_skips_unchanged": true
+  },
+  "public_checks": {
+    "A": "PASS owned source/evidence stdin plus exact committed range pre/post push, zero final findings; protected path patterns excluded before git traversal. Initial evidence-only generic rule false positive was a source-file SHA256 beside an access-named test path; changed the hash map to explicit path/sha256 records, preserving all hashes and requiring clean rescan.",
+    "B": "33 inherited source/test scanner hits match baseline exact lines. Three inherited working-record hits outside owned receipts match original index lines exactly. Three authored JSON evidence files have zero hits. No new private material.",
+    "C": "none: no roadmap row finished",
+    "D": "none: version unchanged",
+    "E": "PASS: authored evidence neutral; existing app wording unchanged",
+    "F": "none: behavior and run instructions unchanged"
+  },
+  "preservation_before_stage": {
+    "unowned_file_hashes_verified": 7618,
+    "entire_intake_index_exact": true,
+    "unrelated_dirty_paths": 607,
+    "prior_artifact_hashes_inspected": 31834,
+    "after_local_tests_unchanged": 31812,
+    "ignored_runtime_json_regenerated": 22,
+    "note": "All9101 PNG hashes and published evidence unchanged;22 ignored runtime audit JSON regenerated by existing suite as described below."
+  },
+  "scope_limits": {
+    "capture_changes": 0,
+    "golden_changes": 0,
+    "new_skips": 0,
+    "whole_app_local_tests": 0,
+    "source_test_files_removed": 0,
+    "migrations": 0,
+    "phone_builds_signing_installs": 0,
+    "dependency_sdk_tool_changes": 0,
+    "failed_full_runs": 0,
+    "failed_network_attempts": 0
+  },
+  "handover": {
+    "instruction": "Founder GO delegated queue163",
+    "brief": "DOC-ZYRA-0540",
+    "map": "DOC-ZYRA-0537 named E3 sections",
+    "oa": "OA-ZYRA-316",
+    "authority": "DR-ZYRA-274 AD-AIOS-157 Q253",
+    "architecture": "Single planned library per origin, all48 exact declarations including40 compatibility blocks. All private helpers and repository/type-test/ordinary fallback remain intact. Same state ownership, lifecycle, defaults, callbacks, errors and data flow. Ordinary Help uses E2 planned library. Old public facades forward identical identities.",
+    "mock_vs_live": "Founder preview and ordinary branches retained; no wiring changes. Live: no.",
+    "future_work": "C0/R remain deferred until Ivory connection under Q253; no next line started.",
+    "scope_refusal": "Unrelated staged/dirty records, other slices and route/backend work excluded from publication."
+  },
+  "source_commit": "6ae0765bb19cf0ba7d95629890fe577dfab8d043",
+  "independent_evidence_review": {
+    "verdict": "PASS before scoped staging/commit",
+    "visible_passed": 494,
+    "existing_skips": 44,
+    "hidden_events": 65,
+    "suites": 31,
+    "done_success": true,
+    "errors": 0,
+    "all_33_test_assertions_and_skips_exact": true,
+    "all_33_public_hits_inherited_exact": true,
+    "both_gitleaks_reports_zero": true
+  },
+  "ignored_runtime_audit_outputs": {
+    "paths": [
+      "SOURCE/build/line155/audit/j07_basic_375_10.json",
+      "SOURCE/build/line155/audit/j02_sara_430_13.json",
+      "SOURCE/build/line155/audit/j03_aisha_430_10.json",
+      "SOURCE/build/line155/audit/j04_free_375_10.json",
+      "SOURCE/build/line155/audit/j05_maryam_375_13.json",
+      "SOURCE/build/line155/audit/j07_basic_430_10.json",
+      "SOURCE/build/line155/audit/j02_sara_375_13.json",
+      "SOURCE/build/line155/audit/j07_basic_375_13_plans.json",
+      "SOURCE/build/line155/audit/j03_aisha_375_10.json",
+      "SOURCE/build/line155/audit/j05_maryam_430_13.json",
+      "SOURCE/build/line155/audit/j04_free_430_10.json",
+      "SOURCE/build/line155/audit/j07_basic_375_13_actions.json",
+      "SOURCE/build/line155/audit/j05_maryam_430_10.json",
+      "SOURCE/build/line155/audit/j04_free_430_13.json",
+      "SOURCE/build/line155/audit/j02_sara_375_10.json",
+      "SOURCE/build/line155/audit/j03_aisha_375_13.json",
+      "SOURCE/build/line155/audit/j07_basic_430_13.json",
+      "SOURCE/build/line155/audit/j04_free_375_13.json",
+      "SOURCE/build/line155/audit/j05_maryam_375_10.json",
+      "SOURCE/build/line155/audit/j02_sara_430_10.json",
+      "SOURCE/build/line155/audit/j03_aisha_430_13.json",
+      "SOURCE/build/line155/audit/j07_basic_375_13.json"
+    ],
+    "before_after_sha256": [
+      {
+        "path": "SOURCE/build/line155/audit/j07_basic_375_10.json",
+        "baseline_sha256": "ef13d680de7612d2e5e99c6c7696df68d1bb48dd6b44de68a5ce44ca6563bfab",
+        "current_sha256": "eb23dae4c10ff5457a38758779b2ad367e7eed62f24678189514bfb7d2c74335",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j02_sara_430_13.json",
+        "baseline_sha256": "67511d74c818bd6c6efe0d0cf3b479e05d50f7aa1cfa9ffa48c1caf792689dea",
+        "current_sha256": "cf20cdd2dbfc519c9b59e8bb11cbc00b6279483f688a4ceafc763fa9a9d62861",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j03_aisha_430_10.json",
+        "baseline_sha256": "2bcf35e5bb57ede5068cd6719ee84af15b1a281cdba41e7a32d863a1fe24d0b1",
+        "current_sha256": "9b7a77705d45c75fc7fb177d70e73408f6bf6cace86c0de388c27feedd82cdeb",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j04_free_375_10.json",
+        "baseline_sha256": "7103fddef0e842c441e73449465e87743be330be7b95c21461ed20eccf9a09d2",
+        "current_sha256": "826ba6fa48aefc765ca8f2b7af8feaf8172124cb528e01d6a5a6851acc39a624",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j05_maryam_375_13.json",
+        "baseline_sha256": "a939ccc0e81c248ebf04d3cd709507dcac5cc00cd274f3166e7a7b2be4df813d",
+        "current_sha256": "ebfe66fc94179d37f5dbf70333fdaf33b41a38e2849cf5396fe96a9c34355869",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j07_basic_430_10.json",
+        "baseline_sha256": "ff6eec33a10b2e517dc2dda5a76396ae246eac8461d6974b177302ab67fec909",
+        "current_sha256": "719fa180fcfea31f57ce96b25afedaee6e9a997e62877a148ad3e608335836cc",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j02_sara_375_13.json",
+        "baseline_sha256": "a296db2dfd6fa9fe4a87068e056d58bc67e69db7448aa59c7ef267fae5ab5e97",
+        "current_sha256": "cfce544eb9a7d979f78b91c7455c01f01828f8f4f03e30e79a10f72b3a524e8f",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j07_basic_375_13_plans.json",
+        "baseline_sha256": "7a4dce7dd7e9880532512915bc2416513ff0ec2e6833c34e7043aba2c14d464e",
+        "current_sha256": "657f0a8ca4579df3fa473182787d1cf29239665035ce9deb71abc89823ce81df",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j03_aisha_375_10.json",
+        "baseline_sha256": "152e4497e6a0785283c8c0c6269f1bdfa5495fa08453f5cb66d16b9b32ffd252",
+        "current_sha256": "6bdaa2b568ba120bbf6a41e64b4c736c1485609f218bafd52c2e604eae3e5599",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j05_maryam_430_13.json",
+        "baseline_sha256": "43e9f56b74680bcf2f69046e3eab10e070c87cc9fc71edc3604c3a2b8da0858e",
+        "current_sha256": "1aa48b86e5ba7624e528fb9762a90e516b3de066b9c0a11b03559437f69a95fd",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j04_free_430_10.json",
+        "baseline_sha256": "8f1da914d797a35d7944b89607c9c05471af1b59a87f8c42df796f9c9f8c684f",
+        "current_sha256": "89e01fba66e6f7f5002ea85bfd2a36f0db4ec3263dd95186ba0375c66c4264d5",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j07_basic_375_13_actions.json",
+        "baseline_sha256": "e79483083a2f8a8c9b99e281a39e7f86db706e60be0ff0c46abb1f0a819993c4",
+        "current_sha256": "f0b1176ba5dab2b46d3de49ec83a3af6b612a147275c2391ae396807931f5043",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j05_maryam_430_10.json",
+        "baseline_sha256": "3474ff0d66d56bef40ab716ec76f95d10daa871471346acdfb1fac5fdaf40099",
+        "current_sha256": "d6df56930c951697a4cb24bb0c4851d51b745a597f6f5ea2873d46fa89372290",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j04_free_430_13.json",
+        "baseline_sha256": "3f7923f76acce0a17b21b66f274445538419cdd54e41592c0ce61d2b2d411d68",
+        "current_sha256": "8dd63a79d77938d18e39fbd946b030cfaf6d9c90fdafb5b61300502acaf386d1",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j02_sara_375_10.json",
+        "baseline_sha256": "965b2d7f035bec63c566c1e440e1b21f82c66b656373a39bc602b5e9f9b16eb6",
+        "current_sha256": "074e4cf4b9988be65023b8a4a9ee2496c33576b4607fdc4ffe1339762652aa21",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j03_aisha_375_13.json",
+        "baseline_sha256": "b8ad9ecc22cf254e23d3ec3660323888425e523ef0f2fd8061cfb015822eb942",
+        "current_sha256": "180325599037400319efd0acc6b9f763ac04088eae98a6e951f4c788c5583c8e",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j07_basic_430_13.json",
+        "baseline_sha256": "919dad525c1358e81b3036b14d5e65905f88b9fa40619da48c6e556b6505a1f1",
+        "current_sha256": "533f2040ce4381e63ea909ce961d3b6499cb6e6ca65f8b394f4a6ccbcc6b1956",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j04_free_375_13.json",
+        "baseline_sha256": "d30f60d398b738fc0906475dfa55dbb667eec861dc3013eecb40a1cd0f4cf04b",
+        "current_sha256": "4acc7f88baba3baf8358b24ae95c527b8de844a98fd7b6b97ab31577f80e016e",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j05_maryam_375_10.json",
+        "baseline_sha256": "a4401adcfaea2d6c7ee22899936f67d061aadcdbe71fead43020676c949929eb",
+        "current_sha256": "9f289b834458d0cff67362c4ba2ee73aa7d9ae308cf3b96fd2c0d617180e3add",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j02_sara_430_10.json",
+        "baseline_sha256": "5cf709a58b74e4ab2b1e26beaca90d3b67f14cb97b98a12063ec21a70b5a54a9",
+        "current_sha256": "0400632729222063db1cfbf1a6d903cf42bfd278ccb2b81eccd6a80edb2cfb24",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j03_aisha_430_13.json",
+        "baseline_sha256": "8f4d9fe5581d587954efcbb30add29d3edbb4b34fe143be932b86a788b9cd5bd",
+        "current_sha256": "052d0bcccdb6291f99d40ad82652eec673ff9ed380225405b1074b4583ec8241",
+        "exact_candidates": []
+      },
+      {
+        "path": "SOURCE/build/line155/audit/j07_basic_375_13.json",
+        "baseline_sha256": "e315788e72f344de3e6b09b3c91b0423d41d9212b6cb5542db75ba5df0612aad",
+        "current_sha256": "a5a117ed9543444942f46ec9a77eca82c1d9aaa704c17a468301f5dd16fdfd27",
+        "exact_candidates": []
+      }
+    ],
+    "count": 22,
+    "tracked_or_published_evidence_changes": 0,
+    "png_hashes_unchanged": 9101,
+    "golden_changes": 0,
+    "new_pngs": 0,
+    "other_artifacts_unchanged": 31812,
+    "cause": "Existing zyra_developer_panel_entry_test.dart line155Frame writes ignored audit JSON unconditionally at2531-2549. line155StableRaster includes per-run identityHashCode values, so scratch hash differs each run even with identical source. PNG write remains guarded by existing ZYRA_LINE155_CAPTURE false.",
+    "independent_review": "PASS with corrected evidence. No E3 golden-change stop condition met.",
+    "exact_recovery": "No matching baseline copy among protected/evidence manifests; no reconstruction or substitution attempted.",
+    "scope_refusal": "Written refusal under OA-ZYRA-316: modifying unrelated test helper behavior, assertion, skip or capture mode is outside E3. Leave ignored generated measurements in build; all accepted evidence and golden/capture PNG bytes preserved."
+  },
+  "preservation_after_local_tests": {
+    "protected_unowned_files_unchanged": 7618,
+    "png_hashes_unchanged": 9101,
+    "prior_artifacts_unchanged": 31812,
+    "ignored_runtime_json_regenerated": 22,
+    "published_evidence_changes": 0,
+    "new_pngs": 0
+  },
+  "exact_source_hosted_ci": {
+    "id": 46640350536,
+    "headSha": "6ae0765bb19cf0ba7d95629890fe577dfab8d043",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46640350536",
+    "jobs": [
+      {
+        "id": 142618135856,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136282,
+        "name": "Full text audit (normal-375-1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136325,
+        "name": "Full text audit (large-430-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136375,
+        "name": "Full text audit (large-430-1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136384,
+        "name": "Full text audit (large-430-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136389,
+        "name": "Full text audit (large-375-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136392,
+        "name": "Full text audit (large-375-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136407,
+        "name": "Full text audit (normal-375-5)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136414,
+        "name": "Full text audit (large-375-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136421,
+        "name": "Full text audit (normal-375-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136423,
+        "name": "Full text audit (normal-430-1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136496,
+        "name": "Full text audit (large-430-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136551,
+        "name": "Full text audit (large-430-5)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136576,
+        "name": "Full text audit (large-375-1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136616,
+        "name": "Full text audit (normal-430-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136621,
+        "name": "Full text audit (normal-375-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136721,
+        "name": "Full text audit (normal-375-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136783,
+        "name": "Full text audit (normal-430-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618136885,
+        "name": "Full text audit (normal-430-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618137104,
+        "name": "Full text audit (normal-430-5)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618497713,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618497763,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142618497768,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 142629587990,
+        "name": "Full text audit (strict union proof)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "test_counts": {
+      "shards": [
+        {
+          "shard": 0,
+          "job_id": 142618497763,
+          "passed": 2659,
+          "skipped": 97,
+          "failed": 0
+        },
+        {
+          "shard": 1,
+          "job_id": 142618497713,
+          "passed": 2203,
+          "skipped": 78,
+          "failed": 0
+        },
+        {
+          "shard": 2,
+          "job_id": 142618497768,
+          "passed": 2344,
+          "skipped": 76,
+          "failed": 0
+        }
+      ],
+      "passed": 7206,
+      "skipped": 251,
+      "failed": 0,
+      "source": "Final All tests passed summaries from completed official GitHub job logs"
+    },
+    "affected_import_user_coverage": [
+      {
+        "path": "test/zyra_profile_video_view_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/zyra_developer_panel_entry_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/edit_profile_truth_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/one_journey_back_button_preview_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/line121_preference_setup_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/profile_photo_aperture_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/one_journey_resume_checkpoint_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/profile_preview_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/profile_history_sdk_lifetime_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/compatibility_editor_opening_owner_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/one_journey_pull_down_routes_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/compatibility_editors_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/edit_profile_support_destination_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/founder_launch_style_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/line139_profile_edit_session_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/lock15_quick_access_and_swipe_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/line121_signup_account_session_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/retained_profile_editor_reuse_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/retained_account_routes_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/own_profile_browse_preview_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/request_page_options_context_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/retained_photo_editor_reuse_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/edit_profile_owner_safety_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/visual/lock15_focus_capture_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/visual/line92_preference_quick_check_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/visual/lock22_v4_settings_edit_profile_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/visual/line139_edit_profile_capture_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/visual/line121_signup_capture_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/visual/lock10_filters_capture_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/visual/line92_result_quick_check_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/visual/line126_remaining_routes_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/visual/line126_coverage_entry_routes_test.dart",
+        "seen_in_completed_official_logs": true
+      },
+      {
+        "path": "test/visual/zyra_retained_account_reuse_visual_test.dart",
+        "seen_in_completed_official_logs": true
+      }
+    ],
+    "scope": "Required exact-source CI all24 successful jobs including three Flutter shards and strict union proof. Later evidence-only automatic CI is not a new source gate."
+  },
+  "working_receipts": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "change": "Only row163 status/date plus owner result; active note replaced. Working-only, not published with source/evidence.",
+      "before_sha256": "19f4b383def85d51d517e8d780c15d356a816b5beb9b6022ea758353cca9e976",
+      "after_sha256": "1b660531c707dbcbfb30f040482bca6e71bb0c8be3908b41d2fe3701c45bdf47",
+      "inverse_edit_matches_latest_pre_edit": true,
+      "index_untouched": true
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "change": "One measured Queue163 E3 history row only. Working-only, original index retained.",
+      "before_sha256": "c3a9ca80949006710c5d546250479fc7846ee50d46ddaaebac1d8418fc0de1ce",
+      "after_sha256": "e15cbb2f6b3c3021478824dc3292c8eb7da64f8c3a48d3254500b65c1531d570",
+      "inverse_edit_matches_pre_edit": true,
+      "index_untouched": true
+    }
+  ],
+  "final_verification": {
+    "protected_unowned_files_verified_excluding_authorized_receipts": 7616,
+    "unrelated_dirty_files_verified_excluding_authorized_receipts": 605,
+    "unrelated_index_entries_exact": 9202,
+    "png_hashes_unchanged": 9101,
+    "prior_artifacts_unchanged": 31812,
+    "ignored_runtime_json_regenerated": 22,
+    "protected_or_published_evidence_differences": [],
+    "owned_source_hashes_match_commit": true,
+    "working_receipt_hashes_match": true,
+    "source_and_github_worktree_clean": true,
+    "new_skips": 0,
+    "prior_artifact_hashes_inspected": 31834
+  },
+  "public_working_receipt_hits": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "line": 169,
+      "kind": "money",
+      "inherited_index_line_exact": true
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 480,
+      "kind": "money",
+      "inherited_index_line_exact": true
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 624,
+      "kind": "money",
+      "inherited_index_line_exact": true
+    }
+  ],
+  "evidence_scan_false_positive": {
+    "rule": "generic-api-key",
+    "kind": "Recorded source-file SHA256; no credential",
+    "path": "SOURCE/test/lock15_quick_access_and_swipe_test.dart",
+    "resolution": "Use explicit path and sha256 record fields instead of path-as-JSON-key. No hash omitted, scanner rule excluded or configuration changed."
+  }
+}

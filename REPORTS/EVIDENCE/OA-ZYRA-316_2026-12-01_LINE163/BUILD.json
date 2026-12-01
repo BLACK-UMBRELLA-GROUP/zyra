@@ -1,0 +1,21 @@
+{
+  "commit_sha": "6ae0765bb19cf0ba7d95629890fe577dfab8d043",
+  "flutter_version": "3.44.2",
+  "build_mode": "pure shared source move; protected analyzer/focused tests; no app build",
+  "timestamp_utc": "2026-12-01T12:14:02.404388+00:00",
+  "queue_line": 163,
+  "brief": "DOC-ZYRA-0540",
+  "oa": "OA-ZYRA-316",
+  "live": false,
+  "new_libraries": [
+    "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+    "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+    "SOURCE/lib/dev/zyra_planned_my_profile_preview_screen.dart"
+  ],
+  "old_facades_retained": true,
+  "handover": "MOVE_PROOF.json and CHECKS.json list exact48 declaration bodies, line deltas, tests, preservation and scope. Q253/C0/R remain deferred.",
+  "required_exact_source_ci": "46640350536 SUCCESS;24 jobs;7206 passed/251 existing skips/0 failed",
+  "working_receipts": "Queue163 BUILT/date/result and one tracker history row working-only; their original index entries preserved outside source/evidence commits.",
+  "ignored_runtime_output_exception": "Existing focused suite regenerated22 ignored build/line155 audit JSON, including per-process identity hashes. All9101 PNG hashes and all published evidence unchanged. No test/helper behavior changed.",
+  "release_condition": "SOURCE and owned index release only after this scoped evidence commit is pushed and final preservation passes; final daily task note records release timestamp."
+}
