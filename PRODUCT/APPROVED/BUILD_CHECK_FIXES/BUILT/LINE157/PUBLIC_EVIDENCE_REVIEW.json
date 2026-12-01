@@ -6,5 +6,5 @@
   "owned_queue157_hits": 0,
   "queue_review": "Only row157 changed; every hit is outside that row and all other bytes are proved exact in QUEUE_UPDATE.json. No inherited row edited.",
   "source_review": "35 SOURCE files;43 inherited/Dart positional-field false positives,0 unresolved; PUBLIC_SOURCE_REVIEW.json",
-  "queue_inherited_hit_disposition": "Existing UI price-word reference, no currency amount, outside edited row157; unchanged and reviewed as a false positive."
+  "queue_inherited_hit_disposition": "Existing UI label reference, no currency amount, outside edited row157; unchanged and reviewed as a false positive."
 }
