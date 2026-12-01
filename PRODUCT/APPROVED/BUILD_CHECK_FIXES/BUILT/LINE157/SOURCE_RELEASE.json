@@ -1,0 +1,24 @@
+{
+  "timestamp_utc": "2026-12-01T05:36:52.810925+00:00",
+  "source_commit": "58f48d68e1dc2899edc1dd36424ab5c5be1ecda3",
+  "feature_commit": "e7043d782437b0ae43e64f6bc044986de90e9571",
+  "source_status": "clean",
+  "source_released": true,
+  "owned_source_index_released": true,
+  "outside_index_exact": true,
+  "outside_working_exact_except_owned_queue157": true,
+  "previous_BUILT_files_unchanged": 4670,
+  "required_ci": {
+    "run_id": 46581983678,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46581983678",
+    "result": "PASS",
+    "required_shards": "3/3",
+    "all_jobs": "24/24 success"
+  },
+  "master_moves": "MASTER_MOVES.json: original and incoming hashes exact",
+  "queue": "Working row157 only marked BUILT on proof. Original mixed staged queue snapshot remains unchanged.",
+  "publication": "Only this new evidence directory is the final publication; its commit is returned in chat and the daily report. It changes no SOURCE file.",
+  "comparison": "Q250 white initial is sole intentional menu design difference; native raster/line-box and unchanged-background limits documented, no full-screen pixel MATCH claim.",
+  "phone_native_live": "Not attempted; separate Founder-present delivery of155/156/157 remains. Line153 stays parked.",
+  "remaining_document_owner": "Fable/coordinator: mixed queue/report/index administration and document cross-check."
+}

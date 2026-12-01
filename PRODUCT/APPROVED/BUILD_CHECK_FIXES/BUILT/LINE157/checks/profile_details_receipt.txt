@@ -1,0 +1,40 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_profile_details_first_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: Design 2 fits the four public tiles and first-photo avatar
+00:00 +1: details-first photo is clean with no identity copy or scrim
+00:00 +2: inspection Details-first keeps public gallery without evaluating feed delegates
+00:00 +3: protected inspection Details-first forwards chrome suppression without widening photo sources
+00:00 +4: default feed chrome and inert own-preview footer stay unchanged
+00:00 +5: inspection scrolls long public details naturally at 320 and 200 percent
+00:00 +6: missing public heritage null is omitted without inference
+00:00 +7: missing public heritage     is omitted without inference
+00:01 +8: withheld age and location omit labels and placeholders
+00:01 +9: zero photos leave a details-only page with no photo callback
+00:01 +10: legacy photo 0, gallery null starts at 1
+00:01 +11: legacy photo 1, gallery null starts at 2
+00:01 +12: legacy photo 99, gallery null starts at 3
+00:01 +13: legacy photo -99, gallery null starts at 1
+00:01 +14: legacy photo 2, gallery 0 starts at 0
+00:01 +15: legacy photo 2, gallery 1 starts at 1
+00:01 +16: legacy photo 0, gallery 99 starts at 3
+00:01 +17: legacy photo 1, gallery -99 starts at 0
+00:01 +18: swiping to a photo and back emits separate ordinals and no actions
+00:01 +19: selecting a different person and returning starts on details
+00:01 +20: photo halves and exact centre stay physical in TextDirection.ltr
+00:01 +21: photo halves and exact centre stay physical in TextDirection.rtl
+00:01 +22: first photo left returns to details without a photo ordinal
+00:01 +23: last photo right returns to details without a photo ordinal
+00:01 +24: a physical left tap on details enters the first real photo
+00:01 +25: left tap reverses page 1 over 420ms and ignores retained mid-motion taps
+00:01 +26: a second physical left tap during reversal from page 1 settles once
+00:01 +27: left tap reverses page 2 over 420ms and ignores retained mid-motion taps
+00:01 +28: a second physical left tap during reversal from page 2 settles once
+00:01 +29: reverse tap is immediate for quiet true/false
+00:01 +30: reverse tap is immediate for quiet false/true
+00:01 +31: details has no baseline border and shares one request outline, sent=false
+00:01 +32: details has no baseline border and shares one request outline, sent=true
+00:01 +33: long public details scroll at 320 wide and text scale 1.4
+00:01 +34: long public details scroll at 320 wide and text scale 2.0
+00:01 +35: compact browse keeps long details and actions without overflow
+00:01 +36: (tearDownAll)
+00:01 +36: All tests passed!

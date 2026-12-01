@@ -1,0 +1,140 @@
+{
+  "reviewer": "PF24 subagent; independent reviewer of runtime and other correction files",
+  "timestamp_utc": "2026-12-01T05:17:39.012545+00:00",
+  "status": "CLEAR_FOR_REVIEWED_SCOPE",
+  "base_commit": "e7043d782437b0ae43e64f6bc044986de90e9571",
+  "head_at_review": "e7043d782437b0ae43e64f6bc044986de90e9571",
+  "source_diff_sha256": "ba8311064f43ec539fd76f84314057d7f4c832b103fd91d845f6467fb476cd33",
+  "changed_paths": 13,
+  "independently_reviewed_paths": 11,
+  "files": [
+    {
+      "path": "SOURCE/lib/widgets/zyra_photo_card_header.dart",
+      "working_sha256": "9ffb44e4ab157bb59c47e1d1bcee9a84fe0341282698e2776dd90471b1180d1a",
+      "diff_sha256": "aa7763b2dad2f8c6e62246bf811557767d80dc13d370bf7e80270f97008b11f4",
+      "base_blob": "fd9838727c87c25cf38b2dce3ba1ceb993362577",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    },
+    {
+      "path": "SOURCE/test/lock33_profile_names_test.dart",
+      "working_sha256": "32881d1488a816e8d1b38a33925c0aac96970b74cd21153c59fd72f4d4315235",
+      "diff_sha256": "4c1b3ec805be8912eacc41104e2c9bc21cf5209af3b5097b400f6c4bc4c93a2b",
+      "base_blob": "ce41bdbd36d3bdad74119e942288019cf9ff7659",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    },
+    {
+      "path": "SOURCE/test/one_journey_current_presentation_test.dart",
+      "working_sha256": "8ce9b1a6ac95f0b9ab84a75eef887a248174240f4b62658042df22bd9f7c3cdb",
+      "diff_sha256": "e1fa763a6aafe1d43a48efbd2defdde0ceef6a787d168b9f9503162204515604",
+      "base_blob": "0507e870bc82151b66c85a0f9246d97b8926ca68",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    },
+    {
+      "path": "SOURCE/test/own_profile_browse_preview_test.dart",
+      "working_sha256": "bbb5b381c02329ccc1bb0ac3b35514a2e2886213179eda1a26aabf8be6c8a274",
+      "diff_sha256": "d25e006c90ba4af745b75fe1dbe97a36d1c01288cdb6ac39c1347d3a1f2e82c6",
+      "base_blob": "631a528ecc125f8431f127f84d8f8d87f62b2d72",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    },
+    {
+      "path": "SOURCE/test/view_request_draft_widget_test.dart",
+      "working_sha256": "f2c09b4c9d2ea661549d938c72b4310971989bf4213d075b5ba1fd9a0eb69d97",
+      "diff_sha256": "39e59faff7d0fb696f86561e8dfa43dd35a64df762eb14a538d3b1686df3fcad",
+      "base_blob": "b1348cac2b945f9772194663295af045f2d04bc2",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    },
+    {
+      "path": "SOURCE/test/visual/line157_compact_cards_test.dart",
+      "working_sha256": "eadfcb0728e798a47432c9b54a1f31af14df795cd4debf1a5b14cf74f0010c06",
+      "diff_sha256": "e8b44167202692a00bfe7b00863c9b88e308974fbd734be4902f98b12cb8d1d9",
+      "base_blob": "1b822621f8efba293f08894e52c968b4f3a14753",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    },
+    {
+      "path": "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+      "working_sha256": "058ca42c679e38d866e5a4413aef2e52a6f7447921e43ca871a0bcd23329ace9",
+      "diff_sha256": "22a7620d08ad704b3c4605f29f439be80f6e4d442e04de1ff43b08b963238d4e",
+      "base_blob": "7a94ca2cc1e16c2fd94566a2c4197d54bbcf3392",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "working_sha256": "26b8f8a69ba24c8017aa3869a11ad325a005e8472a01de109b5f379e3d199c45",
+      "diff_sha256": "d7bc39e9ce402f3655759eeed2dbc8aa6ad0574cd51d8fc019eae70c8569f4c9",
+      "base_blob": "07de2c3d821f97a6c97238cc05caed624b29bd3c",
+      "independent_review": false,
+      "scope_note": "Excluded per root instruction; root reviewed this file."
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_v9_network_monogram_test.dart",
+      "working_sha256": "95a930e2003f0a870de8b265e3a19001404541104862999131feb993a468b6df",
+      "diff_sha256": "eadd3f9bbb0e4b477e9e85fa27c2dd11842417ff7f4b310d5a96027a8c397e6c",
+      "base_blob": "6adda82ffbb00e77c3e12153bdc2954cf8c38eb6",
+      "independent_review": false,
+      "scope_note": "Self-authored small assertion migration disclosed; root to provide independent cross-check."
+    },
+    {
+      "path": "SOURCE/test/zyra_browse_gallery_design_test.dart",
+      "working_sha256": "34dfa0a14e33478e4d9c9126c5202daae0b6c186efe417f81dcab3a2859a9bd4",
+      "diff_sha256": "b97f98825079f4db33eb0161f43778d05fa4674c02778066c6d1c0ca25991ce0",
+      "base_blob": "c0d995440ea74febbc89dcd9bf1370ff03531eac",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "working_sha256": "b9e1e6b8dfb6577aabf1defe2f5f3c2f5d7731eb925902d3a5175fa1fde056f3",
+      "diff_sha256": "b58cb391ff663485d3298f9a64490f80e54e640f7e92e9f5c977a169002fa272",
+      "base_blob": "4903540da92f59350641edb1fa87d5ca2bea1461",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    },
+    {
+      "path": "SOURCE/test/zyra_developer_panel_entry_test.dart",
+      "working_sha256": "d772eb59a8bc3dad783db42d8269f30fdc21e487db17e2270aaba5bba217d9f6",
+      "diff_sha256": "f3a7886e752a1b40d15bb99df54f9b7106dbf37ca844d406504aaea90cc3b759",
+      "base_blob": "b792fcc60590ba5db0b839c79050dd58d58b6a48",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    },
+    {
+      "path": "SOURCE/test/zyra_one_upgrade_page_test.dart",
+      "working_sha256": "bb36d169f207036110246df9729ebd1a3de9a189d06fc88d89d672eae22dde5b",
+      "diff_sha256": "5036d6a99943e8c11e568b1e5dfbea0c4780e8b56687b98348a9125886440f05",
+      "base_blob": "c4a699ca6ccfd3ad0b580ebc37fe30a3ee3486d5",
+      "independent_review": true,
+      "scope_note": "Independently reviewed in the current correction diff."
+    }
+  ],
+  "runtime_review": {
+    "path": "SOURCE/lib/widgets/zyra_photo_card_header.dart",
+    "only_change": "Normal text now supplies softWrap:true explicitly instead of null. Explicit whole-word newline text retains softWrap:false.",
+    "preserved": "Original semantics label, display text, overflow behavior, fonts, spacing, measured compact selection, portrait geometry, membership, privacy, admission and action callbacks are unchanged by this correction."
+  },
+  "test_review": [
+    "Retained portrait assertions require64 only when the actual measured compact header is present; fitting stacked cases retain72\u2013150 and28pt centered names. Compact names use24pt/start alignment.",
+    "Original identity-label matchers admit whole-word inserted newlines; LOCK33 still verifies every original word, full semantics, no ellipsis, no maximum-line truncation and no intra-word line split.",
+    "Journey ONE remains7pt below its name; compact text is14pt from64pt portrait with no overlap; fitting stacked name/pill centering remains exact.",
+    "Existing photo presence/size/privacy/ring checks, selected family/person actions, capacity/free-place behavior and navigation checks are retained. No guard, skip, threshold or fixture admission is removed.",
+    "New compact capture helper settles images/frame/repaint and restores shadow state in both capture-on/off modes; only PNG writing is conditional. Strict rendered-text audit remains unconditional."
+  ],
+  "validation_evidence": {
+    "root_full_recovery_log": "SOURCE/build/line157/root/ci1_all_recovery.log",
+    "sha256": "e7865e3a38e1beb3e168f495e892887f60ee8b9fb6ab92f07faa10678f5806e7",
+    "observed_result": "310 cases passed in13 suites; log ends All tests passed.",
+    "capture_on_and_analyzer": "Running under root coordination at review time; not claimed here as completed."
+  },
+  "self_authored_exclusions": {
+    "SOURCE/test/visual/lock19_guardian_card_capture_test.dart": "Excluded per root instruction; root reviewed this file.",
+    "SOURCE/test/visual/lock8_v9_network_monogram_test.dart": "Self-authored small assertion migration disclosed; root to provide independent cross-check."
+  },
+  "unresolved_findings": [],
+  "approval_boundary": "Technical independent review only; not Founder approval. Root owns the two disclosed self-authored test cross-checks, final capture/analyzer/hosted proof and publication."
+}

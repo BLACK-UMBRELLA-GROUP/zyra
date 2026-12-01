@@ -1,0 +1,134 @@
+{
+  "layout": "Master left, build right, 30px separator; no resize",
+  "limits": "Scoped design comparison. Unchanged page backgrounds and native text/glyph raster edges are not full-screen pixel-equality proof. Q250 white initial is the sole intentional menu design difference.",
+  "comparisons": [
+    {
+      "master": "PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc02_seeker__menu_members.png",
+      "master_sha256": "92694f75901d5c02c8de4d919b39fd75c839c8dcd697c93ecb23b7c4736a1826",
+      "build": "SOURCE/build/line157/circle/gc02_seeker__menu_members_430x932_s1.0.png",
+      "build_sha256": "bb951c1ebefc7ead7dec6794abaf2ff335161f99e8cd353b159745e3bcddf8e9",
+      "pair": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/comparisons/gc02_seeker__menu_members_master_left_build_right.png",
+      "pair_sha256": "dbac1329c2d95719bfe36bec66aff588861247a674d5d0f413388df1cf245eed",
+      "dimensions_each": [
+        1290,
+        2796
+      ],
+      "scaled": false,
+      "scope": "menu region",
+      "Q250": "Guardian initials white only",
+      "published_build": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/captures/circle/gc02_seeker__menu_members_430x932_s1.0.png"
+    },
+    {
+      "master": "PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc08_seeker_basic__menu.png",
+      "master_sha256": "f791f8d6b6dfd74665481a769e8b46e44283ecda9416c9d31cb85ae542bcc0dd",
+      "build": "SOURCE/build/line157/circle/gc08_seeker_basic__menu_430x932_s1.0.png",
+      "build_sha256": "31be32d5996a0099d174c4865e3926528ff5829a001429956e81a2d2d55f053e",
+      "pair": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/comparisons/gc08_seeker_basic__menu_master_left_build_right.png",
+      "pair_sha256": "1dc8d6a1c5e3344ed96b8b860ac0e13503c678e6c03d6627904bd32a39e5e19e",
+      "dimensions_each": [
+        1290,
+        2796
+      ],
+      "scaled": false,
+      "scope": "menu region",
+      "Q250": "Guardian initials white only",
+      "published_build": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/captures/circle/gc08_seeker_basic__menu_430x932_s1.0.png"
+    },
+    {
+      "master": "PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc12_guardian__menu.png",
+      "master_sha256": "9f297cc8c35aad6042d3aa23f2ba21e813da11b88d0603077e36fd550e13335f",
+      "build": "SOURCE/build/line157/circle/gc12_guardian__menu_430x932_s1.0.png",
+      "build_sha256": "a80250d94723e71de962240b043d1f13548703a339768ed5d8194c1c2ee251cc",
+      "pair": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/comparisons/gc12_guardian__menu_master_left_build_right.png",
+      "pair_sha256": "0ed951873e1f5089baf78a1647d8244aa3c50888f056345aeb0ccb9d690d0174",
+      "dimensions_each": [
+        1290,
+        2796
+      ],
+      "scaled": false,
+      "scope": "menu region",
+      "Q250": "Guardian initials white only",
+      "published_build": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/captures/circle/gc12_guardian__menu_430x932_s1.0.png"
+    },
+    {
+      "master": "PRODUCT/APPROVED/GUARDIAN_CARD/MASTERS/k23_card_menu__hassan_main.png",
+      "master_sha256": "96d37655aa94e24eaf1f7fead4784646380fd224c39c0c889dde4fc1ca2cab27",
+      "build": "SOURCE/build/line157/guardian_menu/k23_card_menu__hassan_main_430x932_s1.0.png",
+      "build_sha256": "973e4479d03d1b9020e36bf0572e31400e0edcfc20ec330eb6b53802bf54a924",
+      "pair": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/comparisons/k23_card_menu__hassan_main_master_left_build_right.png",
+      "pair_sha256": "f2fae6dd963a54f6bc10ad778bf2ed248c34bfcb452538906451293bdabc7d2e",
+      "dimensions_each": [
+        1290,
+        2796
+      ],
+      "scaled": false,
+      "scope": "menu region",
+      "Q250": "Guardian initials white only",
+      "published_build": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/captures/guardian_menu/k23_card_menu__hassan_main_430x932_s1.0.png"
+    },
+    {
+      "master": "PRODUCT/APPROVED/GUARDIAN_CARD/MASTERS/k24_card_menu__ibrahim_additional.png",
+      "master_sha256": "e8b0f650b45ba978858d7a24af3ada5c018d122edda8271f49eeafd390dbe006",
+      "build": "SOURCE/build/line157/guardian_menu/k24_card_menu__ibrahim_additional_430x932_s1.0.png",
+      "build_sha256": "fe8c9757664ff4ecd76ef0c18e63b026aca9f28e9b0e01d6cb0ac720142556e5",
+      "pair": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/comparisons/k24_card_menu__ibrahim_additional_master_left_build_right.png",
+      "pair_sha256": "9338c5ec6ab1abb75a7236b6b2bf60be76c11a44a975015bac0c8b4bd3cfb088",
+      "dimensions_each": [
+        1290,
+        2796
+      ],
+      "scaled": false,
+      "scope": "menu region",
+      "Q250": "Guardian initials white only",
+      "published_build": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/captures/guardian_menu/k24_card_menu__ibrahim_additional_430x932_s1.0.png"
+    },
+    {
+      "master": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09_journeys__adam.png",
+      "master_sha256": "c669c947de289857bb8f878245ed12fa0cd91867a1a03ef5ad21270e1457942d",
+      "build": "SOURCE/build/line157/compact_cards/g09_journeys__adam_430x932_s1.0.png",
+      "build_sha256": "2d334aa19db994410088d302bb950788fbacb14cda8cebc2012ff27035bf91d6",
+      "pair": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/comparisons/g09_journeys__adam_master_left_build_right.png",
+      "pair_sha256": "c80bca9d1eb3056d57f582b0fa0fa943d3272520aeac8b62344458ba1cc4fad5",
+      "dimensions_each": [
+        1290,
+        2796
+      ],
+      "scaled": false,
+      "scope": "card region",
+      "Q250": null,
+      "published_build": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/captures/compact_cards/g09_journeys__adam_430x932_s1.0.png"
+    },
+    {
+      "master": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09b_journeys__adam_paused.png",
+      "master_sha256": "287a3d624018f646c58f6aad74c73a2ceb9f448a99332b5b579d71f428a42b2a",
+      "build": "SOURCE/build/line157/compact_cards/g09b_journeys__adam_paused_430x932_s1.0.png",
+      "build_sha256": "5b096647a11d203f4c1080ade95538dbbcb6ca22f80c9260e1d8be73f703c8c2",
+      "pair": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/comparisons/g09b_journeys__adam_paused_master_left_build_right.png",
+      "pair_sha256": "6e2ff6e0b9d7e8f70782d4e2e33c7e77327e85e387e9c8bf18ff981b50b911a4",
+      "dimensions_each": [
+        1290,
+        2796
+      ],
+      "scaled": false,
+      "scope": "card region",
+      "Q250": null,
+      "published_build": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/captures/compact_cards/g09b_journeys__adam_paused_430x932_s1.0.png"
+    },
+    {
+      "master": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09c_journeys__adam_guardian_basic.png",
+      "master_sha256": "158bc1cea986ea38e8aa459d772129c5e0a063059670500fb9fc8c4480f68a92",
+      "build": "SOURCE/build/line157/compact_cards/g09c_journeys__adam_guardian_basic_430x932_s1.0.png",
+      "build_sha256": "2d592a781b389cb76ee2a9138d3116d7cf26de9fcc7a5c048ca10d9d8c2b7948",
+      "pair": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/comparisons/g09c_journeys__adam_guardian_basic_master_left_build_right.png",
+      "pair_sha256": "cc3f83b16655af61d2d6a283e8da1d68e242eb71671f0b47754de52aea0ffb45",
+      "dimensions_each": [
+        1290,
+        2796
+      ],
+      "scaled": false,
+      "scope": "card region",
+      "Q250": null,
+      "published_build": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/captures/compact_cards/g09c_journeys__adam_guardian_basic_430x932_s1.0.png"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "protected_driver": {
+    "sdk": "3.44.2",
+    "pins": 5,
+    "execDenial": "PASS",
+    "nestedExecDenial": "PASS",
+    "policySha256": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d"
+  },
+  "analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "result": "PASS",
+    "issues": 0,
+    "seconds": 13.1
+  },
+  "focused": {
+    "distinct_cases": 440,
+    "suites": 22,
+    "result": "PASS by scoped recovery",
+    "initial": {
+      "passed": 433,
+      "failed": 7,
+      "seconds": 136
+    },
+    "recovery": {
+      "passed": 67,
+      "failed": 1,
+      "seconds": 72
+    },
+    "final_circle": {
+      "passed": 21,
+      "failed": 0,
+      "seconds": 35
+    },
+    "remaining_failures": 0,
+    "overlapping_runs_not_added": true,
+    "requested_files": [
+      "test/visual/line157_circle_test.dart",
+      "test/visual/line157_guardian_menu_test.dart",
+      "test/visual/line157_compact_cards_test.dart",
+      "test/visual/line157_network_compact_test.dart",
+      "test/guardian_circle_topic_options_test.dart",
+      "test/guardian_circle_topics_test.dart",
+      "test/visual/line103_circle_unread_and_mute_test.dart",
+      "test/guardian_card_interaction_test.dart",
+      "test/zyra_privacy_sensitive_actions_shell_test.dart",
+      "test/visual/lock13_journey_tab_test.dart",
+      "test/visual/lock8_v5_guardian_journeys_test.dart",
+      "test/zyra_photo_text_fade_test.dart",
+      "test/line156_network_test.dart",
+      "test/visual/line156_companion_masters_test.dart",
+      "test/visual/line156_guardian_cards_circle_test.dart",
+      "test/zyra_profile_details_photo_test.dart",
+      "test/zyra_profile_details_first_test.dart",
+      "test/visual/lock24_tab_spacing_test.dart",
+      "test/guardian_circle_close_integration_test.dart",
+      "test/lock17_circle_unread_integration_test.dart",
+      "test/journey_peer_guardians_presentation_test.dart",
+      "test/one_journey_back_button_preview_test.dart"
+    ],
+    "suite_count_basis": "22 explicit command arguments, listed below. Expanded concurrent output omits one file prefix; separate current-source replay verifies that file with 36 passing cases. Overlap is not added.",
+    "missing_prefix_replay": {
+      "file": "test/zyra_profile_details_first_test.dart",
+      "passed": 36,
+      "failures": 0,
+      "seconds": 1,
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter expanded test/zyra_profile_details_first_test.dart"
+    },
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=2 --reporter expanded --dart-define=ZYRA_LINE157_CAPTURE=true test/visual/line157_circle_test.dart test/visual/line157_guardian_menu_test.dart test/visual/line157_compact_cards_test.dart test/visual/line157_network_compact_test.dart test/guardian_circle_topic_options_test.dart test/guardian_circle_topics_test.dart test/visual/line103_circle_unread_and_mute_test.dart test/guardian_card_interaction_test.dart test/zyra_privacy_sensitive_actions_shell_test.dart test/visual/lock13_journey_tab_test.dart test/visual/lock8_v5_guardian_journeys_test.dart test/zyra_photo_text_fade_test.dart test/line156_network_test.dart test/visual/line156_companion_masters_test.dart test/visual/line156_guardian_cards_circle_test.dart test/zyra_profile_details_photo_test.dart test/zyra_profile_details_first_test.dart test/visual/lock24_tab_spacing_test.dart test/guardian_circle_close_integration_test.dart test/lock17_circle_unread_integration_test.dart test/journey_peer_guardians_presentation_test.dart test/one_journey_back_button_preview_test.dart"
+  },
+  "failure_dispositions": {
+    "semantics_handle_cleanup": 4,
+    "basic_fixture_readonly_id_not_in_roster": 1,
+    "retired_compact_guardian_full_bleed_no_scroll_assumption": 2
+  },
+  "guard_migration": "375x667 Guardian B follows Profiles/Seeker B existing genuine-overflow path. Fixed frame, clamping, no bounce, restore position and fully visible Open Journey asserted. No unrelated threshold or guard removed.",
+  "source_changes_after_first_run": [
+    "PF22 exact title weight300",
+    "PF24 same default warm gradient for canonical Yusuf",
+    "PF23 continued-stage next-step copy from V415"
+  ],
+  "capture_command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=2 --reporter expanded --dart-define=ZYRA_LINE157_CAPTURE=true test/visual/line157_compact_cards_test.dart test/visual/line157_network_compact_test.dart",
+  "whole_app_local_gate": false,
+  "native_device_live": false,
+  "hosted_failure_recovery": {
+    "cases": 310,
+    "suites": 13,
+    "failures": 0,
+    "seconds": 86,
+    "capture": false,
+    "log": "checks/ci1_all_recovery.txt",
+    "all41_hosted_cases_resolved": true,
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=2 --reporter expanded test/lock33_profile_names_test.dart test/one_journey_current_presentation_test.dart test/visual/line81_profiles_swipe_test.dart test/visual/lock8_v9_network_monogram_test.dart test/zyra_one_upgrade_page_test.dart test/view_request_draft_widget_test.dart test/own_profile_browse_preview_test.dart test/visual/line157_compact_cards_test.dart test/visual/line157_network_compact_test.dart test/visual/lock19_guardian_card_capture_test.dart test/zyra_browse_gallery_design_test.dart test/zyra_clearer_text_profile_fact_fit_test.dart test/zyra_developer_panel_entry_test.dart"
+  },
+  "capture_parity": {
+    "cases": 9,
+    "failures": 0,
+    "seconds": 26,
+    "capture": true,
+    "log": "checks/capture_parity_final.txt",
+    "all28_card_pngs_exact": true,
+    "checker_changes": false,
+    "threshold_waivers": false,
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=2 --reporter expanded --dart-define=ZYRA_LINE157_CAPTURE=true test/visual/line157_compact_cards_test.dart test/visual/line157_network_compact_test.dart"
+  },
+  "final_source_commit": "58f48d68e1dc2899edc1dd36424ab5c5be1ecda3"
+}

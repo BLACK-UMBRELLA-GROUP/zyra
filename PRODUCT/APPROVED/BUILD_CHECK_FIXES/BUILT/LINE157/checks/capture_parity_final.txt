@@ -1,0 +1,20 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 unavailable Guardian projection redacts identity and actions
+00:00 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+ZYRA decision hydration did not complete for its account.
+00:02 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:02 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.3
+ZYRA decision hydration did not complete for its account.
+00:04 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:04 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.0
+ZYRA decision hydration did not complete for its account.
+00:06 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:06 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+ZYRA decision hydration did not complete for its account.
+00:07 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+00:07 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:13 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:19 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:26 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: (tearDownAll)
+00:26 +9: All tests passed!

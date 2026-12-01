@@ -1,0 +1,6 @@
+{
+  "compared": 28,
+  "identical": 28,
+  "changed": [],
+  "change": "Normal text softWrap made explicit true; prewrapped whole-word lines remain false."
+}

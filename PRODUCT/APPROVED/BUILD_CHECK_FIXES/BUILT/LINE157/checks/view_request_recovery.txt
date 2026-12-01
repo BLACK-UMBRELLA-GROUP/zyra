@@ -1,0 +1,114 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: Browse filters Apply, Back and Clear preserve public sample boundaries
+00:01 +1: retained filter slider cannot write after an editing-session ABA
+00:02 +2: hidden controls keep one animation dropdown and no Browse designs
+00:02 +3: Journey title and locked empty state remain nav-safe 1.0
+00:02 +4: Journey title and locked empty state remain nav-safe 1.4
+00:02 +5: Journey title and locked empty state remain nav-safe 2.0
+00:02 +6: Basic draft-guardian-hassan has view but no chat including forged local writes
+00:02 +7: Basic draft-guardian-yusuf has view but no chat including forged local writes
+00:03 +8: fictional hide excludes Browse but retains ended archive without stale writes
+00:03 +9: fictional block excludes Browse but retains ended archive without stale writes
+00:03 +10: blocked received request keeps its record but hides identity
+00:04 +11: blocked sent request keeps its record but hides identity
+00:04 +12: Hide preserves request counts and item attention while My ZYRA clears its tab badge
+00:04 +13: Basic upgrade Apple preview notice leaves plan visible
+00:04 +14: blocked active Journey retains capacity but has redacted safe End action
+00:05 +15: whole-app portraitCard standard neutral Browse keeps decisions deliberate
+00:05 +16: whole-app portraitCard compact140 neutral Browse keeps decisions deliberate
+00:06 +17: whole-app portraitCard compact200 neutral Browse keeps decisions deliberate
+00:06 +18: current Portrait survives tabs and local reset without global preference writes
+00:06 +19: stale request segments and single-page Dashboard routes refuse navigation ABA
+00:06 +20: Requests has three swipe pages and Introductions has Received/Past separately standard reduce=false
+00:07 +21: Requests has three swipe pages and Introductions has Received/Past separately standard reduce=true
+00:07 +22: Requests has three swipe pages and Introductions has Received/Past separately compact200 reduce=false
+00:07 +23: Requests has three swipe pages and Introductions has Received/Past separately compact200 reduce=true
+00:08 +24: Requests downward scroll below the reading origin does not close reduce=false
+00:08 +25: Requests Sent profile Back returns one level with its selected tab reduce=false
+00:08 +26: Requests downward scroll below the reading origin does not close reduce=true
+00:08 +27: Requests Sent profile Back returns one level with its selected tab reduce=true
+00:08 +28: Introductions accessible dismiss returns to My ZYRA with its captured Back return
+00:09 +29: Introductions accessible custom Back returns to My ZYRA with its captured Back return
+00:09 +30: Introductions accessible system Back returns to My ZYRA with its captured Back return
+00:09 +31: fresh inactive Requests card actions cannot act behind another tab
+00:09 +32: local notification dispatcher routes requests to My ZYRA and focus to Journey
+00:09 +33: simplified My ZYRA is one guarded information page standard
+00:09 +34: simplified My ZYRA is one guarded information page compact140
+00:10 +35: simplified My ZYRA is one guarded information page compact200
+00:10 +36: simplified My ZYRA retained navigation refuses page ABA
+00:10 +37: simplified My ZYRA retained navigation refuses role ABA
+00:10 +38: simplified My ZYRA retained navigation refuses account generation
+00:10 +39: locked card addressed options keep both Journeys read-only standard
+00:10 +40: locked card addressed options keep both Journeys read-only compact140
+00:11 +41: locked card addressed options keep both Journeys read-only compact200
+00:11 +42: locked card compatibility follows both reveal choices without computing a score
+00:11 +43: locked card dismissed compatibility handlers refuse after role ABA and preserve a fresh addressed page
+00:12 +44: locked card open compatibility inline options refuse revoked authorization intent
+00:12 +45: locked card dismissed guardians handlers refuse after role ABA and preserve a fresh addressed page
+00:12 +46: locked card open guardians inline options refuse revoked authorization intent
+00:12 +47: ordinary launcher is absent and direct ordinary route refuses
+00:12 +48: busy launcher cannot open its draft
+00:12 +49: protected launcher opens and Close returns to current app
+00:12 +50: draft_close turns off the entire concept from a nested page
+00:12 +51: concept_sign_out turns off the entire concept from a nested page
+00:12 +52: revocation refuses a captured stale launcher callback
+00:12 +53: revocation closes an open route and refuses stale actions
+00:13 +54: ABA refuses a captured stale launcher callback
+00:13 +55: ABA closes an open route and refuses stale actions
+00:13 +56: account generation refuses a captured stale launcher callback
+00:13 +57: account generation closes an open route and refuses stale actions
+00:13 +58: system Back first leaves a local page, not the concept route
+00:13 +59: onBeforeOpen account drift refuses route construction
+00:13 +60: pending-open authorization ABA does not readmit lazy route
+00:13 +61: retained Close cannot pop a newer route or act after disposal
+00:13 +62: direct stale-generation route refuses even authorized account
+00:13 +63: covered concept cannot act behind a newer real route
+00:13 +64: pending sign-out closes the concept and captured actions refuse
+00:13 +65: Browse shares current navigation, full fake names and offline photos
+00:13 +66: Current photo taps cycle the filtered Browse without expanding at reduce=false
+00:14 +67: Current photo taps cycle the filtered Browse without expanding at reduce=true
+00:14 +68: Current vertical pulls remain in bounded Browse without expanding
+00:14 +69: Current photo cycling leaves inline invitation state untouched
+00:14 +70: Retained Current photo tap cannot affect a changed invitation or route
+00:14 +71: Current bounded invitation double taps use only current delegates
+00:14 +72: Browse swipes move exactly one eligible profile
+00:15 +73: sent invitation stays in Browse after each other eligible profile is seen
+00:15 +74: Next after Back replays the viewed profile before new profiles
+00:15 +75: fresh Back is disabled and never exposes an unviewed profile
+00:15 +76: Back and Next replay visited profiles within the deck
+00:16 +77: applying and clearing filters retains seen Browse profiles
+00:16 +78: local reset clears seen Browse profiles without sending
+00:16 +79: Browse Back retained callback cannot move two profiles in one frame
+00:16 +80: Browse Back respects one and two profile filtered decks
+00:17 +81: Connections shows only the current Journey; activity belongs to My ZYRA
+00:17 +82: shared account widgets and My ZYRA keep sample destinations local
+00:17 +83: Browse is view-only; requests are deliberate, not automatic likes
+00:17 +84: Basic accepted request reserves its place; readiness is mutual and deliberate
+00:17 +85: received requests follow the same mutual preparation
+00:17 +86: cancellation and decline do not create a Journey
+00:17 +87: Salam comes first and both compatibility choices are required
+00:18 +88: Guardian gate and all eight stages remain meaningful
+00:18 +89: preview exposes no Pause; End stays deliberate, retains history and reset is draft-only
+00:19 +90: whole-app preview performs no HTTP or real member/preference changes
+00:19 +91: the admitted Guardian invite confirmation cancels only Omar
+00:19 +92: Founder Add a Guardian retains its code page through rotation
+00:20 +93: Guardian plus reuses the Code page while Guardian-role invitations stay held and Circle stays working
+00:20 +94: own Profile Preview has visible and accessible Back; Ended archive lives only in My ZYRA
+00:20 +95: Guardian role has no Seeker request or acceptance actions
+00:20 +96: removing the actual Main Guardian revokes all local linked context and stale loaders
+00:21 +97: Guardian Seekers ignores optional Gold and keeps the local roster
+00:21 +98: Guardian permission choices stay linked and chat needs view
+00:21 +99: stale Guardian grants refuse after navigation
+00:21 +100: stale Guardian grants refuse after stage progress
+00:21 +101: stale Guardian grants refuse after end
+00:22 +102: compact 320×568 at scale 1.0 stays scroll reachable
+00:22 +103: compact 320×568 at scale 1.4 stays scroll reachable
+00:22 +104: compact 320×568 at scale 2.0 stays scroll reachable
+00:22 +105: actions expose labelled current-app targets and tokens
+00:22 +106: compact 200% Browse identity clears neutral controls
+00:23 +107: fresh whole-app real-font candidates are not approval_standard_final
+00:23 +108: fresh whole-app real-font candidates are not approval_compact140_final
+00:23 +109: fresh whole-app real-font candidates are not approval_compact200_final
+00:24 +110: (tearDownAll)
+00:24 +110: All tests passed!

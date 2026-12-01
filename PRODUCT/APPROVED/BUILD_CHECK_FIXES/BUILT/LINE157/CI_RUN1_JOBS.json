@@ -1,0 +1,198 @@
+{
+  "run_id": 46578580262,
+  "source_commit": "e7043d782437b0ae43e64f6bc044986de90e9571",
+  "required_result": "FAIL",
+  "jobs": [
+    {
+      "id": 142407150170,
+      "name": "Select Flutter tests",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150448,
+      "name": "Full text audit (normal-375-2)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150479,
+      "name": "Full text audit (normal-375-1)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150504,
+      "name": "Full text audit (normal-375-5)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150511,
+      "name": "Full text audit (large-375-2)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150512,
+      "name": "Full text audit (large-375-3)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150515,
+      "name": "Full text audit (normal-430-2)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150547,
+      "name": "Full text audit (normal-430-1)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150557,
+      "name": "Full text audit (large-430-2)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150578,
+      "name": "Full text audit (normal-375-4)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150601,
+      "name": "Full text audit (normal-375-3)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150609,
+      "name": "Full text audit (normal-430-4)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150626,
+      "name": "Full text audit (large-375-1)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150649,
+      "name": "Full text audit (large-430-5)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150654,
+      "name": "Full text audit (large-430-3)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150685,
+      "name": "Full text audit (large-430-1)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150716,
+      "name": "Full text audit (large-430-4)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150744,
+      "name": "Full text audit (normal-430-3)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150771,
+      "name": "Full text audit (large-375-4)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407150782,
+      "name": "Full text audit (normal-430-5)",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 142407421856,
+      "name": "Flutter checks (shard 1)",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": 142407421862,
+      "name": "Flutter checks (shard 2)",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": 142407421893,
+      "name": "Flutter checks (shard 0)",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": 142412975907,
+      "name": "Full text audit (strict union proof)",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Prove all four complete corpus unions",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        }
+      ]
+    }
+  ],
+  "unrelated_annotation_disposition": "Existing pinned Actions Node20 deprecation annotation is outside PF22-24. The hosted runner used Node24; no workflow or dependency change is made here."
+}

@@ -1,0 +1,182 @@
+{
+  "implementation_commit": "e7043d782437b0ae43e64f6bc044986de90e9571",
+  "correction_commit": "58f48d68e1dc2899edc1dd36424ab5c5be1ecda3",
+  "source_files": [
+    {
+      "path": "SOURCE/README.md",
+      "sha256": "c475b0499bcd66dc2a155c06ad95e63f78db86551516c82748f211f1c7671d98",
+      "bytes": 28351
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_circle_topics_state.dart",
+      "sha256": "870a99dc97d66cfe4a47750d63f6def3a7636425e79ebd0cf4bdecfb93c5cdb4",
+      "bytes": 36478
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "661c4073fe7bc5b023f6c1a01a8a5685a1ffba50832ad443033db6db1b8bb8e0",
+      "bytes": 480830
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart",
+      "sha256": "42fbd00abd5904ebc7c2589d4e21f92c3fd544e9499a3eacd5011b198e05bacb",
+      "bytes": 56280
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "sha256": "dd9768da2eee3628c7c08f78715f54ec3f29f6d1bd0916c0912306b33742f588",
+      "bytes": 16199
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "sha256": "e703ccb5860cafdc7e2f10f1a0355ffaff31d2d2d6c0f2aaec1abd42ae5146aa",
+      "bytes": 97342
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_monogram_presentation.dart",
+      "sha256": "f8a3e173d72d3dff25fe1f5523e9be76b087319b6e83d2aab117ebcba0b41e87",
+      "bytes": 5413
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "sha256": "745d084b1a481fd052fc45018ce5d176b029c2f8c4db3cd708ffd083a1a5482e",
+      "bytes": 38475
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_confirm_sheet.dart",
+      "sha256": "f8709b3539b42eff886af269e22b7eb642aec68e8786e7c465de5faa055e6ac4",
+      "bytes": 17227
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_menu_sheet.dart",
+      "sha256": "5c2ed316e0d026c80822577e0800c85d96736c25af8dbdc520043737b94d2c15",
+      "bytes": 5686
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_photo_card_header.dart",
+      "sha256": "9ffb44e4ab157bb59c47e1d1bcee9a84fe0341282698e2776dd90471b1180d1a",
+      "bytes": 4402
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "sha256": "36cae194ceb7f83ff3046415ac478faaa8a916cecdf37e18a9fe0b7c5618f4f2",
+      "bytes": 25611
+    },
+    {
+      "path": "SOURCE/test/guardian_card_interaction_test.dart",
+      "sha256": "1f0a60461344c440455ccf501f6ed5d5a55afc284724c33e15dcb8409983187e",
+      "bytes": 55424
+    },
+    {
+      "path": "SOURCE/test/guardian_circle_topics_test.dart",
+      "sha256": "fa8ed687b7a71c5a12b157ccaf9dd30b669ed88086efc8cae1f3d68dae082046",
+      "bytes": 33018
+    },
+    {
+      "path": "SOURCE/test/lock33_profile_names_test.dart",
+      "sha256": "32881d1488a816e8d1b38a33925c0aac96970b74cd21153c59fd72f4d4315235",
+      "bytes": 9565
+    },
+    {
+      "path": "SOURCE/test/one_journey_current_presentation_test.dart",
+      "sha256": "8ce9b1a6ac95f0b9ab84a75eef887a248174240f4b62658042df22bd9f7c3cdb",
+      "bytes": 53542
+    },
+    {
+      "path": "SOURCE/test/own_profile_browse_preview_test.dart",
+      "sha256": "bbb5b381c02329ccc1bb0ac3b35514a2e2886213179eda1a26aabf8be6c8a274",
+      "bytes": 31348
+    },
+    {
+      "path": "SOURCE/test/view_request_draft_widget_test.dart",
+      "sha256": "f2c09b4c9d2ea661549d938c72b4310971989bf4213d075b5ba1fd9a0eb69d97",
+      "bytes": 206150
+    },
+    {
+      "path": "SOURCE/test/visual/line103_circle_unread_and_mute_test.dart",
+      "sha256": "c5cfbeb886e2f51de41bc5f0199f5ae5222cbe5c40856bd11ef2b5b29acd0b3a",
+      "bytes": 24645
+    },
+    {
+      "path": "SOURCE/test/visual/line156_companion_masters_test.dart",
+      "sha256": "a6250e9e43df2611f02b01381602cacea436356344e6a1a40cc861828ad6bc7b",
+      "bytes": 10064
+    },
+    {
+      "path": "SOURCE/test/visual/line156_guardian_cards_circle_test.dart",
+      "sha256": "bf42f60c677043eb9d0419dcd257c42b47408514106a8614b51fa0884e041220",
+      "bytes": 10824
+    },
+    {
+      "path": "SOURCE/test/visual/line157_circle_test.dart",
+      "sha256": "64e6ad72ad5a34fb83789f34bab0e64c1823556f17954db51143a0c5dce05170",
+      "bytes": 15183
+    },
+    {
+      "path": "SOURCE/test/visual/line157_compact_cards_test.dart",
+      "sha256": "eadfcb0728e798a47432c9b54a1f31af14df795cd4debf1a5b14cf74f0010c06",
+      "bytes": 8227
+    },
+    {
+      "path": "SOURCE/test/visual/line157_guardian_menu_test.dart",
+      "sha256": "579f96113f46c354e9eb492cdfd0b31d2466d94f2188b2d6d7b8a73915583de9",
+      "bytes": 10039
+    },
+    {
+      "path": "SOURCE/test/visual/line157_network_compact_test.dart",
+      "sha256": "bbf2a0c168e895c9bc50f81d0d9ebe61f4e008bda4e72981b5ee9d14338ce180",
+      "bytes": 9286
+    },
+    {
+      "path": "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+      "sha256": "058ca42c679e38d866e5a4413aef2e52a6f7447921e43ca871a0bcd23329ace9",
+      "bytes": 12179
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "sha256": "26b8f8a69ba24c8017aa3869a11ad325a005e8472a01de109b5f379e3d199c45",
+      "bytes": 17698
+    },
+    {
+      "path": "SOURCE/test/visual/lock24_tab_spacing_test.dart",
+      "sha256": "5f39c2f26e907512c2cc649a6153878b4f4da2b963249aea6d631ba4d5fd38a7",
+      "bytes": 56680
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart",
+      "sha256": "729886b20b42ce1470f2bda7039efe3dc2e1c97a7546b4e684b53c5de1fd5a23",
+      "bytes": 17781
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_v9_network_monogram_test.dart",
+      "sha256": "95a930e2003f0a870de8b265e3a19001404541104862999131feb993a468b6df",
+      "bytes": 9895
+    },
+    {
+      "path": "SOURCE/test/zyra_browse_gallery_design_test.dart",
+      "sha256": "34dfa0a14e33478e4d9c9126c5202daae0b6c186efe417f81dcab3a2859a9bd4",
+      "bytes": 18728
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "sha256": "b9e1e6b8dfb6577aabf1defe2f5f3c2f5d7731eb925902d3a5175fa1fde056f3",
+      "bytes": 20547
+    },
+    {
+      "path": "SOURCE/test/zyra_developer_panel_entry_test.dart",
+      "sha256": "d772eb59a8bc3dad783db42d8269f30fdc21e487db17e2270aaba5bba217d9f6",
+      "bytes": 112023
+    },
+    {
+      "path": "SOURCE/test/zyra_one_upgrade_page_test.dart",
+      "sha256": "bb36d169f207036110246df9729ebd1a3de9a189d06fc88d89d672eae22dde5b",
+      "bytes": 13549
+    },
+    {
+      "path": "SOURCE/test/zyra_photo_text_fade_test.dart",
+      "sha256": "a74e8671de62e23a322ea5cee1c9dbe023f790d8a0a850bb630f9b158003b0d4",
+      "bytes": 15854
+    }
+  ],
+  "master_files": "MASTER_MOVES.json; six scoped current/archive files"
+}

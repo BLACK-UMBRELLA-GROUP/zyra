@@ -1,0 +1,80 @@
+{
+  "scope": "Independent PF24 review by PF23/compact implementer; no PF24 edits",
+  "verdict": "No actionable PF24 implementation or guard defects found in final source and refreshed normal/compact captures; no full-pixel MATCH claim",
+  "files": {
+    "lib/dev/zyra_one_journey_guardian_cards.dart": "42fbd00abd5904ebc7c2589d4e21f92c3fd544e9499a3eacd5011b198e05bacb",
+    "lib/widgets/zyra_menu_sheet.dart": "5c2ed316e0d026c80822577e0800c85d96736c25af8dbdc520043737b94d2c15",
+    "lib/dev/zyra_one_journey_monogram_presentation.dart": "f8a3e173d72d3dff25fe1f5523e9be76b087319b6e83d2aab117ebcba0b41e87",
+    "test/visual/line157_guardian_menu_test.dart": "579f96113f46c354e9eb492cdfd0b31d2466d94f2188b2d6d7b8a73915583de9"
+  },
+  "checks": [
+    "Actual _openMenu route/ownership/account/epoch/result guards retained, new visual callbacks issue same existing management intents",
+    "Make Main uses existing B1 confirmation/Face ID owner; remove/demote decisions unchanged",
+    "Optional ZyraMenuSheet args preserve all old defaults",
+    "Guardian64pt initial white24pt,w300,realgradient; Main-only outerring; no Guardian photo reader",
+    "Exact two action rows,destructivecopy/red,defaultCancel,scrolling sheet smallscreen",
+    "Newfocused tests cover9states including explicitIbrahimfixture,normalcanonicalYusuf,staleinvalidatedrow and allnegativeconfirm/cancel paths",
+    "Final refreshed375x667scale1.3 Main andAdditional menus remain contained/readable with Cancel visible and wrapped labels; no overlapping menu content observed",
+    "430x932 Main and explicitIbrahim menu regions show locked gradient/ring/64avatar/name/role/two-action-card/defaultCancel structure; Q250whiteinitial is intentional"
+  ],
+  "visual_reviewed": [
+    "k23_card_menu__hassan_main_430x932_s1.0.png",
+    "k24_card_menu__ibrahim_additional_430x932_s1.0.png",
+    "k23_card_menu__hassan_main_375x667_s1.3.png",
+    "k24_actual_yusuf__additional_375x667_s1.3.png"
+  ],
+  "comparison_limits": [
+    "Q250 permits whiteinitialonly; no claim of fullpixelMATCH from this review",
+    "ExplicitIbrahimfixture permits comparingk24menu region; unrelatednativebackgroundexcluded",
+    "This independent review is not Founder approval"
+  ],
+  "screenshots": {
+    "k24_card_menu__ibrahim_additional_430x932_s1.0.png": {
+      "sha256": "fe8c9757664ff4ecd76ef0c18e63b026aca9f28e9b0e01d6cb0ac720142556e5",
+      "modified_utc": "2026-12-01T04:44:36.180596+00:00"
+    },
+    "k24_actual_yusuf__additional_430x932_s1.3.png": {
+      "sha256": "cc0d92f54154160f08e546777965d9aceaa4515809ae8f91196d9fa155350b0b",
+      "modified_utc": "2026-12-01T04:44:44.819682+00:00"
+    },
+    "k23_card_menu__hassan_main_430x932_s1.0.png": {
+      "sha256": "973e4479d03d1b9020e36bf0572e31400e0edcfc20ec330eb6b53802bf54a924",
+      "modified_utc": "2026-12-01T04:44:38.184727+00:00"
+    },
+    "k24_actual_yusuf__additional_430x932_s1.0.png": {
+      "sha256": "6a7d007d0e6fe02a41c5f0b5b9210d8670b8eb905a546783555d6fc963743124",
+      "modified_utc": "2026-12-01T04:44:40.499574+00:00"
+    },
+    "k23_card_menu__hassan_main_430x932_s1.3.png": {
+      "sha256": "f3b5f85c6e2fd836c9d708b9e7d6144a426cb74d6df6ea8e3298aafbb4204504",
+      "modified_utc": "2026-12-01T04:44:42.718061+00:00"
+    },
+    "k23_card_menu__hassan_main_375x667_s1.3.png": {
+      "sha256": "3789c3047ff38eb8f2272319f7c4f7f59177656681a15284d0d659e4b17ec653",
+      "modified_utc": "2026-12-01T04:44:50.277993+00:00"
+    },
+    "k24_actual_yusuf__additional_375x667_s1.0.png": {
+      "sha256": "2c90cc708063f771bc6748336f418ff3e71a43957482198c9d1dd02c5d52bc8e",
+      "modified_utc": "2026-12-01T04:44:48.620401+00:00"
+    },
+    "k23_card_menu__hassan_main_375x667_s1.0.png": {
+      "sha256": "cee02fc28419bd60e4e6c70a1c945a96195165069ded9560342e68ec67fd1e1c",
+      "modified_utc": "2026-12-01T04:44:46.855451+00:00"
+    },
+    "k24_actual_yusuf__additional_375x667_s1.3.png": {
+      "sha256": "b62c86a00e5885edf5835f25f1138758b673a1deb45f788bc94fbc2df04d3c74",
+      "modified_utc": "2026-12-01T04:44:52.107455+00:00"
+    }
+  },
+  "master_hashes": {
+    "k24_card_menu__ibrahim_additional.png": "e8b0f650b45ba978858d7a24af3ada5c018d122edda8271f49eeafd390dbe006",
+    "k23_card_menu__hassan_main.png": "96d37655aa94e24eaf1f7fead4784646380fd224c39c0c889dde4fc1ca2cab27"
+  },
+  "finding_resolved": "Initial inherited safe-area/linebox offset corrected with opt-in bottomSafeArea=false and exact V415line-height1.45/Cancel14. Final refreshed screenshot structure follows the locked two-row layout and whiteinitial exception. Native text baselines/edge rasterization remain visibly different from HTML masters, so pixel MATCH is not certified.",
+  "audit_summary": {
+    "reports": 9,
+    "runs": 72,
+    "failures": 0
+  },
+  "reviewed_utc": "2026-12-01T04:45:26.971909+00:00"
+}

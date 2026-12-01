@@ -1,0 +1,45 @@
+{
+  "reviewer": "Independent PF22 agent; no PF23 source edits",
+  "reviewed_utc": "2026-12-01T04:40:30.207294+00:00",
+  "scope": "PF23 Guardian Journeys and app-wide measured compact photo header",
+  "verdict": "No blocking code or scoped visual findings identified; final test/analyzer/CI results belong to root release receipt",
+  "sources": {
+    "lib/widgets/zyra_photo_card_header.dart": "3301de37c47ab6aad30bd963e7ab47199acecefae294c7457d0143468ffec85e",
+    "lib/widgets/zyra_profile_details_page.dart": "36cae194ceb7f83ff3046415ac478faaa8a916cecdf37e18a9fe0b7c5618f4f2",
+    "lib/dev/zyra_one_journey_tab.dart": "745d084b1a481fd052fc45018ce5d176b029c2f8c4db3cd708ffd083a1a5482e",
+    "lib/dev/zyra_one_journey_guardian_tabs.dart": "e703ccb5860cafdc7e2f10f1a0355ffaff31d2d2d6c0f2aaec1abd42ae5146aa",
+    "lib/dev/zyra_one_journey_concept_shell.dart": "661c4073fe7bc5b023f6c1a01a8a5685a1ffba50832ad443033db6db1b8bb8e0",
+    "test/visual/line157_compact_cards_test.dart": "e825844b1f37f4bdcc40d81ed679f87f3defdd2073ccd663ab86a020ee31ce35",
+    "test/visual/line157_network_compact_test.dart": "bbf2a0c168e895c9bc50f81d0d9ebe61f4e008bda4e72981b5ee9d14338ce180",
+    "test/visual/lock8_v5_guardian_journeys_test.dart": "729886b20b42ce1470f2bda7039efe3dc2e1c97a7546b4e684b53c5de1fd5a23",
+    "test/visual/lock24_tab_spacing_test.dart": "5f39c2f26e907512c2cc649a6153878b4f4da2b963249aea6d631ba4d5fd38a7"
+  },
+  "visuals": {
+    "compact_cards/g09_journeys__adam_430x932_s1.0.png": "2d334aa19db994410088d302bb950788fbacb14cda8cebc2012ff27035bf91d6",
+    "compact_cards/g09b_journeys__adam_paused_430x932_s1.0.png": "5b096647a11d203f4c1080ade95538dbbcb6ca22f80c9260e1d8be73f703c8c2",
+    "compact_cards/g09c_journeys__adam_guardian_basic_430x932_s1.0.png": "2d592a781b389cb76ee2a9138d3116d7cf26de9fcc7a5c048ca10d9d8c2b7948",
+    "compact_cards/profiles_375x667_s1.3.png": "f1e62edc4c724553f3bf5e8300976ce1e6e8701e4998ad17e52a95f5455dab2c",
+    "compact_cards/seeker_journey_375x667_s1.3.png": "e85dabed8e52b2aaf680b4f15bc5ff92a99d20388f49ca258e718fe949cc4127",
+    "compact_cards/g09_journeys__adam_375x667_s1.3.png": "5650f7af5a410d508efee832ec50db8e8c6ec676aaa7235301ce4dbccd1f4848",
+    "compact_cards/seekers_adam_375x667_s1.3.png": "6c73d2239c0e8dbdf365831c327aa55321cbbc1b8c03b91375dc39d43459c160",
+    "network_compact/network_375x667_s1.3.png": "0745ce6bd52a50ad211917df842a745b63362f00f5a419256f2c0db91c6209bc"
+  },
+  "checks": [
+    "Measured trigger compares available header height with portrait+12+measured name/ONE/stage height; no device-model or width-only switch.",
+    "Profiles, Network, Seeker Journey, Guardian Journeys and Seekers actual PNGs at375x667text1.3 show64pt portrait beside single left-aligned name/stage block,14gap, whole-word text and no portrait overlap.",
+    "Normal430x932g09/open,g09b/paused,g09c/GuardianBasic preserve150pt portrait and designB hierarchy; canonical stage/progress and Main ViewAndChat vsBasicViewOnly text are retained.",
+    "Guardian pager keeps current identity/revision/feedback canAct; Open callback binds exact card.id and rejects unselected page or moving track. Root shell still resolves actual linkedSeeker, MainAdditional view/chat permission and blocked/unavailable source.",
+    "Existing guard suite covers Additional ViewAndChat true/false, stale card/dot ABA,seeker/route/account withdrawal,blockedphoto guard and enlargedtext reachableOpen. New actualcompact suite opensexactSara route and checks Basic has no composer.",
+    "No EndedJourneys row reintroduced; current chooser/header and onAction reader remain with their existing owner.",
+    "Existing large Seeker B card measurement formulas and style owners are reused; no selector/designalternative added.",
+    "No dependency,server/native/signing/device changes reviewed.",
+    "Continued Family Review next-step copy exactly matches V415 gStage/gJourneys at line1671: Building a Life questions. It follows the existing continued fixture stage5 and does not change a Journey decision or callback.",
+    "LOCK24 migration adds only Guardian Journeys to the existing compact overflowing-card path, as PF23 now uses four fact tiles and the B card. It retains fixed card frame, positive contained scroll movement, end clamp and restored initial offset; it adds hit-testable Open Journey wholly within the fixed face after scrolling. Other tabs/settings retain prior assertions.",
+    "Final local recovery is root-owned and runs after these review additions; no thresholds, admission guards, sizes or text-audit requirements are removed."
+  ],
+  "limits": [
+    "Visual review is scoped structure and geometry, not full HTML/native pixel equality. Existing native glyph/shadow/reference fixture differences are not new design approvals.",
+    "Final hosted gate and final local source hash verification are root-owned."
+  ],
+  "addendum_reviewed_utc": "2026-12-01T04:45:24.612761+00:00"
+}

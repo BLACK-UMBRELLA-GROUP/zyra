@@ -1,0 +1,655 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_guardian_menu_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_guardian_menu_test.dart: LINE157 PF24 explicit k24 prototype member fixture
+00:02 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker 375x667_s1.0
+00:03 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_guardian_menu_test.dart: LINE157 PF24 k23_card_menu__hassan_main 430x932_s1.0
+00:04 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker_basic 375x667_s1.0
+00:05 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_guardian_menu_test.dart: LINE157 PF24 k24_actual_yusuf__additional 430x932_s1.0
+00:06 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian 375x667_s1.0
+00:07 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_guardian_menu_test.dart: LINE157 PF24 k23_card_menu__hassan_main 430x932_s1.3
+00:09 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian_basic 375x667_s1.0
+00:09 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_guardian_menu_test.dart: LINE157 PF24 k24_actual_yusuf__additional 430x932_s1.3
+00:11 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker 375x667_s1.3
+00:11 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_guardian_menu_test.dart: LINE157 PF24 k23_card_menu__hassan_main 375x667_s1.0
+00:12 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker_basic 375x667_s1.3
+00:13 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_guardian_menu_test.dart: LINE157 PF24 k24_actual_yusuf__additional 375x667_s1.0
+00:14 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian 375x667_s1.3
+00:15 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_guardian_menu_test.dart: LINE157 PF24 k23_card_menu__hassan_main 375x667_s1.3
+00:16 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian_basic 375x667_s1.3
+00:18 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian_basic 375x667_s1.3
+00:18 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker 430x932_s1.0
+00:19 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 unavailable Guardian projection redacts identity and actions
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+A SemanticsHandle was active at the end of the test.
+All SemanticsHandle instances must be disposed by calling dispose() on the SemanticsHandle.
+
+When the exception was thrown, this was the stack:
+#0      WidgetTester._verifySemanticsHandlesWereDisposed (package:flutter_test/src/widget_tester.dart:1074:7)
+#1      WidgetTester._endOfTestVerifications (package:flutter_test/src/widget_tester.dart:1063:5)
+#2      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:22)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LINE157 unavailable Guardian projection redacts identity and actions
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +17 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker 430x932_s1.0
+00:19 +17 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 unavailable Guardian projection redacts identity and actions [E]
+  Test failed. See exception logs above.
+  The test description was: LINE157 unavailable Guardian projection redacts identity and actions
+  
+00:19 +18 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:21 +19 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:22 +20 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:24 +21 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:25 +22 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker 430x932_s1.3
+00:26 +23 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:28 +24 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:30 +25 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:31 +26 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian_basic 430x932_s1.3
+00:32 +27 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:33 +27 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture seeker
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+A SemanticsHandle was active at the end of the test.
+All SemanticsHandle instances must be disposed by calling dispose() on the SemanticsHandle.
+
+When the exception was thrown, this was the stack:
+#0      WidgetTester._verifySemanticsHandlesWereDisposed (package:flutter_test/src/widget_tester.dart:1074:7)
+#1      WidgetTester._endOfTestVerifications (package:flutter_test/src/widget_tester.dart:1063:5)
+#2      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:22)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LINE157 Circle named master fixture seeker
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:33 +27 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:33 +27 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture seeker [E]
+  Test failed. See exception logs above.
+  The test description was: LINE157 Circle named master fixture seeker
+  
+00:34 +27 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture seeker_basic
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'circle_topics_menu'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      BaselineHarness.tapFinder (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart:1097:5)
+<asynchronous suspension>
+#5      BaselineHarness.tap (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart:1066:5)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart:268:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart line 1097
+The test description was:
+  LINE157 Circle named master fixture seeker_basic
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:34 +27 -3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:34 +27 -3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture seeker_basic [E]
+  Test failed. See exception logs above.
+  The test description was: LINE157 Circle named master fixture seeker_basic
+  
+00:35 +27 -3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture guardian
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+A SemanticsHandle was active at the end of the test.
+All SemanticsHandle instances must be disposed by calling dispose() on the SemanticsHandle.
+
+When the exception was thrown, this was the stack:
+#0      WidgetTester._verifySemanticsHandlesWereDisposed (package:flutter_test/src/widget_tester.dart:1074:7)
+#1      WidgetTester._endOfTestVerifications (package:flutter_test/src/widget_tester.dart:1063:5)
+#2      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:22)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LINE157 Circle named master fixture guardian
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:35 +27 -4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:35 +27 -4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture guardian [E]
+  Test failed. See exception logs above.
+  The test description was: LINE157 Circle named master fixture guardian
+  
+00:38 +28 -4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture many
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+A SemanticsHandle was active at the end of the test.
+All SemanticsHandle instances must be disposed by calling dispose() on the SemanticsHandle.
+
+When the exception was thrown, this was the stack:
+#0      WidgetTester._verifySemanticsHandlesWereDisposed (package:flutter_test/src/widget_tester.dart:1074:7)
+#1      WidgetTester._endOfTestVerifications (package:flutter_test/src/widget_tester.dart:1063:5)
+#2      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:22)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LINE157 Circle named master fixture many
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:39 +28 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:39 +28 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture many [E]
+  Test failed. See exception logs above.
+  The test description was: LINE157 Circle named master fixture many
+  
+00:39 +29 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:40 +29 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+ZYRA decision hydration did not complete for its account.
+00:42 +30 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:42 +30 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.3
+ZYRA decision hydration did not complete for its account.
+00:43 +31 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:44 +31 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.0
+ZYRA decision hydration did not complete for its account.
+00:45 +32 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:45 +32 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+ZYRA decision hydration did not complete for its account.
+00:46 +33 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+00:46 +34 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: (tearDownAll)
+00:47 +34 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: (setUpAll)
+00:47 +34 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: interior comparisons preserve the actual scrolled transcript and editable selection
+00:48 +35 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: All contains the current transcript and preserves existing About links
+00:48 +36 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: discuss control current for Seeker preserves the same chat
+00:48 +37 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: Journey sends retain exact About ownership; All sends remain untagged
+00:49 +38 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: discuss control current for Guardian preserves the same chat
+00:49 +39 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: existing local discussion map filters its exact Journey without inventing a message context
+00:49 +40 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: floating transcript fills the viewport and clears the final receipt for Seeker with keyboard closed
+Circle floating end pixels/max/after: [1900.6/2060.200000000001/159.60000000000127, 2060.200000000001/2060.200000000001/0.0]
+00:49 +41 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: floating transcript fills the viewport and clears the final receipt for Seeker with keyboard closed
+00:49 +42 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: Guardian input exposes only current Journeys already allowed by View
+00:49 +43 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: floating transcript fills the viewport and clears the final receipt for Seeker with keyboard open
+Circle floating end pixels/max/after: [2101.7999999999997/2360.200000000001/258.40000000000146, 2360.200000000001/2360.200000000001/0.0]
+00:49 +44 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: floating transcript fills the viewport and clears the final receipt for Seeker with keyboard open
+00:49 +45 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: Seeker past discussion remains open after day 30
+00:49 +46 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: Seeker past discussion remains open after day 30
+00:49 +46 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: floating transcript fills the viewport and clears the final receipt for Guardian with keyboard closed
+Circle floating end pixels/max/after: [1900.6/2060.200000000001/159.60000000000127, 2060.200000000001/2060.200000000001/0.0]
+00:49 +47 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: floating transcript fills the viewport and clears the final receipt for Guardian with keyboard closed
+00:49 +48 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: Guardian past discussion remains open after day 30
+00:49 +48 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: floating transcript fills the viewport and clears the final receipt for Guardian with keyboard open
+Circle floating end pixels/max/after: [2101.7999999999997/2360.200000000001/258.40000000000146, 2360.200000000001/2360.200000000001/0.0]
+00:49 +49 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: floating transcript fills the viewport and clears the final receipt for Guardian with keyboard open
+00:49 +50 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: shared Guardian past summary uses dates and first names with no photo
+00:49 +51 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: shared Guardian past summary uses dates and first names with no photo
+00:49 +52 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: Circle keeps unverified Guardian initials and uses the Seeker silhouette
+00:49 +53 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: Circle keeps unverified Guardian initials and uses the Seeker silhouette
+00:49 +54 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: Seeker menu shows exact members, toggles mute and opens existing Basic Family sheet
+00:49 +55 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: Seeker menu shows exact members, toggles mute and opens existing Basic Family sheet
+00:49 +56 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: embedded discuss control current supports compact keyboard and long draft
+00:49 +57 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: embedded discuss control current supports compact keyboard and long draft
+00:49 +58 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: embedded discuss control current supports compact keyboard and long draft
+00:50 +59 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: menu render replacement retires captured mute action before feedback
+00:50 +60 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: discuss control current is absent for read-only access
+00:50 +61 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: newest message is reached after entry, tab change and send without changing supplied unread data
+00:50 +62 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: discuss control current fits compact double text and keyboard
+00:50 +63 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: retained physical send denies before haptic after tab changes
+00:50 +64 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: current selects a Current topic and uses the one shared local chat
+00:50 +65 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: current selects a Current topic and uses the one shared local chat
+00:50 +66 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: retained physical send denies before haptic after navigation changes
+00:50 +67 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: retained physical send denies before haptic after navigation changes
+00:50 +68 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: the no-options Circle preserves its admitted legacy context contract
+00:50 +69 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: the no-options Circle preserves its admitted legacy context contract
+00:50 +70 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: retained physical send denies before haptic after caller changes
+00:50 +71 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: legacy pending person initials use the shared quiet halo without changing their context
+00:50 +72 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: legacy pending person initials use the shared quiet halo without changing their context
+00:50 +73 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: legacy pending person initials use the shared quiet halo without changing their context
+00:50 +74 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: retained physical Journey target cannot retarget after selecting another Journey
+00:50 +75 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: Past picker searches names and dates without opening old Journey routes
+00:50 +76 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: Past picker searches names and dates without opening old Journey routes
+00:50 +77 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: Past picker searches names and dates without opening old Journey routes
+00:50 +78 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: retained semantics send denies before haptic after tab changes
+00:50 +79 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:50 +80 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:50 +81 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:50 +82 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +83 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +84 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +85 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +86 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +87 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +88 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +89 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +90 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +91 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +92 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:51 +93 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: replacement design withdraws captured Topics controls instead of retargeting
+00:51 +94 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: a pending send does not publish after a brief visibility cover and return
+00:51 +95 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: a pending send does not publish after a brief visibility cover and return
+00:51 +96 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: unavailable archive denies retained physical send before feedback
+00:51 +97 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: a captured pending Journey sends with the original body while busy removal is denied and a newer draft survives
+00:51 +98 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: a captured pending Journey sends with the original body while busy removal is denied and a newer draft survives
+00:51 +99 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: a captured pending Journey sends with the original body while busy removal is denied and a newer draft survives
+00:51 +100 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topics_test.dart: All retains an existing About label without granting its hidden Journey a tab or target
+00:51 +101 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: closing the Journey-only picker retains the pending chip until Remove Journey and leaves ordinary chat untagged
+00:51 +102 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: reselecting the current interior preserves draft, local history and selected topic in the same Circle
+00:52 +103 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: Guardian sender uses the same locally selected topic without acquiring Seeker authority
+00:52 +104 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: live-looking namespace disables comparison without granting history or revoking valid chat
+00:52 +105 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: missing end date disables comparison without granting history or revoking valid chat
+00:52 +106 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: current kind disables comparison without granting history or revoking valid chat
+00:52 +107 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: duplicate detached ID disables comparison without granting history or revoking valid chat
+00:52 +108 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: (setUpAll)
+00:52 +108 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: foreground cover temporarily denies retained callbacks without destroying owned draft or history
+00:52 +109 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +110 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +111 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +112 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +113 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +114 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +115 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +116 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +117 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +118 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +119 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +120 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +121 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +122 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +123 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +124 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:52 +125 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:53 +126 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:53 +127 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:53 +128 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:53 +129 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:53 +130 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:53 +131 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:53 +132 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:53 +133 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: actual Main Guardian shell admits one linked Circle and Past without consent
+00:53 +134 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Circle mute suppresses delivery attention through unmute (variant: TargetPlatform.iOS)
+00:54 +135 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Circle mute suppresses delivery attention through unmute (variant: TargetPlatform.iOS)
+00:54 +136 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: Seeker unrelated parent tabs do not expose Journey discussion options
+00:54 +137 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:54 +138 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:54 +139 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: Seeker parent tab ABA refuses the retained Topics actions
+00:54 +140 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:55 +141 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:55 +142 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:55 +143 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:55 +144 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:55 +145 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:55 +146 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: Guardian parent role ABA refuses the retained Topics actions
+00:56 +147 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:56 +148 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:57 +149 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: (tearDownAll)
+00:57 +149 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: (setUpAll)
+00:57 +149 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Model starts Main Chat on and Additional Chat off
+00:57 +150 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Model View off clears Chat and Basic cannot write a Chat grant
+00:57 +151 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Main then linked-date order, invited Omar, Add last
+00:57 +152 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian swipes stop at either end without arrows
+00:57 +153 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Normal horizontal touch slop separates a tap from a swipe both ways
+00:58 +154 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: (setUpAll)
+00:58 +155 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: (setUpAll)
+00:58 +156 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: (setUpAll)
+00:58 +156 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian neighbour follows a chip swipe and stays inert
+00:58 +157 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +158 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +159 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +160 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +161 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +162 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +163 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +164 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +165 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +166 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +167 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +168 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +169 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +170 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +171 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: sign out other devices is held on failed phone check
+00:58 +172 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian allocates 1 equal Journey rows at 430.0 pt
+00:58 +173 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: download and final delete each stop when phone check fails
+00:58 +174 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: download and final delete each stop when phone check fails
+00:58 +175 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: download and final delete each stop when phone check fails
+00:58 +176 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: download and final delete each stop when phone check fails
+00:59 +177 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: download and final delete each stop when phone check fails
+00:59 +178 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: download and final delete each stop when phone check fails
+00:59 +179 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: download and final delete each stop when phone check fails
+00:59 +180 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian frame stays fixed when content overflows at 375.0 pt
+00:59 +181 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: Make Main Guardian cannot change on cancelled phone check
+00:59 +182 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: Make Main Guardian cannot change on cancelled phone check
+00:59 +183 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: Make Main Guardian cannot change on cancelled phone check
+00:59 +184 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: View and management actions keep the selected Guardian
+00:59 +185 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: real Make Main menu stays quiet when phone check is cancelled
+00:59 +186 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: real Make Main menu stays quiet when phone check is cancelled
+00:59 +187 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian menu dims the whole screen and has owned dismissal
+00:59 +188 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_privacy_sensitive_actions_shell_test.dart: someone else blocking me never appears in my blocked list
+00:59 +189 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Covering Guardian actions dismisses only its stale sheet
+00:59 +190 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Seeker Basic keeps linked Guardians and opens independent Add and upgrade actions
+00:59 +191 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained page and history handlers reject a new Guardian target
+00:59 +192 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained page/history handlers reject changed account generation
+00:59 +193 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained page/history handlers reject changed external epoch
+01:00 +194 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained page/history handlers reject changed render revision
+01:00 +195 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained page/history handlers reject changed context
+01:00 +196 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained View and manage Confirm reject moved Guardian
+01:00 +197 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained View/Confirm handlers reject changed account generation
+01:00 +198 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained View/Confirm handlers reject changed external epoch
+01:00 +199 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained View/Confirm handlers reject changed render revision
+01:00 +200 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained View/Confirm handlers reject changed context
+01:00 +201 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Actual semantic View activation denies changed epoch before haptic
+01:00 +202 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: External cover and recovery never revive old handlers
+01:00 +203 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Covered navigation route and return do not revive a page handle
+01:00 +204 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Local Family send reopens Invited and Cancel never enables Chat
+01:00 +205 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Context replacement clears a local invite and any owned sheet
+01:00 +206 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Same widget replacement never revives the original admission before feedback
+01:00 +207 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: (setUpAll)
+01:00 +208 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: (setUpAll)
+01:00 +209 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: (setUpAll)
+01:00 +210 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: (setUpAll)
+01:01 +210 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 default B states, actual stages and full height geometry
+LOCK13_CLEARANCE j02_one__journey_sara bodyBottom=807.0 navTop=840.0 gap=33.0
+LOCK13_CLEARANCE j03_one__journey_aisha bodyBottom=807.0 navTop=840.0 gap=33.0
+LOCK13_CLEARANCE j05_one__three_journeys_maryam bodyBottom=807.0 navTop=840.0 gap=33.0
+LOCK13_CLEARANCE j06_basic__no_journey bodyBottom=677.5 navTop=840.0 gap=162.5
+LOCK13_CLEARANCE j07_basic__journey_sara bodyBottom=824.0 navTop=840.0 gap=16.0
+01:02 +211 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 default B states, actual stages and full height geometry
+LOCK13_CLEARANCE j08_one__journey_options bodyBottom=824.0 navTop=840.0 gap=16.0
+01:02 +212 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart: V5 active Sara fixture uses paused review and shared photo card
+01:02 +213 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 V3 actual Sara Aisha and Basic options captures
+01:02 +214 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 V3 actual Sara Aisha and Basic options captures
+01:02 +215 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 V3 actual Sara Aisha and Basic options captures
+01:03 +216 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 V3 actual Sara Aisha and Basic options captures
+01:03 +217 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 V3 actual Sara Aisha and Basic options captures
+01:03 +218 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart: V5 Additional permitted View and Chat=true retain actual role and access
+01:03 +219 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 V3 actual 200 percent One and Basic scroll head to End
+01:03 +220 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 V3 actual 200 percent One and Basic scroll head to End
+01:03 +221 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart: V5 retained card and dot actions expire across seeker, route and account changes
+01:03 +222 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 One 0 1 2 3 and Basic 0 1 have exact capacity and end arrows
+01:03 +223 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 One 0 1 2 3 and Basic 0 1 have exact capacity and end arrows
+01:04 +224 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 One 0 1 2 3 and Basic 0 1 have exact capacity and end arrows
+01:04 +225 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 One 0 1 2 3 and Basic 0 1 have exact capacity and end arrows
+01:04 +226 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 One 0 1 2 3 and Basic 0 1 have exact capacity and end arrows
+01:04 +227 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 empty and free Browse go to Profiles and Basic upsell goes to Plans
+01:05 +228 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 retained live TextScaler updates normal fade pixels
+01:05 +229 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 all seven options open existing destinations and preserve disclosure locks
+01:05 +230 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 all seven options open existing destinations and preserve disclosure locks
+01:06 +231 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker Basic white photo 430 @1.0
+01:06 +232 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker Basic white photo 430 @1.0
+01:06 +233 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker Basic white photo 430 @1.0
+01:06 +234 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 preparing has no begun stage and retains readiness gates
+01:06 +235 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker One white photo 430 @1.0
+01:06 +236 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker One white photo 430 @1.0
+01:07 +237 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 short return restores chosen place and options Back; bounded Basic clamp
+01:07 +238 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 short return restores chosen place and options Back; bounded Basic clamp
+01:07 +239 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian One white photo 430 @1.0
+01:08 +240 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian One white photo 430 @1.0
+01:08 +241 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian One white photo 430 @1.0
+01:08 +242 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian One white photo 430 @1.0
+01:08 +243 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian One white photo 430 @1.0
+01:08 +244 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 shared haptics one per enabled tap, no swipe or disabled pulse, Off respected
+01:08 +245 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Profile white photo 430 @1.0
+01:08 +245 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 small phone and Larger Text keep bounded cards with reachable wrapped content
+LOCK13_SMALL_CLEARANCE scale=1.0 basic=false gap=16.0
+LOCK13_SMALL_CLEARANCE scale=1.0 basic=true gap=16.0
+LOCK13_SMALL_CLEARANCE scale=2.0 basic=false gap=16.0
+LOCK13_SMALL_CLEARANCE scale=2.0 basic=true gap=16.0
+01:09 +246 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock13_journey_tab_test.dart: LOCK13 small phone and Larger Text keep bounded cards with reachable wrapped content
+01:09 +247 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker Basic white photo 430 @1.3
+01:09 +248 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line156_network_test.dart: PF8 375.0 @1.0 verified=true
+01:10 +249 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker One white photo 430 @1.3
+01:10 +250 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker One white photo 430 @1.3
+01:10 +251 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker One white photo 430 @1.3
+01:10 +252 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker One white photo 430 @1.3
+01:10 +253 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker One white photo 430 @1.3
+01:10 +254 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker One white photo 430 @1.3
+01:10 +255 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Seeker One white photo 430 @1.3
+01:10 +256 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line156_network_test.dart: PF8 430.0 @1.3 verified=false
+01:10 +257 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian Basic white photo 430 @1.3
+01:10 +258 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian Basic white photo 430 @1.3
+01:10 +259 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian Basic white photo 430 @1.3
+01:10 +260 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian Basic white photo 430 @1.3
+01:10 +261 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian Basic white photo 430 @1.3
+01:10 +262 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian Basic white photo 430 @1.3
+01:10 +263 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian Basic white photo 430 @1.3
+01:10 +264 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian Basic white photo 430 @1.3
+01:11 +265 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Guardian One white photo 430 @1.3
+01:11 +266 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_photo_text_fade_test.dart: Q190 Profile white photo 430 @1.3
+01:12 +267 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:12 +268 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:13 +269 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:13 +270 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:13 +271 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:14 +272 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:14 +273 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:15 +274 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:15 +275 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:16 +276 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:16 +277 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:16 +278 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:16 +279 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.0
+01:19 +280 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seekers named cards and Circle route 375x812_s1.0
+01:20 +281 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.3
+01:21 +282 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.3
+01:21 +283 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.3
+01:24 +284 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.3
+01:24 +285 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.3
+01:25 +286 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.3
+01:25 +287 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 375x812_s1.3
+01:27 +288 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 375x812_s1.0
+01:28 +289 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.0
+01:29 +290 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.0
+01:30 +291 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.0
+01:31 +292 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.0
+01:33 +293 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.0
+01:33 +294 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.0
+01:34 +295 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.0
+01:34 +296 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.0
+01:35 +297 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 375x812_s1.3
+01:37 +298 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.3
+01:39 +299 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.3
+01:40 +300 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.3
+01:40 +301 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart: LINE156 companion masters 430x932_s1.3
+01:43 +302 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main One sharing off 430x932_s1.0
+01:43 +303 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main Basic sharing off 430x932_s1.0
+01:44 +304 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_profile_details_photo_test.dart: missing caller photo shows the warm gradient inside the One ring
+01:44 +305 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_profile_details_photo_test.dart: missing caller photo shows the warm gradient inside the One ring
+01:44 +306 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional Basic sharing off 430x932_s1.0
+01:44 +307 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional Basic sharing off 430x932_s1.0
+01:44 +308 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional Basic sharing off 430x932_s1.0
+01:44 +309 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional Basic sharing off 430x932_s1.0
+01:44 +310 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional Basic sharing off 430x932_s1.0
+01:44 +311 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional Basic sharing off 430x932_s1.0
+01:44 +312 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_profile_details_photo_test.dart: shared photo failure stays scoped to the avatar: data:image/png;base64,%%%
+01:44 +313 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:46 +314 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:46 +315 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:46 +316 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:46 +317 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:46 +318 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:46 +319 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:46 +320 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:46 +321 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:46 +322 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:46 +323 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +324 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +325 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +326 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +327 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +328 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +329 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +330 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +331 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +332 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +333 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +334 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +335 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +336 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +337 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +338 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +339 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +340 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +341 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +342 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +343 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +344 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +345 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +346 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +347 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +348 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:47 +349 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+01:48 +350 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-430-default (variant: TargetPlatform.iOS)
+01:50 +351 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-430-default (variant: TargetPlatform.iOS)
+01:51 +352 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Main card is always shared One 430x932_s1.3
+01:51 +353 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-430-large (variant: TargetPlatform.iOS)
+01:52 +354 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-430-large (variant: TargetPlatform.iOS)
+01:53 +355 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main One sharing off 430x932_s1.3
+01:55 +356 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main One sharing off 430x932_s1.3
+01:55 +357 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-375-large (variant: TargetPlatform.iOS)
+01:56 +358 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-375-large (variant: TargetPlatform.iOS)
+01:56 +359 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-375-large (variant: TargetPlatform.iOS)
+01:56 +360 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-375-large (variant: TargetPlatform.iOS)
+01:57 +361 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.3
+01:58 +362 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.3
+02:00 +363 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.3
+02:01 +364 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-Basic-375-default (variant: TargetPlatform.iOS)
+02:01 +365 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-Basic-375-large (variant: TargetPlatform.iOS)
+02:03 +366 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-Basic-375-large (variant: TargetPlatform.iOS)
+02:03 +367 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: Seeker Topics retain the conversation and draft across controls, then edge returns once
+02:03 +368 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-default (variant: TargetPlatform.iOS)
+02:04 +369 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-default (variant: TargetPlatform.iOS)
+02:04 +370 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-default (variant: TargetPlatform.iOS)
+02:04 +371 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-default (variant: TargetPlatform.iOS)
+02:05 +372 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-default (variant: TargetPlatform.iOS)
+02:05 +373 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: standalone Circle owns exactly one accessible Dismiss return
+02:05 +374 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-large (variant: TargetPlatform.iOS)
+02:05 +375 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-large (variant: TargetPlatform.iOS)
+02:05 +376 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-large (variant: TargetPlatform.iOS)
+02:05 +377 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-large (variant: TargetPlatform.iOS)
+02:05 +378 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-large (variant: TargetPlatform.iOS)
+02:05 +379 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-large (variant: TargetPlatform.iOS)
+02:05 +380 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-large (variant: TargetPlatform.iOS)
+02:06 +381 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-375-default (variant: TargetPlatform.iOS)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: [0.0]
+  Actual: MappedListIterable<ScrollPosition, double>:[21.0]
+   Which: at location [0] is <21.0> instead of <0.0>
+Journeys does not drag its content at rest.
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.measure (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart:1032:19)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart:1222:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart line 1032
+The test description was:
+  LOCK24 Guardian-One-375-default (variant: TargetPlatform.iOS)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+02:06 +381 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: (setUpAll)
+02:06 +381 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-375-default (variant: TargetPlatform.iOS) [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK24 Guardian-One-375-default (variant: TargetPlatform.iOS)
+  
+02:06 +381 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-375-large (variant: TargetPlatform.iOS)
+02:07 +382 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-375-large (variant: TargetPlatform.iOS)
+02:08 +383 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: real Circle count clears only its own read facts and survives restore (variant: TargetPlatform.iOS)
+02:08 +384 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-default (variant: TargetPlatform.iOS)
+02:08 +385 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-default (variant: TargetPlatform.iOS)
+02:08 +386 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-default (variant: TargetPlatform.iOS)
+02:08 +387 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-default (variant: TargetPlatform.iOS)
+02:08 +388 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-default (variant: TargetPlatform.iOS)
+02:09 +389 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-default (variant: TargetPlatform.iOS)
+02:09 +390 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-default (variant: TargetPlatform.iOS)
+02:09 +391 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: retained Circle callback expires after role changes (variant: TargetPlatform.iOS)
+02:09 +392 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-large (variant: TargetPlatform.iOS)
+02:09 +393 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-large (variant: TargetPlatform.iOS)
+02:09 +394 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-large (variant: TargetPlatform.iOS)
+02:09 +395 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-large (variant: TargetPlatform.iOS)
+02:10 +396 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-large (variant: TargetPlatform.iOS)
+02:10 +397 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-375-default (variant: TargetPlatform.iOS)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: [0.0]
+  Actual: MappedListIterable<ScrollPosition, double>:[21.0]
+   Which: at location [0] is <21.0> instead of <0.0>
+Journeys does not drag its content at rest.
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.measure (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart:1032:19)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart:1222:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart line 1032
+The test description was:
+  LOCK24 Guardian-Basic-375-default (variant: TargetPlatform.iOS)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+02:10 +397 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-375-default (variant: TargetPlatform.iOS) [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK24 Guardian-Basic-375-default (variant: TargetPlatform.iOS)
+  
+02:10 +397 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-375-large (variant: TargetPlatform.iOS)
+02:11 +398 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-375-large (variant: TargetPlatform.iOS)
+02:11 +399 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: shows the addressed peer and canonical left-aligned title
+02:12 +400 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: does not invent missing relationship or optional metadata
+02:12 +401 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: null stays unavailable and never claims there are none
+02:12 +402 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: confirmed empty roster says none without a sample fallback
+02:12 +403 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: changing subjects replaces both context and supplied roster
+02:12 +404 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: one Guardian page fills the normal horizontal viewport
+02:12 +405 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: small screen at double text scale scrolls without overflow
+02:12 +406 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: equivalent fresh DTOs preserve exact controller and selected page
+02:12 +407 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: firstName disclosure change resets before first paint and old page callback is inert
+02:12 +408 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: relationship disclosure change resets before first paint and old page callback is inert
+02:12 +409 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: isMain disclosure change resets before first paint and old page callback is inert
+02:12 +410 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: city disclosure change resets before first paint and old page callback is inert
+02:12 +411 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: gender disclosure change resets before first paint and old page callback is inert
+02:12 +412 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: order disclosure change resets before first paint and old page callback is inert
+02:12 +413 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: shrink disclosure change resets before first paint and old page callback is inert
+02:12 +414 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: protected revocation drops pager and regrant starts fresh
+02:12 +415 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: empty revocation drops pager and regrant starts fresh
+02:12 +416 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: disposed pager ignores its retained page-changed callback
+02:12 +417 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: out-of-range page callbacks cannot alter a current pager indicator
+02:12 +418 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: shared return preserves horizontal paging and interior reading, then closes once from left edge
+02:12 +419 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_peer_guardians_presentation_test.dart: (tearDownAll)
+02:12 +419 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: (setUpAll)
+02:12 +419 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Default and Reset keep swipe-only return without Back chrome or alternative controls
+02:13 +420 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: hidden hold opens once at three seconds and X only returns
+02:13 +421 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Seeker default supports left-edge return without Back chrome or opting in
+02:13 +422 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Guardian default supports left-edge return without Back chrome or opting in
+02:14 +423 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Circle edge returns from Journey through the same Topics draft
+02:14 +424 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: holding unsupported Settings preserves the actual scroll state
+02:14 +425 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: an unavailable preview cannot acquire controls by holding
+02:14 +426 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Seeker own photo and retained editors use the same button; role changes preserve mode
+02:15 +427 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Circle preserves unsent composer text through controls and Back closes options first
+02:15 +428 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Past discussion returns to its mounted Circle Topics list
+02:15 +429 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Default Back preserves Manage Photos center paging to its virtual Add page and edge returns only the editor
+02:16 +430 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Guardian cards swipe both ways and Circle returns to the same roster
+02:16 +431 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Journey peer Guardian pager keeps center swipes and edge returns only to the selected Journey without changing its read-only roster
+02:16 +432 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: Compact 2x Circle and Settings retain edge return without Back chrome or clipped controls
+02:16 +433 -7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart: (tearDownAll)
+02:16 +433 -7: Some tests failed.
+
+Failing tests:
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture guardian
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture many
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture seeker
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture seeker_basic
+  ... and 3 more

@@ -1,0 +1,115 @@
+{
+  "line": 157,
+  "authority": "Founder GO / approved preview line; batch3 PF22 PF23 PF24 and compact card rule only; Q250 ANSWERED",
+  "baseline_head": "97d166060bdd31a3d76d02e3292b37d76d5c6ca4",
+  "ownership_taken_utc": "2026-12-01T04:28:47.153361+00:00",
+  "start_pack_bytes": 21852,
+  "prototype": {
+    "path": "BLACK UMBRELLA GROUP/BUSINESS/ZYRA/PROTOTYPE/ARCHIVE/ZYRA_PROTOTYPE_2026-12-01_V415.html",
+    "sha256": "492a3a611931ed40e0e2c6c0778e4daf7f1e25bb12062a04c5dfcdc7fbc09f0f"
+  },
+  "inputs": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-12-01_PHONE_BATCH_3.md",
+      "bytes": 6970,
+      "sha256": "e443698c23ce462e7eb922702d2cec868f59b027d1f7b9d6652a8d8681e337da"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CIRCLE/RECORD/GUARDIAN_CIRCLE_SPEC_CURRENT_VERSION_V4.md",
+      "bytes": 15342,
+      "sha256": "a53b85f79d08378b68f970cb576ecacc39807d69ea7ce74f16aa5c9a4c82d4ae"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CIRCLE/RECORD/LOCK_RECORD.md",
+      "bytes": 3391,
+      "sha256": "5f96b95a921190014b39f74950490e3a8507b7180c7f2b90d49d1f1e5144eb53"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/RECORD/GUARDIAN_TABS_SPEC_CURRENT_VERSION_V9.md",
+      "bytes": 25146,
+      "sha256": "e3f29e6e0264b02efac8164a4639ac0936ce36af8211dbc461d5ab10175ac6b7"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/RECORD/LOCK_RECORD.md",
+      "bytes": 6807,
+      "sha256": "f5eb6d499af20049d1dc072d221f69dac0cb78e2853631f7aea4f4da8c5293fa"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/GUARDIAN_CARD_SPEC_CURRENT_VERSION_V13.md",
+      "bytes": 28150,
+      "sha256": "b1b5aaf65fbd9fc33a89ae7caf8cc4a14b3d164c95ff53721b2c4e4ddbddad7b"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/LOCK_RECORD.md",
+      "bytes": 7677,
+      "sha256": "685e844398475ea9b5ed1c2777ada335ce4349a7b00255f883e10444133f6a89"
+    },
+    {
+      "path": "PRODUCT/APPROVED/PROFILE_TAB/RECORD/PROFILE_TAB_SPEC_CURRENT_VERSION_V5.md",
+      "bytes": 11187,
+      "sha256": "c07871e847b1784c02b3cda4eecaef0731129a7e3c8db767fccb7d11f6703c5c"
+    },
+    {
+      "path": "PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V9.md",
+      "bytes": 19407,
+      "sha256": "3b917db684f0aaf2b4b284d6816d16818fbdb022caa8d88d3623fd486cad4b3c"
+    },
+    {
+      "path": "PRODUCT/APPROVED/PROFILES_DETAILS_CARD/RECORD/PROFILES_DETAILS_CARD_SPEC_CURRENT_VERSION_V5.md",
+      "bytes": 5940,
+      "sha256": "26cbb735ef6de08f4306f2b53589590e470fa9e47cb066c8874db203f200b12b"
+    },
+    {
+      "path": "PRODUCT/APPROVED/JOURNEY_TAB/RECORD/JOURNEY_TAB_SPEC_CURRENT_VERSION_V3.md",
+      "bytes": 10382,
+      "sha256": "9a93b131172afb46404c96e98235f65c6a785335aac0ebbadea75f4a47ad26c0"
+    },
+    {
+      "path": "PRODUCT/APPROVED/APP_CONFIRM/RECORD/LOCK_RECORD.md",
+      "bytes": 673,
+      "sha256": "111123fd9271ce725d3adf203675070620e3fecc411575087c24fd58caa5d78d"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc02_seeker__menu_members.png",
+      "bytes": 716797,
+      "sha256": "92694f75901d5c02c8de4d919b39fd75c839c8dcd697c93ecb23b7c4736a1826"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc08_seeker_basic__menu.png",
+      "bytes": 725335,
+      "sha256": "f791f8d6b6dfd74665481a769e8b46e44283ecda9416c9d31cb85ae542bcc0dd"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc12_guardian__menu.png",
+      "bytes": 710148,
+      "sha256": "9f297cc8c35aad6042d3aa23f2ba21e813da11b88d0603077e36fd550e13335f"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CARD/MASTERS/k23_card_menu__hassan_main.png",
+      "bytes": 619749,
+      "sha256": "96d37655aa94e24eaf1f7fead4784646380fd224c39c0c889dde4fc1ca2cab27"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_CARD/MASTERS/k24_card_menu__ibrahim_additional.png",
+      "bytes": 615976,
+      "sha256": "e8b0f650b45ba978858d7a24af3ada5c018d122edda8271f49eeafd390dbe006"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09_journeys__adam.png",
+      "bytes": 677640,
+      "sha256": "c669c947de289857bb8f878245ed12fa0cd91867a1a03ef5ad21270e1457942d"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09b_journeys__adam_paused.png",
+      "bytes": 677394,
+      "sha256": "287a3d624018f646c58f6aad74c73a2ceb9f448a99332b5b579d71f428a42b2a"
+    },
+    {
+      "path": "PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09c_journeys__adam_guardian_basic.png",
+      "bytes": 677625,
+      "sha256": "158bc1cea986ea38e8aa459d772129c5e0a063059670500fb9fc8c4480f68a92"
+    }
+  ],
+  "comparison_allowance": "Q250: white Guardian initial only on gc02/gc08/gc12/k23/k24",
+  "live": false
+}

@@ -1,0 +1,359 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 photo Fatima-Zahra at Size(375.0, 667.0)
+00:00 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:00 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.4 is local and deliberate
+00:00 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 2.0 is local and deliberate
+00:01 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current Portrait rejects network photo input
+00:01 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: ordinary Guardian roster decoration is unchanged; isolated canvas is explicit
+00:01 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: all sixteen original local stock portraits load offline
+00:01 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current Browse gallery does not invoke Journey actions
+00:01 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Connections uses current linked PageView and segmented motion
+00:01 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current Connections cards share one expansion and photo metrics (reduced true)
+00:01 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current Connections cards share one expansion and photo metrics (reduced false)
+00:01 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile preserves LOCK 21 copy and callbacks
+00:01 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile preserves LOCK 21 copy and callbacks
+00:01 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Profile Unlocks word, row and chevron share one action and retain balances at 393.0/1.0
+00:01 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Profile Unlocks word, row and chevron share one action and retain balances at 320.0/2.0
+00:01 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile chevrons use one size and tone at 393.0/1.0
+00:01 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile chevrons use one size and tone at 320.0/2.0
+00:01 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile chevrons use one size and tone at 393.0/1.0
+00:01 +32: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile chevrons use one size and tone at 320.0/2.0
+00:01 +33: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Profile Unlocks unknown and zero balances stay distinct and accessible
+00:02 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 440.0/1.0/Adam Khan
+00:02 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 430.0/1.0/Muhammad Ibrahim
+00:02 +36: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 393.0/1.0/Abdulrahman Muhammad Khan
+00:02 +37: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 320.0/2.0/Abdulrahman Muhammad Khan
+00:02 +38: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 320.0/2.0/ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ
+00:02 +39: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 440.0/1.0/Adam Khan
+00:02 +40: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 430.0/1.0/Muhammad Ibrahim
+00:02 +41: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 393.0/1.0/Abdulrahman Muhammad Khan
+00:02 +42: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 320.0/2.0/Abdulrahman Muhammad Khan
+00:02 +43: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 320.0/2.0/ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ
+00:02 +44: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Settings keeps the actual category and row wording
+00:02 +45: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Settings keeps the actual category and row wording
+00:02 +46: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Membership has Current controls and four separate plan sections
+00:02 +47: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:02 +48: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:02 +49: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:02 +50: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:02 +51: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:02 +52: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:02 +53: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:02 +54: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:02 +55: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:02 +56: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:03 +57: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 375x667
+00:03 +58: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles drags show the next card before committing selection
+00:03 +59: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Basic backward swipe opens the upgrade sheet without changing profile
+00:03 +60: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Basic checkpoint keeps seen people after location restore=true
+00:04 +61: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Basic checkpoint keeps seen people after location restore=false
+00:04 +62: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: (setUpAll)
+00:04 +63: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: (setUpAll)
+00:04 +63: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: V9 family 0 public monogram and semantics preserve card details (variant: TargetPlatform.iOS)
+00:05 +64: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: V9 family 1 public monogram and semantics preserve card details (variant: TargetPlatform.iOS)
+00:05 +65: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: V9 430pt at 200 percent text keeps details and actions reachable (variant: TargetPlatform.iOS)
+00:05 +66: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: V9 390pt at 200 percent text keeps details and actions reachable (variant: TargetPlatform.iOS)
+00:05 +67: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: V9 existing introduction, connect and family navigation still use selected identity (variant: TargetPlatform.iOS)
+00:05 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: (tearDownAll)
+00:05 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: (setUpAll)
+00:05 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Seeker Basic Profile opens the exact honest comparison and returns
+00:06 +69: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Seeker One Profile keeps membership management
+00:06 +70: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Guardian Basic Profile opens the exact honest comparison and returns
+00:06 +71: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Guardian One Profile keeps membership management
+00:07 +72: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: actual Profiles card uses Design 2 and still advances to photo one
+00:07 +73: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: both locked Guardian tiles open Guardian One
+00:07 +74: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: ordinary upgrades use the same page for both roles
+00:07 +75: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Browse filters Apply, Back and Clear preserve public sample boundaries
+00:07 +76: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Browse filters Apply, Back and Clear preserve public sample boundaries
+00:07 +77: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Browse filters Apply, Back and Clear preserve public sample boundaries
+00:09 +78: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/own_profile_browse_preview_test.dart: Shared read-only card suppresses even supplied self-action and label delegates
+00:09 +79: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: retained filter slider cannot write after an editing-session ABA
+00:09 +80: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/own_profile_browse_preview_test.dart: Own preview keeps live Profiles card culture without an empty header at standard
+00:09 +81: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: hidden controls keep one animation dropdown and no Browse designs
+00:09 +82: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/own_profile_browse_preview_test.dart: Own preview keeps live Profiles card culture without an empty header at narrow
+00:09 +83: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Journey title and locked empty state remain nav-safe 1.0
+00:09 +84: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/own_profile_browse_preview_test.dart: Own preview keeps live Profiles card culture without an empty header at large-text
+00:10 +85: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Journey title and locked empty state remain nav-safe 1.4
+00:10 +86: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Journey title and locked empty state remain nav-safe 1.4
+00:10 +87: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/own_profile_browse_preview_test.dart: Own preview footer and navigation have no pointer semantic focus or haptic actions
+00:10 +88: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Journey title and locked empty state remain nav-safe 2.0
+00:10 +89: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Journey title and locked empty state remain nav-safe 2.0
+00:10 +90: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/own_profile_browse_preview_test.dart: Own preview keeps Details first and rejects callbacks after owner revocation
+00:10 +91: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Basic draft-guardian-hassan has view but no chat including forged local writes
+00:10 +92: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Basic draft-guardian-hassan has view but no chat including forged local writes
+00:10 +93: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Basic draft-guardian-hassan has view but no chat including forged local writes
+00:10 +94: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Basic draft-guardian-hassan has view but no chat including forged local writes
+00:10 +95: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Basic draft-guardian-hassan has view but no chat including forged local writes
+00:10 +96: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Basic draft-guardian-hassan has view but no chat including forged local writes
+00:10 +97: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Basic draft-guardian-hassan has view but no chat including forged local writes
+00:10 +98: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Basic draft-guardian-yusuf has view but no chat including forged local writes
+00:10 +99: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: fictional hide excludes Browse but retains ended archive without stale writes
+00:11 +100: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 unavailable Guardian projection redacts identity and actions
+00:11 +101: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: fictional block excludes Browse but retains ended archive without stale writes
+00:11 +102: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:12 +103: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:12 +104: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:12 +105: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:12 +106: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:13 +107: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:13 +108: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:14 +109: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:14 +110: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:14 +111: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:15 +112: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:15 +113: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:15 +114: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:16 +115: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:16 +116: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:16 +117: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:17 +118: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Requests Sent profile Back returns one level with its selected tab reduce=false
+00:17 +119: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:17 +120: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:17 +121: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:17 +122: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:17 +123: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:18 +124: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:18 +125: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:18 +126: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:18 +127: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:19 +128: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:19 +129: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:19 +130: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:19 +131: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:19 +132: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:20 +133: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:20 +134: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:20 +135: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:21 +136: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:21 +137: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:21 +138: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:22 +139: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:22 +140: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:22 +141: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:22 +142: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:22 +143: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:22 +144: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:22 +145: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:22 +146: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: revocation refuses a captured stale launcher callback
+00:22 +147: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:22 +148: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:22 +149: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:22 +150: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:22 +151: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:23 +152: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:23 +153: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:23 +154: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:23 +155: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:23 +156: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:23 +157: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:23 +158: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:23 +159: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:23 +160: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:23 +161: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:24 +162: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:24 +163: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:24 +164: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:24 +165: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:24 +166: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:25 +167: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:25 +168: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:25 +169: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:26 +170: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:26 +171: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:26 +172: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:27 +173: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:27 +174: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:27 +175: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:27 +176: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:27 +177: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:28 +178: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:28 +179: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:28 +180: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:28 +181: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:28 +182: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:28 +183: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: Guardian gate and all eight stages remain meaningful
+00:29 +184: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:30 +185: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:30 +186: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:30 +187: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:31 +188: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:31 +189: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:31 +190: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:31 +191: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:32 +192: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:32 +193: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:32 +194: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:32 +195: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:32 +196: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:33 +197: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:33 +198: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:33 +199: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:34 +200: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:34 +201: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:34 +202: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:34 +203: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:35 +204: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:35 +205: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: fresh whole-app real-font candidates are not approval_compact200_final
+00:35 +206: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/view_request_draft_widget_test.dart: (tearDownAll)
+00:37 +206: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: (setUpAll)
+00:37 +206: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: (setUpAll)
+00:37 +206: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 V6 Main card with two, three and zero active Journeys (variant: TargetPlatform.iOS)
+00:38 +206: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+ZYRA decision hydration did not complete for its account.
+00:38 +207: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+00:38 +208: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+00:38 +209: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+00:38 +210: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+00:39 +211: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+00:39 +212: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+00:39 +213: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+00:39 +214: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.3
+ZYRA decision hydration did not complete for its account.
+00:40 +215: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.0
+ZYRA decision hydration did not complete for its account.
+00:40 +216: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.0
+00:41 +217: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.0
+00:41 +218: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.0
+00:41 +219: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.0
+00:41 +220: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_browse_gallery_design_test.dart: portraitCard 430 at 1.0 keeps all footer actions reachable
+00:41 +221: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+ZYRA decision hydration did not complete for its account.
+00:42 +222: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+00:42 +223: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+00:42 +224: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+00:42 +225: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+00:42 +226: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+00:43 +227: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=false at 430.0/1.0
+00:43 +228: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=false at 430.0/1.3
+00:43 +229: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=false at 430.0/2.0
+00:43 +230: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=false at 375.0/1.0
+00:43 +231: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=false at 375.0/1.3
+00:43 +232: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=false at 375.0/2.0
+00:43 +233: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=true at 430.0/1.0
+00:43 +234: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=true at 430.0/1.3
+00:43 +235: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=true at 430.0/2.0
+00:43 +236: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=true at 375.0/1.0
+00:43 +237: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=true at 375.0/1.3
+00:43 +238: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Fact tiles basic=true at 375.0/2.0
+00:43 +239: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Whole fact words retain stored hyphens and bold=false
+00:43 +240: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Whole fact words retain stored hyphens and bold=true
+00:44 +241: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: multiword fact values stay half width when every word fits
+00:44 +242: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: Birmingham uses a full row and one whole line at 200%
+00:44 +243: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: fixed fact lists fit the full-row text room at 375 and 200%
+00:44 +244: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart: (tearDownAll)
+00:44 +244: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: (setUpAll)
+00:44 +244: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+00:45 +245: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: every inactivity email returns to My ZYRA with the correct kept or removed history
+00:47 +246: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: all My ZYRA presets include LOCK 34 setup continuation where required
+00:48 +247: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: missing membership uses local Seeker One and Clear returns to it
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:48 +248: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 shares a sample introduction into Main and opens its full profile
+00:49 +249: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 Guardian Network sends a sample and Received replies stay fixed
+00:50 +250: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 49 an Additional Guardian sends for Main approval before a reply
+00:50 +251: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: panel proof and View as preserve unselected native request state
+00:51 +252: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: owned nested title admits current editor and rejects covered callbacks
+00:51 +253: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Clear discards conversation samples and restores colliding native history
+00:52 +254: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: ordinary Seeker title opens the Basic panel after explicit refresh
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:53 +255: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: offstage and covered title callbacks cannot open the panel
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:53 +256: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Guardian role has no title affordance even with the pinned claim
+00:53 +257: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sign-out intent clears the overlay and removes only its sheet
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:53 +258: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 2 V4 sample archive keeps shell navigation and revokes on Clear
+00:53 +259: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sample Journey requests title opens after a delayed refresh
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:54 +260: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sample Journey title opens after a delayed refresh
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:54 +261: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sample requests lose access on title refresh timeout until explicit reproof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:54 +262: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sample requests lose access when the old proof expires during refresh
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:55 +263: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: App Lock teardown restores choices only after same-session proof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:55 +264: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: unlock waits for a retired refresh then reproofs once
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:55 +265: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: temporary refresh error suspends choices until explicit reproof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:56 +265: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK44 paused Founder bridge blocks developer sends until manual unpause
+ZYRA: unlock auth lifetime could not be confirmed.
+00:56 +266: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: claim denial empties choices even after same-session reproof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:56 +267: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: sign-out from App Lock wipes choices even after same-session proof
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:56 +268: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: same-account SDK session replacement while locked wipes choices
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:56 +269: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: pinned Seeker without claim has no Developer UI
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:56 +270: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: other Seeker with claim has no Developer UI
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:56 +271: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: a token event alone never publishes panel authority
+00:56 +272: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: explicit refresh denies replayed session
+00:56 +273: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: explicit refresh denies wrong principal
+00:56 +274: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: explicit refresh denies wrong issuer
+00:56 +275: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: explicit refresh denies wrong session
+00:56 +276: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: explicit refresh denies stale session
+00:56 +277: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: explicit refresh denies missing claim
+00:56 +278: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: explicit refresh denies wrong claim
+00:56 +279: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: explicit refresh denies wrong JWT claim
+00:56 +280: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: wrong actual project is rejected with no refresh
+00:56 +281: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: account change before refresh starts retires the captured session
+00:56 +282: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Seeker first entry visits every page once and Replay returns to Settings
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:58 +283: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 Guardian first entry visits every page once and Replay returns to Settings
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+00:59 +284: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 completed first signup clears old sample Journeys before its mandatory tour
+01:00 +285: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 a completed tour callback cannot advance the same index in Replay
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+01:00 +286: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 36 retired owner cannot advance a captured tour callback
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+01:01 +287: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 Start sign-up is local and paused accounts are gated
+01:01 +288: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: Q245 actual unverified Profiles Compatibility preserves privacy before and after reveal
+01:02 +289: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+01:03 +290: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+01:04 +291: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Guardian Apple backup retains its signup provider and rejects stale actions
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+01:05 +292: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK50 actual Guardian Google backup retains its signup provider and rejects stale actions
+ZYRA: fetchCandidates — no gender on own profile, so no target gender to search for. Returning no candidates.
+01:06 +293: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 progress long press freshly admits Developer
+01:06 +294: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 setup resumes the saved step and completion clears the gate
+01:06 +295: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 female setup uses applicable 325 and preserves the choice on resume
+01:07 +296: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 unfinished setup blocks an ordinary Journey request
+01:07 +297: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 unfinished setup also blocks an eligible Journey restart
+01:07 +298: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: SIGN_UP V2 Unverified withdraws a Guardian profile but can browse Network
+01:08 +299: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 resumed setup preserves the selected identity and biography
+01:08 +300: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 Guardian verification keeps the selected role
+01:09 +301: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 Guardian pause keeps its own About text on resume
+01:10 +302: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LOCK 34 preset unfinished state can be switched off explicitly
+01:10 +303: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LINE155 B 375 @1.0 fit and text
+01:13 +304: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LINE155 B 375 @1.3 fit and text
+01:18 +305: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LINE155 B 430 @1.0 fit and text
+01:21 +306: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LINE155 B 430 @1.3 fit and text
+01:24 +307: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LINE155 B keeps One capacity and free Browse; Basic 0/1
+01:25 +308: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LINE155 B exact Continue and options follow current person only
+01:25 +309: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: LINE155 has no layout selector in any role or after Clear
+01:26 +310: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart: (tearDownAll)
+01:26 +310: All tests passed!

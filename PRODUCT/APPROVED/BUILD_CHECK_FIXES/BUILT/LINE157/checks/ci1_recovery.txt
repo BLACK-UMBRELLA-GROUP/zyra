@@ -1,0 +1,242 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 photo Fatima-Zahra at Size(375.0, 667.0)
+00:00 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details Fatima-Zahra at Size(375.0, 667.0)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _TypeError was thrown running a test:
+type 'RenderSemanticsAnnotations' is not a subtype of type 'RenderParagraph' in type cast
+
+When the exception was thrown, this was the stack:
+#0      WidgetController.renderObject (package:flutter_test/src/controller.dart:990:51)
+#1      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart:123:38)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LOCK33 details Fatima-Zahra at Size(375.0, 667.0)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +1 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details Fatima-Zahra at Size(375.0, 667.0) [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK33 details Fatima-Zahra at Size(375.0, 667.0)
+  
+00:00 +1 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 photo Zainab at Size(375.0, 667.0)
+00:00 +2 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details Zainab at Size(375.0, 667.0)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _TypeError was thrown running a test:
+type 'RenderSemanticsAnnotations' is not a subtype of type 'RenderParagraph' in type cast
+
+When the exception was thrown, this was the stack:
+#0      WidgetController.renderObject (package:flutter_test/src/controller.dart:990:51)
+#1      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart:123:38)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LOCK33 details Zainab at Size(375.0, 667.0)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +2 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details Zainab at Size(375.0, 667.0) [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK33 details Zainab at Size(375.0, 667.0)
+  
+00:00 +2 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 photo A very long existing compound first name at Size(375.0, 667.0)
+00:00 +3 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details A very long existing compound first name at Size(375.0, 667.0)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _TypeError was thrown running a test:
+type 'RenderSemanticsAnnotations' is not a subtype of type 'RenderParagraph' in type cast
+
+When the exception was thrown, this was the stack:
+#0      WidgetController.renderObject (package:flutter_test/src/controller.dart:990:51)
+#1      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart:123:38)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LOCK33 details A very long existing compound first name at Size(375.0, 667.0)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +3 -3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details A very long existing compound first name at Size(375.0, 667.0) [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK33 details A very long existing compound first name at Size(375.0, 667.0)
+  
+00:00 +3 -3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 photo Fatima-Zahra at Size(430.0, 932.0)
+00:00 +4 -3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details Fatima-Zahra at Size(430.0, 932.0)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _TypeError was thrown running a test:
+type 'RenderSemanticsAnnotations' is not a subtype of type 'RenderParagraph' in type cast
+
+When the exception was thrown, this was the stack:
+#0      WidgetController.renderObject (package:flutter_test/src/controller.dart:990:51)
+#1      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart:123:38)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LOCK33 details Fatima-Zahra at Size(430.0, 932.0)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +4 -4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details Fatima-Zahra at Size(430.0, 932.0) [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK33 details Fatima-Zahra at Size(430.0, 932.0)
+  
+00:00 +4 -4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 photo Zainab at Size(430.0, 932.0)
+00:00 +5 -4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details Zainab at Size(430.0, 932.0)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _TypeError was thrown running a test:
+type 'RenderSemanticsAnnotations' is not a subtype of type 'RenderParagraph' in type cast
+
+When the exception was thrown, this was the stack:
+#0      WidgetController.renderObject (package:flutter_test/src/controller.dart:990:51)
+#1      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart:123:38)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LOCK33 details Zainab at Size(430.0, 932.0)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +5 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details Zainab at Size(430.0, 932.0) [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK33 details Zainab at Size(430.0, 932.0)
+  
+00:00 +5 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 photo A very long existing compound first name at Size(430.0, 932.0)
+00:00 +6 -5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details A very long existing compound first name at Size(430.0, 932.0)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _TypeError was thrown running a test:
+type 'RenderSemanticsAnnotations' is not a subtype of type 'RenderParagraph' in type cast
+
+When the exception was thrown, this was the stack:
+#0      WidgetController.renderObject (package:flutter_test/src/controller.dart:990:51)
+#1      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart:123:38)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LOCK33 details A very long existing compound first name at Size(430.0, 932.0)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +6 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details A very long existing compound first name at Size(430.0, 932.0) [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK33 details A very long existing compound first name at Size(430.0, 932.0)
+  
+00:00 +6 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 first name uses full size, intermediate fit, then75percent ellipsis
+00:00 +7 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 accessible scaling and bold preserve the fit floor
+00:00 +8 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 unbroken existing first name reaches75percent then ellipsis
+00:00 +9 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: (tearDownAll)
+00:02 +9 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: (setUpAll)
+00:02 +9 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Profiles locked geometry and first-page action at 430x932
+00:03 +10 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:03 +11 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:03 +12 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:03 +13 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Basic backward swipe opens the upgrade sheet without changing profile
+00:03 +14 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.4 is local and deliberate
+00:04 +15 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Basic checkpoint keeps seen people after location restore=true
+00:04 +16 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 2.0 is local and deliberate
+00:04 +17 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Basic checkpoint keeps seen people after location restore=false
+00:04 +18 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Basic checkpoint keeps seen people after location restore=false
+00:04 +19 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: ordinary Guardian roster decoration is unchanged; isolated canvas is explicit
+00:04 +20 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_profiles_swipe_test.dart: Basic clearing an empty filter does not revive a seen person
+00:04 +21 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: all sixteen original local stock portraits load offline
+00:04 +22 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current Browse gallery does not invoke Journey actions
+00:04 +23 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Connections uses current linked PageView and segmented motion
+00:04 +24 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current Connections cards share one expansion and photo metrics (reduced true)
+00:04 +25 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current Connections cards share one expansion and photo metrics (reduced false)
+00:04 +26 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile preserves LOCK 21 copy and callbacks
+00:04 +27 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile preserves LOCK 21 copy and callbacks
+00:04 +28 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Profile Unlocks word, row and chevron share one action and retain balances at 393.0/1.0
+00:04 +29 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Profile Unlocks word, row and chevron share one action and retain balances at 320.0/2.0
+00:04 +30 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile chevrons use one size and tone at 393.0/1.0
+00:04 +31 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile chevrons use one size and tone at 320.0/2.0
+00:05 +32 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile chevrons use one size and tone at 393.0/1.0
+00:05 +33 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile chevrons use one size and tone at 320.0/2.0
+00:05 +34 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Profile Unlocks unknown and zero balances stay distinct and accessible
+00:05 +35 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 440.0/1.0/Adam Khan
+00:05 +36 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 430.0/1.0/Muhammad Ibrahim
+00:05 +37 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 393.0/1.0/Abdulrahman Muhammad Khan
+00:05 +38 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 320.0/2.0/Abdulrahman Muhammad Khan
+00:05 +39 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 320.0/2.0/ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ
+00:05 +40 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 440.0/1.0/Adam Khan
+00:05 +41 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 430.0/1.0/Muhammad Ibrahim
+00:05 +42 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 393.0/1.0/Abdulrahman Muhammad Khan
+00:05 +43 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 320.0/2.0/Abdulrahman Muhammad Khan
+00:05 +44 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 320.0/2.0/ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ
+00:05 +45 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Settings keeps the actual category and row wording
+00:05 +46 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Settings keeps the actual category and row wording
+00:05 +47 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Membership has Current controls and four separate plan sections
+00:06 +48 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current salam_exchange arrival keeps canonical copy
+00:06 +49 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current compatibility_reveal arrival keeps canonical copy
+00:06 +50 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current wali_gate arrival keeps canonical copy
+00:06 +51 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current phase_1 arrival keeps canonical copy
+00:06 +52 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current phase_2 arrival keeps canonical copy
+00:06 +53 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current phase_3 arrival keeps canonical copy
+00:06 +54 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current family_stage arrival keeps canonical copy
+00:06 +55 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: (setUpAll)
+00:06 +56 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: (setUpAll)
+00:06 +56 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: current Journey frame pages without completing a stage
+00:06 +57 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: V9 family 0 public monogram and semantics preserve card details (variant: TargetPlatform.iOS)
+00:06 +58 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v9_network_monogram_test.dart: V9 family 1 public monogram and semantics preserve card details (variant: TargetPlatform.iOS)
+00:07 +59 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Seeker Basic Profile opens the exact honest comparison and returns
+00:07 +60 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Seeker Basic Profile opens the exact honest comparison and returns
+00:07 +61 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Seeker Basic Profile opens the exact honest comparison and returns
+00:07 +62 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Seeker Basic Profile opens the exact honest comparison and returns
+00:07 +63 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Seeker One Profile keeps membership management
+00:08 +64 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Guardian Basic Profile opens the exact honest comparison and returns
+00:08 +65 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Guardian One Profile keeps membership management
+00:08 +66 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: actual Profiles card uses Design 2 and still advances to photo one
+00:08 +67 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: both locked Guardian tiles open Guardian One
+00:09 +68 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: ordinary upgrades use the same page for both roles
+00:09 +69 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: larger text scrolls the comparison and keeps actions on screen
+00:09 +70 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: Guardian monogram only draws and announces the verified One ring
+00:09 +71 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_one_upgrade_page_test.dart: (tearDownAll)
+00:09 +71 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: (setUpAll)
+00:09 +71 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 unavailable Guardian projection redacts identity and actions
+00:10 +72 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:11 +72 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.0
+ZYRA decision hydration did not complete for its account.
+00:12 +73 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:12 +73 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 375x667_s1.3
+ZYRA decision hydration did not complete for its account.
+00:14 +74 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:14 +74 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.0
+ZYRA decision hydration did not complete for its account.
+00:15 +75 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+00:15 +75 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+ZYRA decision hydration did not complete for its account.
+00:16 +76 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_network_compact_test.dart: LINE157 actual Network compact 430x932_s1.3
+00:17 +77 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+00:21 +78 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+00:27 +79 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+00:34 +80 -6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: (tearDownAll)
+00:34 +80 -6: Some tests failed.
+
+Failing tests:
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details A very long existing compound first name at Size(375.0, 667.0)
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details A very long existing compound first name at Size(430.0, 932.0)
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details Fatima-Zahra at Size(375.0, 667.0)
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart: LOCK33 details Fatima-Zahra at Size(430.0, 932.0)
+  ... and 2 more

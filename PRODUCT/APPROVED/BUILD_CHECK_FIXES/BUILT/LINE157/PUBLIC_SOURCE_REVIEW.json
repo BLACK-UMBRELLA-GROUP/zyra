@@ -1,0 +1,266 @@
+{
+  "files": 35,
+  "scanner_exit": 1,
+  "hits": 43,
+  "unresolved": [],
+  "review": [
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3036,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11731,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11732,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "line": 217,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1660,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1684,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1685,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1689,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1690,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1693,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 2494,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 880,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 886,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 895,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 901,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1018,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1019,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1030,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1031,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1040,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1041,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 459,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 460,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 490,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 491,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 566,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 577,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 579,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 269,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 276,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 278,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 313,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 315,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 362,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 429,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "line": 137,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "line": 140,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "line": 153,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "line": 208,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "line": 211,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "line": 212,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "line": 217,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "line": 222,
+      "rule": "money",
+      "disposition": "unchanged pre-existing source line"
+    }
+  ]
+}

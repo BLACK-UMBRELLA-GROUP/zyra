@@ -1,0 +1,14 @@
+{
+  "line": 157,
+  "commit_sha": "58f48d68e1dc2899edc1dd36424ab5c5be1ecda3",
+  "flutter_version": "3.44.2",
+  "build_mode": "Founder preview; protected widget tests and raster captures",
+  "timestamp_utc": "2026-12-01T05:35:27.627893+00:00",
+  "native_build": false,
+  "phone_install": false,
+  "live": false,
+  "hosted_status": "PASS all three required exact-source shards",
+  "feature_commit": "e7043d782437b0ae43e64f6bc044986de90e9571",
+  "hosted_run": 46581983678,
+  "status": "BUILT preview"
+}

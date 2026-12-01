@@ -1,0 +1,19 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock33_profile_names_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: LOCK33 photo Fatima-Zahra at Size(375.0, 667.0)
+00:00 +1: LOCK33 details Fatima-Zahra at Size(375.0, 667.0)
+00:00 +2: LOCK33 photo Zainab at Size(375.0, 667.0)
+00:00 +3: LOCK33 details Zainab at Size(375.0, 667.0)
+00:00 +4: LOCK33 photo A very long existing compound first name at Size(375.0, 667.0)
+00:00 +5: LOCK33 details A very long existing compound first name at Size(375.0, 667.0)
+00:00 +6: LOCK33 photo Fatima-Zahra at Size(430.0, 932.0)
+00:00 +7: LOCK33 details Fatima-Zahra at Size(430.0, 932.0)
+00:00 +8: LOCK33 photo Zainab at Size(430.0, 932.0)
+00:00 +9: LOCK33 details Zainab at Size(430.0, 932.0)
+00:00 +10: LOCK33 photo A very long existing compound first name at Size(430.0, 932.0)
+00:00 +11: LOCK33 details A very long existing compound first name at Size(430.0, 932.0)
+00:00 +12: LOCK33 first name uses full size, intermediate fit, then75percent ellipsis
+00:00 +13: LOCK33 accessible scaling and bold preserve the fit floor
+00:00 +14: LOCK33 unbroken existing first name reaches75percent then ellipsis
+00:00 +15: (tearDownAll)
+00:00 +15: All tests passed!
