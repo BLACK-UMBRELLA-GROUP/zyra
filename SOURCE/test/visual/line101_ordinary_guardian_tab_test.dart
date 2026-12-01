@@ -17,7 +17,7 @@ import 'package:zyra/main.dart';
 import 'package:zyra/models/journey_match.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/screens/home/home_shell.dart';
-import 'package:zyra/screens/wali/link_guardian_panel.dart';
+import 'package:zyra/dev/zyra_planned_link_guardian_panel.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_local_prefs.dart';

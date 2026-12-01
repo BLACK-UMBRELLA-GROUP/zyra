@@ -19,7 +19,7 @@ import 'package:zyra/screens/browse/find_by_zyra_code_screen.dart';
 import 'package:zyra/services/zyra_discovery_service.dart';
 import 'package:zyra/main.dart' show supabase, supabaseReady;
 import 'package:zyra/screens/wali/accept_wali_invite_screen.dart';
-import 'package:zyra/screens/wali/zyra_code_screen.dart';
+import 'package:zyra/dev/zyra_planned_zyra_code_screen.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_code_link_coordinator.dart';
 import 'package:zyra/services/zyra_code_link_service.dart';

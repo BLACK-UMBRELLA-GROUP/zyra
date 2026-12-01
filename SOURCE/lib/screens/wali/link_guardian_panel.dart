@@ -4,32 +4,7 @@ import 'package:flutter/material.dart';
 import '../../theme/zyra_colors.dart';
 import '../../theme/zyra_text.dart';
 import 'zyra_code_screen.dart';
-
-/// Seeker entry point for permanent ZYRA Codes.
-class LinkGuardianScreen extends StatelessWidget {
-  final VoidCallback onLinked;
-  final String? gender;
-  final ZyraCodeLocalPreview? localPreview;
-  final Widget? previewLeading;
-
-  const LinkGuardianScreen({
-    super.key,
-    required this.onLinked,
-    this.gender,
-    this.localPreview,
-    this.previewLeading,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return ZyraCodeScreen(
-      asGuardian: false,
-      onLinked: onLinked,
-      localPreview: localPreview,
-      previewLeading: previewLeading,
-    );
-  }
-}
+export '../../dev/zyra_planned_link_guardian_panel.dart';
 
 /// Compatibility wrapper for older callers that embedded the one-use-code
 /// panel. It now opens the single governed ZYRA Code surface.

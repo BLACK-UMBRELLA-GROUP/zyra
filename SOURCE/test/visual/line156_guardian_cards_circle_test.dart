@@ -5,7 +5,7 @@ import 'package:zyra/dev/zyra_circle_topics_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
-import 'package:zyra/screens/wali/family_messaging_screens.dart';
+import 'package:zyra/dev/zyra_planned_family_messaging_screens.dart';
 import 'package:zyra/widgets/zyra_one_pill.dart';
 import 'package:zyra/widgets/zyra_profile_details_page.dart';
 import 'package:zyra/widgets/zyra_photo_card_header.dart';

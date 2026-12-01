@@ -12,7 +12,7 @@ import 'package:zyra/dev/dev_discovery_directions.dart';
 import 'package:zyra/dev/zyra_circle_topics_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_one_journey_tab.dart';
-import 'package:zyra/screens/wali/family_messaging_screens.dart';
+import 'package:zyra/dev/zyra_planned_family_messaging_screens.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_family_messaging_service.dart';

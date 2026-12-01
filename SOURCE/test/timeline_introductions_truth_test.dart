@@ -9,7 +9,7 @@ import 'package:zyra/dev/zyra_dev_scenario.dart';
 import 'package:zyra/screens/connections/connections_screen.dart';
 import 'package:zyra/screens/connections/connections_section_controller.dart';
 import 'package:zyra/screens/matches/journey_timeline_screen.dart';
-import 'package:zyra/screens/wali/family_messaging_screens.dart';
+import 'package:zyra/dev/zyra_planned_family_messaging_screens.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_guardian_suggestion_service.dart';
 import 'package:zyra/services/zyra_match_service.dart';

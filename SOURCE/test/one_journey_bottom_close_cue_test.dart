@@ -19,7 +19,7 @@ import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/screens/profile/seeker_profile_screen.dart';
-import 'package:zyra/screens/wali/family_messaging_screens.dart';
+import 'package:zyra/dev/zyra_planned_family_messaging_screens.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/state/app_state.dart';

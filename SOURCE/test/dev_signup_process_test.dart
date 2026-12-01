@@ -27,7 +27,7 @@ import 'package:zyra/screens/onboarding/signup_membership_choice_screen.dart';
 import 'package:zyra/screens/onboarding/transition_screen.dart';
 import 'package:zyra/screens/wali/wali_invite_seeker_screen.dart';
 import 'package:zyra/screens/wali/wali_onboarding_flow.dart';
-import 'package:zyra/screens/wali/zyra_code_screen.dart';
+import 'package:zyra/dev/zyra_planned_zyra_code_screen.dart';
 import 'package:zyra/screens/welcome_screen.dart';
 import 'package:zyra/services/zyra_auth.dart';
 import 'package:zyra/services/zyra_developer_access.dart';

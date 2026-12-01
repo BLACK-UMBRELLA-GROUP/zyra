@@ -13,7 +13,7 @@ import 'package:zyra/dev/zyra_guardian_circle_preview.dart';
 import 'package:zyra/dev/zyra_guardian_circle_topic_options.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/screens/profile/seeker_profile_screen.dart';
-import 'package:zyra/screens/wali/family_messaging_screens.dart';
+import 'package:zyra/dev/zyra_planned_family_messaging_screens.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_family_messaging_service.dart';

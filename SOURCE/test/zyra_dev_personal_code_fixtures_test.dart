@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_dev_personal_code_fixtures.dart';
-import 'package:zyra/screens/wali/zyra_code_screen.dart';
+import 'package:zyra/dev/zyra_planned_zyra_code_screen.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/services/zyra_product_telemetry.dart';

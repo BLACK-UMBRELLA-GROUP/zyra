@@ -29,7 +29,7 @@ import 'zyra_one_journey_guardian_action.dart';
 import 'zyra_guardian_family_preview.dart';
 import 'zyra_family_introduction_preview.dart';
 import 'zyra_view_request_draft_model.dart' show DraftProfile, draftProfiles;
-import '../screens/wali/family_messaging_screens.dart'
+import 'zyra_planned_family_messaging_screens.dart'
     show ZyraFamilyMessageComposer;
 
 enum ZyraGuardianReview { open, paused, continued }

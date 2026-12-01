@@ -1,4 +1,4 @@
-part of '../screens/wali/family_messaging_screens.dart';
+part of 'zyra_planned_family_messaging_screens.dart';
 
 /// LOCK 20 uses the retained Circle transcript, sending path, caller authority
 /// and exact Journey/discussion references. No live capability is added here.

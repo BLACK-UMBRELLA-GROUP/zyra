@@ -12,7 +12,7 @@ import 'package:zyra/models/zyra_initial_signup_draft.dart';
 import 'package:zyra/models/zyra_signup_membership_choice.dart';
 import 'package:zyra/screens/onboarding/transition_screen.dart';
 import 'package:zyra/screens/wali/wali_home_shell.dart';
-import 'package:zyra/screens/wali/zyra_code_screen.dart';
+import 'package:zyra/dev/zyra_planned_zyra_code_screen.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/state/app_state.dart';

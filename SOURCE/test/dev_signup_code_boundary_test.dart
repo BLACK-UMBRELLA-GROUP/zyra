@@ -4,7 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 import 'package:qr_flutter/qr_flutter.dart';
 import 'package:zyra/screens/wali/wali_invite_seeker_screen.dart';
-import 'package:zyra/screens/wali/zyra_code_screen.dart';
+import 'package:zyra/dev/zyra_planned_zyra_code_screen.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/services/zyra_product_telemetry.dart';

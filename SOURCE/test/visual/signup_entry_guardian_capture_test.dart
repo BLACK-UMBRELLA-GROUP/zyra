@@ -19,7 +19,7 @@ import 'package:zyra/screens/profile/zyra_photo_batch_flow.dart';
 import 'package:zyra/screens/splash_screen.dart';
 import 'package:zyra/screens/wali/wali_home_shell.dart';
 import 'package:zyra/screens/wali/wali_onboarding_flow.dart';
-import 'package:zyra/screens/wali/zyra_code_screen.dart';
+import 'package:zyra/dev/zyra_planned_zyra_code_screen.dart';
 import 'package:zyra/screens/welcome_screen.dart';
 import 'package:zyra/services/zyra_auth.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';

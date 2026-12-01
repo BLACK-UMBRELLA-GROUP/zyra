@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_dev_scenario.dart';
-import 'package:zyra/screens/wali/link_guardian_panel.dart';
+import 'package:zyra/dev/zyra_planned_link_guardian_panel.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_wali_link_service.dart';
 import 'package:zyra/theme/zyra_colors.dart';

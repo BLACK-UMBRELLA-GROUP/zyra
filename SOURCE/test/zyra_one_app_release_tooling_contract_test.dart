@@ -244,7 +244,7 @@ void main() {
     'demo ZYRA Codes require both Founder authority and preview isolation',
     () {
       final screen = File(
-        'lib/screens/wali/zyra_code_screen.dart',
+        'lib/dev/zyra_planned_zyra_code_screen.dart',
       ).readAsStringSync();
       expect(screen, contains('ZyraInternalPreviewClient.isActive &&'));
       expect(screen, contains('ZyraDeveloperAccess.isMainAppFounderPreview'));
