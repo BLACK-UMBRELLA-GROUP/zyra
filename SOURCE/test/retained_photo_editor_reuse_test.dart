@@ -10,7 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/screens/profile/avatar_adjust_screen.dart';
 import 'package:zyra/screens/profile/edit_photos_screen.dart';
-import 'package:zyra/screens/profile/my_profile_preview_screen.dart';
+import 'package:zyra/dev/zyra_planned_my_profile_preview_screen.dart';
 import 'package:zyra/screens/profile/photo_crop_review_screen.dart';
 import 'package:zyra/widgets/zyra_browse_designs.dart';
 import 'package:zyra/screens/profile/zyra_photo_batch_flow.dart';

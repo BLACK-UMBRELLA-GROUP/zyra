@@ -3,7 +3,7 @@ import '../theme/zyra_button_style.dart';
 // this caller-owned surface keeps the continuation bar above every child.
 import 'package:flutter/material.dart';
 
-import '../screens/profile/compatibility_editors.dart';
+import 'zyra_planned_compatibility_editors.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_developer_title.dart';

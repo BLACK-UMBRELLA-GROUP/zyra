@@ -4,7 +4,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
-import 'package:zyra/screens/profile/my_profile_preview_screen.dart';
+import 'package:zyra/dev/zyra_planned_my_profile_preview_screen.dart';
 import 'package:zyra/screens/profile/profile_screen.dart';
 import 'package:zyra/screens/profile/seeker_profile_screen.dart';
 import 'package:zyra/services/zyra_account_state.dart';

@@ -13,8 +13,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/dev/zyra_one_journey_account_presentation.dart'
     show ZyraSettingsRow;
-import 'package:zyra/screens/profile/compatibility_editors.dart';
-import 'package:zyra/screens/profile/edit_profile_screen.dart';
+import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
+import 'package:zyra/dev/zyra_planned_edit_profile_screen.dart';
 import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/services/zyra_onboarding_answers_service.dart';

@@ -36,7 +36,7 @@ import 'package:zyra/dev/zyra_preview_resume_transition.dart';
 import 'package:zyra/main.dart';
 import 'package:zyra/screens/home/home_shell.dart';
 import 'package:zyra/screens/profile/edit_photos_screen.dart';
-import 'package:zyra/screens/profile/my_profile_preview_screen.dart';
+import 'package:zyra/dev/zyra_planned_my_profile_preview_screen.dart';
 import 'package:zyra/screens/profile/photo_crop_review_screen.dart';
 import 'package:zyra/screens/wali/wali_home_shell.dart';
 import 'package:zyra/services/zyra_account_state.dart';

@@ -16,7 +16,7 @@ import '../support/received_request_fixture.dart';
 import '../support/visual_circle_arrival_fixture.dart';
 import 'package:zyra/data/chapter3_categories.dart';
 import 'package:zyra/models/onboarding_question.dart';
-import 'package:zyra/screens/profile/compatibility_editors.dart';
+import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import '../support/zyra_hidden_dev_controls_driver.dart';
 import 'baseline_capture_support.dart';
 

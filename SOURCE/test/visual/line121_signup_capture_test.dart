@@ -12,7 +12,7 @@ import 'package:zyra/dev/zyra_signup_preview.dart';
 import 'package:zyra/dev/zyra_signup_preview_controller.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/zyra_error_state.dart';
-import 'package:zyra/screens/profile/compatibility_editors.dart';
+import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/widgets/zyra_full_screen_error.dart';
 

@@ -8,7 +8,7 @@ import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/onboarding_question.dart';
 import 'package:zyra/models/journey_bio.dart';
-import 'package:zyra/screens/profile/compatibility_editors.dart';
+import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import 'package:zyra/services/zyra_onboarding_answers_service.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 

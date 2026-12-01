@@ -8,7 +8,7 @@ import 'package:zyra/data/chapter3_categories.dart';
 import 'package:zyra/dev/zyra_signup_preferences_preview.dart';
 import 'package:zyra/models/onboarding_question.dart';
 import 'package:zyra/screens/onboarding/traffic_light_question_screen.dart';
-import 'package:zyra/screens/profile/compatibility_editors.dart';
+import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import 'package:zyra/theme/zyra_text.dart';
 
 Finder _key(String value) => find.byKey(ValueKey(value));

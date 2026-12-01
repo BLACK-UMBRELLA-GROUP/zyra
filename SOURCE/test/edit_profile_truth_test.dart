@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:zyra/screens/profile/edit_profile_screen.dart';
+import 'package:zyra/dev/zyra_planned_edit_profile_screen.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/state/app_state.dart';
 import 'package:zyra/theme/zyra_text.dart';

@@ -11,7 +11,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/models/seeker_profile.dart';
-import 'package:zyra/screens/profile/my_profile_preview_screen.dart';
+import 'package:zyra/dev/zyra_planned_my_profile_preview_screen.dart';
 import 'package:zyra/screens/profile/seeker_profile_screen.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/state/app_state.dart';

@@ -6,8 +6,8 @@ import 'package:flutter/material.dart' show Offset, StringCharacters;
 
 import '../models/seeker_profile.dart';
 import '../models/onboarding_question.dart';
-import '../screens/profile/compatibility_editors.dart';
-import '../screens/profile/edit_profile_screen.dart';
+import 'zyra_planned_compatibility_editors.dart';
+import 'zyra_planned_edit_profile_screen.dart';
 import '../services/zyra_onboarding_answers_service.dart'
     show
         ZyraOnboardingAnswersSnapshot,

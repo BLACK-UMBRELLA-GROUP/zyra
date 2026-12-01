@@ -14,7 +14,7 @@ import 'package:zyra/data/zyra_journey_pause_state.dart';
 import 'package:zyra/main.dart' show supabase;
 import 'package:zyra/models/journey_match.dart';
 import 'package:zyra/models/seeker_profile.dart';
-import 'package:zyra/screens/profile/my_profile_preview_screen.dart';
+import 'package:zyra/dev/zyra_planned_my_profile_preview_screen.dart';
 import 'package:zyra/screens/profile/past_journeys_screen.dart';
 import 'package:zyra/screens/profile/seeker_profile_screen.dart';
 import 'package:zyra/services/zyra_account_state.dart';
