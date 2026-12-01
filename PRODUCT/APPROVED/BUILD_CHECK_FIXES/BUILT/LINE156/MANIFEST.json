@@ -42,6 +42,11 @@
       "sha256": "dc4015fe78a22b9d6b184261666675deb8d2958e316d537010cf368e2407d02b"
     },
     {
+      "path": "EVIDENCE_SECRET_REVIEW.json",
+      "bytes": 700,
+      "sha256": "33f0294ecb110af08003582ffb4624222666e495090a49042291c5764fde8c81"
+    },
+    {
       "path": "G11_APPROVED_COPY_DELTA.json",
       "bytes": 258,
       "sha256": "fe93976e558b795002c32a81e4bc1470b9fe9be02a8eb0da8f2e62124e8543bd"
@@ -53,8 +58,8 @@
     },
     {
       "path": "HANDOVER_2026-12-01.md",
-      "bytes": 9382,
-      "sha256": "3895232a2ccc4f1a324e92cbfc52c2376a4926aaa4de0a26f642bd8980175001"
+      "bytes": 9767,
+      "sha256": "c781bd873e51ec082ae3640c6f82f5557211b05d0cd2a3317c7213d79ba53e35"
     },
     {
       "path": "LOCAL_CHECKS.json",
@@ -103,8 +108,8 @@
     },
     {
       "path": "SECRET_SCAN.json",
-      "bytes": 462,
-      "sha256": "4a1291d254fa162a448379609540119ecd89af786fa686c8245111f5cc4c742a"
+      "bytes": 724,
+      "sha256": "97548902ba755a62102a619dabf2df50542d9dec1af18927d16df168ebf3db65"
     },
     {
       "path": "SOURCE_INPUTS.json",
@@ -118,8 +123,8 @@
     },
     {
       "path": "TASK_NOTE_2026-12-01.md",
-      "bytes": 4320,
-      "sha256": "376ad87a265644ed11f9936e9faa8316489cdc60768a963d025e42478e6d85f4"
+      "bytes": 4641,
+      "sha256": "30f15b4b8205d4dd507165b642f3177a02c6c766e7776024836122bb2896bec7"
     },
     {
       "path": "TEXT_AUDIT.json",
