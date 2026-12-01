@@ -7,7 +7,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../models/seeker_profile.dart';
-import '../screens/connections/connections_section_controller.dart';
+import 'zyra_planned_connections_section_controller.dart';
 import '../theme/zyra_motion.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_preview_spacing.dart';

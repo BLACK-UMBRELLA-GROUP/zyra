@@ -14,7 +14,7 @@ import 'package:zyra/dev/zyra_profile_small_pages_preview.dart';
 import 'package:zyra/dev/zyra_signup_preview.dart';
 import 'package:zyra/models/zyra_developer_preview.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
-import 'package:zyra/screens/wali/seeker_guardian_designs.dart';
+import 'package:zyra/dev/zyra_planned_seeker_guardian_designs.dart';
 import 'package:zyra/services/zyra_wali_link_service.dart';
 
 import '../support/guardian_card_driver.dart';

@@ -10,7 +10,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_discovery_presentation.dart';
 import 'package:zyra/dev/zyra_request_activity_presentation.dart';
 import 'package:zyra/models/seeker_profile.dart';
-import 'package:zyra/screens/connections/connections_section_controller.dart';
+import 'package:zyra/dev/zyra_planned_connections_section_controller.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_state_widgets.dart';

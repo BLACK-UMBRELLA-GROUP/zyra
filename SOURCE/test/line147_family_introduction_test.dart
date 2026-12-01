@@ -10,7 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/dev/zyra_family_introduction_preview.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_action.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
-import 'package:zyra/screens/connections/zyra_sample_activity.dart';
+import 'package:zyra/dev/zyra_planned_zyra_sample_activity.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/state/app_state.dart';
 import 'package:zyra/state/zyra_developer_samples.dart';

@@ -4,7 +4,7 @@ import '../data/zyra_guardian_capacity.dart';
 import '../services/zyra_account_state.dart';
 import '../state/app_state.dart' show ZyraPlan;
 import '../services/zyra_wali_link_service.dart' show WaliLinkedPerson;
-import '../screens/wali/seeker_guardian_designs.dart';
+import 'zyra_planned_seeker_guardian_designs.dart';
 import '../theme/zyra_motion.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_button_style.dart';

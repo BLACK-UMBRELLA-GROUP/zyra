@@ -16,7 +16,7 @@ import 'package:zyra/dev/zyra_one_journey_discovery_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_journey_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_sample_photos.dart';
 import 'package:zyra/models/seeker_profile.dart';
-import 'package:zyra/screens/connections/connections_section_controller.dart';
+import 'package:zyra/dev/zyra_planned_connections_section_controller.dart';
 import 'package:zyra/screens/wali/wali_seekers_screen.dart';
 import 'package:zyra/services/zyra_guardian_seeker_roster_resolver.dart';
 import 'package:zyra/dev/zyra_app_gold_preview.dart';

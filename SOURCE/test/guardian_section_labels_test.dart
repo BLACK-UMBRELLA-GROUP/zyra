@@ -8,7 +8,9 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_dev_scenario.dart';
-import 'package:zyra/screens/wali/seeker_guardian_designs.dart';
+import 'package:zyra/dev/zyra_planned_seeker_guardian_designs.dart';
+import 'package:zyra/screens/wali/seeker_guardian_designs.dart'
+    show GuardianPageJourneyAccessLoader, SeekerGuardianPage;
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_wali_link_service.dart';

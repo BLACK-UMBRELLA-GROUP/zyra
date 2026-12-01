@@ -11,7 +11,7 @@ import 'package:zyra/dev/zyra_pause_private_preview_state.dart';
 import 'package:zyra/models/zyra_developer_preview.dart';
 import 'package:zyra/models/zyra_dashboard_resolution.dart';
 import 'package:zyra/models/seeker_profile.dart';
-import 'package:zyra/screens/connections/zyra_sample_activity.dart';
+import 'package:zyra/dev/zyra_planned_zyra_sample_activity.dart';
 import 'package:zyra/screens/profile/past_journeys_screen.dart';
 import 'package:zyra/screens/home/seeker_dashboard_screen.dart';
 import 'package:zyra/screens/wali/seeker_wali_tab.dart';

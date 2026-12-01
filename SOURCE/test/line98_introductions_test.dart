@@ -5,7 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
 import 'package:zyra/dev/zyra_request_activity_presentation.dart';
-import 'package:zyra/screens/connections/zyra_sample_activity.dart';
+import 'package:zyra/dev/zyra_planned_zyra_sample_activity.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/state/zyra_developer_samples.dart';
 import 'package:zyra/theme/zyra_text.dart';

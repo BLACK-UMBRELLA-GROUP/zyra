@@ -13,7 +13,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show SystemUiOverlayStyle;
 
 import '../models/seeker_profile.dart';
-import '../screens/connections/connections_section_controller.dart';
+import 'zyra_planned_connections_section_controller.dart';
 import '../theme/zyra_motion.dart';
 import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
