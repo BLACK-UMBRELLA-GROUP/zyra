@@ -1373,6 +1373,10 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                         children: [
                           Text(
                             '${person.firstName} ${person.surname}'.trim(),
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            semanticsLabel:
+                                '${person.firstName} ${person.surname}'.trim(),
                             style: ZyraText.body(
                               size: 18,
                               color: ZyraColors.foreground,

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_score_designs.dart';
+import 'package:zyra/dev/zyra_guardian_history_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
@@ -9,6 +10,7 @@ import 'package:zyra/models/zyra_compatibility_area.dart';
 import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/widgets/zyra_compatibility_area_row.dart';
+import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import 'baseline_capture_support.dart';
 
@@ -24,12 +26,26 @@ const _captures = String.fromEnvironment(
 );
 DateTime _endedAt() => DateTime.utc(2026, 10, 29, 12);
 
-ViewRequestDraftModel _model({int count = 1, DateTime? date}) {
+ViewRequestDraftModel _model({
+  int count = 1,
+  DateTime? date,
+  bool dated = false,
+}) {
   final model = ViewRequestDraftModel(
     capacity: 3,
     clock: () => date ?? _endedAt(),
   );
-  expect(model.seedJourneys(count), isTrue);
+  if (dated) {
+    expect(
+      model.replacePreviewJourneys([
+        for (final profile in draftProfiles.skip(1).take(count))
+          (profileId: profile.id, stage: 'salam_exchange'),
+      ]),
+      isTrue,
+    );
+  } else {
+    expect(model.seedJourneys(count), isTrue);
+  }
   return model;
 }
 
@@ -106,6 +122,59 @@ Finder get _reader => find.byType(ZyraCompatibilityScoreReader);
 
 String _pastRow(DraftEndedJourneyAttempt attempt) =>
     'draft_guardian_past_compatibility_${attempt.profileId}_${attempt.id}';
+
+String _summaryRow(DraftEndedJourneyAttempt attempt) =>
+    'guardian_ended_${attempt.id}';
+
+void _expectReadOnlySummary(
+  BaselineHarness harness,
+  DraftEndedJourneyAttempt attempt, {
+  bool visible = true,
+}) {
+  final tester = harness.tester;
+  final row = harness.key(_summaryRow(attempt));
+  expect(row, visible ? findsOneWidget : findsNothing);
+  expect(harness.key(_pastRow(attempt)), findsNothing);
+  expect(find.text('Compatibility score'), findsNothing);
+  expect(_reader, findsNothing);
+  expect(find.byType(ZyraOneUpgradePage), findsNothing);
+  if (!visible) return;
+  final summary = tester.widget<ZyraGuardianEndedHistoryRow>(
+    find.ancestor(of: row, matching: find.byType(ZyraGuardianEndedHistoryRow)),
+  );
+  expect(summary.row.id, attempt.id);
+  expect(summary.row.seekerName, 'Adam');
+  expect(summary.row.otherFirstName, 'Sara');
+  expect(summary.row.startedAt, attempt.startedAt);
+  expect(summary.row.endedAt, attempt.endedAt);
+  expect(
+    tester
+        .widgetList<Text>(find.descendant(of: row, matching: find.byType(Text)))
+        .map((text) => text.data),
+    ['Adam & Sara', summary.row.dates, 'Journey ended'],
+  );
+  expect(find.descendant(of: row, matching: find.byType(Image)), findsNothing);
+  expect(
+    find.descendant(
+      of: row,
+      matching: find.byWidgetPredicate(
+        (widget) =>
+            widget is InkWell ||
+            widget is GestureDetector ||
+            widget is ButtonStyleButton ||
+            widget is IconButton,
+      ),
+    ),
+    findsNothing,
+  );
+  expect(harness.latest.pages, ['guardian_ended']);
+  expect(
+    tester
+        .widget<ZyraShellNavigation>(find.byType(ZyraShellNavigation))
+        .currentIndex,
+    2,
+  );
+}
 
 VoidCallback _rowTap(BaselineHarness harness) {
   final control = find
@@ -302,7 +371,9 @@ void main() {
 
     for (final basic in [true, false]) {
       final plan = basic ? 'basic' : 'one';
-      testWidgets('Guardian $plan Past reader at $dimensions', (tester) async {
+      testWidgets('Guardian $plan read-only Past summary at $dimensions', (
+        tester,
+      ) async {
         final harness = BaselineHarness(
           tester,
           group: 'line91_guardian_past_${plan}_$dimensions',
@@ -313,25 +384,44 @@ void main() {
           safePadding: safePadding,
           reduceMotion: true,
         );
-        final model = _model();
+        final model = _model(dated: true);
         _reveal(model, _sara);
         expect(model.end(_sara, mainGuardianId: _hassan), isTrue);
         final attempt = model.currentEndedAttemptFor(_sara)!;
-        await _mount(harness, _checkpoint(model, share: true, basic: basic));
+        expect(attempt.guardiansWithView, contains(_hassan));
+        expect(attempt.progress.compatibilityConsent, isTrue);
+        expect(attempt.progress.peerCompatibilityConsent, isTrue);
+        await _mount(
+          harness,
+          _checkpoint(model, share: true, basic: basic, tab: 2),
+        );
         await harness.tap('guardian_ended');
-        await harness.tap(_pastRow(attempt));
-        expect(find.text('1 / 2'), findsOneWidget);
+        _expectReadOnlySummary(harness, attempt);
+        expect(
+          harness.latest.guardianMembership,
+          basic ? 'Guardian Basic' : 'Guardian One',
+        );
         await _capture(
           harness,
           'past_${plan}_overall_$dimensions',
-          'Guardian $plan Past → Compatibility score',
+          'Guardian $plan My ZYRA Ended first-name/date-only summary; no rich reader',
         );
-        await harness.tap(_next);
-        _expectAreas(tester, locked: basic);
+        await harness.tap(_summaryRow(attempt));
+        _expectReadOnlySummary(harness, attempt);
+        expect(
+          harness.shellFixture.model.currentEndedAttemptFor(_sara)?.id,
+          attempt.id,
+        );
+        expect(
+          harness.shellFixture.model
+              .currentEndedAttemptFor(_sara)
+              ?.guardiansWithView,
+          attempt.guardiansWithView,
+        );
         await _capture(
           harness,
           'past_${plan}_areas_$dimensions',
-          'Guardian $plan Past → Every area',
+          'Tapping Guardian $plan read-only summary opens no compatibility page or areas',
         );
       });
     }
@@ -408,7 +498,7 @@ void main() {
       oldRow();
       await harness.flush();
       expect(_reader, findsNothing);
-      expect(find.textContaining('for Yusuf'), findsOneWidget);
+      expect(find.text('Yusuf'), findsOneWidget);
       expect(harness.key('guardian_journey'), findsNothing);
       await harness.tap('guardian_seeker');
       await _openJourney(harness);
@@ -521,36 +611,71 @@ void main() {
     'safety',
     'link',
   ]) {
-    testWidgets('Past Compatibility requires $denied', (tester) async {
-      final harness = BaselineHarness(tester, group: 'line88_past_denied');
-      final model = _model();
-      _reveal(model, _sara, mutual: denied != 'mutual reveal');
-      expect(
-        model.end(
-          _sara,
-          mainGuardianId: denied == 'archive View' ? _otherGuardian : _hassan,
-        ),
-        isTrue,
-      );
-      if (denied == 'safety') expect(model.block(_sara), isTrue);
-      await _mount(
-        harness,
-        _checkpoint(model, share: denied != 'share', linked: denied != 'link'),
-      );
-      if (denied != 'link') await harness.tap('guardian_ended');
-      expect(
-        harness.key(_pastRow(model.currentEndedAttemptFor(_sara)!)),
-        findsNothing,
-      );
-      expect(_reader, findsNothing);
-    });
+    testWidgets(
+      'Past summary never admits rich compatibility when missing $denied',
+      (tester) async {
+        final harness = BaselineHarness(tester, group: 'line88_past_denied');
+        final model = _model(dated: true);
+        _reveal(model, _sara, mutual: denied != 'mutual reveal');
+        expect(
+          model.end(
+            _sara,
+            mainGuardianId: denied == 'archive View' ? _otherGuardian : _hassan,
+          ),
+          isTrue,
+        );
+        final attempt = model.currentEndedAttemptFor(_sara)!;
+        expect(
+          attempt.guardiansWithView.contains(_hassan),
+          denied != 'archive View',
+        );
+        expect(attempt.progress.compatibilityConsent, isTrue);
+        expect(
+          attempt.progress.peerCompatibilityConsent,
+          denied != 'mutual reveal',
+        );
+        if (denied == 'safety') expect(model.block(_sara), isTrue);
+        expect(model.canSeeEndedAttempt(attempt), denied != 'safety');
+        await _mount(
+          harness,
+          _checkpoint(
+            model,
+            share: denied != 'share',
+            linked: denied != 'link',
+            tab: 2,
+          ),
+        );
+        if (denied != 'link') await harness.tap('guardian_ended');
+        // Main sees permitted summaries even with sharing off, no archived View,
+        // or no mutual reveal. None of those rows grants the richer reader.
+        _expectReadOnlySummary(
+          harness,
+          attempt,
+          visible: denied != 'link' && denied != 'safety',
+        );
+        expect(
+          harness.shellFixture.model.currentEndedAttemptFor(_sara)?.id,
+          attempt.id,
+        );
+        expect(
+          harness.shellFixture.model
+              .currentEndedAttemptFor(_sara)
+              ?.guardiansWithView,
+          attempt.guardiansWithView,
+        );
+        if (denied == 'safety') {
+          expect(harness.shellFixture.model.isBlocked(_sara), isTrue);
+          expect(find.text('No ended Journeys to show.'), findsOneWidget);
+        }
+      },
+    );
   }
 
   testWidgets(
-    'Past uses View and mutual reveal from each exact archived attempt',
+    'Past summaries preserve each archived attempt without granting rich compatibility',
     (tester) async {
       final harness = BaselineHarness(tester, group: 'line88_archive_attempt');
-      final earlier = _model(date: DateTime.utc(2026, 10, 10));
+      final earlier = _model(date: DateTime.utc(2026, 10, 10), dated: true);
       _reveal(earlier, _sara);
       expect(
         earlier.setSampleGuardianJourneyAccess(
@@ -562,7 +687,7 @@ void main() {
       );
       expect(earlier.end(_sara, mainGuardianId: _otherGuardian), isTrue);
       final olderAttempt = earlier.currentEndedAttemptFor(_sara)!;
-      final newer = _model();
+      final newer = _model(dated: true);
       _reveal(newer, _sara);
       expect(newer.end(_sara, mainGuardianId: _otherGuardian), isTrue);
       final latestAttempt = newer.currentEndedAttemptFor(_sara)!;
@@ -570,29 +695,64 @@ void main() {
         newer.snapshot(),
         earlierAttempts: [olderAttempt],
       );
-      // Today's Main View cannot retroactively open the newer archived attempt.
+      // Summary access does not retroactively change either archived grant.
       expect(olderAttempt.guardiansWithView, contains(_hassan));
       expect(latestAttempt.guardiansWithView, isNot(contains(_hassan)));
-      await _mount(harness, _checkpoint(pair, share: true));
+      expect(olderAttempt.progress.compatibilityConsent, isTrue);
+      expect(olderAttempt.progress.peerCompatibilityConsent, isTrue);
+      expect(latestAttempt.progress.compatibilityConsent, isTrue);
+      expect(latestAttempt.progress.peerCompatibilityConsent, isTrue);
+      await _mount(harness, _checkpoint(pair, share: true, tab: 2));
       await harness.tap('guardian_ended');
-      final row = find.text('Compatibility score');
-      expect(row, findsOneWidget);
-      await harness.tapFinder(row);
-      expect(_reader, findsOneWidget);
+      _expectReadOnlySummary(harness, latestAttempt);
+      _expectReadOnlySummary(harness, olderAttempt);
+      expect(
+        tester
+            .widgetList<ZyraGuardianEndedHistoryRow>(
+              find.byType(ZyraGuardianEndedHistoryRow),
+            )
+            .map((row) => row.row.id),
+        [latestAttempt.id, olderAttempt.id],
+      );
+      await harness.tap(_summaryRow(olderAttempt));
+      expect(_reader, findsNothing);
 
-      // Time alone leaves the earlier attempt's original grant intact.
+      // Time alone keeps the exact summaries and original grants intact.
       final later = olderAttempt.endedAt!.add(const Duration(days: 365));
-      await _mount(harness, _checkpoint(pair, share: true), clock: () => later);
+      await _mount(
+        harness,
+        _checkpoint(pair, share: true, tab: 2),
+        clock: () => later,
+      );
       await harness.tap('guardian_ended');
-      expect(row, findsOneWidget);
-      await harness.tapFinder(row);
-      expect(_reader, findsOneWidget);
+      _expectReadOnlySummary(harness, latestAttempt);
+      _expectReadOnlySummary(harness, olderAttempt);
+      await harness.tap(_summaryRow(olderAttempt));
+      expect(_reader, findsNothing);
+      final retained = harness.shellFixture.model.endedAttemptsFor(_sara);
+      expect(retained, hasLength(2));
+      expect(
+        retained
+            .singleWhere((attempt) => attempt.id == olderAttempt.id)
+            .guardiansWithView,
+        olderAttempt.guardiansWithView,
+      );
+      expect(
+        retained
+            .singleWhere((attempt) => attempt.id == latestAttempt.id)
+            .guardiansWithView,
+        latestAttempt.guardiansWithView,
+      );
+      expect(
+        harness.shellFixture.model.currentEndedAttemptFor(_sara)?.id,
+        latestAttempt.id,
+      );
     },
   );
 
   for (final openReader in [false, true]) {
     testWidgets(
-      'Past ${openReader ? 'reader' : 'row'} stays readable beyond the previous deadline',
+      'Past ${openReader ? 'tapped summary' : 'summary row'} stays read-only beyond the previous deadline',
       (tester) async {
         final harness = BaselineHarness(
           tester,
@@ -602,47 +762,43 @@ void main() {
           flatOutput: true,
           reduceMotion: true,
         );
-        final model = _model();
+        final model = _model(dated: true);
         _reveal(model, _sara);
         expect(model.end(_sara, mainGuardianId: _hassan), isTrue);
         final attempt = model.currentEndedAttemptFor(_sara)!;
-        final rowKey = _pastRow(attempt);
+        final rowKey = _summaryRow(attempt);
         final deadline = DateTime.utc(2027, 1, 29, 12);
         var now = deadline.subtract(const Duration(seconds: 30));
         await _mount(
           harness,
-          _checkpoint(model, share: true),
+          _checkpoint(model, share: true, tab: 2),
           clock: () => now,
         );
         await harness.tap('guardian_ended');
-        expect(harness.key(rowKey), findsOneWidget);
+        _expectReadOnlySummary(harness, attempt);
         if (openReader) {
           await harness.tap(rowKey);
-          expect(find.text('1 / 2'), findsOneWidget);
-          await harness.tap(_next);
-          _expectAreas(tester, locked: true);
+          _expectReadOnlySummary(harness, attempt);
           await _capture(
             harness,
             'past_basic_locked_430x932',
-            'Guardian Basic reads a shared archived Journey before expiry',
+            'Guardian Basic summary remains read-only after tap before previous cutoff',
           );
         } else {
           await _capture(
             harness,
             'past_row_430x932',
-            'Guardian Ended Journeys showing the authorized compatibility row',
+            'Guardian My ZYRA Ended first-name/date-only summary without compatibility action',
           );
         }
 
         now = deadline;
         await tester.pump(const Duration(seconds: 30));
         await harness.flush();
-        if (openReader) {
-          expect(_reader, findsOneWidget);
-        } else {
-          expect(harness.key(rowKey), findsOneWidget);
+        _expectReadOnlySummary(harness, attempt);
+        if (!openReader) {
           await harness.tap(rowKey);
-          expect(_reader, findsOneWidget);
+          _expectReadOnlySummary(harness, attempt);
         }
         expect(
           harness.shellFixture.model.currentEndedAttemptFor(_sara)?.id,
@@ -652,10 +808,30 @@ void main() {
           harness.shellFixture.model.endedAttemptsFor(_sara),
           hasLength(1),
         );
+        expect(
+          harness.shellFixture.model
+              .currentEndedAttemptFor(_sara)
+              ?.guardiansWithView,
+          attempt.guardiansWithView,
+        );
+        expect(
+          harness.shellFixture.model
+              .currentEndedAttemptFor(_sara)
+              ?.progress
+              .compatibilityConsent,
+          isTrue,
+        );
+        expect(
+          harness.shellFixture.model
+              .currentEndedAttemptFor(_sara)
+              ?.progress
+              .peerCompatibilityConsent,
+          isTrue,
+        );
         await _capture(
           harness,
           'past_${openReader ? 'reader' : 'row'}_retained_430x932',
-          'Guardian Past remains readable after the previous cutoff',
+          'Guardian Past summary remains read-only without richer access after previous cutoff',
         );
       },
     );

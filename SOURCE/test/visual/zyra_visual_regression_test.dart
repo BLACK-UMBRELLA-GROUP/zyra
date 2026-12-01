@@ -981,8 +981,8 @@ void _round2MasterTests(Map<String, Map<String, dynamic>> approved) {
       await h.flush();
       for (final text in [
         'Network',
-        'Introduce to\nAdam',
-        'Connect with\nGuardian',
+        'Introduce to Adam',
+        'Connect with Guardian',
       ]) {
         final finder = find.text(text);
         expect(finder, findsOneWidget);

@@ -11,6 +11,7 @@ import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/widgets/zyra_state_widgets.dart';
 import 'package:zyra/widgets/zyra_request_tab_pill.dart';
+import 'package:zyra/widgets/zyra_shell_navigation.dart';
 import 'baseline_capture_support.dart';
 
 const root = '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA';
@@ -39,7 +40,9 @@ Future<void> cap(
     'g05': 329.8,
     'g16': 367.8,
     'g20': 398.8,
-    'g23': 360.8,
+    // PF15 dedicated My ZYRA history route keeps the real navigation and
+    // centers the shared empty body below its fixed title.
+    'g23': 437.0,
   };
   if (scale == 1) {
     expect(ring.size, const Size(96, 96));
@@ -192,11 +195,23 @@ void main() {
           '$root/PRODUCT/APPROVED/GUARDIAN_TABS/BUILT/V8',
           scale,
         );
-        h = await mount(guardian: true, tab: 1);
+        h = await mount(guardian: true, tab: 2);
         await h.tap('guardian_ended');
-        expect(h.latest.pages.last, 'held_action');
+        expect(h.latest.pages.last, 'guardian_ended');
+        expect(h.latest.tab, 2);
+        expect(
+          t
+              .widget<ZyraShellNavigation>(find.byType(ZyraShellNavigation))
+              .currentIndex,
+          2,
+        );
         expect(find.byType(ZyraEmptyState), findsOneWidget);
         expect(find.text('No ended Journeys to show.'), findsOneWidget);
+        expect(
+          find.text('When a Journey ends, it appears here.'),
+          findsOneWidget,
+        );
+        expect(find.text('View profile'), findsNothing);
         expect(find.text('Open Network'), findsNothing);
         await cap(
           h,

@@ -470,6 +470,29 @@ void main() {
         t.view.physicalSize = const Size(960, 1704);
         await h.flush();
         final scroll = t.state<ScrollableState>(find.byType(Scrollable).first);
+        final labelRects = <Rect>[];
+        final labelScrollOffsets = <double>[];
+        if (guardian) {
+          expect(find.text('Guardian One'), findsNWidgets(2));
+          // PF15 has two rows: measure each locked tile while it is in view,
+          // then measure the last row at the final scroll position below.
+          for (final id in ['guardian_connect', 'guardian_introductions']) {
+            final lockedTile = k(id);
+            await t.ensureVisible(lockedTile);
+            await h.flush();
+            final label = find.descendant(
+              of: lockedTile,
+              matching: find.text('Guardian One'),
+            );
+            expect(label.hitTestable(), findsOneWidget);
+            final rect = t.getRect(label);
+            final labelNav = t.getRect(k('compact-nav-surface'));
+            expect(rect.top, greaterThanOrEqualTo(59));
+            expect(rect.bottom, lessThanOrEqualTo(labelNav.top - 16));
+            labelRects.add(rect);
+            labelScrollOffsets.add(scroll.position.pixels);
+          }
+        }
         scroll.position.jumpTo(scroll.position.maxScrollExtent);
         await h.flush();
         final nav = t.getRect(k('compact-nav-surface'));
@@ -478,18 +501,6 @@ void main() {
         );
         expect(tile.top, greaterThanOrEqualTo(59));
         expect(nav.top - tile.bottom, closeTo(16, 1));
-        final labelRects = <Rect>[];
-        if (guardian) {
-          expect(find.text('Guardian One'), findsNWidgets(2));
-          for (final label in find.text('Guardian One').evaluate()) {
-            final rect = t.getRect(
-              find.byElementPredicate((e) => identical(e, label)),
-            );
-            expect(rect.top, greaterThanOrEqualTo(59));
-            expect(rect.bottom, lessThanOrEqualTo(nav.top - 16));
-            labelRects.add(rect);
-          }
-        }
         if (capture) {
           final name = guardian
               ? 'compact_200_guardian_basic_end'
@@ -530,6 +541,9 @@ void main() {
                     'navigation_rect': rect(nav),
                     'last_tile_rect': rect(tile),
                     'locked_label_rects': labelRects.map(rect).toList(),
+                    'locked_label_scroll_offsets': labelScrollOffsets,
+                    'locked_label_rects_scope':
+                        'Each locked tile scrolled into view before final frame.',
                     'clearance': nav.top - tile.bottom,
                     'all_geometry_assertions_passed': true,
                   }),

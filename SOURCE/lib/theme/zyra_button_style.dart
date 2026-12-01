@@ -54,25 +54,41 @@ class ZyraButtonStyle {
                       fontWeight: FontWeight.w400,
                     ),
           ),
-          backgroundBuilder: (context, states, child) => DecoratedBox(
-            decoration: ShapeDecoration(
-              shape: (geometry.shape?.resolve(states) ?? const StadiumBorder())
-                  .copyWith(
-                    side: states.contains(WidgetState.disabled)
-                        ? BorderSide.none
-                        : border(false),
-                  ),
-              // Shadows fill their own interior. Cover that area for enabled
-              // controls; disabled controls have one translucent Material
-              // fill below this builder and must not be painted twice.
-              color: states.contains(WidgetState.disabled)
-                  ? null
-                  : ZyraColors.ivoryTop,
-              shadows: states.contains(WidgetState.disabled)
-                  ? const []
-                  : shadows,
-            ),
-            child: child,
-          ),
+          backgroundBuilder: (context, states, child) {
+            // A caller's semantic/brand fill overrides the theme. Its native
+            // Material must remain visible instead of inheriting ivory paint.
+            final explicitStyle = switch (context.widget) {
+              ButtonStyleButton(:final style) => style,
+              _ => null,
+            };
+            final explicitFill = explicitStyle?.backgroundColor?.resolve(
+              states,
+            );
+            if (explicitFill != null &&
+                explicitFill != fill(states.contains(WidgetState.disabled))) {
+              return child ?? const SizedBox.shrink();
+            }
+            return DecoratedBox(
+              decoration: ShapeDecoration(
+                shape:
+                    (geometry.shape?.resolve(states) ?? const StadiumBorder())
+                        .copyWith(
+                          side: states.contains(WidgetState.disabled)
+                              ? BorderSide.none
+                              : border(false),
+                        ),
+                // Shadows fill their own interior. Cover that area for enabled
+                // controls; disabled controls have one translucent Material
+                // fill below this builder and must not be painted twice.
+                color: states.contains(WidgetState.disabled)
+                    ? null
+                    : ZyraColors.ivoryTop,
+                shadows: states.contains(WidgetState.disabled)
+                    ? const []
+                    : shadows,
+              ),
+              child: child,
+            );
+          },
         );
 }

@@ -115,13 +115,16 @@ void main() {
         ),
       ),
     );
-    expect(find.text('Verify to see the town'), findsOneWidget);
+    expect(find.text('Verify to see'), findsOneWidget);
     expect(find.text('London'), findsNothing);
     expect(find.text('Verify to introduce'), findsOneWidget);
     expect(find.text('Verify to connect'), findsOneWidget);
     await tester.tap(find.text('Verify to introduce'));
-    expect(actions, ['introduce_confirm']);
+    expect(actions, ['network_introduce_draft-self:draft-aisha']);
     await tester.tap(find.text('Verify to connect'));
-    expect(actions, ['introduce_confirm', 'connect_confirm']);
+    expect(actions, [
+      'network_introduce_draft-self:draft-aisha',
+      'network_connect_draft-self:draft-aisha',
+    ]);
   });
 }

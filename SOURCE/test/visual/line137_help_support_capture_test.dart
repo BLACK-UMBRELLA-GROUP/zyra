@@ -131,9 +131,7 @@ void main() {
       entries
           .singleWhere((e) => e.question == zyraPastJourneySummariesQuestion)
           .answer,
-      endsWith(
-        'Turn it on or off any time on that Guardian’s card in the Guardian tab.',
-      ),
+      'They show your Journeys that have ended: the other person’s first name and the dates, nothing else. Your Main Guardian always sees them. For each of your other Guardians it is off until you turn it on; turn it on or off any time on that Guardian’s card in the Guardian tab.',
     );
   });
 

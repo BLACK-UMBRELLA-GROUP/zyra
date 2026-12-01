@@ -128,12 +128,8 @@ Widget zyraProfilesPill({
                                   style:
                                       defaultAppearance ||
                                           (primary && invitationSent != true)
-                                      ? ZyraText.body(
-                                          size: 15,
+                                      ? zyraProfilesActionStyle(
                                           color: ZyraColors.espresso,
-                                        ).copyWith(
-                                          fontWeight: FontWeight.w400,
-                                          height: 1.25,
                                         )
                                       : primary
                                       ? zyraProfilesActionStyle(
@@ -183,15 +179,26 @@ class _ProfilesPillSurface extends StatelessWidget {
   final Widget child;
 
   @override
-  Widget build(BuildContext context) => defaultAppearance
-      ? DecoratedBox(
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(999),
-            boxShadow: disabled ? const [] : ZyraButtonStyle.shadows,
-          ),
-          child: child,
-        )
-      : ZyraFloatingSurface(radius: 999, child: child);
+  Widget build(BuildContext context) {
+    // Keep this wrapper and its child path stable when an invitation changes
+    // state. Replacing the wrapper would discard the label's outgoing frame.
+    // Sent controls retain the existing nested floating-surface suppression.
+    final nestedSurface =
+        context.findAncestorWidgetOfExactType<ZyraFloatingSurface>() != null;
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(999),
+        boxShadow: defaultAppearance
+            ? disabled
+                  ? const []
+                  : ZyraButtonStyle.shadows
+            : nestedSurface
+            ? const []
+            : ZyraFloatingSurface.standardShadows,
+      ),
+      child: child,
+    );
+  }
 }
 
 class ZyraProfilesBottomRow extends StatelessWidget {

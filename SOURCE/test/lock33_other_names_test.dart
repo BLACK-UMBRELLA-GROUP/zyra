@@ -98,6 +98,7 @@ void main() {
                   onAction: (_) {},
                   photoFor: (_) => null,
                   seekerGender: 'male',
+                  requestSeekerNames: const ['Adam'],
                   receivedJourneyRequests: [
                     DraftProfile(
                       id: 'long-name',

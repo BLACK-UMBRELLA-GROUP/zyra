@@ -86,12 +86,14 @@ void main() {
       'quick_requests',
       'quick_connect',
       'quick_introductions',
+      'quick_ended',
       'quick_notifications',
     ]);
     expect(dashboard.tiles.map((tile) => tile.id), [
       'guardian_requests',
       'guardian_connect',
       'guardian_introductions',
+      'guardian_ended',
       'guardian_notifications',
     ]);
     expect(dashboard.tiles.last.status, '2 new');

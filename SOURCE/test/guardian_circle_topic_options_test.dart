@@ -2044,7 +2044,7 @@ void main() {
 
   // Q16: Guardian Topics bind to the actual linked seeker and viewing role.
   testWidgets(
-    'actual Guardian shell admits one linked Circle without past consent',
+    'actual Main Guardian shell admits one linked Circle and Past without consent',
     (tester) async {
       await _mountShell(tester, guardian: true);
       final owner = await _openShellTopics(tester, guardian: true);
@@ -2054,8 +2054,9 @@ void main() {
         isTrue,
       );
       expect(owner.previewData!.senderId, 'draft-guardian-hassan');
-      expect(_shellTopics(tester).showPast, isFalse);
-      expect(_key('circle_topics_past'), findsNothing);
+      expect(_shellTopics(tester).showPast, isTrue);
+      expect(_shellTopics(tester).pastShared, isTrue);
+      expect(_key('circle_topics_past'), findsOneWidget);
       const body = 'Guardian shell local topic conversation';
       await tester.enterText(_shellComposer, body);
       await _press(tester, _key('circle_topics_send'));
@@ -2092,7 +2093,8 @@ void main() {
           isTrue,
         );
         expect(_shellTopics(tester).viewerIsSeeker, !guardian);
-        expect(_shellTopics(tester).showPast, !guardian);
+        expect(_shellTopics(tester).showPast, isTrue);
+        expect(_shellTopics(tester).pastShared, isTrue);
         expect(_key('circle_topics_all'), findsOneWidget);
         expect(_key('circle_discuss_floatingButton'), findsNothing);
         expect(dropdown, findsNothing);

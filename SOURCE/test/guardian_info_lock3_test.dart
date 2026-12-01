@@ -37,6 +37,8 @@ ZyraPreviewNavigationCheckpoint _checkpoint({
   Map<String, bool> history = const {},
   Set<String> removed = const {},
   bool noMain = false,
+  String mainGuardianId = _hassan,
+  int guardianPage = 0,
 }) => ZyraPreviewNavigationCheckpoint(
   guardian: guardian,
   model: (ViewRequestDraftModel()..setOwnMainGuardianPresent(!noMain))
@@ -45,12 +47,15 @@ ZyraPreviewNavigationCheckpoint _checkpoint({
   pages: pages,
   guardianHistory: history,
   removedGuardians: removed,
+  mainGuardianId: mainGuardianId,
+  guardianPage: guardianPage,
 );
 ZyraGuardianCircleScreen _circle(WidgetTester tester) =>
     tester.widget(find.byType(ZyraGuardianCircleScreen));
 Future<void> _openGuardianCircle(
   BaselineHarness h, {
   Map<String, bool> history = const {},
+  String mainGuardianId = _hassan,
 }) async {
   await h.mount(
     guardian: true,
@@ -59,6 +64,7 @@ Future<void> _openGuardianCircle(
       tab: 2,
       pages: ['guardian_circle'],
       history: history,
+      mainGuardianId: mainGuardianId,
     ),
   );
   h.assertPage('guardian_circle');
@@ -201,14 +207,27 @@ void main() {
   );
 
   testWidgets(
-    'Guardian sharing defaults off and is per person; on exposes only names/dates and safe archive',
+    'Main always sees Past; Additional sharing defaults off per person and exposes only safe archive',
     (tester) async {
       final h = _h(tester);
       await _openGuardianCircle(h);
+      expect(_circle(tester).previewPastTopics, hasLength(12));
+      await _openGuardianCircle(h, history: {_hassan: false});
+      expect(_circle(tester).previewPastTopics, hasLength(12));
+      // Hassan remains linked but becomes Additional when Yusuf is Main.
+      await _openGuardianCircle(h, mainGuardianId: _yusuf);
       expect(_circle(tester).previewPastTopics, isEmpty);
-      await _openGuardianCircle(h, history: {_yusuf: true});
+      await _openGuardianCircle(
+        h,
+        mainGuardianId: _yusuf,
+        history: {_yusuf: true},
+      );
       expect(_circle(tester).previewPastTopics, isEmpty);
-      await _openGuardianCircle(h, history: {_hassan: true});
+      await _openGuardianCircle(
+        h,
+        mainGuardianId: _yusuf,
+        history: {_hassan: true},
+      );
       final circle = _circle(tester);
       final topics = circle.previewPastTopics;
       expect(topics.length, 12);
@@ -218,7 +237,7 @@ void main() {
       expect(archive.sharedSummaryLabel, hafsa.sharedSummaryLabel);
       expect(circle.previewDiscussionProfileFor, isNull);
       // Captured archive capability ends when its admitted shell is replaced.
-      await _openGuardianCircle(h);
+      await _openGuardianCircle(h, mainGuardianId: _yusuf);
       expect(_circle(tester).previewPastTopics, isEmpty);
       expect(circle.previewDiscussionArchiveFor!(hafsa), isNull);
     },
@@ -226,36 +245,40 @@ void main() {
   );
 
   testWidgets(
-    'Actual consent writes off/on/off, removal clears grant, removed-link checkpoint cannot restore it',
+    'Additional consent writes off/on/off, removal clears grant, removed-link checkpoint cannot restore it',
     (tester) async {
       final h = _h(tester);
-      await h.mount(tab: 3);
+      await h.mount(checkpoint: _checkpoint(guardianPage: 1));
       ZyraOneJourneyGuardianCards page() =>
           tester.widget(find.byType(ZyraOneJourneyGuardianCards));
+      expect(
+        page().people.singleWhere((p) => p.person.id == _yusuf).person.isMain,
+        isFalse,
+      );
       Future<bool> consent({bool? enabled}) async {
         if (enabled != null) {
-          page().onHistory(_hassan, enabled);
+          page().onHistory(_yusuf, enabled);
           await h.flush();
         }
-        return page().people.firstWhere((p) => p.person.id == _hassan).history;
+        return page().people.firstWhere((p) => p.person.id == _yusuf).history;
       }
 
       expect(await consent(), isFalse);
       expect(await consent(enabled: true), isTrue);
-      expect(h.latest.guardianHistory[_hassan], isTrue);
+      expect(h.latest.guardianHistory[_yusuf], isTrue);
       expect(await consent(enabled: false), isFalse);
-      expect(h.latest.guardianHistory[_hassan], isFalse);
+      expect(h.latest.guardianHistory[_yusuf], isFalse);
       expect(await consent(enabled: true), isTrue);
-      expect(await page().remove(_hassan), isNull);
+      expect(await page().remove(_yusuf), isNull);
       await h.flush();
-      expect(h.latest.removedGuardians, contains(_hassan));
-      expect(h.latest.guardianHistory.containsKey(_hassan), isFalse);
+      expect(h.latest.removedGuardians, contains(_yusuf));
+      expect(h.latest.guardianHistory.containsKey(_yusuf), isFalse);
       await h.mount(
-        checkpoint: _checkpoint(history: {_hassan: true}, removed: {_hassan}),
+        checkpoint: _checkpoint(history: {_yusuf: true}, removed: {_yusuf}),
       );
-      expect(h.latest.guardianHistory.containsKey(_hassan), isFalse);
+      expect(h.latest.guardianHistory.containsKey(_yusuf), isFalse);
       // A fresh re-link/sample seed starts with no consent.
-      await h.mount(tab: 3);
+      await h.mount(checkpoint: _checkpoint(guardianPage: 1));
       expect(await consent(), isFalse);
     },
     variant: TargetPlatformVariant.only(TargetPlatform.iOS),

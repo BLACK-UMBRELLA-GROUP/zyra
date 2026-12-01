@@ -239,7 +239,7 @@ void main() {
           .style!
           .side!
           .resolve({}),
-      BorderSide.none,
+      BorderSide(color: ZyraColors.journeyGold.withValues(alpha: .6)),
     );
     await tester.enterText(_key('signup_day'), '31');
     await tester.enterText(_key('signup_month'), '02');

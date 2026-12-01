@@ -60,7 +60,7 @@ void main() {
     },
   );
 
-  testWidgets('ordinary filled actions use the shared modern glass theme', (
+  testWidgets('ordinary filled actions use the shared opaque ivory theme', (
     tester,
   ) async {
     await tester.pumpWidget(const ZyraApp());
@@ -70,7 +70,7 @@ void main() {
 
     expect(
       style.backgroundColor!.resolve(<WidgetState>{}),
-      ZyraColors.surfaceEmphasisFill,
+      ZyraColors.ivoryTop,
     );
     expect(
       style.foregroundColor!.resolve(<WidgetState>{}),
