@@ -98,7 +98,12 @@ void main() {
         String file,
         String action,
       ) async {
-        final surface = _key('concept_request_row_surface');
+        final journeyButton = action == 'journey_tab_continue';
+        final surface = journeyButton
+            ? find
+                  .ancestor(of: _key(action), matching: find.byType(Material))
+                  .first
+            : _key('concept_request_row_surface');
         final label = find.descendant(
           of: _key(action),
           matching: find.byType(Text),
@@ -106,7 +111,10 @@ void main() {
         final fill = tester.widget<Material>(surface).color!;
         final paintedLabel = tester.widget<Text>(label);
         final ink = paintedLabel.style!.color!;
-        expect(fill, ZyraColors.surfaceFill);
+        expect(
+          fill,
+          journeyButton ? ZyraColors.ivoryTop : ZyraColors.surfaceFill,
+        );
         expect(
           ink,
           paintedLabel.data == 'Request sent'

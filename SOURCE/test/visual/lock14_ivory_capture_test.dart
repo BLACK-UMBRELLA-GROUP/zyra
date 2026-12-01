@@ -186,7 +186,7 @@ void main() {
         'Actual Sara Profiles details, sent request.',
       );
       await h.mount(tab: 1, model: faith());
-      expect(find.text('Stage 4 of 8 · Faith & Values'), findsOneWidget);
+      expect(find.text('STAGE 4 OF 8 · FAITH & VALUES'), findsOneWidget);
       expect(find.textContaining('41 hours'), findsNothing);
       await cap(
         h,

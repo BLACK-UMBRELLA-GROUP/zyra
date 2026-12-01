@@ -379,6 +379,7 @@ void main() {
     int tab = 2,
     ZyraPreviewNavigationCheckpoint? checkpoint,
     ValueChanged<ZyraPreviewNavigationCheckpoint>? onCheckpoint,
+    VoidCallback? onPresentationReady,
   }) => ZyraDeveloperSeekerScope(
     preview: true,
     child: Builder(
@@ -388,6 +389,7 @@ void main() {
         initialTab: tab,
         initialCheckpoint: checkpoint,
         onCheckpoint: onCheckpoint,
+        onPresentationReady: onPresentationReady,
         fixture: ZyraOneJourneyShellFixture(
           model: model,
           compatibilityAccess: compatibilityAccess,
@@ -2367,6 +2369,71 @@ void main() {
   ZyraOneJourneyTab line155Tab(WidgetTester tester) =>
       tester.widget<ZyraOneJourneyTab>(find.byType(ZyraOneJourneyTab));
 
+  Future<Map<String, Object?>> line155StableRaster(
+    WidgetTester tester,
+    BaselineHarness readiness,
+    RenderRepaintBoundary boundary,
+  ) async {
+    String signature() {
+      final nodes = <Object?>[];
+      void visit(RenderObject object) {
+        nodes.add([
+          object.runtimeType.toString(),
+          identityHashCode(object),
+          identityHashCode(object.parent),
+          object.attached,
+          if (object is RenderBox && object.hasSize) ...[
+            object.size.width,
+            object.size.height,
+            object.constraints.toString(),
+            object.getTransformTo(boundary).storage.toList(),
+          ],
+          if (object is RenderSliver) object.geometry.toString(),
+          if (object is RenderParagraph) ...[
+            object.text.toPlainText(),
+            object.textScaler.toString(),
+            object.maxLines,
+          ],
+          if (object is RenderImage) identityHashCode(object.image),
+          if (object is RenderOpacity) object.opacity,
+          if (object is RenderAnimatedOpacity) object.opacity.value,
+        ]);
+        object.visitChildren(visit);
+      }
+
+      visit(boundary);
+      return jsonEncode(nodes);
+    }
+
+    // A prepared source callback is necessary before this point: an avatar
+    // with no Image widget yet cannot be made ready by awaiting Image streams.
+    // Observe actual public frames across real event turns before taking the
+    // first strict audit snapshot. Nothing here retries a failed audit.
+    String? previous;
+    var unchanged = 0;
+    for (var pass = 0; pass < 8; pass++) {
+      await readiness.prepareRasterFrame();
+      expect(tester.takeException(), isNull);
+      final current = signature();
+      unchanged = current == previous ? unchanged + 1 : 0;
+      if (unchanged == 2) {
+        return {
+          'public_frame_passes': pass + 1,
+          'consecutive_unchanged_frames': unchanged,
+          'render_identity_geometry_sha256': sha256
+              .convert(utf8.encode(current))
+              .toString(),
+          'source_presentation_ready': true,
+        };
+      }
+      previous = current;
+    }
+    throw TestFailure(
+      'LINE155 render identities, geometry and image frames did not stabilize '
+      'across two real-event/public-frame turns in eight passes',
+    );
+  }
+
   Future<void> line155Frame(
     WidgetTester tester,
     String name,
@@ -2387,9 +2454,13 @@ void main() {
         textScale: scale,
         devicePixelRatio: 1,
       );
-      await imageReadiness.prepareRasterFrame();
       final boundary = tester.renderObject<RenderRepaintBoundary>(
         find.byKey(_captureRoot),
+      );
+      final rasterReadiness = await line155StableRaster(
+        tester,
+        imageReadiness,
+        boundary,
       );
       final result = await auditZyraRenderedText(
         tester,
@@ -2446,6 +2517,7 @@ void main() {
             'logical_size': [size.width, size.height],
             'text_scale': scale,
             'geometry': geometry,
+            'raster_readiness': rasterReadiness,
             'audit': result.toJson(),
             'png_sha256': pngHash,
           }),
@@ -2464,16 +2536,46 @@ void main() {
     double scale = 1,
     ValueChanged<ZyraPreviewNavigationCheckpoint>? onCheckpoint,
   }) async {
+    final presentationReady = Completer<void>();
     await mount(
       tester,
-      homeOverride: previewHome(model: model, onCheckpoint: onCheckpoint),
+      homeOverride: previewHome(
+        model: model,
+        onCheckpoint: onCheckpoint,
+        onPresentationReady: () {
+          if (!presentationReady.isCompleted) presentationReady.complete();
+        },
+      ),
       size: size,
       textScale: scale,
       productionTheme: true,
     );
+    // Use the same bounded source-readiness wait as BaselineHarness.mount.
+    // The callback publishes the real prepared offline deck, not a delay.
+    for (
+      var frame = 0;
+      frame < 150 && !presentationReady.isCompleted;
+      frame++
+    ) {
+      await tester.pump(const Duration(milliseconds: 20));
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 5)),
+      );
+    }
+    expect(
+      presentationReady.isCompleted,
+      isTrue,
+      reason: 'LINE155 bundled photo presentation must prepare before capture',
+    );
+    await settle(tester);
     // Enter through the real shell navigation instead of mounting the tab.
     await previewTab(tester, 1);
     expect(find.byType(ZyraOneJourneyTab), findsOneWidget);
+    expect(
+      line155Tab(tester).journeys.every((card) => card.photo != null),
+      isTrue,
+      reason: 'LINE155 source readiness must publish actual Journey portraits',
+    );
   }
 
   void line155Targets(WidgetTester tester, String id) {
