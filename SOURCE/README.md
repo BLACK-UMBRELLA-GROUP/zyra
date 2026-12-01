@@ -187,6 +187,37 @@ Run through the protected driver with `--no-pub`; enable
 `--dart-define=ZYRA_LINE155_CAPTURE=true` to save the four size/scale replays
 and action captures under `build/line155/`.
 
+## Founder preview phone review batch 2
+
+PF-8–PF-20 / Q249 use the existing preview routes. Guardian Network shares
+the Profiles card: swipe between families, tap between photo pages. The
+selected Seeker and family travel with each action; unverified photos remain
+blurred on the card, photo pages and confirmation heads. Seekers cards name
+the Seeker whose Circle they open. Guardian choosers show only the name.
+
+Main Guardians always see past summaries. Additional Guardians see the
+count-free Past pill and its locked empty state until that Seeker shares.
+The Main Guardian card has an Always shared row. Journey requests use one
+eligible Main-Guardian Seeker and add read-only Past outcomes about that
+Seeker. Ended Journeys opens from Guardian My ZYRA, retaining its tab bar.
+Its count and newest-first list use the same authorized rows, with first
+names, dates and a history icon only. Missing client history remains empty;
+the client currently has no independent Yusuf history reader. Existing rich
+compatibility disclosure guards remain separate from summary access.
+
+The shared default action uses ivory chrome and espresso text; disabled
+actions fade only their surface and border, keep an opaque label, and reject
+taps. Selected/sent controls retain their approved gold treatment. ONE is
+centred below the name on the affected cards. The profile-video changes
+remove the no-sound labels while retaining the player and trim behavior.
+
+Run the focused `line156_*` suites through the protected driver with
+`--no-pub`. `--dart-define=ZYRA_LINE156_CAPTURE=true` saves named captures
+under `build/line156/`; the direct text-audit helper records strict rendered
+text proof at 375 × 812 and 430 × 932, scales 1.0 and 1.3. Network route tests
+use the existing admitted Founder scope with a synthetic local auth client.
+These changes add no live readers, device build or phone delivery.
+
 ## Founder preview full profiles
 
 Profiles and full profiles share the LOCK 4 V5 card, including Main Guardian

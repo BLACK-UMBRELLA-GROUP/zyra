@@ -1,3 +1,4 @@
+import '../../theme/zyra_button_style.dart';
 // Guardian Network — SHARED LIBRARY (GN DRAFT 3, 2026-08-23).
 //
 // Founder directive, 2026-08-23: "dashboard is where everything lives
@@ -823,14 +824,14 @@ class GNActionPill extends StatelessWidget {
     final fill = goldAccent
         ? gnGold.withValues(alpha: enabled ? 0.18 : 0.08)
         : primary
-        ? ZyraColors.actionFill.withValues(alpha: enabled ? 1.0 : 0.18)
+        ? ZyraButtonStyle.fill(!enabled)
         : enabled
         ? ZyraColors.surfaceFill
         : ZyraColors.surfaceFill.withValues(alpha: 0.45);
     final foreground = goldAccent
         ? gnGold.withValues(alpha: enabled ? 1.0 : 0.32)
         : primary
-        ? ZyraColors.onAction.withValues(alpha: enabled ? 1.0 : 0.32)
+        ? ZyraColors.espresso
         : ZyraColors.foreground.withValues(alpha: enabled ? 0.78 : 0.25);
     return Material(
       color: fill,
@@ -843,13 +844,16 @@ class GNActionPill extends StatelessWidget {
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(999),
             border: Border.all(
-              color: borderless || primary || goldAccent
+              color: primary
+                  ? ZyraButtonStyle.border(!enabled).color
+                  : borderless || goldAccent
                   ? Colors.transparent
                   : enabled
                   ? ZyraColors.surfaceBorder
                   : ZyraColors.surfaceBorder.withValues(alpha: 0.45),
-              width: 0.5,
+              width: primary ? 1 : .5,
             ),
+            boxShadow: primary && enabled ? ZyraButtonStyle.shadows : null,
           ),
           alignment: Alignment.center,
           child: Text(

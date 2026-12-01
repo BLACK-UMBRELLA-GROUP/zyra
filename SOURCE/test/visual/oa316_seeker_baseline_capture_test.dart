@@ -93,6 +93,11 @@ Future<void> _safe(
 }
 
 Future<void> _browseOption(BaselineHarness h, ZyraBrowseAction action) async {
+  if (action == ZyraBrowseAction.compatibility) {
+    // PF-10 leaves Compatibility on the displayed profile's details card.
+    await h.tap('profile-detail-compatibility-row');
+    return;
+  }
   await h.tap('concept_browse_menu');
   final nav = find.byKey(const ValueKey('concept_browse_options_navigation'));
   final target = find.descendant(of: nav, matching: find.byIcon(action.icon));
@@ -575,8 +580,15 @@ void main() {
             ),
           );
           expect(bar.items.map((item) => item.icon), [
-            for (final action in ZyraBrowseAction.values) action.icon,
+            for (final action in ZyraBrowseAction.profileOptions) action.icon,
           ]);
+          expect(bar.items.map((item) => item.label), const [
+            'Scan',
+            'Hide profile',
+            'Filters',
+            'Report',
+          ]);
+          expect(bar.currentIndex, -1);
           expect(bar.showLabels, isFalse);
           expect(
             find.descendant(of: navigation, matching: find.byType(Text)),
@@ -594,7 +606,7 @@ void main() {
           'browse_and_requests',
           'profiles_tab',
           'options_open',
-          'Actual Profiles ••• tap; five existing action icons verified with no text labels',
+          'Actual Profiles ••• tap; four locked action icons verified with no item highlighted and no text labels',
         );
 
         await h.mount();
@@ -619,7 +631,7 @@ void main() {
           'browse_and_requests',
           'compatibility',
           'revealed',
-          'Existing local controls set 1 unlock → Profiles ••• → Compatibility score → actual Unlock compatibility; revealed state and 1→0 debit verified',
+          'Existing local controls set 1 unlock → Profiles card row → Compatibility score → actual Unlock compatibility; revealed state and 1→0 debit verified',
         );
 
         await h.mount(tab: 0, pages: ['profile'], personId: _sara);

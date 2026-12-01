@@ -6,7 +6,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
-import 'package:zyra/dev/zyra_one_journey_monogram_presentation.dart';
+import 'package:zyra/widgets/zyra_profile_details_page.dart';
+import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
@@ -14,10 +15,9 @@ import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'baseline_capture_support.dart';
 
-const output =
-    '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/BUILT/V9';
-const evidence =
-    '/Users/shakeelahmad/Documents/Codex/2026-11-01/zyra-queue63-network-monogram-v9/work/raw';
+// PF-8 supersedes the V9 initial-only rendering; retained captures stay local.
+const output = 'build/line156/retained/v9';
+const evidence = 'build/line156/retained/v9/audit';
 const capture = bool.fromEnvironment('ZYRA_LOCK8_V9_CAPTURE');
 Finder key(String id) => find.byKey(ValueKey(id));
 ZyraGuardianTabsPresentation view(WidgetTester t) =>
@@ -55,45 +55,47 @@ Future<BaselineHarness> mount(
   return h;
 }
 
-void publicIdentity(WidgetTester t, String initial, String label) {
-  final avatar = key('guardian_network_monogram');
-  final monogram = t.widget<ZyraGoldRingMonogram>(avatar);
-  expect(monogram.name, initial);
-  expect(t.getSize(avatar), const Size(110, 110));
-  final initialText = t.widget<Text>(
-    find.descendant(of: avatar, matching: find.text(initial)),
+void publicIdentity(WidgetTester t, String id, String name) {
+  final details = t.widget<ZyraProfileDetailsPage>(
+    find.byType(ZyraProfileDetailsPage),
   );
-  expect(initialText.style!.fontSize, 52);
-  expect(initialText.style!.fontWeight, FontWeight.w200);
-  expect(initialText.style!.color, ZyraColors.journeyGold);
-  expect(initialText.textScaler!.scale(52), 52);
-  final circle = t.widget<Container>(
-    find.descendant(of: avatar, matching: find.byType(Container)).first,
-  );
-  final decoration = circle.decoration! as BoxDecoration;
-  expect(decoration.color, isNull);
-  expect(decoration.shape, BoxShape.circle);
-  final ring = decoration.border! as Border;
-  expect(ring.top.width, 1);
-  expect(ring.top.color, const Color(0xFFA9792E).withValues(alpha: .7));
-  final name = t.widget<Text>(find.text(label));
-  expect(name.style!.fontSize, 34);
-  expect(name.style!.fontWeight, FontWeight.w300);
-  expect(find.byType(Image), findsNothing);
-  expect(find.textContaining('Aisha'), findsNothing);
-  expect(find.textContaining('Noor'), findsNothing);
-  final trees = <String>[];
-  void collect(PipelineOwner owner) {
-    final node = owner.semanticsOwner?.rootSemanticsNode;
-    if (node != null) trees.add(node.toStringDeep());
-    owner.visitChildren(collect);
+  expect(details.profile.id, id);
+  expect(details.profile.surnameLine, id == 'draft-aisha' ? 'Khan' : 'Patel');
+  expect(details.profile.age, id == 'draft-aisha' ? 29 : 25);
+  expect(details.profile.photos, isNotEmpty);
+  expect(details.locationLabel, 'TOWN');
+  expect(details.showCompatibility, isFalse);
+  expect(details.mainGuardianDetail, isFalse);
+  final avatar = key('concept_browse_details_avatar_$id');
+  expect(t.getSize(avatar).width, inInclusiveRange(72, 150));
+  final decoration = t.widget<Container>(avatar).decoration! as BoxDecoration;
+  final isOne = id == 'draft-noor';
+  expect(details.profile.seekerPlan, isOne ? ZyraPlan.one : ZyraPlan.basic);
+  if (isOne) {
+    final ring = decoration.border! as Border;
+    expect(ring.top.width, 1.5);
+    expect(ring.top.color, const Color.fromRGBO(169, 121, 46, .75));
+    expect(find.text('ONE'), findsOneWidget);
+  } else {
+    expect(decoration.border, isNull);
+    expect(find.text('ONE'), findsNothing);
   }
+  final text = t.widget<Text>(find.text(name));
+  expect(text.style!.fontSize, 28);
+  expect(text.textAlign, TextAlign.center);
+  expect(
+    find.descendant(of: avatar, matching: find.byType(Image)),
+    findsOneWidget,
+  );
+  expect(find.byKey(const ValueKey('guardian_network_monogram')), findsNothing);
+}
 
-  collect(t.binding.rootPipelineOwner);
-  final tree = trees.join('\n');
-  expect(tree, isNot(contains('Aisha')));
-  expect(tree, isNot(contains('Noor')));
-  expect(tree, contains(label));
+Future<void> swipeFamily(BaselineHarness h, bool forward) async {
+  await h.tester.drag(
+    key('guardian_network_family_swipe'),
+    Offset(forward ? -330 : 330, 0),
+  );
+  await h.flush();
 }
 
 Future<void> cap(BaselineHarness h, String name, double scale) async {
@@ -120,7 +122,8 @@ Future<void> cap(BaselineHarness h, String name, double scale) async {
           'route': h.latest.pages,
           'tab': h.latest.tab,
           'reached': 'Actual admitted offline Founder Guardian Network shell.',
-          'privacy': 'Public initial and age only; no photo or surname.',
+          'privacy':
+              'PF-8 verified-viewer full public identity and admitted local photos.',
         }),
       );
     } finally {
@@ -155,29 +158,32 @@ void main() {
         final h = await mount(t, family: family, seeker: family);
         publicIdentity(
           t,
-          family == 0 ? 'A' : 'N',
-          family == 0 ? 'A., 29' : 'N., 25',
+          family == 0 ? 'draft-aisha' : 'draft-noor',
+          family == 0 ? 'Aisha Khan' : 'Noor Patel',
         );
         expect(
           find.text(family == 0 ? 'London' : 'Nottingham'),
           findsOneWidget,
         );
         for (final text in [
-          'Main Guardian',
-          'Nationality',
-          'British',
-          'Ethnicity',
-          'Mixed',
+          'AGE',
+          'TOWN',
+          'NATIONALITY',
+          'ETHNICITY',
+          'Main Guardian · Father',
         ]) {
           expect(find.text(text), findsOneWidget);
         }
-        expect(find.textContaining('Father · '), findsOneWidget);
-        expect(key('guardian_network_verified_check'), findsOneWidget);
-        expect(find.textContaining(' Verified'), findsOneWidget);
         expect(
-          find.text('for ${family == 0 ? 'Adam' : 'Yusuf'}'),
-          findsOneWidget,
+          find.text(family == 0 ? 'British' : 'Bangladeshi'),
+          findsWidgets,
         );
+        expect(
+          find.text(family == 0 ? 'Mixed heritage' : 'Bangladeshi'),
+          findsWidgets,
+        );
+        expect(key('guardian_network_verified_check'), findsNothing);
+        expect(find.text(family == 0 ? 'Adam' : 'Yusuf'), findsOneWidget);
         expect(key('guardian_seeker_chevron'), findsOneWidget);
         expect(
           ZyraGuardianTabsState.network.every((p) => p.guardianOne),
@@ -189,14 +195,8 @@ void main() {
           expect(button.hitTestable(), findsOneWidget);
           expect(t.getRect(button).bottom + 8, lessThanOrEqualTo(nav.top));
         }
-        expect(
-          t
-              .widget<IconButton>(
-                key(family == 0 ? 'guardian_previous' : 'guardian_next'),
-              )
-              .onPressed,
-          isNull,
-        );
+        expect(key('guardian_previous'), findsNothing);
+        expect(key('guardian_next'), findsNothing);
         if (family == 0) await cap(h, 'g06_network_normal', 1);
       }),
       variant: TargetPlatformVariant.only(TargetPlatform.iOS),
@@ -209,7 +209,7 @@ void main() {
         final h = await mount(t, scale: 2);
         t.view.physicalSize = Size(width * 3, 2532);
         await h.flush();
-        publicIdentity(t, 'A', 'A., 29');
+        publicIdentity(t, 'draft-aisha', 'Aisha Khan');
         await cap(h, 'g06_network_large_${width.toInt()}_top', 2);
         await t.ensureVisible(key('guardian_connect_confirm'));
         await h.flush();
@@ -242,12 +242,12 @@ void main() {
       final sentLabel = find.text('Request sent');
       expect(sentLabel, findsOneWidget);
       expect(t.widget<Text>(sentLabel).style!.color, ZyraColors.goldText);
-      await h.tap('guardian_next');
-      expect(find.text('N., 25'), findsOneWidget);
+      await swipeFamily(h, true);
+      expect(find.text('Noor Patel'), findsOneWidget);
       expect(find.text('Introduced'), findsNothing);
       expect(find.text('Request sent'), findsNothing);
-      await h.tap('guardian_previous');
-      expect(find.text('A., 29'), findsOneWidget);
+      await swipeFamily(h, false);
+      expect(find.text('Aisha Khan'), findsOneWidget);
       expect(find.text('Introduced'), findsOneWidget);
       expect(find.text('Request sent'), findsOneWidget);
     }),

@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_floating_surface.dart';
 import 'package:flutter/material.dart';
 import '../theme/zyra_colors.dart';
@@ -197,15 +198,17 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                           child: FilledButton(
                             key: const ValueKey('location_continue'),
                             onPressed: _tap(context, onContinue),
-                            style: FilledButton.styleFrom(
-                              backgroundColor: ZyraColors.goldTextFill,
-                              foregroundColor: ZyraColors.luxuryDarkPurple,
-                              minimumSize: const Size(44, 52),
+                            style: ZyraButtonStyle.defaultStyle(
+                              FilledButton.styleFrom(
+                                backgroundColor: ZyraColors.ivoryTop,
+                                foregroundColor: ZyraColors.luxuryDarkPurple,
+                                minimumSize: const Size(44, 52),
+                              ),
                             ),
                             child: _text(
                               'Continue',
                               size: 14,
-                              weight: FontWeight.w500,
+                              weight: FontWeight.w400,
                               color: ZyraColors.luxuryDarkPurple,
                             ),
                           ),

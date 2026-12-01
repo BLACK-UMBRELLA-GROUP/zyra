@@ -52,7 +52,7 @@ void main() {
       h.tester.getCenter(
         find.descendant(
           of: k('concept_browse_options_navigation'),
-          matching: k('floating-nav-item-3'),
+          matching: k('floating-nav-item-2'),
         ),
       ),
     );
@@ -149,7 +149,7 @@ void main() {
         t.getCenter(
           find.descendant(
             of: k('concept_browse_options_navigation'),
-            matching: k('floating-nav-item-3'),
+            matching: k('floating-nav-item-2'),
           ),
         ),
       );

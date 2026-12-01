@@ -107,7 +107,7 @@ Future<void> filters(BaselineHarness h) async {
     h.tester.getCenter(
       find.descendant(
         of: k('concept_browse_options_navigation'),
-        matching: k('floating-nav-item-3'),
+        matching: k('floating-nav-item-2'),
       ),
     ),
   );
@@ -213,7 +213,7 @@ void main() {
         t.getCenter(
           find.descendant(
             of: k('concept_browse_options_navigation'),
-            matching: k('floating-nav-item-3'),
+            matching: k('floating-nav-item-2'),
           ),
         ),
       );
@@ -261,11 +261,11 @@ void main() {
           matching: find.byType(Material),
         ),
       );
-      expect(materials.any((m) => m.color == ZyraColors.goldTextFill), isTrue);
+      expect(materials.any((m) => m.color == ZyraColors.ivoryTop), isTrue);
       await cap(
         h,
         'c08_add_guardian_found',
-        'Actual Code page found state; Check code and Send request gold fills.',
+        'Actual Code page found state; PF17 default ivory actions.',
       );
       await h.mount(guardian: true, tab: 2);
       await cap(h, 'c09_guardian_my_zyra', 'Actual Guardian My ZYRA.');

@@ -28,13 +28,8 @@ const _captureDirectory = String.fromEnvironment(
 );
 const _sara = 'draft-sara';
 const _aisha = 'draft-aisha';
-const _actions = [
-  'Compatibility score',
-  'Scan',
-  'Hide profile',
-  'Filters',
-  'Report',
-];
+// PF-10: the profile card owns Compatibility; none of these actions is selected.
+const _actions = ['Scan', 'Hide profile', 'Filters', 'Report'];
 
 class _NoNetwork extends HttpOverrides {
   int attempts = 0;
@@ -420,6 +415,7 @@ void main() {
 
           await _press(tester, 'concept_browse_menu');
           expect(_navigation(tester).items.map((item) => item.label), _actions);
+          expect(_navigation(tester).currentIndex, -1);
           _edges(tester.getRect(_glass()), size.width, 20);
           expect(
             tester.getSize(_glass()).height,
@@ -464,6 +460,7 @@ void main() {
           await _press(tester, 'browse-hide-cancel');
           _edges(tester.getRect(_glass()), size.width, 20);
           expect(_navigation(tester).items.map((item) => item.label), _actions);
+          expect(_navigation(tester).currentIndex, -1);
           expect(_person(tester).id, _sara);
           expect(_browse(tester).invitationSent!(_person(tester)), isTrue);
           expect(

@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -562,23 +563,24 @@ class _Action extends StatelessWidget {
     final action = OutlinedButton(
       key: buttonKey,
       onPressed: ZyraTapFeedback.onTap(context, onPressed),
-      style: OutlinedButton.styleFrom(
-        backgroundColor: outlined
-            ? Colors.transparent
-            : ZyraColors.goldTextFill,
-        foregroundColor: outlined ? ZyraColors.goldText : ZyraColors.espresso,
-        disabledForegroundColor: ZyraColors.strongSecondaryText,
-        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
-        minimumSize: Size(0, minimumHeight),
-        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-        shape: const StadiumBorder(),
-        side: BorderSide(
-          color: outlined
-              ? onPressed == null
-                    ? ZyraColors.surfaceBorder
-                    : ZyraColors.journeyGold
-              : Colors.transparent,
+      style: ZyraButtonStyle.defaultStyle(
+        OutlinedButton.styleFrom(
+          backgroundColor: outlined ? Colors.transparent : ZyraColors.ivoryTop,
+          foregroundColor: outlined ? ZyraColors.goldText : ZyraColors.espresso,
+          disabledForegroundColor: ZyraColors.strongSecondaryText,
+          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
+          minimumSize: Size(0, minimumHeight),
+          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+          shape: const StadiumBorder(),
+          side: BorderSide(
+            color: outlined
+                ? onPressed == null
+                      ? ZyraColors.surfaceBorder
+                      : ZyraColors.journeyGold
+                : Colors.transparent,
+          ),
         ),
+        apply: !outlined,
       ),
       child: Text(
         label,

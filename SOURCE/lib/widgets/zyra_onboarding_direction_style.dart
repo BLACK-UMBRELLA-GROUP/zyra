@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 // Shared onboarding visual language. Ordinary onboarding uses the selected
 // Luma direction, including protected developer rehearsals.
 import 'dart:math' as math;
@@ -63,13 +64,15 @@ class OnboardingPreviewStyle extends InheritedWidget {
     );
   }
 
-  ButtonStyle get primaryButtonStyle => FilledButton.styleFrom(
-    backgroundColor: ZyraColors.goldTextFill,
-    foregroundColor: ZyraColors.luxuryDarkPurple,
-    shape: RoundedRectangleBorder(
-      borderRadius: BorderRadius.circular(buttonRadius),
+  ButtonStyle get primaryButtonStyle => ZyraButtonStyle.defaultStyle(
+    FilledButton.styleFrom(
+      backgroundColor: ZyraColors.ivoryTop,
+      foregroundColor: ZyraColors.luxuryDarkPurple,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(buttonRadius),
+      ),
+      minimumSize: const Size.fromHeight(50),
     ),
-    minimumSize: const Size.fromHeight(50),
   );
 
   @override

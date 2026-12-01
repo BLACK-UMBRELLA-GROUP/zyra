@@ -1,4 +1,5 @@
 import 'zyra_floating_surface.dart';
+import '../theme/zyra_button_style.dart';
 // Shared current Profiles presentation. No account, permission or navigation authority.
 import 'zyra_tap_feedback.dart';
 import 'dart:math' as math;
@@ -75,19 +76,20 @@ Widget zyraProfilesPill({
     child: ZyraPressFeedback(
       enabled: primary && onTap != null,
       child: _ProfilesPillSurface(
-        defaultAppearance: defaultAppearance,
+        defaultAppearance:
+            defaultAppearance || (primary && invitationSent != true),
         disabled: onTap == null,
         child: Material(
-          color: defaultAppearance
-              ? ZyraColors.ivoryTop
+          color: defaultAppearance || (primary && invitationSent != true)
+              ? ZyraButtonStyle.fill(onTap == null)
               : ZyraColors.surfaceFill,
           borderRadius: BorderRadius.circular(999),
           child: Ink(
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(999),
               border: Border.all(
-                color: defaultAppearance
-                    ? ZyraColors.journeyGold.withValues(alpha: .6)
+                color: defaultAppearance || (primary && invitationSent != true)
+                    ? ZyraButtonStyle.border(onTap == null).color
                     : primary
                     ? ZyraColors.journeyGold.withValues(
                         alpha: invitationSent == true ? .85 : .55,
@@ -117,17 +119,15 @@ Widget zyraProfilesPill({
                                   label: label,
                                   sent: invitationSent,
                                   style: zyraProfilesActionStyle(
-                                    color: ZyraColors.ink(
-                                      onTap == null && !previewEnabledAppearance
-                                          ? .34
-                                          : .90,
-                                    ),
+                                    color: ZyraColors.espresso,
                                   ),
                                 )
                               : Text(
                                   label,
                                   textAlign: TextAlign.center,
-                                  style: defaultAppearance
+                                  style:
+                                      defaultAppearance ||
+                                          (primary && invitationSent != true)
                                       ? ZyraText.body(
                                           size: 15,
                                           color: ZyraColors.espresso,
@@ -172,7 +172,7 @@ Widget zyraProfilesPill({
   ),
 );
 
-/// PF-17 can be adopted by a locked surface without changing other callers.
+/// PF-17 shares opaque labels and fades disabled chrome only.
 class _ProfilesPillSurface extends StatelessWidget {
   const _ProfilesPillSurface({
     required this.defaultAppearance,
@@ -184,21 +184,12 @@ class _ProfilesPillSurface extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => defaultAppearance
-      ? Opacity(
-          opacity: disabled ? .5 : 1,
-          child: DecoratedBox(
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(999),
-              boxShadow: const [
-                BoxShadow(
-                  color: Color.fromRGBO(62, 46, 30, .08),
-                  blurRadius: 16,
-                  offset: Offset(0, 6),
-                ),
-              ],
-            ),
-            child: child,
+      ? DecoratedBox(
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(999),
+            boxShadow: disabled ? const [] : ZyraButtonStyle.shadows,
           ),
+          child: child,
         )
       : ZyraFloatingSurface(radius: 999, child: child);
 }

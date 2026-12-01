@@ -308,7 +308,7 @@ void main() {
         .setMockMethodCallHandler(SystemChannels.platform, null);
   });
 
-  for (final guardianId in [_hassan, _yusuf]) {
+  for (final guardianId in [_yusuf]) {
     // Q28: the LOCK 19 front retains one independent history consent bit.
     testWidgets('current history toggle changes only $guardianId consent', (
       tester,
@@ -381,7 +381,8 @@ void main() {
         ).journeysFor(_hassan).every((row) => row.view && !row.canChange),
         isTrue,
       );
-      await _press(tester, _key('guardian-card-history-$_hassan'));
+      expect(_key('guardian-card-history-$_hassan'), findsNothing);
+      expect(find.text('Always shared'), findsOneWidget);
       await _selectYusuf(tester);
       final view = 'guardian-card-view-$_yusuf-draft-sara';
       await _press(tester, _key(view));
@@ -395,10 +396,10 @@ void main() {
       await tester.pumpAndSettle();
       expect(access(_yusuf), after);
       expect(access(_hassan), main);
-      expect(_person(tester, _hassan).history, isTrue);
+      expect(_person(tester, _hassan).history, isFalse);
       expect(_person(tester, _yusuf).history, isFalse);
       await _press(tester, _key('guardian-card-history-$_yusuf'));
-      expect(_person(tester, _hassan).history, isTrue);
+      expect(_person(tester, _hassan).history, isFalse);
       expect(_person(tester, _yusuf).history, isTrue);
     },
   );
@@ -454,7 +455,8 @@ void main() {
         await _mount(tester, scale: scale);
         await _seed(tester);
         await _capture(tester, 'main_${scale}x');
-        await _press(tester, _key('guardian-card-history-$_hassan'));
+        expect(_key('guardian-card-history-$_hassan'), findsNothing);
+        expect(find.text('Always shared'), findsOneWidget);
         await _selectYusuf(tester);
         await _capture(tester, 'additional_${scale}x');
         await _press(tester, _key('guardian-card-chat-$_yusuf-draft-aisha'));

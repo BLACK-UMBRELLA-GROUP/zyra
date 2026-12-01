@@ -39,13 +39,9 @@ const _candidateDirectory = String.fromEnvironment(
 );
 const _sara = 'draft-sara';
 const _aisha = 'draft-aisha';
-const _labels = [
-  'Compatibility score',
-  'Scan',
-  'Hide profile',
-  'Filters',
-  'Report',
-];
+// PF-10: Compatibility stays on the shared profile card; the menu has four actions.
+const _hideActionIndex = 1;
+const _labels = ['Scan', 'Hide profile', 'Filters', 'Report'];
 
 Finder _key(String value) => find.byKey(ValueKey(value));
 
@@ -227,6 +223,17 @@ Future<void> _tapBar(WidgetTester tester, String label) async {
 Future<void> _openMenu(WidgetTester tester) async {
   await _press(tester, 'concept_browse_menu');
   expect(_navigation(tester).items.map((item) => item.label), _labels);
+  expect(_navigation(tester).items.map((item) => item.icon), const [
+    Icons.qr_code_scanner_rounded,
+    Icons.visibility_off_outlined,
+    Icons.tune,
+    Icons.flag_outlined,
+  ]);
+  expect(
+    _navigation(tester).currentIndex,
+    -1,
+    reason: 'PF-10 has no highlighted menu item.',
+  );
   expect(_navigation(tester).commitOnRelease, isTrue);
   expect(find.byType(PopupMenuItem<ZyraBrowseAction>), findsNothing);
 }
@@ -260,6 +267,7 @@ Future<void> _openPulse(WidgetTester tester) async {
   await tester.tap(menu);
   await tester.pump();
   expect(_navigation(tester).items.map((item) => item.label), _labels);
+  expect(_navigation(tester).currentIndex, -1);
   await tester.pump(const Duration(milliseconds: 220));
   expect(_cueAlpha(tester), greaterThan(.5));
   expect(tester.takeException(), isNull);
@@ -366,7 +374,7 @@ void main() {
     (size: Size(320, 568), scale: 2.0),
   ]) {
     testWidgets(
-      'Browse keeps its five-action bar unchanged beside the LOCK 6 root bar ${viewport.scale}',
+      'Browse keeps its four-action bar beside the LOCK 6 root bar ${viewport.scale}',
       (tester) async {
         await _mount(tester, size: viewport.size, scale: viewport.scale);
         final header = tester.widget<IconButton>(_key('concept_browse_menu'));
@@ -629,7 +637,7 @@ void main() {
       await _openPulse(tester);
       final retained = _navigation(tester).onTap;
       allowed = false;
-      retained(ZyraBrowseAction.hide.index);
+      retained(_hideActionIndex);
       await tester.pump(const Duration(milliseconds: 100));
       expect(_key('concept_browse_hide_confirmation'), findsNothing);
       expect(_browse(tester).profiles.map((profile) => profile.id), ids);
@@ -637,7 +645,7 @@ void main() {
       await _dismissMenu(tester);
       expect(_key('concept_browse_options_cue'), findsNothing);
       await _press(tester, 'concept_next_profile');
-      retained(ZyraBrowseAction.hide.index);
+      retained(_hideActionIndex);
       await tester.pumpAndSettle();
       expect(_browse(tester).profiles.map((profile) => profile.id), ids);
       expect(
@@ -645,7 +653,7 @@ void main() {
         _aisha,
       );
       await _openPulse(tester);
-      retained(ZyraBrowseAction.hide.index);
+      retained(_hideActionIndex);
       await tester.pump();
       expect(_key('concept_browse_hide_confirmation'), findsNothing);
       expect(_browse(tester).profiles.map((profile) => profile.id), ids);
@@ -751,8 +759,7 @@ void main() {
       await _mount(tester);
       final selected = _browse(tester).profiles[_browse(tester).selectedIndex];
       expect(selected.id, _sara);
-      await _openMenu(tester);
-      await _tapBar(tester, 'Compatibility score');
+      await _press(tester, 'profile-detail-compatibility-row');
       expect(find.text('Compatibility score'), findsOneWidget);
       // LOCK22 V1: pair identity now sits in the Monogram head above
       // the information card; UNITY_PASS/MASTERS/x01_compatibility__locked.png.
@@ -1038,7 +1045,7 @@ void main() {
         _browse(tester).profiles[_browse(tester).selectedIndex].id,
         _aisha,
       );
-      retained(ZyraBrowseAction.hide.index);
+      retained(_hideActionIndex);
       await tester.pumpAndSettle();
       expect(_browse(tester).profiles.map((profile) => profile.id), ids);
       expect(
@@ -1150,7 +1157,7 @@ void main() {
     await _openMenu(tester);
     final retained = _navigation(tester).onTap;
     allowed = false;
-    retained(ZyraBrowseAction.hide.index);
+    retained(_hideActionIndex);
     await tester.pumpAndSettle();
     expect(_browse(tester).profiles.map((profile) => profile.id), ids);
     allowed = true;
@@ -1171,11 +1178,11 @@ void main() {
       await _press(tester, 'draft_back');
       await _press(tester, 'draft_role_guardian');
       expect(_key('concept_browse_menu'), findsNothing);
-      retained(ZyraBrowseAction.hide.index);
+      retained(_hideActionIndex);
       await tester.pumpAndSettle();
       await _press(tester, 'draft_back');
       await _press(tester, 'draft_role_seeker');
-      retained(ZyraBrowseAction.hide.index);
+      retained(_hideActionIndex);
       await tester.pumpAndSettle();
       expect(_browse(tester).profiles.map((profile) => profile.id), ids);
     },
@@ -1202,16 +1209,15 @@ void main() {
     },
   );
 
-  testWidgets(
-    'new offline candidates show header and existing five-action bar',
-    (tester) async {
-      if (!_capture) return;
-      await _mount(tester);
-      await _snapshot(tester, 'browse_header');
-      await _openMenu(tester);
-      await _snapshot(tester, 'browse_options');
-    },
-  );
+  testWidgets('new offline candidates show header and locked four-action bar', (
+    tester,
+  ) async {
+    if (!_capture) return;
+    await _mount(tester);
+    await _snapshot(tester, 'browse_header');
+    await _openMenu(tester);
+    await _snapshot(tester, 'browse_options');
+  });
 
   testWidgets('packet-only Current sent card and held photo seam candidates', (
     tester,

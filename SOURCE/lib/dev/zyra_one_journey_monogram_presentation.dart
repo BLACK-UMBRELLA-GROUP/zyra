@@ -102,9 +102,11 @@ class ZyraMonogramHead extends StatelessWidget {
     required this.title,
     required this.eyebrow,
     this.monogramKey,
+    this.portrait,
   });
   final String name, title, eyebrow;
   final Key? monogramKey;
+  final Widget? portrait;
   @override
   Widget build(BuildContext context) => Column(
     children: [
@@ -116,6 +118,7 @@ class ZyraMonogramHead extends StatelessWidget {
         ringColor: ZyraColors.journeyGold,
         weight: FontWeight.w300,
         textScaler: TextScaler.noScaling,
+        child: portrait,
       ),
       const SizedBox(height: 14),
       ZyraDeveloperTitle(

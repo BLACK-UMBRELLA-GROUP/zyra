@@ -41,7 +41,7 @@ void main() {
         t.getCenter(
           find.descendant(
             of: key('concept_browse_options_navigation'),
-            matching: key('floating-nav-item-3'),
+            matching: key('floating-nav-item-2'),
           ),
         ),
       );
@@ -321,7 +321,7 @@ void main() {
       t.getCenter(
         find.descendant(
           of: key('concept_browse_options_navigation'),
-          matching: key('floating-nav-item-3'),
+          matching: key('floating-nav-item-2'),
         ),
       ),
     );
@@ -364,7 +364,7 @@ void main() {
       t.getCenter(
         find.descendant(
           of: key('concept_browse_options_navigation'),
-          matching: key('floating-nav-item-3'),
+          matching: key('floating-nav-item-2'),
         ),
       ),
     );

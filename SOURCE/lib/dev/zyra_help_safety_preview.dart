@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -697,23 +698,20 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
   }) => FilledButton(
     key: key ?? ValueKey('help_action_$text'),
     onPressed: onTap == null ? null : ZyraTapFeedback.onTap(context, onTap),
-    style: FilledButton.styleFrom(
-      minimumSize: const Size.fromHeight(52),
-      backgroundColor: goldFill
-          ? ZyraColors.goldTextFill
-          : ZyraColors.journeyGold,
-      shadowColor: goldFill ? ZyraColors.goldTextFill : null,
-      foregroundColor: ZyraColors.espresso,
-      disabledBackgroundColor: ZyraColors.journeyGold.withValues(alpha: .46),
-      disabledForegroundColor: ZyraColors.secondaryText,
-      shape: const StadiumBorder(),
+    style: ZyraButtonStyle.defaultStyle(
+      FilledButton.styleFrom(
+        minimumSize: const Size.fromHeight(52),
+        backgroundColor: goldFill ? ZyraColors.ivoryTop : ZyraColors.ivoryTop,
+        shadowColor: goldFill ? ZyraColors.goldTextFill : null,
+        foregroundColor: ZyraColors.espresso,
+        disabledBackgroundColor: ZyraColors.ivoryTop.withValues(alpha: .46),
+        disabledForegroundColor: ZyraColors.secondaryText,
+        shape: const StadiumBorder(),
+      ),
     ),
     child: Text(
       text,
-      style: ZyraText.button(
-        size: 15,
-        color: onTap == null ? ZyraColors.secondaryText : ZyraColors.espresso,
-      ),
+      style: ZyraText.button(size: 15, color: ZyraColors.espresso),
     ),
   );
 

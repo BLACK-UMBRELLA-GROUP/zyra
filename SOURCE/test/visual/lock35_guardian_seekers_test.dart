@@ -125,13 +125,10 @@ void main() {
         t.widget<ZyraProfilesDots>(find.byType(ZyraProfilesDots)).count,
         3,
       );
-      final mono = t.widget<ZyraGoldRingMonogram>(
-        find.byType(ZyraGoldRingMonogram),
-      );
-      expect(mono.name, 'Adam');
-      expect(mono.size, 76);
+      expect(find.text('Adam Khan'), findsOneWidget);
+      expect(find.text('ONE'), findsOneWidget);
       expect(find.text('YOU ARE HIS MAIN GUARDIAN'), findsOneWidget);
-      expect(find.text('With Sara'), findsOneWidget);
+      expect(find.text('Current Journey · With Sara'), findsOneWidget);
       await _cap(h, 'gs01_guardian_one__adam_main_current_journey');
       final gesture = await t.startGesture(
         t.getCenter(_key('guardian_seekers_track')),
@@ -147,8 +144,8 @@ void main() {
       await t.pump(const Duration(milliseconds: 500));
       await h.flush();
       expect(h.latest.guardianTabs.seeker, 1);
-      expect(find.text('ADDITIONAL GUARDIAN'), findsOneWidget);
-      expect(find.text('With Sara'), findsNothing);
+      expect(find.text('YOU ARE AN ADDITIONAL GUARDIAN'), findsOneWidget);
+      expect(find.text('Current Journey · With Sara'), findsNothing);
       expect(find.text('No current Journey'), findsOneWidget);
       await _cap(h, 'gs02_guardian_one__yusuf_additional_no_journey');
       await _swipe(h, -320);
@@ -179,14 +176,15 @@ void main() {
 
   for (final basic in [false, true]) {
     testWidgets(
-      'LOCK35 ${basic ? 'Basic' : 'One'} header and each Circle row use the selected Seeker',
+      'PF11 ${basic ? 'Basic' : 'One'} each named Circle row uses its Seeker',
       (t) async {
         final h = _h(t);
         await _mount(h, basic: basic);
         if (basic) {
           await _cap(h, 'gs04_guardian_basic__adam_main_current_journey');
         }
-        await h.tap('guardian_seekers_chat');
+        expect(_key('guardian_seekers_chat'), findsNothing);
+        await h.tap('guardian_seekers_circle_0');
         var circle = t.widget<ZyraGuardianCircleScreen>(
           find.byType(ZyraGuardianCircleScreen),
         );
@@ -232,7 +230,7 @@ void main() {
       await h.tap('guardian_seekers_journey_1');
       h.assertPage('guardian_seeker');
       expect(find.text('Main Guardian only'), findsOneWidget);
-      for (final label in ['Relationship', 'Membership', 'Linked']) {
+      for (final label in ['RELATIONSHIP', 'MEMBERSHIP', 'LINKED']) {
         await _mount(h);
         await h.tapText(label);
         h.assertPage('guardian_seeker');

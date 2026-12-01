@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
 import '../data/zyra_seeker_basic_policy.dart';
@@ -312,24 +313,27 @@ class _LimitButton extends StatelessWidget {
   Widget build(BuildContext context) => DecoratedBox(
     decoration: BoxDecoration(
       borderRadius: const BorderRadius.all(Radius.circular(999)),
-      boxShadow: primary
-          ? ZyraFloatingSurface.goldShadows
-          : ZyraFloatingSurface.standardShadows,
+      boxShadow: primary ? const [] : ZyraFloatingSurface.standardShadows,
     ),
     child: FilledButton(
-      style: FilledButton.styleFrom(
-        minimumSize: const Size(0, 50),
-        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-        backgroundColor: primary
-            ? ZyraColors.goldTextFill
-            : quiet
-            ? ZyraColors.ivoryTop
-            : ZyraColors.confirmSheetSurface,
-        foregroundColor: quiet ? ZyraColors.secondaryText : ZyraColors.espresso,
-        side: primary
-            ? BorderSide.none
-            : BorderSide(color: ZyraColors.ink(.10)),
-        textStyle: ZyraText.button(size: 14),
+      style: ZyraButtonStyle.defaultStyle(
+        FilledButton.styleFrom(
+          minimumSize: const Size(0, 50),
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+          backgroundColor: primary
+              ? ZyraColors.ivoryTop
+              : quiet
+              ? ZyraColors.ivoryTop
+              : ZyraColors.confirmSheetSurface,
+          foregroundColor: quiet
+              ? ZyraColors.secondaryText
+              : ZyraColors.espresso,
+          side: primary
+              ? BorderSide.none
+              : BorderSide(color: ZyraColors.ink(.10)),
+          textStyle: ZyraText.button(size: 14),
+        ),
+        apply: primary,
       ),
       onPressed: ZyraTapFeedback.onTap(context, onPressed),
       child: Text(label, textAlign: TextAlign.center),

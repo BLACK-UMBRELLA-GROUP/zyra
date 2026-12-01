@@ -1,3 +1,4 @@
+import '../../theme/zyra_button_style.dart';
 import 'dart:typed_data';
 
 import 'package:flutter/gestures.dart' show DragStartBehavior;
@@ -5,7 +6,6 @@ import 'package:flutter/material.dart';
 
 import '../../theme/zyra_colors.dart';
 import '../../theme/zyra_text.dart';
-import '../../widgets/zyra_profile_video_player.dart';
 import '../../widgets/zyra_pull_down_back_scope.dart';
 import '../../widgets/zyra_tap_feedback.dart';
 
@@ -184,40 +184,6 @@ class _ZyraProfileVideoTrimScreenState
                 Builder(
                   builder: (context) =>
                       widget.previewBuilder(context, _start, end, reduceMotion),
-                ),
-                PositionedDirectional(
-                  top: 16,
-                  end: 16,
-                  child: DecoratedBox(
-                    decoration: BoxDecoration(
-                      color: ZyraProfileVideoBadge.background,
-                      borderRadius: BorderRadius.circular(999),
-                    ),
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 10,
-                        vertical: 6,
-                      ),
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          const Icon(
-                            Icons.volume_off_outlined,
-                            size: 14,
-                            color: Colors.white,
-                          ),
-                          const SizedBox(width: 6),
-                          Text(
-                            'No sound',
-                            style: ZyraText.subtext(
-                              size: 11.5,
-                              color: Colors.white,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
                 ),
               ],
             ),
@@ -494,28 +460,21 @@ class _GoldButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => DecoratedBox(
-    decoration: const ShapeDecoration(
-      shape: StadiumBorder(),
-      shadows: [
-        BoxShadow(
-          color: Color(0x40C08A3A),
-          offset: Offset(0, 8),
-          blurRadius: 18,
-        ),
-      ],
-    ),
+    decoration: const BoxDecoration(),
     child: FilledButton(
-      style: FilledButton.styleFrom(
-        minimumSize: Size(0, height),
-        padding: const EdgeInsets.symmetric(horizontal: 22),
-        backgroundColor: ZyraColors.primaryAction,
-        foregroundColor: ZyraColors.onPrimaryAction,
-        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-        shape: const StadiumBorder(),
-        side: BorderSide.none,
-        textStyle: ZyraText.button(
-          size: 14,
-        ).copyWith(fontWeight: FontWeight.w500, letterSpacing: 0),
+      style: ZyraButtonStyle.defaultStyle(
+        FilledButton.styleFrom(
+          minimumSize: Size(0, height),
+          padding: const EdgeInsets.symmetric(horizontal: 22),
+          backgroundColor: ZyraColors.ivoryTop,
+          foregroundColor: ZyraColors.onPrimaryAction,
+          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+          shape: const StadiumBorder(),
+          side: BorderSide.none,
+          textStyle: ZyraText.button(
+            size: 14,
+          ).copyWith(fontWeight: FontWeight.w500, letterSpacing: 0),
+        ),
       ),
       onPressed: ZyraTapFeedback.onTap(context, onPressed),
       child: Text(label),

@@ -1,3 +1,4 @@
+import '../../theme/zyra_button_style.dart';
 import '../../widgets/zyra_developer_title.dart';
 import '../../widgets/zyra_floating_surface.dart';
 import '../../widgets/zyra_tap_feedback.dart';
@@ -1814,11 +1815,13 @@ class _QuickCheckCard extends StatelessWidget {
         FilledButton(
           key: const ValueKey('partner-preferences-check-now'),
           onPressed: ZyraTapFeedback.onTap(context, onCheck),
-          style: FilledButton.styleFrom(
-            fixedSize: const Size.fromHeight(44),
-            tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-            backgroundColor: ZyraColors.goldTextFill,
-            foregroundColor: ZyraColors.espresso,
+          style: ZyraButtonStyle.defaultStyle(
+            FilledButton.styleFrom(
+              fixedSize: const Size.fromHeight(44),
+              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+              backgroundColor: ZyraColors.ivoryTop,
+              foregroundColor: ZyraColors.espresso,
+            ),
           ),
           child: const Text('Check now'),
         ),
@@ -2171,9 +2174,11 @@ class _BottomSave extends StatelessWidget {
           gold: true,
           child: FilledButton(
             key: const ValueKey('question-save'),
-            style: FilledButton.styleFrom(
-              backgroundColor: ZyraColors.goldTextFill,
-              foregroundColor: ZyraColors.espresso,
+            style: ZyraButtonStyle.defaultStyle(
+              FilledButton.styleFrom(
+                backgroundColor: ZyraColors.ivoryTop,
+                foregroundColor: ZyraColors.espresso,
+              ),
             ),
             onPressed: ZyraTapFeedback.onTap(
               context,

@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 // LOCK15 V2 Focus presentation. Callers own sources, navigation and authority.
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart' show OverflowBoxFit;
@@ -153,19 +154,22 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
       child: TextButton(
         key: id == null ? null : ValueKey(id),
         onPressed: ZyraTapFeedback.onTap(context, callback, canAct: canAct),
-        style: TextButton.styleFrom(
-          minimumSize: const Size(0, 44),
-          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-          padding: const EdgeInsets.symmetric(horizontal: 30, vertical: 10),
-          backgroundColor: gold
-              ? ZyraColors.primaryAction
-              : ZyraColors.surfaceFill,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(28),
-            side: BorderSide(
-              color: gold ? Colors.transparent : ZyraColors.surfaceBorder,
+        style: ZyraButtonStyle.defaultStyle(
+          TextButton.styleFrom(
+            minimumSize: const Size(0, 44),
+            tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+            padding: const EdgeInsets.symmetric(horizontal: 30, vertical: 10),
+            backgroundColor: gold
+                ? ZyraColors.ivoryTop
+                : ZyraColors.surfaceFill,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(28),
+              side: BorderSide(
+                color: gold ? Colors.transparent : ZyraColors.surfaceBorder,
+              ),
             ),
           ),
+          apply: gold,
         ),
         child: Text(
           label,
@@ -173,7 +177,7 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
           style: ZyraText.body(
             size: 14,
             color: gold ? ZyraColors.onPrimaryAction : ZyraColors.foreground,
-          ).copyWith(fontWeight: FontWeight.w500),
+          ).copyWith(fontWeight: FontWeight.w400),
         ),
       ),
     ),
@@ -634,6 +638,34 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
   }
 
   Widget _tiles(BuildContext context, BoxConstraints bounds, double bottom) {
+    // PF-15: Guardian quick access has three tiles, then two, with 8 pt gaps.
+    if (widget.tiles.length == 5) {
+      final width =
+          (bounds.maxWidth - 2 * ZyraPreviewSpacing.pageMargin - 16) / 3;
+      final height = tileHeight(context, width, 5);
+      Widget row(List<ZyraFocusTile> entries) => SizedBox(
+        height: height,
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            for (final (i, entry) in entries.indexed) ...[
+              if (i > 0) const SizedBox(width: 8),
+              Expanded(
+                child: tile(entry, horizontalPadding: 5, verticalPadding: 14),
+              ),
+            ],
+          ],
+        ),
+      );
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          row(widget.tiles.take(3).toList()),
+          const SizedBox(height: 8),
+          row(widget.tiles.skip(3).toList()),
+        ],
+      );
+    }
     final width =
         (bounds.maxWidth -
             2 * ZyraPreviewSpacing.pageMargin -

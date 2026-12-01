@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 // LOCK10 V7 presentation for the local sample preview. No repositories,
@@ -826,19 +827,21 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                 canAct: () =>
                     guard() && !widget.allFilters && (canPage?.call() ?? true),
               ),
-              style: FilledButton.styleFrom(
-                minimumSize: const Size(0, 46),
-                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 12,
-                  vertical: 10,
+              style: ZyraButtonStyle.defaultStyle(
+                FilledButton.styleFrom(
+                  minimumSize: const Size(0, 46),
+                  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 10,
+                  ),
+                  shape: const StadiumBorder(),
+                  backgroundColor: ZyraColors.ivoryTop,
+                  foregroundColor: ZyraColors.onPrimaryAction,
+                  textStyle: ZyraText.button(
+                    size: 14,
+                  ).copyWith(fontWeight: FontWeight.w500),
                 ),
-                shape: const StadiumBorder(),
-                backgroundColor: ZyraColors.primaryAction,
-                foregroundColor: ZyraColors.onPrimaryAction,
-                textStyle: ZyraText.button(
-                  size: 14,
-                ).copyWith(fontWeight: FontWeight.w500),
               ),
               child: const Text('See Seeker One', textAlign: TextAlign.center),
             ),

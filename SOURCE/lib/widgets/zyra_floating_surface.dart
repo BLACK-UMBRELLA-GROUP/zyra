@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
+import '../theme/zyra_button_style.dart';
 
 class ZyraFloatingSurface extends StatelessWidget {
   const ZyraFloatingSurface({
@@ -25,15 +26,11 @@ class ZyraFloatingSurface extends StatelessWidget {
     ),
     BoxShadow(color: Color(0x143E2E1E), blurRadius: 6.06, offset: Offset(0, 3)),
   ];
-  static const goldShadows = [
-    BoxShadow(
-      color: Color(0x40A9792E),
-      blurRadius: 14.72,
-      offset: Offset(0, 8),
-    ),
-  ];
+  static const goldShadows = ZyraButtonStyle.shadows;
   @override
   Widget build(BuildContext context) {
+    // PF-17 native actions own their exact enabled/disabled shadow.
+    if (gold && child is ButtonStyleButton) return child;
     if (context.dependOnInheritedWidgetOfExactType<_FloatingOwner>() != null) {
       return child;
     }

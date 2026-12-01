@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
+import 'package:zyra/dev/zyra_one_journey_guardian_action.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
@@ -15,9 +16,9 @@ import '../support/zyra_hidden_dev_controls_driver.dart';
 import 'baseline_capture_support.dart';
 
 const root = '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA';
-const output = '$root/PRODUCT/APPROVED/GUARDIAN_TABS/BUILT/V7';
-const evidence =
-    '/Users/shakeelahmad/Documents/Codex/2026-11-01/zyra-queue60-guardian-action-pages-v7/work/raw';
+// PF-8 replaces the initial head with the already-admitted photo.
+const output = 'build/line156/retained/v7';
+const evidence = 'build/line156/retained/v7/audit';
 const capture = bool.fromEnvironment('ZYRA_LOCK8_V7_CAPTURE');
 Finder key(String id) => find.byKey(ValueKey(id));
 ZyraGuardianTabsPresentation view(WidgetTester t) =>
@@ -118,7 +119,12 @@ void main() {
         final h = await mount(t);
         await h.tap('guardian_${action}_confirm');
         expect(t.getSize(key('guardian_action_monogram')), const Size(96, 96));
-        expect(find.text('A'), findsOneWidget);
+        expect(find.text('A'), findsNothing);
+        final head = t.widget<ZyraGuardianActionPage>(find.byType(ZyraGuardianActionPage));
+        expect(head.personName, 'Aisha');
+        expect(head.personPhoto, view(t).networkProfiles!.first.profilePhotoOne);
+        expect(find.descendant(of: key('guardian_action_photo'),
+          matching: find.byType(Image)), findsOneWidget);
         expect(
           find.text(introduction ? 'INTRODUCTION' : 'CONNECT WITH GUARDIAN'),
           findsOneWidget,
@@ -131,7 +137,7 @@ void main() {
           ),
           findsOneWidget,
         );
-        expect(find.byType(Image), findsNothing);
+        expect(find.byType(Image), findsWidgets);
         final button = key('guardian_${action}_send');
         expect(button.hitTestable(), findsOneWidget);
         final label = t.widget<Text>(
@@ -140,7 +146,7 @@ void main() {
         expect(label.style!.color, ZyraColors.foreground);
         expect(
           t.widget<TextButton>(button).style!.backgroundColor!.resolve({}),
-          ZyraColors.primaryAction,
+          ZyraColors.ivoryTop,
         );
         await cap(h, '${page}_normal', 1);
         await h.tap('guardian_${action}_send');
@@ -158,7 +164,12 @@ void main() {
       (t) => shadows(() async {
         final h = await mount(t, family: 1, seeker: 1);
         await h.tap('guardian_${action}_confirm');
-        expect(find.text('N'), findsOneWidget);
+        expect(find.text('N'), findsNothing);
+        final head = t.widget<ZyraGuardianActionPage>(find.byType(ZyraGuardianActionPage));
+        expect(head.personName, 'Noor');
+        expect(head.personPhoto, view(t).networkProfiles![1].profilePhotoOne);
+        expect(find.descendant(of: key('guardian_action_photo'),
+          matching: find.byType(Image)), findsOneWidget);
         expect(
           find.text(
             introduction

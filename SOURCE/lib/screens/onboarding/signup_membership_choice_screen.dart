@@ -1,3 +1,4 @@
+import '../../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
 import '../../data/zyra_membership_catalog.dart';
@@ -128,18 +129,20 @@ class SignupMembershipChoiceScreen extends StatelessWidget {
                     onPressed: saving
                         ? null
                         : () => _select(ZyraSignupMembershipKind.one),
-                    style: FilledButton.styleFrom(
-                      foregroundColor: ZyraColors.luxuryDarkPurple,
-                      backgroundColor: ZyraColors.goldTextFill,
-                      minimumSize: const Size.fromHeight(48),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(14),
+                    style: ZyraButtonStyle.defaultStyle(
+                      FilledButton.styleFrom(
+                        foregroundColor: ZyraColors.luxuryDarkPurple,
+                        backgroundColor: ZyraColors.ivoryTop,
+                        minimumSize: const Size.fromHeight(48),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(14),
+                        ),
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 12,
+                          vertical: 12,
+                        ),
+                        textStyle: ZyraText.body(size: 13),
                       ),
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 12,
-                        vertical: 12,
-                      ),
-                      textStyle: ZyraText.body(size: 13),
                     ),
                     child: const Text(
                       'Try Seeker One for £4.99',

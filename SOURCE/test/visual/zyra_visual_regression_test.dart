@@ -616,6 +616,7 @@ Future<void> _assertLockedMasterReplacement(
               'guardian_requests',
               'guardian_connect',
               'guardian_introductions',
+              'guardian_ended',
               'guardian_notifications',
             ]
           : [
@@ -659,7 +660,9 @@ Future<void> _assertLockedMasterReplacement(
         expect(_key('guardian-card-menu').hitTestable(), findsOneWidget);
         expect(find.text('JOURNEY ACCESS'), findsOneWidget);
         expect(
-          _key('guardian-card-history-draft-guardian-hassan').hitTestable(),
+          _key(
+            'guardian-card-history-always-draft-guardian-hassan',
+          ).hitTestable(),
           findsOneWidget,
         );
       case 'guardian-card-preview-invited-omar':
@@ -753,7 +756,7 @@ void _round2MasterTests(Map<String, Map<String, dynamic>> approved) {
             expect(find.text('Current Journey'), findsOneWidget);
             expect(find.text('View and Chat'), findsOneWidget);
             expect(find.text('You see them'), findsOneWidget);
-            expect(find.text('Not shared'), findsOneWidget);
+            expect(find.text('Always shared'), findsOneWidget);
           },
         ),
         (
@@ -943,7 +946,7 @@ void _round2MasterTests(Map<String, Map<String, dynamic>> approved) {
           expect(
             find.descendant(
               of: additional,
-              matching: find.text('ADDITIONAL GUARDIAN'),
+              matching: find.text('YOU ARE AN ADDITIONAL GUARDIAN'),
             ),
             findsOneWidget,
           );

@@ -10,6 +10,7 @@ import '../theme/zyra_text.dart';
 import '../theme/zyra_motion.dart';
 import 'zyra_floating_surface.dart';
 import 'zyra_profile_image.dart';
+import 'zyra_one_pill.dart';
 
 /// LOCK 4 V5. Only the caller's public profile fields and admitted
 /// first photo reach this face. No private answers or photo lookup here.
@@ -24,6 +25,9 @@ class ZyraProfileDetailsPage extends StatelessWidget {
     this.onCompatibility,
     this.introductionByline,
     this.familyIntroduction = false,
+    this.locationLabel = 'LOCATION',
+    this.showCompatibility = true,
+    this.mainGuardianDetail = true,
   });
 
   final SeekerProfile profile;
@@ -32,7 +36,8 @@ class ZyraProfileDetailsPage extends StatelessWidget {
   final Widget? requestAction;
   final VoidCallback? onCompatibility;
   final String? introductionByline;
-  final bool familyIntroduction;
+  final bool familyIntroduction, showCompatibility, mainGuardianDetail;
+  final String locationLabel;
 
   /// Other-member cards retain the decorative ring while their authorized
   /// projection lacks a plan (Q84). Own Preview has a verified-plan source.
@@ -137,7 +142,7 @@ class ZyraProfileDetailsPage extends StatelessWidget {
     final facts = <(String, String)>[
       if (profile.age > 0) ('AGE', '${profile.age}'),
       if (profile.city.trim().isNotEmpty && profile.city != '—')
-        ('LOCATION', profile.city.trim()),
+        (locationLabel, profile.city.trim()),
       if (profile.publicNationality?.trim().isNotEmpty == true)
         ('NATIONALITY', profile.publicNationality!.trim()),
       if (profile.publicEthnicity?.trim().isNotEmpty == true)
@@ -162,7 +167,7 @@ class ZyraProfileDetailsPage extends StatelessWidget {
           final rows = <({List<(String, String)> facts, bool fullWidth})>[];
           var pending = <(String, String)>[];
           for (final fact in facts) {
-            if (_DetailTile.needsFullWidth(context, fact, tileWidth)) {
+            if (ZyraProfileFactTile.needsFullWidth(context, fact, tileWidth)) {
               if (pending.isNotEmpty) {
                 rows.add((facts: pending, fullWidth: false));
                 pending = [];
@@ -201,45 +206,19 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                             children: [
                               _avatar(avatarSize),
                               const SizedBox(height: 12),
-                              Row(
-                                mainAxisAlignment: MainAxisAlignment.center,
-                                mainAxisSize: MainAxisSize.min,
-                                children: [
-                                  Flexible(
-                                    child: Text(
-                                      '${profile.firstName} ${profile.surnameLine ?? ''}'
-                                          .trim(),
-                                      textAlign: TextAlign.center,
-                                      softWrap: true,
-                                      style: ZyraText.heading(
-                                        size: 28,
-                                      ).copyWith(height: 1.1),
-                                    ),
-                                  ),
-                                  if (profile.seekerPlan == ZyraPlan.one) ...[
-                                    const SizedBox(width: 10),
-                                    Container(
-                                      padding: const EdgeInsets.symmetric(
-                                        horizontal: 9,
-                                        vertical: 4,
-                                      ),
-                                      decoration: BoxDecoration(
-                                        border: Border.all(
-                                          color: ZyraColors.journeyGold,
-                                        ),
-                                        borderRadius: BorderRadius.circular(18),
-                                      ),
-                                      child: Text(
-                                        'ONE',
-                                        style: ZyraText.body(
-                                          size: 11,
-                                          color: ZyraColors.journeyGold,
-                                        ),
-                                      ),
-                                    ),
-                                  ],
-                                ],
+                              Text(
+                                '${profile.firstName} ${profile.surnameLine ?? ''}'
+                                    .trim(),
+                                textAlign: TextAlign.center,
+                                softWrap: true,
+                                style: ZyraText.heading(
+                                  size: 28,
+                                ).copyWith(height: 1.1),
                               ),
+                              if (profile.seekerPlan == ZyraPlan.one) ...[
+                                const SizedBox(height: 7),
+                                const ZyraOnePill(),
+                              ],
                               if (familyIntroduction) ...[
                                 const SizedBox(height: 8),
                                 Row(
@@ -286,7 +265,7 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Expanded(
-                              child: _DetailTile(
+                              child: ZyraProfileFactTile(
                                 rows[row].facts.first,
                                 tileWidth: rows[row].fullWidth
                                     ? fullWidth
@@ -297,7 +276,7 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                               const SizedBox(width: _tileGap),
                               Expanded(
                                 child: rows[row].facts.length == 2
-                                    ? _DetailTile(
+                                    ? ZyraProfileFactTile(
                                         rows[row].facts[1],
                                         tileWidth: tileWidth,
                                       )
@@ -317,18 +296,23 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                           icon: Icons.groups_outlined,
                           informationOnly: true,
                           title: 'Main Guardian · $relation',
-                          subtitle:
-                              'Walks every Journey with ${profile.firstName}',
+                          subtitle: mainGuardianDetail
+                              ? 'Walks every Journey with ${profile.firstName}'
+                              : null,
                         ),
                       ],
-                      const SizedBox(height: _tileGap),
-                      _InfoRow(
-                        key: const ValueKey('profile-detail-compatibility-row'),
-                        icon: Icons.auto_graph_outlined,
-                        title: 'Compatibility score',
-                        subtitle: 'See how your answers match',
-                        onTap: onCompatibility,
-                      ),
+                      if (showCompatibility) ...[
+                        const SizedBox(height: _tileGap),
+                        _InfoRow(
+                          key: const ValueKey(
+                            'profile-detail-compatibility-row',
+                          ),
+                          icon: Icons.auto_graph_outlined,
+                          title: 'Compatibility score',
+                          subtitle: 'See how your answers match',
+                          onTap: onCompatibility,
+                        ),
+                      ],
                       if (requestAction case final action?) ...[
                         const SizedBox(height: 12),
                         SizedBox(width: double.infinity, child: action),
@@ -345,8 +329,30 @@ class ZyraProfileDetailsPage extends StatelessWidget {
   }
 }
 
-class _DetailTile extends StatelessWidget {
-  const _DetailTile(this.fact, {required this.tileWidth});
+/// Shared LOCK 4 portrait, including its approved warm no-photo gradient.
+class ZyraProfileDetailsAvatar extends StatelessWidget {
+  const ZyraProfileDetailsAvatar({
+    super.key,
+    required this.profile,
+    this.firstPhoto,
+    this.size = 150,
+    this.showUnverifiedRing = true,
+  });
+  final SeekerProfile profile;
+  final Widget? firstPhoto;
+  final double size;
+  final bool showUnverifiedRing;
+
+  @override
+  Widget build(BuildContext context) => ZyraProfileDetailsPage(
+    profile: profile,
+    firstPhoto: firstPhoto,
+    showUnverifiedRing: showUnverifiedRing,
+  )._avatar(size);
+}
+
+class ZyraProfileFactTile extends StatelessWidget {
+  const ZyraProfileFactTile(this.fact, {super.key, required this.tileWidth});
 
   final (String, String) fact;
   final double tileWidth;
@@ -491,14 +497,14 @@ class _InfoRow extends StatelessWidget {
     super.key,
     required this.icon,
     required this.title,
-    required this.subtitle,
+    this.subtitle,
     this.onTap,
     this.informationOnly = false,
   });
 
   final IconData icon;
   final String title;
-  final String subtitle;
+  final String? subtitle;
   final VoidCallback? onTap;
   final bool informationOnly;
 
@@ -549,15 +555,17 @@ class _InfoRow extends StatelessWidget {
                           ],
                         ],
                       ),
-                      const SizedBox(height: 3),
-                      Text(
-                        subtitle,
-                        softWrap: true,
-                        style: ZyraText.body(
-                          size: 12,
-                          color: ZyraColors.secondaryText,
+                      if (subtitle case final detail?) ...[
+                        const SizedBox(height: 3),
+                        Text(
+                          detail,
+                          softWrap: true,
+                          style: ZyraText.body(
+                            size: 12,
+                            color: ZyraColors.secondaryText,
+                          ),
                         ),
-                      ),
+                      ],
                     ],
                   ),
                 ),

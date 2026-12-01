@@ -112,19 +112,9 @@ Future<void> _reveal(WidgetTester tester) =>
     _press(tester, 'draft_compatibility_reveal');
 
 Future<void> _open(WidgetTester tester) async {
-  await _press(tester, 'concept_browse_menu');
-  final navigation = tester.widget<ZyraShellNavigation>(
-    find.byType(ZyraShellNavigation),
-  );
-  final item = navigation.items.firstWhere(
-    (i) => i.label == 'Compatibility score',
-  );
-  final icon = find.descendant(
-    of: find.byType(ZyraShellNavigation),
-    matching: find.byIcon(item.icon),
-  );
-  await tester.tapAt(tester.getCenter(icon));
-  await tester.pumpAndSettle();
+  // PF-10 keeps Compatibility on the actual shared details card, separate
+  // from the four-action menu. The row retains the displayed-person lease.
+  await _press(tester, 'profile-detail-compatibility-row');
   expect(find.byType(ZyraDraftCompatibilityPresentation), findsOneWidget);
   expect(tester.takeException(), isNull);
 }

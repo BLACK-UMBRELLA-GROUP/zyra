@@ -47,7 +47,7 @@ Future<void> _open(BaselineHarness harness, _Route route) async {
         harness.tester.getCenter(
           find.descendant(
             of: harness.key('concept_browse_options_navigation'),
-            matching: harness.key('floating-nav-item-3'),
+            matching: harness.key('floating-nav-item-2'),
           ),
         ),
       );

@@ -1,3 +1,4 @@
+import '../../theme/zyra_button_style.dart';
 import '../../data/zyra_seeker_plan_limits.dart';
 import '../../data/zyra_seeker_basic_policy.dart';
 import '../../widgets/zyra_developer_title.dart';
@@ -213,12 +214,17 @@ class ZyraOneUpgradePage extends StatelessWidget {
               () => _continue(context),
               canAct: canContinue,
             ),
-            style: FilledButton.styleFrom(
-              backgroundColor: ZyraColors.primaryAction,
-              foregroundColor: ZyraColors.espresso,
-              minimumSize: const Size.fromHeight(48),
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-              shape: const StadiumBorder(),
+            style: ZyraButtonStyle.defaultStyle(
+              FilledButton.styleFrom(
+                backgroundColor: ZyraColors.ivoryTop,
+                foregroundColor: ZyraColors.espresso,
+                minimumSize: const Size.fromHeight(48),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 12,
+                ),
+                shape: const StadiumBorder(),
+              ),
             ),
             child: Text(founderPreview ? 'Start 14 days free' : 'Continue'),
           ),

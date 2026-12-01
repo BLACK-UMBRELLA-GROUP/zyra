@@ -73,6 +73,17 @@ List<ZyraGuardianCardPerson> _people({bool mainBasic = false}) => [
   ),
 ];
 
+// History-switch interaction fixtures target Additional Guardians (PF-12).
+List<ZyraGuardianCardPerson> _historyPeople() => [
+  _person(id: _hassanId, name: 'Hassan', linkedAt: DateTime(2026, 9, 20)),
+  _person(
+    id: _ibrahimId,
+    name: 'Ibrahim',
+    linkedAt: DateTime(2026, 10, 2),
+    basic: true,
+  ),
+];
+
 class _NoNetwork extends HttpOverrides {
   int attempts = 0;
 
@@ -523,7 +534,8 @@ void main() {
   testWidgets('Physical swipe selects the next complete card', (tester) async {
     await mount(tester);
     expect(find.text('JOURNEY ACCESS'), findsOneWidget);
-    expect(_history(_hassanId), findsOneWidget);
+    expect(_history(_hassanId), findsNothing);
+    expect(find.text('Always shared'), findsOneWidget);
     await next(tester);
     expect(find.text('Ibrahim'), findsOneWidget);
     expect(find.text('JOURNEY ACCESS'), findsOneWidget);
@@ -947,16 +959,26 @@ void main() {
             of: _card(_hassanId),
             matching: find.byType(Scrollable),
           );
-          if (reader.evaluate().isNotEmpty) {
-            expect(
-              tester.state<ScrollableState>(reader).position.maxScrollExtent,
-              0,
-            );
-          }
+          // PF-12's opaque "Always shared" label allows the summary title
+          // to wrap. At the retained 375x667 three-place fixture this adds
+          // exactly 2px of reachable content; the Journey rows stay equal.
+          final position = reader.evaluate().isEmpty
+              ? null
+              : tester.state<ScrollableState>(reader).position;
+          final maxExpectedScroll = size.width < 400 && places == 3
+              ? 2.01
+              : .01;
+          expect(
+            position?.maxScrollExtent ?? 0,
+            lessThanOrEqualTo(maxExpectedScroll),
+          );
           await tester.dragFrom(first.center, const Offset(0, -100));
           await tester.pumpAndSettle();
           expect(tester.getRect(_card(_hassanId)), card);
-          expect(tester.getRect(tile), first);
+          expect(
+            tester.getRect(tile),
+            first.shift(Offset(0, -(position?.pixels ?? 0))),
+          );
           expect(tester.takeException(), isNull);
         },
       );
@@ -985,8 +1007,8 @@ void main() {
       );
       expect(
         tester.state<ScrollableState>(reader).position.maxScrollExtent,
-        0,
-        reason: label,
+        lessThanOrEqualTo(2.01),
+        reason: '$label; PF-12 Always shared adds at most 2px at 375x667',
       );
       final rows = [
         _tile(_journeyId),
@@ -1045,8 +1067,8 @@ void main() {
         await tester.pumpAndSettle();
         expect(position.pixels, greaterThan(0));
         expect(tester.getRect(_card(_hassanId)), frame);
-        await tester.ensureVisible(_history(_hassanId));
-        expect(_history(_hassanId).hitTestable(), findsOneWidget);
+        await tester.ensureVisible(find.text('Always shared'));
+        expect(find.text('Always shared').hitTestable(), findsOneWidget);
         expect(tester.takeException(), isNull);
       },
     );
@@ -1055,7 +1077,7 @@ void main() {
   testWidgets(
     'History physical and semantic taps each change one bit on the same card',
     (tester) async {
-      await mount(tester);
+      await mount(tester, people: _historyPeople());
       final before = haptics();
       await tester.tap(_history(_hassanId));
       await tester.pump();
@@ -1280,7 +1302,7 @@ void main() {
   testWidgets(
     'Retained page and history handlers reject a new Guardian target',
     (tester) async {
-      await mount(tester);
+      await mount(tester, people: _historyPeople());
       final oldPage = pageAction(tester);
       final oldPhysical = physicalHistory(tester, _hassanId);
       final oldSemantic = semanticAction(tester, _history(_hassanId));
@@ -1307,7 +1329,7 @@ void main() {
     testWidgets('Retained page/history handlers reject changed $change', (
       tester,
     ) async {
-      await mount(tester);
+      await mount(tester, people: _historyPeople());
       final oldPage = pageAction(tester);
       final oldPhysical = physicalHistory(tester, _hassanId);
       final oldSemantic = semanticAction(tester, _history(_hassanId));
@@ -1555,7 +1577,7 @@ void main() {
   testWidgets(
     'Same widget replacement never revives the original admission before feedback',
     (tester) async {
-      await mount(tester);
+      await mount(tester, people: _historyPeople());
       var admitted = true;
       state().replaceAuthority(() => admitted);
       await tester.pump();

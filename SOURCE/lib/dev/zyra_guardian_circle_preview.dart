@@ -253,6 +253,8 @@ class ZyraCircleTopicsPreview {
     required Iterable<ZyraCircleTopicTile> tiles,
     required Iterable<String> readOnlyParticipantIds,
     required this.guardianBasic,
+    this.hasPastJourneys = false,
+    this.pastShared = true,
     Iterable<String> oneParticipantIds = const [],
     required this.onManageGuardians,
     required this.onMembership,
@@ -275,6 +277,8 @@ class ZyraCircleTopicsPreview {
   final List<ZyraCircleTopicTile> tiles;
   final Set<String> readOnlyParticipantIds, oneParticipantIds;
   final bool guardianBasic;
+  // Display-only presence and denial. The caller still admits every archive.
+  final bool hasPastJourneys, pastShared;
   final VoidCallback onManageGuardians;
   final VoidCallback onMembership;
   final DateTime Function()? clock;

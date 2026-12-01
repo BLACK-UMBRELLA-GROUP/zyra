@@ -76,7 +76,7 @@ const List<ZyraHelpCategory> zyraHelpCategories = [
     ),
     ZyraHelpEntry(
       "Who can see my photos?",
-      "Verified members who can see your profile, and their Guardians, through the app. Someone who hasn’t verified sees them blurred.",
+      "Verified members who can see your profile, and their Guardians. Guardians browsing Network see them too. Anyone not yet verified sees them blurred.",
     ),
     ZyraHelpEntry(
       'When does my profile go live?',
@@ -142,7 +142,7 @@ const List<ZyraHelpCategory> zyraHelpCategories = [
     ),
     ZyraHelpEntry(
       "What are Past Journey summaries?",
-      "When you switch this on for a Guardian, they can see your Journeys that have ended: the other person’s first name and the dates, nothing else. It is off until you turn it on, for each Guardian separately. Turn it on or off any time on that Guardian’s card in the Guardian tab.",
+      "They show your Journeys that have ended: the other person’s first name and the dates, nothing else. Your Main Guardian always sees them. For each of your other Guardians it is off until you turn it on; turn it on or off any time on that Guardian’s card in the Guardian tab.",
     ),
     ZyraHelpEntry(
       "Can my match's Guardian read our conversation too?",

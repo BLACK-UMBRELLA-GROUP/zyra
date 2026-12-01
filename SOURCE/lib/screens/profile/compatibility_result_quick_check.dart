@@ -1,3 +1,4 @@
+import '../../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
 import '../../data/chapter3_categories.dart';
@@ -658,11 +659,13 @@ class _GoldButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) => FilledButton(
     onPressed: ZyraTapFeedback.onTap(context, onPressed),
-    style: FilledButton.styleFrom(
-      minimumSize: const Size(double.infinity, 50),
-      backgroundColor: ZyraColors.goldTextFill,
-      foregroundColor: ZyraColors.onPrimaryAction,
-      shape: const StadiumBorder(),
+    style: ZyraButtonStyle.defaultStyle(
+      FilledButton.styleFrom(
+        minimumSize: const Size(double.infinity, 50),
+        backgroundColor: ZyraColors.ivoryTop,
+        foregroundColor: ZyraColors.onPrimaryAction,
+        shape: const StadiumBorder(),
+      ),
     ),
     child: Text(
       label,

@@ -1,3 +1,4 @@
+import 'theme/zyra_button_style.dart';
 // ZYRA app shell — entry point.
 // Replaces the stock Flutter counter template (resuming ZYRA build,
 // 2026-07-18, OA-AIOS-289). Routes: Welcome -> Sign Up/Sign In ->
@@ -561,18 +562,23 @@ class ZyraApp extends StatelessWidget {
           // (for example destructive red) continue to override the fill while
           // inheriting this shared geometry and minimum target size.
           filledButtonTheme: FilledButtonThemeData(
-            style: FilledButton.styleFrom(
-              minimumSize: const Size(0, 48),
-              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 13),
-              foregroundColor: ZyraColors.foreground,
-              backgroundColor: ZyraColors.surfaceEmphasisFill,
-              disabledForegroundColor: ZyraColors.ink(0.38),
-              disabledBackgroundColor: ZyraColors.surfaceFill,
-              side: BorderSide(
-                color: ZyraColors.surfaceEmphasisBorder,
-                width: 1,
+            style: ZyraButtonStyle.defaultStyle(
+              FilledButton.styleFrom(
+                minimumSize: const Size(0, 48),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 20,
+                  vertical: 13,
+                ),
+                foregroundColor: ZyraColors.foreground,
+                backgroundColor: ZyraColors.surfaceEmphasisFill,
+                disabledForegroundColor: ZyraColors.ink(0.38),
+                disabledBackgroundColor: ZyraColors.surfaceFill,
+                side: BorderSide(
+                  color: ZyraColors.surfaceEmphasisBorder,
+                  width: 1,
+                ),
+                shape: const StadiumBorder(),
               ),
-              shape: const StadiumBorder(),
             ),
           ),
           // With colorScheme.primary now lavender, unstyled TextButtons and

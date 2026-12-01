@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -180,15 +181,17 @@ class _ZyraGuardianBeforePayPreviewState
                                 }
                               }
                             : null,
-                        style: FilledButton.styleFrom(
-                          backgroundColor: ZyraColors.goldTextFill,
-                          foregroundColor: ZyraColors.espresso,
-                          disabledBackgroundColor: ZyraColors.goldTextFill
-                              .withValues(alpha: .45),
-                          disabledForegroundColor:
-                              ZyraColors.strongSecondaryText,
-                          minimumSize: const Size.fromHeight(50),
-                          shape: const StadiumBorder(),
+                        style: ZyraButtonStyle.defaultStyle(
+                          FilledButton.styleFrom(
+                            backgroundColor: ZyraColors.ivoryTop,
+                            foregroundColor: ZyraColors.espresso,
+                            disabledBackgroundColor: ZyraColors.ivoryTop
+                                .withValues(alpha: .45),
+                            disabledForegroundColor:
+                                ZyraColors.strongSecondaryText,
+                            minimumSize: const Size.fromHeight(50),
+                            shape: const StadiumBorder(),
+                          ),
                         ),
                         child: const Text('Continue to Apple'),
                       ),

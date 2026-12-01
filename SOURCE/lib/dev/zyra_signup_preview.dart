@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'dart:async';
 import 'dart:math' as math;
 
@@ -577,21 +578,24 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               onPressed: onPressed == null
                   ? null
                   : _action(onPressed, currentVisit: currentVisit),
-              style: FilledButton.styleFrom(
-                backgroundColor: dark
-                    ? ZyraColors.espresso
-                    : ZyraColors.actionFill,
-                foregroundColor: dark
-                    ? ZyraColors.ivoryTop
-                    : ZyraColors.onAction,
-                disabledBackgroundColor: ZyraColors.actionFill.withValues(
-                  alpha: .42,
+              style: ZyraButtonStyle.defaultStyle(
+                FilledButton.styleFrom(
+                  backgroundColor: dark
+                      ? ZyraColors.espresso
+                      : ZyraColors.ivoryTop,
+                  foregroundColor: dark
+                      ? ZyraColors.ivoryTop
+                      : ZyraColors.onAction,
+                  disabledBackgroundColor: ZyraColors.ivoryTop.withValues(
+                    alpha: .42,
+                  ),
+                  disabledForegroundColor: ZyraColors.secondaryStrong,
+                  elevation: 0,
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  side: BorderSide.none,
+                  shape: const StadiumBorder(),
                 ),
-                disabledForegroundColor: ZyraColors.secondaryStrong,
-                elevation: 0,
-                padding: const EdgeInsets.symmetric(horizontal: 12),
-                side: BorderSide.none,
-                shape: const StadiumBorder(),
+                apply: !dark,
               ),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.center,
@@ -610,10 +614,11 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               ),
             ),
     );
-    // A transparent secondary action must not reveal a floating shadow as fill.
-    return outlined
+    // Default native actions own their enabled/disabled shadow. The dark
+    // provider action retains its separate surface; outlined actions stay clear.
+    return outlined || !dark
         ? button
-        : ZyraFloatingSurface(radius: 999, gold: !dark, child: button);
+        : ZyraFloatingSurface(radius: 999, child: button);
   }
 
   Widget _later() => Padding(

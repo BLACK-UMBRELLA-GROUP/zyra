@@ -93,7 +93,7 @@ void main() {
         'Main Guardian',
         'View and Chat',
         'You see them',
-        'Not shared',
+        'Always shared',
       ]) {
         expect(find.text(value), findsOneWidget);
       }

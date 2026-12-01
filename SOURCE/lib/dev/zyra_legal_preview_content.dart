@@ -72,7 +72,7 @@ const zyraLegalPreviewPages = {
       ZyraLegalPreviewSection(
         'Photos and video',
         'Your photos and video',
-        'Verified members who can see your profile, and their Guardians, see your photos. Anyone not yet verified sees them blurred.',
+        'Verified members who can see your profile, and their Guardians. Guardians browsing Network see them too. Anyone not yet verified sees them blurred.',
       ),
       ZyraLegalPreviewSection(
         'What Guardians see',
@@ -229,7 +229,7 @@ const zyraLegalPreviewPages = {
       ZyraLegalPreviewSection(
         'Who can see them',
         'Who can see your photos',
-        'Verified members who can see your profile, and their Guardians. Anyone not yet verified sees them blurred. Guardian Network shows members by initial only.',
+        'Verified members who can see your profile, and their Guardians. Guardians browsing Network see them too. Anyone not yet verified sees them blurred.',
       ),
       ZyraLegalPreviewSection(
         'Where they’re kept',

@@ -1000,16 +1000,28 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                   )
                 : _freePlace(guardian.firstName, i),
           ),
-        _history(person),
+        _history(
+          person,
+          stackMain: guardian.isMain && textScaler.scale(14) > 18.21,
+        ),
       ],
     );
   }
 
-  Widget _history(ZyraGuardianCardPerson person) {
+  Widget _history(ZyraGuardianCardPerson person, {bool stackMain = false}) {
     final id = person.person.id;
     final action = _action(
       () => widget.onHistory(id, !person.history),
       expectedTarget: id,
+    );
+    final label = Text(
+      'Past Journey summaries',
+      style: ZyraText.body(size: 14, color: ZyraColors.ink(.55)),
+    );
+    final alwaysShared = Text(
+      'Always shared',
+      key: ValueKey('guardian-card-history-always-$id'),
+      style: ZyraText.body(size: 14, color: ZyraColors.goldText),
     );
     return Container(
       key: const ValueKey('guardian-card-summary-row'),
@@ -1018,54 +1030,64 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
       decoration: BoxDecoration(
         border: Border(top: BorderSide(color: ZyraColors.ink(.10))),
       ),
-      child: Row(
-        children: [
-          Expanded(
-            child: Text(
-              'Past Journey summaries',
-              style: ZyraText.body(size: 14, color: ZyraColors.ink(.55)),
-            ),
-          ),
-          const SizedBox(width: 6),
-          GestureDetector(
-            onTap: action,
-            excludeFromSemantics: true,
-            child: Semantics(
-              key: ValueKey('guardian-card-history-$id'),
-              label: 'Past Journey summaries',
-              toggled: person.history,
-              onTap: action,
-              child: Container(
-                width: 44,
-                height: 26,
-                padding: const EdgeInsets.all(3),
-                decoration: BoxDecoration(
-                  color: person.history
-                      ? ZyraColors.journeyGold.withValues(alpha: .25)
-                      : ZyraColors.ink(.08),
-                  borderRadius: BorderRadius.circular(20),
-                  border: Border.all(color: ZyraColors.ink(.08)),
-                ),
-                child: Align(
-                  alignment: person.history
-                      ? Alignment.centerRight
-                      : Alignment.centerLeft,
-                  child: Container(
-                    width: 18,
-                    height: 18,
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      color: person.history
-                          ? ZyraColors.journeyGold
-                          : ZyraColors.ink(.55),
+      // Above the required 1.3 scale, the Main label and value take full
+      // rows. The existing card scroll owns added height; no word is shrunk.
+      child: stackMain
+          ? Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                label,
+                const SizedBox(height: 6),
+                Align(alignment: Alignment.centerRight, child: alwaysShared),
+              ],
+            )
+          : Row(
+              children: [
+                Expanded(child: label),
+                const SizedBox(width: 6),
+                if (person.person.isMain)
+                  alwaysShared
+                else
+                  GestureDetector(
+                    onTap: action,
+                    excludeFromSemantics: true,
+                    child: Semantics(
+                      key: ValueKey('guardian-card-history-$id'),
+                      label: 'Past Journey summaries',
+                      toggled: person.history,
+                      onTap: action,
+                      child: Container(
+                        width: 44,
+                        height: 26,
+                        padding: const EdgeInsets.all(3),
+                        decoration: BoxDecoration(
+                          color: person.history
+                              ? ZyraColors.journeyGold.withValues(alpha: .25)
+                              : ZyraColors.ink(.08),
+                          borderRadius: BorderRadius.circular(20),
+                          border: Border.all(color: ZyraColors.ink(.08)),
+                        ),
+                        child: Align(
+                          alignment: person.history
+                              ? Alignment.centerRight
+                              : Alignment.centerLeft,
+                          child: Container(
+                            width: 18,
+                            height: 18,
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: person.history
+                                  ? ZyraColors.journeyGold
+                                  : ZyraColors.ink(.55),
+                            ),
+                          ),
+                        ),
+                      ),
                     ),
                   ),
-                ),
-              ),
+              ],
             ),
-          ),
-        ],
-      ),
     );
   }
 

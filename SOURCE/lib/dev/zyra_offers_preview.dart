@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
 import '../data/zyra_membership_catalog.dart';
@@ -460,18 +461,19 @@ class _GoldAction extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => DecoratedBox(
-    decoration: const BoxDecoration(
-      borderRadius: BorderRadius.all(Radius.circular(999)),
-      boxShadow: ZyraFloatingSurface.goldShadows,
-    ),
+    // The native default style owns the enabled shadow and removes it when
+    // disabled; this historical wrapper contributes no second shadow.
+    decoration: const BoxDecoration(),
     child: FilledButton(
-      style: FilledButton.styleFrom(
-        minimumSize: const Size.fromHeight(50),
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
-        backgroundColor: ZyraColors.goldTextFill,
-        foregroundColor: ZyraColors.espresso,
-        shape: const StadiumBorder(side: BorderSide.none),
-        textStyle: ZyraText.body(size: 15),
+      style: ZyraButtonStyle.defaultStyle(
+        FilledButton.styleFrom(
+          minimumSize: const Size.fromHeight(50),
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
+          backgroundColor: ZyraColors.ivoryTop,
+          foregroundColor: ZyraColors.espresso,
+          shape: const StadiumBorder(side: BorderSide.none),
+          textStyle: ZyraText.body(size: 15),
+        ),
       ),
       onPressed: ZyraTapFeedback.onTap(context, onPressed),
       child: Text(label, textAlign: TextAlign.center),

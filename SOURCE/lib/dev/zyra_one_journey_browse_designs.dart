@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 // Protected sample wrapper for the shared Portrait Browse presentation.
 // Only in-memory data:image references may reach its image widget. No member
 // lookup, services or persistence lives here.
@@ -238,13 +239,15 @@ class ZyraBrowseBackUpgradeSheet extends StatelessWidget {
             ),
             const SizedBox(height: 16),
             FilledButton(
-              style: FilledButton.styleFrom(
-                minimumSize: const Size(0, 48),
-                backgroundColor: ZyraColors.goldTextFill,
-                foregroundColor: ZyraColors.espresso,
-                textStyle: ZyraText.button(
-                  size: 14,
-                ).copyWith(fontWeight: FontWeight.w500),
+              style: ZyraButtonStyle.defaultStyle(
+                FilledButton.styleFrom(
+                  minimumSize: const Size(0, 48),
+                  backgroundColor: ZyraColors.ivoryTop,
+                  foregroundColor: ZyraColors.espresso,
+                  textStyle: ZyraText.button(
+                    size: 14,
+                  ).copyWith(fontWeight: FontWeight.w500),
+                ),
               ),
               onPressed: ZyraTapFeedback.onTap(context, onUpgrade),
               child: const Text('See Seeker One'),

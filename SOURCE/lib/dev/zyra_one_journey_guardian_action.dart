@@ -5,6 +5,10 @@ import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_tap_feedback.dart';
+import '../widgets/zyra_profile_image.dart';
+import '../widgets/zyra_browse_designs.dart' show ZyraBrowsePhotoBuilder;
+import '../theme/zyra_button_style.dart';
+import 'dart:ui' as ui;
 import 'zyra_one_journey_monogram_presentation.dart';
 import 'zyra_guardian_family_preview.dart';
 
@@ -20,6 +24,9 @@ class ZyraGuardianActionPage extends StatelessWidget {
     this.familyInvite,
     this.familyIntroduction = false,
     this.ownMainGuardian = true,
+    this.personPhoto,
+    this.photoBuilder,
+    this.unverified = false,
   });
 
   final bool introduction, familyIntroduction, ownMainGuardian;
@@ -27,6 +34,9 @@ class ZyraGuardianActionPage extends StatelessWidget {
   final ValueChanged<String> onAction;
   final bool Function()? canAct;
   final ZyraGuardianFamilyInvite? familyInvite;
+  final String? personPhoto;
+  final ZyraBrowsePhotoBuilder? photoBuilder;
+  final bool unverified;
 
   Widget _text(String value, {bool muted = false}) => Text(
     value,
@@ -156,9 +166,10 @@ class ZyraGuardianActionPage extends StatelessWidget {
     );
   }
 
-  Widget _head() => ZyraMonogramHead(
+  Widget _head(BuildContext context) => ZyraMonogramHead(
     monogramKey: const ValueKey('guardian_action_monogram'),
     name: familyInvite?.seekerName ?? personName,
+    portrait: familyInvite == null ? _portrait(context) : null,
     title: familyInvite != null
         ? '${familyInvite!.seekerName} has given you Guardian One'
         : introduction
@@ -170,6 +181,48 @@ class ZyraGuardianActionPage extends StatelessWidget {
         ? 'INTRODUCTION'
         : 'CONNECT WITH GUARDIAN',
   );
+
+  Widget _portrait(BuildContext context) {
+    final source = personPhoto;
+    const fallback = DecoratedBox(
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          colors: [Color(0xFFF6E5C9), Color(0xFFEFD9C0)],
+        ),
+      ),
+    );
+    final image = source == null || source.isEmpty
+        ? fallback
+        : photoBuilder?.call(
+                context,
+                source,
+                width: 96,
+                height: 96,
+                alignment: const Alignment(0, -.7),
+              ) ??
+              ZyraProfileImage(
+                source,
+                width: 96,
+                height: 96,
+                alignment: const Alignment(0, -.7),
+              );
+    return SizedBox.square(
+      dimension: 96,
+      child: ZyraProfileImageFallback(
+        fallback: fallback,
+        child: ClipOval(
+          key: const ValueKey('guardian_action_photo'),
+          child: unverified && source != null
+              ? ImageFiltered(
+                  key: const ValueKey('guardian_action_photo_blur'),
+                  imageFilter: ui.ImageFilter.blur(sigmaX: 14, sigmaY: 14),
+                  child: image,
+                )
+              : image,
+        ),
+      ),
+    );
+  }
 
   Widget _actions(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -196,12 +249,14 @@ class ZyraGuardianActionPage extends StatelessWidget {
             ),
             canAct: canAct,
           ),
-          style: TextButton.styleFrom(
-            minimumSize: const Size(0, 48),
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-            backgroundColor: ZyraColors.primaryAction,
-            foregroundColor: ZyraColors.foreground,
-            shape: const StadiumBorder(),
+          style: ZyraButtonStyle.defaultStyle(
+            TextButton.styleFrom(
+              minimumSize: const Size(0, 48),
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+              backgroundColor: ZyraColors.primaryAction,
+              foregroundColor: ZyraColors.foreground,
+              shape: const StadiumBorder(),
+            ),
           ),
           child: Text(
             familyInvite != null
@@ -266,7 +321,7 @@ class ZyraGuardianActionPage extends StatelessWidget {
               ).copyWith(fontWeight: FontWeight.w300, height: 1.2),
             ),
             const SizedBox(height: 28),
-            _head(),
+            _head(context),
             const SizedBox(height: 20),
             _card(),
             if (scroll) const SizedBox(height: 32) else const Spacer(),
@@ -406,17 +461,19 @@ class ZyraGuardianFreePlacePage extends StatelessWidget {
                           onJoin,
                           canAct: canAct,
                         ),
-                        style: TextButton.styleFrom(
-                          minimumSize: const Size.fromHeight(48),
-                          shape: const StadiumBorder(),
-                          backgroundColor: ZyraColors.primaryAction,
-                          foregroundColor: ZyraColors.foreground,
+                        style: ZyraButtonStyle.defaultStyle(
+                          TextButton.styleFrom(
+                            minimumSize: const Size.fromHeight(48),
+                            shape: const StadiumBorder(),
+                            backgroundColor: ZyraColors.primaryAction,
+                            foregroundColor: ZyraColors.foreground,
+                          ),
                         ),
                         child: Text(
                           'Join with Guardian One',
                           style: ZyraText.body(
                             size: 14,
-                          ).copyWith(fontWeight: FontWeight.w500),
+                          ).copyWith(fontWeight: FontWeight.w400),
                         ),
                       ),
                     ),

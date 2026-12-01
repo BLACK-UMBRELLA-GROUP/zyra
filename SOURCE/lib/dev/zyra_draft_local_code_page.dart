@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_floating_surface.dart';
 import 'dart:async';
 import 'dart:math' as math;
@@ -1126,11 +1127,19 @@ class _CodeAction extends StatelessWidget {
   final VoidCallback? onTap;
   final bool gold;
   @override
-  Widget build(BuildContext context) => ZyraFloatingSurface(
-    radius: 999,
-    gold: gold,
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: BoxDecoration(
+      borderRadius: BorderRadius.circular(gold ? 999 : 15),
+      boxShadow: gold
+          ? onTap == null
+                ? const []
+                : ZyraButtonStyle.shadows
+          : ZyraColors.cardShadows,
+    ),
     child: Material(
-      color: gold ? ZyraColors.goldTextFill : ZyraColors.surfaceFill,
+      color: gold
+          ? ZyraButtonStyle.fill(onTap == null)
+          : ZyraColors.surfaceFill,
       borderRadius: BorderRadius.circular(gold ? 999 : 15),
       child: InkWell(
         enableFeedback: false,
@@ -1142,7 +1151,7 @@ class _CodeAction extends StatelessWidget {
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(gold ? 999 : 15),
             border: gold
-                ? null
+                ? Border.fromBorderSide(ZyraButtonStyle.border(onTap == null))
                 : Border.all(
                     color: ZyraColors.warmOverlay.withValues(alpha: .17),
                   ),

@@ -22,9 +22,10 @@ class ZyraGuardianSeekerPage extends StatelessWidget {
     required this.onCircle,
     this.photo,
     this.avatarAlignment = Offset.zero,
+    this.pastSummariesShared = false,
   });
   final String name, gender, linkedDate, journeys, requests;
-  final bool main;
+  final bool main, pastSummariesShared;
   final String? currentJourney;
   final VoidCallback? onJourney;
   final VoidCallback onCircle;
@@ -115,7 +116,17 @@ class ZyraGuardianSeekerPage extends StatelessWidget {
         _divider(),
         _fact('Journey requests', _text(requests), expanded),
         _divider(),
-        _fact('Past summaries', _text('Not shared'), expanded),
+        _fact(
+          'Past summaries',
+          _text(
+            main
+                ? 'Always shared'
+                : pastSummariesShared
+                ? 'Shared'
+                : 'Not shared',
+          ),
+          expanded,
+        ),
       ],
     ),
     'guardian_seeker_access',

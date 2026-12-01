@@ -13,7 +13,7 @@ import 'baseline_capture_support.dart';
 const _captures = String.fromEnvironment('ZYRA_LINE101_CAPTURE_DIR');
 const _question = 'What are Past Journey summaries?';
 const _answer =
-    'When you switch this on for a Guardian, they can see your Journeys that have ended: the other person’s first name and the dates, nothing else. It is off until you turn it on, for each Guardian separately. Turn it on or off any time on that Guardian’s card in the Guardian tab.';
+    'They show your Journeys that have ended: the other person’s first name and the dates, nothing else. Your Main Guardian always sees them. For each of your other Guardians it is off until you turn it on; turn it on or off any time on that Guardian’s card in the Guardian tab.';
 
 void main() {
   setUpAll(() => baselineSetUp(evidenceRoot: null));
@@ -187,11 +187,11 @@ void main() {
       expect(t.widget<Row>(row).children, hasLength(3));
       expect(within(summaries, find.byType(IconButton)), findsNothing);
       final toggle = h.key('guardian-card-history-draft-guardian-hassan');
-      expect(t.widget<Semantics>(toggle).properties.toggled, isFalse);
+      expect(toggle, findsNothing);
+      expect(find.text('Always shared'), findsOneWidget);
       expect(t.takeException(), isNull);
       await capture(h, 'linked');
-      await h.tap('guardian-card-history-draft-guardian-hassan');
-      expect(t.widget<Semantics>(toggle).properties.toggled, isTrue);
+      expect(h.latest.guardianHistory['draft-guardian-hassan'], isNot(isTrue));
     });
 
     testWidgets('Line 101 Help finds Guardians by summaries at $dimensions', (

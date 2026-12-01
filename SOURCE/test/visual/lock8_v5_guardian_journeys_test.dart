@@ -13,6 +13,7 @@ import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_interaction_style.dart';
 import 'package:zyra/widgets/zyra_profiles_components.dart';
+import 'package:zyra/widgets/zyra_shell_navigation.dart';
 import 'package:zyra/widgets/zyra_swipe_track.dart';
 import 'package:zyra/widgets/zyra_tap_feedback.dart';
 import 'package:zyra/widgets/zyra_photo_text_fade.dart';
@@ -114,8 +115,9 @@ Future<void> cap(BaselineHarness h, String name, String reached) async {
 
 void clearance(WidgetTester t) {
   expect(
-    t.getRect(key('guardian_ended')).bottom,
-    lessThanOrEqualTo(t.getRect(key('compact-nav-surface')).top),
+    t.getRect(key('compact-nav-surface')).top -
+        t.getRect(key('guardian_journey_card')).bottom,
+    closeTo(16, .02),
   );
 }
 
@@ -190,10 +192,7 @@ void main() {
       expect(find.textContaining('Main Guardian · View only'), findsOneWidget);
       expect(find.textContaining('View and Chat'), findsNothing);
       final button = t.widget<FilledButton>(key('guardian_journey'));
-      expect(
-        button.style!.backgroundColor!.resolve({}),
-        ZyraColors.goldTextFill,
-      );
+      expect(button.style!.backgroundColor!.resolve({}), ZyraColors.ivoryTop);
       expect(button.style!.foregroundColor!.resolve({}), ZyraColors.foreground);
       await cap(
         h,
@@ -228,7 +227,7 @@ void main() {
       );
       await mount(t, model: fixture(2), seeker: 1);
       expect(find.text('No current Journey'), findsOneWidget);
-      expect(find.textContaining('for Yusuf'), findsOneWidget);
+      expect(find.text('Yusuf'), findsOneWidget);
       expect(find.byType(ZyraJourneyPhotoCard), findsNothing);
       final unlinked = await mount(t, linked: false);
       expect(find.byType(ZyraJourneyPhotoCard), findsNothing);
@@ -344,7 +343,7 @@ void main() {
       oldDot(1);
       await h.flush();
       expect(h.latest.pages, isEmpty);
-      expect(find.textContaining('for Yusuf'), findsOneWidget);
+      expect(find.text('Yusuf'), findsOneWidget);
       await h.tap('guardian_seeker');
       oldOpen();
       oldDot(1);
@@ -377,21 +376,22 @@ void main() {
     },
   );
 
-  testWidgets('V5 Ended Journeys retains its existing held sharing target', (
-    t,
-  ) async {
-    final h = await mount(t);
+  testWidgets('PF15 Ended Journeys lives under Guardian My ZYRA', (t) async {
+    await mount(t);
+    expect(key('guardian_ended'), findsNothing);
+    final h = await mount(t, tab: 2);
+    expect(key('guardian_ended'), findsOneWidget);
     await h.tap('guardian_ended');
-    // LOCK 8 V9's V8 empty-state change, master g23_ended_journeys__empty:
-    // the held page uses the Monogram copy and still grants no summaries.
+    // Q249 empty disclosure applies when the current client has no history.
     expect(find.text('No ended Journeys to show.'), findsOneWidget);
+    expect(find.text('When a Journey ends, it appears here.'), findsOneWidget);
+    expect(h.latest.pages, ['guardian_ended']);
     expect(
-      find.text(
-        "You see Adam's past Journeys only if he shares their summaries with you.",
-      ),
-      findsOneWidget,
+      t
+          .widget<ZyraShellNavigation>(find.byType(ZyraShellNavigation))
+          .currentIndex,
+      2,
     );
-    expect(h.latest.pages, ['held_action']);
     expect(h.latest.guardianHistory, isEmpty);
   });
 

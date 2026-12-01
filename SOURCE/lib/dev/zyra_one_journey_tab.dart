@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import '../widgets/floating_nav_bar.dart';
 import '../widgets/zyra_state_widgets.dart';
 import '../widgets/zyra_floating_surface.dart';
@@ -16,6 +17,7 @@ import '../widgets/zyra_tab_title.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import '../widgets/zyra_swipe_track.dart';
 import '../widgets/zyra_photo_text_fade.dart';
+import '../widgets/zyra_one_pill.dart';
 
 ScrollPhysics _fixedCardPhysics(BuildContext context) =>
     MediaQuery.textScalerOf(context).scale(14) > 14
@@ -180,9 +182,11 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
     circle: false,
     gold: true,
     child: Material(
-      color: filled ? ZyraColors.goldTextFill : Colors.transparent,
+      color: filled ? ZyraColors.ivoryTop : Colors.transparent,
       shape: StadiumBorder(
-        side: outline
+        side: filled
+            ? ZyraButtonStyle.border(false)
+            : outline
             ? BorderSide(color: ZyraColors.journeyGold.withValues(alpha: .7))
             : BorderSide.none,
       ),
@@ -201,17 +205,14 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
               child: Text(
                 label,
                 textAlign: TextAlign.center,
-                style:
-                    ZyraText.body(
-                      size: outline ? 13 : 14,
-                      color:
-                          color ??
-                          (filled
-                              ? ZyraColors.luxuryDarkPurple
-                              : ZyraColors.goldText),
-                    ).copyWith(
-                      fontWeight: filled ? FontWeight.w500 : FontWeight.w400,
-                    ),
+                style: ZyraText.body(
+                  size: outline ? 13 : 14,
+                  color:
+                      color ??
+                      (filled
+                          ? ZyraColors.luxuryDarkPurple
+                          : ZyraColors.goldText),
+                ).copyWith(fontWeight: FontWeight.w400),
               ),
             ),
           ),
@@ -826,23 +827,7 @@ class _JourneyName extends StatelessWidget {
       ),
       if (card.seekerOne) ...[
         const SizedBox(height: 7),
-        Container(
-          key: ValueKey('journey_tab_one_${card.id}'),
-          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(999),
-            border: Border.all(
-              color: ZyraColors.journeyGold.withValues(alpha: .6),
-            ),
-          ),
-          child: Text(
-            'ONE',
-            style: ZyraText.body(
-              size: 11,
-              color: ZyraColors.goldText,
-            ).copyWith(letterSpacing: 1, height: 1),
-          ),
-        ),
+        ZyraOnePill(key: ValueKey('journey_tab_one_${card.id}')),
       ],
     ],
   );

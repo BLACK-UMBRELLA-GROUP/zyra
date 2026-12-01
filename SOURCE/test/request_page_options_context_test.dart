@@ -257,8 +257,8 @@ Future<void> _openRequests(
 }
 
 Future<void> _openCompatibility(WidgetTester tester) async {
-  await _tap(tester, 'concept_browse_menu');
-  await _nav(tester, 0);
+  // PF-10 retains the displayed-person lease on the shared card row.
+  await _tap(tester, 'profile-detail-compatibility-row');
   expect(find.byType(ZyraDraftCompatibilityPresentation), findsOneWidget);
 }
 

@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -293,22 +294,18 @@ class _ZyraFullProfilePreviewState extends State<ZyraFullProfilePreview> {
             : () {
                 if (widget.canAct()) action();
               },
-        style: OutlinedButton.styleFrom(
-          backgroundColor: primary
-              ? label == 'Request a Journey' || widget.familyIntroduction
-                    ? ZyraColors.goldTextFill
-                    : ZyraColors.journeyGold
-              : ZyraColors.ivoryTop,
-          shadowColor: label == 'Request a Journey'
-              ? ZyraColors.goldTextFill
-              : null,
-          foregroundColor: ZyraColors.espresso,
-          side: BorderSide(
-            color: primary
-                ? ZyraColors.journeyGold
-                : ZyraColors.journeyGold.withValues(alpha: .5),
+        style: ZyraButtonStyle.defaultStyle(
+          OutlinedButton.styleFrom(
+            backgroundColor: ZyraColors.ivoryTop,
+            foregroundColor: ZyraColors.espresso,
+            side: BorderSide(
+              color: primary
+                  ? ZyraColors.journeyGold
+                  : ZyraColors.journeyGold.withValues(alpha: .5),
+            ),
+            shape: const StadiumBorder(),
           ),
-          shape: const StadiumBorder(),
+          apply: primary,
         ),
         child: Text(
           label,

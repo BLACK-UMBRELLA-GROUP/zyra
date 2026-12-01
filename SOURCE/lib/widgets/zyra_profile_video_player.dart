@@ -7,7 +7,6 @@ import 'package:flutter/services.dart';
 import 'package:video_player/video_player.dart';
 
 import '../theme/zyra_colors.dart';
-import '../theme/zyra_text.dart';
 
 typedef ZyraProfileVideoLoader =
     Future<ZyraProfileVideoPlayback?> Function(String ownerId);
@@ -118,44 +117,6 @@ class _ZyraProfileVideoAccessState extends State<ZyraProfileVideoAccess>
   Widget build(BuildContext context) => widget.builder(context, _video);
 }
 
-class ZyraProfileVideoBadge extends StatelessWidget {
-  const ZyraProfileVideoBadge({super.key, this.label = 'Video · no sound'});
-
-  final String label;
-
-  static const background = Color(0xC7140E0A);
-
-  @override
-  Widget build(BuildContext context) => IgnorePointer(
-    child: DecoratedBox(
-      decoration: const ShapeDecoration(
-        color: background,
-        shape: StadiumBorder(),
-      ),
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            const Icon(
-              Icons.volume_off_outlined,
-              size: 14,
-              color: Colors.white,
-            ),
-            const SizedBox(width: 6),
-            Flexible(
-              child: Text(
-                label,
-                style: ZyraText.body(size: 11.5, color: Colors.white),
-              ),
-            ),
-          ],
-        ),
-      ),
-    ),
-  );
-}
-
 /// An approved last gallery page. Creates an app-private playback file only
 /// while open, then discards it when the page leaves or access is withdrawn.
 class ZyraProfileVideoPage extends StatefulWidget {
@@ -261,15 +222,6 @@ class _ZyraProfileVideoPageState extends State<ZyraProfileVideoPage> {
                     still: placeholder,
                   );
           },
-        ),
-        const Positioned(
-          top: 16,
-          left: 16,
-          right: 16,
-          child: Align(
-            alignment: Alignment.topRight,
-            child: ZyraProfileVideoBadge(),
-          ),
         ),
       ],
     );

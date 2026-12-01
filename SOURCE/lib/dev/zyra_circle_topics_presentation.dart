@@ -89,6 +89,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
     this.seekerName,
     this.participantIds,
     this.canSendNow,
+    this.pastShared = true,
   });
 
   final bool viewerIsSeeker;
@@ -96,7 +97,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
   final bool loading;
   final bool available;
   final bool pastSelected;
-  final bool showPast, mainMuted;
+  final bool showPast, mainMuted, pastShared;
   final int mainUnread;
   final String? unreadDividerId;
   final bool canCompose;
@@ -311,6 +312,16 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
         child: ZyraUnknownErrorState(onRetry: retry),
       );
     }
+    if (_pastList && !pastShared) {
+      final name = seekerName ?? 'Your Seeker';
+      return ZyraEmptyState(
+        icon: Icons.lock_outline,
+        title: "$name hasn’t shared these with you",
+        message:
+            '$name chooses whether you see his past Journeys. '
+            'If he shares them, they appear here.',
+      );
+    }
     if (_pastList) return _pastRows(context);
     if (messages.isEmpty) return _empty(context);
     final ordered = messages.indexed.toList()
@@ -419,11 +430,12 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
       const SizedBox(height: 2),
       Text(
         'You can talk about a past Journey any time.'
-        '${viewerIsSeeker ? '\nGuardians see these only if you share past Journey summaries with them.' : ''}',
+        '${viewerIsSeeker ? '\nYour Main Guardian always sees these. Other Guardians see them if you share past Journey summaries with them.' : ''}',
         textAlign: TextAlign.center,
         style: ZyraText.body(
           size: 11.5,
-          color: ZyraColors.foregroundMuted,
+          // LOCK14 V9 Q182(a): the scrolled footer crosses the darker gradient.
+          color: ZyraColors.strongSecondaryText,
         ).copyWith(height: 1.45),
       ),
     ],

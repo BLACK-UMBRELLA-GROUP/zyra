@@ -324,11 +324,11 @@ Finder? _lastSurface(String screen, bool basic) => switch (screen) {
   'Guardian — populated' ||
   'Guardian — invited' ||
   'Guardian — Add card' => _fixedCard(screen),
-  'Network' => _key(
-    basic ? 'guardian_network_membership' : 'guardian_connect_confirm',
-  ),
+  'Network' =>
+    basic ? _key('guardian_network_membership') : _fixedCard('Network'),
   'Network — unlinked' when basic => _key('guardian_network_membership'),
-  'Journeys' || 'Journeys — empty' => _key('guardian_ended'),
+  'Journeys' => _key('guardian_journey_card'),
+  'Journeys — empty' => find.byType(ZyraEmptyState),
   // LOCK 35 replaces the roster footer with a fixed swipe card.
   'Seekers' || 'Seekers — unlinked' => _fixedCard(screen),
   'Profile' =>
@@ -370,9 +370,9 @@ Finder? _fixedCard(String screen) => switch (screen) {
   'Guardian — populated' => _key('guardian-card-draft-guardian-hassan'),
   'Guardian — invited' => _key('guardian-card-preview-invited-omar'),
   'Guardian — Add card' => _key('guardian-card-add'),
-  'Network' when _key('guardian-network-card').evaluate().isNotEmpty => _key(
-    'guardian-network-card',
-  ),
+  'Network'
+      when _key('guardian_network_family_draft-aisha').evaluate().isNotEmpty =>
+    _key('guardian_network_family_draft-aisha'),
   'Journeys' => _key('guardian_journey_card'),
   'Seekers' || 'Seekers — unlinked' => _key('guardian_seekers_card_0'),
   _ => null,
@@ -558,15 +558,27 @@ Map<String, double> _verifySpacing(
         check('lock circle width', lock.width, 102);
         check('lock circle height', lock.height, 102);
       } else if (screen == 'Network') {
-        final card = _key('guardian-network-card');
+        final card = _fixedCard('Network')!;
         pageInsets(card);
-        gap('card to pill', card, _key('guardian_connect_confirm'), 12);
+        // PF-8 puts both actions inside the shared Profiles card.
+        final connect = _key('guardian_connect_confirm');
+        final introduce = _key('guardian_introduce_confirm');
+        // The keyed InkWells sit 1pt inside each border. Measure the
+        // nearest Material chrome for the locked 8pt surface-to-surface gap.
+        Finder buttonChrome(Finder action) =>
+            find.ancestor(of: action, matching: find.byType(Material)).first;
         gap(
-          'card to Introduce pill',
-          card,
-          _key('guardian_introduce_confirm'),
-          12,
+          'Connect to Introduce action',
+          buttonChrome(connect),
+          buttonChrome(introduce),
+          8,
         );
+        final frame = box(card);
+        for (final action in [connect, introduce]) {
+          final rect = box(action);
+          expect(rect.left, greaterThanOrEqualTo(frame.left));
+          expect(rect.right, lessThanOrEqualTo(frame.right));
+        }
       }
     case 'Journeys':
       final card = _key('guardian_journey_card');
@@ -578,7 +590,8 @@ Map<String, double> _verifySpacing(
         titleBlock: _key('guardian_journeys_title_block'),
         card: card,
       );
-      gap('card to Ended Journeys card', card, _key('guardian_ended'), 12);
+      expect(_key('guardian_ended'), findsNothing);
+      gap('PF15 card to navigation', card, find.byKey(_nav), 16);
     case 'Seekers':
     case 'Seekers — unlinked':
       // LOCK 35 uses the shared swipe track, with its 2 pt card inset.
@@ -605,30 +618,54 @@ Map<String, double> _verifySpacing(
       cardGaps(cards);
     case 'My ZYRA':
     case 'My ZYRA — activity':
-      final tiles = [
-        for (final key
-            in guardian
-                ? const [
-                    'guardian_requests',
-                    'guardian_connect',
-                    'guardian_introductions',
-                    'guardian_notifications',
-                  ]
-                : const [
-                    'concept-my-requests',
-                    'concept-my-introductions',
-                    'concept-my-ended',
-                    'focus-notifications',
-                  ])
-          _key(key),
-      ];
+      final rows = guardian
+          ? [
+              [
+                'guardian_requests',
+                'guardian_connect',
+                'guardian_introductions',
+              ],
+              ['guardian_ended', 'guardian_notifications'],
+            ]
+          : [
+              [
+                'concept-my-requests',
+                'concept-my-introductions',
+                'concept-my-ended',
+                'focus-notifications',
+              ],
+            ];
       final width = MediaQuery.sizeOf(
         t.element(find.byType(ZyraOneJourneyConceptShell)),
       ).width;
-      check('left page inset', box(tiles.first).left, 20);
-      check('right page inset', width - box(tiles.last).right, 20);
-      for (var i = 1; i < tiles.length; i++) {
-        check('card gap $i', box(tiles[i]).left - box(tiles[i - 1]).right, 12);
+      for (final (rowIndex, row) in rows.indexed) {
+        final tiles = row.map(_key).toList();
+        check('row $rowIndex left page inset', box(tiles.first).left, 20);
+        check(
+          'row $rowIndex right page inset',
+          width - box(tiles.last).right,
+          20,
+        );
+        for (var i = 1; i < tiles.length; i++) {
+          check(
+            'row $rowIndex tile gap $i',
+            box(tiles[i]).left - box(tiles[i - 1]).right,
+            guardian ? 8 : 12,
+          );
+          check(
+            'row $rowIndex equal tile width $i',
+            box(tiles[i]).width,
+            box(tiles.first).width,
+          );
+        }
+      }
+      if (guardian) {
+        gap(
+          'PF15 quick-access row gap',
+          _key(rows.first.first),
+          _key(rows.last.first),
+          8,
+        );
       }
       if (screen.endsWith('activity') && (!guardian || !basic)) {
         titleToDots(
@@ -847,10 +884,27 @@ void main() {
               }
               if (endSurface != null) {
                 expect(endSurface, findsOneWidget, reason: screen);
+                final quickRequests =
+                    screen == 'Quick · Guardian Journey requests';
+                final mainNote = find.text(
+                  'You see these as their Main Guardian. Each Seeker decides on their own requests.',
+                );
+                // The empty-request label precedes this Main note. When the
+                // page truly scrolls, the note is its physical last content.
+                final measuredEnd =
+                    quickRequests && mainNote.evaluate().isNotEmpty
+                    ? mainNote
+                    : endSurface;
+                final shortQuickRequests =
+                    quickRequests && (outerMax ?? 0) <= .01;
                 expect(
-                  endNav.top - t.getRect(endSurface).bottom,
-                  closeTo(16, 1),
-                  reason: '$screen ends 16 pt above the resting tab bar.',
+                  endNav.top - t.getRect(measuredEnd).bottom,
+                  shortQuickRequests
+                      ? greaterThanOrEqualTo(16)
+                      : closeTo(16, 1),
+                  reason: shortQuickRequests
+                      ? '$screen short content clears the resting tab bar.'
+                      : '$screen ends 16 pt above the resting tab bar.',
                 );
               }
               if (capture) {
@@ -885,11 +939,28 @@ void main() {
               final overflow = contents
                   .where((s) => s.maxScrollExtent > .01)
                   .firstOrNull;
+              final pf12SmallMainScroll =
+                  !guardian &&
+                  !basic &&
+                  compact &&
+                  !large &&
+                  screen == 'Guardian — populated' &&
+                  overflow != null;
+              if (pf12SmallMainScroll) {
+                expect(
+                  overflow.maxScrollExtent,
+                  closeTo(2, .01),
+                  reason:
+                      'PF12 Always shared wraps the summary title at 375x667.',
+                );
+              }
               if ((large ||
+                      pf12SmallMainScroll ||
                       screen == 'Journey' ||
                       screen == 'Journey — free place' ||
                       (compact &&
                           (screen == 'Profiles' ||
+                              screen == 'Network' ||
                               screen == 'Seekers' ||
                               screen == 'Seekers — unlinked'))) &&
                   overflow != null) {
@@ -923,6 +994,28 @@ void main() {
                 expect(t.getRect(card), frame);
                 await atEnd.up();
                 await t.pump(const Duration(milliseconds: 400));
+                if (screen == 'Network') {
+                  // PF-8 follows the Profiles card: only overflowing content
+                  // scrolls; both actions stay reachable inside the fixed face.
+                  for (final action in [
+                    _key('guardian_connect_confirm'),
+                    _key('guardian_introduce_confirm'),
+                  ]) {
+                    await t.ensureVisible(action);
+                    await t.pump();
+                    expect(action.hitTestable(), findsOneWidget);
+                    final shown = t.getRect(action);
+                    expect(shown.top, greaterThanOrEqualTo(frame.top - .02));
+                    expect(shown.bottom, lessThanOrEqualTo(frame.bottom + .02));
+                    expect(t.getRect(card), frame);
+                  }
+                }
+                if (pf12SmallMainScroll || screen == 'Network') {
+                  overflow.jumpTo(initial);
+                  await t.pump();
+                  expect(overflow.pixels, closeTo(initial, .01));
+                  expect(t.getRect(card), frame);
+                }
               } else {
                 for (final offset in [-65.0, 65.0]) {
                   final offsets = contents.map((s) => s.pixels).toList();

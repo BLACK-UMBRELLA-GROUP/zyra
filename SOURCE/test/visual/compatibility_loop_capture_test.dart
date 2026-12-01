@@ -1,7 +1,6 @@
 // Actual local Profiles reveal and both directions of the pager loop.
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:zyra/widgets/zyra_browse_options_button.dart';
 
 import 'baseline_capture_support.dart';
 
@@ -26,15 +25,8 @@ void main() {
     await h.controls();
     await h.tap('draft_compatibility_unlock_1');
     await h.closeControls();
-    await h.tap('concept_browse_menu');
-    final nav = h.key('concept_browse_options_navigation');
-    final option = find.descendant(
-      of: nav,
-      matching: find.byIcon(ZyraBrowseAction.compatibility.icon),
-    );
-    expect(option, findsOneWidget);
-    await tester.tapAt(tester.getCenter(option));
-    await h.flush();
+    // PF-10: use the displayed person's shared card row, retaining its lease.
+    await h.tap('profile-detail-compatibility-row');
     h.assertPage('compatibility');
     await h.tap('draft_compatibility_reveal');
     expect(h.key('draft_compatibility_overall_score'), findsOneWidget);

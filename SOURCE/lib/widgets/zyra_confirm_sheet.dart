@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'dart:async';
 
 // LOCK 28: the shared confirmation for a pending member action.
@@ -305,21 +306,24 @@ class ZyraConfirmSheet extends StatelessWidget {
                               ),
                               TextButton(
                                 key: primaryKey,
-                                style: TextButton.styleFrom(
-                                  minimumSize: const Size.fromHeight(52),
-                                  tapTargetSize:
-                                      MaterialTapTargetSize.shrinkWrap,
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 12,
-                                    vertical: 8,
+                                style: ZyraButtonStyle.defaultStyle(
+                                  TextButton.styleFrom(
+                                    minimumSize: const Size.fromHeight(52),
+                                    tapTargetSize:
+                                        MaterialTapTargetSize.shrinkWrap,
+                                    padding: const EdgeInsets.symmetric(
+                                      horizontal: 12,
+                                      vertical: 8,
+                                    ),
+                                    foregroundColor: ZyraColors.dangerText,
+                                    backgroundColor: goldPrimary
+                                        ? ZyraColors.ivoryTop
+                                        : null,
+                                    shape: goldPrimary
+                                        ? const RoundedRectangleBorder()
+                                        : null,
                                   ),
-                                  foregroundColor: ZyraColors.dangerText,
-                                  backgroundColor: goldPrimary
-                                      ? ZyraColors.goldTextFill
-                                      : null,
-                                  shape: goldPrimary
-                                      ? const RoundedRectangleBorder()
-                                      : null,
+                                  apply: goldPrimary,
                                 ),
                                 onPressed: onConfirm,
                                 child: Text(

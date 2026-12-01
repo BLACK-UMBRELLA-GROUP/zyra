@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 // LOCK 34 setup wrapper. The existing preference editor owns its questions;
 // this caller-owned surface keeps the continuation bar above every child.
 import 'package:flutter/material.dart';
@@ -139,13 +140,15 @@ class _ZyraSignupPreferencesPreviewState
       onPressed: ZyraTapFeedback.onTap(context, () {
         if (_current) _opening.onNext();
       }),
-      style: FilledButton.styleFrom(
-        minimumSize: const Size(44, 40),
-        side: BorderSide.none,
-        padding: const EdgeInsets.symmetric(horizontal: 14),
-        backgroundColor: ZyraColors.actionFill,
-        foregroundColor: ZyraColors.onAction,
-        textStyle: ZyraText.button(size: 12),
+      style: ZyraButtonStyle.defaultStyle(
+        FilledButton.styleFrom(
+          minimumSize: const Size(44, 40),
+          side: BorderSide.none,
+          padding: const EdgeInsets.symmetric(horizontal: 14),
+          backgroundColor: ZyraColors.ivoryTop,
+          foregroundColor: ZyraColors.onAction,
+          textStyle: ZyraText.button(size: 12),
+        ),
       ),
       child: const Text('Next ›'),
     );

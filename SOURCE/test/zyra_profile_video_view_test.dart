@@ -291,7 +291,8 @@ void main() {
         find.byKey(const ValueKey('concept_browse_dot_target_2')),
       );
       await tester.pumpAndSettle();
-      expect(find.text('Video · no sound'), findsOneWidget);
+      expect(find.text('Video · no sound'), findsNothing);
+      expect(find.byType(ZyraProfileVideoPage), findsOneWidget);
       expect(galleryChanges, [1, 2]);
       expect(photoChanges, [0]);
 
@@ -359,7 +360,8 @@ void main() {
         find.byKey(ValueKey('concept_browse_dot_target_$videoPage')),
       );
       await tester.pumpAndSettle();
-      expect(find.text('Video · no sound'), findsOneWidget);
+      expect(find.text('Video · no sound'), findsNothing);
+      expect(find.byType(ZyraProfileVideoPage), findsOneWidget);
       expect(find.byType(FloatingNavBar), findsOneWidget);
       await _capture(tester, 'profiles_last_video_$resolution');
       expect(tester.takeException(), isNull);
@@ -394,7 +396,8 @@ void main() {
         find.byKey(const ValueKey('concept_browse_dot_target_2')),
       );
       await tester.pumpAndSettle();
-      expect(find.text('Video · no sound'), findsOneWidget);
+      expect(find.text('Video · no sound'), findsNothing);
+      expect(find.byType(ZyraProfileVideoPage), findsOneWidget);
       expect(find.byType(ZyraProfileVideoPage), findsOneWidget);
       await _capture(tester, 'preview_last_video_$resolution');
       expect(tester.takeException(), isNull);
@@ -454,7 +457,8 @@ void main() {
       expect(find.text('Video · no sound'), findsNothing);
       await tester.dragFrom(area.center, const Offset(-125, 0));
       await tester.pumpAndSettle();
-      expect(find.text('Video · no sound'), findsOneWidget);
+      expect(find.text('Video · no sound'), findsNothing);
+      expect(find.byType(ZyraProfileVideoPage), findsOneWidget);
       await _capture(tester, 'journey_bio_last_video_$resolution');
       await tester.tapAt(Offset(area.left + 40, area.center.dy));
       await tester.pumpAndSettle();
@@ -504,7 +508,8 @@ void main() {
         // Previous wraps from the first photo to the approved last page.
         await tester.tapAt(Offset(area.left + 40, area.center.dy));
         await tester.pumpAndSettle();
-        expect(find.text('Video · no sound'), findsOneWidget);
+        expect(find.text('Video · no sound'), findsNothing);
+        expect(find.byType(ZyraProfileVideoPage), findsOneWidget);
       }
 
       now = expiry;

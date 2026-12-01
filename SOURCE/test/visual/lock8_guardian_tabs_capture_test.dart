@@ -13,9 +13,10 @@ import 'package:zyra/dev/zyra_draft_browse_utility_presentation.dart';
 import 'baseline_capture_support.dart';
 
 const _capture = bool.fromEnvironment('ZYRA_LOCK8_CAPTURE');
-const _root = '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA';
-const _output = '$_root/PRODUCT/APPROVED/GUARDIAN_TABS/BUILT';
-const _evidence = '$_root/REPORTS/EVIDENCE/LOCK8_GUARDIAN_TABS_2026-10-30';
+// PF-8/12/14 supersede initial-only, optional Main history and All Seekers.
+// Replays must never overwrite prior LOCK evidence.
+const _output = 'build/line156/retained/tabs';
+const _evidence = 'build/line156/retained/tabs/audit';
 Finder _key(String id) => find.byKey(ValueKey(id));
 ZyraGuardianTabsPresentation _view(WidgetTester t) =>
     t.widget(find.byType(ZyraGuardianTabsPresentation));
@@ -157,16 +158,14 @@ void main() {
       await _cap(h, 'g02_journey_requests', 'received_all');
       await h.tap('guardian_requests_tab_1');
       await _cap(h, 'g03_journey_requests', 'sent_all');
-      await h.tap('guardian_request_seeker');
-      expect(find.text('for Adam'), findsOneWidget);
-      expect(
-        find.byKey(const ValueKey('guardian_seeker_chevron')),
-        findsOneWidget,
-      );
-      await h.tap('guardian_request_seeker');
-      expect(find.text('for Yusuf'), findsOneWidget);
-      expect(find.text('Sara Ahmed'), findsNothing);
-      expect(find.text('Main Guardian only'), findsOneWidget);
+      expect(find.text('Adam'), findsOneWidget);
+      expect(t.widget<GestureDetector>(_key('guardian_request_seeker')).onTap, isNull);
+      expect(_key('guardian_seeker_chevron'), findsNothing);
+      expect(find.textContaining('All Seekers'), findsNothing);
+      expect(find.text('Yusuf'), findsNothing);
+      await h.tap('guardian_requests_tab_2');
+      expect(find.text('No past requests.'), findsOneWidget);
+      expect(find.text('Accept'), findsNothing);
       await _mount(h, tab: 0);
       await _cap(h, 'g06_network', 'for_adam');
       expect(ZyraGuardianTabsState.network.every((p) => p.guardianOne), isTrue);
@@ -184,8 +183,8 @@ void main() {
       expect(find.text('Request sent'), findsOneWidget);
       expect(_view(t).state.sent.length, 1);
       await h.tap('guardian_seeker');
-      expect(find.text('for Yusuf'), findsOneWidget);
-      expect(find.text('Introduce to\nYusuf'), findsOneWidget);
+      expect(find.text('Yusuf'), findsOneWidget);
+      expect(find.text('Introduce to Yusuf'), findsOneWidget);
       final checkpoint = h.latest;
       await h.mount(guardian: true, checkpoint: checkpoint);
       expect(_view(t).state.sent, {'aisha'});
@@ -254,7 +253,7 @@ void main() {
       await _cap(h, 'g10_seekers', 'list');
       await h.tap('guardian_seeker_0');
       await _cap(h, 'g11_seeker', 'adam_main');
-      expect(find.text('Not shared'), findsOneWidget);
+      expect(find.text('Always shared'), findsOneWidget);
       await _mount(h, tab: 3);
       // LOCK 35 mounts only the visible swipe card.
       await t.drag(_key('guardian_seekers_track'), const Offset(-320, 0));
@@ -463,7 +462,8 @@ void main() {
         );
         expect(label.style!.color, ZyraColors.foreground);
       }
-      expect(t.widget<Text>(find.text('A')).style!.fontWeight, FontWeight.w200);
+      expect(find.text('A'), findsNothing);
+      expect(t.widget<Text>(find.text('Aisha Khan')).style!.fontSize, 28);
     },
     variant: TargetPlatformVariant.only(TargetPlatform.iOS),
   );
@@ -510,27 +510,30 @@ void main() {
     variant: TargetPlatformVariant.only(TargetPlatform.iOS),
   );
   testWidgets(
-    'LOCK8 Network arrows stop at both boundaries and keep the master colours',
+    'LOCK8 PF8 family swipe stops at boundaries and rejects stale selection',
     (t) async {
       final h = _h(t, 'boundaries');
       await _mount(h, tab: 0);
-      expect(t.widget<IconButton>(_key('guardian_previous')).onPressed, isNull);
-      final next = t.widget<IconButton>(_key('guardian_next'));
-      expect((next.icon as Icon).color, ZyraColors.journeyGold);
-      final staleNext = next.onPressed!;
-      await h.tap('guardian_next');
-      expect(_view(t).state.networkIndex, 1);
-      expect(t.widget<IconButton>(_key('guardian_next')).onPressed, isNull);
-      staleNext();
-      _view(t).onAction('next');
+      expect(_key('guardian_previous'), findsNothing);
+      expect(_key('guardian_next'), findsNothing);
+      final stale = _view(t).onAction;
+      await t.drag(_key('guardian_network_family_swipe'), const Offset(-330, 0));
       await h.flush();
       expect(_view(t).state.networkIndex, 1);
-      await h.tap('guardian_previous');
-      expect(_view(t).state.networkIndex, 0);
-      expect(t.widget<IconButton>(_key('guardian_previous')).onPressed, isNull);
-      _view(t).onAction('previous');
+      expect(find.text('Noor Patel'), findsOneWidget);
+      stale('network_select_draft-aisha');
+      await t.drag(_key('guardian_network_family_swipe'), const Offset(-330, 0));
+      await h.flush();
+      expect(_view(t).state.networkIndex, 1);
+      expect(find.text('Noor Patel'), findsOneWidget);
+      await t.drag(_key('guardian_network_family_swipe'), const Offset(330, 0));
       await h.flush();
       expect(_view(t).state.networkIndex, 0);
+      expect(find.text('Aisha Khan'), findsOneWidget);
+      await t.drag(_key('guardian_network_family_swipe'), const Offset(330, 0));
+      await h.flush();
+      expect(_view(t).state.networkIndex, 0);
+      expect(find.text('Aisha Khan'), findsOneWidget);
     },
     variant: TargetPlatformVariant.only(TargetPlatform.iOS),
   );

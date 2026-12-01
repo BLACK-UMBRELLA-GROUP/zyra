@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -291,16 +292,13 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
         height: 36,
         padding: const EdgeInsets.symmetric(horizontal: 18),
         alignment: Alignment.center,
-        decoration: BoxDecoration(
-          color: ZyraColors.goldTextFill,
-          borderRadius: BorderRadius.circular(18),
-        ),
+        decoration: ZyraButtonStyle.decoration(radius: 18),
         child: Text(
           label,
           style: ZyraText.button(
             size: 14,
             color: ZyraColors.espresso,
-          ).copyWith(fontWeight: FontWeight.w500),
+          ).copyWith(fontWeight: FontWeight.w400),
         ),
       ),
     ),

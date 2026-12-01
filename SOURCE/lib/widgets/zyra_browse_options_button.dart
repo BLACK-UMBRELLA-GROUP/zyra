@@ -17,6 +17,8 @@ enum ZyraBrowseAction {
 
   final String label;
   final IconData icon;
+
+  static const profileOptions = [scan, hide, filters, report];
 }
 
 /// Opens caller-owned action navigation for this exact displayed person.

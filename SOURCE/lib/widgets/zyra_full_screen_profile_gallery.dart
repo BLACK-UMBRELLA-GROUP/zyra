@@ -122,7 +122,7 @@ class _ZyraFullScreenProfileGalleryState
                         builder: (context, constraints) => Semantics(
                           label: _index < widget.photos.length
                               ? 'Photo ${_index + 1} of ${widget.photos.length}'
-                              : 'Video · no sound',
+                              : 'Video',
                           customSemanticsActions: {
                             if (_count > 1) ...{
                               const CustomSemanticsAction(

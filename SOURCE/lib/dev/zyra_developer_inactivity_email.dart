@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 // LOCK 32 email presentation only. No email delivery or account mutation.
 import 'package:flutter/material.dart';
 
@@ -166,11 +167,13 @@ class ZyraDeveloperInactivityEmail extends StatelessWidget {
                     ],
                     FilledButton(
                       onPressed: ZyraTapFeedback.onTap(context, onOpen),
-                      style: FilledButton.styleFrom(
-                        backgroundColor: ZyraColors.goldTextFill,
-                        foregroundColor: ZyraColors.espresso,
-                        minimumSize: const Size.fromHeight(48),
-                        shape: const StadiumBorder(),
+                      style: ZyraButtonStyle.defaultStyle(
+                        FilledButton.styleFrom(
+                          backgroundColor: ZyraColors.ivoryTop,
+                          foregroundColor: ZyraColors.espresso,
+                          minimumSize: const Size.fromHeight(48),
+                          shape: const StadiumBorder(),
+                        ),
                       ),
                       child: const Text('Open ZYRA'),
                     ),

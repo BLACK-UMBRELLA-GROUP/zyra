@@ -6,7 +6,6 @@ import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/zyra_compatibility_area.dart';
 import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
-import 'package:zyra/widgets/zyra_browse_options_button.dart';
 import 'package:zyra/widgets/zyra_compatibility_area_row.dart';
 
 import '../support/zyra_hidden_dev_controls_driver.dart';
@@ -228,14 +227,8 @@ void main() {
     ) async {
       final harness = harnessFor(tester, 'profiles');
       await harness.mount();
-      await harness.tap('concept_browse_menu');
-      final option = find.descendant(
-        of: harness.key('concept_browse_options_navigation'),
-        matching: find.byIcon(ZyraBrowseAction.compatibility.icon),
-      );
-      expect(option, findsOneWidget);
-      await tester.tapAt(tester.getCenter(option));
-      await harness.flush();
+      // PF-10 opens the same saved result through the actual shared card row.
+      await harness.tap('profile-detail-compatibility-row');
       harness.assertPage('compatibility');
       await harness.tap('draft_compatibility_reveal');
       final access = harness.shellFixture.compatibilityAccess!;
@@ -244,7 +237,7 @@ void main() {
       await _capture(
         harness,
         'profiles_overall_$dimensions',
-        'Profiles menu → Compatibility score → local Unlock → Overall',
+        'Profiles card row → Compatibility score → local Unlock → Overall',
       );
       await harness.tap(_next);
       _expectAreas(tester, locked: false);
@@ -263,7 +256,7 @@ void main() {
       await _capture(
         harness,
         'profiles_areas_$dimensions',
-        'Profiles menu → Compatibility score → local Unlock → Every area',
+        'Profiles card row → Compatibility score → local Unlock → Every area',
       );
     });
 

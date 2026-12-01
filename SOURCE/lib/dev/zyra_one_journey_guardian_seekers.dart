@@ -1,4 +1,5 @@
 // LOCK 35: caller-owned fictional Seekers, using the LOCK 26 swipe track.
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -8,6 +9,10 @@ import '../theme/zyra_text.dart';
 import '../widgets/floating_nav_bar.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_profiles_components.dart';
+import '../widgets/zyra_profile_details_page.dart';
+import '../widgets/zyra_one_pill.dart';
+import '../widgets/zyra_seeker_avatar.dart';
+import '../models/seeker_profile.dart';
 import '../widgets/zyra_swipe_track.dart';
 import '../widgets/zyra_tab_title.dart';
 import '../widgets/zyra_tap_feedback.dart';
@@ -24,6 +29,8 @@ class ZyraGuardianSeekersPager extends StatefulWidget {
     required this.onAction,
     required this.canAct,
     required this.identity,
+    this.adamPhoto,
+    this.adamAvatarAlignment = Offset.zero,
   });
   final bool linked, adamMain;
   final int selectedSeeker;
@@ -32,6 +39,8 @@ class ZyraGuardianSeekersPager extends StatefulWidget {
   final ValueChanged<String> onAction;
   final bool Function() canAct;
   final Object? identity;
+  final String? adamPhoto;
+  final Offset adamAvatarAlignment;
 
   @override
   State<ZyraGuardianSeekersPager> createState() =>
@@ -125,13 +134,6 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
             children: [
               const Expanded(child: ZyraTabTitle('Seekers')),
               _round(
-                'guardian_seekers_chat',
-                Icons.forum_outlined,
-                'Guardian Circle',
-                'circle',
-              ),
-              const SizedBox(width: 10),
-              _round(
                 'guardian_invite',
                 Icons.add,
                 'Invite your Seeker',
@@ -164,7 +166,7 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
               onDragSettled: ZyraTapFeedback.onTap(context, () {}),
               itemBuilder: (context, i) => Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 2),
-                child: _surface(i, i == _people ? _invite(i) : _seeker(i)),
+                child: _surface(i),
               ),
             ),
           ),
@@ -175,7 +177,7 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
 
   String _name(int i) => i == 0 ? 'Adam' : 'Yusuf';
 
-  Widget _surface(int i, Widget child) => ZyraFloatingSurface(
+  Widget _surface(int i) => ZyraFloatingSurface(
     radius: 22,
     child: Material(
       key: ValueKey('guardian_seekers_card_$i'),
@@ -191,7 +193,11 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
           physics: ZyraMotion.fixedCardScrollPhysics,
           child: ConstrainedBox(
             constraints: BoxConstraints(minHeight: box.maxHeight),
-            child: IntrinsicHeight(child: child),
+            child: IntrinsicHeight(
+              child: i == _people
+                  ? _invite(i)
+                  : _seeker(i, box.maxWidth - 32, box.maxHeight),
+            ),
           ),
         ),
       ),
@@ -206,167 +212,167 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
     ),
   );
 
-  Widget _details(int i, String label, String value) => InkWell(
+  Widget _fact(int i, (String, String) fact, double width) => InkWell(
+    key: fact.$1 == 'RELATIONSHIP' ? ValueKey('guardian_seeker_$i') : null,
     onTap: ZyraTapFeedback.onTap(context, _action('seeker_$i', card: i)),
-    child: Container(
-      padding: const EdgeInsets.symmetric(vertical: 12),
-      decoration: BoxDecoration(
-        border: Border(top: BorderSide(color: ZyraColors.ink(.12))),
-      ),
-      child: Row(
-        children: [
-          Expanded(child: _text(label, 14, muted: true)),
-          const SizedBox(width: 8),
-          Flexible(
-            child: Align(
-              alignment: Alignment.centerRight,
-              child: _text(value, 14),
-            ),
+    borderRadius: BorderRadius.circular(16),
+    child: SizedBox(
+      width: width,
+      child: ZyraProfileFactTile(fact, tileWidth: width),
+    ),
+  );
+
+  Widget _row(
+    int i, {
+    required String key,
+    required IconData icon,
+    required String label,
+    String? detail,
+    required String action,
+  }) => ZyraFloatingSurface(
+    radius: 16,
+    child: Material(
+      color: ZyraColors.cardSurface,
+      borderRadius: BorderRadius.circular(16),
+      child: InkWell(
+        key: ValueKey(key),
+        onTap: ZyraTapFeedback.onTap(context, _action(action, card: i)),
+        borderRadius: BorderRadius.circular(16),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
+          child: Row(
+            children: [
+              Icon(icon, color: ZyraColors.journeyGold, size: 22),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    _text(label, 15),
+                    if (detail != null) ...[
+                      const SizedBox(height: 4),
+                      _text(detail, 12.5, muted: true),
+                    ],
+                  ],
+                ),
+              ),
+              const SizedBox(width: 8),
+              Icon(Icons.chevron_right, color: ZyraColors.ink(.3), size: 18),
+            ],
           ),
-        ],
+        ),
       ),
     ),
   );
 
-  Widget _seeker(int i) {
+  Widget _seeker(int i, double width, double height) {
     final name = _name(i);
     final journey = i == 0 ? widget.adamJourney : null;
     final parts = journey?.split(' · ');
+    final membership = i == 0 ? widget.adamMembership : 'Seeker Basic';
+    final one = membership == 'Seeker One';
+    final scale = MediaQuery.textScalerOf(context).scale(1);
+    final avatarSize = math.max(
+      72.0,
+      math.min(150.0, height * (scale > 1.2 ? .18 : .23)),
+    );
+    final relationship = ('RELATIONSHIP', 'Father');
+    final linked = ('LINKED', i == 0 ? '20 Sep 2026' : '02 Oct 2026');
+    final half = (width - 10) / 2;
+    final stack =
+        ZyraProfileFactTile.needsFullWidth(context, relationship, half) ||
+        ZyraProfileFactTile.needsFullWidth(context, linked, half);
     return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 20, 20, 12),
+      padding: const EdgeInsets.fromLTRB(16, 20, 16, 16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Row(
-            children: [
-              ZyraGoldRingMonogram(name: name, size: 76, fontSize: 34),
-              const SizedBox(width: 16),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      name,
-                      style: ZyraText.heading(
-                        size: 30,
-                      ).copyWith(fontWeight: FontWeight.w300, height: 1.1),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      i == 0 && widget.adamMain
-                          ? 'YOU ARE HIS MAIN GUARDIAN'
-                          : 'ADDITIONAL GUARDIAN',
-                      style: ZyraText.body(
-                        size: 11,
-                        color: ZyraColors.goldText,
-                      ).copyWith(letterSpacing: 1.3),
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 18),
-          KeyedSubtree(
-            key: ValueKey('guardian_seeker_$i'),
-            child: _details(i, 'Relationship', 'Father'),
-          ),
-          _details(
-            i,
-            'Membership',
-            i == 0 ? widget.adamMembership : 'Seeker Basic',
-          ),
-          _details(i, 'Linked', i == 0 ? '20 Sep 2026' : '02 Oct 2026'),
-          const SizedBox(height: 18),
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: Text(
-              'CURRENT JOURNEY',
-              style: ZyraText.body(
-                size: 11,
-                color: ZyraColors.goldText,
-              ).copyWith(letterSpacing: 1.3),
-            ),
-          ),
-          InkWell(
-            key: ValueKey('guardian_seekers_journey_$i'),
-            onTap: ZyraTapFeedback.onTap(
-              context,
-              _action(
-                journey == null ? 'seeker_$i' : 'seekers_journey_$i',
-                card: i,
-              ),
-            ),
-            child: Container(
-              constraints: const BoxConstraints(minHeight: 76),
-              decoration: BoxDecoration(
-                border: Border.symmetric(
-                  horizontal: BorderSide(color: ZyraColors.ink(.12)),
-                ),
-              ),
-              child: journey == null
-                  ? Center(child: _text('No current Journey', 14, muted: true))
-                  : Row(
-                      children: [
-                        Icon(
-                          Icons.people_outline,
-                          color: ZyraColors.journeyGold,
-                          size: 26,
-                        ),
-                        const SizedBox(width: 14),
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              _text(parts!.first, 17),
-                              const SizedBox(height: 2),
-                              _text(
-                                parts.skip(1).join(' · '),
-                                12.5,
-                                muted: true,
-                              ),
-                            ],
-                          ),
-                        ),
-                        Icon(
-                          Icons.chevron_right,
-                          color: ZyraColors.ink(.3),
-                          size: 18,
-                        ),
-                      ],
-                    ),
-            ),
-          ),
-          const Spacer(),
-          InkWell(
-            key: ValueKey('guardian_seekers_circle_$i'),
-            onTap: ZyraTapFeedback.onTap(
-              context,
-              _action('seekers_circle_$i', card: i),
-            ),
-            child: Container(
-              padding: const EdgeInsets.only(top: 14, bottom: 6),
-              decoration: BoxDecoration(
-                border: Border(top: BorderSide(color: ZyraColors.ink(.12))),
-              ),
-              child: Row(
+          Expanded(
+            child: Center(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
                 children: [
-                  Icon(
-                    Icons.groups_outlined,
-                    color: ZyraColors.journeyGold,
-                    size: 22,
+                  ZyraProfileDetailsAvatar(
+                    size: avatarSize,
+                    profile: SeekerProfile(
+                      id: i == 0 ? 'draft-self' : 'draft-linked-yusuf',
+                      firstName: name,
+                      surnameLine: 'Khan',
+                      age: 0,
+                      city: '',
+                      gender: 'male',
+                      photos: i == 0 ? [?widget.adamPhoto] : const [],
+                      seekerPlan: one ? ZyraPlan.one : ZyraPlan.basic,
+                    ),
+                    firstPhoto: i == 0 && widget.adamPhoto != null
+                        ? ZyraSeekerAvatar(
+                            photo: widget.adamPhoto,
+                            size: avatarSize - (one ? 9 : 0),
+                            alignmentX: widget.adamAvatarAlignment.dx,
+                            alignmentY: widget.adamAvatarAlignment.dy,
+                          )
+                        : null,
+                    showUnverifiedRing: false,
                   ),
-                  const SizedBox(width: 12),
-                  Expanded(child: _text('$name’s Guardian Circle', 15)),
-                  Icon(
-                    Icons.chevron_right,
-                    color: ZyraColors.ink(.3),
-                    size: 18,
+                  const SizedBox(height: 12),
+                  Text(
+                    '$name Khan',
+                    textAlign: TextAlign.center,
+                    style: ZyraText.heading(size: 28).copyWith(height: 1.1),
+                  ),
+                  if (one) ...[const SizedBox(height: 7), const ZyraOnePill()],
+                  const SizedBox(height: 8),
+                  Text(
+                    i == 0 && widget.adamMain
+                        ? 'YOU ARE HIS MAIN GUARDIAN'
+                        : 'YOU ARE AN ADDITIONAL GUARDIAN',
+                    textAlign: TextAlign.center,
+                    style: ZyraText.body(
+                      size: 11,
+                      color: ZyraColors.goldText,
+                    ).copyWith(letterSpacing: 1.3),
                   ),
                 ],
               ),
             ),
+          ),
+          const SizedBox(height: 14),
+          if (stack) ...[
+            _fact(i, relationship, width),
+            const SizedBox(height: 10),
+            _fact(i, linked, width),
+          ] else
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                _fact(i, relationship, half),
+                const SizedBox(width: 10),
+                _fact(i, linked, half),
+              ],
+            ),
+          const SizedBox(height: 10),
+          _fact(i, ('MEMBERSHIP', membership), width),
+          const SizedBox(height: 10),
+          _row(
+            i,
+            key: 'guardian_seekers_journey_$i',
+            icon: Icons.people_outline,
+            label: journey == null
+                ? 'No current Journey'
+                : 'Current Journey · ${parts!.first}',
+            detail: journey == null
+                ? 'See $name’s page'
+                : parts!.skip(1).join(' · '),
+            action: journey == null ? 'seeker_$i' : 'seekers_journey_$i',
+          ),
+          const SizedBox(height: 10),
+          _row(
+            i,
+            key: 'guardian_seekers_circle_$i',
+            icon: Icons.groups_outlined,
+            label: '$name’s Guardian Circle',
+            action: 'seekers_circle_$i',
           ),
         ],
       ),

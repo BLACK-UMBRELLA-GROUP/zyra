@@ -397,13 +397,13 @@ Future<void> _press(WidgetTester tester, String id) async {
     await _press(tester, 'draft_rules');
   }
   final target = _key(id);
-  // Browse keeps the original action-navigation affordance. Filters are the
-  // fourth action, not a separate top-right shortcut in the new shell.
+  // PF-10 keeps Filters third in the four-action Browse bar; Compatibility
+  // remains on the shared profile card.
   if (id == 'concept_filters' &&
       target.evaluate().isEmpty &&
       _key('concept_browse_menu').evaluate().isNotEmpty) {
     await _press(tester, 'concept_browse_menu');
-    await _nav(tester, 3);
+    await _nav(tester, 2);
     return;
   }
   // Existing safety/Block tests use the actual Report destination exposed by
@@ -412,7 +412,7 @@ Future<void> _press(WidgetTester tester, String id) async {
       target.evaluate().isEmpty &&
       _key('concept_browse_menu').evaluate().isNotEmpty) {
     await _press(tester, 'concept_browse_menu');
-    await _nav(tester, 4);
+    await _nav(tester, 3);
     return;
   }
   // Current production Connections cards deliberately reveal actions inline.
@@ -1506,8 +1506,11 @@ void main() {
         await _press(tester, 'concept_guardian_plan_${guardian}_0');
         await _press(tester, 'draft_back');
         final view = _key('guardian-card-view-$guardian-$_fixture');
-        if (_key('guardian-card-history-$guardian').evaluate().isEmpty) {
-          await _press(tester, 'guardian-card-dot-target-1');
+        if (view.evaluate().isEmpty) {
+          await _press(
+            tester,
+            'guardian-card-dot-target-${guardian == _hassan ? 0 : 1}',
+          );
         }
         expect(view, findsOneWidget);
         expect(
@@ -4737,7 +4740,7 @@ void main() {
           await _tapRootNav(tester, tab);
           expect(find.byType(GuardianDashboardProfileCard), findsNothing);
           expect(find.byType(ZyraProfileImage), findsNothing);
-          expect(find.text('Adam'), findsNothing);
+          expect(find.textContaining('Sara'), findsNothing);
           expect(
             tester
                 .widget<ZyraGuardianTabsPresentation>(

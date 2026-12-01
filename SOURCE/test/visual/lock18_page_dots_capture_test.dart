@@ -231,7 +231,7 @@ void main() {
                   t.getCenter(
                     find.descendant(
                       of: _k('concept_browse_options_navigation'),
-                      matching: _k('floating-nav-item-3'),
+                      matching: _k('floating-nav-item-2'),
                     ),
                   ),
                 );
@@ -241,7 +241,16 @@ void main() {
             }
             if (narrow) {
               t.view.physicalSize = const Size(960, 1704);
-              await h.flush();
+              try {
+                await h.flush();
+              } catch (error, stack) {
+                Error.throwWithStackTrace(
+                  TestFailure(
+                    '${entry.name} at the retained narrow viewport: $error',
+                  ),
+                  stack,
+                );
+              }
             }
             await _decodeVisiblePhotos(h);
             if (entry.name == 'e07_your_places') {

@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_profile_name_block.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/floating_nav_bar.dart';
@@ -102,10 +103,7 @@ class ZyraOneJourneyOptionsPage extends StatelessWidget {
           child: Container(
             constraints: const BoxConstraints(minHeight: 44),
             alignment: Alignment.center,
-            decoration: BoxDecoration(
-              color: ZyraColors.goldTextFill,
-              borderRadius: BorderRadius.circular(999),
-            ),
+            decoration: ZyraButtonStyle.decoration(),
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
               child: Text(

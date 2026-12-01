@@ -1,3 +1,4 @@
+import 'zyra_guardian_history_presentation.dart';
 import '../widgets/zyra_floating_surface.dart';
 // Disposable methodology comparison using the current app's presentation.
 // No production routes/services are called, no member records are loaded,
@@ -428,7 +429,7 @@ class _ZyraOneJourneyConceptShellState
         'guardian-family-messages-top',
         'guardian-add-top',
       },
-      'tour_seekers_actions' => {'guardian_seekers_chat', 'guardian_invite'},
+      'tour_seekers_actions' => {'guardian_invite'},
       _ => {target},
     };
     Rect? result;
@@ -1538,6 +1539,7 @@ class _ZyraOneJourneyConceptShellState
   String? get _page => _pages.isEmpty ? null : _pages.last;
   bool _isMyZyraQuickPage(String? page) => _guardianRole
       ? page == 'guardian_requests' ||
+            page == 'guardian_ended' ||
             page == 'notifications' ||
             (_guardianMembership == 'Guardian One' &&
                 (page == 'guardian_connect' ||
@@ -2130,6 +2132,7 @@ class _ZyraOneJourneyConceptShellState
       'ended_compatibility',
     };
     const guardianPages = {
+      'guardian_ended',
       'guardian_requests',
       'guardian_connect',
       'guardian_introductions',
@@ -2832,9 +2835,9 @@ class _ZyraOneJourneyConceptShellState
       commitOnRelease: true,
       contentEdgeInset: 20,
       hapticLevel: _accountSession.hapticLevel,
-      currentIndex: 0,
+      currentIndex: -1,
       items: [
-        for (final action in ZyraBrowseAction.values)
+        for (final action in ZyraBrowseAction.profileOptions)
           FloatingNavItem(
             icon: action.icon,
             label: action.label,
@@ -2847,10 +2850,10 @@ class _ZyraOneJourneyConceptShellState
       onTap: (index) {
         if (!current() ||
             index < 0 ||
-            index >= ZyraBrowseAction.values.length) {
+            index >= ZyraBrowseAction.profileOptions.length) {
           return;
         }
-        final action = ZyraBrowseAction.values[index];
+        final action = ZyraBrowseAction.profileOptions[index];
         final person = draftProfiles.where((p) => p.id == id).firstOrNull;
         if (person == null &&
             action != ZyraBrowseAction.scan &&
@@ -3207,6 +3210,7 @@ class _ZyraOneJourneyConceptShellState
           'guardian_linked_profile',
           'guardian_network_profile',
           'guardian_requests',
+          'guardian_ended',
           'guardian_connect',
           'guardian_introductions',
           'guardian_seeker',
@@ -3561,6 +3565,7 @@ class _ZyraOneJourneyConceptShellState
     'guardian_seeker' => _guardianTabsView('seeker'),
     'guardian_private_chat' => _guardianPrivateChat(),
     'guardian_chat_report' => _guardianChatReport(),
+    'guardian_ended' => _guardianEndedHistory(),
     'held_action' => _heldPreviewAction(),
     'own_profile_preview' => _ownProfilePreview(),
     'switch_account_signup' => _switchSignupView(setupOverview: false),
@@ -3708,7 +3713,7 @@ class _ZyraOneJourneyConceptShellState
     city: _signupUnverified ? 'Verify to see' : p.city,
     publicNationality: zyraBrowseNationalityLabel(p.nationalityCode),
     publicEthnicity: zyraBrowseEthnicityLabel(p.ethnicityCode),
-    seekerPlan: ZyraPlan.one,
+    seekerPlan: p.seekerOne ? ZyraPlan.one : ZyraPlan.basic,
     mainGuardianRelationship: 'Father',
     gender: 'female',
     photos: _photos?.forIndex(draftProfiles.indexOf(p)) ?? const [],
@@ -7724,11 +7729,7 @@ class _ZyraOneJourneyConceptShellState
     ({ZyraCircleDiscussionTopic topic, DateTime startedAt, int photo})
   >
   _circlePastTopics(bool guardian) {
-    final pastShared =
-        !guardian ||
-        (_guardianTabs.main &&
-            _conceptHassanLinked &&
-            _conceptGuardianHistory['draft-guardian-hassan'] == true);
+    final pastShared = !guardian || _guardianSelectedHistoryAccess;
     const pastExamples = [
       (name: 'Elif', peer: null),
       (name: 'Noor', peer: 'draft-noor'),
@@ -7774,9 +7775,7 @@ class _ZyraOneJourneyConceptShellState
         final id = attempt.circleChatId;
         if (id == null ||
             !attempt.hasRecordedEnd(_previewNow) ||
-            !_model.canSeeEndedAttempt(attempt) ||
-            (guardian &&
-                !attempt.guardiansWithView.contains('draft-guardian-hassan'))) {
+            !_model.canSeeEndedAttempt(attempt)) {
           continue;
         }
         final end = attempt.endedAt!;
@@ -8170,10 +8169,8 @@ class _ZyraOneJourneyConceptShellState
     final circleYusuf = guardian && _guardianTabs.seeker == 1;
     final tab = _tab;
     final senderId = guardian ? 'draft-guardian-hassan' : 'draft-self';
-    bool canReadPast() =>
-        !guardian ||
-        (_conceptHassanLinked && _conceptGuardianHistory[senderId] == true);
-    final pastShared = (!guardian || _guardianTabs.main) && canReadPast();
+    bool canReadPast() => !guardian || _guardianSelectedHistoryAccess;
+    final pastShared = canReadPast();
     String linkStamp() => [
       _seekerMembership,
       _guardianMembership,
@@ -8204,7 +8201,7 @@ class _ZyraOneJourneyConceptShellState
         tab == _tab &&
         _pages.contains('guardian_circle') &&
         stamp == linkStamp() &&
-        pastShared == ((!guardian || _guardianTabs.main) && canReadPast()) &&
+        pastShared == canReadPast() &&
         (!guardian || _conceptHassanLinked);
 
     final data = _currentCircleData();
@@ -8464,6 +8461,8 @@ class _ZyraOneJourneyConceptShellState
     }
 
     final topicsPreview = ZyraCircleTopicsPreview(
+      hasPastJourneys: !circleYusuf && _circlePastTopics(false).isNotEmpty,
+      pastShared: pastShared,
       arrivals: _circleArrivals,
       introductionAttachment: introductionAttachment,
       mutedChats: _circleMuteKeys,
@@ -8822,7 +8821,8 @@ class _ZyraOneJourneyConceptShellState
         }
       },
       onHistory: (id, enabled) {
-        if (target(id) == null) return;
+        final guardian = target(id);
+        if (guardian == null || guardian.isMain) return;
         _act(() => _conceptGuardianHistory[id] = enabled);
       },
       onPermission: (id, journeyId, {view, chat}) {
@@ -8998,14 +8998,6 @@ class _ZyraOneJourneyConceptShellState
       !_model.isEndedAttemptRemoved(attempt.id) &&
       _conceptGuardianHistory['draft-guardian-hassan'] == true &&
       attempt.guardiansWithView.contains('draft-guardian-hassan');
-
-  _GuardianCompatibilityTarget _guardianPastTarget(
-    DraftEndedJourneyAttempt attempt,
-  ) => (
-    subjectId: attempt.profileId,
-    activeRevision: null,
-    archiveId: attempt.id,
-  );
 
   Widget _guardianCompatibilityRow(_GuardianCompatibilityTarget target) {
     final fresh = _accountFreshGuard();
@@ -9464,7 +9456,7 @@ class _ZyraOneJourneyConceptShellState
           .length;
 
   void _acknowledgeGuardianReceivedRequests() {
-    if (_guardianTabs.requestsSent || _guardianTabs.requestSeeker == 2) return;
+    if (_guardianTabs.requestsTab != 0) return;
     for (final person in _guardianJourneyRequests(DraftJourneyState.received)) {
       _guardianTabs.consumedFocus.add(_guardianRequestReadToken(person.id));
     }
@@ -9480,6 +9472,7 @@ class _ZyraOneJourneyConceptShellState
     final selected = people.indexWhere((p) => p.id == _guardianJourneyId);
     final current = people.isEmpty ? null : people[selected < 0 ? 0 : selected];
     final fresh = _accountFreshGuard();
+    final owner = (_tab, _page, _uiRevision, _routeStamp);
     final circle = page == 'my_zyra' ? _currentCircleData() : null;
     final arrivals = circle == null
         ? const <ZyraFamilyMessage>[]
@@ -9512,6 +9505,7 @@ class _ZyraOneJourneyConceptShellState
     return ZyraGuardianTabsPresentation(
       state: _guardianTabs,
       page: page,
+      pastSummariesShared: _guardianSelectedHistoryAccess,
       unverified: _signupUnverified,
       familyIntroductions: _canPreviewFamilyIntroductions
           ? _developerSamples.familyIntroductions.toList()
@@ -9539,8 +9533,7 @@ class _ZyraOneJourneyConceptShellState
       canInteract: () =>
           fresh() &&
           _guardianRole &&
-          _tab == (page == 'seekers' ? 3 : 2) &&
-          _page == null,
+          owner == (_tab, _page, _uiRevision, _routeStamp),
       adamMain: _conceptLinkedSeeker.isMain,
       adamMembership: _seekerMembership,
       seekerGender: _conceptLinkedSeekerProfile.gender,
@@ -9567,6 +9560,18 @@ class _ZyraOneJourneyConceptShellState
         DraftJourneyState.received,
       ),
       sentJourneyRequests: _guardianJourneyRequests(DraftJourneyState.sent),
+      requestSeekerNames: _conceptHassanLinked && _conceptLinkedSeeker.isMain
+          ? const ['Adam']
+          : const [],
+      pastJourneyRequests: _guardianPastRequestRows,
+      endedJourneyCount: _guardianEndedRows.length,
+      networkProfiles: [
+        for (final family in ZyraGuardianTabsState.network)
+          _displayProfile(
+            draftProfiles.firstWhere((p) => p.id == 'draft-${family.id}'),
+          ),
+      ],
+      networkPhotoBuilder: _browsePhotoRenderer.build,
       notificationCount: _conceptHassanLinked
           ? (_guardianTabs.hasUnseenReview ? 1 : 0) +
                 (_guardianMembership == 'Guardian One' &&
@@ -9632,7 +9637,35 @@ class _ZyraOneJourneyConceptShellState
   void _guardianTabsAction(String actionName) {
     final quickAccess = actionName.startsWith('quick_');
     if (quickAccess && (_tab != 2 || _page != null)) return;
-    final action = quickAccess ? actionName.substring(6) : actionName;
+    var action = quickAccess ? actionName.substring(6) : actionName;
+    if (action.startsWith('network_select_')) {
+      if (_tab != 0 || _page != null) return;
+      final id = action.substring('network_select_'.length);
+      final index = ZyraGuardianTabsState.network.indexWhere(
+        (p) => 'draft-${p.id}' == id,
+      );
+      if (index < 0) return;
+      _act(() => _guardianTabs.networkIndex = index);
+      return;
+    }
+    for (final (prefix, target) in const [
+      ('network_introduce_', 'introduce_confirm'),
+      ('network_connect_', 'connect_confirm'),
+      ('introduce_', 'introduce_send'),
+      ('connect_', 'connect_send'),
+    ]) {
+      if (!action.startsWith(prefix)) continue;
+      final pair = action.substring(prefix.length).split(':');
+      if (pair.length != 2) continue;
+      final expected =
+          'draft-${ZyraGuardianTabsState.network[_guardianTabs.networkIndex].id}';
+      if (pair[0] != _networkFamilySeeker || pair[1] != expected) return;
+      if (target.endsWith('_confirm') && (_tab != 0 || _page != null)) return;
+      if (target == 'introduce_send' && _page != 'guardian_introduce') return;
+      if (target == 'connect_send' && _page != 'network_request') return;
+      action = target;
+      break;
+    }
     if (_signupUnverified &&
         (action == 'introduce_confirm' || action == 'connect_confirm')) {
       _verifyDeveloperIdentity();
@@ -9681,9 +9714,12 @@ class _ZyraOneJourneyConceptShellState
         } else {
           _act(() => state.seeker = index);
         }
-      } else if (state.seeker == index) {
+      } else {
         if (action.startsWith('seekers_circle_')) {
-          _open('guardian_circle');
+          _move(() {
+            state.seeker = index;
+            _pages.add('guardian_circle');
+          });
         } else if (action == 'seekers_journey_0' &&
             _guardianTabJourneyPeople.isNotEmpty) {
           final people = _guardianTabJourneyPeople;
@@ -9776,10 +9812,13 @@ class _ZyraOneJourneyConceptShellState
       _act(() {
         if (action == 'seeker') state.seeker = 1 - state.seeker;
         if (action == 'request_seeker') {
-          state.requestSeeker = (state.requestSeeker + 1) % 3;
+          // Current client has one eligible Main-Guardian Seeker: Adam.
+          state.requestSeeker = 0;
         }
         if (action.startsWith('requests_tab_')) {
-          state.requestsSent = action.endsWith('1');
+          state.requestsTab =
+              int.tryParse(action.split('_').last)?.clamp(0, 2) ?? 0;
+          state.requestsSent = state.requestsTab == 1;
         }
         if (action == 'request_seeker' || action.startsWith('requests_tab_')) {
           _acknowledgeGuardianReceivedRequests();
@@ -9849,6 +9888,7 @@ class _ZyraOneJourneyConceptShellState
       _move(() {
         state.requestSeeker = 0;
         state.requestsSent = false;
+        state.requestsTab = 0;
         _acknowledgeGuardianReceivedRequests();
         _pages.add('guardian_requests');
         if (quickAccess) _myZyraQuickAccessPage = 'guardian_requests';
@@ -9910,6 +9950,10 @@ class _ZyraOneJourneyConceptShellState
       return;
     }
     if (action == 'introduce_send' || action == 'connect_send') {
+      if (_signupUnverified) {
+        _verifyDeveloperIdentity();
+        return;
+      }
       if (!paid || !_conceptHassanLinked) return;
       if (action == 'connect_send' && _canPreviewFamilyIntroductions) {
         if (_page != 'network_request' || _tab != 0) return;
@@ -9968,10 +10012,11 @@ class _ZyraOneJourneyConceptShellState
       return;
     }
     if (action == 'ended') {
-      _holdPreviewAction(
-        'Ended Journeys',
-        "You see ${state.seekerName}'s past Journeys only if he shares their summaries with you.",
-      );
+      if (quickAccess) {
+        _openMyZyraQuickPage('guardian_ended');
+      } else {
+        _open('guardian_ended');
+      }
       return;
     }
     if (action == 'invite') {
@@ -10260,73 +10305,125 @@ class _ZyraOneJourneyConceptShellState
     );
   }
 
-  List<DraftEndedJourneyAttempt> get _guardianPastSummaries => [
-    for (final person in draftProfiles)
-      ..._model.endedAttemptsFor(person.id).where(_guardianCanSeePastSummary),
-  ];
+  bool get _guardianSelectedHistoryAccess =>
+      _conceptHassanLinked &&
+      _guardianTabs.seeker == 0 &&
+      (_conceptLinkedSeeker.isMain ||
+          _conceptGuardianHistory['draft-guardian-hassan'] == true);
 
-  Widget _heldPreviewAction() {
-    if (_guardianRole && _heldTitle == 'Ended Journeys') {
-      final summaries = _guardianCompatibilityOrigin(archived: true)
-          ? _guardianPastSummaries
-          : const <DraftEndedJourneyAttempt>[];
-      if (summaries.isNotEmpty) {
-        final dates = MaterialLocalizations.of(context);
-        return _pageScroll([
-          _heading(_heldTitle, ''),
-          for (final attempt in summaries) ...[
-            const SizedBox(height: ZyraPreviewSpacing.cardToCard),
-            _card([
-              _title('Ended Journey', size: 25),
-              _body(switch (attempt.startedAt) {
-                final start? => 'Started ${dates.formatFullDate(start)}',
-                null => 'Start date not recorded',
-              }),
-              _body(switch (attempt.endedAt) {
-                final end? => 'Ended ${dates.formatFullDate(end)}',
-                null => 'End date not recorded',
-              }),
-            ]),
-            if (_canReadGuardianCompatibility(
-              _guardianPastTarget(attempt),
-            )) ...[
-              const SizedBox(height: ZyraPreviewSpacing.cardToCard),
-              _guardianCompatibilityRow(_guardianPastTarget(attempt)),
-            ],
-          ],
-        ], key: const ValueKey('concept_held_action'));
-      }
-      return SafeArea(
-        bottom: false,
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
-          child: Column(
-            key: const ValueKey('concept_held_action'),
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              _heading(_heldTitle, ''),
-              Expanded(
-                child: Builder(
-                  builder: (context) => Padding(
-                    padding: EdgeInsets.only(
-                      bottom:
-                          MediaQuery.textScalerOf(context).scale(12.5) <= 12.5
-                          ? 240
-                          : 0,
-                    ),
-                    child: ZyraEmptyState(
-                      icon: Icons.history_outlined,
-                      title: 'No ended Journeys to show.',
-                      message: _heldDetail,
-                    ),
-                  ),
-                ),
+  List<ZyraGuardianEndedRow>
+  get _guardianEndedRows => zyraVisibleGuardianEndedRows([
+    ZyraGuardianSeekerHistory(
+      seekerId: 'draft-self',
+      linked: _conceptHassanLinked,
+      main: _conceptLinkedSeeker.isMain,
+      shared: _conceptGuardianHistory['draft-guardian-hassan'] == true,
+      rows: [
+        for (final person in draftProfiles)
+          for (final attempt in _model.endedAttemptsFor(person.id))
+            if (_model.canSeeEndedAttempt(attempt) &&
+                attempt.startedAt != null &&
+                attempt.hasRecordedEnd(_previewNow))
+              ZyraGuardianEndedRow(
+                id: attempt.id,
+                seekerId: 'draft-self',
+                seekerName: 'Adam',
+                otherFirstName: person.firstName,
+                startedAt: attempt.startedAt,
+                endedAt: attempt.endedAt!,
               ),
-            ],
+      ],
+    ),
+    // Yusuf's independent client history is absent. Never borrow Adam's rows.
+    const ZyraGuardianSeekerHistory(
+      seekerId: 'draft-yusuf',
+      main: false,
+      shared: false,
+    ),
+  ]);
+
+  List<Widget> get _guardianPastRequestRows {
+    if (!_conceptHassanLinked || !_conceptLinkedSeeker.isMain) return const [];
+    String outcome(DraftPastRequestOutcome value) => switch (value) {
+      DraftPastRequestOutcome.youDeclined => 'Adam declined',
+      DraftPastRequestOutcome.youLetItGo => 'Adam let it go',
+      DraftPastRequestOutcome.notTakenUp => 'Not taken up',
+      DraftPastRequestOutcome.cancelled => 'Cancelled',
+    };
+    final history = _hasDeveloperPreview ? _developerSamples.history : null;
+    final sample = history?.toList()
+      ?..sort((a, b) => b.movedAt.compareTo(a.movedAt));
+    if (sample != null) {
+      return [
+        for (final entry in sample)
+          if (_developerSamples.isSampleProfileVisible(entry.request.person.id))
+            ZyraPastRequestActivityCard(
+              profile: _displayProfile(entry.request.person),
+              subtitle:
+                  '${entry.request.incoming ? 'Received' : 'Sent'} ${_requestDate(entry.request.date)}',
+              status: outcome(entry.status),
+              cardId:
+                  'guardian_past_${entry.request.person.id}_${entry.movedAt}',
+            ),
+      ];
+    }
+    return [
+      for (final entry in _model.pastRequests)
+        if (!_model.isBlocked(entry.profileId) &&
+            !_model.hasDeparted(entry.profileId))
+          ZyraPastRequestActivityCard(
+            profile: _displayProfile(
+              draftProfiles.firstWhere((p) => p.id == entry.profileId),
+            ),
+            subtitle:
+                '${entry.incoming ? 'Received' : 'Sent'} ${_requestDate(entry.requestedAt)}',
+            status: outcome(entry.outcome),
+            cardId: 'guardian_past_${entry.id}',
           ),
-        ),
+    ];
+  }
+
+  Widget _guardianEndedHistory() {
+    final rows = _guardianEndedRows;
+    final clearance = _quickAccessTabBar
+        ? ZyraNavBarMetrics.contentBottomClearance(context)
+        : 24.0;
+    if (rows.isNotEmpty) {
+      return _pageScroll(
+        [
+          _heading('Ended Journeys', ''),
+          for (final row in rows) ...[
+            const SizedBox(height: ZyraPreviewSpacing.cardToCard),
+            ZyraGuardianEndedHistoryRow(row),
+          ],
+        ],
+        key: const ValueKey('concept_held_action'),
+        bottomPadding: clearance,
       );
     }
+    return SafeArea(
+      bottom: false,
+      child: Padding(
+        padding: EdgeInsets.fromLTRB(20, 16, 20, clearance),
+        child: Column(
+          key: const ValueKey('concept_held_action'),
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            _heading('Ended Journeys', ''),
+            const Expanded(
+              child: ZyraEmptyState(
+                icon: Icons.history,
+                title: 'No ended Journeys to show.',
+                message: 'When a Journey ends, it appears here.',
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _heldPreviewAction() {
     return Column(
       key: const ValueKey('concept_held_action'),
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -12937,12 +13034,16 @@ class _ZyraOneJourneyConceptShellState
       color: gold ? ZyraColors.goldText : ZyraColors.foregroundMuted,
     ),
   );
-  Widget _pageScroll(List<Widget> children, {Key? key}) => SafeArea(
+  Widget _pageScroll(
+    List<Widget> children, {
+    Key? key,
+    double bottomPadding = 24,
+  }) => SafeArea(
     key: key,
     child: ZyraShadowScrollView(
       key: const ValueKey('draft_scroll'),
       controller: _scroll,
-      padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
+      padding: EdgeInsets.fromLTRB(20, 16, 20, bottomPadding),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: children,

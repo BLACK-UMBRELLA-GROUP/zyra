@@ -1,10 +1,10 @@
+import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/floating_nav_bar.dart';
 import '../widgets/zyra_floating_surface.dart';
 // LOCK 8 V3 / LOCK 15 V2: fictional Guardian presentation only. No service, RPC or member
 // authority. The admitted shell owns changes and the lifetime of callbacks.
 import 'package:flutter/material.dart';
-import '../theme/zyra_motion.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_preview_spacing.dart';
 import '../theme/zyra_text.dart';
@@ -13,6 +13,9 @@ import '../widgets/zyra_tab_title.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import '../widgets/zyra_state_widgets.dart';
 import '../widgets/zyra_profile_image.dart';
+import '../widgets/zyra_profile_details_page.dart';
+import '../widgets/zyra_browse_designs.dart' show ZyraBrowsePhotoBuilder;
+import 'dart:ui' as ui;
 import '../widgets/zyra_focus_dashboard.dart';
 import '../widgets/zyra_profiles_components.dart';
 import '../widgets/zyra_swipe_track.dart';
@@ -23,7 +26,6 @@ import '../widgets/zyra_photo_text_fade.dart';
 import 'zyra_one_journey_guardian_seeker.dart';
 import 'zyra_one_journey_guardian_seekers.dart';
 import 'zyra_one_journey_guardian_action.dart';
-import 'zyra_one_journey_monogram_presentation.dart';
 import 'zyra_guardian_family_preview.dart';
 import 'zyra_family_introduction_preview.dart';
 import 'zyra_view_request_draft_model.dart' show DraftProfile, draftProfiles;
@@ -43,6 +45,7 @@ class ZyraGuardianTabsSnapshot {
     this.seeker = 0,
     this.requestSeeker = 0,
     this.requestsSent = false,
+    this.requestsTab,
     this.connectReceived = false,
     this.networkIndex = 0,
     this.introduced = const {},
@@ -60,6 +63,7 @@ class ZyraGuardianTabsSnapshot {
   final ZyraGuardianConnection connection;
   final int hours, seeker, requestSeeker, networkIndex, reviewRevision;
   final bool requestsSent, connectReceived, attentionSeen;
+  final int? requestsTab;
   final Set<String> introduced, sent, consumedFocus;
   final int focusIndex;
   final DateTime? freePlaceInviteExpiresAt;
@@ -113,6 +117,10 @@ class ZyraGuardianTabsState {
     seeker = saved.seeker.clamp(0, 1);
     requestSeeker = saved.requestSeeker.clamp(0, 2);
     requestsSent = saved.requestsSent;
+    requestsTab = (saved.requestsTab ?? (saved.requestsSent ? 1 : 0)).clamp(
+      0,
+      2,
+    );
     connectReceived = saved.connectReceived;
     networkIndex = saved.networkIndex.clamp(0, network.length - 1);
     introduced.addAll(
@@ -168,6 +176,7 @@ class ZyraGuardianTabsState {
   late ZyraGuardianConnection connection;
   late int hours, seeker, requestSeeker, networkIndex, reviewRevision;
   late bool requestsSent, connectReceived, attentionSeen;
+  late int requestsTab;
   final introduced = <String>{}, sent = <String>{}, consumedFocus = <String>{};
   late int focusIndex;
   // Explicitly seeded Founder sample. Never inferred from linked Guardians.
@@ -212,6 +221,7 @@ class ZyraGuardianTabsState {
     seeker: seeker,
     requestSeeker: requestSeeker,
     requestsSent: requestsSent,
+    requestsTab: requestsTab,
     connectReceived: connectReceived,
     networkIndex: networkIndex,
     introduced: Set.unmodifiable(introduced),
@@ -364,21 +374,298 @@ class _GuardianJourneyPagerState extends State<ZyraGuardianJourneyPager> {
                         setState(() => _revision++);
                         widget.onAction('journey_open_${card.id}');
                       }, canAct: current),
-                      style: FilledButton.styleFrom(
-                        minimumSize: const Size(0, 42),
-                        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 16,
-                          vertical: 10,
+                      style: ZyraButtonStyle.defaultStyle(
+                        FilledButton.styleFrom(
+                          minimumSize: const Size(0, 42),
+                          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 16,
+                            vertical: 10,
+                          ),
+                          backgroundColor: ZyraColors.goldTextFill,
+                          foregroundColor: ZyraColors.foreground,
+                          textStyle: ZyraText.body(size: 14),
+                          shape: const StadiumBorder(),
                         ),
-                        backgroundColor: ZyraColors.goldTextFill,
-                        foregroundColor: ZyraColors.foreground,
-                        textStyle: ZyraText.body(size: 14),
-                        shape: const StadiumBorder(),
                       ),
                       child: const Text('Open Journey'),
                     ),
                   ],
+                ),
+              );
+            },
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// PF-8: the admitted caller owns families and actions. This pager owns only
+/// the photo page; family swipes use the same track as Profiles.
+class ZyraGuardianNetworkPager extends StatefulWidget {
+  const ZyraGuardianNetworkPager({
+    super.key,
+    required this.profiles,
+    required this.index,
+    required this.seekerId,
+    required this.seekerName,
+    required this.unverified,
+    required this.canAct,
+    required this.introduced,
+    required this.sent,
+    required this.onAction,
+    this.photoBuilder,
+    this.identity,
+  });
+  final List<SeekerProfile> profiles;
+  final int index;
+  final String seekerId, seekerName;
+  final bool unverified;
+  final bool Function() canAct;
+  final bool Function(String) introduced, sent;
+  final ValueChanged<String> onAction;
+  final ZyraBrowsePhotoBuilder? photoBuilder;
+  final Object? identity;
+
+  @override
+  State<ZyraGuardianNetworkPager> createState() => _GuardianNetworkPagerState();
+}
+
+class _GuardianNetworkPagerState extends State<ZyraGuardianNetworkPager> {
+  final _track = ZyraSwipeController();
+  int _photoPage = 0, _revision = 0;
+
+  @override
+  void didUpdateWidget(ZyraGuardianNetworkPager oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.index != widget.index ||
+        oldWidget.seekerId != widget.seekerId ||
+        !identical(oldWidget.identity, widget.identity) ||
+        oldWidget.unverified != widget.unverified ||
+        oldWidget.profiles.map((p) => (p.id, p.photos.join('|'))).join() !=
+            widget.profiles.map((p) => (p.id, p.photos.join('|'))).join()) {
+      _photoPage = 0;
+      _revision++;
+    }
+  }
+
+  Widget _photo(
+    BuildContext context,
+    String source, {
+    required double width,
+    required double height,
+    required Alignment alignment,
+    required Key key,
+  }) {
+    final rendered =
+        widget.photoBuilder?.call(
+          context,
+          source,
+          width: width,
+          height: height,
+          alignment: alignment,
+        ) ??
+        ZyraProfileImage(
+          source,
+          width: width,
+          height: height,
+          alignment: alignment,
+        );
+    return widget.unverified
+        ? ClipRect(
+            key: key,
+            child: ImageFiltered(
+              imageFilter: ui.ImageFilter.blur(sigmaX: 14, sigmaY: 14),
+              child: rendered,
+            ),
+          )
+        : KeyedSubtree(key: key, child: rendered);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final revision = ++_revision;
+    final identity = widget.identity;
+    final index = widget.index.clamp(0, widget.profiles.length - 1);
+    final selected = widget.profiles[index];
+    final page = _photoPage.clamp(0, selected.photos.length);
+    final feedback = context
+        .dependOnInheritedWidgetOfExactType<ZyraTapFeedback>();
+    var revoked = false;
+    bool current() {
+      if (revoked) return false;
+      if (!mounted ||
+          revision != _revision ||
+          !identical(identity, widget.identity) ||
+          !widget.canAct() ||
+          !(feedback?.canAct() ?? true)) {
+        revoked = true;
+        return false;
+      }
+      return true;
+    }
+
+    void photoPage(int target) {
+      if (!current() || _track.isMoving) return;
+      setState(() {
+        _photoPage = target;
+        _revision++;
+      });
+    }
+
+    void act(String kind, SeekerProfile profile) {
+      if (!current() || _track.isMoving || profile.id != selected.id) return;
+      widget.onAction('network_${kind}_${widget.seekerId}:${profile.id}');
+    }
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        SizedBox(
+          height: 24,
+          child: ZyraProfilesDots(
+            key: const ValueKey('guardian_network_photo_dots'),
+            count: selected.photos.length + 1,
+            index: page,
+            dotKey: (i) => ValueKey('guardian_network_photo_dot_$i'),
+            targetKey: (i) => ValueKey('guardian_network_photo_target_$i'),
+            canAct: current,
+            onSelected: photoPage,
+          ),
+        ),
+        const SizedBox(height: 3),
+        Expanded(
+          child: ZyraSwipeTrack(
+            key: const ValueKey('guardian_network_family_swipe'),
+            controller: _track,
+            index: index,
+            itemCount: widget.profiles.length,
+            motionIdentity: (
+              widget.seekerId,
+              widget.identity,
+              widget.profiles.map((p) => p.id).join(','),
+            ),
+            canAct: current,
+            onSettled: (target) {
+              if (!current() || target == index) return;
+              setState(() {
+                _photoPage = 0;
+                _revision++;
+              });
+              widget.onAction('network_select_${widget.profiles[target].id}');
+            },
+            itemBuilder: (context, family) {
+              final person = widget.profiles[family];
+              final personPage = family == index ? page : 0;
+              final projected = SeekerProfile(
+                id: person.id,
+                firstName: person.firstName,
+                surnameLine: widget.unverified ? null : person.surnameLine,
+                age: person.age,
+                city: widget.unverified ? 'Verify to see' : person.city,
+                photos: person.photos,
+                photoOne: person.photoOne,
+                gender: person.gender,
+                publicNationality: person.publicNationality,
+                publicEthnicity: person.publicEthnicity,
+                seekerPlan: person.seekerPlan,
+                mainGuardianRelationship: person.mainGuardianRelationship,
+              );
+              final sent = widget.sent(person.id);
+              final introduced = widget.introduced(person.id);
+              Widget button(
+                String label,
+                String kind, {
+                bool selected = false,
+              }) => zyraProfilesPill(
+                key: ValueKey('guardian_${kind}_confirm'),
+                label: label,
+                defaultAppearance: !selected,
+                primary: selected,
+                invitationSent: selected ? true : null,
+                onTap: () => act(kind, person),
+                minimumHeight: 48,
+              );
+              final actions = Column(
+                key: const ValueKey('tour_network_actions'),
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  button(
+                    widget.unverified
+                        ? 'Verify to connect'
+                        : sent
+                        ? 'Request sent'
+                        : 'Connect with Guardian',
+                    'connect',
+                    selected: sent,
+                  ),
+                  const SizedBox(height: 8),
+                  button(
+                    widget.unverified
+                        ? 'Verify to introduce'
+                        : introduced
+                        ? 'Introduced'
+                        : 'Introduce to ${widget.seekerName}',
+                    'introduce',
+                    selected: introduced,
+                  ),
+                ],
+              );
+              return ZyraFloatingSurface(
+                radius: 26,
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(26),
+                  child: GestureDetector(
+                    key: ValueKey('guardian_network_family_${person.id}'),
+                    behavior: HitTestBehavior.opaque,
+                    onTap: () {
+                      if (person.id == selected.id) {
+                        photoPage((page + 1) % (person.photos.length + 1));
+                      }
+                    },
+                    child: SizedBox.expand(
+                      child: personPage == 0
+                          ? ZyraProfileDetailsPage(
+                              profile: projected,
+                              fixedCard: true,
+                              locationLabel: 'TOWN',
+                              showCompatibility: false,
+                              mainGuardianDetail: false,
+                              showUnverifiedRing: false,
+                              requestAction: actions,
+                              firstPhoto: person.profilePhotoOne.isEmpty
+                                  ? null
+                                  : _photo(
+                                      context,
+                                      person.profilePhotoOne,
+                                      width:
+                                          ZyraProfileDetailsPage.photoSizeFor(
+                                            person.seekerPlan,
+                                          ),
+                                      height:
+                                          ZyraProfileDetailsPage.photoSizeFor(
+                                            person.seekerPlan,
+                                          ),
+                                      alignment:
+                                          ZyraProfileDetailsPage.photoAlignment,
+                                      key: ValueKey(
+                                        'guardian_network_initial_photo_${person.id}',
+                                      ),
+                                    ),
+                            )
+                          : _photo(
+                              context,
+                              person.photos[personPage - 1],
+                              width: double.infinity,
+                              height: double.infinity,
+                              alignment: Alignment.center,
+                              key: ValueKey(
+                                'guardian_network_full_photo_${person.id}_$personPage',
+                              ),
+                            ),
+                    ),
+                  ),
                 ),
               );
             },
@@ -412,6 +699,9 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     this.newJourneyRequestCount = 0,
     this.receivedJourneyRequests = const [],
     this.sentJourneyRequests = const [],
+    this.pastJourneyRequests = const [],
+    this.requestSeekerNames = const [],
+    this.endedJourneyCount = 0,
     this.tabClearance = false,
     this.canInteract,
     this.journeys = const [],
@@ -425,6 +715,9 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     this.madeIntroductions = const [],
     this.familyIntroductions,
     this.unverified = false,
+    this.networkProfiles,
+    this.networkPhotoBuilder,
+    this.pastSummariesShared = false,
   });
   final ZyraGuardianTabsState state;
   final String page, seekerGender, adamMembership;
@@ -434,12 +727,17 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
   final String? adamPhoto;
   final Offset adamAvatarAlignment;
   final bool linked, paid, adamMain;
-  final bool unverified;
+  final bool unverified, pastSummariesShared;
+  final List<SeekerProfile>? networkProfiles;
+  final ZyraBrowsePhotoBuilder? networkPhotoBuilder;
   final List<String> linkedSeekerNames;
   final List<ZyraFocusItem>? focusItems;
   final List<ZyraFocusItem> circleFocus;
   final int notificationCount, newJourneyRequestCount;
   final List<DraftProfile> receivedJourneyRequests, sentJourneyRequests;
+  final List<Widget> pastJourneyRequests;
+  final List<String> requestSeekerNames;
+  final int endedJourneyCount;
   final bool tabClearance;
   final bool Function()? canInteract;
   final List<ZyraGuardianJourneyCard> journeys;
@@ -561,36 +859,43 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
         textAlign: TextAlign.center,
         style: ZyraText.body(
           size: 13,
-          color: requestSent || (gold && !network)
-              ? ZyraColors.goldText
-              : ZyraColors.foreground,
+          color: requestSent ? ZyraColors.goldText : ZyraColors.foreground,
         ).copyWith(height: network ? 1.35 : 1.45),
       );
       final button = TextButton(
         key: ValueKey('guardian_$action'),
         onPressed: ZyraTapFeedback.onTap(context, () => onAction(action)),
-        style: TextButton.styleFrom(
-          padding: EdgeInsets.symmetric(
-            horizontal: network ? 10 : 14,
-            vertical: network ? 8 : 11,
-          ),
-          backgroundColor: quiet ? Colors.transparent : ZyraColors.surfaceFill,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(28),
-            side: quiet
-                ? BorderSide.none
-                : BorderSide(
-                    color: gold
-                        ? ZyraColors.journeyGold.withValues(alpha: .75)
-                        : ZyraColors.surfaceBorder,
-                  ),
-          ),
-        ),
+        style:
+            (quiet || requestSent
+            ? (ButtonStyle style) => style
+            : ZyraButtonStyle.defaultStyle)(
+              TextButton.styleFrom(
+                padding: EdgeInsets.symmetric(
+                  horizontal: network ? 10 : 14,
+                  vertical: network ? 8 : 11,
+                ),
+                backgroundColor: quiet
+                    ? Colors.transparent
+                    : ZyraColors.surfaceFill,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(28),
+                  side: quiet
+                      ? BorderSide.none
+                      : BorderSide(
+                          color: gold
+                              ? ZyraColors.journeyGold.withValues(alpha: .75)
+                              : ZyraColors.surfaceBorder,
+                        ),
+                ),
+              ),
+            ),
         child: network ? _networkLabel(text) : text,
       );
       return ConstrainedBox(
         constraints: BoxConstraints(minHeight: network ? 52 : 46),
-        child: quiet ? button : ZyraFloatingSurface(radius: 28, child: button),
+        child: requestSent
+            ? ZyraFloatingSurface(radius: 28, child: button)
+            : button,
       );
     },
   );
@@ -669,8 +974,9 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     Widget title, {
     Widget? trailing,
     CrossAxisAlignment alignment = CrossAxisAlignment.center,
+    double bottomGap = 20,
   }) => Padding(
-    padding: const EdgeInsets.only(bottom: 20),
+    padding: EdgeInsets.only(bottom: bottomGap),
     child: Row(
       crossAxisAlignment: alignment,
       children: [
@@ -683,41 +989,50 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     String label,
     String action, {
     bool chevron = true,
+    bool enabled = true,
     IconData? icon,
   }) => Builder(
-    builder: (context) => GestureDetector(
-      key: ValueKey('guardian_$action'),
-      behavior: HitTestBehavior.opaque,
-      onTap: ZyraTapFeedback.onTap(context, () => onAction(action)),
-      child: ZyraFloatingSurface(
-        radius: 22,
-        child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 7),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(22),
-            border: Border.all(color: ZyraColors.surfaceBorder),
-          ),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              if (icon != null) ...[
-                Icon(icon, size: 14, color: ZyraColors.foreground),
-                const SizedBox(width: 4),
+    builder: (context) {
+      final switchable =
+          enabled && (action != 'seeker' || linkedSeekerNames.length > 1);
+      final text = label.replaceFirst(RegExp(r'^for '), '');
+      return GestureDetector(
+        key: ValueKey('guardian_$action'),
+        behavior: HitTestBehavior.opaque,
+        onTap: switchable
+            ? ZyraTapFeedback.onTap(context, () => onAction(action))
+            : null,
+        child: ZyraFloatingSurface(
+          radius: 22,
+          child: Container(
+            constraints: const BoxConstraints(minHeight: 38),
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 7),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(22),
+              border: Border.all(color: ZyraColors.surfaceBorder),
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                if (icon != null) ...[
+                  Icon(icon, size: 14, color: ZyraColors.foreground),
+                  const SizedBox(width: 4),
+                ],
+                _text(text, size: 14),
+                if (chevron && switchable) ...[
+                  const SizedBox(width: 4),
+                  CustomPaint(
+                    key: const ValueKey('guardian_seeker_chevron'),
+                    size: const Size(12, 12),
+                    painter: _GuardianGlyphPainter(check: false),
+                  ),
+                ],
               ],
-              _text(label, size: 12),
-              if (chevron) ...[
-                const SizedBox(width: 4),
-                CustomPaint(
-                  key: const ValueKey('guardian_seeker_chevron'),
-                  size: const Size(12, 12),
-                  painter: _GuardianGlyphPainter(check: false),
-                ),
-              ],
-            ],
+            ),
           ),
         ),
-      ),
-    ),
+      );
+    },
   );
   Widget _photo(String id) => ClipOval(
     child: ZyraAvatarImage(
@@ -747,7 +1062,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                   style: TextButton.styleFrom(
                     minimumSize: const Size(0, 42),
                     padding: const EdgeInsets.symmetric(
-                      horizontal: 16,
+                      horizontal: 8,
                       vertical: 10,
                     ),
                     tapTargetSize: MaterialTapTargetSize.shrinkWrap,
@@ -978,6 +1293,13 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
           onTap: () => onAction(paid ? 'quick_introductions' : 'membership'),
         ),
         ZyraFocusTile(
+          id: 'guardian_ended',
+          label: 'Ended Journeys',
+          status: endedJourneyCount == 0 ? 'None' : '$endedJourneyCount ended',
+          icon: Icons.history,
+          onTap: () => onAction('quick_ended'),
+        ),
+        ZyraFocusTile(
           id: 'guardian_notifications',
           label: 'Notifications',
           status: notificationCount > 0
@@ -992,7 +1314,14 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
   }
 
   Widget _requests() {
-    final requests = state.requestsSent
+    final eligible = linked && requestSeekerNames.isNotEmpty;
+    final seeker = eligible
+        ? requestSeekerNames[state.requestSeeker.clamp(
+            0,
+            requestSeekerNames.length - 1,
+          )]
+        : null;
+    final requests = state.requestsTab == 1
         ? sentJourneyRequests
         : receivedJourneyRequests;
     return _viewport(
@@ -1001,21 +1330,36 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
         children: [
           _header(
             ZyraDeveloperTitle(child: _title('Journey requests')),
-            trailing: _switcher(
-              const [
-                'All Seekers',
-                'for Adam',
-                'for Yusuf',
-              ][state.requestSeeker],
-              'request_seeker',
-            ),
+            trailing: seeker == null
+                ? null
+                : _switcher(
+                    seeker,
+                    'request_seeker',
+                    enabled: requestSeekerNames.length > 1,
+                  ),
           ),
           _segments(
-            const ['Received', 'Sent'],
-            state.requestsSent ? 1 : 0,
+            const ['Received', 'Sent', 'Past'],
+            state.requestsTab,
             'requests_tab_',
           ),
-          if (linked && adamMain && state.requestSeeker != 2) ...[
+          if (!eligible)
+            _text('Main Guardian only', muted: true)
+          else if (state.requestsTab == 2) ...[
+            if (pastJourneyRequests.isEmpty)
+              const ZyraRequestActivityEmpty(
+                icon: Icons.history_outlined,
+                title: 'No past requests.',
+                message:
+                    'Requests that were declined, expired or cancelled stay here.',
+              )
+            else
+              for (final (i, row) in pastJourneyRequests.indexed) ...[
+                if (i > 0)
+                  const SizedBox(height: ZyraPreviewSpacing.cardToCard),
+                row,
+              ],
+          ] else ...[
             for (final (i, person) in requests.indexed) ...[
               if (i > 0) const SizedBox(height: ZyraPreviewSpacing.cardToCard),
               _box(
@@ -1033,10 +1377,6 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                               size: 18,
                               color: ZyraColors.foreground,
                             ).copyWith(height: 1.45),
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            semanticsLabel:
-                                '${person.firstName} ${person.surname}'.trim(),
                           ),
                           _text(
                             '${person.age} · ${person.city}',
@@ -1044,9 +1384,9 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                             muted: true,
                           ),
                           _text(
-                            state.requestsSent
-                                ? 'Adam is waiting for a response'
-                                : 'Journey request to Adam',
+                            state.requestsTab == 1
+                                ? '$seeker is waiting for a response'
+                                : 'Journey request to $seeker',
                             size: 12,
                             gold: true,
                           ),
@@ -1059,21 +1399,20 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
             ],
             if (requests.isEmpty)
               _text(
-                state.requestsSent
+                state.requestsTab == 1
                     ? 'No sent requests yet.'
                     : 'No received requests yet.',
                 muted: true,
-              )
-            else ...[
-              const SizedBox(height: 10),
-              _text(
-                'You see these as their Main Guardian. Each Seeker decides on their own requests.',
-                size: 12,
-                muted: true,
               ),
-            ],
-          ] else
-            _text('Main Guardian only', muted: true),
+          ],
+          if (eligible) ...[
+            const SizedBox(height: 10),
+            _text(
+              'You see these as their Main Guardian. Each Seeker decides on their own requests.',
+              size: 12,
+              muted: true,
+            ),
+          ],
         ],
       ),
     );
@@ -1509,33 +1848,6 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     );
   }
 
-  Widget _networkArrow(bool forward) => Builder(
-    builder: (context) {
-      final enabled = forward ? state.canNext : state.canPrevious;
-      return SizedBox.square(
-        dimension: 52,
-        child: IconButton(
-          key: ValueKey(forward ? 'guardian_next' : 'guardian_previous'),
-          onPressed: ZyraTapFeedback.onTap(
-            context,
-            enabled ? () => onAction(forward ? 'next' : 'previous') : null,
-          ),
-          style: IconButton.styleFrom(
-            backgroundColor: ZyraColors.surfaceFill,
-            shape: CircleBorder(
-              side: BorderSide(color: ZyraColors.surfaceBorder),
-            ),
-          ),
-          icon: Icon(
-            forward ? Icons.chevron_right_rounded : Icons.chevron_left_rounded,
-            size: 20,
-            color: enabled ? ZyraColors.journeyGold : ZyraColors.ink(.28),
-          ),
-        ),
-      );
-    },
-  );
-
   // Line119: the membership gate is a full-page presentation. The shell owns
   // linked names and the existing membership action; this grants no access.
   Widget _lockedNetwork(BuildContext context) {
@@ -1683,18 +1995,20 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                               context,
                               () => onAction('membership'),
                             ),
-                            style: TextButton.styleFrom(
-                              minimumSize: const Size(double.infinity, 52),
-                              backgroundColor: ZyraColors.primaryAction,
-                              shape: const StadiumBorder(),
-                              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                            style: ZyraButtonStyle.defaultStyle(
+                              TextButton.styleFrom(
+                                minimumSize: const Size(double.infinity, 52),
+                                backgroundColor: ZyraColors.primaryAction,
+                                shape: const StadiumBorder(),
+                                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                              ),
                             ),
                             child: Text(
                               'View Guardian One',
                               style: ZyraText.body(
                                 size: 14,
                                 color: ZyraColors.onPrimaryAction,
-                              ).copyWith(fontWeight: FontWeight.w500),
+                              ).copyWith(fontWeight: FontWeight.w400),
                             ),
                           ),
                         ],
@@ -1709,6 +2023,28 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
       ),
     );
   }
+
+  List<SeekerProfile> get _networkPeople =>
+      networkProfiles ??
+      [
+        for (final candidate in ZyraGuardianTabsState.network)
+          for (final person in draftProfiles.where(
+            (p) => p.id == 'draft-${candidate.id}',
+          ))
+            SeekerProfile(
+              id: person.id,
+              firstName: person.firstName,
+              surnameLine: person.surname,
+              age: person.age,
+              city: person.city,
+              photos: [?photoFor(candidate.id)],
+              gender: 'female',
+              seekerPlan: person.seekerOne ? ZyraPlan.one : ZyraPlan.basic,
+              mainGuardianRelationship: 'Father',
+              publicNationality: null,
+              publicEthnicity: null,
+            ),
+      ];
 
   Widget _network(BuildContext context) {
     if (!paid && !unverified) return _lockedNetwork(context);
@@ -1730,15 +2066,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
         bottom: bottom,
       );
     }
-    final largerText = MediaQuery.textScalerOf(context).scale(14) > 14;
-    final person = ZyraGuardianTabsState.network[state.networkIndex];
-    final requestSent = familyIntroductions != null
-        ? _sentFamilyIntroductions.any(
-            (row) =>
-                row.senderSeekerId == _networkSeekerId &&
-                row.receiverSeekerId == 'draft-${person.id}',
-          )
-        : state.sent.contains(person.id);
+    final people = _networkPeople;
     return _viewport(
       Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1746,128 +2074,41 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
           _header(
             _networkTitle(),
             alignment: CrossAxisAlignment.start,
+            bottomGap: 2,
             trailing: KeyedSubtree(
               key: const ValueKey('tour_network_seeker'),
-              child: _switcher('for ${state.seekerName}', 'seeker'),
+              child: _switcher(state.seekerName, 'seeker'),
             ),
           ),
           Expanded(
-            child: SizedBox(
-              key: const ValueKey('guardian-network-card'),
-              child: _box(
-                LayoutBuilder(
-                  builder: (context, constraints) => SingleChildScrollView(
-                    key: const ValueKey('guardian-network-card-scroll'),
-                    physics: largerText
-                        ? ZyraMotion.fixedCardScrollPhysics
-                        : const NeverScrollableScrollPhysics(),
-                    child: ConstrainedBox(
-                      constraints: BoxConstraints(
-                        minHeight: constraints.maxHeight,
-                      ),
-                      child: Center(
-                        child: Padding(
-                          padding: const EdgeInsets.symmetric(horizontal: 24),
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              ZyraGoldRingMonogram(
-                                key: const ValueKey(
-                                  'guardian_network_monogram',
-                                ),
-                                name: person.name[0],
-                                size: 110,
-                                fontSize: 52,
-                                textScaler: TextScaler.noScaling,
-                              ),
-                              const SizedBox(height: 20),
-                              _title(
-                                '${person.name[0]}., ${person.age}',
-                                size: 34,
-                              ),
-                              _text(
-                                unverified
-                                    ? 'Verify to see the town'
-                                    : person.city,
-                                size: 20,
-                              ),
-                              const SizedBox(height: 18),
-                              _info(
-                                'Main Guardian',
-                                'Father · Verified',
-                                valueWidget: Text.rich(
-                                  TextSpan(
-                                    children: [
-                                      const TextSpan(text: 'Father · '),
-                                      WidgetSpan(
-                                        alignment: PlaceholderAlignment.middle,
-                                        child: CustomPaint(
-                                          key: const ValueKey(
-                                            'guardian_network_verified_check',
-                                          ),
-                                          size: const Size(14, 14),
-                                          painter: _GuardianGlyphPainter(
-                                            check: true,
-                                          ),
-                                        ),
-                                      ),
-                                      const TextSpan(text: ' Verified'),
-                                    ],
-                                  ),
-                                  style: ZyraText.body(
-                                    size: 14,
-                                    color: ZyraColors.foreground,
-                                  ).copyWith(height: 1.45),
-                                ),
-                              ),
-                              _info('Nationality', 'British'),
-                              _info('Ethnicity', 'Mixed'),
-                            ],
-                          ),
-                        ),
-                      ),
+            child: people.isEmpty
+                ? const ZyraEmptyState(
+                    icon: Icons.groups_outlined,
+                    message: 'No profiles to view right now.',
+                  )
+                : ZyraGuardianNetworkPager(
+                    profiles: people,
+                    index: state.networkIndex,
+                    seekerId: _networkSeekerId,
+                    seekerName: state.seekerName,
+                    identity: journeyIdentity,
+                    unverified: unverified,
+                    canAct: canInteract ?? () => true,
+                    photoBuilder: networkPhotoBuilder,
+                    introduced: (familyId) => state.introduced.contains(
+                      '${state.seekerName.toLowerCase()}:${familyId.replaceFirst('draft-', '')}',
                     ),
+                    sent: (familyId) => familyIntroductions != null
+                        ? _sentFamilyIntroductions.any(
+                            (row) =>
+                                row.senderSeekerId == _networkSeekerId &&
+                                row.receiverSeekerId == familyId,
+                          )
+                        : state.sent.contains(
+                            familyId.replaceFirst('draft-', ''),
+                          ),
+                    onAction: onAction,
                   ),
-                ),
-              ),
-            ),
-          ),
-          const SizedBox(height: ZyraPreviewSpacing.cardToPill),
-          Row(
-            key: const ValueKey('tour_network_actions'),
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              _networkArrow(false),
-              const SizedBox(width: 10),
-              Expanded(
-                child: _button(
-                  unverified
-                      ? 'Verify to introduce'
-                      : state.introducedForCurrent()
-                      ? 'Introduced'
-                      : 'Introduce to\n${state.seekerName}',
-                  'introduce_confirm',
-                  gold: true,
-                  network: true,
-                ),
-              ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: _button(
-                  unverified
-                      ? 'Verify to connect'
-                      : requestSent
-                      ? 'Request sent'
-                      : 'Connect with\nGuardian',
-                  'connect_confirm',
-                  gold: true,
-                  network: true,
-                  requestSent: requestSent,
-                ),
-              ),
-              const SizedBox(width: 10),
-              _networkArrow(true),
-            ],
           ),
           SizedBox(height: bottom),
         ],
@@ -1876,49 +2117,30 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     );
   }
 
-  Widget _info(
-    String name,
-    String value, {
-    bool rule = true,
-    Widget? valueWidget,
-  }) => Container(
-    padding: EdgeInsets.symmetric(vertical: rule ? 15 : 10),
-    decoration: rule
-        ? BoxDecoration(
-            border: Border(top: BorderSide(color: ZyraColors.surfaceBorder)),
-          )
-        : null,
-    child: Builder(
-      builder: (context) {
-        final constrained =
-            MediaQuery.textScalerOf(context).scale(14) > 14 ||
-            MediaQuery.sizeOf(context).width < 360;
-        return Row(
-          children: [
-            if (constrained)
-              Expanded(child: _text(name, size: 14, muted: true))
-            else
-              _text(name, size: 14, muted: true),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Align(
-                alignment: Alignment.centerRight,
-                child: valueWidget ?? _text(value, size: 14),
-              ),
-            ),
-          ],
-        );
-      },
-    ),
-  );
   Widget _confirm(bool introduction) {
-    final person = ZyraGuardianTabsState.network[state.networkIndex];
+    final people = _networkPeople;
+    if (people.isEmpty) return const SizedBox.shrink();
+    final person = people[state.networkIndex.clamp(0, people.length - 1)];
+    final candidateId = person.id;
+    final seekerId = _networkSeekerId;
     return ZyraGuardianActionPage(
       introduction: introduction,
-      personName: person.name,
+      personName: person.firstName,
+      personPhoto: person.profilePhotoOne.isEmpty
+          ? null
+          : person.profilePhotoOne,
+      photoBuilder: networkPhotoBuilder,
+      unverified: unverified,
       seekerName: state.seekerName,
       seekerGender: seekerGender,
-      onAction: onAction,
+      canAct: canInteract,
+      onAction: (action) => onAction(
+        action == 'introduce_send'
+            ? 'introduce_$seekerId:$candidateId'
+            : action == 'connect_send'
+            ? 'connect_$seekerId:$candidateId'
+            : action,
+      ),
       familyIntroduction: familyIntroductions != null && !introduction,
       ownMainGuardian: state.main && adamMain,
     );
@@ -1979,19 +2201,6 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                 message: 'No current Journey',
               ),
             ),
-          SizedBox(
-            height: linked && journeys.isNotEmpty
-                ? ZyraPreviewSpacing.cardToCard
-                : 10,
-          ),
-          if (linked)
-            _tile(
-              'Ended Journeys',
-              'Only what ${state.seekerName} shares with you',
-              Icons.history_outlined,
-              'ended',
-              bottomGap: 0,
-            ),
         ],
       ),
     ),
@@ -2003,11 +2212,14 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     adamMain: adamMain,
     adamMembership: adamMembership,
     adamJourney: currentSeekerJourney,
+    adamPhoto: adamPhoto,
+    adamAvatarAlignment: adamAvatarAlignment,
     identity: journeyIdentity,
     canAct: canInteract ?? () => true,
     onAction: onAction,
   );
   Widget _seeker() => ZyraGuardianSeekerPage(
+    pastSummariesShared: pastSummariesShared,
     name: state.seekerName,
     photo: state.main ? adamPhoto : null,
     avatarAlignment: state.main ? adamAvatarAlignment : Offset.zero,
@@ -2401,10 +2613,12 @@ class ZyraGuardianChatOptions extends StatelessWidget {
               gold: true,
               child: FilledButton(
                 key: const ValueKey('guardian_chat_options_done'),
-                style: FilledButton.styleFrom(
-                  backgroundColor: ZyraColors.actionFill,
-                  foregroundColor: ZyraColors.onAction,
-                  minimumSize: const Size.fromHeight(46),
+                style: ZyraButtonStyle.defaultStyle(
+                  FilledButton.styleFrom(
+                    backgroundColor: ZyraColors.actionFill,
+                    foregroundColor: ZyraColors.onAction,
+                    minimumSize: const Size.fromHeight(46),
+                  ),
                 ),
                 onPressed: ZyraTapFeedback.onTap(context, onDone),
                 child: const Text('Done'),

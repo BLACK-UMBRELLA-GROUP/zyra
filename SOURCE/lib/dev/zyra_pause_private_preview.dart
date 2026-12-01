@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -374,14 +375,16 @@ class ZyraPausePrivatePreview extends StatelessWidget {
         child: FilledButton(
           key: const ValueKey('pause_private_action'),
           onPressed: ZyraTapFeedback.onTap(context, onTap),
-          style: FilledButton.styleFrom(
-            minimumSize: const Size.fromHeight(52),
-            backgroundColor: ZyraColors.actionFill,
-            foregroundColor: ZyraColors.onAction,
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-            shape: const StadiumBorder(),
-            side: BorderSide.none,
-            tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+          style: ZyraButtonStyle.defaultStyle(
+            FilledButton.styleFrom(
+              minimumSize: const Size.fromHeight(52),
+              backgroundColor: ZyraColors.ivoryTop,
+              foregroundColor: ZyraColors.onAction,
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+              shape: const StadiumBorder(),
+              side: BorderSide.none,
+              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+            ),
           ),
           child: Text(
             label,
@@ -389,7 +392,7 @@ class ZyraPausePrivatePreview extends StatelessWidget {
             style: ZyraText.button(size: 14, color: ZyraColors.onAction)
                 .copyWith(
                   letterSpacing: 0,
-                  fontWeight: FontWeight.w500,
+                  fontWeight: FontWeight.w400,
                   height: 1.45,
                 ),
           ),
@@ -461,17 +464,19 @@ class ZyraPausedProfilesCard extends StatelessWidget {
                   child: FilledButton(
                     key: const ValueKey('paused_profiles_show_again'),
                     onPressed: ZyraTapFeedback.onTap(context, onShowProfile),
-                    style: FilledButton.styleFrom(
-                      minimumSize: const Size.fromHeight(50),
-                      side: BorderSide.none,
-                      backgroundColor: ZyraColors.actionFill,
-                      foregroundColor: ZyraColors.onAction,
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 16,
-                        vertical: 14,
+                    style: ZyraButtonStyle.defaultStyle(
+                      FilledButton.styleFrom(
+                        minimumSize: const Size.fromHeight(50),
+                        side: BorderSide.none,
+                        backgroundColor: ZyraColors.ivoryTop,
+                        foregroundColor: ZyraColors.onAction,
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 16,
+                          vertical: 14,
+                        ),
+                        shape: const StadiumBorder(),
+                        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                       ),
-                      shape: const StadiumBorder(),
-                      tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                     ),
                     child: Text(
                       'Show my profile again',
@@ -479,7 +484,7 @@ class ZyraPausedProfilesCard extends StatelessWidget {
                       style: ZyraText.button(
                         size: 14,
                         color: ZyraColors.onAction,
-                      ).copyWith(fontWeight: FontWeight.w500, height: 1.45),
+                      ).copyWith(fontWeight: FontWeight.w400, height: 1.45),
                     ),
                   ),
                 ),

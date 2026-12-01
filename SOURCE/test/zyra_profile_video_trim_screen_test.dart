@@ -63,7 +63,7 @@ void main() {
       expect(tester.getSize(window).width, closeTo(rect.width * 10 / 32, .001));
       expect(tester.getRect(window).left, rect.left);
       expect(find.byType(Image), findsNWidgets(10));
-      expect(find.text('No sound'), findsOneWidget);
+      expect(find.text('No sound'), findsNothing);
       expect(find.text('0:00 – 0:10'), findsOneWidget);
       expect(find.text('Video 0:32'), findsOneWidget);
       expect(range, (Duration.zero, const Duration(seconds: 10), true));

@@ -2198,7 +2198,18 @@ void main() {
         await tap(tester, _key('dev_done'));
       }
       await settle(tester);
-      expect(find.text('Verify to see the town'), findsOneWidget);
+      expect(find.text('Verify to see'), findsOneWidget);
+      expect(find.text('London'), findsNothing);
+      final network = tester.widget<ZyraGuardianTabsPresentation>(
+        find.byType(ZyraGuardianTabsPresentation),
+      );
+      expect(network.unverified, isTrue);
+      if (network.networkProfiles?.any((p) => p.photos.isNotEmpty) == true) {
+        expect(find.byType(ImageFiltered), findsWidgets);
+      } else {
+        // Missing client photos use the approved no-photo avatar.
+        expect(find.byType(Image), findsNothing);
+      }
       expect(find.byType(ZyraGuardianTabsPresentation), findsOneWidget);
       await capture(tester, 's34_unverified__guardian_network');
       await previewTab(tester, 3);
@@ -2208,7 +2219,16 @@ void main() {
           )
           .onAction('seeker_0');
       await settle(tester);
-      expect(find.text('Verify to see the town'), findsOneWidget);
+      expect(find.text('Verify to see'), findsOneWidget);
+      expect(find.text('London'), findsNothing);
+      expect(
+        tester
+            .widget<ZyraGuardianTabsPresentation>(
+              find.byType(ZyraGuardianTabsPresentation),
+            )
+            .unverified,
+        isTrue,
+      );
       expect(find.byType(ZyraGuardianTabsPresentation), findsOneWidget);
       await dispose(tester);
     },
@@ -2645,7 +2665,9 @@ void main() {
       final pillBounds = tester.getRect(pill);
       expect(pillBounds.center.dx, closeTo(nameBounds.center.dx, .02));
       expect(pillBounds.top - nameBounds.bottom, closeTo(7, .02));
-      final container = tester.widget<Container>(pill);
+      final container = tester.widget<Container>(
+        find.descendant(of: pill, matching: find.byType(Container)).first,
+      );
       expect(
         container.padding,
         const EdgeInsets.symmetric(horizontal: 8, vertical: 3),

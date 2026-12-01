@@ -191,17 +191,16 @@ void main() {
       final cardBounds = tester.getRect(_card('main'));
       expect(ctaBounds.left, closeTo(cardBounds.left, .1));
       expect(ctaBounds.right, closeTo(cardBounds.right, .1));
-      final goldFill = find.descendant(
+      final defaultFill = find.descendant(
         of: _continue,
         matching: find.byWidgetPredicate(
           (widget) =>
               widget is Container &&
               widget.decoration is BoxDecoration &&
-              (widget.decoration as BoxDecoration).color ==
-                  ZyraColors.goldTextFill,
+              (widget.decoration as BoxDecoration).color == ZyraColors.ivoryTop,
         ),
       );
-      expect(goldFill, findsOneWidget);
+      expect(defaultFill, findsOneWidget);
       await tester.tap(_continue);
       await tester.pump();
       expect(continued, 1);

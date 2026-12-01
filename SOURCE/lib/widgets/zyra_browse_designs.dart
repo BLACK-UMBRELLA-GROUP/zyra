@@ -1440,7 +1440,7 @@ class _BrowsePhotoPagerState extends State<_BrowsePhotoPager>
           ? 'Profile details'
           : widget.profileVideo != null &&
                 widget.selectedIndex == widget.photoCount - 1
-          ? 'Video · no sound'
+          ? 'Video'
           : widget.photoSources.isEmpty
           ? 'No photos available'
           : 'Photo ${widget.selectedIndex} of ${widget.photoSources.length}',

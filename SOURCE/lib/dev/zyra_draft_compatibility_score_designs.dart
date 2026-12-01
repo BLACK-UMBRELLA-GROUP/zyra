@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -549,11 +550,13 @@ class _ZyraCompatibilityScoreReaderState
               primary,
               canAct: gate.canAct,
             ),
-            style: FilledButton.styleFrom(
-              minimumSize: const Size.fromHeight(48),
-              backgroundColor: ZyraColors.goldTextFill,
-              foregroundColor: ZyraColors.onPrimaryAction,
-              shape: const StadiumBorder(),
+            style: ZyraButtonStyle.defaultStyle(
+              FilledButton.styleFrom(
+                minimumSize: const Size.fromHeight(48),
+                backgroundColor: ZyraColors.ivoryTop,
+                foregroundColor: ZyraColors.onPrimaryAction,
+                shape: const StadiumBorder(),
+              ),
             ),
             child: Text(
               gate.guardian

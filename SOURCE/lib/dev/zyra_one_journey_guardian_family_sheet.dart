@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
 import '../data/zyra_membership_catalog.dart';
@@ -455,12 +456,14 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
             return;
         }
       }),
-      style: FilledButton.styleFrom(
-        minimumSize: const Size(double.infinity, 46),
-        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
-        backgroundColor: ZyraColors.goldTextFill,
-        foregroundColor: ZyraColors.espresso,
-        shape: const StadiumBorder(),
+      style: ZyraButtonStyle.defaultStyle(
+        FilledButton.styleFrom(
+          minimumSize: const Size(double.infinity, 46),
+          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
+          backgroundColor: ZyraColors.ivoryTop,
+          foregroundColor: ZyraColors.espresso,
+          shape: const StadiumBorder(),
+        ),
       ),
       child: Text(
         switch (_step) {

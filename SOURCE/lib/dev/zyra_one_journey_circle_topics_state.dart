@@ -342,7 +342,8 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
                 loading: _loading,
                 available: _available,
                 pastSelected: _topicsPast,
-                showPast: past.isNotEmpty,
+                showPast: topics.hasPastJourneys || past.isNotEmpty,
+                pastShared: topics.pastShared,
                 mainUnread: main.unreadCount,
                 mainMuted: main.muted,
                 unreadDividerId: _topicUnreadDivider?.messageId,
@@ -790,11 +791,13 @@ class _CircleTopicsMenu extends StatelessWidget {
             child: FilledButton(
               key: const ValueKey('circle_topics_done'),
               onPressed: bind(context, onDone),
-              style: FilledButton.styleFrom(
-                backgroundColor: ZyraColors.primaryAction,
-                foregroundColor: ZyraColors.foreground,
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(24),
+              style: ZyraButtonStyle.defaultStyle(
+                FilledButton.styleFrom(
+                  backgroundColor: ZyraColors.ivoryTop,
+                  foregroundColor: ZyraColors.foreground,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(24),
+                  ),
                 ),
               ),
               child: Text('Done', style: ZyraText.button(size: 14)),

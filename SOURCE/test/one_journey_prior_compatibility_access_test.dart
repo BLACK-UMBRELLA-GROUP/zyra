@@ -178,17 +178,8 @@ ZyraDraftCompatibilityPresentation _result(WidgetTester tester) =>
 
 Future<void> _openBrowseCompatibility(WidgetTester tester) async {
   expect(find.byType(ZyraOneJourneyBrowseDesigns), findsOneWidget);
-  await _press(tester, 'concept_browse_menu');
-  final menu = find.byType(ZyraShellNavigation);
-  expect(menu, findsOneWidget);
-  final navigation = tester.widget<ZyraShellNavigation>(menu);
-  final item = navigation.items.firstWhere(
-    (item) => item.label == 'Compatibility score',
-  );
-  final icon = find.descendant(of: menu, matching: find.byIcon(item.icon));
-  expect(icon, findsOneWidget);
-  await tester.tapAt(tester.getCenter(icon));
-  await tester.pumpAndSettle();
+  // PF-10 retires the menu item; the approved card row still owns this route.
+  await _press(tester, 'profile-detail-compatibility-row');
   expect(find.byType(ZyraDraftCompatibilityPresentation), findsOneWidget);
   expect(tester.takeException(), isNull);
 }

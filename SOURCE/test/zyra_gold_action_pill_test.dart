@@ -54,7 +54,7 @@ void main() {
     await tester.pump();
   }
 
-  testWidgets('preserves the LOCK14 V4 readable gold button contract', (
+  testWidgets('uses the PF17 ivory action and readable espresso label', (
     tester,
   ) async {
     await pumpPill(tester, onPressed: () {});
@@ -63,8 +63,8 @@ void main() {
     final decoration = ink.decoration! as BoxDecoration;
     final border = decoration.border! as Border;
 
-    expect(decoration.color, ZyraColors.goldTextFill);
-    expect(border.top.color, ZyraColors.espresso.withValues(alpha: 0.48));
+    expect(decoration.color, ZyraColors.ivoryTop);
+    expect(border.top.color, ZyraColors.journeyGold.withValues(alpha: .6));
     expect(
       tester.widget<Text>(find.text('Unlock Compatibility+')).style!.color,
       ZyraColors.espresso,

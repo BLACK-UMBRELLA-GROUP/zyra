@@ -214,8 +214,8 @@ const zyraGuardianTourSteps = <ZyraFirstTourStep>[
   ),
   ZyraFirstTourStep(
     tab: 3,
-    title: 'Talk and invite',
-    body: 'Chat in the Guardian Circle, or tap + to invite a Seeker.',
+    title: 'Invite',
+    body: 'Tap + to invite another Seeker.',
     targetKey: 'tour_seekers_actions',
   ),
   ZyraFirstTourStep(

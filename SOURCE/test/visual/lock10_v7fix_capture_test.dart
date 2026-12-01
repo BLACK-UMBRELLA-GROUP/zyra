@@ -47,7 +47,7 @@ Future<void> _filters(BaselineHarness h) async {
     h.tester.getCenter(
       find.descendant(
         of: _key('concept_browse_options_navigation'),
-        matching: _key('floating-nav-item-3'),
+        matching: _key('floating-nav-item-2'),
       ),
     ),
   );

@@ -59,7 +59,7 @@ void main() {
             await h.tap('concept_browse_menu');
             final target = find.descendant(
               of: _key('concept_browse_options_navigation'),
-              matching: _key('floating-nav-item-1'),
+              matching: _key('floating-nav-item-0'),
             );
             await t.tapAt(t.getCenter(target));
             await h.flush();

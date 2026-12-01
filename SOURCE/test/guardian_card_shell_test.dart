@@ -92,8 +92,11 @@ void main() {
           clock: () => DateTime.utc(2026, 10, 29, 12),
         )..seedJourneys(2),
       );
-      await h.tap('guardian-card-history-$_hassan');
-      expect(h.latest.guardianHistory[_hassan], isTrue);
+      expect(
+        find.byKey(const ValueKey('guardian-card-history-$_hassan')),
+        findsNothing,
+      );
+      expect(find.text('Always shared'), findsOneWidget);
       expect(find.text('MAIN GUARDIAN'), findsOneWidget);
       expect(find.text('JOURNEY ACCESS'), findsOneWidget);
       await swipeGuardianCard(t);

@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_developer_title.dart';
 import 'package:flutter/material.dart';
 
@@ -235,16 +236,21 @@ class _ZyraDraftCompatibilityStorePresentationState
                     _previewNotice("Purchasing isn't available yet.");
                   }
                 : null,
-            style: FilledButton.styleFrom(
-              minimumSize: const Size(44, 48),
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-              foregroundColor: ZyraColors.onPrimaryAction,
-              backgroundColor: ZyraColors.goldTextFill,
-              disabledForegroundColor: ZyraColors.onPrimaryAction,
-              disabledBackgroundColor: ZyraColors.goldTextFill,
-              side: BorderSide.none,
-              shape: const StadiumBorder(),
-              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+            style: ZyraButtonStyle.defaultStyle(
+              FilledButton.styleFrom(
+                minimumSize: const Size(44, 48),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 10,
+                ),
+                foregroundColor: ZyraColors.onPrimaryAction,
+                backgroundColor: ZyraColors.ivoryTop,
+                disabledForegroundColor: ZyraColors.onPrimaryAction,
+                disabledBackgroundColor: ZyraColors.ivoryTop,
+                side: BorderSide.none,
+                shape: const StadiumBorder(),
+                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+              ),
             ),
             child: Text(
               'Continue',

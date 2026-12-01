@@ -948,6 +948,7 @@ class BaselineHarness {
 
   Future<void> mount({
     bool guardian = false,
+    Widget Function(Widget shell)? shellWrapper,
     int tab = 0,
     List<String> pages = const [],
     String? personId = 'draft-sara',
@@ -1000,37 +1001,40 @@ class BaselineHarness {
         safePadding: safePadding,
         reduceMotion: reduceMotion,
         navigatorObservers: navigatorObservers,
-        child: ZyraOneJourneyConceptShell(
-          fixture: shellFixture.fixture,
-          key: UniqueKey(),
-          canAct: () => true,
-          onExit: () => fail('Capture must stay in the local Founder preview.'),
-          initialGuardianRole: guardian,
-          initialSeekerBasic: initialSeekerBasic,
-          initialGuardianBasic: initialGuardianBasic,
-          restoreLocation: restoreLocation,
-          initialCheckpoint:
-              checkpoint ??
-              ZyraPreviewNavigationCheckpoint(
-                guardian: guardian,
-                model: (model ?? defaultModel).snapshot(),
-                guardianTabs: guardian && receivedRequest && model == null
-                    ? const ZyraGuardianTabsSnapshot(
-                        connection: ZyraGuardianConnection.pending,
-                      )
-                    : const ZyraGuardianTabsSnapshot.quiet(),
-                tab: tab,
-                pages: pages,
-                personId: personId,
-                requestsTab: requestsTab,
-                seekerMembership: seekerMembership,
-                guardianMembership: guardianMembership,
-              ),
-          previewClock: previewClock ?? () => DateTime.utc(2026, 10, 29, 12),
-          onCheckpoint: checkpoints.add,
-          onPresentationReady: () {
-            if (!ready.isCompleted) ready.complete();
-          },
+        child: (shellWrapper ?? (Widget shell) => shell)(
+          ZyraOneJourneyConceptShell(
+            fixture: shellFixture.fixture,
+            key: UniqueKey(),
+            canAct: () => true,
+            onExit: () =>
+                fail('Capture must stay in the local Founder preview.'),
+            initialGuardianRole: guardian,
+            initialSeekerBasic: initialSeekerBasic,
+            initialGuardianBasic: initialGuardianBasic,
+            restoreLocation: restoreLocation,
+            initialCheckpoint:
+                checkpoint ??
+                ZyraPreviewNavigationCheckpoint(
+                  guardian: guardian,
+                  model: (model ?? defaultModel).snapshot(),
+                  guardianTabs: guardian && receivedRequest && model == null
+                      ? const ZyraGuardianTabsSnapshot(
+                          connection: ZyraGuardianConnection.pending,
+                        )
+                      : const ZyraGuardianTabsSnapshot.quiet(),
+                  tab: tab,
+                  pages: pages,
+                  personId: personId,
+                  requestsTab: requestsTab,
+                  seekerMembership: seekerMembership,
+                  guardianMembership: guardianMembership,
+                ),
+            previewClock: previewClock ?? () => DateTime.utc(2026, 10, 29, 12),
+            onCheckpoint: checkpoints.add,
+            onPresentationReady: () {
+              if (!ready.isCompleted) ready.complete();
+            },
+          ),
         ),
       ),
     );

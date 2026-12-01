@@ -8,6 +8,7 @@ import 'package:zyra/dev/zyra_one_journey_monogram_presentation.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/widgets/zyra_seeker_avatar.dart';
+import 'package:zyra/widgets/zyra_profile_details_page.dart';
 
 import '../support/zyra_hidden_dev_controls_driver.dart';
 import 'baseline_capture_support.dart';
@@ -165,26 +166,24 @@ class _OwnerSurfaces {
 
   Future<void> guardianRoster(String? photo) async {
     await tab(3);
-    // LOCK 35 uses monograms on the cards; details retain the own photo.
+    // PF-9 uses the admitted own photo on Adam and the locked no-photo Yusuf.
     Finder card() => h.key('guardian_seekers_card_0');
-    expect(avatarUnder(card()), findsNothing);
-    final monogram = find.descendant(
-      of: card(),
-      matching: find.byType(ZyraGoldRingMonogram),
-    );
-    expect(monogram, findsOneWidget);
-    expect(t.widget<ZyraGoldRingMonogram>(monogram).name, 'Adam');
+    if (photo == null) {
+      expect(avatarUnder(card()), findsNothing);
+      final portrait = find.descendant(
+        of: card(),
+        matching: find.byType(ZyraProfileDetailsAvatar),
+      );
+      expect(t.widget<ZyraProfileDetailsAvatar>(portrait).firstPhoto, isNull);
+    } else {
+      expectAvatar(avatarUnder(card()), photo);
+    }
     await t.drag(h.key('guardian_seekers_track'), const Offset(-320, 0));
     await t.pump(const Duration(milliseconds: 450));
     await h.flush();
     final additional = h.key('guardian_seekers_card_1');
     expect(avatarUnder(additional), findsNothing);
-    final additionalMonogram = find.descendant(
-      of: additional,
-      matching: find.byType(ZyraGoldRingMonogram),
-    );
-    expect(additionalMonogram, findsOneWidget);
-    expect(t.widget<ZyraGoldRingMonogram>(additionalMonogram).name, 'Yusuf');
+    expect(find.text('Yusuf Khan'), findsOneWidget);
     await t.drag(h.key('guardian_seekers_track'), const Offset(320, 0));
     await t.pump(const Duration(milliseconds: 450));
     await h.flush();

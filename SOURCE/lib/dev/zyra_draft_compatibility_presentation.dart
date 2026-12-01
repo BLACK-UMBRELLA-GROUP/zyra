@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'dart:ui' as ui;
 import 'dart:math' as math;
 
@@ -165,18 +166,20 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                 enabled ? onUnlock : null,
                 canAct: canAct,
               ),
-              style: FilledButton.styleFrom(
-                minimumSize: const Size(44, 50),
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 16,
-                  vertical: 14,
+              style: ZyraButtonStyle.defaultStyle(
+                FilledButton.styleFrom(
+                  minimumSize: const Size(44, 50),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 14,
+                  ),
+                  foregroundColor: ZyraColors.onPrimaryAction,
+                  backgroundColor: ZyraColors.ivoryTop,
+                  side: BorderSide.none,
+                  disabledBackgroundColor: ZyraColors.ivoryTop,
+                  disabledForegroundColor: ZyraColors.onPrimaryAction,
+                  shape: const StadiumBorder(),
                 ),
-                foregroundColor: ZyraColors.onPrimaryAction,
-                backgroundColor: ZyraColors.goldTextFill,
-                side: BorderSide.none,
-                disabledBackgroundColor: ZyraColors.goldTextFill,
-                disabledForegroundColor: ZyraColors.onPrimaryAction,
-                shape: const StadiumBorder(),
               ),
               child: Text(
                 'Unlock compatibility',
