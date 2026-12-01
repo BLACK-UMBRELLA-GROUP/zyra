@@ -17,7 +17,7 @@ import 'package:zyra/main.dart';
 import 'package:zyra/models/zyra_error_state.dart';
 import 'package:zyra/screens/auth_gate.dart';
 import 'package:zyra/screens/home/home_shell.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/screens/welcome_screen.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_developer_access.dart';

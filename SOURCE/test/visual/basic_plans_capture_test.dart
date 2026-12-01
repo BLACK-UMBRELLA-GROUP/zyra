@@ -13,7 +13,7 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import '../support/received_request_fixture.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/dev/zyra_guardian_before_pay_preview.dart';
-import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
+import 'package:zyra/dev/zyra_planned_zyra_one_upgrade_page.dart';
 import 'package:zyra/widgets/zyra_purchase_fine_print.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
 

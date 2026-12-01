@@ -24,7 +24,7 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/screens/settings/account_advanced_screen.dart';
 import 'package:zyra/screens/settings/app_lock_screen.dart';
 import 'package:zyra/screens/settings/feedback_screen.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/screens/settings/hidden_profiles_screen.dart';
 import 'package:zyra/screens/settings/notification_settings_screen.dart';
 import 'package:zyra/screens/settings/privacy_and_data_screen.dart';

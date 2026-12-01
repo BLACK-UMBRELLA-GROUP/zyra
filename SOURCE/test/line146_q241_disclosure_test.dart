@@ -3,7 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/data/zyra_membership_catalog.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
-import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
+import 'package:zyra/dev/zyra_planned_zyra_one_upgrade_page.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/widgets/zyra_purchase_fine_print.dart';
 

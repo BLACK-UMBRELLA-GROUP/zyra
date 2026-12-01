@@ -22,7 +22,7 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/screens/profile/edit_photos_screen.dart';
 import 'package:zyra/screens/profile/edit_profile_screen.dart';
 import 'package:zyra/screens/profile/compatibility_editors.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/screens/wali/seeker_guardian_designs.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_developer_access.dart';

@@ -19,7 +19,7 @@ import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_discovery_presentation.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/models/zyra_compatibility_area.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_interaction_style.dart';

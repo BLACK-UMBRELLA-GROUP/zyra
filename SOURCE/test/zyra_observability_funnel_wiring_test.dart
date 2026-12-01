@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/data/help_content.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/screens/subscription/upgrade_screen.dart';
 import 'package:zyra/services/zyra_product_telemetry.dart';
 

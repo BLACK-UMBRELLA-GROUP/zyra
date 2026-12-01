@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/data/help_content.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/services/zyra_product_telemetry.dart';
 import 'package:zyra/state/app_state.dart';
 import 'package:zyra/theme/zyra_colors.dart';
@@ -443,7 +443,7 @@ void main() {
       'mailto:support@zyraconnect.app',
     );
     final source = File(
-      'lib/screens/settings/help_support_screen.dart',
+      'lib/dev/zyra_planned_help_support_screen.dart',
     ).readAsStringSync();
     expect(source, contains('builder: (_) => const SafetyCaseStatusScreen()'));
     expect(source, contains('showAccount: reference == null'));

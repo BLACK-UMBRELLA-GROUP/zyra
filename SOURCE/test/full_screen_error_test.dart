@@ -11,7 +11,7 @@ import 'package:supabase_flutter/supabase_flutter.dart'
     show FlutterAuthClientOptions, Supabase;
 import 'package:zyra/main.dart' show ZyraStartupGate;
 import 'package:zyra/models/zyra_error_state.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/screens/welcome_screen.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';

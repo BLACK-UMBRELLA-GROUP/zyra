@@ -22,7 +22,7 @@ import '../../theme/zyra_colors.dart';
 import '../../theme/zyra_text.dart';
 import '../../widgets/zyra_loading.dart';
 import '../../widgets/zyra_pull_down_back_scope.dart';
-import '../settings/help_support_screen.dart';
+import '../../dev/zyra_planned_help_support_screen.dart';
 import 'compatibility_editors.dart';
 
 abstract interface class ZyraCompatibilityEditorRepository {

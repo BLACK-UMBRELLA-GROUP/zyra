@@ -13,7 +13,7 @@ import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/screens/profile/my_profile_preview_screen.dart';
-import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
+import 'package:zyra/dev/zyra_planned_zyra_one_upgrade_page.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/floating_nav_bar.dart';

@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/models/seeker_profile.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/screens/settings/hidden_profiles_screen.dart';
 import 'package:zyra/services/zyra_hidden_profile_store.dart';
 import 'package:zyra/services/zyra_account_state.dart';
@@ -500,7 +500,7 @@ void main() {
       );
 
       final source = File(
-        'lib/screens/settings/help_support_screen.dart',
+        'lib/dev/zyra_planned_help_support_screen.dart',
       ).readAsStringSync();
       expect(source, contains("ValueKey('help-support-signed-in-line')"));
       expect(source, contains('maxLines: 1'));

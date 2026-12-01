@@ -22,7 +22,7 @@ import 'package:zyra/widgets/zyra_tap_feedback.dart';
 
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
-import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
+import 'package:zyra/dev/zyra_planned_zyra_one_upgrade_page.dart';
 
 const _roles = [
   (guardian: false, one: true, label: 'Seeker One'),

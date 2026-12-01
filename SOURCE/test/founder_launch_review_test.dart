@@ -19,7 +19,7 @@ import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_settings_details.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/screens/settings/legal_document_screen.dart';
 import 'package:zyra/screens/settings/privacy_and_data_screen.dart';
 import 'package:zyra/screens/settings/safety_case_status_screen.dart';

@@ -6,7 +6,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_monogram_presentation.dart';
 import 'package:zyra/screens/subscription/upgrade_screen.dart';
-import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
+import 'package:zyra/dev/zyra_planned_zyra_one_upgrade_page.dart';
 import 'package:zyra/services/zyra_product_telemetry.dart';
 import 'package:zyra/state/app_state.dart';
 import 'package:zyra/theme/zyra_colors.dart';

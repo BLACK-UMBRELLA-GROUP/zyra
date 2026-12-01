@@ -9,7 +9,7 @@ import 'package:http/testing.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/screens/settings/legal_document_screen.dart';
 import 'package:zyra/screens/settings/privacy_and_data_screen.dart';
 import 'package:zyra/services/zyra_product_telemetry.dart';

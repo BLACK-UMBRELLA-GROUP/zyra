@@ -42,7 +42,7 @@ import '../services/zyra_guardian_info_service.dart' show GuardianInfo;
 import '../screens/wali/family_messaging_screens.dart';
 import '../screens/wali/link_guardian_panel.dart';
 import '../screens/wali/zyra_code_screen.dart' show ZyraCodeLocalPreview;
-import '../screens/settings/help_support_screen.dart';
+import 'zyra_planned_help_support_screen.dart';
 import '../screens/onboarding/identity_verification_screen.dart';
 import '../screens/profile/edit_profile_screen.dart';
 import '../screens/onboarding/bio_onboarding_flow.dart';
@@ -157,7 +157,7 @@ import 'zyra_planned_connections_section_controller.dart';
 import 'zyra_dev_personal_code_fixtures.dart';
 import '../theme/zyra_interaction_style.dart';
 import '../data/zyra_membership_catalog.dart';
-import '../screens/subscription/zyra_one_upgrade_page.dart';
+import 'zyra_planned_zyra_one_upgrade_page.dart';
 
 typedef _GuardianCompatibilityTarget = ({
   String subjectId,

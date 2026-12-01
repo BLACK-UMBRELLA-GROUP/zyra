@@ -26,7 +26,7 @@ import '../../theme/zyra_text.dart';
 import '../../widgets/zyra_onboarding_direction_style.dart';
 import '../../widgets/zyra_onboarding_continue_action.dart';
 import '../settings/privacy_and_data_screen.dart';
-import '../settings/help_support_screen.dart';
+import '../../dev/zyra_planned_help_support_screen.dart';
 import '../welcome_screen.dart';
 
 const String kIdentityVerificationConsentTitle = 'Verify your identity';

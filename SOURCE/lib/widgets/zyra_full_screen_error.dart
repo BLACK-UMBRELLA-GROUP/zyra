@@ -6,7 +6,7 @@ import 'zyra_wordmark.dart';
 import 'package:flutter/services.dart';
 
 import '../models/zyra_error_state.dart';
-import '../screens/settings/help_support_screen.dart';
+import '../dev/zyra_planned_help_support_screen.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import 'zyra_floating_surface.dart';

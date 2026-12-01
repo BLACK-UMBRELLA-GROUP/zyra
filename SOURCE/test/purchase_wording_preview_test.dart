@@ -6,7 +6,7 @@ import 'package:zyra/dev/zyra_guardian_before_pay_preview.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_family_sheet.dart';
 import 'package:zyra/dev/zyra_signup_preview.dart';
 import 'package:zyra/dev/zyra_signup_preview_controller.dart';
-import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
+import 'package:zyra/dev/zyra_planned_zyra_one_upgrade_page.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_purchase_fine_print.dart';
 

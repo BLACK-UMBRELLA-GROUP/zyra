@@ -4,7 +4,7 @@ import 'package:zyra/dev/zyra_draft_safety_advice_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
-import 'package:zyra/screens/settings/help_support_screen.dart';
+import 'package:zyra/dev/zyra_planned_help_support_screen.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
 import 'support/zyra_hidden_dev_controls_driver.dart';

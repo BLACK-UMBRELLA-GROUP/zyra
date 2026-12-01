@@ -29,7 +29,7 @@ import 'package:zyra/dev/zyra_legal_reader_preview.dart';
 import 'package:zyra/dev/zyra_help_safety_preview.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_family_sheet.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
-import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
+import 'package:zyra/dev/zyra_planned_zyra_one_upgrade_page.dart';
 import 'package:zyra/screens/wali/family_messaging_screens.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/widgets/zyra_guardian_preview_lifetime.dart';

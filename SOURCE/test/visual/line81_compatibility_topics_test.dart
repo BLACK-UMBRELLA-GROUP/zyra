@@ -5,7 +5,7 @@ import 'package:zyra/dev/zyra_draft_compatibility_store_presentation.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/zyra_compatibility_area.dart';
-import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
+import 'package:zyra/dev/zyra_planned_zyra_one_upgrade_page.dart';
 import 'package:zyra/widgets/zyra_compatibility_area_row.dart';
 
 import '../support/zyra_hidden_dev_controls_driver.dart';
