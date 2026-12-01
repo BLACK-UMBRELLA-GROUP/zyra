@@ -1,0 +1,1085 @@
+{
+  "source_commit": "e2b97780cc3c0b65ff60ec350711cdc9eedf5142",
+  "analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "issues": 0,
+    "exit": 0,
+    "seconds": 21.7,
+    "initial_attempt": "7 issues caused by three missed bare Bio relative import paths; corrected before clean run; no bodies changed"
+  },
+  "driver": {
+    "sdk": "3.44.2",
+    "pins": 5,
+    "execDenial": "PASS",
+    "nestedExecDenial": "PASS"
+  },
+  "format": {
+    "command": "node tooling/no_git_driver.mjs dart format --output=none --set-exit-if-changed <two new libraries>",
+    "files": 2,
+    "changed": 0
+  },
+  "local_tests": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--dart-define=ZYRA_BASELINE_COMPARE_ONLY=true",
+      "--reporter",
+      "expanded",
+      "test/deferred_onboarding_preview_safety_test.dart",
+      "test/dev_signup_process_test.dart",
+      "test/guardian_signup_first_photo_flow_test.dart",
+      "test/identity_privacy_preview_boundary_test.dart",
+      "test/initial_identity_check_screen_test.dart",
+      "test/legal_document_destinations_test.dart",
+      "test/line123_identity_panel_preview_test.dart",
+      "test/onboarding_cta_coverage_test.dart",
+      "test/onboarding_current_journey_test.dart",
+      "test/onboarding_dob_lifecycle_test.dart",
+      "test/onboarding_progress_consistency_test.dart",
+      "test/onboarding_stage_handoff_owner_test.dart",
+      "test/signup_first_photo_flow_test.dart",
+      "test/signup_membership_choice_test.dart",
+      "test/visual/guardian_signup_first_photo_visual_test.dart",
+      "test/visual/line139_edit_profile_capture_test.dart",
+      "test/visual/lock19_v3_family_acceptance_test.dart",
+      "test/visual/signup_entry_guardian_capture_test.dart",
+      "test/visual/signup_first_photo_visual_test.dart",
+      "test/visual/signup_identity_states_capture_test.dart",
+      "test/visual/signup_seeker_essentials_capture_test.dart",
+      "test/visual/signup_seeker_extended_capture_test.dart",
+      "test/visual/signup_seeker_overview_capture_test.dart",
+      "test/wali_onboarding_gender_test.dart",
+      "test/zyra_developer_panel_entry_test.dart",
+      "test/zyra_observability_funnel_wiring_test.dart",
+      "test/zyra_one_app_release_tooling_contract_test.dart",
+      "test/zyra_signup_runtime_test.dart"
+    ],
+    "suites": 28,
+    "passed": 437,
+    "existing_skipped": 21,
+    "failed": 0,
+    "exit": 0,
+    "elapsed_seconds": 80.48,
+    "summary": "01:14 +437 ~21: All tests passed!",
+    "capture": "existing compare-only flag; no capture flags or updates; no new skips"
+  },
+  "independent_code_review": "PASS before source staging; current bytes reviewed, all19 bodies/import target identities,23 exact path-only callers and compatibility facades",
+  "preservation": {
+    "timestamp_utc": "2026-12-01T13:17:02.257490+00:00",
+    "protected_unowned_checked": 30663,
+    "protected_changes": [],
+    "unrelated_index_exact": true,
+    "unrelated_index_entries": 9226,
+    "queue_tracker_index_exact": true,
+    "pngs_checked": 11820,
+    "new_pngs": [],
+    "all_19_blocks_and_suffixes_exact": true,
+    "callers_path_only": 23,
+    "planned_old_imports": []
+  },
+  "public_checks": {
+    "A": "PASS owned source and finalized evidence stdin; exact source named committed ranges pre/post push clean. Publication guards also scan the evidence commit exact named range before/after its push; task note records those measured results.",
+    "B": "26 inherited source/test hits exact baseline lines and3 receipt hits exact original index lines reviewed; finalized3 evidence JSON files0 hits; no new private material",
+    "C": "none, no roadmap row completed",
+    "D": "none, no version change",
+    "E": "authored documentation neutral; inherited app text exact",
+    "F": "none, behavior and run steps unchanged"
+  },
+  "public_B_inherited_source_hits": [
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_bio_onboarding_flow.dart",
+      "line": 786,
+      "kind": "money",
+      "baseline_path": "SOURCE/lib/screens/onboarding/bio_onboarding_flow.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "c8e76e6829b7598e152baaa3a14d098df853f9bb836ba39a0273ae56688bc47f"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3036,
+      "kind": "money",
+      "baseline_path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "43ce68bc397ce53879c280a1ec36430304c158bb812387c74b217a242d729f9f"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11731,
+      "kind": "money",
+      "baseline_path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "2c20d8feb99937b46f186d4f27448508e9cd63e27895ca175622c4e5445fa327"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11732,
+      "kind": "money",
+      "baseline_path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "9b988ca2d033a44d5969f56ef99aa30b668684acc0f463c4b7dbf9f8ce21e11c"
+    },
+    {
+      "path": "SOURCE/test/zyra_signup_runtime_test.dart",
+      "line": 56,
+      "kind": "email",
+      "baseline_path": "SOURCE/test/zyra_signup_runtime_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "c4475289407d1ceb7e93f8ef14650878288009983d7d6bddad25d35c3a3d9815"
+    },
+    {
+      "path": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "line": 173,
+      "kind": "email",
+      "baseline_path": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "f61d5eba8c000c40dfaadb080a3fc842b66b1ccdf0af126b37468e79cb88daca"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 342,
+      "kind": "email",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "c52709a32871321f681c1975731f3c48516b2df071626c8b1b41078392507868"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 477,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "9c27a13b5e5efea9a61cb0fd985872cb62705bbf417c0c00b3ef0df48869787d"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 486,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "bef83bcef76db4e69beae26d6cb1dfac7012eb034074ff3c21c289a0cd0758f6"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 491,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "9b8148dc779f40d3500a0cd6c3a3d20cd8e0575914635840e390b22cd5cb5e5a"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 494,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "721812ea1888cd42e96b62556bb02857880a8315ba92712e2fda7e31d4a9770c"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 535,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "81299e8b0578682cd1fd41b8708b57238b42bfb29c3ce74f941a2a207cd241a2"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 608,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "c9d95799eac23eb88129cb578da80b19dbbb278dc1b27a4ab45d24364645b608"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 621,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "bbb923f3923285816c60a4a265904cfceedd64bd9d2bbadd51191a2fe39ffb1e"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 622,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "17d9e08bc13f4d3c16d815c005413a8d4e31ebb45755421ecc7538e1fd38b202"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 634,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "64e875a44f7e380db0da2b958159172e8f5f9a73c2c86d59f91ceb1935e015b3"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 638,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "57c2537c40c77f9c010f94d75382a8674c6d068f675977a443f3620cd1b5854a"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 642,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "c46a66ff61c5801dd18c1d1f99fd0958aa02c9d86388123e62fa52ab93955716"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 653,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "46f9480024916f74f5a332ca6b57863e818de22e51171af6e57ea2e07f2b83c1"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 657,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "47997137ea529738943ddd8fc5d8b855c5d4c8d18867d358a4351208a495c8fb"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "line": 698,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/signup_membership_choice_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "3d85bc01f2596f7a2833d787e553648764bd736818147742ae2f515ab1d92dde"
+    },
+    {
+      "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "line": 217,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "1d5d0db1c975392c7cbc5bbac8c7b73ba778b9f6bca217390e3d7dfaf1986dd8"
+    },
+    {
+      "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "line": 223,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "2292f5f159ae44a3a5cbb953f7046370d9dca7b2e3adb6451a6ecd0723a17cb3"
+    },
+    {
+      "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "line": 225,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "5000f38084839901d54cf702401ef95d4ee47f86b10d56210ea53da526363cd4"
+    },
+    {
+      "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "line": 230,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "2d8c45ceccf03a3e7632f12ab3f8de2ef2f70fc08efdceef625f9261ba80b3dd"
+    },
+    {
+      "path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "line": 256,
+      "kind": "money",
+      "baseline_path": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "inherited_exact_line": true,
+      "line_sha256": "fe824a664bb8a11a680ca9d80a95908198e399a7517642398e614ece33aa3343"
+    }
+  ],
+  "full_failed_runs": 0,
+  "network_failures": 0,
+  "exact_source_hosted_ci": {
+    "run_id": 46651520019,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46651520019",
+    "head_sha": "e2b97780cc3c0b65ff60ec350711cdc9eedf5142",
+    "status": "completed",
+    "conclusion": "success",
+    "completed_at": "2026-12-01T13:18:47Z",
+    "all_jobs_success": true,
+    "job_count": 24,
+    "jobs": [
+      {
+        "job_id": 142657328287,
+        "name": "Full text audit (normal-430-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328371,
+        "name": "Full text audit (normal-375-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328380,
+        "name": "Full text audit (normal-375-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328410,
+        "name": "Full text audit (normal-430-5)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328497,
+        "name": "Full text audit (normal-430-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328503,
+        "name": "Full text audit (large-375-1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328514,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328530,
+        "name": "Full text audit (large-430-1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328550,
+        "name": "Full text audit (normal-375-5)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328557,
+        "name": "Full text audit (large-375-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328563,
+        "name": "Full text audit (large-375-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328571,
+        "name": "Full text audit (large-375-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328582,
+        "name": "Full text audit (large-430-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328734,
+        "name": "Full text audit (normal-430-1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328751,
+        "name": "Full text audit (large-430-5)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328821,
+        "name": "Full text audit (normal-375-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328845,
+        "name": "Full text audit (large-430-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328914,
+        "name": "Full text audit (large-430-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657328941,
+        "name": "Full text audit (normal-430-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657331230,
+        "name": "Full text audit (normal-375-1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657650630,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657650790,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142657651018,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142665738003,
+        "name": "Full text audit (strict union proof)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "flutter_summaries": [
+      {
+        "job_id": 142657650630,
+        "name": "Flutter checks (shard 2)",
+        "passed": 2740,
+        "skipped": 76,
+        "failed": 0,
+        "summary": "2026-12-01T13:12:33.1911644Z 09:48 +2740 ~76: All tests passed!",
+        "analyzer_clean": true,
+        "test_mode": "full"
+      },
+      {
+        "job_id": 142657650790,
+        "name": "Flutter checks (shard 1)",
+        "passed": 2677,
+        "skipped": 78,
+        "failed": 0,
+        "summary": "2026-12-01T13:18:42.2046776Z 09:59 +2677 ~78: All tests passed!",
+        "analyzer_clean": true,
+        "test_mode": "full"
+      },
+      {
+        "job_id": 142657651018,
+        "name": "Flutter checks (shard 0)",
+        "passed": 2882,
+        "skipped": 97,
+        "failed": 0,
+        "summary": "2026-12-01T13:16:03.1521866Z 07:31 +2882 ~97: All tests passed!",
+        "analyzer_clean": true,
+        "test_mode": "full"
+      }
+    ],
+    "totals": {
+      "passed": 8299,
+      "skipped": 251,
+      "failed": 0
+    },
+    "changed_suite_coverage": [
+      {
+        "path": "test/deferred_onboarding_preview_safety_test.dart",
+        "job_ids": [
+          142657650630
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650630,
+            "reporter_entries": 20,
+            "nonloading_reporter_entries": 20
+          }
+        ],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/dev_signup_process_test.dart",
+        "job_ids": [
+          142657651018
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657651018,
+            "reporter_entries": 79,
+            "nonloading_reporter_entries": 79
+          }
+        ],
+        "assigned_job_id": 142657651018,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/guardian_signup_first_photo_flow_test.dart",
+        "job_ids": [
+          142657650630
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650630,
+            "reporter_entries": 32,
+            "nonloading_reporter_entries": 31
+          }
+        ],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/identity_privacy_preview_boundary_test.dart",
+        "job_ids": [
+          142657650630
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650630,
+            "reporter_entries": 78,
+            "nonloading_reporter_entries": 78
+          }
+        ],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/initial_identity_check_screen_test.dart",
+        "job_ids": [
+          142657650790
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650790,
+            "reporter_entries": 7,
+            "nonloading_reporter_entries": 7
+          }
+        ],
+        "assigned_job_id": 142657650790,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/legal_document_destinations_test.dart",
+        "job_ids": [
+          142657650630
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650630,
+            "reporter_entries": 38,
+            "nonloading_reporter_entries": 38
+          }
+        ],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/line123_identity_panel_preview_test.dart",
+        "job_ids": [],
+        "reporter_details": [],
+        "assigned_job_id": 142657650790,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/onboarding_cta_coverage_test.dart",
+        "job_ids": [
+          142657651018
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657651018,
+            "reporter_entries": 21,
+            "nonloading_reporter_entries": 21
+          }
+        ],
+        "assigned_job_id": 142657651018,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/onboarding_current_journey_test.dart",
+        "job_ids": [
+          142657650790
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650790,
+            "reporter_entries": 7,
+            "nonloading_reporter_entries": 7
+          }
+        ],
+        "assigned_job_id": 142657650790,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/onboarding_dob_lifecycle_test.dart",
+        "job_ids": [
+          142657650630
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650630,
+            "reporter_entries": 23,
+            "nonloading_reporter_entries": 23
+          }
+        ],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/onboarding_progress_consistency_test.dart",
+        "job_ids": [
+          142657651018
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657651018,
+            "reporter_entries": 6,
+            "nonloading_reporter_entries": 6
+          }
+        ],
+        "assigned_job_id": 142657651018,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/onboarding_stage_handoff_owner_test.dart",
+        "job_ids": [
+          142657650790
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650790,
+            "reporter_entries": 36,
+            "nonloading_reporter_entries": 36
+          }
+        ],
+        "assigned_job_id": 142657650790,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/signup_first_photo_flow_test.dart",
+        "job_ids": [
+          142657650790
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650790,
+            "reporter_entries": 24,
+            "nonloading_reporter_entries": 24
+          }
+        ],
+        "assigned_job_id": 142657650790,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/signup_membership_choice_test.dart",
+        "job_ids": [
+          142657650630
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650630,
+            "reporter_entries": 12,
+            "nonloading_reporter_entries": 12
+          }
+        ],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/visual/guardian_signup_first_photo_visual_test.dart",
+        "job_ids": [
+          142657650790
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650790,
+            "reporter_entries": 2,
+            "nonloading_reporter_entries": 2
+          }
+        ],
+        "assigned_job_id": 142657650790,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/visual/line139_edit_profile_capture_test.dart",
+        "job_ids": [
+          142657651018
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657651018,
+            "reporter_entries": 10,
+            "nonloading_reporter_entries": 10
+          }
+        ],
+        "assigned_job_id": 142657651018,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/visual/lock19_v3_family_acceptance_test.dart",
+        "job_ids": [
+          142657650630
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650630,
+            "reporter_entries": 8,
+            "nonloading_reporter_entries": 8
+          }
+        ],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/visual/signup_entry_guardian_capture_test.dart",
+        "job_ids": [],
+        "reporter_details": [],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/visual/signup_first_photo_visual_test.dart",
+        "job_ids": [
+          142657650790
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650790,
+            "reporter_entries": 5,
+            "nonloading_reporter_entries": 5
+          }
+        ],
+        "assigned_job_id": 142657650790,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/visual/signup_identity_states_capture_test.dart",
+        "job_ids": [],
+        "reporter_details": [],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/visual/signup_seeker_essentials_capture_test.dart",
+        "job_ids": [
+          142657650790
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650790,
+            "reporter_entries": 4,
+            "nonloading_reporter_entries": 4
+          }
+        ],
+        "assigned_job_id": 142657650790,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/visual/signup_seeker_extended_capture_test.dart",
+        "job_ids": [],
+        "reporter_details": [],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/visual/signup_seeker_overview_capture_test.dart",
+        "job_ids": [
+          142657651018
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657651018,
+            "reporter_entries": 4,
+            "nonloading_reporter_entries": 3
+          }
+        ],
+        "assigned_job_id": 142657651018,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/wali_onboarding_gender_test.dart",
+        "job_ids": [
+          142657650790
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650790,
+            "reporter_entries": 3,
+            "nonloading_reporter_entries": 3
+          }
+        ],
+        "assigned_job_id": 142657650790,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/zyra_developer_panel_entry_test.dart",
+        "job_ids": [
+          142657650790
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650790,
+            "reporter_entries": 366,
+            "nonloading_reporter_entries": 366
+          }
+        ],
+        "assigned_job_id": 142657650790,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/zyra_observability_funnel_wiring_test.dart",
+        "job_ids": [
+          142657650630
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650630,
+            "reporter_entries": 5,
+            "nonloading_reporter_entries": 5
+          }
+        ],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/zyra_one_app_release_tooling_contract_test.dart",
+        "job_ids": [],
+        "reporter_details": [],
+        "assigned_job_id": 142657651018,
+        "assigned_by_exact_full_shard_script": true
+      },
+      {
+        "path": "test/zyra_signup_runtime_test.dart",
+        "job_ids": [
+          142657650630
+        ],
+        "reporter_details": [
+          {
+            "job_id": 142657650630,
+            "reporter_entries": 17,
+            "nonloading_reporter_entries": 17
+          }
+        ],
+        "assigned_job_id": 142657650630,
+        "assigned_by_exact_full_shard_script": true
+      }
+    ],
+    "changed_suites_direct_reporter_covered": 23,
+    "changed_suites_full_assigned": 28,
+    "reporter_filename_gaps": [
+      {
+        "path": "test/line123_identity_panel_preview_test.dart",
+        "assigned_job_id": 142657650790
+      },
+      {
+        "path": "test/visual/signup_entry_guardian_capture_test.dart",
+        "assigned_job_id": 142657650630
+      },
+      {
+        "path": "test/visual/signup_identity_states_capture_test.dart",
+        "assigned_job_id": 142657650630
+      },
+      {
+        "path": "test/visual/signup_seeker_extended_capture_test.dart",
+        "assigned_job_id": 142657650630
+      },
+      {
+        "path": "test/zyra_one_app_release_tooling_contract_test.dart",
+        "assigned_job_id": 142657651018
+      }
+    ],
+    "reporter_gap_explanation": "All28 affected local suites are present in the exact committed full-shard assignment.23 have direct filename reporter entries in completed job logs;5 do not. The direct official raw shard1 log matches plugin content except saved terminal newline,so truncation was not observed. These5 are not excluded by the script; their local28-suite check passed with existing capture skips. No claim that all28 have hosted reporter filename proof; no rerun or CI change.",
+    "ordinary_full_shard_suite_file_count": 641,
+    "shard_script_sha256": "4cb84e13a234190e6f67659ecb28e2838a69a0f2f0b3370298f60f9be16d2def",
+    "broad_affected_suite_coverage": {
+      "path": "test/visual/line126_remaining_routes_test.dart",
+      "job_ids": [
+        142657650630
+      ],
+      "reporter_details": [
+        {
+          "job_id": 142657650630,
+          "reporter_entries": 55,
+          "nonloading_reporter_entries": 55
+        }
+      ],
+      "assigned_job_id": 142657650630,
+      "assigned_by_exact_full_shard_script": true
+    },
+    "transitive_contrast_audit_coverage": [
+      {
+        "path": "test/zyra_clearer_text_contrast_test.dart",
+        "dedicated_audit_job_ids": [
+          142657328371,
+          142657328380,
+          142657328550,
+          142657328821,
+          142657331230
+        ],
+        "all_success": true,
+        "excluded_from_ordinary_full_shards_by_existing_exact_script": true
+      },
+      {
+        "path": "test/zyra_clearer_text_contrast_430_test.dart",
+        "dedicated_audit_job_ids": [
+          142657328287,
+          142657328410,
+          142657328497,
+          142657328734,
+          142657328941
+        ],
+        "all_success": true,
+        "excluded_from_ordinary_full_shards_by_existing_exact_script": true
+      },
+      {
+        "path": "test/zyra_clearer_text_contrast_large_375_test.dart",
+        "dedicated_audit_job_ids": [
+          142657328503,
+          142657328557,
+          142657328563,
+          142657328571
+        ],
+        "all_success": true,
+        "excluded_from_ordinary_full_shards_by_existing_exact_script": true
+      },
+      {
+        "path": "test/zyra_clearer_text_contrast_large_430_test.dart",
+        "dedicated_audit_job_ids": [
+          142657328530,
+          142657328582,
+          142657328751,
+          142657328845,
+          142657328914
+        ],
+        "all_success": true,
+        "excluded_from_ordinary_full_shards_by_existing_exact_script": true
+      }
+    ],
+    "raw_official_logs": [
+      {
+        "path": "ci_job_142657650630.log",
+        "sha256": "12b4abc3e0869cc8d0c9793f42208ab37b90c8b4c7b44a2c05010de352d3aab4",
+        "bytes": 599187,
+        "source": "GitHub plugin official decoded completed job log; saved with terminal newline"
+      },
+      {
+        "path": "ci_job_142657650790.log",
+        "sha256": "3aec70ef64b671bbe538ba74b1346e970d77e5f79965fcf2c99585edf509b3df",
+        "bytes": 582159,
+        "source": "GitHub plugin official decoded completed job log; saved with terminal newline"
+      },
+      {
+        "path": "ci_job_142657651018.log",
+        "sha256": "4f2768a2e2ce2fca1b9a6f6adc74109f3ff8cb6e8768e463d1aaeacfa39138fa",
+        "bytes": 640515,
+        "source": "GitHub plugin official decoded completed job log; saved with terminal newline"
+      },
+      {
+        "path": "ci_job_142657650790_gh.log",
+        "sha256": "f1f4735b53362c42f95293f13a7213038b18cc89458ea807c82f0c2f379fe9f6",
+        "bytes": 582158,
+        "source": "Direct read-only gh API raw log,used to check plugin completeness; only difference is saved terminal newline"
+      }
+    ],
+    "network_disconnection_observed": false,
+    "scope": "Exact-source required CI only;all24 job conclusions independently success including19 audit shards and strict union. Official completed Flutter logs substantiate full-mode totals and actual reporter coverage. Later evidence-only auto-CI is not a new source gate."
+  },
+  "handover": {
+    "behavior": "Unchanged identity/privacy/continuation and Bio preview/ordinary paths, pure library relocation",
+    "authority": "DOC-ZYRA-0542; DOC-ZYRA-0537 pinned map; OA-ZYRA-316; DR-ZYRA-274; AD-AIOS-157",
+    "entry_points": "Planned shell and retained tests use planned libraries; legacy onboarding/session/router/journey users retain forwarding public paths",
+    "ownership_lifecycle": "Existing private callbacks, preview proof, capability lifetime, owner-generation state, mount/dispose and late-result/error paths byte-identical",
+    "data_flow": "Existing caller-owned local preview draft and continuation callbacks; same protected ordinary service and destination branches",
+    "mock_live": "Preview fixtures unchanged; no live action; Live no",
+    "migrations": "none",
+    "limitations": "Q253 defers C0/R until Ivory connection; no next line started",
+    "map": "Evidence JSON only, no new mapped feature/document; no map regeneration needed",
+    "next_owner": "Fable/coordinator receives E5 result and evidence; no next queue line started; Q253/C0/R remain deferred until Ivory connection."
+  },
+  "working_receipts": "Only queue165 status/date/result and one measured tracker history row, working-only; original index entries exact; excluded source/evidence commits",
+  "written_refusal": "Unrelated staging/queue/register/tracker and other slices excluded from publication. No route/design/server/phone/dependency/SDK/tooling/fixture changes authorized.",
+  "public_B_inherited_receipt_hits": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "line": 169,
+      "kind": "money",
+      "inherited_index_line_exact": true,
+      "line_sha256": "2ed72c4d09429e75f88da743b4398c2d4af8d3f24bf9f0d886d6904488a23cd1"
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 484,
+      "kind": "money",
+      "inherited_index_line_exact": true,
+      "line_sha256": "8a76e208024d0eb0cf036a77b00943fd52f0195ccb882105619e84390555e3bd"
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 628,
+      "kind": "money",
+      "inherited_index_line_exact": true,
+      "line_sha256": "3cec020c941fa22655931fe30857b868f4d559a0b68fc32b24cb75dd95f4b835"
+    }
+  ],
+  "working_receipts_proof": {
+    "reverse_edits_match_intake_hash": true,
+    "queue_tracker_original_index_exact": true
+  },
+  "independent_evidence_review": "PASS before source staging: raw analyzer/tests/public hits/proof and all30663 protected hashes/11820PNG/9226 unrelated index independently checked, no findings",
+  "raw_local_evidence": [
+    {
+      "path": "analyze.log",
+      "sha256": "ec40451871c4345140bf0d189e543695d5a3e3fc801edd041b11f27853a1fdce"
+    },
+    {
+      "path": "focused.log",
+      "sha256": "cc8e01aaf87319aa542870a340e759c04fa5e7737abd8683adc3f41387f5bf12"
+    },
+    {
+      "path": "test_command.json",
+      "sha256": "c0c84a17c6a57972fb22344cbf11128758f421dbf39359b8f3a670f525a093a4"
+    },
+    {
+      "path": "local_result.json",
+      "sha256": "6b334ca8578419fce41bd072c244138f99b2c9d9ae5113b9ed468faee572212f"
+    },
+    {
+      "path": "public_source.log",
+      "sha256": "2d1014739293306b03767aa470290a4bbb4e7b39ff22d69669adb4fe5406fd93"
+    },
+    {
+      "path": "public_receipts.log",
+      "sha256": "d020fc4bfc7f5fcab2e209c5a270d8cf77ca239f7d7977c03d46c3415084946a"
+    },
+    {
+      "path": "gitleaks_source.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "gitleaks_source_committed.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "gitleaks_source_post_push.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "hosted_ci.json",
+      "sha256": "ff13d6088503560fe48eb738ac1a179f0eeb8bc1ffaee9d6e3e77fff90dcba0b"
+    }
+  ],
+  "snapshot_scope": "SOURCE excluding generated build/dependency caches; .github; prior review evidence excluding cache folders; all PRODUCT/APPROVED PNGs; unrelated dirty/untracked files. No review PNG or capture directory excluded.",
+  "hosted_pending": false,
+  "hosted_coverage_limit": "All28 local affected suites PASS and assigned by exact full shard script;23 direct hosted reporter filenames;five absent filename strings explicitly recorded, not claimed reporter-covered. Required hosted run all24 jobs SUCCESS.",
+  "independent_final_evidence_review": "PASS before evidence staging: source scope27/current committed hashes; all19 bodies/guards; local28 suites437pass21existing skips; exact hosted24jobs8299pass251existing skips;641-file full assignment28assigned23direct reporter proofs with five explicit filename gaps; raw hashes/public0hits/preservation checked independently, no findings."
+}

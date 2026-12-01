@@ -1,0 +1,19 @@
+{
+  "commit_sha": "e2b97780cc3c0b65ff60ec350711cdc9eedf5142",
+  "flutter_version": "3.44.2",
+  "build_mode": "pure source shared move; protected analyzer/focused tests; no app build",
+  "timestamp_utc": "2026-12-01T13:24:31.773357+00:00",
+  "queue_line": 165,
+  "brief": "DOC-ZYRA-0542",
+  "oa": "OA-ZYRA-316",
+  "live": false,
+  "new_libraries": [
+    "SOURCE/lib/dev/zyra_planned_identity_verification_screen.dart",
+    "SOURCE/lib/dev/zyra_planned_bio_onboarding_flow.dart"
+  ],
+  "old_public_forwarding_exports": true,
+  "required_exact_source_ci": "46651520019 SUCCESS; all24 jobs; Flutter logs8299 passed/251 existing skips/0 failed",
+  "handover": "MOVE_PROOF.json exact symbol/import/line proof; CHECKS.json local/hosted checks, preservation, public A-F and architecture",
+  "release_condition": "After exact-source required CI, scoped evidence publication and final preservation passes; daily Task165 carries actual release timestamp",
+  "limitations": "Q253/C0/R deferred until Ivory connection. Hosted reporter filenames direct for23/28; all28 locally checked and exact full-shard assigned. No source behavior, route, phone, server, dependency, SDK or tooling change."
+}
