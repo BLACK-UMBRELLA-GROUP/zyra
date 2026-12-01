@@ -310,7 +310,7 @@ the answers or sits at the bottom when there are no results.
 
 `lib/data/help_content.dart` supplies both Founder and retained Help. Its six
 topics contain the locked answers first, followed by current retained questions.
-The former request-only list remains unused pending a separate cleanup line.
+The unused request-only list has been retired in queue line 159.
 These are bundled answers and local preview actions; no support message is sent.
 
 Focused behavior and rendered-text checks are in

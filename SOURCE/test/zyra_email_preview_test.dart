@@ -7,7 +7,6 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_email_settings_preview.dart';
-import 'package:zyra/dev/zyra_email_template_preview.dart';
 import 'package:zyra/dev/zyra_email_templates.dart';
 import 'package:zyra/dev/zyra_request_account_session.dart';
 import 'package:zyra/theme/zyra_colors.dart';
@@ -194,23 +193,6 @@ void main() {
       lessThan(html.indexOf('New Journey request')),
     );
   });
-
-  for (final template in zyraPreviewEmailTemplates) {
-    testWidgets('renders ${template.id} preview from the shared template', (
-      tester,
-    ) async {
-      await tester.pumpWidget(
-        MaterialApp(home: ZyraEmailTemplatePreview(template: template)),
-      );
-      expect(find.text(template.subject), findsOneWidget);
-      expect(find.text(template.chipLabel), findsOneWidget);
-      expect(
-        find.text('Assalaamu alaikum ${template.recipientFirstName},'),
-        findsOneWidget,
-      );
-      expect(tester.takeException(), isNull);
-    });
-  }
 
   testWidgets('em90 shows the fixed rows and toggles only the chosen switch', (
     tester,

@@ -40,7 +40,6 @@ abstract final class ZyraJourneyLifeSnapshotRevealPolicy {
 }
 
 abstract final class ZyraJourneyLifeSnapshotMock {
-  static const int bioCharacterLimit = 1000;
 
   static const String bio =
       'I am someone who values faith, family and a peaceful home. I work in '

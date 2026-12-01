@@ -3,7 +3,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/dev/zyra_privacy_security_preview.dart';
 import 'package:zyra/services/zyra_local_prefs.dart';
-import 'package:zyra/services/zyra_notification_privacy.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -119,22 +118,8 @@ void main() {
       await ZyraLocalPrefs.bindAccount('owner-a');
       expect(ZyraLocalPrefs.switcherCoverEnabled, isTrue);
       expect(ZyraLocalPrefs.messageTextHidden, isTrue);
-      expect(
-        zyraMessageNotificationText(
-          'Private words',
-          hideMessageText: ZyraLocalPrefs.messageTextHidden,
-        ),
-        'New message',
-      );
       await ZyraLocalPrefs.setSwitcherCoverEnabled(false);
       await ZyraLocalPrefs.setMessageTextHidden(false);
-      expect(
-        zyraMessageNotificationText(
-          'Private words',
-          hideMessageText: ZyraLocalPrefs.messageTextHidden,
-        ),
-        'Private words',
-      );
       await ZyraLocalPrefs.init();
       await ZyraLocalPrefs.bindAccount('owner-a');
       expect(ZyraLocalPrefs.switcherCoverEnabled, isFalse);

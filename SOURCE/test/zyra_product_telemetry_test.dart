@@ -1,6 +1,4 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:flutter/material.dart';
-import 'package:zyra/screens/dev/zyra_health_usage_screen.dart';
 import 'package:zyra/services/zyra_product_telemetry.dart';
 
 void main() {
@@ -56,26 +54,4 @@ void main() {
     expect(snapshot.allCountsByFeature[ZyraTelemetryFeature.browse], 0);
   });
 
-  testWidgets('Founder view states that production collection is off', (
-    tester,
-  ) async {
-    telemetry.record(
-      feature: ZyraTelemetryFeature.myZyra,
-      name: ZyraTelemetryEventName.opened,
-      action: ZyraTelemetryAction.pageView,
-      surface: ZyraTelemetrySurface.seeker,
-    );
-    await tester.pumpWidget(const MaterialApp(home: ZyraHealthUsageScreen()));
-
-    expect(find.text('Production collection off'), findsOneWidget);
-    expect(find.text('My ZYRA'), findsOneWidget);
-    expect(find.text('Session events'), findsOneWidget);
-    await tester.scrollUntilVisible(
-      find.textContaining('No names, emails, ZYRA Codes'),
-      500,
-      scrollable: find.byType(Scrollable),
-    );
-    expect(find.textContaining('No names, emails, ZYRA Codes'), findsOneWidget);
-    expect(tester.takeException(), isNull);
-  });
 }

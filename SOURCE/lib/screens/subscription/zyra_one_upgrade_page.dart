@@ -191,10 +191,10 @@ class ZyraOneUpgradePage extends StatelessWidget {
           guardian
               ? founderPreview
                     ? 'A Seeker can also cover you with a ZYRA Family place.'
-                    : 'A Seeker can also cover you with a ZYRA Family place. Cancel any time in Apple settings.'
+                    : 'A Seeker can also cover you with a ZYRA Family place.'
               : founderPreview
               ? 'You keep everything you have now.'
-              : 'You keep everything you have now. Cancel any time in Apple settings.',
+              : 'You keep everything you have now.',
           style: ZyraText.subtext(
             size: 12,
             color: guardian
