@@ -310,6 +310,9 @@ List<Map<String, Object?>> _routeMatrix() {
     // Guardian-tab and Circle Guardian actions only; Seeker restore whitelist
     // omits it (concept_shell:1977-2001, 7920, 8876-8888).
     'guardian',
+    // PF15/Q249: Guardian My ZYRA summaries; only guardianPages and the
+    // role-bound Guardian action dispatcher admit this route.
+    'guardian_ended',
     'guardian_compatibility',
     'guardian_compatibility_upgrade',
     'network_request',
@@ -621,6 +624,12 @@ Map<String, Object?> _report() => {
       'plans': ['Seeker One', 'Seeker Basic'],
       'authority':
           'Guardian-tab actions and Guardian Circle context only; Seeker checkpoint whitelist omits this route (concept_shell:1977-2001,7920,8876-8888)',
+    },
+    {
+      'routes': ['guardian_ended'],
+      'plans': ['Seeker One', 'Seeker Basic'],
+      'authority':
+          'PF15/Q249 Guardian My ZYRA summaries: guardianPages admits this route, Seeker/common restore whitelists omit it, and _boundGuardianAction requires the Guardian role',
     },
     {
       'routes': ['journey_options'],

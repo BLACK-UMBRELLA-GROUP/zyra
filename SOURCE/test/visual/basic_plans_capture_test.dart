@@ -495,6 +495,17 @@ void main() {
           'Current Guardian Basic checkpoint, Hassan Main and one active '
               'linked Journey; actual five-tab shell destination $tab.',
         );
+        if (tab == 3) {
+          // PF15 moved Ended out of the old held page. Basic still reaches
+          // the legal held invitation through the real Seekers header.
+          await h.tap('guardian_invite');
+          h.assertPage('held_action');
+          expect(h.latest.guardianMembership, 'Guardian Basic');
+          expect(find.text('Invite your Seeker'), findsOneWidget);
+          if (baselineTextAuditOnly) {
+            await h.auditText('guardian_basic_invite');
+          }
+        }
       }
       await _membership(h, guardian: true);
       await _mount(h, guardian: true, tab: 0);
