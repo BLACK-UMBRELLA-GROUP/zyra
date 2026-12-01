@@ -1,0 +1,222 @@
+{
+  "source_commit": "69e0478bb34719a87801c206657e7491b7185631",
+  "protected_driver": {
+    "sdk": "3.44.2",
+    "pins": 5,
+    "execDenial": "PASS",
+    "nestedExecDenial": "PASS",
+    "policy_sha256": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d"
+  },
+  "analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "exit": 0,
+    "duration_seconds": 15.9,
+    "issues": 0
+  },
+  "focused_suites": {
+    "command_prefix": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json",
+    "suites": [
+      "test/guardian_one_page_designs_test.dart",
+      "test/guardian_section_labels_test.dart",
+      "test/line146_limits_test.dart",
+      "test/line147_family_introduction_test.dart",
+      "test/line147_q227_test.dart",
+      "test/line98_introductions_test.dart",
+      "test/one_journey_current_presentation_test.dart",
+      "test/one_journey_guardian_details_polish_test.dart",
+      "test/visual/line140_profile_small_pages_capture_test.dart",
+      "test/visual/line98_introductions_visual_test.dart",
+      "test/zyra_developer_samples_test.dart",
+      "test/zyra_request_activity_presentation_test.dart"
+    ],
+    "passed": 248,
+    "existing_capture_only_skips": [
+      "LOCK46 bounded master replay 430.0 scale 1.0",
+      "LOCK46 bounded master replay 430.0 scale 1.3",
+      "LOCK46 bounded master replay 375.0 scale 1.0",
+      "LOCK46 bounded master replay 375.0 scale 1.3"
+    ],
+    "failed": 0,
+    "elapsed_seconds": 20.3,
+    "capture_defines": [],
+    "golden_updates": false
+  },
+  "independent_reviews": {
+    "sample": "PASS: 1827-line region exact, all private helpers/admission/lease/row identity/lifecycle checks retained",
+    "whole_scope": "PASS: 31 declarations/1871 baseline lines; only allowed formatter wrap; callers/tests import-only, assertions and existing skips unchanged",
+    "evidence": "PASS: 31 declaration hash pairs, 21 committed paths, code-size totals, raw 248 success/4 existing skips, 6846 existing PNGs including 3061 goldens, 9212 unrelated index entries and sub-4KB note independently verified"
+  },
+  "public_checks": {
+    "A": "PASS owned-content stdin and exact source range pre/post push with early protected-path exclusions; zero findings",
+    "B": "PASS reviewed 5 inherited money false positives: 3 Dart record selectors and 2 EdgeInsets constructor arguments; no new private material",
+    "C": "none: no roadmap row finished",
+    "D": "none: version unchanged",
+    "E": "PASS unchanged app copy, neutral authored evidence",
+    "F": "none: app behavior and run instructions unchanged"
+  },
+  "exact_source_hosted_ci": {
+    "conclusion": "success",
+    "headSha": "69e0478bb34719a87801c206657e7491b7185631",
+    "status": "completed",
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46630512842",
+    "jobs": [
+      {
+        "name": "Select Flutter tests",
+        "conclusion": "success",
+        "id": 142583502359
+      },
+      {
+        "name": "Full text audit (large-430-3)",
+        "conclusion": "success",
+        "id": 142583502590
+      },
+      {
+        "name": "Full text audit (normal-375-4)",
+        "conclusion": "success",
+        "id": 142583502810
+      },
+      {
+        "name": "Full text audit (large-430-2)",
+        "conclusion": "success",
+        "id": 142583502907
+      },
+      {
+        "name": "Full text audit (normal-430-5)",
+        "conclusion": "success",
+        "id": 142583502943
+      },
+      {
+        "name": "Full text audit (normal-430-1)",
+        "conclusion": "success",
+        "id": 142583502945
+      },
+      {
+        "name": "Full text audit (large-375-4)",
+        "conclusion": "success",
+        "id": 142583503020
+      },
+      {
+        "name": "Full text audit (normal-375-3)",
+        "conclusion": "success",
+        "id": 142583503030
+      },
+      {
+        "name": "Full text audit (normal-375-1)",
+        "conclusion": "success",
+        "id": 142583503052
+      },
+      {
+        "name": "Full text audit (large-375-2)",
+        "conclusion": "success",
+        "id": 142583503126
+      },
+      {
+        "name": "Full text audit (normal-430-4)",
+        "conclusion": "success",
+        "id": 142583503131
+      },
+      {
+        "name": "Full text audit (large-430-1)",
+        "conclusion": "success",
+        "id": 142583503154
+      },
+      {
+        "name": "Full text audit (large-430-4)",
+        "conclusion": "success",
+        "id": 142583503175
+      },
+      {
+        "name": "Full text audit (normal-375-5)",
+        "conclusion": "success",
+        "id": 142583503177
+      },
+      {
+        "name": "Full text audit (large-375-3)",
+        "conclusion": "success",
+        "id": 142583503243
+      },
+      {
+        "name": "Full text audit (normal-430-2)",
+        "conclusion": "success",
+        "id": 142583503292
+      },
+      {
+        "name": "Full text audit (large-430-5)",
+        "conclusion": "success",
+        "id": 142583503298
+      },
+      {
+        "name": "Full text audit (large-375-1)",
+        "conclusion": "success",
+        "id": 142583503356
+      },
+      {
+        "name": "Full text audit (normal-430-3)",
+        "conclusion": "success",
+        "id": 142583503443
+      },
+      {
+        "name": "Full text audit (normal-375-2)",
+        "conclusion": "success",
+        "id": 142583503488
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "conclusion": "success",
+        "id": 142583815904
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "conclusion": "success",
+        "id": 142583816030
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "conclusion": "success",
+        "id": 142583816054
+      },
+      {
+        "name": "Full text audit (strict union proof)",
+        "conclusion": "success",
+        "id": 142591672122
+      }
+    ],
+    "run": 46630512842,
+    "scope": "Required exact-source ZYRA CI, including all Flutter shards and strict audit union; later evidence-only automatic CI is not a new source gate.",
+    "test_totals": {
+      "passed": 7206,
+      "skipped": 251,
+      "failed": 0,
+      "shards": [
+        {
+          "shard": 0,
+          "passed": 2659,
+          "skipped": 97
+        },
+        {
+          "shard": 2,
+          "passed": 2344,
+          "skipped": 76
+        },
+        {
+          "shard": 1,
+          "passed": 2203,
+          "skipped": 78
+        }
+      ],
+      "source": "Final All tests passed summaries from completed official GitHub job logs"
+    }
+  },
+  "scope_limits": {
+    "new_captures": 0,
+    "new_goldens": 0,
+    "new_skips": 0,
+    "whole_app_local_tests": 0,
+    "source_test_files_removed": 0,
+    "migrations": 0,
+    "phone_builds_installs": 0,
+    "dependency_sdk_tool_changes": 0,
+    "failed_full_runs": 0,
+    "failed_network_attempts": 0
+  }
+}

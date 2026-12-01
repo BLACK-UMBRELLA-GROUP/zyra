@@ -1,0 +1,409 @@
+{
+  "baseline": "2c8ff988d5f4bd71799930b00924f12dc638a190",
+  "files": [
+    {
+      "origin": "SOURCE/lib/screens/wali/seeker_guardian_designs.dart",
+      "destination": "SOURCE/lib/dev/zyra_planned_seeker_guardian_designs.dart",
+      "origin_before_lines": 3049,
+      "origin_left_lines": 2989,
+      "destination_lines": 68,
+      "declarations": [
+        {
+          "name": "GuardianMakeMainAction",
+          "before_lines": 1,
+          "after_lines": 1,
+          "source_sha256": "dfe3fb7950bdfbcea85edbf727aeb5299bb78e523eb56aaa422e14d112d21bb5",
+          "destination_sha256": "dfe3fb7950bdfbcea85edbf727aeb5299bb78e523eb56aaa422e14d112d21bb5",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "GuardianClearMainAction",
+          "before_lines": 1,
+          "after_lines": 1,
+          "source_sha256": "f1128e0b57540f17fadfb91afb96904188a8c31b5aa480fe53500c06b6f7bfb5",
+          "destination_sha256": "f1128e0b57540f17fadfb91afb96904188a8c31b5aa480fe53500c06b6f7bfb5",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "GuardianRemoveAction",
+          "before_lines": 1,
+          "after_lines": 1,
+          "source_sha256": "678b90e91fb13e56e913705b851e77851c7a2d474f9c660d2f547f98f3373935",
+          "destination_sha256": "678b90e91fb13e56e913705b851e77851c7a2d474f9c660d2f547f98f3373935",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "ZyraGuardianManagementAction",
+          "before_lines": 1,
+          "after_lines": 1,
+          "source_sha256": "8ef256a06785643b0393cf19465a7f728ff8aa79dbfd41a8ec64252faa17a86f",
+          "destination_sha256": "8ef256a06785643b0393cf19465a7f728ff8aa79dbfd41a8ec64252faa17a86f",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "showZyraGuardianManagementConfirm",
+          "before_lines": 56,
+          "after_lines": 57,
+          "source_sha256": "ef078926bc666443f89c4624ee1a12c2325a54026ab89ee51015c30d2a1fbad4",
+          "destination_sha256": "cf290d8ebf4c279baef3cc785a135da411a7e1d465c368831d7349966ec446b1",
+          "equality": "only approved dart-format goldPrimary line wrap"
+        }
+      ]
+    },
+    {
+      "origin": "SOURCE/lib/screens/connections/connections_section_controller.dart",
+      "destination": "SOURCE/lib/dev/zyra_planned_connections_section_controller.dart",
+      "origin_before_lines": 71,
+      "origin_left_lines": 57,
+      "destination_lines": 17,
+      "declarations": [
+        {
+          "name": "ZyraConnectionsExpansionController",
+          "before_lines": 11,
+          "after_lines": 11,
+          "source_sha256": "1125b5b0290c2730b1112a11ee0359a133e258a8ef2f7fad9f792265a7ec5078",
+          "destination_sha256": "1125b5b0290c2730b1112a11ee0359a133e258a8ef2f7fad9f792265a7ec5078",
+          "equality": "byte-identical"
+        }
+      ]
+    },
+    {
+      "origin": "SOURCE/lib/screens/connections/zyra_sample_activity.dart",
+      "destination": "SOURCE/lib/dev/zyra_planned_zyra_sample_activity.dart",
+      "origin_before_lines": 1853,
+      "origin_left_lines": 1,
+      "destination_lines": 1853,
+      "declarations": [
+        {
+          "name": "_samples",
+          "before_lines": 1,
+          "after_lines": 1,
+          "source_sha256": "a3f8b94fcb3396e334ce098f2c76f77a4eb3c957f9e927eb0c5e926ee852de73",
+          "destination_sha256": "a3f8b94fcb3396e334ce098f2c76f77a4eb3c957f9e927eb0c5e926ee852de73",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_sampleCompatibility",
+          "before_lines": 50,
+          "after_lines": 50,
+          "source_sha256": "83137c2649d1e070219f8868c851f3028eb9ff223ac55fb62e8133729c56522e",
+          "destination_sha256": "83137c2649d1e070219f8868c851f3028eb9ff223ac55fb62e8133729c56522e",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_sampleProfileOption",
+          "before_lines": 120,
+          "after_lines": 120,
+          "source_sha256": "1adb857fb0365a944da56a5e5a08238551139c42a213a96e2b707f7444861569",
+          "destination_sha256": "1adb857fb0365a944da56a5e5a08238551139c42a213a96e2b707f7444861569",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_foreground",
+          "before_lines": 2,
+          "after_lines": 2,
+          "source_sha256": "24d2f3e338a93b1be1ceff5c62a6819d92a3f38211c2348b5b43860f582f126f",
+          "destination_sha256": "24d2f3e338a93b1be1ceff5c62a6819d92a3f38211c2348b5b43860f582f126f",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "showZyraSampleProfile",
+          "before_lines": 79,
+          "after_lines": 79,
+          "source_sha256": "8a6f2ffcd41a05d835f0c32e26fa6a53d5a101a03bfc30daf3dc5eca8721a971",
+          "destination_sha256": "8a6f2ffcd41a05d835f0c32e26fa6a53d5a101a03bfc30daf3dc5eca8721a971",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_notice",
+          "before_lines": 7,
+          "after_lines": 7,
+          "source_sha256": "da46ebbbf6c68ae362d75c1659a4b4599252c41d0ac3c3c139b223344c9d8361",
+          "destination_sha256": "da46ebbbf6c68ae362d75c1659a4b4599252c41d0ac3c3c139b223344c9d8361",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_date",
+          "before_lines": 18,
+          "after_lines": 18,
+          "source_sha256": "5e7fbce2783d2109b6dcd2cbe6e0590fd9615ac66f40d61e963e8e651fd97504",
+          "destination_sha256": "5e7fbce2783d2109b6dcd2cbe6e0590fd9615ac66f40d61e963e8e651fd97504",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_name",
+          "before_lines": 2,
+          "after_lines": 2,
+          "source_sha256": "7d358a639fd4e9f34f8559254708c8205df4c10cd12cb5e1c54ea750003b3317",
+          "destination_sha256": "7d358a639fd4e9f34f8559254708c8205df4c10cd12cb5e1c54ea750003b3317",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "ZyraDeveloperJourneyRequestsScreen",
+          "before_lines": 22,
+          "after_lines": 22,
+          "source_sha256": "34fe6ed5105ee7679a576c8da5e2623ee1127cfd59af44c7a881af22bdcd5a8b",
+          "destination_sha256": "34fe6ed5105ee7679a576c8da5e2623ee1127cfd59af44c7a881af22bdcd5a8b",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_ZyraDeveloperJourneyRequestsScreenState",
+          "before_lines": 380,
+          "after_lines": 380,
+          "source_sha256": "98f5f5617c2252d4ed64e8f72e26ff49655a59fdc1ae742504847251fa2fdc0f",
+          "destination_sha256": "98f5f5617c2252d4ed64e8f72e26ff49655a59fdc1ae742504847251fa2fdc0f",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "ZyraSampleEndedJourneyCard",
+          "before_lines": 132,
+          "after_lines": 132,
+          "source_sha256": "089196f2f45ee2d12fe6bdce689b66458bba68e739e29a4bc93b1957a815bf2b",
+          "destination_sha256": "089196f2f45ee2d12fe6bdce689b66458bba68e739e29a4bc93b1957a815bf2b",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "ZyraSampleEndedJourneyArchive",
+          "before_lines": 17,
+          "after_lines": 17,
+          "source_sha256": "e39b55b36cc57051d21c17ace232daacf8cd1ec45345cd57227018dbfd11a139",
+          "destination_sha256": "e39b55b36cc57051d21c17ace232daacf8cd1ec45345cd57227018dbfd11a139",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_ZyraSampleEndedJourneyArchiveState",
+          "before_lines": 155,
+          "after_lines": 155,
+          "source_sha256": "cbf96e7350bfe188a4432be776114d324c615ca1974347041bd12a0436dacb4d",
+          "destination_sha256": "cbf96e7350bfe188a4432be776114d324c615ca1974347041bd12a0436dacb4d",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_openSampleJourney",
+          "before_lines": 11,
+          "after_lines": 11,
+          "source_sha256": "e2845f0320da3fae994606f5abc42c0a31552ca3bb72a69db66bcabc55cc32df",
+          "destination_sha256": "e2845f0320da3fae994606f5abc42c0a31552ca3bb72a69db66bcabc55cc32df",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_SampleJourneyScreen",
+          "before_lines": 144,
+          "after_lines": 144,
+          "source_sha256": "d65bd92a89ad2592ada99846a469dcd77308697243a1592602761e9e58c57d82",
+          "destination_sha256": "d65bd92a89ad2592ada99846a469dcd77308697243a1592602761e9e58c57d82",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_confirmEnd",
+          "before_lines": 19,
+          "after_lines": 19,
+          "source_sha256": "07fd0341ed79124121009aa089676f1bf38d4e405560df33c29a85f63c66a7e4",
+          "destination_sha256": "07fd0341ed79124121009aa089676f1bf38d4e405560df33c29a85f63c66a7e4",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_SampleRouteTitle",
+          "before_lines": 12,
+          "after_lines": 12,
+          "source_sha256": "562bdb12193d225a52c0f840c90b34f4c45475a39a3c4e24ef4570657cac9d48",
+          "destination_sha256": "562bdb12193d225a52c0f840c90b34f4c45475a39a3c4e24ef4570657cac9d48",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_SampleBack",
+          "before_lines": 11,
+          "after_lines": 11,
+          "source_sha256": "5ed3df33c6c81cdb9f6710a275f42f13190bd74b9fa8ca870b336315a55e5a85",
+          "destination_sha256": "5ed3df33c6c81cdb9f6710a275f42f13190bd74b9fa8ca870b336315a55e5a85",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_SamplePageCanvas",
+          "before_lines": 12,
+          "after_lines": 12,
+          "source_sha256": "626e3dbdcbd99cfcd1f9f5141b9b8ea27902bc634e0de9d96e1051fe71ffd867",
+          "destination_sha256": "626e3dbdcbd99cfcd1f9f5141b9b8ea27902bc634e0de9d96e1051fe71ffd867",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "ZyraSampleActiveJourneyCard",
+          "before_lines": 55,
+          "after_lines": 55,
+          "source_sha256": "04172dfa368e81e530e4469f9c094169ad47acdfda04c992330fe1a317b600fd",
+          "destination_sha256": "04172dfa368e81e530e4469f9c094169ad47acdfda04c992330fe1a317b600fd",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "showZyraSampleFamilyAnswerOutcome",
+          "before_lines": 40,
+          "after_lines": 40,
+          "source_sha256": "5069fc58c6fe30097d172dfc4e45a02bbb18483235001f81a367d33fe2b60aee",
+          "destination_sha256": "5069fc58c6fe30097d172dfc4e45a02bbb18483235001f81a367d33fe2b60aee",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_showSampleFamilyPreparation",
+          "before_lines": 10,
+          "after_lines": 10,
+          "source_sha256": "eb5e33b11a12cba92f1dd52eafd1dee95fcb91e1595ccc6496b0cdd4608698ac",
+          "destination_sha256": "eb5e33b11a12cba92f1dd52eafd1dee95fcb91e1595ccc6496b0cdd4608698ac",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_prepareSampleFamily",
+          "before_lines": 113,
+          "after_lines": 113,
+          "source_sha256": "7a05fa6e464041750a0fbc658d61b16a20079553972ce287c19b64224cff411a",
+          "destination_sha256": "7a05fa6e464041750a0fbc658d61b16a20079553972ce287c19b64224cff411a",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "ZyraSampleIntroductionsList",
+          "before_lines": 19,
+          "after_lines": 19,
+          "source_sha256": "42f9e0850484481b7db6e72b9e4071b444e32ceb1c67c821048dd1bef217fd99",
+          "destination_sha256": "42f9e0850484481b7db6e72b9e4071b444e32ceb1c67c821048dd1bef217fd99",
+          "equality": "byte-identical"
+        },
+        {
+          "name": "_ZyraSampleIntroductionsListState",
+          "before_lines": 369,
+          "after_lines": 369,
+          "source_sha256": "5250293c18c8773ddfcddbe8d1bd96050342721f7ebc4804eaf90b94e6a39a7b",
+          "destination_sha256": "5250293c18c8773ddfcddbe8d1bd96050342721f7ebc4804eaf90b94e6a39a7b",
+          "equality": "byte-identical"
+        }
+      ]
+    }
+  ],
+  "moved_declaration_lines_before": 1871,
+  "moved_declaration_lines_after": 1872,
+  "app_line_delta": {
+    "directive": 7,
+    "body": 1,
+    "blank": 4
+  },
+  "app_line_delta_signed": {
+    "directive": 7,
+    "blank": 4,
+    "comment": 0,
+    "body": 1
+  },
+  "sample_region_exact": true,
+  "sample_region_lines": 1827,
+  "private_date_interpolations_preserved": 6,
+  "planned_old_imports": [],
+  "protected_paths_unchanged": 3029,
+  "prior_evidence_files": 58,
+  "prior_evidence_manifest_sha256": "869748f97d18842afa29e96d5d1ad3b06edd83268f92637f0da96b1dcc3ff813",
+  "owned_paths": [
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+    "SOURCE/lib/dev/zyra_one_journey_discovery_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart",
+    "SOURCE/lib/dev/zyra_request_activity_presentation.dart",
+    "SOURCE/lib/screens/connections/connections_section_controller.dart",
+    "SOURCE/lib/screens/connections/zyra_sample_activity.dart",
+    "SOURCE/lib/screens/wali/seeker_guardian_designs.dart",
+    "SOURCE/test/guardian_one_page_designs_test.dart",
+    "SOURCE/test/guardian_section_labels_test.dart",
+    "SOURCE/test/line146_limits_test.dart",
+    "SOURCE/test/line147_family_introduction_test.dart",
+    "SOURCE/test/line147_q227_test.dart",
+    "SOURCE/test/line98_introductions_test.dart",
+    "SOURCE/test/one_journey_current_presentation_test.dart",
+    "SOURCE/test/visual/line140_profile_small_pages_capture_test.dart",
+    "SOURCE/test/visual/line98_introductions_visual_test.dart",
+    "SOURCE/test/zyra_developer_samples_test.dart",
+    "SOURCE/test/zyra_request_activity_presentation_test.dart",
+    "SOURCE/lib/dev/zyra_planned_connections_section_controller.dart",
+    "SOURCE/lib/dev/zyra_planned_zyra_sample_activity.dart",
+    "SOURCE/lib/dev/zyra_planned_seeker_guardian_designs.dart"
+  ],
+  "inherited_all_png_baseline": {
+    "source": "line159 all_png_manifest.json",
+    "baseline_utc": "2026-12-01T09:16:11.093701+00:00",
+    "manifest_sha256": "a9b73a1edbff1055252b445611da1bfc198f12f8d47c537eda61f6bee6c758ad",
+    "pngs_unchanged": 6846,
+    "test_goldens_unchanged": 3061,
+    "preexisting_absent_at_E1_intake": [
+      "PRODUCT/APPROVED/REQUESTS_AND_GUARDIANS/MASTERS/preparing__both_ready.png",
+      "PRODUCT/APPROVED/REQUESTS_AND_GUARDIANS/MASTERS/accept__both_space_preparing.png"
+    ],
+    "mismatches": [],
+    "scope_note": "Initial E1 snapshot hashes tracked images; ignored goldens and captures match released line159 full-PNG baseline. No test PNG mtime after E1 intake."
+  },
+  "source_commit": "69e0478bb34719a87801c206657e7491b7185631",
+  "index_entries_before_git_writes": 9230,
+  "unrelated_original_index_entries_preserved": 9212,
+  "source_implementation_files": 21,
+  "code_size": {
+    "before": {
+      "app": [
+        198707,
+        383
+      ],
+      "developer_preview": [
+        66176,
+        102
+      ],
+      "founder_preview_pattern": [
+        46023,
+        51
+      ],
+      "test": [
+        276547,
+        679
+      ],
+      "goldens": [
+        3061,
+        335
+      ],
+      "pause_files": 41,
+      "restart_files": 1
+    },
+    "after": {
+      "app": [
+        198719,
+        386
+      ],
+      "developer_preview": [
+        68114,
+        105
+      ],
+      "founder_preview_pattern": [
+        46023,
+        51
+      ],
+      "test": [
+        276554,
+        679
+      ],
+      "goldens": [
+        3061,
+        335
+      ],
+      "pause_files": 41,
+      "restart_files": 1
+    },
+    "note": "Existing Founder-preview count uses fixed filename patterns; new planned libraries are included in developer/preview row."
+  },
+  "authority": [
+    "Founder GO delegated queue161",
+    "DOC-ZYRA-0538",
+    "OA-ZYRA-316",
+    "line160 pinned map"
+  ],
+  "invariants": [
+    "Same public names, callback identities, defaults, lifecycle and error handling",
+    "No private publication or duplicate implementations",
+    "Preserved guarded users and wrong-role denial",
+    "Private _date and six interpolations moved together",
+    "Temporary active-card bridge retained for ordinary Connections callers",
+    "Q253/C0/R deferred; no route or member-visible behavior change"
+  ],
+  "tracked_test_pngs_in_initial_snapshot": 157,
+  "tracked_test_png_manifest_sha256": "8abc61f3f0faaa52b66d40034a6766ee72b39220a06c66a834410731df788157",
+  "initial_filtered_index_entries": 9037,
+  "proof_method": "Declarations located by symbol name; original/destination block hashes compared exactly, with one pinned Dart formatter wrap. Initial tracked and dirty hashes corroborated by all-PNG baseline and complete index snapshot before any Git writes."
+}
