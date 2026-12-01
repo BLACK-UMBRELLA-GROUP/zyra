@@ -18,7 +18,7 @@ import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_cards.dart';
 import 'package:zyra/dev/zyra_one_journey_options_page.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
-import 'package:zyra/screens/profile/edit_photos_screen.dart';
+import 'package:zyra/dev/zyra_planned_edit_photos_screen.dart';
 import 'package:zyra/dev/zyra_planned_my_profile_preview_screen.dart';
 import 'package:zyra/screens/profile/seeker_profile_screen.dart';
 import 'package:zyra/screens/wali/family_messaging_screens.dart';

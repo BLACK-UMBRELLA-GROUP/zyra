@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:zyra/screens/profile/edit_photos_screen.dart';
+import 'package:zyra/dev/zyra_planned_edit_photos_screen.dart';
 import 'package:zyra/screens/profile/photo_crop_review_screen.dart';
 import 'package:zyra/screens/profile/zyra_photo_batch_flow.dart';
 import 'package:zyra/state/app_state.dart';

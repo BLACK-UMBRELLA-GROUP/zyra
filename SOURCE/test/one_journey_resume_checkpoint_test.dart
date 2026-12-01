@@ -19,7 +19,7 @@ import 'package:zyra/dev/zyra_request_activity_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_settings_details.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
-import 'package:zyra/screens/profile/edit_photos_screen.dart';
+import 'package:zyra/dev/zyra_planned_edit_photos_screen.dart';
 import 'package:zyra/dev/zyra_planned_edit_profile_screen.dart';
 import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import 'package:zyra/dev/zyra_planned_help_support_screen.dart';

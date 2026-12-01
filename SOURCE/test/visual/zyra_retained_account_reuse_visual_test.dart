@@ -10,7 +10,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
-import 'package:zyra/screens/profile/edit_photos_screen.dart';
+import 'package:zyra/dev/zyra_planned_edit_photos_screen.dart';
 import 'package:zyra/dev/zyra_planned_edit_profile_screen.dart';
 import 'package:zyra/dev/zyra_one_journey_account_presentation.dart';
 import 'package:zyra/state/app_state.dart';

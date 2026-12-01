@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:zyra/screens/profile/edit_photos_screen.dart';
+import 'package:zyra/dev/zyra_planned_edit_photos_screen.dart';
 import 'package:zyra/screens/profile/zyra_photo_batch_flow.dart';
 import 'package:zyra/screens/profile/profile_screen.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';

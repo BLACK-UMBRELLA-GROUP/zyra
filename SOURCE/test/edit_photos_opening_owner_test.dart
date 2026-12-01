@@ -24,7 +24,7 @@ import 'package:sqflite/sqflite.dart' as sqflite;
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/main.dart';
 import 'package:zyra/screens/profile/avatar_adjust_screen.dart';
-import 'package:zyra/screens/profile/edit_photos_screen.dart';
+import 'package:zyra/dev/zyra_planned_edit_photos_screen.dart';
 import 'package:zyra/screens/profile/photo_crop_review_screen.dart';
 import 'package:zyra/screens/profile/zyra_photo_batch_flow.dart';
 import 'package:zyra/services/zyra_account_state.dart';

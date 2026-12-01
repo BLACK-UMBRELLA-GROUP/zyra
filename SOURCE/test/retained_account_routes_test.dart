@@ -11,7 +11,7 @@ import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_request_account_session.dart';
 import 'package:zyra/models/onboarding_question.dart';
 import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
-import 'package:zyra/screens/profile/edit_photos_screen.dart';
+import 'package:zyra/dev/zyra_planned_edit_photos_screen.dart';
 import 'package:zyra/dev/zyra_planned_edit_profile_screen.dart';
 import 'package:zyra/dev/zyra_planned_my_profile_preview_screen.dart';
 import 'package:zyra/services/zyra_local_prefs.dart';

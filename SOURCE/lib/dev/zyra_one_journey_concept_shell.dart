@@ -52,7 +52,7 @@ import 'zyra_planned_compatibility_editors.dart';
 import 'zyra_one_journey_filters_presentation.dart';
 import 'zyra_one_journey_location.dart';
 import 'zyra_one_journey_location_sheet.dart';
-import '../screens/profile/edit_photos_screen.dart';
+import 'zyra_planned_edit_photos_screen.dart';
 import 'zyra_planned_my_profile_preview_screen.dart';
 import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
