@@ -1,0 +1,70 @@
+{
+  "line": 158,
+  "oa": "OA-ZYRA-386",
+  "brief": "DOC-ZYRA-0518",
+  "question_route": "Q251 complete answer",
+  "source_head": "8b6b858dc69c58c4011cea51a3924da4cf0caf65",
+  "started_utc": "2026-12-01T08:48:13.611318+00:00",
+  "proof_utc": "2026-12-01T08:54:21.848368+00:00",
+  "start_pack_bytes": 18036,
+  "start_pack_note": "Initial relative script invocation refused; absolute script path passed unchanged guards. User-required short lessons read preceded start pack.",
+  "flutter_values": {
+    "SOURCE/.flutter-version": "3.44.2",
+    "SOURCE/tooling/sdk_pins.json frameworkVersion": "3.44.2",
+    "node tooling/no_git_driver.mjs check sdk": "3.44.2"
+  },
+  "driver_check": {
+    "sdk": "3.44.2",
+    "pins": 5,
+    "execDenial": "PASS",
+    "nestedExecDenial": "PASS",
+    "policySha256": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d"
+  },
+  "before_sha256": {
+    "SOURCE/pubspec.yaml": "0a642d6ceae9c2f1ec063a7bc6b9298d766431b94cb27b8f9d4d5ca98a5c0e28",
+    "SOURCE/pubspec.lock": "1456bc466a68411eaadb94947e044c9643c385da608473e4c21a0036c3a860dc",
+    "SOURCE/.flutter-version": "0531cdf4628a3bc3447f2e536bb208ede3da4edd5316a37fb157f983dfbba9c5",
+    "SOURCE/tooling/no_git_driver.mjs": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+    "SOURCE/tooling/sdk_pins.json": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d"
+  },
+  "after_sha256": {
+    "SOURCE/pubspec.yaml": "0a642d6ceae9c2f1ec063a7bc6b9298d766431b94cb27b8f9d4d5ca98a5c0e28",
+    "SOURCE/pubspec.lock": "1456bc466a68411eaadb94947e044c9643c385da608473e4c21a0036c3a860dc",
+    "SOURCE/.flutter-version": "0531cdf4628a3bc3447f2e536bb208ede3da4edd5316a37fb157f983dfbba9c5",
+    "SOURCE/tooling/no_git_driver.mjs": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+    "SOURCE/tooling/sdk_pins.json": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d"
+  },
+  "bytes_equal": true,
+  "inventory_counts": {
+    "hosted / transitive": 143,
+    "hosted / direct main": 21,
+    "sdk / direct main": 1,
+    "hosted / direct dev": 3,
+    "sdk / direct dev": 1,
+    "sdk / transitive": 2
+  },
+  "request_count": 334,
+  "request_failures": 0,
+  "source_and_github_clean_before": true,
+  "ci_before": {
+    "head": "8b6b858dc69c58c4011cea51a3924da4cf0caf65",
+    "run": 46584731989,
+    "conclusion": "success",
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46584731989"
+  },
+  "scope": "Report and public JSON evidence only; no app, driver, SDK, cache, dependency, production or device changes.",
+  "tokens": "Actual count-only usage unavailable, not estimated.",
+  "source_and_github_clean_after": true,
+  "preexisting_index_sha256": "07e9b388f4a0b224f18f4b5dde10a5a1553ae7d78416ad2a3ab0b59bb83cf824",
+  "preexisting_index_exact_before_publication": true,
+  "brief_sha256": "6a3eee995926912d0ed8be90f70fa1ef95e77d2f1956437c632858f887e62d96",
+  "complete_Q251_row_sha256": "718855379b214686a85cf426d5a8d714362c42e019017df69ec33c7a81f1e3b6",
+  "named_input_bytes": {
+    "SOURCE/pubspec.yaml": 12912,
+    "SOURCE/pubspec.lock": 41005,
+    "SOURCE/.flutter-version": 7,
+    "SOURCE/tooling/sdk_pins.json": 687,
+    "REPORTS/CURRENT/PACKAGE_CHECK_2026-11.md": 6192,
+    "PRODUCT/APPROVED/PACKAGES/BRIEFS/PACKAGE_CHECK_BRIEF_2026-12-01.md": 3154
+  }
+}

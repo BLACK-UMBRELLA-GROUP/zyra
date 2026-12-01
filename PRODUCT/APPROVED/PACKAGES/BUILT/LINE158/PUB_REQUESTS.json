@@ -1,0 +1,3351 @@
+{
+  "requests": [
+    {
+      "url": "https://pub.dev/api/packages/ansicolor",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:02.153431+00:00",
+      "retrieved_utc": "2026-12-01T08:49:03.307000+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 11977,
+      "body_sha256": "d7b26b9c74a1d8cfb64cd7cd10190ceb3d79a6dd87729bd8d12337e3335a3870"
+    },
+    {
+      "url": "https://pub.dev/api/packages/ansicolor/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:03.307312+00:00",
+      "retrieved_utc": "2026-12-01T08:49:04.456966+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/app_links",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:04.458675+00:00",
+      "retrieved_utc": "2026-12-01T08:49:05.406662+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 55940,
+      "body_sha256": "24619db6eab53991edfe664a1d6cfdc3ffe0ca3e66789e94a1b08e2b0bf44217"
+    },
+    {
+      "url": "https://pub.dev/api/packages/app_links/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:05.407934+00:00",
+      "retrieved_utc": "2026-12-01T08:49:06.157364+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/app_links_linux",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:06.157949+00:00",
+      "retrieved_utc": "2026-12-01T08:49:06.861180+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 5127,
+      "body_sha256": "04180296a5e53aa672ab293e463d6687925c97bbb04c4f85d9164b7cd6259d95"
+    },
+    {
+      "url": "https://pub.dev/api/packages/app_links_linux/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:06.861540+00:00",
+      "retrieved_utc": "2026-12-01T08:49:07.584490+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/app_links_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:07.585481+00:00",
+      "retrieved_utc": "2026-12-01T08:49:08.274022+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 8409,
+      "body_sha256": "17d6aa9ac9af6cb438c933d9437756dc12c8f5bc401bf19de32b04352a0f4c9b"
+    },
+    {
+      "url": "https://pub.dev/api/packages/app_links_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:08.274235+00:00",
+      "retrieved_utc": "2026-12-01T08:49:09.383805+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/app_links_web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:09.386749+00:00",
+      "retrieved_utc": "2026-12-01T08:49:10.361260+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 6901,
+      "body_sha256": "dc0eb800387657f94fa7be9d3eeab964b04319e114b4f4ac0a5da6e5e63f5c31"
+    },
+    {
+      "url": "https://pub.dev/api/packages/app_links_web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:10.361624+00:00",
+      "retrieved_utc": "2026-12-01T08:49:11.165875+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/archive",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:11.166515+00:00",
+      "retrieved_utc": "2026-12-01T08:49:12.164486+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 73809,
+      "body_sha256": "0363c4c169fa4ec7b51dc1d4ddcad19735aee17cec708a2be540831f00c8efca"
+    },
+    {
+      "url": "https://pub.dev/api/packages/archive/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:12.165892+00:00",
+      "retrieved_utc": "2026-12-01T08:49:12.873747+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 4894,
+      "body_sha256": "bd7a5a50fa6c4d3b06a73e26dd3f5328efbf0dcd974f96eea879a1cddff27549"
+    },
+    {
+      "url": "https://pub.dev/api/packages/args",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:12.876424+00:00",
+      "retrieved_utc": "2026-12-01T08:49:13.828233+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 84297,
+      "body_sha256": "cd9a0ce949ffe1bdd6514749ae4802494f60fe4ddc77b698115c123bec667d22"
+    },
+    {
+      "url": "https://pub.dev/api/packages/args/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:13.829519+00:00",
+      "retrieved_utc": "2026-12-01T08:49:14.502557+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/async",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:14.504737+00:00",
+      "retrieved_utc": "2026-12-01T08:49:15.360649+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 38782,
+      "body_sha256": "e9fe7a51efaae725c89c67faf017fdad63b62f6b8e5f36ae25cdf1d6615112c6"
+    },
+    {
+      "url": "https://pub.dev/api/packages/async/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:15.361861+00:00",
+      "retrieved_utc": "2026-12-01T08:49:16.045427+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/boolean_selector",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:16.046434+00:00",
+      "retrieved_utc": "2026-12-01T08:49:17.123003+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 9954,
+      "body_sha256": "b804b0fdc4e55bba49019cf0881b4e9a8cad5b3ccc91cad2985c17b16ced020f"
+    },
+    {
+      "url": "https://pub.dev/api/packages/boolean_selector/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:17.123609+00:00",
+      "retrieved_utc": "2026-12-01T08:49:17.834258+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cached_network_image",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:17.836705+00:00",
+      "retrieved_utc": "2026-12-01T08:49:19.589848+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 56112,
+      "body_sha256": "1012dd9dce382e06e7b0b1ddf95455a8dccd1fe1d0a5f12a3b9f9ff71e5a3795"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cached_network_image/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:19.590963+00:00",
+      "retrieved_utc": "2026-12-01T08:49:20.309056+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cached_network_image_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:20.312546+00:00",
+      "retrieved_utc": "2026-12-01T08:49:21.045210+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 9097,
+      "body_sha256": "faa2cb6ebf8e4ba22a9d3d5311409b0f3f932a85800782e3adb836eb93a924ef"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cached_network_image_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:21.045941+00:00",
+      "retrieved_utc": "2026-12-01T08:49:21.830294+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cached_network_image_web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:21.832852+00:00",
+      "retrieved_utc": "2026-12-01T08:49:22.542805+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 11622,
+      "body_sha256": "c52881c26d16ec3c0b17a375f3173bf48abfdcaaac62861cf8d81c4e759eeea2"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cached_network_image_web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:22.543191+00:00",
+      "retrieved_utc": "2026-12-01T08:49:23.245504+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/characters",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:23.249282+00:00",
+      "retrieved_utc": "2026-12-01T08:49:23.976903+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 10673,
+      "body_sha256": "3182cb6a563c48e035a718a932de2be0dbfc9bbc90414b7ce9d1ee7db59cad86"
+    },
+    {
+      "url": "https://pub.dev/api/packages/characters/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:23.977409+00:00",
+      "retrieved_utc": "2026-12-01T08:49:25.107757+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/checked_yaml",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:25.111226+00:00",
+      "retrieved_utc": "2026-12-01T08:49:25.824624+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 8760,
+      "body_sha256": "b16024169ee50801c669670459ff916be827ad5ed6cc040ac01b12fd9a06a822"
+    },
+    {
+      "url": "https://pub.dev/api/packages/checked_yaml/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:25.824965+00:00",
+      "retrieved_utc": "2026-12-01T08:49:26.535650+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cli_util",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:26.538188+00:00",
+      "retrieved_utc": "2026-12-01T08:49:27.291806+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 16414,
+      "body_sha256": "fe68a94397701d3d64febe1a494969342c633dcf0cfe8d7c369e351143287b30"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cli_util/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:27.292416+00:00",
+      "retrieved_utc": "2026-12-01T08:49:28.031465+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/clock",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:28.035609+00:00",
+      "retrieved_utc": "2026-12-01T08:49:28.759784+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 7902,
+      "body_sha256": "c992a2bac2b04144f99222118e1de73c7ccaf2231c1dc8fe17a94fdb1850aa40"
+    },
+    {
+      "url": "https://pub.dev/api/packages/clock/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:28.760447+00:00",
+      "retrieved_utc": "2026-12-01T08:49:29.977592+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/code_assets",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:29.979686+00:00",
+      "retrieved_utc": "2026-12-01T08:49:30.740185+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 16451,
+      "body_sha256": "f45fbd72870bdf57b9d64642e5046986a5c1ed4e78d3c17b03eb2aac555716a4"
+    },
+    {
+      "url": "https://pub.dev/api/packages/code_assets/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:30.740850+00:00",
+      "retrieved_utc": "2026-12-01T08:49:31.466158+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/collection",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:31.470252+00:00",
+      "retrieved_utc": "2026-12-01T08:49:32.157879+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 29234,
+      "body_sha256": "37e34c2b111a84558dfaf763d1a3dcf00f7310ee906f7ae5de2e7383e65dc8e3"
+    },
+    {
+      "url": "https://pub.dev/api/packages/collection/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:32.158504+00:00",
+      "retrieved_utc": "2026-12-01T08:49:32.854978+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/convert",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:32.858349+00:00",
+      "retrieved_utc": "2026-12-01T08:49:33.575634+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 10054,
+      "body_sha256": "c10d8c47cd9f49e20bcbc19793f28e1ceb5e1e18d5235ba5ffd1e91e32503789"
+    },
+    {
+      "url": "https://pub.dev/api/packages/convert/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:33.576296+00:00",
+      "retrieved_utc": "2026-12-01T08:49:34.336347+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/crop_your_image",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:34.338995+00:00",
+      "retrieved_utc": "2026-12-01T08:49:35.577930+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 30850,
+      "body_sha256": "2e85e411d35bb71d52501b96364aa1e02bec413d816f499b01e7feb5e925458d"
+    },
+    {
+      "url": "https://pub.dev/api/packages/crop_your_image/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:35.578941+00:00",
+      "retrieved_utc": "2026-12-01T08:49:36.392761+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cross_file",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:36.396201+00:00",
+      "retrieved_utc": "2026-12-01T08:49:37.174139+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 22698,
+      "body_sha256": "346d799a440b3426aabaa575c5197077ad011630dd2680f179ba16de1b89ea22"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cross_file/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:37.174870+00:00",
+      "retrieved_utc": "2026-12-01T08:49:37.956209+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/crypto",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:37.957329+00:00",
+      "retrieved_utc": "2026-12-01T08:49:38.661319+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 42080,
+      "body_sha256": "c8445d6f2f6ab020db7994a19aa21efede494e0db095ea6a3bde807d85933a96"
+    },
+    {
+      "url": "https://pub.dev/api/packages/crypto/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:38.662098+00:00",
+      "retrieved_utc": "2026-12-01T08:49:39.746943+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/csslib",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:39.750681+00:00",
+      "retrieved_utc": "2026-12-01T08:49:40.722733+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 66979,
+      "body_sha256": "b1a946e712ed5855c8a65c18e6d3a8644ea094985f743e96a2b6c8cede7a1169"
+    },
+    {
+      "url": "https://pub.dev/api/packages/csslib/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:40.724112+00:00",
+      "retrieved_utc": "2026-12-01T08:49:41.452971+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cupertino_icons",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:41.456841+00:00",
+      "retrieved_utc": "2026-12-01T08:49:42.017788+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 13100,
+      "body_sha256": "62fe5134c043617048b575c2b4d60fe5024117ad07bc080a4ed77804bd3625e7"
+    },
+    {
+      "url": "https://pub.dev/api/packages/cupertino_icons/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:42.018289+00:00",
+      "retrieved_utc": "2026-12-01T08:49:42.753261+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/dart_jsonwebtoken",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:42.757038+00:00",
+      "retrieved_utc": "2026-12-01T08:49:43.661188+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 50575,
+      "body_sha256": "81bd9adffdf82cf37fbaad51f719ac8e2f9bedc4bb0034fad3b5669f256a8d62"
+    },
+    {
+      "url": "https://pub.dev/api/packages/dart_jsonwebtoken/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:43.661583+00:00",
+      "retrieved_utc": "2026-12-01T08:49:44.396377+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/fake_async",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:44.400650+00:00",
+      "retrieved_utc": "2026-12-01T08:49:44.974748+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 10691,
+      "body_sha256": "ce5dde378a12d736292e1bdf06436c640e611ba931bcd7ae8a414153be9288fa"
+    },
+    {
+      "url": "https://pub.dev/api/packages/fake_async/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:44.975396+00:00",
+      "retrieved_utc": "2026-12-01T08:49:45.698270+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/ffi",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:45.702129+00:00",
+      "retrieved_utc": "2026-12-01T08:49:46.805430+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 18296,
+      "body_sha256": "fb5a2eeba015b1d620ee999bc045d790c19f4616d80c8441c6bf2049e26376b7"
+    },
+    {
+      "url": "https://pub.dev/api/packages/ffi/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:46.806529+00:00",
+      "retrieved_utc": "2026-12-01T08:49:47.937556+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/ffi_leak_tracker",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:47.943185+00:00",
+      "retrieved_utc": "2026-12-01T08:49:48.679737+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 3567,
+      "body_sha256": "bdb2e47edccc09db32468507119bf40f9beeda352a912f2b90093c4863994a62"
+    },
+    {
+      "url": "https://pub.dev/api/packages/ffi_leak_tracker/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:48.680271+00:00",
+      "retrieved_utc": "2026-12-01T08:49:49.429051+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/file",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:49.433169+00:00",
+      "retrieved_utc": "2026-12-01T08:49:50.338842+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 32594,
+      "body_sha256": "a17e370b88b02d0b22b3db218a08d4838aa0aa61e2c971a75d362fd6c0a9e30a"
+    },
+    {
+      "url": "https://pub.dev/api/packages/file/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:50.339475+00:00",
+      "retrieved_utc": "2026-12-01T08:49:51.088154+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/file_selector_linux",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:51.093345+00:00",
+      "retrieved_utc": "2026-12-01T08:49:51.850420+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 17654,
+      "body_sha256": "3d04aa615ea82b1ae77cafdfc0e5158ed88a712c671ebf6d52f62ad56e955463"
+    },
+    {
+      "url": "https://pub.dev/api/packages/file_selector_linux/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:51.850616+00:00",
+      "retrieved_utc": "2026-12-01T08:49:52.584848+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/file_selector_macos",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:52.589081+00:00",
+      "retrieved_utc": "2026-12-01T08:49:53.428317+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 33628,
+      "body_sha256": "38bf8a954055783d4925a76b6eca98751751ba9a95a9507a10b9cf0416294d1f"
+    },
+    {
+      "url": "https://pub.dev/api/packages/file_selector_macos/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:53.430103+00:00",
+      "retrieved_utc": "2026-12-01T08:49:54.559220+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/file_selector_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:54.563063+00:00",
+      "retrieved_utc": "2026-12-01T08:49:55.282181+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 19976,
+      "body_sha256": "8ab93d06f13fbd5e3c0cdd5d903c4c322ba1bed8131c6dbf07a16b535c0ff6e1"
+    },
+    {
+      "url": "https://pub.dev/api/packages/file_selector_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:55.282723+00:00",
+      "retrieved_utc": "2026-12-01T08:49:55.993020+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/file_selector_windows",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:55.997447+00:00",
+      "retrieved_utc": "2026-12-01T08:49:56.755038+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 24493,
+      "body_sha256": "291bbb4a64139adf0f5fd09cce1fc05e5a00ec5365e020e30dbb0e22b1c693d3"
+    },
+    {
+      "url": "https://pub.dev/api/packages/file_selector_windows/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:56.755834+00:00",
+      "retrieved_utc": "2026-12-01T08:49:57.493338+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/fixnum",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:57.498826+00:00",
+      "retrieved_utc": "2026-12-01T08:49:58.457064+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 27281,
+      "body_sha256": "d34954b0649c96ce9c57af304fbd213c3acbd377c8ec73259b2cbccb2a78d51b"
+    },
+    {
+      "url": "https://pub.dev/api/packages/fixnum/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:58.457681+00:00",
+      "retrieved_utc": "2026-12-01T08:49:59.178290+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_cache_manager",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:49:59.183718+00:00",
+      "retrieved_utc": "2026-12-01T08:50:00.076591+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 56284,
+      "body_sha256": "c64464b3a90cf6f6b9685389808b8114a9e5cb27130de5c1ca82e25bd8b77e23"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_cache_manager/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:00.077010+00:00",
+      "retrieved_utc": "2026-12-01T08:50:01.213319+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_launcher_icons",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:01.218827+00:00",
+      "retrieved_utc": "2026-12-01T08:50:01.935137+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 36551,
+      "body_sha256": "4ba937444e3c589088af4a1512fc18bb108e3e891f8d29e5f588860860cf5587"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_launcher_icons/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:01.935686+00:00",
+      "retrieved_utc": "2026-12-01T08:50:02.748669+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_lints",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:02.752990+00:00",
+      "retrieved_utc": "2026-12-01T08:50:03.288399+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 11155,
+      "body_sha256": "7bb5de89ddec22a4da91e4eab835be1dad4ddf6dabe2789bd56f10bd1f288504"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_lints/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:03.289103+00:00",
+      "retrieved_utc": "2026-12-01T08:50:04.043728+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_native_splash",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:04.048823+00:00",
+      "retrieved_utc": "2026-12-01T08:50:04.948167+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 123990,
+      "body_sha256": "32a1652e6a8de7f767f7ffe71793909f1c88d1f05ad511894ae5a44a13175d96"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_native_splash/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:04.950745+00:00",
+      "retrieved_utc": "2026-12-01T08:50:05.680783+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_plugin_android_lifecycle",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:05.686722+00:00",
+      "retrieved_utc": "2026-12-01T08:50:06.553363+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 45119,
+      "body_sha256": "980314686aaac20911682830891d7f9bca5098d1b9b28fab70f22f581c52be3f"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_plugin_android_lifecycle/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:06.554906+00:00",
+      "retrieved_utc": "2026-12-01T08:50:07.302737+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:07.305264+00:00",
+      "retrieved_utc": "2026-12-01T08:50:08.122280+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 82211,
+      "body_sha256": "7715bdd51bbe7ac4e810552c5846333c7a442b4571faa6d3d7594ca6b69e3fd0"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:08.123544+00:00",
+      "retrieved_utc": "2026-12-01T08:50:08.941249+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage_darwin",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:08.947292+00:00",
+      "retrieved_utc": "2026-12-01T08:50:09.756536+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 9603,
+      "body_sha256": "6791a53dfda97e6eed57f02f412493b543d98914465841fb22f23d852dc13291"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage_darwin/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:09.757316+00:00",
+      "retrieved_utc": "2026-12-01T08:50:10.887971+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage_linux",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:10.891831+00:00",
+      "retrieved_utc": "2026-12-01T08:50:11.650496+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 12391,
+      "body_sha256": "f6af5fc551f7376ed82d7c76282ea684c50732c71f2569d242c5e3e9f1b9d2fd"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage_linux/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:11.651142+00:00",
+      "retrieved_utc": "2026-12-01T08:50:12.795289+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:12.801845+00:00",
+      "retrieved_utc": "2026-12-01T08:50:13.499634+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 9452,
+      "body_sha256": "fafb9c840d3103aedf88d556bb1b82590117b05e6ed65e37dc125fdd376896c0"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:13.500338+00:00",
+      "retrieved_utc": "2026-12-01T08:50:14.602420+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage_web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:14.606679+00:00",
+      "retrieved_utc": "2026-12-01T08:50:15.325277+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 12146,
+      "body_sha256": "1410e0cc6f036a19cfa3709ab13850b0a23ee953ef6e7bd8c0ec76f1390dcadc"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage_web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:15.326053+00:00",
+      "retrieved_utc": "2026-12-01T08:50:16.045122+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage_windows",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:16.048601+00:00",
+      "retrieved_utc": "2026-12-01T08:50:16.798862+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 17065,
+      "body_sha256": "abebcb0e06c88680fa3a771da3353fb1b996f13bc3cf949f2047666f047381fa"
+    },
+    {
+      "url": "https://pub.dev/api/packages/flutter_secure_storage_windows/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:16.799658+00:00",
+      "retrieved_utc": "2026-12-01T08:50:17.545716+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/functions_client",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:17.551794+00:00",
+      "retrieved_utc": "2026-12-01T08:50:18.692216+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 27714,
+      "body_sha256": "62a80dc1af3171ca314087cec5d1f39e32d47f885cb07af37c12309c8904807f"
+    },
+    {
+      "url": "https://pub.dev/api/packages/functions_client/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:18.692933+00:00",
+      "retrieved_utc": "2026-12-01T08:50:19.482887+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_fonts",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:19.489152+00:00",
+      "retrieved_utc": "2026-12-01T08:50:20.440566+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 65631,
+      "body_sha256": "8670de5d3a4aae906d9905d31c6b47f415db15911bd106d30e77c38a9eb927b9"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_fonts/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:20.442433+00:00",
+      "retrieved_utc": "2026-12-01T08:50:21.199603+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_identity_services_web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:21.206408+00:00",
+      "retrieved_utc": "2026-12-01T08:50:21.950718+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 16527,
+      "body_sha256": "5cb6c2ba6bc9778ebeb8cec7592cc32c9ff76ef393cb63fa75d04cac9dcce7c5"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_identity_services_web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:21.951209+00:00",
+      "retrieved_utc": "2026-12-01T08:50:22.734925+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_sign_in",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:22.739622+00:00",
+      "retrieved_utc": "2026-12-01T08:50:23.769749+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 116099,
+      "body_sha256": "e79794d2b10244edea3edae102bc50d43ffd929e16a1d18b28ce89551736e06e"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_sign_in/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:23.772349+00:00",
+      "retrieved_utc": "2026-12-01T08:50:24.532678+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_sign_in_android",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:24.540160+00:00",
+      "retrieved_utc": "2026-12-01T08:50:25.886997+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 82243,
+      "body_sha256": "d5f2601c9fc1ae0a16d0992c5f0d0ba5bcfe2c4a3c77299e97747738bf7e8371"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_sign_in_android/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:25.888090+00:00",
+      "retrieved_utc": "2026-12-01T08:50:27.019611+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_sign_in_ios",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:27.024303+00:00",
+      "retrieved_utc": "2026-12-01T08:50:28.369490+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 60685,
+      "body_sha256": "ac306f95114f0eb2ad627a8d32d0a379ad2ec015e9cffdaac2169adde4edecb3"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_sign_in_ios/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:28.371552+00:00",
+      "retrieved_utc": "2026-12-01T08:50:29.115843+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_sign_in_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:29.122303+00:00",
+      "retrieved_utc": "2026-12-01T08:50:29.861496+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 22394,
+      "body_sha256": "eaca68823ed598c136b07d3f574a717c0f00e9605a6b1391a249997003f64b9c"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_sign_in_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:29.862276+00:00",
+      "retrieved_utc": "2026-12-01T08:50:30.565252+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_sign_in_web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:30.570305+00:00",
+      "retrieved_utc": "2026-12-01T08:50:31.510063+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 56867,
+      "body_sha256": "2358009031d0fce26effa75cb9a22354e37702c10a7f09eec5fd72477555c084"
+    },
+    {
+      "url": "https://pub.dev/api/packages/google_sign_in_web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:31.511743+00:00",
+      "retrieved_utc": "2026-12-01T08:50:32.210329+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/gotrue",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:32.217738+00:00",
+      "retrieved_utc": "2026-12-01T08:50:33.211698+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 85061,
+      "body_sha256": "58864b87631f4cb85ccf43759c17fc96a7c4c23dc430b0f9ea56a13bb40bd644"
+    },
+    {
+      "url": "https://pub.dev/api/packages/gotrue/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:33.213986+00:00",
+      "retrieved_utc": "2026-12-01T08:50:34.330341+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/gtk",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:34.336363+00:00",
+      "retrieved_utc": "2026-12-01T08:50:35.133714+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 27351,
+      "body_sha256": "572e9bcc41cada78ec1f55a2a8f4acd59600fd4e8d3888ab57184b6dfbaea844"
+    },
+    {
+      "url": "https://pub.dev/api/packages/gtk/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:35.134593+00:00",
+      "retrieved_utc": "2026-12-01T08:50:35.850430+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/hooks",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:35.857469+00:00",
+      "retrieved_utc": "2026-12-01T08:50:36.599080+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 25601,
+      "body_sha256": "1fe1c40b8935eb38b2af3095213088fb6fdc7b11f1443b505c183b605b213266"
+    },
+    {
+      "url": "https://pub.dev/api/packages/hooks/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:36.599866+00:00",
+      "retrieved_utc": "2026-12-01T08:50:37.323002+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/html",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:37.329836+00:00",
+      "retrieved_utc": "2026-12-01T08:50:38.081457+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 21949,
+      "body_sha256": "d52c672c593ea706853d08190b208b993a1a8b42f1727ccb6708f2d3fea9eb99"
+    },
+    {
+      "url": "https://pub.dev/api/packages/html/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:38.082084+00:00",
+      "retrieved_utc": "2026-12-01T08:50:39.187876+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/http",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:39.195986+00:00",
+      "retrieved_utc": "2026-12-01T08:50:39.982874+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 74692,
+      "body_sha256": "dc9987f63ae34b508a8542b6a6b4ff243a6265c8ab57ea6667f8cb4a1ad2a2b3"
+    },
+    {
+      "url": "https://pub.dev/api/packages/http/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:39.984696+00:00",
+      "retrieved_utc": "2026-12-01T08:50:41.049875+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 3082,
+      "body_sha256": "ff5344f8679dc3a25b8944cc3e031ad5d65a3f0958b2db4806f2dca0ff92a5ef"
+    },
+    {
+      "url": "https://pub.dev/api/packages/http_parser",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:41.057690+00:00",
+      "retrieved_utc": "2026-12-01T08:50:41.801106+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 21704,
+      "body_sha256": "4f33bf2dded7bf27dd826e33c20699bc03bb6c46fc29afee21aece93c89eaabf"
+    },
+    {
+      "url": "https://pub.dev/api/packages/http_parser/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:41.802286+00:00",
+      "retrieved_utc": "2026-12-01T08:50:42.569992+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:42.574630+00:00",
+      "retrieved_utc": "2026-12-01T08:50:43.642678+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 103343,
+      "body_sha256": "dd7d8fb0815d788194eb55366bbdccada5e607c05b0768b847f5a97974dab82b"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:43.645081+00:00",
+      "retrieved_utc": "2026-12-01T08:50:44.371653+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:44.380053+00:00",
+      "retrieved_utc": "2026-12-01T08:50:45.367515+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 191151,
+      "body_sha256": "38649347d9a97103d917eaf647d9b81fa8e879031fb6d54311815fab613e9a21"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:45.371300+00:00",
+      "retrieved_utc": "2026-12-01T08:50:46.455088+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_android",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:46.461526+00:00",
+      "retrieved_utc": "2026-12-01T08:50:47.464651+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 110904,
+      "body_sha256": "0f3d63319fcf257c46c35a304780fd7dacfd0b083e98775dd490ed2b4ed5202f"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_android/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:47.467640+00:00",
+      "retrieved_utc": "2026-12-01T08:50:48.223155+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_for_web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:48.231660+00:00",
+      "retrieved_utc": "2026-12-01T08:50:49.392046+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 28275,
+      "body_sha256": "1ab85971ba501dd5630653d2a227a01797611001b2311307cba4e8c25e8eb31c"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_for_web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:49.393488+00:00",
+      "retrieved_utc": "2026-12-01T08:50:50.159770+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_ios",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:50.165619+00:00",
+      "retrieved_utc": "2026-12-01T08:50:51.085341+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 53897,
+      "body_sha256": "f689b857a767b5793352c27a1424ceb1d1cee121274aa7759fccf29d787c4c8c"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_ios/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:51.087381+00:00",
+      "retrieved_utc": "2026-12-01T08:50:51.849963+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_linux",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:51.858846+00:00",
+      "retrieved_utc": "2026-12-01T08:50:52.569763+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 6210,
+      "body_sha256": "70d7a92e81f11ac094f22d233886699e643f3c95c00417d1824d6911ce123c8b"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_linux/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:52.570367+00:00",
+      "retrieved_utc": "2026-12-01T08:50:53.283710+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_macos",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:53.291509+00:00",
+      "retrieved_utc": "2026-12-01T08:50:54.000954+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 7264,
+      "body_sha256": "f71f2ac03ab2d4be733034e80299112eee61b28f7453a11a208f3fc3420895fe"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_macos/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:54.001293+00:00",
+      "retrieved_utc": "2026-12-01T08:50:54.759540+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:54.765719+00:00",
+      "retrieved_utc": "2026-12-01T08:50:55.595332+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 29132,
+      "body_sha256": "c1250480d6dd46ccc02544a3e70924652105df87a96de1dd6c378dc89ac514c5"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:55.596078+00:00",
+      "retrieved_utc": "2026-12-01T08:50:56.339039+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_windows",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:56.348395+00:00",
+      "retrieved_utc": "2026-12-01T08:50:57.076875+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 12320,
+      "body_sha256": "8fc3acc325a570a9eeeb66b2160f1c9cfc35142db91599903e39702595a8fbd5"
+    },
+    {
+      "url": "https://pub.dev/api/packages/image_picker_windows/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:57.077711+00:00",
+      "retrieved_utc": "2026-12-01T08:50:57.806624+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/intl",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:57.816291+00:00",
+      "retrieved_utc": "2026-12-01T08:50:58.694810+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 119748,
+      "body_sha256": "4fd4dbd3bce96c8b976b6e9962423018bf24699063a7825b07903b47d4a11091"
+    },
+    {
+      "url": "https://pub.dev/api/packages/intl/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:58.696643+00:00",
+      "retrieved_utc": "2026-12-01T08:50:59.434970+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/jni",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:50:59.443621+00:00",
+      "retrieved_utc": "2026-12-01T08:51:00.305576+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 44368,
+      "body_sha256": "44dd0ed98ddc54bc2b2f4b9df5393cc058aab72be25a7c9770e7f7aff893e220"
+    },
+    {
+      "url": "https://pub.dev/api/packages/jni/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:00.307401+00:00",
+      "retrieved_utc": "2026-12-01T08:51:01.041201+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/jni_flutter",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:01.049619+00:00",
+      "retrieved_utc": "2026-12-01T08:51:01.765846+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 8177,
+      "body_sha256": "5ab306f817165b16347824921acdc7578f7ce0ae1ae3e344ea592a39501d06cc"
+    },
+    {
+      "url": "https://pub.dev/api/packages/jni_flutter/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:01.766752+00:00",
+      "retrieved_utc": "2026-12-01T08:51:02.507016+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/json_annotation",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:02.514072+00:00",
+      "retrieved_utc": "2026-12-01T08:51:03.279569+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 22900,
+      "body_sha256": "31fa28a8ca0f401ef154b8247058a8f9c6d1f581516030ee444ab2c202edda8c"
+    },
+    {
+      "url": "https://pub.dev/api/packages/json_annotation/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:03.280433+00:00",
+      "retrieved_utc": "2026-12-01T08:51:04.003077+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/jwt_decode",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:04.013139+00:00",
+      "retrieved_utc": "2026-12-01T08:51:04.718998+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 3159,
+      "body_sha256": "9cf2f0cd3255fecf21b171628396025d429a735c9af18be9ae5e8eea6488d5e7"
+    },
+    {
+      "url": "https://pub.dev/api/packages/jwt_decode/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:04.719606+00:00",
+      "retrieved_utc": "2026-12-01T08:51:05.446136+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/leak_tracker",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:05.455842+00:00",
+      "retrieved_utc": "2026-12-01T08:51:06.343447+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 42287,
+      "body_sha256": "379b578f218480fc23ee860dbf82808207f62990e25b4ff7d55a919c88e356ed"
+    },
+    {
+      "url": "https://pub.dev/api/packages/leak_tracker/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:06.344772+00:00",
+      "retrieved_utc": "2026-12-01T08:51:07.075994+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/leak_tracker_flutter_testing",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:07.085781+00:00",
+      "retrieved_utc": "2026-12-01T08:51:08.261291+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 22322,
+      "body_sha256": "3454906f13777f33e37c461dd51370164b4d5c37d6f1ffc5c3561bdccb1031f5"
+    },
+    {
+      "url": "https://pub.dev/api/packages/leak_tracker_flutter_testing/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:08.262404+00:00",
+      "retrieved_utc": "2026-12-01T08:51:08.940324+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/leak_tracker_testing",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:08.949558+00:00",
+      "retrieved_utc": "2026-12-01T08:51:09.657502+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 8574,
+      "body_sha256": "0220785d4bf4e349098f7a33a9ab314d2c63ed7ade1254d9cb4f1c118d78605c"
+    },
+    {
+      "url": "https://pub.dev/api/packages/leak_tracker_testing/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:09.658201+00:00",
+      "retrieved_utc": "2026-12-01T08:51:10.537656+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/lints",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:10.543790+00:00",
+      "retrieved_utc": "2026-12-01T08:51:11.256425+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 9928,
+      "body_sha256": "db61f3d18ed4cf4d8189ccaa27c34adf489acbc048128c2d7f019677c0018e5c"
+    },
+    {
+      "url": "https://pub.dev/api/packages/lints/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:11.257053+00:00",
+      "retrieved_utc": "2026-12-01T08:51:11.962137+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/local_auth",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:11.972517+00:00",
+      "retrieved_utc": "2026-12-01T08:51:12.781091+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 64273,
+      "body_sha256": "e458bde22da63068e1ff882eff6d1152186778dd721598e0ce2bd5b4f2ab6667"
+    },
+    {
+      "url": "https://pub.dev/api/packages/local_auth/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:12.781584+00:00",
+      "retrieved_utc": "2026-12-01T08:51:13.512415+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/local_auth_android",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:13.522092+00:00",
+      "retrieved_utc": "2026-12-01T08:51:14.569002+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 77028,
+      "body_sha256": "adf9d3b2fecfd80589585e030f0d46f2ac3ac4556ae3a292c805c585e14a9611"
+    },
+    {
+      "url": "https://pub.dev/api/packages/local_auth_android/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:14.570200+00:00",
+      "retrieved_utc": "2026-12-01T08:51:15.283789+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/local_auth_darwin",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:15.294455+00:00",
+      "retrieved_utc": "2026-12-01T08:51:16.053184+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 21580,
+      "body_sha256": "f7337a366a2d14b6c3dd245b2fff86ace285d88ebb220198285757d7680692df"
+    },
+    {
+      "url": "https://pub.dev/api/packages/local_auth_darwin/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:16.053656+00:00",
+      "retrieved_utc": "2026-12-01T08:51:16.789106+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/local_auth_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:16.798531+00:00",
+      "retrieved_utc": "2026-12-01T08:51:17.495949+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 10990,
+      "body_sha256": "061ca5209ed211e261c9b52b10c6afdc970ffba29bc4956e7789b03d7d76261f"
+    },
+    {
+      "url": "https://pub.dev/api/packages/local_auth_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:17.496717+00:00",
+      "retrieved_utc": "2026-12-01T08:51:18.269016+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/local_auth_windows",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:18.275840+00:00",
+      "retrieved_utc": "2026-12-01T08:51:19.026551+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 15028,
+      "body_sha256": "cda7cf0f0e65eaf708108c30e25633189bcfb756a828d588923173330230d137"
+    },
+    {
+      "url": "https://pub.dev/api/packages/local_auth_windows/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:19.027540+00:00",
+      "retrieved_utc": "2026-12-01T08:51:19.808713+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/logging",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:19.818697+00:00",
+      "retrieved_utc": "2026-12-01T08:51:21.160242+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 69461,
+      "body_sha256": "4f16809920cf5534cfd894e933d82e8da1dae2c3ae3f325ab2834a0900345bb3"
+    },
+    {
+      "url": "https://pub.dev/api/packages/logging/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:21.161239+00:00",
+      "retrieved_utc": "2026-12-01T08:51:21.886486+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/matcher",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:21.895926+00:00",
+      "retrieved_utc": "2026-12-01T08:51:23.111958+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 32606,
+      "body_sha256": "33a016aef3b92054430cc1a6e4194778a480f03697e69ac02b523035b081f86f"
+    },
+    {
+      "url": "https://pub.dev/api/packages/matcher/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:23.113080+00:00",
+      "retrieved_utc": "2026-12-01T08:51:23.854116+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/material_color_utilities",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:23.864130+00:00",
+      "retrieved_utc": "2026-12-01T08:51:24.673040+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 21997,
+      "body_sha256": "209e1b98524b2b34746bd14ec3392cbb48ab5d3ec5e8e05f1b88aa96c0f6339c"
+    },
+    {
+      "url": "https://pub.dev/api/packages/material_color_utilities/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:24.674051+00:00",
+      "retrieved_utc": "2026-12-01T08:51:25.447899+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/meta",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:25.458060+00:00",
+      "retrieved_utc": "2026-12-01T08:51:26.784375+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 76034,
+      "body_sha256": "cec1290840e2bfa7024b48e2d6a61fddc6df6cec5f6bf87813554a1f95638659"
+    },
+    {
+      "url": "https://pub.dev/api/packages/meta/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:26.785446+00:00",
+      "retrieved_utc": "2026-12-01T08:51:27.488837+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/mime",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:27.498914+00:00",
+      "retrieved_utc": "2026-12-01T08:51:28.352983+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 31273,
+      "body_sha256": "c0f5502a29e116d2388ae16c135145c72c40958fc3a0dca74d6348cf2569fcb2"
+    },
+    {
+      "url": "https://pub.dev/api/packages/mime/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:28.353997+00:00",
+      "retrieved_utc": "2026-12-01T08:51:29.497135+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/mobile_scanner",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:29.508016+00:00",
+      "retrieved_utc": "2026-12-01T08:51:30.447189+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 122896,
+      "body_sha256": "37e920f8f0d4fb2bc815a3f4d7a3352464d9f84ab38dd1b9b790771d6284e439"
+    },
+    {
+      "url": "https://pub.dev/api/packages/mobile_scanner/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:30.449340+00:00",
+      "retrieved_utc": "2026-12-01T08:51:31.295802+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/objective_c",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:31.305866+00:00",
+      "retrieved_utc": "2026-12-01T08:51:32.169209+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 38371,
+      "body_sha256": "489b24cbd531dd607c56e1b6b782a955b02093571cbbfe785ee19e22e193f244"
+    },
+    {
+      "url": "https://pub.dev/api/packages/objective_c/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:32.171195+00:00",
+      "retrieved_utc": "2026-12-01T08:51:32.906999+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/octo_image",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:32.917523+00:00",
+      "retrieved_utc": "2026-12-01T08:51:33.641207+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 14551,
+      "body_sha256": "6361b85142f97641c26370afb0fe7d201942f0ddd88e67731e09473a0b7072c8"
+    },
+    {
+      "url": "https://pub.dev/api/packages/octo_image/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:33.642163+00:00",
+      "retrieved_utc": "2026-12-01T08:51:34.328339+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/package_config",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:34.336341+00:00",
+      "retrieved_utc": "2026-12-01T08:51:35.101229+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 19843,
+      "body_sha256": "e2b9449953c51ab88778a8e7b963fbaba3bc9b0d202af92549c5729c901d4d70"
+    },
+    {
+      "url": "https://pub.dev/api/packages/package_config/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:35.102320+00:00",
+      "retrieved_utc": "2026-12-01T08:51:35.829028+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/package_info_plus",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:35.839744+00:00",
+      "retrieved_utc": "2026-12-01T08:51:36.668989+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 93537,
+      "body_sha256": "65404743acee2ba87f82d704b3ce95f3b5fad4f2c7670b876c1251782a3f9f86"
+    },
+    {
+      "url": "https://pub.dev/api/packages/package_info_plus/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:36.671330+00:00",
+      "retrieved_utc": "2026-12-01T08:51:37.837177+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/package_info_plus_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:37.847545+00:00",
+      "retrieved_utc": "2026-12-01T08:51:38.569528+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 14921,
+      "body_sha256": "5733c26a67800c0f97183e89b1b2bd8321df2ac01ad1ba9b63d07c6c13ffd179"
+    },
+    {
+      "url": "https://pub.dev/api/packages/package_info_plus_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:38.570160+00:00",
+      "retrieved_utc": "2026-12-01T08:51:39.314202+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/passkeys_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:39.324292+00:00",
+      "retrieved_utc": "2026-12-01T08:51:40.107138+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 19356,
+      "body_sha256": "05c549f2c02706e34d10e3a8e9acbeeb1bcef4bcc7e4a27bd5cac257976b01e7"
+    },
+    {
+      "url": "https://pub.dev/api/packages/passkeys_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:40.108057+00:00",
+      "retrieved_utc": "2026-12-01T08:51:40.789939+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:40.800514+00:00",
+      "retrieved_utc": "2026-12-01T08:51:41.557791+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 47932,
+      "body_sha256": "2c6df253f757e8c1d3ee400742211ddc9011681cf72973b2ff98ecd30211648a"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:41.559050+00:00",
+      "retrieved_utc": "2026-12-01T08:51:42.340141+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:42.348689+00:00",
+      "retrieved_utc": "2026-12-01T08:51:43.191366+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 80294,
+      "body_sha256": "3ca7156cc92dcc02c351c0e37c552307ed8349f33a3e2ff47324c96cbd80145d"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:43.193170+00:00",
+      "retrieved_utc": "2026-12-01T08:51:43.967347+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider_android",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:43.978000+00:00",
+      "retrieved_utc": "2026-12-01T08:51:44.932462+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 53851,
+      "body_sha256": "324d243ce6b23d4028208355b2f0c7d7b77a93e740d85d07a8b56ede213d3d8e"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider_android/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:44.934643+00:00",
+      "retrieved_utc": "2026-12-01T08:51:46.062588+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider_foundation",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:46.068812+00:00",
+      "retrieved_utc": "2026-12-01T08:51:46.825747+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 24407,
+      "body_sha256": "59847a917dce8d01bec11d1e6991ca99a8e8f3121084f6388148433d5b8521c5"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider_foundation/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:46.826437+00:00",
+      "retrieved_utc": "2026-12-01T08:51:47.956630+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider_linux",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:47.968137+00:00",
+      "retrieved_utc": "2026-12-01T08:51:49.078998+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 20741,
+      "body_sha256": "afde3249a8f56104460a6c198c78497b2e022d9f0e05da1037546b371ab5e402"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider_linux/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:49.080112+00:00",
+      "retrieved_utc": "2026-12-01T08:51:50.151506+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:50.159598+00:00",
+      "retrieved_utc": "2026-12-01T08:51:50.913459+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 14852,
+      "body_sha256": "f3d7bc38d07af6b07fba21b48c108cee5722d1788790f45fbb30567aa819a837"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:50.913903+00:00",
+      "retrieved_utc": "2026-12-01T08:51:51.636535+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider_windows",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:51.647050+00:00",
+      "retrieved_utc": "2026-12-01T08:51:52.496710+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 29769,
+      "body_sha256": "5b800b0ab2ca0fee567511fa6a5609d7685bf4b82e473c2063cb45183ab6588b"
+    },
+    {
+      "url": "https://pub.dev/api/packages/path_provider_windows/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:52.498105+00:00",
+      "retrieved_utc": "2026-12-01T08:51:53.222261+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/petitparser",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:53.233812+00:00",
+      "retrieved_utc": "2026-12-01T08:51:54.164455+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 55612,
+      "body_sha256": "0efa00d463cc0aaa8136516add549fbd0c53f2e403bcaa1e64a8268925e3c447"
+    },
+    {
+      "url": "https://pub.dev/api/packages/petitparser/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:54.165543+00:00",
+      "retrieved_utc": "2026-12-01T08:51:54.877802+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/platform",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:54.888913+00:00",
+      "retrieved_utc": "2026-12-01T08:51:55.621071+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 14296,
+      "body_sha256": "5095599e501acb4e8413caf153ad6eb7f9f96acb5018727a84e89e7a3a695d67"
+    },
+    {
+      "url": "https://pub.dev/api/packages/platform/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:55.621992+00:00",
+      "retrieved_utc": "2026-12-01T08:51:56.360992+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/plugin_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:56.373225+00:00",
+      "retrieved_utc": "2026-12-01T08:51:57.216227+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 14645,
+      "body_sha256": "7912d56037462b093cba5dadab61447c8883166d44ea682ae419e32bb3f6b64a"
+    },
+    {
+      "url": "https://pub.dev/api/packages/plugin_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:57.217189+00:00",
+      "retrieved_utc": "2026-12-01T08:51:58.000796+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/pointycastle",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:58.008055+00:00",
+      "retrieved_utc": "2026-12-01T08:51:58.849671+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 39925,
+      "body_sha256": "6ea97552bdf04cfb7b01d00a9ff2a5e586979e49130337c6a63ea6d9a129a91f"
+    },
+    {
+      "url": "https://pub.dev/api/packages/pointycastle/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:58.851160+00:00",
+      "retrieved_utc": "2026-12-01T08:51:59.968778+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/posix",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:51:59.980216+00:00",
+      "retrieved_utc": "2026-12-01T08:52:00.743203+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 21488,
+      "body_sha256": "948f0d85ac5df1eeafec1214991b7afb68fc3a9166c88dad299acf1f60d592bd"
+    },
+    {
+      "url": "https://pub.dev/api/packages/posix/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:00.743804+00:00",
+      "retrieved_utc": "2026-12-01T08:52:01.493848+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/postgrest",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:01.502925+00:00",
+      "retrieved_utc": "2026-12-01T08:52:02.495488+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 69843,
+      "body_sha256": "fe0bf734c61c0501b819e5bd93d10f87449d4b8da7ba4101f4efd9b292fe283d"
+    },
+    {
+      "url": "https://pub.dev/api/packages/postgrest/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:02.496945+00:00",
+      "retrieved_utc": "2026-12-01T08:52:03.198230+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/pub_semver",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:03.208374+00:00",
+      "retrieved_utc": "2026-12-01T08:52:03.922372+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 20165,
+      "body_sha256": "6bdcd9a4dd5a082ae06b4dc5eb2ea8da5b100f4e2a1090d7fd4ab4bf04c27009"
+    },
+    {
+      "url": "https://pub.dev/api/packages/pub_semver/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:03.923023+00:00",
+      "retrieved_utc": "2026-12-01T08:52:04.687825+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/qr",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:04.696522+00:00",
+      "retrieved_utc": "2026-12-01T08:52:05.466792+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 14215,
+      "body_sha256": "609938a5718d56b87d04e5d07e521a6676e191c432cdbcc1614a8ff73f12f6cb"
+    },
+    {
+      "url": "https://pub.dev/api/packages/qr/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:05.467851+00:00",
+      "retrieved_utc": "2026-12-01T08:52:06.222178+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/qr_flutter",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:06.230970+00:00",
+      "retrieved_utc": "2026-12-01T08:52:06.956830+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 10466,
+      "body_sha256": "be9062f9603c67e06866ba2306dab35a7e81464c887f010ce4132f106bc3f118"
+    },
+    {
+      "url": "https://pub.dev/api/packages/qr_flutter/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:06.957256+00:00",
+      "retrieved_utc": "2026-12-01T08:52:07.690719+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/realtime_client",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:07.703422+00:00",
+      "retrieved_utc": "2026-12-01T08:52:08.671311+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 66678,
+      "body_sha256": "f6b49069836b43ae6582a56f4d074b9b5d0972d871b4218f016d72ba03e6551b"
+    },
+    {
+      "url": "https://pub.dev/api/packages/realtime_client/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:08.673134+00:00",
+      "retrieved_utc": "2026-12-01T08:52:09.406227+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/record_use",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:09.417014+00:00",
+      "retrieved_utc": "2026-12-01T08:52:10.120923+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 8121,
+      "body_sha256": "82101c2599e532e90674bf01db1be7c7b07db4aaa9f367f11e625dfe3ff38560"
+    },
+    {
+      "url": "https://pub.dev/api/packages/record_use/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:10.121462+00:00",
+      "retrieved_utc": "2026-12-01T08:52:10.880867+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/retry",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:10.893435+00:00",
+      "retrieved_utc": "2026-12-01T08:52:11.634667+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 7998,
+      "body_sha256": "29b7080cafb23074dca7102ba3c78252ed072f1a33acb29a623acd0d1eb89eeb"
+    },
+    {
+      "url": "https://pub.dev/api/packages/retry/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:11.635335+00:00",
+      "retrieved_utc": "2026-12-01T08:52:12.373439+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/rxdart",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:12.386482+00:00",
+      "retrieved_utc": "2026-12-01T08:52:13.621049+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 86862,
+      "body_sha256": "6c26292b3820ec7129d672ad3ed033fc3b32a94066cfdf25df157ab7c65f6c06"
+    },
+    {
+      "url": "https://pub.dev/api/packages/rxdart/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:13.623205+00:00",
+      "retrieved_utc": "2026-12-01T08:52:14.725568+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/share_plus",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:14.734262+00:00",
+      "retrieved_utc": "2026-12-01T08:52:15.641337+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 129643,
+      "body_sha256": "f701feabbbc367e76464a730e61973b10b5fe982f94a366821cd58d6c8ed77d9"
+    },
+    {
+      "url": "https://pub.dev/api/packages/share_plus/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:15.644436+00:00",
+      "retrieved_utc": "2026-12-01T08:52:16.356352+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/share_plus_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:16.361968+00:00",
+      "retrieved_utc": "2026-12-01T08:52:17.122699+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 25356,
+      "body_sha256": "610ca96389d52d3077d66adab8f5125cb261a1b3787f51ab864e50995c401555"
+    },
+    {
+      "url": "https://pub.dev/api/packages/share_plus_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:17.124044+00:00",
+      "retrieved_utc": "2026-12-01T08:52:17.853575+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:17.865715+00:00",
+      "retrieved_utc": "2026-12-01T08:52:18.771550+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 114880,
+      "body_sha256": "bcd1a2cfc81969f887b98bd1642f80e7a41de402a6554bd3946d8c650fe42123"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:18.773888+00:00",
+      "retrieved_utc": "2026-12-01T08:52:19.537412+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_android",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:19.549719+00:00",
+      "retrieved_utc": "2026-12-01T08:52:20.488956+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 65730,
+      "body_sha256": "ab808ff06d606c5aac7f96abe2695b21cbb103b8a3b20fa763378addbb84c409"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_android/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:20.491045+00:00",
+      "retrieved_utc": "2026-12-01T08:52:21.175631+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 2318,
+      "body_sha256": "253b25ffc74bc90bf7364d44b13fb3814f02b78e9052ce35b92ebffc6e59f201"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_foundation",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:21.188619+00:00",
+      "retrieved_utc": "2026-12-01T08:52:22.086954+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 33918,
+      "body_sha256": "2978688f4534cf54d7ed2a003e7aeb215dd9cb5aedb5c3c45a271d132425dc51"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_foundation/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:22.087844+00:00",
+      "retrieved_utc": "2026-12-01T08:52:22.795826+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_linux",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:22.805720+00:00",
+      "retrieved_utc": "2026-12-01T08:52:23.573185+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 23342,
+      "body_sha256": "29d79aa3832e429aaec9491ee9f4096554d383686c8b70cfed1d4b98e8d8a53e"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_linux/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:23.573457+00:00",
+      "retrieved_utc": "2026-12-01T08:52:24.238832+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:24.252924+00:00",
+      "retrieved_utc": "2026-12-01T08:52:25.127932+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 13204,
+      "body_sha256": "890ebd54e8dcb2ad609784a327092ee2e4cc5fc3ee14f8cc8b317f150aebb7b2"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:25.129112+00:00",
+      "retrieved_utc": "2026-12-01T08:52:25.887893+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:25.902505+00:00",
+      "retrieved_utc": "2026-12-01T08:52:26.717692+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 26521,
+      "body_sha256": "55bda6898d9f4d424eb08f02e4fdce8efd73cbaff98cb137f13c192bff34aa44"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:26.718374+00:00",
+      "retrieved_utc": "2026-12-01T08:52:27.443021+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_windows",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:27.456411+00:00",
+      "retrieved_utc": "2026-12-01T08:52:28.232101+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 22993,
+      "body_sha256": "b89ab6a1ce7b136cfa65d5ad35e957ae2e1c4759d277f66b785de1cbb6d507bf"
+    },
+    {
+      "url": "https://pub.dev/api/packages/shared_preferences_windows/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:28.233075+00:00",
+      "retrieved_utc": "2026-12-01T08:52:28.987779+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sign_in_with_apple",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:28.996874+00:00",
+      "retrieved_utc": "2026-12-01T08:52:30.277977+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 53605,
+      "body_sha256": "ba7c9b4b95aab9f42b598a4cbc6f2115fadeb00311c5f91a0f128930b2cee236"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sign_in_with_apple/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:30.278645+00:00",
+      "retrieved_utc": "2026-12-01T08:52:30.998186+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sign_in_with_apple_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:31.009182+00:00",
+      "retrieved_utc": "2026-12-01T08:52:31.834421+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 3905,
+      "body_sha256": "d9ab76312022797d14f3e04df07df61e71ccbaadbaf14c5bac44af7e8eb185a8"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sign_in_with_apple_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:31.835324+00:00",
+      "retrieved_utc": "2026-12-01T08:52:32.587327+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sign_in_with_apple_web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:32.599570+00:00",
+      "retrieved_utc": "2026-12-01T08:52:33.705618+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 6967,
+      "body_sha256": "abf2a1affdfe213ed03693b14bd56d6c0e403777b81a29404e44ca3bd935b222"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sign_in_with_apple_web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:33.706331+00:00",
+      "retrieved_utc": "2026-12-01T08:52:34.487219+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/source_span",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:34.497153+00:00",
+      "retrieved_utc": "2026-12-01T08:52:35.397799+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 24443,
+      "body_sha256": "76ca517513499d95e477b2451cd5e8a496300a3fc4ef0da5567e361d21a2b6a7"
+    },
+    {
+      "url": "https://pub.dev/api/packages/source_span/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:35.398113+00:00",
+      "retrieved_utc": "2026-12-01T08:52:36.107607+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sqflite",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:36.122145+00:00",
+      "retrieved_utc": "2026-12-01T08:52:37.114182+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 168141,
+      "body_sha256": "816c569989627e39880cf164741b4662b2ddf5170dbbf190ec10f7c11975d802"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sqflite/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:37.117554+00:00",
+      "retrieved_utc": "2026-12-01T08:52:37.846459+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sqflite_android",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:37.859766+00:00",
+      "retrieved_utc": "2026-12-01T08:52:39.036350+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 17534,
+      "body_sha256": "1529263cbfabe5fb355336e740070a924c1ea1b2d633249492b96300cba17bc6"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sqflite_android/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:39.038073+00:00",
+      "retrieved_utc": "2026-12-01T08:52:39.788333+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sqflite_common",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:39.802038+00:00",
+      "retrieved_utc": "2026-12-01T08:52:40.738826+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 68458,
+      "body_sha256": "651f16b83c5a4786a47c965c55a2c9f8cfd9955390c806d1b9bcb044870ab072"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sqflite_common/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:40.740723+00:00",
+      "retrieved_utc": "2026-12-01T08:52:41.550071+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sqflite_darwin",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:41.563322+00:00",
+      "retrieved_utc": "2026-12-01T08:52:42.302978+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 16726,
+      "body_sha256": "a7a365602913005214e1331fe781652af1012310a03bb0132a837de3e8be336e"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sqflite_darwin/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:42.303690+00:00",
+      "retrieved_utc": "2026-12-01T08:52:43.091284+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sqflite_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:43.105578+00:00",
+      "retrieved_utc": "2026-12-01T08:52:43.795938+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 6705,
+      "body_sha256": "4bacbfb88a1047e7863cc4c1f34620417d76fe75c8704e6916d06880c394452e"
+    },
+    {
+      "url": "https://pub.dev/api/packages/sqflite_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:43.796630+00:00",
+      "retrieved_utc": "2026-12-01T08:52:44.952625+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/stack_trace",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:44.965641+00:00",
+      "retrieved_utc": "2026-12-01T08:52:46.294337+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 69369,
+      "body_sha256": "4145deffe3f5ea879da0198182a42db2173b2c121bd253f9eb90db2df75e2b67"
+    },
+    {
+      "url": "https://pub.dev/api/packages/stack_trace/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:46.295539+00:00",
+      "retrieved_utc": "2026-12-01T08:52:46.998842+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/storage_client",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:47.008633+00:00",
+      "retrieved_utc": "2026-12-01T08:52:47.912925+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 45759,
+      "body_sha256": "d96db78f8e42f7b31bebe33057011d684cdbe1c44d580cbc09c0a146d0d7aa06"
+    },
+    {
+      "url": "https://pub.dev/api/packages/storage_client/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:47.914713+00:00",
+      "retrieved_utc": "2026-12-01T08:52:48.694886+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/stream_channel",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:48.709196+00:00",
+      "retrieved_utc": "2026-12-01T08:52:49.461452+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 18669,
+      "body_sha256": "5355d46cc766fc2ca8e1bfae324a17eefab5f520b00019adce516d3fa9c7b758"
+    },
+    {
+      "url": "https://pub.dev/api/packages/stream_channel/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:49.462593+00:00",
+      "retrieved_utc": "2026-12-01T08:52:50.215149+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/string_scanner",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:50.226352+00:00",
+      "retrieved_utc": "2026-12-01T08:52:50.954036+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 17131,
+      "body_sha256": "4b6873923f6b0588ce67d81de7040cac61ef3cb5eaddae46b7247e59f68bfe0a"
+    },
+    {
+      "url": "https://pub.dev/api/packages/string_scanner/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:50.954437+00:00",
+      "retrieved_utc": "2026-12-01T08:52:51.638553+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/supabase",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:51.652655+00:00",
+      "retrieved_utc": "2026-12-01T08:52:52.834215+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 163379,
+      "body_sha256": "acea66668bc5aadc109977a60265f6815f266e5ae73ee2af824d8803101d91ec"
+    },
+    {
+      "url": "https://pub.dev/api/packages/supabase/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:52.837730+00:00",
+      "retrieved_utc": "2026-12-01T08:52:53.566204+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/supabase_flutter",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:53.578804+00:00",
+      "retrieved_utc": "2026-12-01T08:52:54.685096+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 183605,
+      "body_sha256": "7b0cbaf2127a871461891f2225d7bd05d04e94171de4e138f3656cad3abac145"
+    },
+    {
+      "url": "https://pub.dev/api/packages/supabase_flutter/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:54.688120+00:00",
+      "retrieved_utc": "2026-12-01T08:52:55.815996+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/synchronized",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:55.831032+00:00",
+      "retrieved_utc": "2026-12-01T08:52:57.093166+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 40329,
+      "body_sha256": "302c8fa8d1db903def10389e88186676affe71c27bfa674ad85aeb0983718873"
+    },
+    {
+      "url": "https://pub.dev/api/packages/synchronized/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:57.095248+00:00",
+      "retrieved_utc": "2026-12-01T08:52:58.240534+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/term_glyph",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:58.250499+00:00",
+      "retrieved_utc": "2026-12-01T08:52:58.941131+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 6092,
+      "body_sha256": "025773bf460bb07b3579172ead4f811e3d06bdd8ddf5121152e0add13334dcc6"
+    },
+    {
+      "url": "https://pub.dev/api/packages/term_glyph/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:58.941638+00:00",
+      "retrieved_utc": "2026-12-01T08:52:59.661645+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/test_api",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:52:59.676889+00:00",
+      "retrieved_utc": "2026-12-01T08:53:00.606757+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 69046,
+      "body_sha256": "7fffc183eaf816b297133f3cf3bb03976ca62bf87c4129469fef14497517469d"
+    },
+    {
+      "url": "https://pub.dev/api/packages/test_api/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:00.608641+00:00",
+      "retrieved_utc": "2026-12-01T08:53:01.309850+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/typed_data",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:01.324161+00:00",
+      "retrieved_utc": "2026-12-01T08:53:02.031333+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 12434,
+      "body_sha256": "f9e6986cbc266a5741495024845ee32cbba2bf8d005f41d7f13a5b845463f6b7"
+    },
+    {
+      "url": "https://pub.dev/api/packages/typed_data/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:02.031823+00:00",
+      "retrieved_utc": "2026-12-01T08:53:02.750041+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/universal_io",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:02.760532+00:00",
+      "retrieved_utc": "2026-12-01T08:53:03.508676+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 27229,
+      "body_sha256": "8429dbdaec00c06013b7e6a1e9e837555e521cc91ddbeacc4c8132cc68bbfbf3"
+    },
+    {
+      "url": "https://pub.dev/api/packages/universal_io/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:03.509697+00:00",
+      "retrieved_utc": "2026-12-01T08:53:04.285975+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:04.300911+00:00",
+      "retrieved_utc": "2026-12-01T08:53:05.243098+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 141778,
+      "body_sha256": "e6a55aeab226c88ec5a3ddb1c33a22681368830365fe998cc6640f3e02d0434b"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:05.246379+00:00",
+      "retrieved_utc": "2026-12-01T08:53:05.977822+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_android",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:05.986799+00:00",
+      "retrieved_utc": "2026-12-01T08:53:06.939275+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 71831,
+      "body_sha256": "ed9684d628d82636cb847b9bf06a88dcaa510d782b5963ffcfcec4af61a0e965"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_android/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:06.940780+00:00",
+      "retrieved_utc": "2026-12-01T08:53:07.711331+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_ios",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:07.723232+00:00",
+      "retrieved_utc": "2026-12-01T08:53:08.555579+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 29885,
+      "body_sha256": "5392f706bcbf140bb4aea4808a6efd1ae3b58d61354f2b154b81c47d261c7cbd"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_ios/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:08.556585+00:00",
+      "retrieved_utc": "2026-12-01T08:53:09.254767+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_linux",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:09.262273+00:00",
+      "retrieved_utc": "2026-12-01T08:53:10.045469+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 22137,
+      "body_sha256": "4812f2a59a4260408d84f8b7a11f9fe7565b02f353477ee28d9d42e045c5cc6f"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_linux/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:10.045821+00:00",
+      "retrieved_utc": "2026-12-01T08:53:10.820315+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_macos",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:10.832520+00:00",
+      "retrieved_utc": "2026-12-01T08:53:11.684325+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 29409,
+      "body_sha256": "e7696ef16c27e2a189133a801bd182f60d403e6c89aeb5421b4c0b8b5ed2040a"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_macos/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:11.685813+00:00",
+      "retrieved_utc": "2026-12-01T08:53:12.416121+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:12.422682+00:00",
+      "retrieved_utc": "2026-12-01T08:53:13.549546+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 22784,
+      "body_sha256": "a974471452d1f67d72f1cefd3c6dbcc4445cb8220f88a1d07b87fe6f55d5379d"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:13.550871+00:00",
+      "retrieved_utc": "2026-12-01T08:53:14.279267+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:14.289550+00:00",
+      "retrieved_utc": "2026-12-01T08:53:15.192844+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 51044,
+      "body_sha256": "4c2ed7ba9a3967b60cfbad3003d54f7cc7f053857df816f14f9fdb3d7c3702d4"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:15.195026+00:00",
+      "retrieved_utc": "2026-12-01T08:53:15.952304+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_windows",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:15.967860+00:00",
+      "retrieved_utc": "2026-12-01T08:53:17.070656+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 24038,
+      "body_sha256": "2686a92d5967a745590ba5e51031c25a9f392e5e33eecf9ddaed9733cfb8df96"
+    },
+    {
+      "url": "https://pub.dev/api/packages/url_launcher_windows/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:17.072345+00:00",
+      "retrieved_utc": "2026-12-01T08:53:17.816079+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/uuid",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:17.832152+00:00",
+      "retrieved_utc": "2026-12-01T08:53:18.694731+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 42386,
+      "body_sha256": "99cbee13647d7f0981a9957024daddef4795070bb19b5a058f8178d130b19589"
+    },
+    {
+      "url": "https://pub.dev/api/packages/uuid/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:18.695633+00:00",
+      "retrieved_utc": "2026-12-01T08:53:19.762039+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/vector_math",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:19.777947+00:00",
+      "retrieved_utc": "2026-12-01T08:53:20.608076+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 30858,
+      "body_sha256": "8d16521925f2c704208834b36daa29133c64539fe825779a07f5d79231b71000"
+    },
+    {
+      "url": "https://pub.dev/api/packages/vector_math/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:20.609062+00:00",
+      "retrieved_utc": "2026-12-01T08:53:21.302151+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/video_player",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:21.312214+00:00",
+      "retrieved_utc": "2026-12-01T08:53:22.433394+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 164040,
+      "body_sha256": "1c51b6a5a79af7c5489a222dbcf2e5001217f4b72726fb83ef6802bfd76eaffa"
+    },
+    {
+      "url": "https://pub.dev/api/packages/video_player/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:22.436445+00:00",
+      "retrieved_utc": "2026-12-01T08:53:23.204315+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/video_player_android",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:23.215190+00:00",
+      "retrieved_utc": "2026-12-01T08:53:24.223022+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 91249,
+      "body_sha256": "fbd5c711279745450f363ea1b6495634db0cf250c39efd4f7ab924d56b28bb39"
+    },
+    {
+      "url": "https://pub.dev/api/packages/video_player_android/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:24.225660+00:00",
+      "retrieved_utc": "2026-12-01T08:53:24.977479+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/video_player_avfoundation",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:24.992486+00:00",
+      "retrieved_utc": "2026-12-01T08:53:25.961522+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 80619,
+      "body_sha256": "197927e9e916d78a3280c3c1a27ecdfc116e57487162473a4c957770e279c0a0"
+    },
+    {
+      "url": "https://pub.dev/api/packages/video_player_avfoundation/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:25.963761+00:00",
+      "retrieved_utc": "2026-12-01T08:53:26.676055+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/video_player_platform_interface",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:26.687465+00:00",
+      "retrieved_utc": "2026-12-01T08:53:27.573456+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 34057,
+      "body_sha256": "4af9fed61e0b15ec413aeb11ad1602ace06258d43860af7ffbf1f79257552601"
+    },
+    {
+      "url": "https://pub.dev/api/packages/video_player_platform_interface/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:27.574973+00:00",
+      "retrieved_utc": "2026-12-01T08:53:28.721913+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/video_player_web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:28.735662+00:00",
+      "retrieved_utc": "2026-12-01T08:53:30.009002+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 45237,
+      "body_sha256": "b5c8fdd896a3d55c7053fd3c7d8c1790007a7f91f92c1ddf45b7616067d31f10"
+    },
+    {
+      "url": "https://pub.dev/api/packages/video_player_web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:30.009846+00:00",
+      "retrieved_utc": "2026-12-01T08:53:30.872755+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/vm_service",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:30.884591+00:00",
+      "retrieved_utc": "2026-12-01T08:53:32.220546+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 72630,
+      "body_sha256": "c76830c99c4b4164eccdbd2d7de054cb479a36b61d88627fe30a1c56796ecbaa"
+    },
+    {
+      "url": "https://pub.dev/api/packages/vm_service/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:32.222082+00:00",
+      "retrieved_utc": "2026-12-01T08:53:32.969751+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/web",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:32.984987+00:00",
+      "retrieved_utc": "2026-12-01T08:53:34.091293+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 12692,
+      "body_sha256": "e050bd0bef77d76e9d48877047a0a1e406def17a16dcb1628db1384fcdbd4640"
+    },
+    {
+      "url": "https://pub.dev/api/packages/web/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:34.091967+00:00",
+      "retrieved_utc": "2026-12-01T08:53:34.817699+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/web_socket",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:34.828746+00:00",
+      "retrieved_utc": "2026-12-01T08:53:35.548363+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 6695,
+      "body_sha256": "a7d06f259bff7bc057c73bdd89ef7c419046525588cabe66d0a35820d004a62b"
+    },
+    {
+      "url": "https://pub.dev/api/packages/web_socket/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:35.549061+00:00",
+      "retrieved_utc": "2026-12-01T08:53:36.295374+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/web_socket_channel",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:36.312559+00:00",
+      "retrieved_utc": "2026-12-01T08:53:37.084974+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 24606,
+      "body_sha256": "4411745550f17315069daa3fd90bc15077a1daa6e879a5f8ff973cb19afe588b"
+    },
+    {
+      "url": "https://pub.dev/api/packages/web_socket_channel/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:37.086166+00:00",
+      "retrieved_utc": "2026-12-01T08:53:37.775762+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/win32",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:37.790334+00:00",
+      "retrieved_utc": "2026-12-01T08:53:38.800060+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 115150,
+      "body_sha256": "53c6495dec9fe70be36c528b7b6a0be8fbb3bf2acb5e61021f78b737a0403566"
+    },
+    {
+      "url": "https://pub.dev/api/packages/win32/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:38.802567+00:00",
+      "retrieved_utc": "2026-12-01T08:53:39.924308+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/xdg_directories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:39.940239+00:00",
+      "retrieved_utc": "2026-12-01T08:53:40.652353+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 11423,
+      "body_sha256": "aaf3dfeba425881b76e58874d895a30c7c8dea7038c0df2da13fedd66e6ff27c"
+    },
+    {
+      "url": "https://pub.dev/api/packages/xdg_directories/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:40.653685+00:00",
+      "retrieved_utc": "2026-12-01T08:53:41.774984+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/xml",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:41.790824+00:00",
+      "retrieved_utc": "2026-12-01T08:53:42.761951+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 54776,
+      "body_sha256": "eaf6dfa33a8a975c75703a2cde14b58559d21e2bd6aad2876f3dc387cf916be9"
+    },
+    {
+      "url": "https://pub.dev/api/packages/xml/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:42.763210+00:00",
+      "retrieved_utc": "2026-12-01T08:53:43.543416+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/yaml",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:43.558446+00:00",
+      "retrieved_utc": "2026-12-01T08:53:44.458686+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 51024,
+      "body_sha256": "81315fe9a71813a645f6cca242e7f08236f2978cf0be5cd3a2dff2c77c7246c6"
+    },
+    {
+      "url": "https://pub.dev/api/packages/yaml/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:44.460464+00:00",
+      "retrieved_utc": "2026-12-01T08:53:45.160212+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    },
+    {
+      "url": "https://pub.dev/api/packages/yet_another_json_isolate",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:45.174449+00:00",
+      "retrieved_utc": "2026-12-01T08:53:46.290511+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 10904,
+      "body_sha256": "caefd00daa8d9a68118d8a5abdd0a9bf15919d475b6c333d8b4a76c1dc017f8f"
+    },
+    {
+      "url": "https://pub.dev/api/packages/yet_another_json_isolate/advisories",
+      "attempt": 1,
+      "started_utc": "2026-12-01T08:53:46.291119+00:00",
+      "retrieved_utc": "2026-12-01T08:53:46.995656+00:00",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_bytes": 63,
+      "body_sha256": "621445ae81393c0f8289ce3cf8c014de825d79125c53b6558f053b3fa4492884"
+    }
+  ],
+  "request_attempts": 334,
+  "failed_attempts": [],
+  "first_utc": "2026-12-01T08:49:02.153431+00:00",
+  "last_utc": "2026-12-01T08:53:46.995656+00:00",
+  "one_request_at_a_time": true,
+  "connectivity_retry_limit": 3,
+  "connectivity_exhausted": false
+}

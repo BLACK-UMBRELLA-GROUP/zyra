@@ -1,0 +1,38 @@
+{
+  "reviewer": "Independent read-only helper",
+  "result": "PASS",
+  "reviewed_utc": "2026-12-01T08:57:01.572532+00:00",
+  "checks": {
+    "all_167_rows_match_hosted_lockfile": true,
+    "outdated_direct_distinct": 17,
+    "outdated_transitive": 70,
+    "all_334_expected_endpoints_once": true,
+    "requests_sequential_nonoverlapping": true,
+    "request_failures": 0,
+    "retries": 0,
+    "advisory_records": 4,
+    "advisories_affecting_locked_versions": 0,
+    "advisory_unclassifiable": 0,
+    "optional_flags_and_replacements_absent_for_each_hosted_package": true,
+    "observed_direct_flags": 0,
+    "questions_required": 0,
+    "november_shared_installed_rows": 87,
+    "shared_in_use_changes": 0,
+    "shared_newest_changes": 10,
+    "all_five_current_hashes_equal_before_and_after": true,
+    "source_and_github_clean": true,
+    "preexisting_index_exact": true,
+    "pub_version_comparison_independently_checked": true,
+    "advisory_boundary_cases_passed": 9
+  },
+  "review_notes": "No findings requiring correction. Missing isDiscontinued, locked retracted and replacedBy fields are not reported, never inferred false. Two archive, one http and one shared_preferences_android advisories excluded using exact Pub package names and structured ranges.",
+  "public_checks": {
+    "B": "Run on all six final owned files before publication; zero hits.",
+    "A_owned": "Gitleaks stdin on final owned report and JSON evidence; no findings.",
+    "A_committed": "Committed range origin/main..HEAD is scanned before and after push.",
+    "C": "No roadmap row completed",
+    "D": "No version/release change",
+    "E": "Neutral technical wording",
+    "F": "No app behavior/run instructions changed"
+  }
+}

@@ -1,0 +1,5081 @@
+{
+  "packages": [
+    {
+      "name": "ansicolor",
+      "version": "2.0.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/ansicolor",
+      "advisories_url": "https://pub.dev/api/packages/ansicolor/advisories",
+      "metadata_request": 0,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.0.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.3"
+      },
+      "advisories_request": 1,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "app_links",
+      "version": "7.2.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/app_links",
+      "advisories_url": "https://pub.dev/api/packages/app_links/advisories",
+      "metadata_request": 2,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "7.2.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "7.2.1"
+      },
+      "advisories_request": 3,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "app_links_linux",
+      "version": "1.0.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/app_links_linux",
+      "advisories_url": "https://pub.dev/api/packages/app_links_linux/advisories",
+      "metadata_request": 4,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.0.5"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.0.3"
+      },
+      "advisories_request": 5,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "app_links_platform_interface",
+      "version": "2.0.4",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/app_links_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/app_links_platform_interface/advisories",
+      "metadata_request": 6,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.0.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.4"
+      },
+      "advisories_request": 7,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "app_links_web",
+      "version": "1.0.4",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/app_links_web",
+      "advisories_url": "https://pub.dev/api/packages/app_links_web/advisories",
+      "metadata_request": 8,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.0.5"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.0.4"
+      },
+      "advisories_request": 9,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "archive",
+      "version": "4.0.9",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/archive",
+      "advisories_url": "https://pub.dev/api/packages/archive/advisories",
+      "metadata_request": 10,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.7.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "4.0.9"
+      },
+      "advisories_request": 11,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "2026-05-04T16:03:47.124153Z",
+      "advisories": [
+        {
+          "id": "GHSA-9v85-q87q-g4vg",
+          "withdrawn": null,
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "Pub",
+                "name": "archive",
+                "purl": "pkg:pub/archive"
+              },
+              "ranges": [
+                {
+                  "type": "ECOSYSTEM",
+                  "repo": null,
+                  "events": [
+                    {
+                      "introduced": "0",
+                      "fixed": null,
+                      "last_affected": null,
+                      "limit": null
+                    },
+                    {
+                      "introduced": null,
+                      "fixed": "3.3.8",
+                      "last_affected": null,
+                      "limit": null
+                    }
+                  ],
+                  "database_specific": null
+                }
+              ],
+              "versions": [
+                "1.0.0",
+                "1.0.10",
+                "1.0.11",
+                "1.0.12",
+                "1.0.13",
+                "1.0.14",
+                "1.0.15",
+                "1.0.16",
+                "1.0.17",
+                "1.0.18",
+                "1.0.19",
+                "1.0.2",
+                "1.0.20",
+                "1.0.21",
+                "1.0.22",
+                "1.0.23",
+                "1.0.24",
+                "1.0.25",
+                "1.0.26",
+                "1.0.27",
+                "1.0.28",
+                "1.0.29",
+                "1.0.3",
+                "1.0.31",
+                "1.0.32",
+                "1.0.33",
+                "1.0.4",
+                "1.0.5",
+                "1.0.6",
+                "1.0.7",
+                "1.0.8",
+                "1.0.9",
+                "2.0.0",
+                "2.0.1",
+                "2.0.10",
+                "2.0.11",
+                "2.0.12",
+                "2.0.13",
+                "2.0.2",
+                "2.0.3",
+                "2.0.4",
+                "2.0.5",
+                "2.0.6",
+                "2.0.7",
+                "2.0.8",
+                "2.0.9",
+                "3.0.0",
+                "3.0.0-nullsafety.0",
+                "3.1.1",
+                "3.1.10",
+                "3.1.11",
+                "3.1.2",
+                "3.1.3",
+                "3.1.4",
+                "3.1.5",
+                "3.1.6",
+                "3.1.7",
+                "3.1.8",
+                "3.1.9",
+                "3.2.0",
+                "3.2.1",
+                "3.2.2",
+                "3.3.0",
+                "3.3.1",
+                "3.3.2",
+                "3.3.3",
+                "3.3.4",
+                "3.3.5",
+                "3.3.6",
+                "3.3.7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "GHSA-r285-q736-9v95",
+          "withdrawn": null,
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "Pub",
+                "name": "archive",
+                "purl": "pkg:pub/archive"
+              },
+              "ranges": [
+                {
+                  "type": "ECOSYSTEM",
+                  "repo": null,
+                  "events": [
+                    {
+                      "introduced": "0",
+                      "fixed": null,
+                      "last_affected": null,
+                      "limit": null
+                    },
+                    {
+                      "introduced": null,
+                      "fixed": "3.3.8",
+                      "last_affected": null,
+                      "limit": null
+                    }
+                  ],
+                  "database_specific": null
+                }
+              ],
+              "versions": [
+                "1.0.0",
+                "1.0.10",
+                "1.0.11",
+                "1.0.12",
+                "1.0.13",
+                "1.0.14",
+                "1.0.15",
+                "1.0.16",
+                "1.0.17",
+                "1.0.18",
+                "1.0.19",
+                "1.0.2",
+                "1.0.20",
+                "1.0.21",
+                "1.0.22",
+                "1.0.23",
+                "1.0.24",
+                "1.0.25",
+                "1.0.26",
+                "1.0.27",
+                "1.0.28",
+                "1.0.29",
+                "1.0.3",
+                "1.0.31",
+                "1.0.32",
+                "1.0.33",
+                "1.0.4",
+                "1.0.5",
+                "1.0.6",
+                "1.0.7",
+                "1.0.8",
+                "1.0.9",
+                "2.0.0",
+                "2.0.1",
+                "2.0.10",
+                "2.0.11",
+                "2.0.12",
+                "2.0.13",
+                "2.0.2",
+                "2.0.3",
+                "2.0.4",
+                "2.0.5",
+                "2.0.6",
+                "2.0.7",
+                "2.0.8",
+                "2.0.9",
+                "3.0.0",
+                "3.0.0-nullsafety.0",
+                "3.1.1",
+                "3.1.10",
+                "3.1.11",
+                "3.1.2",
+                "3.1.3",
+                "3.1.4",
+                "3.1.5",
+                "3.1.6",
+                "3.1.7",
+                "3.1.8",
+                "3.1.9",
+                "3.2.0",
+                "3.2.1",
+                "3.2.2",
+                "3.3.0",
+                "3.3.1",
+                "3.3.2",
+                "3.3.3",
+                "3.3.4",
+                "3.3.5",
+                "3.3.6",
+                "3.3.7"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "args",
+      "version": "2.7.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/args",
+      "advisories_url": "https://pub.dev/api/packages/args/advisories",
+      "metadata_request": 12,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.7.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.7.0"
+      },
+      "advisories_request": 13,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "async",
+      "version": "2.13.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/async",
+      "advisories_url": "https://pub.dev/api/packages/async/advisories",
+      "metadata_request": 14,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.13.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.13.1"
+      },
+      "advisories_request": 15,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "boolean_selector",
+      "version": "2.1.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/boolean_selector",
+      "advisories_url": "https://pub.dev/api/packages/boolean_selector/advisories",
+      "metadata_request": 16,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.1.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.1.2"
+      },
+      "advisories_request": 17,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "cached_network_image",
+      "version": "3.4.1",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/cached_network_image",
+      "advisories_url": "https://pub.dev/api/packages/cached_network_image/advisories",
+      "metadata_request": 18,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.0.7"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.4.1"
+      },
+      "advisories_request": 19,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "cached_network_image_platform_interface",
+      "version": "4.1.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/cached_network_image_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/cached_network_image_platform_interface/advisories",
+      "metadata_request": 20,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "5.0.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "4.1.1"
+      },
+      "advisories_request": 21,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "cached_network_image_web",
+      "version": "1.3.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/cached_network_image_web",
+      "advisories_url": "https://pub.dev/api/packages/cached_network_image_web/advisories",
+      "metadata_request": 22,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.0.5"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.3.1"
+      },
+      "advisories_request": 23,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "characters",
+      "version": "1.4.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/characters",
+      "advisories_url": "https://pub.dev/api/packages/characters/advisories",
+      "metadata_request": 24,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.4.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.4.1"
+      },
+      "advisories_request": 25,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "checked_yaml",
+      "version": "2.0.4",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/checked_yaml",
+      "advisories_url": "https://pub.dev/api/packages/checked_yaml/advisories",
+      "metadata_request": 26,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.0.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.4"
+      },
+      "advisories_request": 27,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "cli_util",
+      "version": "0.4.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/cli_util",
+      "advisories_url": "https://pub.dev/api/packages/cli_util/advisories",
+      "metadata_request": 28,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.6.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.4.2"
+      },
+      "advisories_request": 29,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "clock",
+      "version": "1.1.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/clock",
+      "advisories_url": "https://pub.dev/api/packages/clock/advisories",
+      "metadata_request": 30,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.1.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.1.2"
+      },
+      "advisories_request": 31,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "code_assets",
+      "version": "1.2.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/code_assets",
+      "advisories_url": "https://pub.dev/api/packages/code_assets/advisories",
+      "metadata_request": 32,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.2.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.2.1"
+      },
+      "advisories_request": 33,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "collection",
+      "version": "1.19.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/collection",
+      "advisories_url": "https://pub.dev/api/packages/collection/advisories",
+      "metadata_request": 34,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.19.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.19.1"
+      },
+      "advisories_request": 35,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "convert",
+      "version": "3.1.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/convert",
+      "advisories_url": "https://pub.dev/api/packages/convert/advisories",
+      "metadata_request": 36,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.1.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.1.2"
+      },
+      "advisories_request": 37,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "crop_your_image",
+      "version": "2.0.0",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/crop_your_image",
+      "advisories_url": "https://pub.dev/api/packages/crop_your_image/advisories",
+      "metadata_request": 38,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.0.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.0"
+      },
+      "advisories_request": 39,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "cross_file",
+      "version": "0.3.5+4",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/cross_file",
+      "advisories_url": "https://pub.dev/api/packages/cross_file/advisories",
+      "metadata_request": 40,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.4.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.3.5+4"
+      },
+      "advisories_request": 41,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "crypto",
+      "version": "3.0.7",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/crypto",
+      "advisories_url": "https://pub.dev/api/packages/crypto/advisories",
+      "metadata_request": 42,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.0.8"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.0.7"
+      },
+      "advisories_request": 43,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "csslib",
+      "version": "1.0.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/csslib",
+      "advisories_url": "https://pub.dev/api/packages/csslib/advisories",
+      "metadata_request": 44,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.0.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.0.2"
+      },
+      "advisories_request": 45,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "cupertino_icons",
+      "version": "1.0.9",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/cupertino_icons",
+      "advisories_url": "https://pub.dev/api/packages/cupertino_icons/advisories",
+      "metadata_request": 46,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.0.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.0.9"
+      },
+      "advisories_request": 47,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "dart_jsonwebtoken",
+      "version": "3.4.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/dart_jsonwebtoken",
+      "advisories_url": "https://pub.dev/api/packages/dart_jsonwebtoken/advisories",
+      "metadata_request": 48,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.4.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.4.1"
+      },
+      "advisories_request": 49,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "fake_async",
+      "version": "1.3.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/fake_async",
+      "advisories_url": "https://pub.dev/api/packages/fake_async/advisories",
+      "metadata_request": 50,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.3.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.3.3"
+      },
+      "advisories_request": 51,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "ffi",
+      "version": "2.2.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/ffi",
+      "advisories_url": "https://pub.dev/api/packages/ffi/advisories",
+      "metadata_request": 52,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.2.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.2.0"
+      },
+      "advisories_request": 53,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "ffi_leak_tracker",
+      "version": "0.1.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/ffi_leak_tracker",
+      "advisories_url": "https://pub.dev/api/packages/ffi_leak_tracker/advisories",
+      "metadata_request": 54,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.1.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.1.2"
+      },
+      "advisories_request": 55,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "file",
+      "version": "7.0.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/file",
+      "advisories_url": "https://pub.dev/api/packages/file/advisories",
+      "metadata_request": 56,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "7.0.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "7.0.1"
+      },
+      "advisories_request": 57,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "file_selector_linux",
+      "version": "0.9.4",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/file_selector_linux",
+      "advisories_url": "https://pub.dev/api/packages/file_selector_linux/advisories",
+      "metadata_request": 58,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.9.4+1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.9.4"
+      },
+      "advisories_request": 59,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "file_selector_macos",
+      "version": "0.9.5",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/file_selector_macos",
+      "advisories_url": "https://pub.dev/api/packages/file_selector_macos/advisories",
+      "metadata_request": 60,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.9.5+2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.9.5"
+      },
+      "advisories_request": 61,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "file_selector_platform_interface",
+      "version": "2.7.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/file_selector_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/file_selector_platform_interface/advisories",
+      "metadata_request": 62,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.7.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.7.0"
+      },
+      "advisories_request": 63,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "file_selector_windows",
+      "version": "0.9.3+5",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/file_selector_windows",
+      "advisories_url": "https://pub.dev/api/packages/file_selector_windows/advisories",
+      "metadata_request": 64,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.9.3+6"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.9.3+5"
+      },
+      "advisories_request": 65,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "fixnum",
+      "version": "1.1.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/fixnum",
+      "advisories_url": "https://pub.dev/api/packages/fixnum/advisories",
+      "metadata_request": 66,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.1.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.1.1"
+      },
+      "advisories_request": 67,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_cache_manager",
+      "version": "3.4.2",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/flutter_cache_manager",
+      "advisories_url": "https://pub.dev/api/packages/flutter_cache_manager/advisories",
+      "metadata_request": 68,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.5.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.4.2"
+      },
+      "advisories_request": 69,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_launcher_icons",
+      "version": "0.14.4",
+      "source": "hosted",
+      "dependency": "direct dev",
+      "metadata_url": "https://pub.dev/api/packages/flutter_launcher_icons",
+      "advisories_url": "https://pub.dev/api/packages/flutter_launcher_icons/advisories",
+      "metadata_request": 70,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.14.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.14.4"
+      },
+      "advisories_request": 71,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_lints",
+      "version": "6.0.0",
+      "source": "hosted",
+      "dependency": "direct dev",
+      "metadata_url": "https://pub.dev/api/packages/flutter_lints",
+      "advisories_url": "https://pub.dev/api/packages/flutter_lints/advisories",
+      "metadata_request": 72,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "6.0.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "6.0.0"
+      },
+      "advisories_request": 73,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_native_splash",
+      "version": "2.4.8",
+      "source": "hosted",
+      "dependency": "direct dev",
+      "metadata_url": "https://pub.dev/api/packages/flutter_native_splash",
+      "advisories_url": "https://pub.dev/api/packages/flutter_native_splash/advisories",
+      "metadata_request": 74,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.8"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.8"
+      },
+      "advisories_request": 75,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_plugin_android_lifecycle",
+      "version": "2.0.35",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/flutter_plugin_android_lifecycle",
+      "advisories_url": "https://pub.dev/api/packages/flutter_plugin_android_lifecycle/advisories",
+      "metadata_request": 76,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.0.35"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.35"
+      },
+      "advisories_request": 77,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_secure_storage",
+      "version": "11.1.1",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/flutter_secure_storage",
+      "advisories_url": "https://pub.dev/api/packages/flutter_secure_storage/advisories",
+      "metadata_request": 78,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "11.2.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "11.1.1"
+      },
+      "advisories_request": 79,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_secure_storage_darwin",
+      "version": "0.4.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/flutter_secure_storage_darwin",
+      "advisories_url": "https://pub.dev/api/packages/flutter_secure_storage_darwin/advisories",
+      "metadata_request": 80,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.4.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.4.2"
+      },
+      "advisories_request": 81,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_secure_storage_linux",
+      "version": "3.0.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/flutter_secure_storage_linux",
+      "advisories_url": "https://pub.dev/api/packages/flutter_secure_storage_linux/advisories",
+      "metadata_request": 82,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.0.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.0.3"
+      },
+      "advisories_request": 83,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_secure_storage_platform_interface",
+      "version": "2.1.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/flutter_secure_storage_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/flutter_secure_storage_platform_interface/advisories",
+      "metadata_request": 84,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.1.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.1.0"
+      },
+      "advisories_request": 85,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_secure_storage_web",
+      "version": "2.1.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/flutter_secure_storage_web",
+      "advisories_url": "https://pub.dev/api/packages/flutter_secure_storage_web/advisories",
+      "metadata_request": 86,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.1.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.1.1"
+      },
+      "advisories_request": 87,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "flutter_secure_storage_windows",
+      "version": "4.2.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/flutter_secure_storage_windows",
+      "advisories_url": "https://pub.dev/api/packages/flutter_secure_storage_windows/advisories",
+      "metadata_request": 88,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.2.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "4.2.2"
+      },
+      "advisories_request": 89,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "functions_client",
+      "version": "2.6.4",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/functions_client",
+      "advisories_url": "https://pub.dev/api/packages/functions_client/advisories",
+      "metadata_request": 90,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.7.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.6.4"
+      },
+      "advisories_request": 91,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "google_fonts",
+      "version": "6.3.3",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/google_fonts",
+      "advisories_url": "https://pub.dev/api/packages/google_fonts/advisories",
+      "metadata_request": 92,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "9.0.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "6.3.3"
+      },
+      "advisories_request": 93,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "google_identity_services_web",
+      "version": "0.3.3+1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/google_identity_services_web",
+      "advisories_url": "https://pub.dev/api/packages/google_identity_services_web/advisories",
+      "metadata_request": 94,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.3.3+1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.3.3+1"
+      },
+      "advisories_request": 95,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "google_sign_in",
+      "version": "7.2.0",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/google_sign_in",
+      "advisories_url": "https://pub.dev/api/packages/google_sign_in/advisories",
+      "metadata_request": 96,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "7.2.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "7.2.0"
+      },
+      "advisories_request": 97,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "google_sign_in_android",
+      "version": "7.2.16",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/google_sign_in_android",
+      "advisories_url": "https://pub.dev/api/packages/google_sign_in_android/advisories",
+      "metadata_request": 98,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "7.2.20"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "7.2.16"
+      },
+      "advisories_request": 99,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "google_sign_in_ios",
+      "version": "6.3.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/google_sign_in_ios",
+      "advisories_url": "https://pub.dev/api/packages/google_sign_in_ios/advisories",
+      "metadata_request": 100,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "6.4.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "6.3.0"
+      },
+      "advisories_request": 101,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "google_sign_in_platform_interface",
+      "version": "3.1.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/google_sign_in_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/google_sign_in_platform_interface/advisories",
+      "metadata_request": 102,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.1.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.1.0"
+      },
+      "advisories_request": 103,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "google_sign_in_web",
+      "version": "1.1.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/google_sign_in_web",
+      "advisories_url": "https://pub.dev/api/packages/google_sign_in_web/advisories",
+      "metadata_request": 104,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.1.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.1.3"
+      },
+      "advisories_request": 105,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "gotrue",
+      "version": "2.26.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/gotrue",
+      "advisories_url": "https://pub.dev/api/packages/gotrue/advisories",
+      "metadata_request": 106,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.27.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.26.0"
+      },
+      "advisories_request": 107,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "gtk",
+      "version": "2.2.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/gtk",
+      "advisories_url": "https://pub.dev/api/packages/gtk/advisories",
+      "metadata_request": 108,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.2.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.2.0"
+      },
+      "advisories_request": 109,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "hooks",
+      "version": "2.0.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/hooks",
+      "advisories_url": "https://pub.dev/api/packages/hooks/advisories",
+      "metadata_request": 110,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.2.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.2"
+      },
+      "advisories_request": 111,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "html",
+      "version": "0.15.6",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/html",
+      "advisories_url": "https://pub.dev/api/packages/html/advisories",
+      "metadata_request": 112,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.15.7"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.15.6"
+      },
+      "advisories_request": 113,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "http",
+      "version": "1.6.0",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/http",
+      "advisories_url": "https://pub.dev/api/packages/http/advisories",
+      "metadata_request": 114,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.6.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.6.0"
+      },
+      "advisories_request": 115,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "2026-05-04T16:03:47.124153Z",
+      "advisories": [
+        {
+          "id": "GHSA-4rgh-jx4f-qfcq",
+          "withdrawn": null,
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "Pub",
+                "name": "http",
+                "purl": "pkg:pub/http"
+              },
+              "ranges": [
+                {
+                  "type": "ECOSYSTEM",
+                  "repo": null,
+                  "events": [
+                    {
+                      "introduced": "0",
+                      "fixed": null,
+                      "last_affected": null,
+                      "limit": null
+                    },
+                    {
+                      "introduced": null,
+                      "fixed": "0.13.3",
+                      "last_affected": null,
+                      "limit": null
+                    }
+                  ],
+                  "database_specific": null
+                }
+              ],
+              "versions": [
+                "0.10.0",
+                "0.11.0",
+                "0.11.0+1",
+                "0.11.1",
+                "0.11.1+1",
+                "0.11.1+3",
+                "0.11.2",
+                "0.11.3",
+                "0.11.3+1",
+                "0.11.3+11",
+                "0.11.3+12",
+                "0.11.3+13",
+                "0.11.3+14",
+                "0.11.3+15",
+                "0.11.3+16",
+                "0.11.3+17",
+                "0.11.3+2",
+                "0.11.3+3",
+                "0.11.3+4",
+                "0.11.3+5",
+                "0.11.3+6",
+                "0.11.3+7",
+                "0.11.3+8",
+                "0.11.3+9",
+                "0.12.0",
+                "0.12.0+1",
+                "0.12.0+2",
+                "0.12.0+3",
+                "0.12.0+4",
+                "0.12.1",
+                "0.12.2",
+                "0.13.0",
+                "0.13.0-nullsafety.0",
+                "0.13.1",
+                "0.13.2",
+                "0.2.10+1",
+                "0.2.7+0",
+                "0.2.8+2",
+                "0.2.9+7",
+                "0.3.1+1",
+                "0.3.2",
+                "0.3.4",
+                "0.3.5+1",
+                "0.3.7+6",
+                "0.4.0",
+                "0.4.1",
+                "0.4.2",
+                "0.4.3+1",
+                "0.4.4+4",
+                "0.4.5+1",
+                "0.4.7+1",
+                "0.5.0+1",
+                "0.5.1",
+                "0.5.11+1",
+                "0.5.12",
+                "0.5.13",
+                "0.5.14+1",
+                "0.5.14+3",
+                "0.5.15",
+                "0.5.16",
+                "0.5.17",
+                "0.5.20",
+                "0.5.4",
+                "0.5.5",
+                "0.5.6",
+                "0.5.7",
+                "0.5.9",
+                "0.6.1",
+                "0.6.11",
+                "0.6.12",
+                "0.6.13",
+                "0.6.14",
+                "0.6.15+2",
+                "0.6.15+3",
+                "0.6.17",
+                "0.6.17+2",
+                "0.6.19",
+                "0.6.2",
+                "0.6.20+1",
+                "0.6.21+3",
+                "0.6.3+1",
+                "0.6.5",
+                "0.6.6",
+                "0.6.8",
+                "0.6.9",
+                "0.6.9+2",
+                "0.7.0",
+                "0.7.1",
+                "0.7.2",
+                "0.7.2+1",
+                "0.7.3+1",
+                "0.7.4",
+                "0.7.5",
+                "0.7.6",
+                "0.7.6+4",
+                "0.8.0",
+                "0.8.1",
+                "0.8.10",
+                "0.8.10+3",
+                "0.8.10+4",
+                "0.8.2",
+                "0.8.3",
+                "0.8.4",
+                "0.8.5",
+                "0.8.6",
+                "0.8.7",
+                "0.8.8",
+                "0.8.9",
+                "0.9.0",
+                "0.9.1",
+                "0.9.2",
+                "0.9.2+1",
+                "0.9.2+3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "http_parser",
+      "version": "4.1.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/http_parser",
+      "advisories_url": "https://pub.dev/api/packages/http_parser/advisories",
+      "metadata_request": 116,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.1.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "4.1.2"
+      },
+      "advisories_request": 117,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "image",
+      "version": "4.9.1",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/image",
+      "advisories_url": "https://pub.dev/api/packages/image/advisories",
+      "metadata_request": 118,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.13.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "4.9.1"
+      },
+      "advisories_request": 119,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "image_picker",
+      "version": "1.2.3",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/image_picker",
+      "advisories_url": "https://pub.dev/api/packages/image_picker/advisories",
+      "metadata_request": 120,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.2.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.2.3"
+      },
+      "advisories_request": 121,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "image_picker_android",
+      "version": "0.8.13+19",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/image_picker_android",
+      "advisories_url": "https://pub.dev/api/packages/image_picker_android/advisories",
+      "metadata_request": 122,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.8.13+25"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.8.13+19"
+      },
+      "advisories_request": 123,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "image_picker_for_web",
+      "version": "3.1.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/image_picker_for_web",
+      "advisories_url": "https://pub.dev/api/packages/image_picker_for_web/advisories",
+      "metadata_request": 124,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.1.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.1.1"
+      },
+      "advisories_request": 125,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "image_picker_ios",
+      "version": "0.8.13+6",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/image_picker_ios",
+      "advisories_url": "https://pub.dev/api/packages/image_picker_ios/advisories",
+      "metadata_request": 126,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.8.13+16"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.8.13+6"
+      },
+      "advisories_request": 127,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "image_picker_linux",
+      "version": "0.2.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/image_picker_linux",
+      "advisories_url": "https://pub.dev/api/packages/image_picker_linux/advisories",
+      "metadata_request": 128,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.2.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.2.2"
+      },
+      "advisories_request": 129,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "image_picker_macos",
+      "version": "0.2.2+1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/image_picker_macos",
+      "advisories_url": "https://pub.dev/api/packages/image_picker_macos/advisories",
+      "metadata_request": 130,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.2.2+1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.2.2+1"
+      },
+      "advisories_request": 131,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "image_picker_platform_interface",
+      "version": "2.11.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/image_picker_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/image_picker_platform_interface/advisories",
+      "metadata_request": 132,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.11.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.11.1"
+      },
+      "advisories_request": 133,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "image_picker_windows",
+      "version": "0.2.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/image_picker_windows",
+      "advisories_url": "https://pub.dev/api/packages/image_picker_windows/advisories",
+      "metadata_request": 134,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.2.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.2.2"
+      },
+      "advisories_request": 135,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "intl",
+      "version": "0.20.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/intl",
+      "advisories_url": "https://pub.dev/api/packages/intl/advisories",
+      "metadata_request": 136,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.20.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.20.3"
+      },
+      "advisories_request": 137,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "jni",
+      "version": "1.0.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/jni",
+      "advisories_url": "https://pub.dev/api/packages/jni/advisories",
+      "metadata_request": 138,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.2.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.0.0"
+      },
+      "advisories_request": 139,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "jni_flutter",
+      "version": "1.0.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/jni_flutter",
+      "advisories_url": "https://pub.dev/api/packages/jni_flutter/advisories",
+      "metadata_request": 140,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.1.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.0.1"
+      },
+      "advisories_request": 141,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "json_annotation",
+      "version": "4.12.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/json_annotation",
+      "advisories_url": "https://pub.dev/api/packages/json_annotation/advisories",
+      "metadata_request": 142,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.12.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "4.12.0"
+      },
+      "advisories_request": 143,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "jwt_decode",
+      "version": "0.3.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/jwt_decode",
+      "advisories_url": "https://pub.dev/api/packages/jwt_decode/advisories",
+      "metadata_request": 144,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.3.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.3.1"
+      },
+      "advisories_request": 145,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "leak_tracker",
+      "version": "11.0.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/leak_tracker",
+      "advisories_url": "https://pub.dev/api/packages/leak_tracker/advisories",
+      "metadata_request": 146,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "11.0.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "11.0.2"
+      },
+      "advisories_request": 147,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "leak_tracker_flutter_testing",
+      "version": "3.0.10",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/leak_tracker_flutter_testing",
+      "advisories_url": "https://pub.dev/api/packages/leak_tracker_flutter_testing/advisories",
+      "metadata_request": 148,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.0.10"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.0.10"
+      },
+      "advisories_request": 149,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "leak_tracker_testing",
+      "version": "3.0.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/leak_tracker_testing",
+      "advisories_url": "https://pub.dev/api/packages/leak_tracker_testing/advisories",
+      "metadata_request": 150,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.0.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.0.2"
+      },
+      "advisories_request": 151,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "lints",
+      "version": "6.1.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/lints",
+      "advisories_url": "https://pub.dev/api/packages/lints/advisories",
+      "metadata_request": 152,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "6.1.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "6.1.0"
+      },
+      "advisories_request": 153,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "local_auth",
+      "version": "3.0.2",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/local_auth",
+      "advisories_url": "https://pub.dev/api/packages/local_auth/advisories",
+      "metadata_request": 154,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.0.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.0.2"
+      },
+      "advisories_request": 155,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "local_auth_android",
+      "version": "2.0.9",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/local_auth_android",
+      "advisories_url": "https://pub.dev/api/packages/local_auth_android/advisories",
+      "metadata_request": 156,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.3.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.9"
+      },
+      "advisories_request": 157,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "local_auth_darwin",
+      "version": "2.0.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/local_auth_darwin",
+      "advisories_url": "https://pub.dev/api/packages/local_auth_darwin/advisories",
+      "metadata_request": 158,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.0.5"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.3"
+      },
+      "advisories_request": 159,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "local_auth_platform_interface",
+      "version": "1.1.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/local_auth_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/local_auth_platform_interface/advisories",
+      "metadata_request": 160,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.1.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.1.0"
+      },
+      "advisories_request": 161,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "local_auth_windows",
+      "version": "2.0.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/local_auth_windows",
+      "advisories_url": "https://pub.dev/api/packages/local_auth_windows/advisories",
+      "metadata_request": 162,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.0.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.1"
+      },
+      "advisories_request": 163,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "logging",
+      "version": "1.3.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/logging",
+      "advisories_url": "https://pub.dev/api/packages/logging/advisories",
+      "metadata_request": 164,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.3.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.3.0"
+      },
+      "advisories_request": 165,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "matcher",
+      "version": "0.12.19",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/matcher",
+      "advisories_url": "https://pub.dev/api/packages/matcher/advisories",
+      "metadata_request": 166,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.12.20"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.12.19"
+      },
+      "advisories_request": 167,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "material_color_utilities",
+      "version": "0.13.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/material_color_utilities",
+      "advisories_url": "https://pub.dev/api/packages/material_color_utilities/advisories",
+      "metadata_request": 168,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.13.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.13.0"
+      },
+      "advisories_request": 169,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "meta",
+      "version": "1.18.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/meta",
+      "advisories_url": "https://pub.dev/api/packages/meta/advisories",
+      "metadata_request": 170,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.19.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.18.0"
+      },
+      "advisories_request": 171,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "mime",
+      "version": "2.0.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/mime",
+      "advisories_url": "https://pub.dev/api/packages/mime/advisories",
+      "metadata_request": 172,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.1.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.0"
+      },
+      "advisories_request": 173,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "mobile_scanner",
+      "version": "7.4.2",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/mobile_scanner",
+      "advisories_url": "https://pub.dev/api/packages/mobile_scanner/advisories",
+      "metadata_request": 174,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "7.5.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "7.4.2"
+      },
+      "advisories_request": 175,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "objective_c",
+      "version": "9.4.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/objective_c",
+      "advisories_url": "https://pub.dev/api/packages/objective_c/advisories",
+      "metadata_request": 176,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "9.6.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "9.4.1"
+      },
+      "advisories_request": 177,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "octo_image",
+      "version": "2.1.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/octo_image",
+      "advisories_url": "https://pub.dev/api/packages/octo_image/advisories",
+      "metadata_request": 178,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.3.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.1.0"
+      },
+      "advisories_request": 179,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "package_config",
+      "version": "2.2.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/package_config",
+      "advisories_url": "https://pub.dev/api/packages/package_config/advisories",
+      "metadata_request": 180,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.0.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.2.0"
+      },
+      "advisories_request": 181,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "package_info_plus",
+      "version": "10.2.1",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/package_info_plus",
+      "advisories_url": "https://pub.dev/api/packages/package_info_plus/advisories",
+      "metadata_request": 182,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "10.2.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "10.2.1"
+      },
+      "advisories_request": 183,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "package_info_plus_platform_interface",
+      "version": "4.1.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/package_info_plus_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/package_info_plus_platform_interface/advisories",
+      "metadata_request": 184,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.1.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "4.1.0"
+      },
+      "advisories_request": 185,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "passkeys_platform_interface",
+      "version": "2.9.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/passkeys_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/passkeys_platform_interface/advisories",
+      "metadata_request": 186,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.11.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.9.0"
+      },
+      "advisories_request": 187,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "path",
+      "version": "1.9.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/path",
+      "advisories_url": "https://pub.dev/api/packages/path/advisories",
+      "metadata_request": 188,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.9.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.9.1"
+      },
+      "advisories_request": 189,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "path_provider",
+      "version": "2.1.6",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/path_provider",
+      "advisories_url": "https://pub.dev/api/packages/path_provider/advisories",
+      "metadata_request": 190,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.1.6"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.1.6"
+      },
+      "advisories_request": 191,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "path_provider_android",
+      "version": "2.3.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/path_provider_android",
+      "advisories_url": "https://pub.dev/api/packages/path_provider_android/advisories",
+      "metadata_request": 192,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.3.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.3.1"
+      },
+      "advisories_request": 193,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "path_provider_foundation",
+      "version": "2.6.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/path_provider_foundation",
+      "advisories_url": "https://pub.dev/api/packages/path_provider_foundation/advisories",
+      "metadata_request": 194,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.6.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.6.0"
+      },
+      "advisories_request": 195,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "path_provider_linux",
+      "version": "2.2.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/path_provider_linux",
+      "advisories_url": "https://pub.dev/api/packages/path_provider_linux/advisories",
+      "metadata_request": 196,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.2.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.2.2"
+      },
+      "advisories_request": 197,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "path_provider_platform_interface",
+      "version": "2.1.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/path_provider_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/path_provider_platform_interface/advisories",
+      "metadata_request": 198,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.1.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.1.3"
+      },
+      "advisories_request": 199,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "path_provider_windows",
+      "version": "2.3.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/path_provider_windows",
+      "advisories_url": "https://pub.dev/api/packages/path_provider_windows/advisories",
+      "metadata_request": 200,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.3.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.3.0"
+      },
+      "advisories_request": 201,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "petitparser",
+      "version": "7.0.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/petitparser",
+      "advisories_url": "https://pub.dev/api/packages/petitparser/advisories",
+      "metadata_request": 202,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "7.1.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "7.0.2"
+      },
+      "advisories_request": 203,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "platform",
+      "version": "3.1.6",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/platform",
+      "advisories_url": "https://pub.dev/api/packages/platform/advisories",
+      "metadata_request": 204,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.2.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.1.6"
+      },
+      "advisories_request": 205,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "plugin_platform_interface",
+      "version": "2.1.8",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/plugin_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/plugin_platform_interface/advisories",
+      "metadata_request": 206,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.1.8"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.1.8"
+      },
+      "advisories_request": 207,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "pointycastle",
+      "version": "4.0.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/pointycastle",
+      "advisories_url": "https://pub.dev/api/packages/pointycastle/advisories",
+      "metadata_request": 208,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.0.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "4.0.0"
+      },
+      "advisories_request": 209,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "posix",
+      "version": "6.5.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/posix",
+      "advisories_url": "https://pub.dev/api/packages/posix/advisories",
+      "metadata_request": 210,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "6.5.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "6.5.0"
+      },
+      "advisories_request": 211,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "postgrest",
+      "version": "2.8.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/postgrest",
+      "advisories_url": "https://pub.dev/api/packages/postgrest/advisories",
+      "metadata_request": 212,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.9.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.8.0"
+      },
+      "advisories_request": 213,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "pub_semver",
+      "version": "2.2.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/pub_semver",
+      "advisories_url": "https://pub.dev/api/packages/pub_semver/advisories",
+      "metadata_request": 214,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.2.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.2.0"
+      },
+      "advisories_request": 215,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "qr",
+      "version": "3.0.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/qr",
+      "advisories_url": "https://pub.dev/api/packages/qr/advisories",
+      "metadata_request": 216,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.0.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.0.2"
+      },
+      "advisories_request": 217,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "qr_flutter",
+      "version": "4.1.0",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/qr_flutter",
+      "advisories_url": "https://pub.dev/api/packages/qr_flutter/advisories",
+      "metadata_request": 218,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.1.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "4.1.0"
+      },
+      "advisories_request": 219,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "realtime_client",
+      "version": "2.11.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/realtime_client",
+      "advisories_url": "https://pub.dev/api/packages/realtime_client/advisories",
+      "metadata_request": 220,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.13.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.11.0"
+      },
+      "advisories_request": 221,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "record_use",
+      "version": "0.6.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/record_use",
+      "advisories_url": "https://pub.dev/api/packages/record_use/advisories",
+      "metadata_request": 222,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.1.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.6.0"
+      },
+      "advisories_request": 223,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "retry",
+      "version": "3.1.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/retry",
+      "advisories_url": "https://pub.dev/api/packages/retry/advisories",
+      "metadata_request": 224,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.1.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.1.2"
+      },
+      "advisories_request": 225,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "rxdart",
+      "version": "0.28.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/rxdart",
+      "advisories_url": "https://pub.dev/api/packages/rxdart/advisories",
+      "metadata_request": 226,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.28.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.28.0"
+      },
+      "advisories_request": 227,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "share_plus",
+      "version": "13.3.0",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/share_plus",
+      "advisories_url": "https://pub.dev/api/packages/share_plus/advisories",
+      "metadata_request": 228,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "13.3.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "13.3.0"
+      },
+      "advisories_request": 229,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "share_plus_platform_interface",
+      "version": "7.2.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/share_plus_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/share_plus_platform_interface/advisories",
+      "metadata_request": 230,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "7.2.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "7.2.0"
+      },
+      "advisories_request": 231,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "shared_preferences",
+      "version": "2.5.5",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/shared_preferences",
+      "advisories_url": "https://pub.dev/api/packages/shared_preferences/advisories",
+      "metadata_request": 232,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.5.6"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.5.5"
+      },
+      "advisories_request": 233,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "shared_preferences_android",
+      "version": "2.4.27",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/shared_preferences_android",
+      "advisories_url": "https://pub.dev/api/packages/shared_preferences_android/advisories",
+      "metadata_request": 234,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.5.5"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.27"
+      },
+      "advisories_request": 235,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "2026-05-04T16:03:47.124153Z",
+      "advisories": [
+        {
+          "id": "GHSA-3hpf-ff72-j67p",
+          "withdrawn": null,
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "Pub",
+                "name": "shared_preferences_android",
+                "purl": "pkg:pub/shared_preferences_android"
+              },
+              "ranges": [
+                {
+                  "type": "ECOSYSTEM",
+                  "repo": null,
+                  "events": [
+                    {
+                      "introduced": "2.3.3",
+                      "fixed": null,
+                      "last_affected": null,
+                      "limit": null
+                    },
+                    {
+                      "introduced": null,
+                      "fixed": "2.3.4",
+                      "last_affected": null,
+                      "limit": null
+                    }
+                  ],
+                  "database_specific": null
+                }
+              ],
+              "versions": [
+                "2.3.3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "shared_preferences_foundation",
+      "version": "2.5.6",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/shared_preferences_foundation",
+      "advisories_url": "https://pub.dev/api/packages/shared_preferences_foundation/advisories",
+      "metadata_request": 236,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.6.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.5.6"
+      },
+      "advisories_request": 237,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "shared_preferences_linux",
+      "version": "2.4.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/shared_preferences_linux",
+      "advisories_url": "https://pub.dev/api/packages/shared_preferences_linux/advisories",
+      "metadata_request": 238,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.1"
+      },
+      "advisories_request": 239,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "shared_preferences_platform_interface",
+      "version": "2.4.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/shared_preferences_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/shared_preferences_platform_interface/advisories",
+      "metadata_request": 240,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.2"
+      },
+      "advisories_request": 241,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "shared_preferences_web",
+      "version": "2.4.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/shared_preferences_web",
+      "advisories_url": "https://pub.dev/api/packages/shared_preferences_web/advisories",
+      "metadata_request": 242,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.3"
+      },
+      "advisories_request": 243,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "shared_preferences_windows",
+      "version": "2.4.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/shared_preferences_windows",
+      "advisories_url": "https://pub.dev/api/packages/shared_preferences_windows/advisories",
+      "metadata_request": 244,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.1"
+      },
+      "advisories_request": 245,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "sign_in_with_apple",
+      "version": "8.1.0",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/sign_in_with_apple",
+      "advisories_url": "https://pub.dev/api/packages/sign_in_with_apple/advisories",
+      "metadata_request": 246,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "8.2.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "8.1.0"
+      },
+      "advisories_request": 247,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "sign_in_with_apple_platform_interface",
+      "version": "2.0.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/sign_in_with_apple_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/sign_in_with_apple_platform_interface/advisories",
+      "metadata_request": 248,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.0.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.0.0"
+      },
+      "advisories_request": 249,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "sign_in_with_apple_web",
+      "version": "3.0.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/sign_in_with_apple_web",
+      "advisories_url": "https://pub.dev/api/packages/sign_in_with_apple_web/advisories",
+      "metadata_request": 250,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.0.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.0.0"
+      },
+      "advisories_request": 251,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "source_span",
+      "version": "1.10.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/source_span",
+      "advisories_url": "https://pub.dev/api/packages/source_span/advisories",
+      "metadata_request": 252,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.10.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.10.2"
+      },
+      "advisories_request": 253,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "sqflite",
+      "version": "2.4.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/sqflite",
+      "advisories_url": "https://pub.dev/api/packages/sqflite/advisories",
+      "metadata_request": 254,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.6"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.3"
+      },
+      "advisories_request": 255,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "sqflite_android",
+      "version": "2.4.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/sqflite_android",
+      "advisories_url": "https://pub.dev/api/packages/sqflite_android/advisories",
+      "metadata_request": 256,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.6"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.3"
+      },
+      "advisories_request": 257,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "sqflite_common",
+      "version": "2.5.11",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/sqflite_common",
+      "advisories_url": "https://pub.dev/api/packages/sqflite_common/advisories",
+      "metadata_request": 258,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.5.17"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.5.11"
+      },
+      "advisories_request": 259,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "sqflite_darwin",
+      "version": "2.4.3+1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/sqflite_darwin",
+      "advisories_url": "https://pub.dev/api/packages/sqflite_darwin/advisories",
+      "metadata_request": 260,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.6"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.3+1"
+      },
+      "advisories_request": 261,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "sqflite_platform_interface",
+      "version": "2.4.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/sqflite_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/sqflite_platform_interface/advisories",
+      "metadata_request": 262,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.1"
+      },
+      "advisories_request": 263,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "stack_trace",
+      "version": "1.12.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/stack_trace",
+      "advisories_url": "https://pub.dev/api/packages/stack_trace/advisories",
+      "metadata_request": 264,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.12.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.12.1"
+      },
+      "advisories_request": 265,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "storage_client",
+      "version": "2.6.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/storage_client",
+      "advisories_url": "https://pub.dev/api/packages/storage_client/advisories",
+      "metadata_request": 266,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.8.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.6.0"
+      },
+      "advisories_request": 267,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "stream_channel",
+      "version": "2.1.4",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/stream_channel",
+      "advisories_url": "https://pub.dev/api/packages/stream_channel/advisories",
+      "metadata_request": 268,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.1.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.1.4"
+      },
+      "advisories_request": 269,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "string_scanner",
+      "version": "1.4.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/string_scanner",
+      "advisories_url": "https://pub.dev/api/packages/string_scanner/advisories",
+      "metadata_request": 270,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.4.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.4.1"
+      },
+      "advisories_request": 271,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "supabase",
+      "version": "2.14.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/supabase",
+      "advisories_url": "https://pub.dev/api/packages/supabase/advisories",
+      "metadata_request": 272,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.16.5"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.14.0"
+      },
+      "advisories_request": 273,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "supabase_flutter",
+      "version": "2.16.0",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/supabase_flutter",
+      "advisories_url": "https://pub.dev/api/packages/supabase_flutter/advisories",
+      "metadata_request": 274,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.18.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.16.0"
+      },
+      "advisories_request": 275,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "synchronized",
+      "version": "3.4.1+1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/synchronized",
+      "advisories_url": "https://pub.dev/api/packages/synchronized/advisories",
+      "metadata_request": 276,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.6.1+1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.4.1+1"
+      },
+      "advisories_request": 277,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "term_glyph",
+      "version": "1.2.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/term_glyph",
+      "advisories_url": "https://pub.dev/api/packages/term_glyph/advisories",
+      "metadata_request": 278,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.2.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.2.2"
+      },
+      "advisories_request": 279,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "test_api",
+      "version": "0.7.11",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/test_api",
+      "advisories_url": "https://pub.dev/api/packages/test_api/advisories",
+      "metadata_request": 280,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "0.7.15"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "0.7.11"
+      },
+      "advisories_request": 281,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "typed_data",
+      "version": "1.4.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/typed_data",
+      "advisories_url": "https://pub.dev/api/packages/typed_data/advisories",
+      "metadata_request": 282,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.4.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.4.0"
+      },
+      "advisories_request": 283,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "universal_io",
+      "version": "2.3.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/universal_io",
+      "advisories_url": "https://pub.dev/api/packages/universal_io/advisories",
+      "metadata_request": 284,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.3.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.3.1"
+      },
+      "advisories_request": 285,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "url_launcher",
+      "version": "6.3.2",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/url_launcher",
+      "advisories_url": "https://pub.dev/api/packages/url_launcher/advisories",
+      "metadata_request": 286,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "6.3.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "6.3.2"
+      },
+      "advisories_request": 287,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "url_launcher_android",
+      "version": "6.3.32",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/url_launcher_android",
+      "advisories_url": "https://pub.dev/api/packages/url_launcher_android/advisories",
+      "metadata_request": 288,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "6.3.35"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "6.3.32"
+      },
+      "advisories_request": 289,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "url_launcher_ios",
+      "version": "6.4.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/url_launcher_ios",
+      "advisories_url": "https://pub.dev/api/packages/url_launcher_ios/advisories",
+      "metadata_request": 290,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "6.4.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "6.4.1"
+      },
+      "advisories_request": 291,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "url_launcher_linux",
+      "version": "3.2.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/url_launcher_linux",
+      "advisories_url": "https://pub.dev/api/packages/url_launcher_linux/advisories",
+      "metadata_request": 292,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.2.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.2.2"
+      },
+      "advisories_request": 293,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "url_launcher_macos",
+      "version": "3.2.5",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/url_launcher_macos",
+      "advisories_url": "https://pub.dev/api/packages/url_launcher_macos/advisories",
+      "metadata_request": 294,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.2.6"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.2.5"
+      },
+      "advisories_request": 295,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "url_launcher_platform_interface",
+      "version": "2.3.2",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/url_launcher_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/url_launcher_platform_interface/advisories",
+      "metadata_request": 296,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.3.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.3.2"
+      },
+      "advisories_request": 297,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "url_launcher_web",
+      "version": "2.4.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/url_launcher_web",
+      "advisories_url": "https://pub.dev/api/packages/url_launcher_web/advisories",
+      "metadata_request": 298,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.3"
+      },
+      "advisories_request": 299,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "url_launcher_windows",
+      "version": "3.1.5",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/url_launcher_windows",
+      "advisories_url": "https://pub.dev/api/packages/url_launcher_windows/advisories",
+      "metadata_request": 300,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.1.6"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.1.5"
+      },
+      "advisories_request": 301,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "uuid",
+      "version": "4.6.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/uuid",
+      "advisories_url": "https://pub.dev/api/packages/uuid/advisories",
+      "metadata_request": 302,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "4.6.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "4.6.0"
+      },
+      "advisories_request": 303,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "vector_math",
+      "version": "2.2.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/vector_math",
+      "advisories_url": "https://pub.dev/api/packages/vector_math/advisories",
+      "metadata_request": 304,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.2.0"
+      },
+      "advisories_request": 305,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "video_player",
+      "version": "2.11.1",
+      "source": "hosted",
+      "dependency": "direct main",
+      "metadata_url": "https://pub.dev/api/packages/video_player",
+      "advisories_url": "https://pub.dev/api/packages/video_player/advisories",
+      "metadata_request": 306,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.14.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.11.1"
+      },
+      "advisories_request": 307,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "video_player_android",
+      "version": "2.9.5",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/video_player_android",
+      "advisories_url": "https://pub.dev/api/packages/video_player_android/advisories",
+      "metadata_request": 308,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.13.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.9.5"
+      },
+      "advisories_request": 309,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "video_player_avfoundation",
+      "version": "2.9.4",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/video_player_avfoundation",
+      "advisories_url": "https://pub.dev/api/packages/video_player_avfoundation/advisories",
+      "metadata_request": 310,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.12.5"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.9.4"
+      },
+      "advisories_request": 311,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "video_player_platform_interface",
+      "version": "6.6.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/video_player_platform_interface",
+      "advisories_url": "https://pub.dev/api/packages/video_player_platform_interface/advisories",
+      "metadata_request": 312,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "6.9.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "6.6.0"
+      },
+      "advisories_request": 313,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "video_player_web",
+      "version": "2.4.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/video_player_web",
+      "advisories_url": "https://pub.dev/api/packages/video_player_web/advisories",
+      "metadata_request": 314,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.4.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.4.0"
+      },
+      "advisories_request": 315,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "vm_service",
+      "version": "15.2.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/vm_service",
+      "advisories_url": "https://pub.dev/api/packages/vm_service/advisories",
+      "metadata_request": 316,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "15.4.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "15.2.0"
+      },
+      "advisories_request": 317,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "web",
+      "version": "1.1.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/web",
+      "advisories_url": "https://pub.dev/api/packages/web/advisories",
+      "metadata_request": 318,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.1.2"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.1.1"
+      },
+      "advisories_request": 319,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "web_socket",
+      "version": "1.0.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/web_socket",
+      "advisories_url": "https://pub.dev/api/packages/web_socket/advisories",
+      "metadata_request": 320,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.0.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.0.1"
+      },
+      "advisories_request": 321,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "web_socket_channel",
+      "version": "3.0.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/web_socket_channel",
+      "advisories_url": "https://pub.dev/api/packages/web_socket_channel/advisories",
+      "metadata_request": 322,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.0.3"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.0.3"
+      },
+      "advisories_request": 323,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "win32",
+      "version": "6.4.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/win32",
+      "advisories_url": "https://pub.dev/api/packages/win32/advisories",
+      "metadata_request": 324,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "6.4.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "6.4.0"
+      },
+      "advisories_request": 325,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "xdg_directories",
+      "version": "1.1.0",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/xdg_directories",
+      "advisories_url": "https://pub.dev/api/packages/xdg_directories/advisories",
+      "metadata_request": 326,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "1.1.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "1.1.0"
+      },
+      "advisories_request": 327,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "xml",
+      "version": "7.0.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/xml",
+      "advisories_url": "https://pub.dev/api/packages/xml/advisories",
+      "metadata_request": 328,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "7.1.0"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "7.0.1"
+      },
+      "advisories_request": 329,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "yaml",
+      "version": "3.1.3",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/yaml",
+      "advisories_url": "https://pub.dev/api/packages/yaml/advisories",
+      "metadata_request": 330,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "3.1.4"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "3.1.3"
+      },
+      "advisories_request": 331,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    },
+    {
+      "name": "yet_another_json_isolate",
+      "version": "2.1.1",
+      "source": "hosted",
+      "dependency": "transitive",
+      "metadata_url": "https://pub.dev/api/packages/yet_another_json_isolate",
+      "advisories_url": "https://pub.dev/api/packages/yet_another_json_isolate/advisories",
+      "metadata_request": 332,
+      "metadata_fields_present": [
+        "latest",
+        "name",
+        "versions"
+      ],
+      "latest": {
+        "version": "2.1.1"
+      },
+      "locked_version_matches": 1,
+      "locked_record": {
+        "version": "2.1.1"
+      },
+      "advisories_request": 333,
+      "advisory_fields_present": [
+        "advisories",
+        "advisoriesUpdated"
+      ],
+      "advisoriesUpdated": "1970-01-01T00:00:00.000",
+      "advisories": []
+    }
+  ]
+}
