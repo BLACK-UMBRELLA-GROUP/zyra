@@ -1,0 +1,20 @@
+{
+  "commit_sha": "264fede09eb5dccc000bb4f2049663395dc8074c",
+  "flutter_version": "3.44.2",
+  "build_mode": "pure shared source move; protected analyzer/focused tests; no app build",
+  "timestamp_utc": "2026-12-01T14:05:36.258735+00:00",
+  "queue_line": 166,
+  "brief": "DOC-ZYRA-0543",
+  "oa": "OA-ZYRA-316",
+  "live": false,
+  "new_libraries": [
+    "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+    "SOURCE/lib/dev/zyra_planned_zyra_code_screen.dart",
+    "SOURCE/lib/dev/zyra_planned_link_guardian_panel.dart"
+  ],
+  "old_public_forwarding_exports": true,
+  "required_exact_source_ci": "46658770172 SUCCESS; all24 jobs; Flutter7206 passed/251 existing skips/0 failures; all39 affected suites assigned,37 individually reporter-seen,2 assigned without individual reporter lines",
+  "handover": "MOVE_PROOF.json exact block/import/line proof; CHECKS.json checks, preservation, public A-F, state ownership and limitations",
+  "release_condition": "Exact-source required CI and scoped evidence publication; daily Task166 records final release time",
+  "limitations": "Q253/C0/R wait for real connection. No behavior/route/design/backend/phone/tooling change."
+}
