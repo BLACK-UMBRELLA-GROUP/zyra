@@ -1,0 +1,18 @@
+{
+  "commit_sha": "4ba51e27504b7860b60a8d9358e49b9a8c8b55dd",
+  "flutter_version": "3.44.2",
+  "build_mode": "test separation only; protected focused tests and analyzer; no app build",
+  "timestamp_utc": "2026-12-01T22:04:24.020949+00:00",
+  "queue_line": 167,
+  "brief": "DOC-ZYRA-0544",
+  "oa": "OA-ZYRA-316",
+  "live": false,
+  "old_only_moved_cases": 26,
+  "retained_cases": 84,
+  "total_cases": 110,
+  "declarations": 62,
+  "source_lib_byte_changes": 0,
+  "golden_changes": 0,
+  "hosted_ci": "46755535611 exact source required jobs SUCCESS; analyzer0;49 passed0skips0fail",
+  "release": "Required source checks passed; scoped evidence publication and daily note complete release. Separate evidence-only CI is not a gate."
+}

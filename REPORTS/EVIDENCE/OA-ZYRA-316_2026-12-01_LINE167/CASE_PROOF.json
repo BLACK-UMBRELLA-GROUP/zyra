@@ -1,0 +1,1734 @@
+{
+  "baseline": "4fb2f2d34f951cf48d6f05842fb6d0375818715d",
+  "source_commit": "4ba51e27504b7860b60a8d9358e49b9a8c8b55dd",
+  "declarations_before_after": 62,
+  "runtime_before_after": 110,
+  "planned_runtime": 21,
+  "old_only_moved_runtime": 26,
+  "mixed_left_whole_runtime": 63,
+  "mixed_split_runtime": 0,
+  "cases": [
+    {
+      "original": "test/account_advanced_lifetime_test.dart",
+      "declarations_before": 8,
+      "declarations_after": 8,
+      "all_invocations_byte_identical": true,
+      "cases": [
+        {
+          "name": "held service methods do not perform cleanup, RPC, logout or account changes",
+          "kind": "test",
+          "sha256": "22db7b04e4de021360bba5b278993adef6fcdaebfe0ba637f926dc3bbd99a651",
+          "final_path": "test/account_advanced_lifetime_test.dart"
+        },
+        {
+          "name": "guardian=$guardian $action opens only an explanation",
+          "kind": "testWidgets",
+          "sha256": "0ee6c34f78c18f28fa359281a812bc544856cc569f0c79cd94ffd901e4414da7",
+          "final_path": "test/account_advanced_lifetime_old_app_test.dart"
+        },
+        {
+          "name": "$action retained callback denies replacement and A-B-A",
+          "kind": "testWidgets",
+          "sha256": "36e59d44eaeb523fa7cbc8a0d0fc7fd913eb511ebe5e58c10c4d001aee5bd10f",
+          "final_path": "test/account_advanced_lifetime_old_app_test.dart"
+        },
+        {
+          "name": "$action duplicate tap opens one informational route only",
+          "kind": "testWidgets",
+          "sha256": "3e897b9cb22f110a58ddc0ee3d84b8cfcedccc4e159b6d36135d20ea9bf63720",
+          "final_path": "test/account_advanced_lifetime_old_app_test.dart"
+        },
+        {
+          "name": "old informational actions cannot pop a cover or open Help for a replacement",
+          "kind": "testWidgets",
+          "sha256": "241cda411df8ceede11a2e8e5c2ed8b09d848ba616ac7ff7913c232ffde085bf",
+          "final_path": "test/account_advanced_lifetime_old_app_test.dart"
+        },
+        {
+          "name": "$change cannot revive either retained Advanced destination",
+          "kind": "testWidgets",
+          "sha256": "e02195095b0d9dee4c224e5ac03fa0c843237b86a822a3f290f09a72ba19202e",
+          "final_path": "test/account_advanced_lifetime_old_app_test.dart"
+        },
+        {
+          "name": "same-owner healthy refresh preserves informative navigation",
+          "kind": "testWidgets",
+          "sha256": "7c2a10e34e856c6546ca07325cc15f05e6e3c4ee2cd9e341b53daa2615f6df1c",
+          "final_path": "test/account_advanced_lifetime_old_app_test.dart"
+        },
+        {
+          "name": "membership-required Guardian route preserves Guardian identity",
+          "kind": "testWidgets",
+          "sha256": "cbc468b30c278be87a70165c68b9aa51c133f6f78019ec33f81c93db15129120",
+          "final_path": "test/account_advanced_lifetime_old_app_test.dart"
+        }
+      ],
+      "planned_runtime": 1,
+      "old_only_moved_runtime": 13,
+      "mixed_left_whole_runtime": 0,
+      "mixed_split_runtime": 0,
+      "runtime_before": [
+        {
+          "name": "guardian=false Reset profile opens only an explanation",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardian=false Delete account opens only an explanation",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardian=true Reset profile opens only an explanation",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardian=true Delete account opens only an explanation",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Reset profile retained callback denies replacement and A-B-A",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Reset profile duplicate tap opens one informational route only",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Delete account retained callback denies replacement and A-B-A",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Delete account duplicate tap opens one informational route only",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "old informational actions cannot pop a cover or open Help for a replacement",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "SDK-only A-B-A cannot revive either retained Advanced destination",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "preview A-off cannot revive either retained Advanced destination",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "same-owner healthy refresh preserves informative navigation",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "membership-required Guardian route preserves Guardian identity",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "held service methods do not perform cleanup, RPC, logout or account changes",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "account_advanced_lifetime_test.dart",
+          "name": "held service methods do not perform cleanup, RPC, logout or account changes",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "guardian=false Reset profile opens only an explanation",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "guardian=false Delete account opens only an explanation",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "guardian=true Reset profile opens only an explanation",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "guardian=true Delete account opens only an explanation",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "Reset profile retained callback denies replacement and A-B-A",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "Reset profile duplicate tap opens one informational route only",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "Delete account retained callback denies replacement and A-B-A",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "Delete account duplicate tap opens one informational route only",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "old informational actions cannot pop a cover or open Help for a replacement",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "SDK-only A-B-A cannot revive either retained Advanced destination",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "preview A-off cannot revive either retained Advanced destination",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "same-owner healthy refresh preserves informative navigation",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_advanced_lifetime_old_app_test.dart",
+          "name": "membership-required Guardian route preserves Guardian identity",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true
+    },
+    {
+      "original": "test/account_advanced_no_client_test.dart",
+      "declarations_before": 1,
+      "declarations_after": 1,
+      "all_invocations_byte_identical": true,
+      "cases": [
+        {
+          "name": "Advanced without an Auth client renders disabled actions",
+          "kind": "testWidgets",
+          "sha256": "ff9a0cb3e77b3bdcff2ad7009ca4e0578e102830c62d1dfc5384fb066a00a4cc",
+          "final_path": "test/account_advanced_no_client_test.dart"
+        }
+      ],
+      "planned_runtime": 0,
+      "old_only_moved_runtime": 0,
+      "mixed_left_whole_runtime": 1,
+      "mixed_split_runtime": 0,
+      "runtime_before": [
+        {
+          "name": "Advanced without an Auth client renders disabled actions",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "account_advanced_no_client_test.dart",
+          "name": "Advanced without an Auth client renders disabled actions",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true
+    },
+    {
+      "original": "test/account_context_authority_test.dart",
+      "declarations_before": 5,
+      "declarations_after": 5,
+      "all_invocations_byte_identical": true,
+      "cases": [
+        {
+          "name": "ordinary $role Profile does not expose context switching",
+          "kind": "testWidgets",
+          "sha256": "9ccbca5221e7eb66ff5b18bd701b6b67f090b626e967e457964a3c553adfd23c",
+          "final_path": "test/account_context_authority_test.dart"
+        },
+        {
+          "name": "authorised $role Profile renders the public switch button",
+          "kind": "testWidgets",
+          "sha256": "ec91627c5449cce7ff23b77fa697917463e729cd8274229134ced003fec301f3",
+          "final_path": "test/account_context_authority_test.dart"
+        },
+        {
+          "name": "revoked $role public switch callback cannot open a route",
+          "kind": "testWidgets",
+          "sha256": "e540ad61841f035eaddfc71d22daa682a32ce6f7ece56bbae89d94e92c7435de",
+          "final_path": "test/account_context_authority_test.dart"
+        },
+        {
+          "name": "revoked $role open picker cannot change account context",
+          "kind": "testWidgets",
+          "sha256": "79440c2bf5520a362f600c875d2701a73f916160f172eb7bc6326763c7c08280",
+          "final_path": "test/account_context_authority_test.dart"
+        },
+        {
+          "name": "$role open picker denies A to B to A account replacement",
+          "kind": "testWidgets",
+          "sha256": "cb15a3957d7faf965665c04b186d4290c82bfa6b0f99d566ba39e56509c57f04",
+          "final_path": "test/account_context_authority_test.dart"
+        }
+      ],
+      "planned_runtime": 0,
+      "old_only_moved_runtime": 0,
+      "mixed_left_whole_runtime": 10,
+      "mixed_split_runtime": 0,
+      "runtime_before": [
+        {
+          "name": "ordinary Seeker Profile does not expose context switching",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "authorised Seeker Profile renders the public switch button",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "revoked Seeker public switch callback cannot open a route",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "revoked Seeker open picker cannot change account context",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Seeker open picker denies A to B to A account replacement",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinary Guardian Profile does not expose context switching",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "authorised Guardian Profile renders the public switch button",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "revoked Guardian public switch callback cannot open a route",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "revoked Guardian open picker cannot change account context",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Guardian open picker denies A to B to A account replacement",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "account_context_authority_test.dart",
+          "name": "ordinary Seeker Profile does not expose context switching",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_authority_test.dart",
+          "name": "authorised Seeker Profile renders the public switch button",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_authority_test.dart",
+          "name": "revoked Seeker public switch callback cannot open a route",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_authority_test.dart",
+          "name": "revoked Seeker open picker cannot change account context",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_authority_test.dart",
+          "name": "Seeker open picker denies A to B to A account replacement",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_authority_test.dart",
+          "name": "ordinary Guardian Profile does not expose context switching",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_authority_test.dart",
+          "name": "authorised Guardian Profile renders the public switch button",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_authority_test.dart",
+          "name": "revoked Guardian public switch callback cannot open a route",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_authority_test.dart",
+          "name": "revoked Guardian open picker cannot change account context",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_authority_test.dart",
+          "name": "Guardian open picker denies A to B to A account replacement",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true
+    },
+    {
+      "original": "test/account_context_model_test.dart",
+      "declarations_before": 6,
+      "declarations_after": 6,
+      "all_invocations_byte_identical": true,
+      "cases": [
+        {
+          "name": "identity is shared while plans and activity stay separate",
+          "kind": "test",
+          "sha256": "0d5e4f6077c2595417370a762b810e7da06039cdacfbb96fdca79722d08c4e41",
+          "final_path": "test/account_context_model_test.dart"
+        },
+        {
+          "name": "the current context cannot be selected again",
+          "kind": "test",
+          "sha256": "7519c1c4b73051bf0a1df0633e75ae8c96ba811c1f0b8628eddc579d62ca4ef2",
+          "final_path": "test/account_context_model_test.dart"
+        },
+        {
+          "name": "an available second context is selectable without sign-out state",
+          "kind": "test",
+          "sha256": "22d74b7da2e4df1a46dfbfc6149d0c992e9f19604a286989c4ca48b50ad64ef9",
+          "final_path": "test/account_context_model_test.dart"
+        },
+        {
+          "name": "first-time setup can replace the generic switch action",
+          "kind": "test",
+          "sha256": "7e66f1a3edae0cc92dd9938573c65aef6fb824e60ee3ad765d4761bacbeef04c",
+          "final_path": "test/account_context_model_test.dart"
+        },
+        {
+          "name": "an unavailable context fails closed",
+          "kind": "test",
+          "sha256": "5c8ffd4418b36b862fe3207c48c20b065398808d056be3c6da9d2fea1818328d",
+          "final_path": "test/account_context_model_test.dart"
+        },
+        {
+          "name": "Founder Seeker Profile exposes the account switcher",
+          "kind": "testWidgets",
+          "sha256": "d75396235a1583a493cc9614c7e466a33b4d6ece18d73f7869fb73f9c0ad46c1",
+          "final_path": "test/account_context_model_old_app_test.dart"
+        }
+      ],
+      "planned_runtime": 5,
+      "old_only_moved_runtime": 1,
+      "mixed_left_whole_runtime": 0,
+      "mixed_split_runtime": 0,
+      "runtime_before": [
+        {
+          "name": "account-context switch options identity is shared while plans and activity stay separate",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "account-context switch options the current context cannot be selected again",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "account-context switch options an available second context is selectable without sign-out state",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "account-context switch options first-time setup can replace the generic switch action",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "account-context switch options an unavailable context fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Founder Seeker Profile exposes the account switcher",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "account_context_model_test.dart",
+          "name": "account-context switch options identity is shared while plans and activity stay separate",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_model_test.dart",
+          "name": "account-context switch options the current context cannot be selected again",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_model_test.dart",
+          "name": "account-context switch options an available second context is selectable without sign-out state",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_model_test.dart",
+          "name": "account-context switch options first-time setup can replace the generic switch action",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_model_test.dart",
+          "name": "account-context switch options an unavailable context fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_context_model_old_app_test.dart",
+          "name": "Founder Seeker Profile exposes the account switcher",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true
+    },
+    {
+      "original": "test/account_essentials_artwork_test.dart",
+      "declarations_before": 4,
+      "declarations_after": 4,
+      "all_invocations_byte_identical": true,
+      "cases": [
+        {
+          "name": "retired account artwork direction $direction fails closed",
+          "kind": "test",
+          "sha256": "9a94d756893c9e57e7c55eb3ef54bd3cf6c3177b1d8c1c04821dedc500805a4d",
+          "final_path": "test/account_essentials_artwork_test.dart"
+        },
+        {
+          "name": "account artwork is local in ${direction ?? ",
+          "kind": "testWidgets",
+          "sha256": "765f7b72300fa52d91f0f1291d81f54995004d994dfafca849e704abcd7778a7",
+          "final_path": "test/account_essentials_artwork_old_app_test.dart"
+        },
+        {
+          "name": "later stages retain their existing artwork",
+          "kind": "testWidgets",
+          "sha256": "8a4ffd0ef740f2e14ff4c3d02fd87354f60caa8e1d271cbc621e4ad9a26f1180",
+          "final_path": "test/account_essentials_artwork_old_app_test.dart"
+        },
+        {
+          "name": "compact large-text account remains readable and advances once",
+          "kind": "testWidgets",
+          "sha256": "83d2ec7943ee6c412ed2abcdcec4e9700a6be74b9a668b5f83fa411c01bfb11d",
+          "final_path": "test/account_essentials_artwork_old_app_test.dart"
+        }
+      ],
+      "planned_runtime": 10,
+      "old_only_moved_runtime": 4,
+      "mixed_left_whole_runtime": 0,
+      "mixed_split_runtime": 0,
+      "runtime_before": [
+        {
+          "name": "account artwork is local in ordinary",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "retired account artwork direction current fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "retired account artwork direction structured fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "account artwork is local in luma",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "retired account artwork direction revolut fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "retired account artwork direction headspace fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "retired account artwork direction mozi fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "retired account artwork direction wise fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "retired account artwork direction uber fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "retired account artwork direction ahead fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "retired account artwork direction howWeFeel fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "retired account artwork direction atoms fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "later stages retain their existing artwork",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "compact large-text account remains readable and advances once",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "account_essentials_artwork_test.dart",
+          "name": "retired account artwork direction current fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_test.dart",
+          "name": "retired account artwork direction structured fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_test.dart",
+          "name": "retired account artwork direction revolut fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_test.dart",
+          "name": "retired account artwork direction headspace fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_test.dart",
+          "name": "retired account artwork direction mozi fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_test.dart",
+          "name": "retired account artwork direction wise fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_test.dart",
+          "name": "retired account artwork direction uber fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_test.dart",
+          "name": "retired account artwork direction ahead fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_test.dart",
+          "name": "retired account artwork direction howWeFeel fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_test.dart",
+          "name": "retired account artwork direction atoms fails closed",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_old_app_test.dart",
+          "name": "account artwork is local in ordinary",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_old_app_test.dart",
+          "name": "account artwork is local in luma",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_old_app_test.dart",
+          "name": "later stages retain their existing artwork",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "account_essentials_artwork_old_app_test.dart",
+          "name": "compact large-text account remains readable and advances once",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true
+    },
+    {
+      "original": "test/app_shell_correctness_test.dart",
+      "declarations_before": 15,
+      "declarations_after": 15,
+      "all_invocations_byte_identical": true,
+      "cases": [
+        {
+          "name": "OA-ZYRA-212 keeps Scaffolds transparent over the live app layer",
+          "kind": "testWidgets",
+          "sha256": "c5cab7f2300dad82f2e71f6f7ee3d66c40ca53f6b754fe8c6baf61ce9a8ec389",
+          "final_path": "test/app_shell_correctness_test.dart"
+        },
+        {
+          "name": "ordinary filled actions use the shared opaque ivory theme",
+          "kind": "testWidgets",
+          "sha256": "f6691249f98e41c8f1de5c651460bf3bee2be085a3ac38a9b81eb4b7cc173528",
+          "final_path": "test/app_shell_correctness_test.dart"
+        },
+        {
+          "name": "Compatibility areas show no live bands and cannot spend Plus",
+          "kind": "test",
+          "sha256": "10efbba29bf69874bea27d02ff75b60bdadafd4dc9598fb8ce3ee1164464607d",
+          "final_path": "test/app_shell_correctness_test.dart"
+        },
+        {
+          "name": "Journey Reveal exposes only a real caller-owned overall score",
+          "kind": "test",
+          "sha256": "563d8acd52b56c698e9f9cf22f497769f0b87cabdacdc82896c2ef0326fc6ba5",
+          "final_path": "test/app_shell_correctness_test.dart"
+        },
+        {
+          "name": "Journey compatibility RPC mapping is caller-relative",
+          "kind": "test",
+          "sha256": "057b83d7f22bb41df8e94a61673a503ac6029485124c75f5f6510993fb291457",
+          "final_path": "test/app_shell_correctness_test.dart"
+        },
+        {
+          "name": "OA-ZYRA-283 migration closes direct compatibility-table access",
+          "kind": "test",
+          "sha256": "5a99cc23f5c5dda73c7cf3eae0eff7c6f7ae93c5cad06d1584aaf364a53c38f3",
+          "final_path": "test/app_shell_correctness_test.dart"
+        },
+        {
+          "name": "member entry has no developer page options or rail",
+          "kind": "testWidgets",
+          "sha256": "79dcce34794cc2a5e987518dcb181acaca9cd67b33cf81f85f64fce67628655c",
+          "final_path": "test/app_shell_correctness_test.dart"
+        },
+        {
+          "name": "Guardian shell preserves person-specific Dashboard selection intent",
+          "kind": "test",
+          "sha256": "5a09b7f57b8a1860244ea929f005d847e11780df00420e4d215f29d6eb000925",
+          "final_path": "test/app_shell_correctness_old_app_test.dart"
+        },
+        {
+          "name": "OA-ZYRA-220 keeps compatibility on every decided Activity card",
+          "kind": "test",
+          "sha256": "db13866f7f361b665791049eee36d623e3dfb3c0c666a54abc24cb35e88799c3",
+          "final_path": "test/app_shell_correctness_old_app_test.dart"
+        },
+        {
+          "name": "Compatibility Unlock cannot regress to the legacy filled pill",
+          "kind": "test",
+          "sha256": "3dd3b78f8ee20d9863788ff2bce4b860d53df8dbd738f1c2d0102760629f004b",
+          "final_path": "test/app_shell_correctness_old_app_test.dart"
+        },
+        {
+          "name": "Journey score insight is score-only and makes no invented claims",
+          "kind": "test",
+          "sha256": "cbfadeecc467283550cb433187865e8f6d77e1d20dd0698bdfc11d0488cda1c2",
+          "final_path": "test/app_shell_correctness_old_app_test.dart"
+        },
+        {
+          "name": "Connections shares one action deck and does not repeat Introductions",
+          "kind": "test",
+          "sha256": "a61e53faf89768b94b7b51304dfb39276cef12018f560a2fe3b0054b399b1add",
+          "final_path": "test/app_shell_correctness_old_app_test.dart"
+        },
+        {
+          "name": "Browse swipe feedback keeps Full aura and shared decisions",
+          "kind": "test",
+          "sha256": "9e7cfe50abe6c31bdb8e687a79d1e2972808ddc228bba07ee5278c8905b2a48a",
+          "final_path": "test/app_shell_correctness_old_app_test.dart"
+        },
+        {
+          "name": "Seeker pages and nav items keep the Founder-approved order",
+          "kind": "test",
+          "sha256": "62cd96299f80db576eb9224a4a03d0b2dfb3724751a3029c5ee5cd48c0cbe9fa",
+          "final_path": "test/app_shell_correctness_old_app_test.dart"
+        },
+        {
+          "name": "Guardian nav makes Dashboard the notification centre",
+          "kind": "test",
+          "sha256": "1d80b80de7ba0e844c229038eca93078c77fd75db91f00b19e1e59d566c4936f",
+          "final_path": "test/app_shell_correctness_old_app_test.dart"
+        }
+      ],
+      "planned_runtime": 5,
+      "old_only_moved_runtime": 8,
+      "mixed_left_whole_runtime": 2,
+      "mixed_split_runtime": 0,
+      "runtime_before": [
+        {
+          "name": "Guardian shell preserves person-specific Dashboard selection intent",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "OA-ZYRA-212 keeps Scaffolds transparent over the live app layer",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinary filled actions use the shared opaque ivory theme",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "OA-ZYRA-220 keeps compatibility on every decided Activity card",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Compatibility Unlock cannot regress to the legacy filled pill",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Compatibility areas show no live bands and cannot spend Plus",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Journey Reveal exposes only a real caller-owned overall score",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Journey compatibility RPC mapping is caller-relative",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "OA-ZYRA-283 migration closes direct compatibility-table access",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Journey score insight is score-only and makes no invented claims",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Connections shares one action deck and does not repeat Introductions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Browse swipe feedback keeps Full aura and shared decisions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "member entry has no developer page options or rail",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Seeker pages and nav items keep the Founder-approved order",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Guardian nav makes Dashboard the notification centre",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "app_shell_correctness_test.dart",
+          "name": "OA-ZYRA-212 keeps Scaffolds transparent over the live app layer",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_test.dart",
+          "name": "ordinary filled actions use the shared opaque ivory theme",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_test.dart",
+          "name": "Compatibility areas show no live bands and cannot spend Plus",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_test.dart",
+          "name": "Journey Reveal exposes only a real caller-owned overall score",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_test.dart",
+          "name": "Journey compatibility RPC mapping is caller-relative",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_test.dart",
+          "name": "OA-ZYRA-283 migration closes direct compatibility-table access",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_test.dart",
+          "name": "member entry has no developer page options or rail",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_old_app_test.dart",
+          "name": "Guardian shell preserves person-specific Dashboard selection intent",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_old_app_test.dart",
+          "name": "OA-ZYRA-220 keeps compatibility on every decided Activity card",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_old_app_test.dart",
+          "name": "Compatibility Unlock cannot regress to the legacy filled pill",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_old_app_test.dart",
+          "name": "Journey score insight is score-only and makes no invented claims",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_old_app_test.dart",
+          "name": "Connections shares one action deck and does not repeat Introductions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_old_app_test.dart",
+          "name": "Browse swipe feedback keeps Full aura and shared decisions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_old_app_test.dart",
+          "name": "Seeker pages and nav items keep the Founder-approved order",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "app_shell_correctness_old_app_test.dart",
+          "name": "Guardian nav makes Dashboard the notification centre",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true
+    },
+    {
+      "original": "test/auth_gate_recovery_test.dart",
+      "declarations_before": 11,
+      "declarations_after": 11,
+      "all_invocations_byte_identical": true,
+      "cases": [
+        {
+          "name": "returning member hydrates the first photo before opening Profile",
+          "kind": "test",
+          "sha256": "f452d08f803b0259a999ab8b25cf7af1a91a942e4510b14cbfecb963d1e0da27",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        },
+        {
+          "name": "healthy same-owner events do not restart routing",
+          "kind": "testWidgets",
+          "sha256": "8352fbf4a1a0c93db675ac263cc8882c50053c1af69a82a14075cb289dfea157",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        },
+        {
+          "name": "$event recovers a same-owner stream failure once",
+          "kind": "testWidgets",
+          "sha256": "6eb71a7095b473bf2e7793ef4d99b35b9d18aabf59350a450e27d3b58c9e97ea",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        },
+        {
+          "name": "fast retry failure changes words on the same AuthGate page",
+          "kind": "testWidgets",
+          "sha256": "9d769fb78864a3454b58020d6430f9c23e7c2659f3e9197fb331202dd5cc0b41",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        },
+        {
+          "name": "Help returns to the same AuthGate error without retrying",
+          "kind": "testWidgets",
+          "sha256": "da5d7c10dcb09ee9021978a10db1521eef352a742ec10a13c9afaad3b4a66d4b",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        },
+        {
+          "name": "non-success and wrong-session events keep recovery held",
+          "kind": "testWidgets",
+          "sha256": "7ea978f99e50c2c44b11c5c58e70a20b00c2c61a24b876368b2dbe09dab0ec90",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        },
+        {
+          "name": "replacement owner routes itself and old callbacks stay inert",
+          "kind": "testWidgets",
+          "sha256": "43027ef5e3939771cd120dbdb3ec9ac450628602c1b9e810884d0e43921748c4",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        },
+        {
+          "name": "disposed recovery ignores later events and retained actions",
+          "kind": "testWidgets",
+          "sha256": "26b59a1d6367a3f8449455334af309225e8110acfc75417a839719a3223d8f14",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        },
+        {
+          "name": "recovery still requires fresh proof and cannot admit preview",
+          "kind": "testWidgets",
+          "sha256": "49b314a2888d2647b8f2e111a1cf0e125f513b9af3dc8a1d86f5591515e9c64e",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        },
+        {
+          "name": "route diagnostic log contains opaque code and type only",
+          "kind": "testWidgets",
+          "sha256": "78bbd88976dfa84b1f7255c3b74f8241f2170a2fcf1393753871fe0e90085d65",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        },
+        {
+          "name": "resolver failure logs no raw response before recovery",
+          "kind": "testWidgets",
+          "sha256": "a6804ee5dde7ea5008a9723231c7021a453e4803b1644f6fe84423d27e5b9ddb",
+          "final_path": "test/auth_gate_recovery_test.dart"
+        }
+      ],
+      "planned_runtime": 0,
+      "old_only_moved_runtime": 0,
+      "mixed_left_whole_runtime": 12,
+      "mixed_split_runtime": 0,
+      "runtime_before": [
+        {
+          "name": "returning member hydrates the first photo before opening Profile",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "healthy same-owner events do not restart routing",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "AuthChangeEvent.tokenRefreshed recovers a same-owner stream failure once",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "AuthChangeEvent.signedIn recovers a same-owner stream failure once",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "fast retry failure changes words on the same AuthGate page",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "Help returns to the same AuthGate error without retrying",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "non-success and wrong-session events keep recovery held",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "replacement owner routes itself and old callbacks stay inert",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "disposed recovery ignores later events and retained actions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "recovery still requires fresh proof and cannot admit preview",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "route diagnostic log contains opaque code and type only",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "resolver failure logs no raw response before recovery",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "returning member hydrates the first photo before opening Profile",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "healthy same-owner events do not restart routing",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "AuthChangeEvent.tokenRefreshed recovers a same-owner stream failure once",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "AuthChangeEvent.signedIn recovers a same-owner stream failure once",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "fast retry failure changes words on the same AuthGate page",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "Help returns to the same AuthGate error without retrying",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "non-success and wrong-session events keep recovery held",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "replacement owner routes itself and old callbacks stay inert",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "disposed recovery ignores later events and retained actions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "recovery still requires fresh proof and cannot admit preview",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "route diagnostic log contains opaque code and type only",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "auth_gate_recovery_test.dart",
+          "name": "resolver failure logs no raw response before recovery",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true
+    },
+    {
+      "original": "test/back_navigation_manual_hosts_test.dart",
+      "declarations_before": 12,
+      "declarations_after": 12,
+      "all_invocations_byte_identical": true,
+      "cases": [
+        {
+          "name": "${host.name} has edge without Back or provider; downward drag stays put",
+          "kind": "testWidgets",
+          "sha256": "b3b3677dc1c997c1a4bec2d19676aaf72e6c0635be1e7024e11bb8b15d52cde9",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} edge swipe returns only to its own parent without Back chrome",
+          "kind": "testWidgets",
+          "sha256": "3e72eb8e532a177cac6e0680c158d44a1b26475e3365af9ebbbc546a66dee401",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} swipe-only return ignores physical downward pulls",
+          "kind": "testWidgets",
+          "sha256": "fa5dfa82aed693338314eb770e1f826f445912425edc6d529bdad6134dff1184",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} Back edge tracks and finishes visibly before its owned return without a request",
+          "kind": "testWidgets",
+          "sha256": "91d115873dfa500f4489cd27e3760620c0ef9a450188111f2c54b199130e176d",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} cancelled edge restores the same page and selected photo",
+          "kind": "testWidgets",
+          "sha256": "d6c5c17c98f4fd061042f54b6802092e15a02144188316d2f23c6032e556f5b0",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} checkpoint sequence during edge finishing revokes only the pending return",
+          "kind": "testWidgets",
+          "sha256": "d4e04796b4ed7182e190ec4d1e70f63c155a7d9d72e63cac100dd924ea65a2b1",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} center swiping keeps the manual page and photo",
+          "kind": "testWidgets",
+          "sha256": "79e30a7dbc9dbb68fbcd59b3ddebefbca399a1e7faf2973060ddaf24c58352a8",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} checkpoint sequence revokes a started horizontal Back swipe",
+          "kind": "testWidgets",
+          "sha256": "a038f97a31fe6dce3da513df23cce772bf1f384c9304b459345e4a1747c3585c",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} rejects a retained Back after provider revisions",
+          "kind": "testWidgets",
+          "sha256": "dd2cc5171458123c4b4c1ebebed3c94a6c90f2f0ee6af1fb22b8b27d83922187",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} checkpoint during downward contact preserves page and photo",
+          "kind": "testWidgets",
+          "sha256": "c88de9d63fb8f00e85fb6bf69312cb9e913ba825557fc1ec977557893cf63ac5",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} $method returns without visible Back",
+          "kind": "testWidgets",
+          "sha256": "28e00ce39623fe37f98dd8852b2f8809b0209d07fd62010178fe12fb24f6be42",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        },
+        {
+          "name": "${host.name} without an eligible temporary return gets no Back",
+          "kind": "testWidgets",
+          "sha256": "8fd32615e77d53fd3093eaabfa9fc7babf0094a7b94ade3a719d2d04d8f6978c",
+          "final_path": "test/back_navigation_manual_hosts_test.dart"
+        }
+      ],
+      "planned_runtime": 0,
+      "old_only_moved_runtime": 0,
+      "mixed_left_whole_runtime": 38,
+      "mixed_split_runtime": 0,
+      "runtime_before": [
+        {
+          "name": "browsePhoto has edge without Back or provider; downward drag stays put",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto edge swipe returns only to its own parent without Back chrome",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto swipe-only return ignores physical downward pulls",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto Back edge tracks and finishes visibly before its owned return without a request",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto cancelled edge restores the same page and selected photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto checkpoint sequence during edge finishing revokes only the pending return",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto center swiping keeps the manual page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto checkpoint sequence revokes a started horizontal Back swipe",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto rejects a retained Back after provider revisions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto checkpoint during downward contact preserves page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile has edge without Back or provider; downward drag stays put",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile edge swipe returns only to its own parent without Back chrome",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile swipe-only return ignores physical downward pulls",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile Back edge tracks and finishes visibly before its owned return without a request",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile cancelled edge restores the same page and selected photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile checkpoint sequence during edge finishing revokes only the pending return",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile center swiping keeps the manual page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile checkpoint sequence revokes a started horizontal Back swipe",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile rejects a retained Back after provider revisions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile checkpoint during downward contact preserves page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest has edge without Back or provider; downward drag stays put",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest edge swipe returns only to its own parent without Back chrome",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest swipe-only return ignores physical downward pulls",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest Back edge tracks and finishes visibly before its owned return without a request",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest cancelled edge restores the same page and selected photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest checkpoint sequence during edge finishing revokes only the pending return",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest center swiping keeps the manual page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest checkpoint sequence revokes a started horizontal Back swipe",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest rejects a retained Back after provider revisions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest checkpoint during downward contact preserves page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto VoiceOver Back returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto Escape returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile VoiceOver Back returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile Escape returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest VoiceOver Back returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "guardianRequest Escape returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "browsePhoto without an eligible temporary return gets no Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "name": "ordinaryProfile without an eligible temporary return gets no Back",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto has edge without Back or provider; downward drag stays put",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto edge swipe returns only to its own parent without Back chrome",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto swipe-only return ignores physical downward pulls",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto Back edge tracks and finishes visibly before its owned return without a request",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto cancelled edge restores the same page and selected photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto checkpoint sequence during edge finishing revokes only the pending return",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto center swiping keeps the manual page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto checkpoint sequence revokes a started horizontal Back swipe",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto rejects a retained Back after provider revisions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto checkpoint during downward contact preserves page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile has edge without Back or provider; downward drag stays put",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile edge swipe returns only to its own parent without Back chrome",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile swipe-only return ignores physical downward pulls",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile Back edge tracks and finishes visibly before its owned return without a request",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile cancelled edge restores the same page and selected photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile checkpoint sequence during edge finishing revokes only the pending return",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile center swiping keeps the manual page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile checkpoint sequence revokes a started horizontal Back swipe",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile rejects a retained Back after provider revisions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile checkpoint during downward contact preserves page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest has edge without Back or provider; downward drag stays put",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest edge swipe returns only to its own parent without Back chrome",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest swipe-only return ignores physical downward pulls",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest Back edge tracks and finishes visibly before its owned return without a request",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest cancelled edge restores the same page and selected photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest checkpoint sequence during edge finishing revokes only the pending return",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest center swiping keeps the manual page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest checkpoint sequence revokes a started horizontal Back swipe",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest rejects a retained Back after provider revisions",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest checkpoint during downward contact preserves page and photo",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto VoiceOver Back returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto Escape returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile VoiceOver Back returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile Escape returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest VoiceOver Back returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "guardianRequest Escape returns without visible Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "browsePhoto without an eligible temporary return gets no Back",
+          "result": "success",
+          "skipped": false
+        },
+        {
+          "file": "back_navigation_manual_hosts_test.dart",
+          "name": "ordinaryProfile without an eligible temporary return gets no Back",
+          "result": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true
+    }
+  ],
+  "setup": {
+    "lifetime": "Exact binding/fixture/setUpAll/tearDownAll/setUp/tearDown block remains once in original public registration helper returning existing public fixture. Both suites call it. Private rowAction and local mount move whole; support file unchanged.",
+    "artwork": "Exact ordered twelve values shared once from original public const. Original retired branch ten cases; sibling inverse guard ordinary/Luma two cases. Both widget keys move privately. No case implementation edits."
+  }
+}

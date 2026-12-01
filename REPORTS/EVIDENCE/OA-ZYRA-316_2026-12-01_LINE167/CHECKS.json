@@ -1,0 +1,345 @@
+{
+  "source_commit": "4ba51e27504b7860b60a8d9358e49b9a8c8b55dd",
+  "brief": "DOC-ZYRA-0544",
+  "oa": "OA-ZYRA-316",
+  "live": false,
+  "baseline": {
+    "exit": 0,
+    "seconds": 19.77622389793396
+  },
+  "final": {
+    "exit": 0,
+    "seconds": 38.134079933166504
+  },
+  "local_runtime": {
+    "before": 110,
+    "after": 110,
+    "passed": 110,
+    "skipped": 0,
+    "failed": 0,
+    "declarations": 62
+  },
+  "analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "issues": 0,
+    "final_log_sha256": "148954ebc0f72eb92f0c5a1d539460e69dfcf06a945059f3f8d6dcc59020dfaa",
+    "initial_fixed_warnings": 2
+  },
+  "driver": {
+    "version": "3.44.2",
+    "five_pins": "PASS",
+    "exec_denial": "PASS",
+    "nested_exec_denial": "PASS"
+  },
+  "mixed_rule3_exceptions": {
+    "account_advanced_no_client": "One case asserts old Advanced disabled renderer and shared delete/reset service refusal in sequence; keep whole.",
+    "account_context_authority": "Ten cases invoke real profile renderer switch callbacks/pickers, then assert shared authority, account generation, state and forbidden overview routes. Preserve their combined contract.",
+    "auth_gate_recovery": "Twelve cases assert shared AuthGate/session recovery/ownership and existing HomeShell resolved or denied route. Replacing its destination assertions changes proof.",
+    "back_navigation_manual_hosts": "All38 assert shared Back/gesture/accessibility plus old GNContext.analytics no request_sent; guardian12 also GNStage.none and WaliNetworkScreen host. Preserve whole.",
+    "app_shell_correctness": [
+      "Compatibility areas show no live bands and cannot spend Plus: old source contract plus shared unlock service.",
+      "Journey Reveal exposes only a real caller-owned overall score: old Journey/intelligence source contracts plus shared Journey service."
+    ]
+  },
+  "question": "none; no whole-file private-name/logic blocker",
+  "manifests": "none edited; existing recursive *_test.dart shard discovery and git/import scope include all four new siblings. Actual hosted selection recorded after completion.",
+  "independent_review": "PASS before source add/commit;62 exact declaration checks, setup/private helpers/directions/group checked. Two unused imports removed; final analyzer clean.",
+  "preservation": {
+    "timestamp_utc": "2026-12-01T22:05:51.058748+00:00",
+    "protected_checked": 47284,
+    "SOURCE_lib_changes": 0,
+    "images_changed": 0,
+    "test_support_changes": 0,
+    "workflow_changes": 0,
+    "unexpected_changes": [],
+    "external_document_changes": [
+      {
+        "path": "PRODUCT/APPROVED/QUESTIONS.md",
+        "intake_sha256": "948216adfeae33092058a6127806b2e203b99452f5f9649c61f8b4fb6ca43cc4",
+        "current_sha256": "257a5d9016c9df40934d7bb23a75c3f0a6c7fb58b0d16af6a6ce2b139627252a"
+      },
+      {
+        "path": "PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/LOCK_RECORD.md",
+        "intake_sha256": "7a30de176e4adc52c058ee47ffd97573bfd57a3d74122a85e5c8f5fac6ab194e",
+        "current_sha256": "a118b99beebb6f6dcbf75c2bf5accca6ac1bb415225c33b43ea888333f9fedbb"
+      },
+      {
+        "path": "PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/GUARDIAN_CARD_SPEC_CURRENT_VERSION_V14.md",
+        "intake_sha256": "98a5660c64af61785cebecc1213902b10e67b7612c26c205e06350ca88dbc483",
+        "current_sha256": null
+      },
+      {
+        "path": "PRODUCT/APPROVED/HELP_SUPPORT_PAGE/RECORD/LOCK_RECORD.md",
+        "intake_sha256": "401dec85ffcc120dddd908cd953b53adf2a788256da391bbc6767b9bb4c42e9b",
+        "current_sha256": "0283fecd1372b5253cb6bbed0ad0388399cae3f0bcc845e0f869c656f49ad560"
+      },
+      {
+        "path": "PRODUCT/APPROVED/HELP_SUPPORT_PAGE/RECORD/HELP_SUPPORT_PAGE_SPEC_CURRENT_VERSION_V2.md",
+        "intake_sha256": "4340d07db15cf94b3cd6cc0a4c1491e2cc5f1cef544a3f95bb4ad77e3bccba88",
+        "current_sha256": null
+      },
+      {
+        "path": "PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V10.md",
+        "intake_sha256": "473af7fcb44aa290b3e9eecda91313a5b1e63aa0f2d5d330c8056954ba3b293a",
+        "current_sha256": null
+      },
+      {
+        "path": "PRODUCT/APPROVED/APP_COLOURS/RECORD/LOCK_RECORD.md",
+        "intake_sha256": "fba0f51313a5208bf4469696045273d30b94f796492335bcd2db73c521c7975a",
+        "current_sha256": "f68aafb504b90ee8bc1abea0d4220384411462d9f8e4342195dffe71801e649f"
+      },
+      {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/RECORD/LOCK_RECORD.md",
+        "intake_sha256": "f483d66468a4ab23528092f17128b070fa5caa598ad9424f754401e4d22c3a55",
+        "current_sha256": "960d3567eaa47713e0841f7e95e852f7b7ebe55b2a3d1c0e6c49494d7a109eef"
+      },
+      {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/RECORD/DESIGN_RULES_SPEC_CURRENT_VERSION_V1.md",
+        "intake_sha256": "f872a26222410f6dd7be9c27efbeae3dadd74b42b30b5cfba898fa5106047af9",
+        "current_sha256": null
+      },
+      {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_APP_WIDE.md",
+        "intake_sha256": "d0a2eaf04657030ee91727ec20202defc4adcf07e59c8505372c6abd0644fc42",
+        "current_sha256": "92e4017064bc1d698b6815116af7f33fea1f90f2516f799ecc463481da0d5252"
+      },
+      {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_PAGES.md",
+        "intake_sha256": "92d57b8aaba50ea0624f88f512a737ca32f9d95db93ad40c86512ef2f9441297",
+        "current_sha256": "7bbeeda3721dc670ce8c748493a227f7d8a58aea86dce12a4448ad4906f7dc16"
+      }
+    ],
+    "unrelated_index_exact": true,
+    "supplemental_build_files": 634,
+    "supplemental_build_changes": []
+  },
+  "snapshot_limit": "Initial snapshot included non-cache SOURCE files, selected SOURCE/build review subdirectories and REPORTS/EVIDENCE. Direct SOURCE/build text/image evidence hashes were supplemental after local runs; these eight suites have no capture/evidence writer.634 supplemental hashes verified unchanged; no before-run claim for those direct files.",
+  "supplemental_build_file_count": 634,
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,554 lines in 679 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,597 lines in 683 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "public_checks": {
+    "A": "PASS owned stdin/exact source committed range pre/post source push; evidence scan clean. Final evidence exact range pre/post push follows.",
+    "B": "8 source and3 evidence JSON files0hits; shared queue/tracker hits reviewed as exact inherited index lines",
+    "C": "none; no roadmap row finished",
+    "D": "none; no version change",
+    "E": "authored text neutral; existing case/app wording exact",
+    "F": "none; app behavior and run commands unchanged"
+  },
+  "source_publication": {
+    "commit": "4ba51e27504b7860b60a8d9358e49b9a8c8b55dd",
+    "pushed": true
+  },
+  "hosted_ci": {
+    "run_id": 46755535611,
+    "head_sha": "4ba51e27504b7860b60a8d9358e49b9a8c8b55dd",
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46755535611",
+    "required_conclusion": "success",
+    "required_jobs": [
+      {
+        "id": 143029926688,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143030302278,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "analyzer_issues": 0,
+    "analyzer_seconds": 30.3,
+    "passed": 49,
+    "skipped": 0,
+    "failed": 0,
+    "mode": "selected",
+    "assigned_suites": [
+      "test/account_advanced_lifetime_old_app_test.dart",
+      "test/account_advanced_lifetime_test.dart",
+      "test/account_context_model_old_app_test.dart",
+      "test/account_context_model_test.dart",
+      "test/account_essentials_artwork_old_app_test.dart",
+      "test/account_essentials_artwork_test.dart",
+      "test/app_shell_correctness_old_app_test.dart",
+      "test/app_shell_correctness_test.dart"
+    ],
+    "reporter_seen_suites": [
+      "test/account_advanced_lifetime_old_app_test.dart",
+      "test/account_context_model_old_app_test.dart",
+      "test/account_context_model_test.dart",
+      "test/account_essentials_artwork_old_app_test.dart",
+      "test/account_essentials_artwork_test.dart",
+      "test/app_shell_correctness_old_app_test.dart",
+      "test/app_shell_correctness_test.dart"
+    ],
+    "summary": "2026-12-01T22:05:55.6502746Z 00:07 +49: All tests passed!",
+    "comparison": "Previous green E6 selected565 suites and passed7206 with251 existing skips, including all8 T01 originals. Current existing selector selects8 modified/new suites representing exactly the4 split originals:49 cases before and after. Unchanged mixed original suites61 cases passed locally. Global totals differ due to selection; no equal-total claim.",
+    "report_only_audits": "Existing continue-on-error full-text audit jobs still running when required jobs passed; not a T01 gate under S44.",
+    "coverage_limit": "All8 assigned by actual hosted selected list;7 individually reporter-seen. Lifetime original has no individual reporter line; its1 case passed locally. Required hosted aggregate49pass includes full assigned list."
+  },
+  "full_failed_runs": 0,
+  "connectivity_failures": 0,
+  "written_refusal": "Other tests/slices/app/spec/design/master/golden/routes/live/device/download/SDK/guard/retirement and unrelated staging excluded. Concurrent external document edits preserved. No next line started.",
+  "startup": {
+    "start_pack_bytes_measured_replay": 21767,
+    "initial_output_tokens_tool_count": 5442,
+    "global_lessons_bytes": 25833
+  },
+  "raw_local_evidence": [
+    {
+      "path": "public_source.log",
+      "sha256": "290b186d95c239d9c028afce44668d1eb89c7b1e6ca0bace5ec961811c36ffa7"
+    },
+    {
+      "path": "analyze_final.log",
+      "sha256": "148954ebc0f72eb92f0c5a1d539460e69dfcf06a945059f3f8d6dcc59020dfaa"
+    },
+    {
+      "path": "final_command.json",
+      "sha256": "937837752a2924013434953f6b7c171271df5ce85172661935520d6f0a2b7a7d"
+    },
+    {
+      "path": "baseline.jsonl",
+      "sha256": "0b84e2308197893b05771107068fdcc6a7f0509d4ff1e72b7969665b7a1b3bde"
+    },
+    {
+      "path": "final.jsonl",
+      "sha256": "67c1939fd0362bf51dc36190ff07a9fe605f4401e53a163b5849caa13f5aabab"
+    },
+    {
+      "path": "baseline_result.json",
+      "sha256": "418e6645cb13685ba1e4935c277759e25083eb5d94419a0cb6d77284a1a04a64"
+    },
+    {
+      "path": "gitleaks_working.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "final_result.json",
+      "sha256": "160e04bceea83898304226c1f54bbcd355c4b37f0436cc4c0d057db5b65a1f95"
+    },
+    {
+      "path": "baseline_command.json",
+      "sha256": "ba0c6d3e07cd7b3fc72439675f136d91508bd5bc1689f52d6fd591e71f3cc322"
+    },
+    {
+      "path": "gitleaks_committed.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "gitleaks_post_push.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "hosted_final.json",
+      "sha256": "abfecc9b2493317d214a47eb7e96e3b978d2c3e6cccc2a7577e12a91ec1b365c"
+    },
+    {
+      "path": "prior_hosted.json",
+      "sha256": "28f9b3fb9a17cfb8ac9a74eb2b77cbef1878b9eaa1b2747262e01bbabf8080a9"
+    },
+    {
+      "path": "preservation_final.json",
+      "sha256": "6666a5a4c3cd89ee0a3440115a38b44fc7907bbdfde5d3e643b528b9b5041ccf"
+    }
+  ],
+  "independent_evidence_review": "PASS draft before evidence staging:62 exact declarations/110 runtime/26 moved/84 retained;11 raw hashes; snapshot-limit wording corrected; final hosted data reviewed separately.",
+  "hosted_previous": {
+    "run_id": 46658770172,
+    "head_sha": "264fede09eb5dccc000bb4f2049663395dc8074c",
+    "totals": {
+      "passed": 7206,
+      "existing_skipped": 251
+    },
+    "jobs": [
+      {
+        "job_id": 142683317426,
+        "mode": "selected",
+        "selected_suite_count": 565,
+        "shard": 1,
+        "assigned_suite_count": 188,
+        "t01_assigned": [
+          "test/account_advanced_no_client_test.dart",
+          "test/account_essentials_artwork_test.dart"
+        ],
+        "summary": "2026-12-01T13:50:23.7242786Z 06:26 +2203 ~78: All tests passed!"
+      },
+      {
+        "job_id": 142683317447,
+        "mode": "selected",
+        "selected_suite_count": 565,
+        "shard": 2,
+        "assigned_suite_count": 188,
+        "t01_assigned": [
+          "test/account_context_authority_test.dart",
+          "test/app_shell_correctness_test.dart",
+          "test/auth_gate_recovery_test.dart"
+        ],
+        "summary": "2026-12-01T13:57:56.0863197Z 07:20 +2344 ~76: All tests passed!"
+      },
+      {
+        "job_id": 142683317507,
+        "mode": "selected",
+        "selected_suite_count": 565,
+        "shard": 0,
+        "assigned_suite_count": 189,
+        "t01_assigned": [
+          "test/account_advanced_lifetime_test.dart",
+          "test/account_context_model_test.dart",
+          "test/back_navigation_manual_hosts_test.dart"
+        ],
+        "summary": "2026-12-01T13:59:39.3403301Z 09:23 +2659 ~97: All tests passed!"
+      }
+    ]
+  },
+  "hosted_expected_selection": {
+    "mode": "selected",
+    "tests": [
+      "test/account_advanced_lifetime_old_app_test.dart",
+      "test/account_advanced_lifetime_test.dart",
+      "test/account_context_model_old_app_test.dart",
+      "test/account_context_model_test.dart",
+      "test/account_essentials_artwork_old_app_test.dart",
+      "test/account_essentials_artwork_test.dart",
+      "test/app_shell_correctness_old_app_test.dart",
+      "test/app_shell_correctness_test.dart"
+    ]
+  },
+  "independent_final_evidence_review": "PASS before staging: independent plugin-hosted log verification49pass/8assigned/7reporter, analyzer0; counts/body/setup/receipts/index exact; required snapshot/coverage caveats explicit. Root additionally checked all14 raw local hashes.",
+  "raw_local_store": "Task-local work directory; raw stdout is retained locally, only hashes published.",
+  "working_receipt_reverse_proof": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "reverse_edits_hash_exact": true
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "reverse_edits_hash_exact": true
+    }
+  ],
+  "working_receipts": "Only row167 status/date/result and one code-size history row; existing staged versions untouched, excluded from scoped commits.",
+  "public_B_receipt_hits_review": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "line": 169,
+      "kind": "money",
+      "inherited_exact_index_line": true,
+      "line_sha256": "2ed72c4d09429e75f88da743b4398c2d4af8d3f24bf9f0d886d6904488a23cd1"
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 487,
+      "kind": "money",
+      "inherited_exact_index_line": true,
+      "line_sha256": "8a76e208024d0eb0cf036a77b00943fd52f0195ccb882105619e84390555e3bd"
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 631,
+      "kind": "money",
+      "inherited_exact_index_line": true,
+      "line_sha256": "3cec020c941fa22655931fe30857b868f4d559a0b68fc32b24cb75dd95f4b835"
+    }
+  ]
+}
