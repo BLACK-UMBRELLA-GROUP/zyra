@@ -22,6 +22,7 @@ import 'package:zyra/dev/zyra_draft_compatibility_presentation.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_access_store.dart';
 import 'package:zyra/dev/zyra_family_introduction_preview.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
+import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_pause_private_preview.dart';
 import 'package:zyra/dev/zyra_first_tour_overlay.dart';
 import 'package:zyra/dev/zyra_first_tour_steps.dart';
@@ -57,6 +58,9 @@ import 'package:zyra/dev/zyra_developer_inactivity_email.dart';
 import 'package:zyra/widgets/zyra_account_session_host.dart';
 import 'package:zyra/widgets/zyra_app_lock_gate.dart';
 import 'support/zyra_rendered_text_contrast.dart';
+import 'visual/baseline_capture_support.dart' show BaselineHarness;
+import 'support/received_request_fixture.dart';
+import 'package:crypto/crypto.dart';
 
 const _owner = ZyraInternalFounderPolicy.approvedFounderUserId;
 const _project = ZyraInternalFounderPolicy.approvedSupabaseUrl;
@@ -65,6 +69,8 @@ const _captureRoot = ValueKey('line96-capture');
 const _captures = String.fromEnvironment('ZYRA_LINE96_CAPTURE_DIR');
 const _signupCaptures = String.fromEnvironment('ZYRA_LINE121_SHELL_OUTPUT');
 const _line127TextAudit = bool.fromEnvironment('ZYRA_LINE127_TEXT_AUDIT');
+const _line155Capture = bool.fromEnvironment('ZYRA_LINE155_CAPTURE');
+const _line155Output = 'build/line155';
 
 Finder _key(String key) => find.byKey(ValueKey(key));
 
@@ -228,6 +234,9 @@ void main() {
   Future<GlobalKey<NavigatorState>> mount(
     WidgetTester tester, {
     Widget? homeOverride,
+    Size size = const Size(430, 932),
+    double textScale = 1,
+    bool productionTheme = false,
   }) async {
     final home = (await tester.runAsync(() async {
       debugDefaultTargetPlatformOverride = TargetPlatform.linux;
@@ -238,14 +247,14 @@ void main() {
       }
     }))!;
     final navigator = GlobalKey<NavigatorState>();
-    tester.view.physicalSize = const Size(430, 932);
+    tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
     await tester.pumpWidget(
       Builder(
         builder: (context) {
-          final source = _signupCaptures.isEmpty
+          final source = _signupCaptures.isEmpty && !productionTheme
               ? null
               : const ZyraApp().build(context) as ListenableBuilder;
           final app = source?.builder(context, null) as MaterialApp?;
@@ -263,6 +272,7 @@ void main() {
                       padding: const EdgeInsets.only(top: 59, bottom: 34),
                       viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
                       disableAnimations: true,
+                      textScaler: TextScaler.linear(textScale),
                     ),
                     child: RepaintBoundary(key: _captureRoot, child: child!),
                   ),
@@ -2328,4 +2338,455 @@ void main() {
       await dispose(tester);
     },
   );
+
+  ViewRequestDraftModel line155Model(int count, {bool basic = false}) {
+    final model = ReceivedRequestFixture(
+      capacity: basic ? 1 : 3,
+      clock: () => DateTime.utc(2026, 12, 1, 14),
+    );
+    if (count > 0) expect(model.seedJourneys(count), isTrue);
+    if (count > 0) {
+      const id = 'draft-sara';
+      void advance() {
+        expect(model.chooseStageContinue(id), isTrue);
+        expect(model.simulatePeerStageContinue(id), isTrue);
+        expect(model.advanceStage(id), isTrue);
+      }
+
+      expect(model.sendSalam(id), isTrue);
+      expect(model.simulatePeerSalam(id), isTrue);
+      advance();
+      expect(model.chooseCompatibilityReveal(id), isTrue);
+      expect(model.simulatePeerCompatibilityReveal(id), isTrue);
+      advance();
+      advance();
+    }
+    return model;
+  }
+
+  ZyraOneJourneyTab line155Tab(WidgetTester tester) =>
+      tester.widget<ZyraOneJourneyTab>(find.byType(ZyraOneJourneyTab));
+
+  Future<void> line155Frame(
+    WidgetTester tester,
+    String name,
+    Size size,
+    double scale,
+  ) async {
+    final oldShadows = debugDisableShadows;
+    debugDisableShadows = false;
+    try {
+      await tester.pump(const Duration(milliseconds: 2600));
+      await settle(tester);
+      final imageReadiness = BaselineHarness(
+        tester,
+        group: 'line155',
+        outputRoot: _line155Output,
+        evidenceRoot: _line155Output,
+        logicalSize: size,
+        textScale: scale,
+        devicePixelRatio: 1,
+      );
+      await imageReadiness.prepareRasterFrame();
+      final boundary = tester.renderObject<RenderRepaintBoundary>(
+        find.byKey(_captureRoot),
+      );
+      final result = await auditZyraRenderedText(
+        tester,
+        boundary,
+        prepareBeforeCapture: imageReadiness.prepareRasterFrame,
+      );
+      expect(result.failures, isEmpty, reason: '$name ${result.failures}');
+      expect(result.runs, greaterThan(0));
+      expect(result.paintedPixels, greaterThan(0));
+      final geometry = <String, Object?>{};
+      for (final key in [
+        'journey_tab_card',
+        'journey_tab_continue',
+        'journey_tab_upsell',
+        'journey_tab_plans',
+        'compact-nav-surface',
+      ]) {
+        if (_key(key).evaluate().length == 1) {
+          final rect = tester.getRect(_key(key));
+          geometry[key] = [rect.left, rect.top, rect.width, rect.height];
+        }
+      }
+      String? pngHash;
+      if (_line155Capture) {
+        void repaint(RenderObject node) {
+          node.visitChildren(repaint);
+          node.markNeedsPaint();
+        }
+
+        repaint(boundary);
+        await tester.pump();
+        await tester.runAsync(() async {
+          final image = await boundary.toImage(pixelRatio: 3);
+          try {
+            final data = await image.toByteData(format: ui.ImageByteFormat.png);
+            final bytes = data!.buffer.asUint8List();
+            final png = File('$_line155Output/screens/$name.png');
+            await png.parent.create(recursive: true);
+            await png.writeAsBytes(bytes);
+            pngHash = sha256.convert(await png.readAsBytes()).toString();
+          } finally {
+            image.dispose();
+          }
+        });
+      }
+      await tester.runAsync(() async {
+        final report = File('$_line155Output/audit/$name.json');
+        await report.parent.create(recursive: true);
+        await report.writeAsString(
+          jsonEncode({
+            'name': name,
+            'source':
+                'Actual admitted Founder preview shell and Developer panel',
+            'logical_size': [size.width, size.height],
+            'text_scale': scale,
+            'geometry': geometry,
+            'audit': result.toJson(),
+            'png_sha256': pngHash,
+          }),
+        );
+      });
+      expect(tester.takeException(), isNull);
+    } finally {
+      debugDisableShadows = oldShadows;
+    }
+  }
+
+  Future<void> line155EnterJourney(
+    WidgetTester tester,
+    ViewRequestDraftModel model, {
+    Size size = const Size(430, 932),
+    double scale = 1,
+    ValueChanged<ZyraPreviewNavigationCheckpoint>? onCheckpoint,
+  }) async {
+    await mount(
+      tester,
+      homeOverride: previewHome(model: model, onCheckpoint: onCheckpoint),
+      size: size,
+      textScale: scale,
+      productionTheme: true,
+    );
+    // Enter through the real shell navigation instead of mounting the tab.
+    await previewTab(tester, 1);
+    expect(find.byType(ZyraOneJourneyTab), findsOneWidget);
+  }
+
+  void line155Targets(WidgetTester tester, String id) {
+    final action = _key('journey_tab_continue');
+    for (final key in ['journey_tab_continue', 'draft_journey_options_$id']) {
+      final size = tester.getSize(_key(key));
+      expect(size.width, greaterThanOrEqualTo(44), reason: key);
+      expect(size.height, greaterThanOrEqualTo(44), reason: key);
+    }
+    // PF-17's shared default button keeps its locked height and ivory,
+    // gold-outline, regular espresso appearance on this Journey surface.
+    expect(tester.getSize(action).height, closeTo(52, .02));
+    final material = tester.widget<Material>(
+      find.ancestor(of: action, matching: find.byType(Material)).first,
+    );
+    expect(material.color, const Color(0xFFFBF7F0));
+    expect(material.borderRadius, BorderRadius.circular(999));
+    final ink = tester.widget<Ink>(
+      find.ancestor(of: action, matching: find.byType(Ink)).first,
+    );
+    final outline = (ink.decoration! as BoxDecoration).border! as Border;
+    expect(outline.top.width, 1);
+    expect(outline.top.color, const Color(0xFFA9792E).withValues(alpha: .6));
+    final actionText = tester.widget<Text>(
+      find.descendant(of: action, matching: find.text('Continue Journey')),
+    );
+    expect(actionText.style!.color, const Color(0xFF2B2420));
+    expect(actionText.style!.fontWeight, FontWeight.w400);
+    final shadow = find.ancestor(
+      of: action,
+      matching: find.byWidgetPredicate(
+        (widget) =>
+            widget is DecoratedBox &&
+            widget.decoration is BoxDecoration &&
+            ((widget.decoration as BoxDecoration).boxShadow ?? []).any(
+              (shadow) =>
+                  shadow.color == const Color.fromRGBO(62, 46, 30, .08) &&
+                  shadow.offset == const Offset(0, 6) &&
+                  shadow.blurRadius == 16,
+            ),
+      ),
+    );
+    expect(shadow, findsOneWidget);
+
+    // PF-18 places the ONE pill on its own centered line, leaving the
+    // whole name its full width regardless of the viewer's membership.
+    final card = line155Tab(
+      tester,
+    ).journeys.singleWhere((card) => card.id == id);
+    final person = _key('journey_tab_person_$id');
+    final name = find.descendant(
+      of: person,
+      matching: find.byWidgetPredicate(
+        (widget) =>
+            widget is Text &&
+            (widget.data == card.displayName ||
+                widget.semanticsLabel == card.displayName),
+      ),
+    );
+    expect(name, findsOneWidget);
+    final personBounds = tester.getRect(person);
+    final nameBounds = tester.getRect(name);
+    expect(nameBounds.center.dx, closeTo(personBounds.center.dx, .02));
+    final pill = _key('journey_tab_one_$id');
+    expect(pill, card.seekerOne ? findsOneWidget : findsNothing);
+    if (card.seekerOne) {
+      final pillBounds = tester.getRect(pill);
+      expect(pillBounds.center.dx, closeTo(nameBounds.center.dx, .02));
+      expect(pillBounds.top - nameBounds.bottom, closeTo(7, .02));
+      final container = tester.widget<Container>(pill);
+      expect(
+        container.padding,
+        const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      );
+      final border = (container.decoration! as BoxDecoration).border! as Border;
+      expect(border.top.width, 1);
+      expect(border.top.color, const Color(0xFFA9792E).withValues(alpha: .6));
+      final label = tester.widget<Text>(
+        find.descendant(of: pill, matching: find.text('ONE')),
+      );
+      expect(label.style!.fontSize, 11);
+      expect(label.style!.letterSpacing, 1);
+      expect(label.style!.color, const Color(0xFF845F24));
+    }
+    expect(find.byType(ZyraJourneyPhotoCard), findsNothing);
+    expect(_key('journey_tab_previous'), findsNothing);
+    expect(_key('journey_tab_next'), findsNothing);
+  }
+
+  Future<void> line155StateFrames(
+    WidgetTester tester,
+    String name,
+    Size size,
+    double scale,
+  ) async {
+    await line155Frame(tester, name, size, scale);
+    final positions = tester
+        .stateList<ScrollableState>(
+          find.descendant(
+            of: find.byType(ZyraOneJourneyTab),
+            matching: find.byType(Scrollable),
+          ),
+        )
+        .where((state) => state.position.axis == Axis.vertical)
+        .map((state) => (state.position, state.position.pixels))
+        .toList();
+    bool contained(Rect viewport, Rect target) =>
+        target.top >= viewport.top - .02 &&
+        target.bottom <= viewport.bottom + .02;
+    Future<void> reveal(Finder action, Finder viewport, String suffix) async {
+      final frame = tester.getRect(viewport);
+      if (contained(frame, tester.getRect(action)) &&
+          action.hitTestable().evaluate().isNotEmpty) {
+        return;
+      }
+      await tester.ensureVisible(action);
+      await settle(tester);
+      final shown = tester.getRect(action);
+      expect(shown.width, greaterThanOrEqualTo(44));
+      expect(shown.height, greaterThanOrEqualTo(44));
+      expect(
+        contained(frame, shown),
+        isTrue,
+        reason: '$name $suffix action fits its bounded viewport.',
+      );
+      expect(action.hitTestable(), findsOneWidget);
+      expect(tester.getRect(viewport), frame);
+      await line155Frame(tester, '${name}_$suffix', size, scale);
+    }
+
+    try {
+      final action = _key('journey_tab_continue');
+      if (action.evaluate().isNotEmpty) {
+        await reveal(action, _key('journey_tab_card'), 'actions');
+      }
+      final plans = _key('journey_tab_plans');
+      if (plans.evaluate().isNotEmpty) {
+        await reveal(plans, _key('journey_tab_upsell'), 'plans');
+      }
+    } finally {
+      for (final (position, pixels) in positions) {
+        position.jumpTo(pixels);
+      }
+      await tester.pump();
+    }
+  }
+
+  for (final size in [const Size(375, 812), const Size(430, 932)]) {
+    for (final scale in [1.0, 1.3]) {
+      testWidgets('LINE155 B ${size.width.toInt()} @$scale fit and text', (
+        tester,
+      ) async {
+        plan = 'seeker_premium';
+        final suffix = '${size.width.toInt()}_${(scale * 10).round()}';
+        await line155EnterJourney(
+          tester,
+          line155Model(2),
+          size: size,
+          scale: scale,
+        );
+        expect(line155Tab(tester).journeys, hasLength(2));
+        line155Targets(tester, 'draft-sara');
+        await line155StateFrames(tester, 'j02_sara_$suffix', size, scale);
+        await tap(tester, _key('journey_tab_dot_target_1'));
+        expect(line155Tab(tester).index, 1);
+        line155Targets(tester, 'draft-aisha');
+        await line155StateFrames(tester, 'j03_aisha_$suffix', size, scale);
+        await tap(tester, _key('journey_tab_dot_target_2'));
+        expect(find.text('Free place'), findsOneWidget);
+        expect(_key('journey_tab_continue'), findsNothing);
+        expect(_key('draft_journey_options_draft-aisha'), findsNothing);
+        expect(
+          tester.getSize(_key('journey_tab_browse')).height,
+          greaterThanOrEqualTo(44),
+        );
+        await line155StateFrames(tester, 'j04_free_$suffix', size, scale);
+        await dispose(tester);
+
+        final three = line155Model(3);
+        const maryam = 'draft-maryam';
+        expect(three.sendSalam(maryam), isTrue);
+        expect(three.simulatePeerSalam(maryam), isTrue);
+        expect(three.chooseStageContinue(maryam), isTrue);
+        expect(three.simulatePeerStageContinue(maryam), isTrue);
+        expect(three.advanceStage(maryam), isTrue);
+        expect(three.chooseCompatibilityReveal(maryam), isTrue);
+        await line155EnterJourney(tester, three, size: size, scale: scale);
+        await tap(tester, _key('journey_tab_dot_target_2'));
+        line155Targets(tester, maryam);
+        await line155StateFrames(tester, 'j05_maryam_$suffix', size, scale);
+        await dispose(tester);
+
+        plan = 'seeker_basic';
+        await line155EnterJourney(
+          tester,
+          line155Model(1, basic: true),
+          size: size,
+          scale: scale,
+        );
+        expect(line155Tab(tester).capacity, 1);
+        expect(_key('journey_tab_upsell'), findsOneWidget);
+        line155Targets(tester, 'draft-sara');
+        await line155StateFrames(tester, 'j07_basic_$suffix', size, scale);
+        await dispose(tester);
+      });
+    }
+  }
+
+  testWidgets('LINE155 B keeps One capacity and free Browse; Basic 0/1', (
+    tester,
+  ) async {
+    for (final basic in [false, true]) {
+      for (final count in basic ? [0, 1] : [1, 2, 3]) {
+        plan = basic ? 'seeker_basic' : 'seeker_premium';
+        await line155EnterJourney(tester, line155Model(count, basic: basic));
+        final reader = line155Tab(tester);
+        expect(reader.capacity, basic ? 1 : 3);
+        expect(reader.journeys, hasLength(count));
+        expect(
+          _key('journey_tab_upsell'),
+          basic ? findsOneWidget : findsNothing,
+        );
+        if (count == 0) {
+          expect(_key('journey_tab_empty_title'), findsOneWidget);
+          expect(_key('journey_tab_dot_target_0'), findsNothing);
+        } else {
+          for (var index = 0; index < (basic ? 1 : 3); index++) {
+            await tap(tester, _key('journey_tab_dot_target_$index'));
+            expect(line155Tab(tester).index, index);
+          }
+        }
+        if (!basic && count < 3) {
+          await tap(tester, _key('journey_tab_dot_target_$count'));
+          await tap(tester, _key('journey_tab_browse'));
+          expect(find.byType(ZyraOneJourneyTab), findsNothing);
+        }
+        await dispose(tester);
+        ZyraDeveloperSamples.instance.clear();
+      }
+    }
+  });
+
+  testWidgets(
+    'LINE155 B exact Continue and options follow current person only',
+    (tester) async {
+      plan = 'seeker_premium';
+      ZyraPreviewNavigationCheckpoint? checkpoint;
+      await line155EnterJourney(
+        tester,
+        line155Model(3),
+        onCheckpoint: (value) => checkpoint = value,
+      );
+      final oldSara = line155Tab(tester);
+      await tap(tester, _key('journey_tab_dot_target_2'));
+      oldSara.onContinue();
+      oldSara.onOptions();
+      await settle(tester);
+      expect(checkpoint!.pages, isEmpty);
+      expect(checkpoint!.journeyPlaceIndex, 2);
+      await tap(tester, _key('journey_tab_continue'));
+      expect(checkpoint!.pages.last, 'journey');
+      expect(checkpoint!.personId, 'draft-maryam');
+      await tester.binding.handlePopRoute();
+      await settle(tester);
+      final returnedMaryam = line155Tab(tester);
+      await tap(tester, _key('journey_tab_dot_target_1'));
+      returnedMaryam.onContinue();
+      returnedMaryam.onOptions();
+      await settle(tester);
+      expect(checkpoint!.pages, isEmpty);
+      expect(checkpoint!.journeyPlaceIndex, 1);
+      await tap(tester, _key('draft_journey_options_draft-aisha'));
+      expect(checkpoint!.pages.last, 'journey_options');
+      expect(checkpoint!.personId, 'draft-aisha');
+      await tester.binding.handlePopRoute();
+      await settle(tester);
+      oldSara.onContinue();
+      oldSara.onOptions();
+      await settle(tester);
+      expect(checkpoint!.pages, isEmpty);
+      await tap(tester, _key('journey_tab_continue'));
+      expect(checkpoint!.pages.last, 'journey');
+      expect(checkpoint!.personId, 'draft-aisha');
+      await dispose(tester);
+    },
+  );
+
+  testWidgets('LINE155 has no layout selector in any role or after Clear', (
+    tester,
+  ) async {
+    plan = 'seeker_premium';
+    await line155EnterJourney(tester, line155Model(2));
+    final seeker = line155Tab(tester);
+    await tap(tester, _key('dev_page_title'));
+    for (final role in [0, 1, 2, 3]) {
+      await tap(tester, _key('dev_view_as_$role'));
+      expect(find.text('Journey page design'), findsNothing);
+      for (var design = 0; design < 4; design++) {
+        expect(_key('dev_journey_page_design_$design'), findsNothing);
+      }
+    }
+    await tap(tester, _key('dev_done'));
+    expect(find.byType(ZyraOneJourneyTab), findsNothing);
+    seeker.onContinue();
+    seeker.onOptions();
+    await settle(tester);
+    expect(find.byType(ZyraOneJourneyTab), findsNothing);
+    await tap(tester, _key('dev_page_title'));
+    await tap(tester, _key('dev_clear'));
+    expect(find.text('Journey page design'), findsNothing);
+    await tap(tester, _key('dev_done'));
+    await previewTab(tester, 1);
+    expect(find.byType(ZyraOneJourneyTab), findsOneWidget);
+    await dispose(tester);
+  });
 }

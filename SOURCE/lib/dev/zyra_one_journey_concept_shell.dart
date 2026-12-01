@@ -4692,6 +4692,10 @@ class _ZyraOneJourneyConceptShellState
           ZyraJourneyTabCard(
             id: p.id,
             firstName: p.firstName,
+            fullName: '${p.firstName} ${p.surname}'.trim(),
+            age: p.age,
+            location: p.city,
+            seekerOne: p.seekerOne,
             details: '${p.age} · ${p.city}',
             stageNumber: _model.stateFor(p.id) == DraftJourneyState.preparing
                 ? 0

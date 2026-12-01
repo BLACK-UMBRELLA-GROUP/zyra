@@ -313,7 +313,7 @@ ScrollPosition? _outerPosition(WidgetTester t, String screen) {
 Finder? _lastSurface(String screen, bool basic) => switch (screen) {
   'Profiles' => _fixedCard(screen),
   'Journey' || 'Journey — free place' => _key(
-    basic ? 'journey_tab_upsell' : 'concept_request_row_surface',
+    basic ? 'journey_tab_upsell' : 'journey_tab_card',
   ),
   'Journey options' => _key('journey_options_actions_card_draft-sara'),
   'My ZYRA' || 'My ZYRA — activity' =>
@@ -497,7 +497,34 @@ Map<String, double> _verifySpacing(
         _key('journey_tab_dot_0'),
         card: card,
       );
-      gap('card to pill', card, _key('concept_request_row_surface'), 12);
+      // PF-21: Continue/Browse now belongs inside the default B card.
+      expect(_key('concept_request_row_surface'), findsNothing);
+      final action = _key('journey_tab_continue').evaluate().isNotEmpty
+          ? _key('journey_tab_continue')
+          : _key('journey_tab_browse');
+      final actionBounds = box(action);
+      final cardBounds = box(card);
+      expect(actionBounds.width, greaterThanOrEqualTo(44));
+      expect(actionBounds.height, greaterThanOrEqualTo(44));
+      expect(actionBounds.top, greaterThanOrEqualTo(cardBounds.top));
+      if (actionBounds.bottom > cardBounds.bottom) {
+        // The action remains inside the card's clipped scroll content. At
+        // Larger Text, its scroll range must be enough to bring it fully up.
+        final scroll = t
+            .stateList<ScrollableState>(
+              find.ancestor(of: action, matching: find.byType(Scrollable)),
+            )
+            .firstWhere((state) => state.position.axis == Axis.vertical);
+        final remaining =
+            scroll.position.maxScrollExtent - scroll.position.pixels;
+        expect(remaining, greaterThan(0));
+        expect(
+          actionBounds.bottom - remaining,
+          lessThanOrEqualTo(cardBounds.bottom + .02),
+        );
+      } else {
+        expect(actionBounds.bottom, lessThanOrEqualTo(cardBounds.bottom));
+      }
     case 'Journey options':
       final cards = [
         for (final group in ['main', 'guardians', 'actions'])
@@ -725,6 +752,39 @@ void main() {
                 guardian: guardian,
                 basic: basic,
               );
+              if (screen == 'Journey' || screen == 'Journey — free place') {
+                final card = _key('journey_tab_card');
+                final frame = t.getRect(card);
+                final action =
+                    _key('journey_tab_continue').evaluate().isNotEmpty
+                    ? _key('journey_tab_continue')
+                    : _key('journey_tab_browse');
+                final positions = t
+                    .stateList<ScrollableState>(
+                      find.descendant(
+                        of: card,
+                        matching: find.byType(Scrollable),
+                      ),
+                    )
+                    .where((state) => state.position.axis == Axis.vertical)
+                    .map((state) => (state.position, state.position.pixels))
+                    .toList();
+                await t.ensureVisible(action);
+                await t.pump();
+                expect(
+                  action.hitTestable(),
+                  findsOneWidget,
+                  reason: '$screen action is reachable in the bounded card.',
+                );
+                final shown = t.getRect(action);
+                expect(shown.top, greaterThanOrEqualTo(frame.top - .02));
+                expect(shown.bottom, lessThanOrEqualTo(frame.bottom + .02));
+                expect(t.getRect(card), frame);
+                for (final (position, pixels) in positions) {
+                  position.jumpTo(pixels);
+                }
+                await t.pump();
+              }
               final capture = _captureRoot.isNotEmpty;
               final start = capture ? inspectTree(t) : null;
               final max = capture
@@ -826,6 +886,8 @@ void main() {
                   .where((s) => s.maxScrollExtent > .01)
                   .firstOrNull;
               if ((large ||
+                      screen == 'Journey' ||
+                      screen == 'Journey — free place' ||
                       (compact &&
                           (screen == 'Profiles' ||
                               screen == 'Seekers' ||

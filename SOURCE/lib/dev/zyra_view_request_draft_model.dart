@@ -76,6 +76,7 @@ class DraftProfile {
     this.nationalityCode,
     this.ethnicityCode,
     this.verified = true,
+    this.seekerOne = true,
     this.sampleLatitude,
     this.sampleLongitude,
   });
@@ -89,6 +90,7 @@ class DraftProfile {
   final String? nationalityCode;
   final String? ethnicityCode;
   final bool verified;
+  final bool seekerOne;
   final double? sampleLatitude;
   final double? sampleLongitude;
 }
@@ -125,6 +127,7 @@ const List<DraftProfile> draftProfiles = [
   DraftProfile(
     id: 'draft-aisha',
     firstName: 'Aisha',
+    seekerOne: false,
     surname: 'Khan',
     age: 29,
     city: 'London',

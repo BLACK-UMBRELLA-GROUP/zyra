@@ -438,10 +438,25 @@ void main() {
             );
           }
           await _mount(tester, size, scale, child);
-          await _proof(
-            tester,
-            '$scene ${size.width.toInt()}x${size.height.toInt()}@$scale',
-          );
+          if (scene.startsWith('Seeker')) {
+            // PF-21 default B replaces the full-bleed Seeker photo. White
+            // photos no longer sit behind any Journey text.
+            expect(find.byType(ZyraPhotoTextFade), findsNothing);
+            expect(find.text('Sara'), findsOneWidget);
+            final result = await auditZyraRenderedText(
+              tester,
+              tester.renderObject<RenderRepaintBoundary>(
+                find.byKey(_boundary),
+              ),
+            );
+            expect(result.failures, isEmpty);
+            expect(result.runs, greaterThan(0));
+          } else {
+            await _proof(
+              tester,
+              '$scene ${size.width.toInt()}x${size.height.toInt()}@$scale',
+            );
+          }
         });
       }
     }

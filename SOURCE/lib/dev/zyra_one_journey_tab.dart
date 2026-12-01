@@ -35,12 +35,26 @@ class ZyraJourneyTabCard {
     required this.nextStep,
     this.photo,
     this.unavailable = false,
+    this.fullName,
+    this.age,
+    this.location,
+    this.seekerOne = false,
   });
 
   final String id, firstName, details, stageLabel, nextStep;
   final int stageNumber;
   final ImageProvider? photo;
   final bool unavailable;
+  final String? fullName, location;
+  final int? age;
+  final bool seekerOne;
+
+  String get displayName =>
+      fullName?.trim().isNotEmpty == true ? fullName!.trim() : firstName;
+  String get displayAge => age != null ? '$age' : details.split(' · ').first;
+  String get displayLocation =>
+      location ??
+      (details.contains(' · ') ? details.split(' · ').skip(1).join(' · ') : '');
 }
 
 /// The LOCK 13 photo surface, reused by Guardian Journeys (LOCK 8 V5).
@@ -288,59 +302,97 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
     ),
   );
 
-  Widget _freePlace(bool Function() current) => _DashedJourneySurface(
-    child: LayoutBuilder(
-      builder: (context, constraints) => ZyraShadowScrollView(
-        key: const ValueKey('journey_tab_free_scroll'),
-        physics: _fixedCardPhysics(context),
-        child: ConstrainedBox(
-          constraints: BoxConstraints(minHeight: constraints.maxHeight),
-          child: Padding(
-            padding: const EdgeInsets.all(18),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                CustomPaint(
-                  painter: _JourneyDashedBorder(
-                    color: ZyraColors.journeyGold.withValues(alpha: .65),
-                    radius: 24,
-                  ),
-                  child: const SizedBox.square(
-                    dimension: 48,
-                    child: Center(
-                      child: Icon(
-                        Icons.add,
-                        size: 26,
-                        color: ZyraColors.journeyGold,
-                      ),
+  Widget _freePlace(
+    bool Function() current, {
+    int page = 0,
+  }) => _DashedJourneySurface(
+    key: ValueKey('journey_tab_free_$page'),
+    freePlace: true,
+    child: Material(
+      color: Colors.transparent,
+      child: InkWell(
+        key: const ValueKey('journey_tab_browse'),
+        borderRadius: BorderRadius.circular(22),
+        onTap: ZyraTapFeedback.onTap(context, widget.onBrowse, canAct: current),
+        child: Padding(
+          padding: const EdgeInsets.all(14),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              CustomPaint(
+                painter: _JourneyDashedBorder(
+                  color: ZyraColors.journeyGold.withValues(alpha: .6),
+                  radius: 32,
+                  strokeWidth: 1.5,
+                ),
+                child: SizedBox.square(
+                  dimension: 64,
+                  child: Center(
+                    child: Icon(
+                      Icons.add,
+                      size: 26,
+                      color: ZyraColors.journeyGold,
                     ),
                   ),
                 ),
-                const SizedBox(height: 10),
-                Text('Free place', style: ZyraText.body(size: 15)),
-                const SizedBox(height: 6),
-                Text(
-                  'When you and someone both agree, your Journey starts here.',
-                  textAlign: TextAlign.center,
-                  style: ZyraText.body(size: 12, color: ZyraColors.ink(.65)),
-                ),
-                const SizedBox(height: 14),
-                SizedBox(
-                  width: 140,
-                  child: _button(
-                    key: 'journey_tab_browse',
-                    label: 'Browse profiles',
-                    action: widget.onBrowse,
-                    current: current,
-                    outline: true,
-                  ),
-                ),
-              ],
-            ),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                'Free place',
+                textAlign: TextAlign.center,
+                style: ZyraText.heading(size: 18),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                'Find someone in Profiles',
+                textAlign: TextAlign.center,
+                style: ZyraText.body(size: 12, color: ZyraColors.secondaryText),
+              ),
+            ],
           ),
         ),
       ),
     ),
+  );
+
+  Widget _continueButton(ZyraJourneyTabCard card, bool Function() current) =>
+      zyraProfilesPill(
+        key: const ValueKey('journey_tab_continue'),
+        label: 'Continue Journey',
+        minimumHeight: 52,
+        primary: true,
+        defaultAppearance: true,
+        onTap: () {
+          if (current()) widget.onContinue();
+        },
+      );
+
+  Widget _unavailable(
+    ZyraJourneyTabCard card,
+    bool Function() current,
+  ) => Column(
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      const ZyraJourneyIcon(size: 64, color: ZyraColors.secondaryText),
+      const SizedBox(height: 12),
+      Text('User not found', style: ZyraText.heading(size: 24)),
+      const SizedBox(height: 8),
+      Text(
+        'This Journey place is retained. The profile and conversation are unavailable.',
+        textAlign: TextAlign.center,
+        style: ZyraText.body(color: ZyraColors.secondaryText),
+      ),
+      if (widget.onEndUnavailable != null) ...[
+        const SizedBox(height: 12),
+        _button(
+          key: 'journey_tab_end_unavailable',
+          label: 'End Journey',
+          action: widget.onEndUnavailable!,
+          current: current,
+          color: ZyraColors.dangerText,
+        ),
+      ],
+    ],
   );
 
   Widget _journey(
@@ -354,77 +406,76 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
         : 'Journey with ${card.firstName}, ${card.stageNumber > 0 ? 'stage ${card.stageNumber} of 8, ' : ''}'
               '${card.stageLabel}, ${card.nextStep.replaceAll(' · ', ' ')}, '
               '${index + 1} of ${widget.capacity}',
-    excludeSemantics: !card.unavailable,
-    child: ZyraJourneyPhotoCard(
+    child: _JourneyIvorySurface(
       surfaceKey: ValueKey('journey_tab_person_${card.id}'),
-      scrollKey: ValueKey('journey_tab_overlay_scroll_${card.id}'),
-      photo: card.unavailable ? null : card.photo,
-      children: [
-        if (!card.unavailable)
-          Text(
-            card.stageNumber > 0
-                ? 'Stage ${card.stageNumber} of 8 · ${card.stageLabel}'
-                : card.stageLabel,
-            style: ZyraText.body(size: 12.5, color: Colors.white),
-          ),
-        const SizedBox(height: 6),
-        Text(
-          card.unavailable ? 'User not found' : card.firstName,
-          style: ZyraText.heading(size: 30, color: Colors.white),
-        ),
-        if (card.unavailable) ...[
-          const SizedBox(height: 8),
-          Text(
-            'This Journey place is retained. The profile and conversation are unavailable.',
-            style: ZyraText.body(color: Colors.white.withValues(alpha: .7)),
-          ),
-          if (widget.onEndUnavailable != null) ...[
-            const SizedBox(height: 12),
-            _button(
-              key: 'journey_tab_end_unavailable',
-              label: 'End Journey',
-              action: widget.onEndUnavailable!,
-              current: current,
-              color: ZyraColors.dangerText,
-            ),
-          ],
-        ],
-        const SizedBox(height: 2),
-        if (!card.unavailable)
-          Text(
-            card.details,
-            style: ZyraText.body(size: 15, color: Colors.white),
-          ),
-        const SizedBox(height: 12),
-        if (!card.unavailable && card.stageNumber > 0)
-          Row(
-            children: [
-              for (var stage = 1; stage <= 8; stage++) ...[
-                if (stage > 1) const SizedBox(width: 3),
-                Expanded(
-                  child: Container(
-                    height: 4,
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(2),
-                      color: stage <= card.stageNumber
-                          ? ZyraColors.journeyGold
-                          : Colors.white.withValues(alpha: .2),
-                    ),
-                  ),
+      goldOutline: true,
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final width = math.max(1.0, constraints.maxWidth - 32);
+          final scale = MediaQuery.textScalerOf(context).scale(1);
+          final portraitSize = math.max(
+            72.0,
+            math.min(150.0, constraints.maxHeight * (scale > 1.2 ? .24 : .3)),
+          );
+          return ZyraShadowScrollView(
+            key: ValueKey('journey_tab_overlay_scroll_${card.id}'),
+            physics: ZyraMotion.fixedCardScrollPhysics,
+            child: ConstrainedBox(
+              constraints: BoxConstraints(minHeight: constraints.maxHeight),
+              child: IntrinsicHeight(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 20, 16, 16),
+                  child: card.unavailable
+                      ? Center(child: _unavailable(card, current))
+                      : Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            Expanded(
+                              child: Center(
+                                child: Column(
+                                  mainAxisSize: MainAxisSize.min,
+                                  children: [
+                                    _JourneyAvatar(
+                                      card: card,
+                                      size: portraitSize,
+                                    ),
+                                    const SizedBox(height: 12),
+                                    _JourneyName(card: card, width: width),
+                                    SizedBox(height: 8),
+                                    _journeyWords(
+                                      context,
+                                      card.stageNumber > 0
+                                          ? 'STAGE ${card.stageNumber} OF 8 · ${card.stageLabel.toUpperCase()}'
+                                          : card.stageLabel,
+                                      _journeyCaps,
+                                      width,
+                                      align: TextAlign.center,
+                                    ),
+                                    if (card.stageNumber > 0) ...[
+                                      const SizedBox(height: 10),
+                                      FractionallySizedBox(
+                                        widthFactor: .7,
+                                        child: _JourneyProgress(
+                                          stage: card.stageNumber,
+                                        ),
+                                      ),
+                                    ],
+                                  ],
+                                ),
+                              ),
+                            ),
+                            const SizedBox(height: 14),
+                            _JourneyFacts(card: card, width: width),
+                            const SizedBox(height: 12),
+                            _continueButton(card, current),
+                          ],
+                        ),
                 ),
-              ],
-            ],
-          ),
-        const SizedBox(height: 6),
-        if (!card.unavailable)
-          Text(
-            card.nextStep,
-            style: ZyraText.body(
-              size: 12,
-              color: Colors.white.withValues(alpha: .75),
+              ),
             ),
-          ),
-      ],
+          );
+        },
+      ),
     ),
   );
 
@@ -440,6 +491,7 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
         mounted &&
         revision == _revision &&
         identical(identity, widget.sessionIdentity);
+    final hasOptions = card != null && !card.unavailable;
     return ZyraTapFeedback(
       level: parentFeedback?.level ?? () => ZyraInteractionStyle.hapticLevel,
       canAct: () => current() && (parentFeedback?.canAct() ?? true),
@@ -473,7 +525,7 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
                         children: [
                           Padding(
                             padding: EdgeInsetsDirectional.only(
-                              end: card != null && !card.unavailable ? 44 : 0,
+                              end: hasOptions ? 44 : 0,
                             ),
                             child: const ZyraTabTitle('Journey'),
                           ),
@@ -499,9 +551,10 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
                               ),
                             ),
                           ),
+                          const SizedBox(height: 3),
                         ],
                       ),
-                      if (card != null && !card.unavailable)
+                      if (hasOptions)
                         PositionedDirectional(
                           top: 0,
                           end: 0,
@@ -523,8 +576,6 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
                         ),
                     ],
                   ),
-                  // The 6 pt dot ends 9 pt before the end of its touch slot.
-                  const SizedBox(height: 3),
                   Expanded(
                     child: ZyraSwipeTrack(
                       key: const ValueKey('journey_tab_card'),
@@ -539,55 +590,22 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
                         bool pageCurrent() => current() && page == index;
                         final journey = widget.journeys.elementAtOrNull(page);
                         return journey == null
-                            ? _freePlace(pageCurrent)
+                            ? _freePlace(pageCurrent, page: page)
                             : _journey(journey, page, pageCurrent);
                       },
                     ),
                   ),
-                  const SizedBox(height: ZyraPreviewSpacing.cardToPill),
-                  ZyraProfilesRequestRow(
-                    actionKey: const ValueKey('journey_tab_continue'),
-                    label: card == null
-                        ? 'Browse profiles'
-                        : 'Continue Journey',
-                    labels: const ['Continue Journey', 'Browse profiles'],
-                    sent: false,
-                    previousKey: const ValueKey('journey_tab_previous'),
-                    nextKey: const ValueKey('journey_tab_next'),
-                    previousLabel: 'Previous Journey place',
-                    nextLabel: 'Next Journey place',
-                    onPrevious: index > 0
-                        ? () {
-                            if (current()) _track.animateTo(index - 1);
-                          }
-                        : null,
-                    onNext: index < widget.capacity - 1
-                        ? () {
-                            if (current()) _track.animateTo(index + 1);
-                          }
-                        : null,
-                    onRequest: card?.unavailable == true
-                        ? null
-                        : () {
-                            if (current()) {
-                              (card == null
-                                  ? widget.onBrowse
-                                  : widget.onContinue)();
-                            }
-                          },
-                  ),
                   if (widget.capacity == 1) ...[
                     const SizedBox(height: 12),
-                    if (MediaQuery.textScalerOf(context).scale(14) > 14)
-                      SizedBox(
-                        height: math.min(
-                          144.0,
-                          MediaQuery.sizeOf(context).height * .2,
-                        ),
-                        child: _upsell(context, current),
-                      )
-                    else
-                      _upsell(context, current),
+                    SizedBox(
+                      height: math.min(
+                        MediaQuery.textScalerOf(context).scale(14) > 14
+                            ? 160.0
+                            : 150.0,
+                        MediaQuery.sizeOf(context).height * .23,
+                      ),
+                      child: _upsell(context, current),
+                    ),
                   ],
                 ],
               ],
@@ -599,47 +617,408 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
   }
 }
 
-class _DashedJourneySurface extends StatelessWidget {
-  const _DashedJourneySurface({super.key, required this.child});
-  final Widget child;
+TextStyle get _journeyCaps => ZyraText.body(
+  size: 11,
+  color: ZyraColors.goldText,
+).copyWith(letterSpacing: 1.2);
 
-  @override
-  Widget build(BuildContext context) => CustomPaint(
-    foregroundPainter: _JourneyDashedBorder(color: ZyraColors.surfaceBorder),
-    child: ZyraFloatingSurface(
-      radius: 22,
-      circle: false,
-      gold: false,
-      child: Container(
-        clipBehavior: Clip.antiAlias,
-        decoration: BoxDecoration(
-          color: ZyraColors.surfaceFill,
-          borderRadius: BorderRadius.circular(22),
-        ),
-        child: child,
-      ),
+BoxDecoration get _journeyTileDecoration => BoxDecoration(
+  color: ZyraColors.cardSurface,
+  borderRadius: BorderRadius.circular(16),
+  boxShadow: const [
+    BoxShadow(
+      color: Color.fromRGBO(62, 46, 30, .06),
+      blurRadius: 14,
+      offset: Offset(0, 4),
+    ),
+  ],
+);
+
+/// Preserve whole words, including stored hyphenated names and locations.
+/// TextPainter uses the same inherited font, bold setting and scaler as Text.
+TextPainter _journeyPainter(BuildContext context, TextStyle style) {
+  final inherited = DefaultTextStyle.of(context);
+  final effective = inherited.style.merge(style);
+  return TextPainter(
+    textDirection: Directionality.of(context),
+    textScaler: MediaQuery.textScalerOf(context),
+    textHeightBehavior: inherited.textHeightBehavior,
+    textWidthBasis: inherited.textWidthBasis,
+    text: TextSpan(
+      style: MediaQuery.boldTextOf(context)
+          ? effective.merge(const TextStyle(fontWeight: FontWeight.bold))
+          : effective,
     ),
   );
 }
 
+bool _journeyWordFits(
+  BuildContext context,
+  String text,
+  TextStyle style,
+  double width,
+) {
+  final painter = _journeyPainter(context, style);
+  final effective = painter.text!.style;
+  try {
+    for (final word in text.split(RegExp(r'\s+'))) {
+      painter.text = TextSpan(text: word, style: effective);
+      painter.layout();
+      if (painter.width > width) return false;
+    }
+    return true;
+  } finally {
+    painter.dispose();
+  }
+}
+
+Text _journeyWords(
+  BuildContext context,
+  String text,
+  TextStyle style,
+  double width, {
+  TextAlign? align,
+}) {
+  final painter = _journeyPainter(context, style);
+  final effective = painter.text!.style;
+  var rendered = text;
+  var explicitLines = false;
+  try {
+    painter.text = TextSpan(text: text, style: effective);
+    painter.layout(maxWidth: math.max(1.0, width - 2));
+    final split = RegExp(r'\S+').allMatches(text).any((word) {
+      final boxes = painter.getBoxesForSelection(
+        TextSelection(baseOffset: word.start, extentOffset: word.end),
+      );
+      return boxes.isNotEmpty &&
+          boxes.any((box) => (box.top - boxes.first.top).abs() > .01);
+    });
+    if (split) {
+      final lines = <String>[];
+      for (final paragraph in text.split('\n')) {
+        var line = '';
+        for (final word in paragraph.split(RegExp(r'\s+'))) {
+          if (word.isEmpty) continue;
+          final candidate = line.isEmpty ? word : '$line $word';
+          painter.text = TextSpan(text: candidate, style: effective);
+          painter.layout();
+          if (line.isNotEmpty && painter.width > math.max(1.0, width - 2)) {
+            lines.add(line);
+            line = word;
+          } else {
+            line = candidate;
+          }
+        }
+        lines.add(line);
+      }
+      rendered = lines.join('\n');
+      explicitLines = true;
+    }
+  } finally {
+    painter.dispose();
+  }
+  return Text(
+    rendered,
+    semanticsLabel: explicitLines ? text : null,
+    textAlign: align,
+    softWrap: explicitLines ? false : null,
+    overflow: explicitLines ? TextOverflow.visible : null,
+    style: style,
+  );
+}
+
+class _JourneyIvorySurface extends StatelessWidget {
+  const _JourneyIvorySurface({
+    required this.surfaceKey,
+    required this.child,
+    this.goldOutline = false,
+  });
+  final Key surfaceKey;
+  final Widget child;
+  final bool goldOutline;
+
+  @override
+  Widget build(BuildContext context) => ZyraFloatingSurface(
+    radius: 22,
+    child: DecoratedBox(
+      key: surfaceKey,
+      decoration: BoxDecoration(
+        color: ZyraColors.cardSurface,
+        borderRadius: BorderRadius.circular(22),
+        border: goldOutline
+            ? Border.all(color: ZyraColors.journeyGold.withValues(alpha: .6))
+            : null,
+      ),
+      child: child,
+    ),
+  );
+}
+
+class _JourneyAvatar extends StatelessWidget {
+  const _JourneyAvatar({required this.card, required this.size});
+  final ZyraJourneyTabCard card;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    final ring = card.seekerOne;
+    final fallback = ColoredBox(
+      color: ZyraColors.avatarPlaceholderFill,
+      child: Center(
+        child: Icon(
+          Icons.person,
+          color: ZyraColors.avatarSand,
+          size: size * .98,
+        ),
+      ),
+    );
+    return Semantics(
+      image: true,
+      label: card.seekerOne ? 'Seeker One profile photo' : 'Profile photo',
+      excludeSemantics: true,
+      child: Container(
+        key: ValueKey('journey_tab_photo_${card.id}'),
+        width: size,
+        height: size,
+        padding: EdgeInsets.all(ring ? 3 : 0),
+        decoration: BoxDecoration(
+          shape: BoxShape.circle,
+          border: ring
+              ? Border.all(
+                  width: 1.5,
+                  color: ZyraColors.journeyGold.withValues(alpha: .75),
+                )
+              : null,
+        ),
+        child: ClipOval(
+          child: card.photo == null
+              ? fallback
+              : Image(
+                  image: card.photo!,
+                  fit: BoxFit.cover,
+                  alignment: const Alignment(0, -.7),
+                  excludeFromSemantics: true,
+                  frameBuilder: (_, child, frame, synchronous) =>
+                      frame != null || synchronous ? child : fallback,
+                  errorBuilder: (_, _, _) => fallback,
+                ),
+        ),
+      ),
+    );
+  }
+}
+
+class _JourneyName extends StatelessWidget {
+  const _JourneyName({required this.card, required this.width});
+  final ZyraJourneyTabCard card;
+  final double width;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      _journeyWords(
+        context,
+        card.displayName,
+        ZyraText.heading(size: 28).copyWith(height: 1.15),
+        width,
+        align: TextAlign.center,
+      ),
+      if (card.seekerOne) ...[
+        const SizedBox(height: 7),
+        Container(
+          key: ValueKey('journey_tab_one_${card.id}'),
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(999),
+            border: Border.all(
+              color: ZyraColors.journeyGold.withValues(alpha: .6),
+            ),
+          ),
+          child: Text(
+            'ONE',
+            style: ZyraText.body(
+              size: 11,
+              color: ZyraColors.goldText,
+            ).copyWith(letterSpacing: 1, height: 1),
+          ),
+        ),
+      ],
+    ],
+  );
+}
+
+class _JourneyProgress extends StatelessWidget {
+  const _JourneyProgress({required this.stage});
+  final int stage;
+
+  @override
+  Widget build(BuildContext context) => Row(
+    children: [
+      for (var number = 1; number <= 8; number++) ...[
+        if (number > 1) const SizedBox(width: 3),
+        Expanded(
+          child: Container(
+            height: 4,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(2),
+              color: number <= stage
+                  ? ZyraColors.goldTextFill
+                  : ZyraColors.warmOverlay.withValues(alpha: .12),
+            ),
+          ),
+        ),
+      ],
+    ],
+  );
+}
+
+class _JourneyTile extends StatelessWidget {
+  const _JourneyTile({
+    required this.label,
+    required this.value,
+    required this.width,
+  });
+  final String label, value;
+  final double width;
+
+  static TextStyle get labelStyle => ZyraText.body(
+    size: 11,
+    color: ZyraColors.secondaryText,
+  ).copyWith(letterSpacing: 1);
+  static TextStyle get valueStyle =>
+      ZyraText.body(size: 15, color: ZyraColors.espresso).copyWith(height: 1.3);
+
+  @override
+  Widget build(BuildContext context) => Container(
+    key: ValueKey('journey_tab_tile_$label'),
+    width: width,
+    padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+    decoration: _journeyTileDecoration,
+    child: Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        _journeyWords(context, label, labelStyle, width - 28),
+        const SizedBox(height: 4),
+        _journeyWords(context, value, valueStyle, width - 28),
+      ],
+    ),
+  );
+}
+
+class _JourneyFacts extends StatelessWidget {
+  const _JourneyFacts({required this.card, required this.width});
+  final ZyraJourneyTabCard card;
+  final double width;
+
+  @override
+  Widget build(BuildContext context) {
+    final half = (width - 10) / 2;
+    final stack =
+        ![('AGE', card.displayAge), ('LOCATION', card.displayLocation)].every(
+          (fact) =>
+              _journeyWordFits(
+                context,
+                fact.$1,
+                _JourneyTile.labelStyle,
+                half - 30,
+              ) &&
+              _journeyWordFits(
+                context,
+                fact.$2,
+                _JourneyTile.valueStyle,
+                half - 30,
+              ),
+        );
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        if (stack) ...[
+          _JourneyTile(label: 'AGE', value: card.displayAge, width: width),
+          const SizedBox(height: 10),
+          _JourneyTile(
+            label: 'LOCATION',
+            value: card.displayLocation,
+            width: width,
+          ),
+        ] else
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _JourneyTile(label: 'AGE', value: card.displayAge, width: half),
+              const SizedBox(width: 10),
+              _JourneyTile(
+                label: 'LOCATION',
+                value: card.displayLocation,
+                width: half,
+              ),
+            ],
+          ),
+        const SizedBox(height: 10),
+        _JourneyTile(label: 'NEXT STEP', value: card.nextStep, width: width),
+      ],
+    );
+  }
+}
+
+class _DashedJourneySurface extends StatelessWidget {
+  const _DashedJourneySurface({
+    super.key,
+    required this.child,
+    this.freePlace = false,
+  });
+  final Widget child;
+  final bool freePlace;
+
+  @override
+  Widget build(BuildContext context) {
+    final surface = Container(
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(
+        color: freePlace
+            ? const Color.fromRGBO(250, 245, 236, .5)
+            : ZyraColors.surfaceFill,
+        borderRadius: BorderRadius.circular(22),
+      ),
+      child: child,
+    );
+    return CustomPaint(
+      foregroundPainter: _JourneyDashedBorder(
+        color: freePlace
+            ? ZyraColors.journeyGold.withValues(alpha: .5)
+            : ZyraColors.surfaceBorder,
+        strokeWidth: freePlace ? 1.5 : 1,
+      ),
+      child: freePlace
+          ? surface
+          : ZyraFloatingSurface(radius: 22, child: surface),
+    );
+  }
+}
+
 class _JourneyDashedBorder extends CustomPainter {
-  const _JourneyDashedBorder({required this.color, this.radius = 22});
+  const _JourneyDashedBorder({
+    required this.color,
+    this.radius = 22,
+    this.strokeWidth = 1,
+  });
   final Color color;
-  final double radius;
+  final double radius, strokeWidth;
 
   @override
   void paint(Canvas canvas, Size size) {
     final path = Path()
       ..addRRect(
         RRect.fromRectAndRadius(
-          (Offset.zero & size).deflate(.5),
+          (Offset.zero & size).deflate(strokeWidth / 2),
           Radius.circular(radius),
         ),
       );
     final paint = Paint()
       ..color = color
       ..style = PaintingStyle.stroke
-      ..strokeWidth = 1;
+      ..strokeWidth = strokeWidth;
     for (final metric in path.computeMetrics()) {
       for (var offset = 0.0; offset < metric.length; offset += 5) {
         canvas.drawPath(
@@ -652,5 +1031,7 @@ class _JourneyDashedBorder extends CustomPainter {
 
   @override
   bool shouldRepaint(_JourneyDashedBorder oldDelegate) =>
-      oldDelegate.color != color || oldDelegate.radius != radius;
+      oldDelegate.color != color ||
+      oldDelegate.radius != radius ||
+      oldDelegate.strokeWidth != strokeWidth;
 }

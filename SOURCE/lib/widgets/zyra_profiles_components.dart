@@ -59,6 +59,7 @@ Widget zyraProfilesPill({
   IconData? icon,
   double iconSize = 20,
   bool primary = false,
+  bool defaultAppearance = false,
   bool previewEnabledAppearance = false,
   bool? invitationSent,
   double minimumHeight = 48,
@@ -73,18 +74,21 @@ Widget zyraProfilesPill({
     excludeSemantics: true,
     child: ZyraPressFeedback(
       enabled: primary && onTap != null,
-      child: ZyraFloatingSurface(
-        radius: 999,
-        circle: false,
-        gold: false,
+      child: _ProfilesPillSurface(
+        defaultAppearance: defaultAppearance,
+        disabled: onTap == null,
         child: Material(
-          color: ZyraColors.surfaceFill,
+          color: defaultAppearance
+              ? ZyraColors.ivoryTop
+              : ZyraColors.surfaceFill,
           borderRadius: BorderRadius.circular(999),
           child: Ink(
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(999),
               border: Border.all(
-                color: primary
+                color: defaultAppearance
+                    ? ZyraColors.journeyGold.withValues(alpha: .6)
+                    : primary
                     ? ZyraColors.journeyGold.withValues(
                         alpha: invitationSent == true ? .85 : .55,
                       )
@@ -123,7 +127,15 @@ Widget zyraProfilesPill({
                               : Text(
                                   label,
                                   textAlign: TextAlign.center,
-                                  style: primary
+                                  style: defaultAppearance
+                                      ? ZyraText.body(
+                                          size: 15,
+                                          color: ZyraColors.espresso,
+                                        ).copyWith(
+                                          fontWeight: FontWeight.w400,
+                                          height: 1.25,
+                                        )
+                                      : primary
                                       ? zyraProfilesActionStyle(
                                           color: ZyraColors.ink(
                                             onTap == null &&
@@ -159,6 +171,37 @@ Widget zyraProfilesPill({
     ),
   ),
 );
+
+/// PF-17 can be adopted by a locked surface without changing other callers.
+class _ProfilesPillSurface extends StatelessWidget {
+  const _ProfilesPillSurface({
+    required this.defaultAppearance,
+    required this.disabled,
+    required this.child,
+  });
+  final bool defaultAppearance, disabled;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => defaultAppearance
+      ? Opacity(
+          opacity: disabled ? .5 : 1,
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(999),
+              boxShadow: const [
+                BoxShadow(
+                  color: Color.fromRGBO(62, 46, 30, .08),
+                  blurRadius: 16,
+                  offset: Offset(0, 6),
+                ),
+              ],
+            ),
+            child: child,
+          ),
+        )
+      : ZyraFloatingSurface(radius: 999, child: child);
+}
 
 class ZyraProfilesBottomRow extends StatelessWidget {
   const ZyraProfilesBottomRow({

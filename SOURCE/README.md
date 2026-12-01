@@ -168,6 +168,25 @@ profile ownership and 375/430 widths at 1.0, 1.3 and 2.0 text scales. Set
 `--dart-define=ZYRA_LINE148_CAPTURE=true` to write the 430 × 932 captures to
 `build/line148/screens`.
 
+## Founder preview Seeker Journey
+
+The Seeker Journey tab uses the locked Profiles card: a circular portrait,
+full name, the other member's ONE pill, stage progress, facts and next step.
+Continue Journey uses the shared PF-17 ivory button. Swipe or tap the place
+dots to change the current Journey; options and Continue retain their existing
+person-bound routes. A free place opens Profiles. Basic keeps one place and
+its existing plans card. No layout selector is available.
+
+This is the local Founder preview; membership, admission, no-Journey and
+Guardian behavior retain their existing owners. Overflowing card content can
+scroll inside its fixed viewport, preserving whole words and reachable actions.
+The focused checks are `test/visual/lock13_journey_tab_test.dart`,
+`test/visual/lock24_tab_spacing_test.dart`, `test/zyra_photo_text_fade_test.dart`
+and the LINE155 cases in `test/zyra_developer_panel_entry_test.dart`.
+Run through the protected driver with `--no-pub`; enable
+`--dart-define=ZYRA_LINE155_CAPTURE=true` to save the four size/scale replays
+and action captures under `build/line155/`.
+
 ## Founder preview full profiles
 
 Profiles and full profiles share the LOCK 4 V5 card, including Main Guardian

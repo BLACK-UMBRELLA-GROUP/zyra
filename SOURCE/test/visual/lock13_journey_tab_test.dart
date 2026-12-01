@@ -117,23 +117,33 @@ void main() {
   ZyraOneJourneyTab tab(WidgetTester t) =>
       t.widget(find.byType(ZyraOneJourneyTab));
 
+  Future<void> move(BaselineHarness h, int delta) async {
+    final reader = tab(h.tester);
+    final target = reader.index + delta;
+    if (target >= 0 && target < reader.capacity) {
+      await h.tap('journey_tab_dot_target_$target');
+    }
+  }
+
   void expectFullHeightCard(WidgetTester t) {
     final dot = t.getRect(k('journey_tab_dot_0'));
     final card = t.getRect(k('journey_tab_card'));
     final pill = t.getRect(k('journey_tab_continue'));
     final bar = t.getRect(k('compact-nav-surface'));
     expect(card.top - dot.bottom, closeTo(12, .1));
-    expect(pill.top - card.bottom, closeTo(12, .1));
+    expect(pill.top, greaterThanOrEqualTo(card.top));
+    expect(pill.bottom, lessThanOrEqualTo(card.bottom));
+    expect(find.byType(ZyraProfilesRequestRow), findsNothing);
     final upsell = k('journey_tab_upsell');
-    final lowest = upsell.evaluate().isEmpty ? pill : t.getRect(upsell);
-    if (lowest != pill) {
-      expect(lowest.top - pill.bottom, closeTo(12, .1));
+    final lowest = upsell.evaluate().isEmpty ? card : t.getRect(upsell);
+    if (lowest != card) {
+      expect(lowest.top - card.bottom, closeTo(12, .1));
     }
     expect(bar.top - lowest.bottom, closeTo(16, .1));
   }
 
   testWidgets(
-    'LOCK13 eight master states, actual stages and full height geometry',
+    'LOCK13 default B states, actual stages and full height geometry',
     (t) async {
       var h = await mount(t, 0);
       expect(find.text('No Journey yet'), findsOneWidget);
@@ -145,7 +155,7 @@ void main() {
       faith(two, sara);
       h = await mount(t, 2, model: two);
       expect(tab(t).journeys.first.stageNumber, 4);
-      expect(find.text('Stage 4 of 8 · Faith & Values'), findsOneWidget);
+      expect(find.text('STAGE 4 OF 8 · FAITH & VALUES'), findsOneWidget);
       expect(find.text('Your turn: answer Faith & Values'), findsOneWidget);
       expect(find.textContaining('41 hours'), findsNothing);
       expectFullHeightCard(t);
@@ -154,22 +164,25 @@ void main() {
         3,
       );
       await cap(h, 'j02_one__journey_sara');
-      await h.tap('journey_tab_next');
-      expect(find.text('Aisha'), findsOneWidget);
+      await move(h, 1);
+      expect(find.textContaining('Aisha'), findsOneWidget);
       await cap(h, 'j03_one__journey_aisha');
-      await h.tap('journey_tab_next');
+      await move(h, 1);
       expect(find.text('Free place'), findsOneWidget);
-      expect(t.getSize(k('journey_tab_browse')).height, lessThan(50));
+      expect(
+        t.getSize(k('journey_tab_browse')).height,
+        greaterThanOrEqualTo(44),
+      );
       expect(k('draft_journey_options_$aisha'), findsNothing);
-      expectFullHeightCard(t);
+      expect(find.byType(ZyraProfilesRequestRow), findsNothing);
       await cap(h, 'j04_one__free_place');
       final three = fixture(3);
       faith(three, sara);
       compatibility(three, maryam);
       expect(three.chooseCompatibilityReveal(maryam), isTrue);
       h = await mount(t, 3, model: three);
-      await h.tap('journey_tab_next');
-      await h.tap('journey_tab_next');
+      await move(h, 1);
+      await move(h, 1);
       expect(find.text('Waiting for Maryam'), findsOneWidget);
       expect(tab(t).journeys[2].stageNumber, 2);
       await cap(h, 'j05_one__three_journeys_maryam');
@@ -221,7 +234,7 @@ void main() {
       faith(m, sara);
       final h = await mount(t, basic ? 1 : 2, basic: basic, model: m);
       for (final id in basic ? [sara] : [sara, aisha]) {
-        if (id == aisha) await h.tap('journey_tab_next');
+        if (id == aisha) await move(h, 1);
         await h.tap('draft_journey_options_$id');
         final page = t.widget<ZyraOneJourneyOptionsPage>(
           find.byType(ZyraOneJourneyOptionsPage),
@@ -320,7 +333,7 @@ void main() {
           expect(tab(t).journeys.length, count);
           expect(tab(t).capacity, basic ? 1 : 3);
           if (count == 0) continue;
-          expect(t.widget<InkWell>(k('journey_tab_previous')).onTap, isNull);
+          expect(k('journey_tab_previous'), findsNothing);
           await t.fling(k('journey_tab_card'), const Offset(240, 0), 800);
           await h.flush();
           expect(tab(t).index, 0);
@@ -329,7 +342,7 @@ void main() {
             await h.flush();
             expect(tab(t).index, i);
           }
-          expect(t.widget<InkWell>(k('journey_tab_next')).onTap, isNull);
+          expect(k('journey_tab_next'), findsNothing);
           await t.fling(k('journey_tab_card'), const Offset(-240, 0), 800);
           await h.flush();
           expect(tab(t).index, basic ? 0 : 2);
@@ -345,12 +358,8 @@ void main() {
       await h.tap('journey_tab_browse');
       expect(h.latest.tab, 0);
       h = await mount(t, 1);
-      await h.tap('journey_tab_next');
+      await move(h, 1);
       await h.tap('journey_tab_browse');
-      expect(h.latest.tab, 0);
-      h = await mount(t, 1);
-      await h.tap('journey_tab_next');
-      await h.tap('journey_tab_continue');
       expect(h.latest.tab, 0);
       for (final count in [0, 1]) {
         h = await mount(t, count, basic: true);
@@ -417,7 +426,7 @@ void main() {
       expect(tab(t).journeys.map((p) => p.id), [aisha, sara, maryam]);
       expect(find.text('Waiting for Aisha'), findsOneWidget);
       expect(find.textContaining('hours left'), findsNothing);
-      await h.tap('journey_tab_next');
+      await move(h, 1);
       expect(find.text('Your turn: send Salam'), findsOneWidget);
     },
   );
@@ -475,13 +484,13 @@ void main() {
     (t) async {
       for (final count in [2, 3]) {
         final h = await mount(t, count);
-        await h.tap('journey_tab_next');
-        await h.tap('journey_tab_next');
+        await move(h, 1);
+        await move(h, 1);
         final saved = h.latest;
         expect(saved.journeyPlaceIndex, 2);
         await h.mount(checkpoint: saved);
         expect(tab(t).index, 2);
-        await h.tap('journey_tab_previous');
+        await move(h, -1);
         await h.tap('draft_journey_options_$aisha');
         final options = h.latest;
         await h.mount(checkpoint: options);
@@ -489,7 +498,7 @@ void main() {
         await t.binding.handlePopRoute();
         await h.flush();
         expect(tab(t).index, 1);
-        expect(find.text('Aisha'), findsOneWidget);
+        expect(find.textContaining('Aisha'), findsOneWidget);
       }
       final h = await mount(t, 1, basic: true);
       for (final invalid in [-50, 999]) {
@@ -587,12 +596,12 @@ void main() {
     (t) async {
       final h = await mount(t, 2);
       final old = tab(t);
-      await h.tap('journey_tab_next');
+      await move(h, 1);
       old.onOptions();
       old.onContinue();
       await h.flush();
       expect(h.latest.pages, isEmpty);
-      await h.tap('journey_tab_previous');
+      await move(h, -1);
       old.onOptions();
       await h.flush();
       expect(h.latest.pages, isEmpty);
@@ -630,12 +639,12 @@ void main() {
           });
       final h = await mount(t, 1);
       calls.clear();
-      await h.tap('journey_tab_next');
+      await move(h, 1);
       expect(calls.length, 1);
       await t.fling(k('journey_tab_card'), const Offset(-240, 0), 800);
       await h.flush();
       expect(calls.length, 1);
-      await h.tap('journey_tab_next');
+      await move(h, 1);
       expect(calls.length, 1);
       t.widget<ZyraShellNavigation>(find.byType(ZyraShellNavigation)).onTap(4);
       await h.flush();
@@ -659,7 +668,7 @@ void main() {
       t.widget<ZyraShellNavigation>(find.byType(ZyraShellNavigation)).onTap(1);
       await h.flush();
       calls.clear();
-      await h.tap('journey_tab_previous');
+      await move(h, -1);
       expect(calls, isEmpty);
       ZyraInteractionStyle.restoreDefaults();
     },
@@ -751,9 +760,11 @@ void main() {
             expect(checkpoints.last.pages, isEmpty);
           }
           final bar = t.getRect(k('compact-nav-surface'));
+          // The B card's viewport stays above navigation while its Larger
+          // Text content can scroll inside that bounded viewport.
           final bodyBottom = basic
               ? t.getRect(k('journey_tab_upsell')).bottom
-              : t.getRect(k('journey_tab_continue')).bottom;
+              : t.getRect(k('journey_tab_card')).bottom;
           expect(bar.top - bodyBottom, greaterThanOrEqualTo(12));
           debugPrint(
             'LOCK13_SMALL_CLEARANCE scale=$scale basic=$basic gap=${bar.top - bodyBottom}',
@@ -761,6 +772,15 @@ void main() {
           final bounds = t.getRect(k('journey_tab_card'));
           expect(bounds.height, greaterThan(0));
           expect(bounds.bottom, lessThan(500));
+          await t.ensureVisible(k('journey_tab_continue'));
+          await t.pump(const Duration(milliseconds: 400));
+          final action = t.getRect(k('journey_tab_continue'));
+          expect(action.width, greaterThanOrEqualTo(44));
+          expect(action.height, greaterThanOrEqualTo(44));
+          expect(action.top, greaterThanOrEqualTo(bounds.top));
+          expect(action.bottom, lessThanOrEqualTo(bounds.bottom));
+          expect(k('journey_tab_continue').hitTestable(), findsOneWidget);
+          expect(t.getRect(k('journey_tab_card')), bounds);
           await Scrollable.ensureVisible(
             t.element(k('draft_journey_options_$sara')),
           );
