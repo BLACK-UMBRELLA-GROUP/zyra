@@ -1,0 +1,548 @@
+{
+  "baseline": "9cb215e8c838afeabb536700acceacdbce637cd3",
+  "moves": [
+    {
+      "old": "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+      "new": "SOURCE/lib/dev/zyra_planned_zyra_one_upgrade_page.dart",
+      "old_physical_before": 480,
+      "old_physical_left": 2,
+      "new_physical": 480,
+      "declaration_lines_moved": 462,
+      "declarations": [
+        {
+          "symbol": "ZyraOneUpgradePage",
+          "old_start": 17,
+          "new_start": 17,
+          "lines": 237,
+          "baseline_sha256": "5dc68aee10581b18ebbd9c399cf67cc5f8166e7d246a57e5f848115e49100a56",
+          "moved_sha256": "5dc68aee10581b18ebbd9c399cf67cc5f8166e7d246a57e5f848115e49100a56",
+          "byte_identical": true
+        },
+        {
+          "symbol": "_ComparisonCard",
+          "old_start": 255,
+          "new_start": 255,
+          "lines": 76,
+          "baseline_sha256": "da08e297b7b9f09088291e3e2b3b31c424624f1505b098af569534d7e1463b44",
+          "moved_sha256": "da08e297b7b9f09088291e3e2b3b31c424624f1505b098af569534d7e1463b44",
+          "byte_identical": true
+        },
+        {
+          "symbol": "_ComparisonRow",
+          "old_start": 332,
+          "new_start": 332,
+          "lines": 149,
+          "baseline_sha256": "3d86db942299d99dfd2e4dfc49450d878a23977f6d84cbb48d571c3e0741a472",
+          "moved_sha256": "3d86db942299d99dfd2e4dfc49450d878a23977f6d84cbb48d571c3e0741a472",
+          "byte_identical": true
+        }
+      ],
+      "only_import_deltas": [
+        {
+          "line": 1,
+          "before": "import '../../theme/zyra_button_style.dart';",
+          "after": "import '../theme/zyra_button_style.dart';"
+        },
+        {
+          "line": 2,
+          "before": "import '../../data/zyra_seeker_plan_limits.dart';",
+          "after": "import '../data/zyra_seeker_plan_limits.dart';"
+        },
+        {
+          "line": 3,
+          "before": "import '../../data/zyra_seeker_basic_policy.dart';",
+          "after": "import '../data/zyra_seeker_basic_policy.dart';"
+        },
+        {
+          "line": 4,
+          "before": "import '../../widgets/zyra_developer_title.dart';",
+          "after": "import '../widgets/zyra_developer_title.dart';"
+        },
+        {
+          "line": 7,
+          "before": "import '../../data/zyra_membership_catalog.dart';",
+          "after": "import '../data/zyra_membership_catalog.dart';"
+        },
+        {
+          "line": 8,
+          "before": "import '../../theme/zyra_colors.dart';",
+          "after": "import '../theme/zyra_colors.dart';"
+        },
+        {
+          "line": 9,
+          "before": "import '../../theme/zyra_text.dart';",
+          "after": "import '../theme/zyra_text.dart';"
+        },
+        {
+          "line": 10,
+          "before": "import '../../widgets/zyra_floating_surface.dart';",
+          "after": "import '../widgets/zyra_floating_surface.dart';"
+        },
+        {
+          "line": 11,
+          "before": "import '../../widgets/zyra_glass_dialog.dart';",
+          "after": "import '../widgets/zyra_glass_dialog.dart';"
+        },
+        {
+          "line": 12,
+          "before": "import '../../widgets/zyra_tap_feedback.dart';",
+          "after": "import '../widgets/zyra_tap_feedback.dart';"
+        },
+        {
+          "line": 13,
+          "before": "import '../../widgets/zyra_purchase_fine_print.dart';",
+          "after": "import '../widgets/zyra_purchase_fine_print.dart';"
+        },
+        {
+          "line": 14,
+          "before": "import '../../dev/zyra_guardian_before_pay_preview.dart';",
+          "after": "import 'zyra_guardian_before_pay_preview.dart';"
+        }
+      ]
+    },
+    {
+      "old": "SOURCE/lib/screens/settings/help_support_screen.dart",
+      "new": "SOURCE/lib/dev/zyra_planned_help_support_screen.dart",
+      "old_physical_before": 636,
+      "old_physical_left": 1,
+      "new_physical": 636,
+      "declaration_lines_moved": 583,
+      "declarations": [
+        {
+          "symbol": "HelpSupportScreen",
+          "old_start": 42,
+          "new_start": 42,
+          "lines": 43,
+          "baseline_sha256": "444306bc67b05e2ce671f82a81642330cf6f0feb77613d56630a778011671e00",
+          "moved_sha256": "444306bc67b05e2ce671f82a81642330cf6f0feb77613d56630a778011671e00",
+          "byte_identical": true
+        },
+        {
+          "symbol": "_HelpSupportScreenState",
+          "old_start": 86,
+          "new_start": 86,
+          "lines": 258,
+          "baseline_sha256": "32ca216630d72b131e70579f39bdbe3e10edbd861037b87e4e590c0befc7fcbc",
+          "moved_sha256": "32ca216630d72b131e70579f39bdbe3e10edbd861037b87e4e590c0befc7fcbc",
+          "byte_identical": true
+        },
+        {
+          "symbol": "_SearchField",
+          "old_start": 345,
+          "new_start": 345,
+          "lines": 30,
+          "baseline_sha256": "eb6283922ebe2b01417543a56f9110506787c5950a3ace5f14a6ade6803f880c",
+          "moved_sha256": "eb6283922ebe2b01417543a56f9110506787c5950a3ace5f14a6ade6803f880c",
+          "byte_identical": true
+        },
+        {
+          "symbol": "_HelpTile",
+          "old_start": 379,
+          "new_start": 379,
+          "lines": 19,
+          "baseline_sha256": "b5dd395bfa23a54f625eb69b7419e5eb13bc3f60e97fd3db87d109b8fcb65da9",
+          "moved_sha256": "b5dd395bfa23a54f625eb69b7419e5eb13bc3f60e97fd3db87d109b8fcb65da9",
+          "byte_identical": true
+        },
+        {
+          "symbol": "_HelpTileState",
+          "old_start": 399,
+          "new_start": 399,
+          "lines": 85,
+          "baseline_sha256": "0878c35b5f814dbe76cabc30e5174f8013779df1a0ce824f583c542091789620",
+          "moved_sha256": "0878c35b5f814dbe76cabc30e5174f8013779df1a0ce824f583c542091789620",
+          "byte_identical": true
+        },
+        {
+          "symbol": "_NoResults",
+          "old_start": 485,
+          "new_start": 485,
+          "lines": 17,
+          "baseline_sha256": "7ed29c9bf585c9e47f90c103733a87c39fad9a119329e9cb903614cc6e889c59",
+          "moved_sha256": "7ed29c9bf585c9e47f90c103733a87c39fad9a119329e9cb903614cc6e889c59",
+          "byte_identical": true
+        },
+        {
+          "symbol": "_ContactCard",
+          "old_start": 506,
+          "new_start": 506,
+          "lines": 131,
+          "baseline_sha256": "a33dbe912953a9067b7e9185b4dec3cf131f0312ae9c979856ab58276ca61144",
+          "moved_sha256": "a33dbe912953a9067b7e9185b4dec3cf131f0312ae9c979856ab58276ca61144",
+          "byte_identical": true
+        }
+      ],
+      "only_import_deltas": [
+        {
+          "line": 1,
+          "before": "import '../../widgets/zyra_developer_title.dart';",
+          "after": "import '../widgets/zyra_developer_title.dart';"
+        },
+        {
+          "line": 2,
+          "before": "import '../../widgets/zyra_reference_label.dart';",
+          "after": "import '../widgets/zyra_reference_label.dart';"
+        },
+        {
+          "line": 3,
+          "before": "import '../../widgets/zyra_state_widgets.dart';",
+          "after": "import '../widgets/zyra_state_widgets.dart';"
+        },
+        {
+          "line": 4,
+          "before": "import '../../widgets/zyra_help_support_page.dart';",
+          "after": "import '../widgets/zyra_help_support_page.dart';"
+        },
+        {
+          "line": 30,
+          "before": "import '../../widgets/zyra_tap_feedback.dart';",
+          "after": "import '../widgets/zyra_tap_feedback.dart';"
+        },
+        {
+          "line": 32,
+          "before": "import '../../dev/zyra_app_gold_preview.dart';",
+          "after": "import 'zyra_app_gold_preview.dart';"
+        },
+        {
+          "line": 34,
+          "before": "import '../../data/help_content.dart';",
+          "after": "import '../data/help_content.dart';"
+        },
+        {
+          "line": 35,
+          "before": "import '../../services/zyra_auth.dart';",
+          "after": "import '../services/zyra_auth.dart';"
+        },
+        {
+          "line": 36,
+          "before": "import '../../services/zyra_product_telemetry.dart';",
+          "after": "import '../services/zyra_product_telemetry.dart';"
+        },
+        {
+          "line": 37,
+          "before": "import '../../state/app_state.dart';",
+          "after": "import '../state/app_state.dart';"
+        },
+        {
+          "line": 38,
+          "before": "import '../../theme/zyra_colors.dart';",
+          "after": "import '../theme/zyra_colors.dart';"
+        },
+        {
+          "line": 39,
+          "before": "import '../../theme/zyra_text.dart';",
+          "after": "import '../theme/zyra_text.dart';"
+        },
+        {
+          "line": 40,
+          "before": "import 'safety_case_status_screen.dart';",
+          "after": "import '../screens/settings/safety_case_status_screen.dart';"
+        }
+      ]
+    }
+  ],
+  "consumer_checks": [
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/identity_verification_screen.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/edit_profile_screen.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_full_screen_error.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/auth_gate_recovery_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/browse_options_menu_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/edit_profile_support_destination_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/founder_launch_review_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/full_screen_error_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/help_support_preview_reuse_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/legal_document_destinations_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/line146_q241_disclosure_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/line149_accepted_integration_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/lock22_guardian_safety_advice_contract_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/lock22_safety_advice_contract_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/one_journey_resume_checkpoint_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/profile_membership_consistency_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/profile_tab_monogram_contract_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/purchase_wording_preview_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/visual/basic_plans_capture_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/visual/line126_coverage_entry_routes_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/visual/line81_compatibility_topics_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/visual/zyra_retained_code_help_reuse_visual_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/whole_app_settings_destinations_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/zyra_observability_funnel_wiring_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/zyra_one_upgrade_fit_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/zyra_one_upgrade_page_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/zyra_profile_video_view_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    },
+    {
+      "path": "SOURCE/test/zyra_retained_route_reuse_test.dart",
+      "import_or_exact_source_literal_only": true,
+      "assertions_and_skips_preserved": true
+    }
+  ],
+  "owned_paths": [
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+    "SOURCE/lib/dev/zyra_planned_help_support_screen.dart",
+    "SOURCE/lib/dev/zyra_planned_zyra_one_upgrade_page.dart",
+    "SOURCE/lib/screens/onboarding/identity_verification_screen.dart",
+    "SOURCE/lib/screens/profile/edit_profile_screen.dart",
+    "SOURCE/lib/screens/settings/help_support_screen.dart",
+    "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+    "SOURCE/lib/widgets/zyra_full_screen_error.dart",
+    "SOURCE/test/auth_gate_recovery_test.dart",
+    "SOURCE/test/browse_options_menu_test.dart",
+    "SOURCE/test/edit_profile_support_destination_test.dart",
+    "SOURCE/test/founder_launch_review_test.dart",
+    "SOURCE/test/full_screen_error_test.dart",
+    "SOURCE/test/guardian_card_shell_test.dart",
+    "SOURCE/test/help_support_preview_reuse_test.dart",
+    "SOURCE/test/hidden_profiles_and_support_test.dart",
+    "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+    "SOURCE/test/legal_document_destinations_test.dart",
+    "SOURCE/test/line146_q241_disclosure_test.dart",
+    "SOURCE/test/line149_accepted_integration_test.dart",
+    "SOURCE/test/lock22_guardian_safety_advice_contract_test.dart",
+    "SOURCE/test/lock22_safety_advice_contract_test.dart",
+    "SOURCE/test/one_journey_resume_checkpoint_test.dart",
+    "SOURCE/test/profile_membership_consistency_test.dart",
+    "SOURCE/test/profile_tab_monogram_contract_test.dart",
+    "SOURCE/test/purchase_wording_preview_test.dart",
+    "SOURCE/test/visual/basic_plans_capture_test.dart",
+    "SOURCE/test/visual/line126_coverage_entry_routes_test.dart",
+    "SOURCE/test/visual/line81_compatibility_topics_test.dart",
+    "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+    "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+    "SOURCE/test/visual/zyra_retained_code_help_reuse_visual_test.dart",
+    "SOURCE/test/whole_app_settings_destinations_test.dart",
+    "SOURCE/test/zyra_observability_funnel_wiring_test.dart",
+    "SOURCE/test/zyra_one_upgrade_fit_test.dart",
+    "SOURCE/test/zyra_one_upgrade_page_test.dart",
+    "SOURCE/test/zyra_profile_video_view_test.dart",
+    "SOURCE/test/zyra_retained_route_reuse_test.dart"
+  ],
+  "new_whole_source_or_test_removals": 0,
+  "new_skips": 0,
+  "golden_capture_artifacts_verified": 7937,
+  "golden_capture_changes": [],
+  "index_entries_exact_before_staging": 9236,
+  "app_line_delta": 3,
+  "delta_explanation": "Exact original 480+636 physical lines relocated intact, import paths rebased without line-count change; retained facades add 2+1 export lines. All 1045 declaration lines byte-identical. Test line count unchanged.",
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 198,719 lines in 386 files |\n| Developer and preview code inside it | 68,114 lines in 105 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,554 lines in 679 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 198,722 lines in 388 files |\n| Developer and preview code inside it | 69,230 lines in 107 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,554 lines in 679 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n",
+  "source_commit": "6e5aec823731b2a7209ecbb6297cdca9aeef4097",
+  "owned_source_hashes": {
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "6e36bc32fd7227dcb5b810a9f13476151271966086c64c9c59f34843a2f19b8e",
+    "SOURCE/lib/dev/zyra_planned_help_support_screen.dart": "39d38c45b4e72f4fc5161304d91d9ccdbd27e664ba04b3e748a5ed6dfb409816",
+    "SOURCE/lib/dev/zyra_planned_zyra_one_upgrade_page.dart": "0a72b0a0609daefa4f6d576f794cef39dae600e857da3ec165b8a817c98ccf09",
+    "SOURCE/lib/screens/onboarding/identity_verification_screen.dart": "bb78587d54cd1ee665c7767cc99d1f9a32200d54f50f6bcb31c4e889869bb9c9",
+    "SOURCE/lib/screens/profile/edit_profile_screen.dart": "0b86a72c3823b1d36369f7165cd4fc54555635b36f05c1ba540de6f2bd84a7ce",
+    "SOURCE/lib/screens/settings/help_support_screen.dart": "af8caa7fbaf618db26b656ba14cbb13d3bfae93efdb3824aa12c352a1660817b",
+    "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart": "ccc81931b5d2193dbef60847d07fc7ac7fe1f7fe00f29ef64bb7d49ba1bc8327",
+    "SOURCE/lib/widgets/zyra_full_screen_error.dart": "01a31958c0f1c2cac576143ec538c6f4a333041a83b051e384856cc3ae0bb90c",
+    "SOURCE/test/auth_gate_recovery_test.dart": "31f8bc65086caa112390eda5f3a2bb31c4fd2edba94b9559ede46b9a81f3ceda",
+    "SOURCE/test/browse_options_menu_test.dart": "ee86c181ef9f3157caae9b1b38af2c76834b90de77b6a8c09736c30433594be4",
+    "SOURCE/test/edit_profile_support_destination_test.dart": "07cf383e5c49a506144ae9707f33aa86116bc4f3c681c2d097461bdc94293ec1",
+    "SOURCE/test/founder_launch_review_test.dart": "7edde4fb796d846c090137961ce1497ee70c6a0dab513969abf6f0e606464882",
+    "SOURCE/test/full_screen_error_test.dart": "b0abb6fc379dc6327b66dba4c7f373ec2e3a7f1e7629b5a5be04af680cf7569d",
+    "SOURCE/test/guardian_card_shell_test.dart": "6fe74e3bc1f8994d020c08b498d6531a1d3ada66158ebb7910ab82d77c082fae",
+    "SOURCE/test/help_support_preview_reuse_test.dart": "1d49146f9f37ad7bffd0e80d7c8a2ceaeb54c88d3008f71318b281a1eeb2ef96",
+    "SOURCE/test/hidden_profiles_and_support_test.dart": "6bb80285feb262daf5f0d97b7eb39b91dfb885819bc332784abe870f35b584ac",
+    "SOURCE/test/identity_privacy_preview_boundary_test.dart": "1cc4aa56e59e1c57b5a71f1a9d385745237886cc2948434e91a3dce586b7ba0c",
+    "SOURCE/test/legal_document_destinations_test.dart": "da9a2d22d2c81003fdf7d6335487227b304f87bde29fd3a64e661a64e791184f",
+    "SOURCE/test/line146_q241_disclosure_test.dart": "2dbb8b60b6edf4dba2f4de9ec7713693a71c877257516a1c070aa3484d4ca88d",
+    "SOURCE/test/line149_accepted_integration_test.dart": "d7796ac1fbcab4fd23be4ae887575391ec5e0a9b65090fd64e030df30e00aef2",
+    "SOURCE/test/lock22_guardian_safety_advice_contract_test.dart": "433ccc470a351fecacbc9465c18d78250020e81024d53f854a6062e25191d358",
+    "SOURCE/test/lock22_safety_advice_contract_test.dart": "f86c6d1dc99947dc7864958b215be16dbd4695a704330201d8ab4397983e3f89",
+    "SOURCE/test/one_journey_resume_checkpoint_test.dart": "a5e70911ff846d42a2539746855397538c9a18b2a5ef0d152972c0db7f5a2ab1",
+    "SOURCE/test/profile_membership_consistency_test.dart": "95c4c2cfe73b5aff4781b1bf4907193348b6f0d27c8dc87329f23bd41a6a3607",
+    "SOURCE/test/profile_tab_monogram_contract_test.dart": "6b3b45ab8df8f6b38a8932fdbc78edcdc647e8c408e17cb364913d062c04960c",
+    "SOURCE/test/purchase_wording_preview_test.dart": "2912e5d9519a72878c6518dd9ca5a4f41b65af071cef5ef85db61c6c16cf4cf5",
+    "SOURCE/test/visual/basic_plans_capture_test.dart": "7a548a5c2fc908a1189d57949425f22259234d6ce32bd5c1cef3afff4fc5a165",
+    "SOURCE/test/visual/line126_coverage_entry_routes_test.dart": "e044a7851de60f94123ba784d9d8a762b9b0d03d65e33bd3b237a4c39978ce70",
+    "SOURCE/test/visual/line81_compatibility_topics_test.dart": "5160009ee2bcbadebc69a4c8deb0e08a6131359d34445be9e51fe0f70f0af3fa",
+    "SOURCE/test/visual/line81_profiles_swipe_test.dart": "f4301e9338d348f05028d22452016d8cb6dd9be15d69df75f550a7cb476a5c39",
+    "SOURCE/test/visual/line88_guardian_compatibility_test.dart": "9b1c59b09b9176d9b00d215517e29c4319c6b92a666d0dc0fb04f199a6e99ef9",
+    "SOURCE/test/visual/zyra_retained_code_help_reuse_visual_test.dart": "7621e34dca2ab96a4c861ad79b107d41e4b3d564d210fb15b820adf5d04f9786",
+    "SOURCE/test/whole_app_settings_destinations_test.dart": "e37de4c461a4a525c32fc45f5862cbc316725bc6e2b60b4431a5b5b7f8f02f9b",
+    "SOURCE/test/zyra_observability_funnel_wiring_test.dart": "d99e46e1c6fc043dfe6b146db17c9a96fd27a051bb511e80af9e6ab07912d091",
+    "SOURCE/test/zyra_one_upgrade_fit_test.dart": "afffa981be8ed28e2f712f0228e1a521cb2a156071ecaae5a2c2a83cb65b38a1",
+    "SOURCE/test/zyra_one_upgrade_page_test.dart": "12eebe59ad13d906ccd9296aff209213e4eefe817ab6504c6d1d5f328c240774",
+    "SOURCE/test/zyra_profile_video_view_test.dart": "78c681cec679b9e83e74e885241ca5fdab08f7467b6994871ab62b6bb01d3241",
+    "SOURCE/test/zyra_retained_route_reuse_test.dart": "5b4479300049d82e90916a1ba0eaf42598731b653181ea64c61924a0b63254a3"
+  },
+  "planned_old_origin_imports": [],
+  "baseline_hash_inventory": {
+    "SOURCE_dotgithub_prior_evidence_dirty_files": 7830,
+    "all_dirty_file_hashes": 584,
+    "golden_capture_artifacts": 7937,
+    "unrelated_index_entries_preserved": 9200
+  },
+  "unrelated_index_entries_exact_after_commit": 9200,
+  "independent_review": "PASS: exact declaration, consumer, raw test, golden/capture, source/evidence/index verification before publication",
+  "final_verification": {
+    "protected_unowned_files_verified_excluding_authorized_receipts": 7792,
+    "unrelated_dirty_files_verified_excluding_authorized_receipts": 582,
+    "golden_capture_artifacts_verified": 7937,
+    "owned_source_hashes_verified": 38,
+    "unrelated_index_entries_exact": 9200,
+    "SOURCE_dotgithub_clean": true,
+    "protected_changes": [],
+    "unrelated_changes": []
+  },
+  "working_receipts": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "change": "Only line162 Status, Built on and Live:no tag",
+      "intake_sha256": "0a5333d3cfea5b4ca1216466c60677c9d77d892dd73c4f3d5af25856a7645953",
+      "before_sha256": "0771b571561c690bbc3631faadd4703a7041fd3cbc0cfd77db145e08f155a40f",
+      "concurrent_unowned_edit_before_receipt": true,
+      "after_sha256": "ce96663ad370369d502758870783bb575f2396ee97c43e8c3cf0bb1478bc9c1c",
+      "inverse_edit_matches_latest_pre_edit_hash": true,
+      "all_other_latest_bytes_preserved": true,
+      "index_untouched": true
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "change": "One measured queue162 history row only",
+      "before_sha256": "f3e354d1f0c2c4d54554e625325c5641e9271cd8f903b5a6c046b41006548633",
+      "after_sha256": "c3a9ca80949006710c5d546250479fc7846ee50d46ddaaebac1d8418fc0de1ce",
+      "inverse_edit_matches_intake_hash": true,
+      "index_untouched": true
+    }
+  ],
+  "unowned_changes_at_early_verification": [],
+  "unrelated_dirty_changes_at_early_verification": []
+}

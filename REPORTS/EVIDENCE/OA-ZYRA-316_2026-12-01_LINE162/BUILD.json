@@ -1,0 +1,18 @@
+{
+  "commit_sha": "6e5aec823731b2a7209ecbb6297cdca9aeef4097",
+  "flutter_version": "3.44.2",
+  "build_mode": "pure shared source move; protected analyzer and focused tests; no app build",
+  "timestamp_utc": "2026-12-01T11:39:00.929626+00:00",
+  "queue_line": 162,
+  "brief": "DOC-ZYRA-0539",
+  "oa": "OA-ZYRA-316",
+  "live": false,
+  "new_libraries": [
+    "SOURCE/lib/dev/zyra_planned_zyra_one_upgrade_page.dart",
+    "SOURCE/lib/dev/zyra_planned_help_support_screen.dart"
+  ],
+  "old_facades_retained": true,
+  "handover": "MOVE_PROOF.json + CHECKS.json name exact files, bodies, line deltas, preservation and checks. C0/R/Q253 remain deferred.",
+  "required_exact_source_ci": "46634915624 SUCCESS; 24 successful jobs; 7206 passed / 251 existing skips / 0 failed",
+  "working_receipts": "Queue162 BUILT/date/Live:no and one tracker history row working-only for normal sweep; their index entries preserved outside source/evidence commits."
+}
