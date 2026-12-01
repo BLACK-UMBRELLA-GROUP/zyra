@@ -1168,7 +1168,11 @@ void main() {
     }
 
     await open();
-    expect(find.text('Hassan · Main Guardian'), findsOneWidget);
+    expect(
+      find.descendant(of: _menuSheet, matching: find.text('Hassan')),
+      findsOneWidget,
+    );
+    expect(find.text('MAIN GUARDIAN · FATHER'), findsOneWidget);
     expect(
       find.descendant(of: _card(_hassanId), matching: _menuSheet),
       findsNothing,

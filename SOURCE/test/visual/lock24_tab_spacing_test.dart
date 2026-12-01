@@ -961,6 +961,7 @@ void main() {
                       (compact &&
                           (screen == 'Profiles' ||
                               screen == 'Network' ||
+                              screen == 'Journeys' ||
                               screen == 'Seekers' ||
                               screen == 'Seekers — unlinked'))) &&
                   overflow != null) {
@@ -994,12 +995,15 @@ void main() {
                 expect(t.getRect(card), frame);
                 await atEnd.up();
                 await t.pump(const Duration(milliseconds: 400));
-                if (screen == 'Network') {
-                  // PF-8 follows the Profiles card: only overflowing content
-                  // scrolls; both actions stay reachable inside the fixed face.
+                if (screen == 'Network' || screen == 'Journeys') {
+                  // PF-8 / PF-23 follow the Profiles B card: only overflowing
+                  // content scrolls; its actual actions remain reachable.
                   for (final action in [
-                    _key('guardian_connect_confirm'),
-                    _key('guardian_introduce_confirm'),
+                    if (screen == 'Network') ...[
+                      _key('guardian_connect_confirm'),
+                      _key('guardian_introduce_confirm'),
+                    ] else
+                      _key('guardian_journey'),
                   ]) {
                     await t.ensureVisible(action);
                     await t.pump();
@@ -1010,7 +1014,9 @@ void main() {
                     expect(t.getRect(card), frame);
                   }
                 }
-                if (pf12SmallMainScroll || screen == 'Network') {
+                if (pf12SmallMainScroll ||
+                    screen == 'Network' ||
+                    screen == 'Journeys') {
                   overflow.jumpTo(initial);
                   await t.pump();
                   expect(overflow.pixels, closeTo(initial, .01));

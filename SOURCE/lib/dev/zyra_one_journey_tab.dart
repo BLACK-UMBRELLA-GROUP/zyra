@@ -18,6 +18,7 @@ import '../widgets/zyra_tap_feedback.dart';
 import '../widgets/zyra_swipe_track.dart';
 import '../widgets/zyra_photo_text_fade.dart';
 import '../widgets/zyra_one_pill.dart';
+import '../widgets/zyra_photo_card_header.dart';
 
 ScrollPhysics _fixedCardPhysics(BuildContext context) =>
     MediaQuery.textScalerOf(context).scale(14) > 14
@@ -407,76 +408,17 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
         : 'Journey with ${card.firstName}, ${card.stageNumber > 0 ? 'stage ${card.stageNumber} of 8, ' : ''}'
               '${card.stageLabel}, ${card.nextStep.replaceAll(' · ', ' ')}, '
               '${index + 1} of ${widget.capacity}',
-    child: _JourneyIvorySurface(
+    child: ZyraJourneyProfilesCard(
+      card: card,
       surfaceKey: ValueKey('journey_tab_person_${card.id}'),
-      goldOutline: true,
-      child: LayoutBuilder(
-        builder: (context, constraints) {
-          final width = math.max(1.0, constraints.maxWidth - 32);
-          final scale = MediaQuery.textScalerOf(context).scale(1);
-          final portraitSize = math.max(
-            72.0,
-            math.min(150.0, constraints.maxHeight * (scale > 1.2 ? .24 : .3)),
-          );
-          return ZyraShadowScrollView(
-            key: ValueKey('journey_tab_overlay_scroll_${card.id}'),
-            physics: ZyraMotion.fixedCardScrollPhysics,
-            child: ConstrainedBox(
-              constraints: BoxConstraints(minHeight: constraints.maxHeight),
-              child: IntrinsicHeight(
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 20, 16, 16),
-                  child: card.unavailable
-                      ? Center(child: _unavailable(card, current))
-                      : Column(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            Expanded(
-                              child: Center(
-                                child: Column(
-                                  mainAxisSize: MainAxisSize.min,
-                                  children: [
-                                    _JourneyAvatar(
-                                      card: card,
-                                      size: portraitSize,
-                                    ),
-                                    const SizedBox(height: 12),
-                                    _JourneyName(card: card, width: width),
-                                    SizedBox(height: 8),
-                                    _journeyWords(
-                                      context,
-                                      card.stageNumber > 0
-                                          ? 'STAGE ${card.stageNumber} OF 8 · ${card.stageLabel.toUpperCase()}'
-                                          : card.stageLabel,
-                                      _journeyCaps,
-                                      width,
-                                      align: TextAlign.center,
-                                    ),
-                                    if (card.stageNumber > 0) ...[
-                                      const SizedBox(height: 10),
-                                      FractionallySizedBox(
-                                        widthFactor: .7,
-                                        child: _JourneyProgress(
-                                          stage: card.stageNumber,
-                                        ),
-                                      ),
-                                    ],
-                                  ],
-                                ),
-                              ),
-                            ),
-                            const SizedBox(height: 14),
-                            _JourneyFacts(card: card, width: width),
-                            const SizedBox(height: 12),
-                            _continueButton(card, current),
-                          ],
-                        ),
-                ),
-              ),
-            ),
-          );
-        },
-      ),
+      scrollKey: ValueKey('journey_tab_overlay_scroll_${card.id}'),
+      facts: [
+        ('AGE', card.displayAge),
+        ('LOCATION', card.displayLocation),
+        ('NEXT STEP', card.nextStep),
+      ],
+      action: _continueButton(card, current),
+      unavailable: _unavailable(card, current),
     ),
   );
 
@@ -679,6 +621,7 @@ Text _journeyWords(
   TextStyle style,
   double width, {
   TextAlign? align,
+  Key? key,
 }) {
   final painter = _journeyPainter(context, style);
   final effective = painter.text!.style;
@@ -720,6 +663,7 @@ Text _journeyWords(
   }
   return Text(
     rendered,
+    key: key,
     semanticsLabel: explicitLines ? text : null,
     textAlign: align,
     softWrap: explicitLines ? false : null,
@@ -810,20 +754,28 @@ class _JourneyAvatar extends StatelessWidget {
 }
 
 class _JourneyName extends StatelessWidget {
-  const _JourneyName({required this.card, required this.width});
+  const _JourneyName({
+    required this.card,
+    required this.width,
+    this.compact = false,
+  });
   final ZyraJourneyTabCard card;
   final double width;
+  final bool compact;
 
   @override
   Widget build(BuildContext context) => Column(
     mainAxisSize: MainAxisSize.min,
+    crossAxisAlignment: compact
+        ? CrossAxisAlignment.start
+        : CrossAxisAlignment.center,
     children: [
       _journeyWords(
         context,
         card.displayName,
-        ZyraText.heading(size: 28).copyWith(height: 1.15),
+        ZyraText.heading(size: compact ? 24 : 28).copyWith(height: 1.15),
         width,
-        align: TextAlign.center,
+        align: compact ? TextAlign.start : TextAlign.center,
       ),
       if (card.seekerOne) ...[
         const SizedBox(height: 7),
@@ -892,16 +844,36 @@ class _JourneyTile extends StatelessWidget {
   );
 }
 
-class _JourneyFacts extends StatelessWidget {
-  const _JourneyFacts({required this.card, required this.width});
+/// Accepted B presentation for Seeker and Guardian cards. The admitted caller
+/// projects the facts and owns the exact action; this widget grants no access.
+class ZyraJourneyProfilesCard extends StatelessWidget {
+  const ZyraJourneyProfilesCard({
+    super.key,
+    required this.card,
+    required this.surfaceKey,
+    required this.scrollKey,
+    required this.facts,
+    required this.action,
+    this.unavailable,
+    this.guardian = false,
+  });
   final ZyraJourneyTabCard card;
-  final double width;
+  final Key surfaceKey, scrollKey;
+  final List<(String, String)> facts;
+  final Widget action;
+  final Widget? unavailable;
+  final bool guardian;
 
   @override
-  Widget build(BuildContext context) {
-    final half = (width - 10) / 2;
-    final stack =
-        ![('AGE', card.displayAge), ('LOCATION', card.displayLocation)].every(
+  Widget build(BuildContext context) => _JourneyIvorySurface(
+    surfaceKey: surfaceKey,
+    goldOutline: true,
+    child: LayoutBuilder(
+      builder: (context, constraints) {
+        final width = math.max(1.0, constraints.maxWidth - 32);
+        final half = (width - 10) / 2;
+        final pair = facts.take(2).toList();
+        final stack = !pair.every(
           (fact) =>
               _journeyWordFits(
                 context,
@@ -916,35 +888,171 @@ class _JourneyFacts extends StatelessWidget {
                 half - 30,
               ),
         );
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        if (stack) ...[
-          _JourneyTile(label: 'AGE', value: card.displayAge, width: width),
-          const SizedBox(height: 10),
-          _JourneyTile(
-            label: 'LOCATION',
-            value: card.displayLocation,
-            width: width,
-          ),
-        ] else
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              _JourneyTile(label: 'AGE', value: card.displayAge, width: half),
-              const SizedBox(width: 10),
-              _JourneyTile(
-                label: 'LOCATION',
-                value: card.displayLocation,
-                width: half,
+        double tileHeight((String, String) fact, double tileWidth) =>
+            28 +
+            zyraCardTextHeight(
+              context,
+              fact.$1,
+              _JourneyTile.labelStyle,
+              tileWidth - 28,
+            ) +
+            zyraCardTextHeight(
+              context,
+              fact.$2,
+              _JourneyTile.valueStyle,
+              tileWidth - 28,
+            );
+        final pairHeight = stack
+            ? pair.map((f) => tileHeight(f, width)).reduce((a, b) => a + 10 + b)
+            : pair.map((f) => tileHeight(f, half)).reduce(math.max);
+        final factHeight =
+            pairHeight +
+            facts
+                .skip(2)
+                .fold<double>(0, (h, f) => h + 10 + tileHeight(f, width));
+        final scale = MediaQuery.textScalerOf(context).scale(1);
+        final portraitSize = math.max(
+          72.0,
+          math.min(150.0, constraints.maxHeight * (scale > 1.2 ? .24 : .3)),
+        );
+        final stage = card.stageNumber > 0
+            ? 'STAGE ${card.stageNumber} OF 8 · ${card.stageLabel.toUpperCase()}'
+            : card.stageLabel;
+        final textHeight =
+            zyraCardTextHeight(
+              context,
+              card.displayName,
+              ZyraText.heading(size: 28).copyWith(height: 1.15),
+              width,
+            ) +
+            (card.seekerOne ? 7 + zyraCardOneHeight(context) : 0) +
+            8 +
+            zyraCardTextHeight(context, stage, _journeyCaps, width) +
+            (card.stageNumber > 0 ? 14 : 0);
+        final actionHeight = math.max(
+          52.0,
+          zyraCardTextHeight(
+                context,
+                guardian ? 'Open Journey' : 'Continue Journey',
+                zyraProfilesActionStyle(),
+                width - 20,
+              ) +
+              16,
+        );
+        return ZyraShadowScrollView(
+          key: scrollKey,
+          physics: ZyraMotion.fixedCardScrollPhysics,
+          child: ConstrainedBox(
+            constraints: BoxConstraints(minHeight: constraints.maxHeight),
+            child: IntrinsicHeight(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(16, 20, 16, 16),
+                child: card.unavailable
+                    ? Center(child: unavailable)
+                    : Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Expanded(
+                            child: Center(
+                              child: ZyraPhotoCardHeader(
+                                identity: guardian
+                                    ? 'guardian_${card.id}'
+                                    : 'journey_${card.id}',
+                                width: width,
+                                availableHeight:
+                                    constraints.maxHeight -
+                                    36 -
+                                    14 -
+                                    factHeight -
+                                    12 -
+                                    actionHeight,
+                                portraitSize: portraitSize,
+                                largeTextHeight: textHeight,
+                                portraitBuilder: (size) =>
+                                    _JourneyAvatar(card: card, size: size),
+                                textBuilder: (textWidth, compact) => Column(
+                                  mainAxisSize: MainAxisSize.min,
+                                  crossAxisAlignment: compact
+                                      ? CrossAxisAlignment.start
+                                      : CrossAxisAlignment.center,
+                                  children: [
+                                    _JourneyName(
+                                      card: card,
+                                      width: textWidth,
+                                      compact: compact,
+                                    ),
+                                    const SizedBox(height: 8),
+                                    _journeyWords(
+                                      context,
+                                      stage,
+                                      _journeyCaps,
+                                      textWidth,
+                                      key: guardian
+                                          ? const ValueKey(
+                                              'guardian_journey_stage',
+                                            )
+                                          : null,
+                                      align: compact
+                                          ? TextAlign.start
+                                          : TextAlign.center,
+                                    ),
+                                    if (card.stageNumber > 0) ...[
+                                      const SizedBox(height: 10),
+                                      FractionallySizedBox(
+                                        widthFactor: compact ? 1 : .7,
+                                        child: _JourneyProgress(
+                                          stage: card.stageNumber,
+                                        ),
+                                      ),
+                                    ],
+                                  ],
+                                ),
+                              ),
+                            ),
+                          ),
+                          const SizedBox(height: 14),
+                          if (stack) ...[
+                            for (var i = 0; i < pair.length; i++) ...[
+                              if (i > 0) const SizedBox(height: 10),
+                              _JourneyTile(
+                                label: pair[i].$1,
+                                value: pair[i].$2,
+                                width: width,
+                              ),
+                            ],
+                          ] else
+                            Row(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                for (var i = 0; i < pair.length; i++) ...[
+                                  if (i > 0) const SizedBox(width: 10),
+                                  _JourneyTile(
+                                    label: pair[i].$1,
+                                    value: pair[i].$2,
+                                    width: half,
+                                  ),
+                                ],
+                              ],
+                            ),
+                          for (final fact in facts.skip(2)) ...[
+                            const SizedBox(height: 10),
+                            _JourneyTile(
+                              label: fact.$1,
+                              value: fact.$2,
+                              width: width,
+                            ),
+                          ],
+                          const SizedBox(height: 12),
+                          action,
+                        ],
+                      ),
               ),
-            ],
+            ),
           ),
-        const SizedBox(height: 10),
-        _JourneyTile(label: 'NEXT STEP', value: card.nextStep, width: width),
-      ],
-    );
-  }
+        );
+      },
+    ),
+  );
 }
 
 class _DashedJourneySurface extends StatelessWidget {

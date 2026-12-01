@@ -11,6 +11,7 @@ import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_profiles_components.dart';
 import '../widgets/zyra_profile_details_page.dart';
 import '../widgets/zyra_one_pill.dart';
+import '../widgets/zyra_photo_card_header.dart';
 import '../widgets/zyra_seeker_avatar.dart';
 import '../models/seeker_profile.dart';
 import '../widgets/zyra_swipe_track.dart';
@@ -283,6 +284,66 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
     final stack =
         ZyraProfileFactTile.needsFullWidth(context, relationship, half) ||
         ZyraProfileFactTile.needsFullWidth(context, linked, half);
+    final role = i == 0 && widget.adamMain
+        ? 'YOU ARE HIS MAIN GUARDIAN'
+        : 'YOU ARE AN ADDITIONAL GUARDIAN';
+    final nameStyle = ZyraText.heading(size: 28).copyWith(height: 1.1);
+    final roleStyle = ZyraText.body(
+      size: 11,
+      color: ZyraColors.goldText,
+    ).copyWith(letterSpacing: 1.3);
+    final textHeight =
+        zyraCardTextHeight(context, '$name Khan', nameStyle, width) +
+        (one ? 7 + zyraCardOneHeight(context) : 0) +
+        8 +
+        zyraCardTextHeight(context, role, roleStyle, width);
+    final journeyLabel = journey == null
+        ? 'No current Journey'
+        : 'Current Journey · ${parts!.first}';
+    final journeyDetail = journey == null
+        ? 'See $name’s page'
+        : parts!.skip(1).join(' · ');
+    double rowHeight(String label, String? detail) =>
+        26 +
+        math.max(
+          22,
+          zyraCardTextHeight(
+                context,
+                label,
+                ZyraText.body(size: 15),
+                width - 88,
+              ) +
+              (detail == null
+                  ? 0
+                  : 4 +
+                        zyraCardTextHeight(
+                          context,
+                          detail,
+                          ZyraText.body(size: 12.5),
+                          width - 88,
+                        )),
+        );
+    final pairHeight = stack
+        ? ZyraProfileFactTile.heightFor(context, relationship, width) +
+              10 +
+              ZyraProfileFactTile.heightFor(context, linked, width)
+        : math.max(
+            ZyraProfileFactTile.heightFor(context, relationship, half),
+            ZyraProfileFactTile.heightFor(context, linked, half),
+          );
+    final bodyHeight =
+        36 +
+        14 +
+        pairHeight +
+        10 +
+        ZyraProfileFactTile.heightFor(context, (
+          'MEMBERSHIP',
+          membership,
+        ), width) +
+        10 +
+        rowHeight(journeyLabel, journeyDetail) +
+        10 +
+        rowHeight('$name’s Guardian Circle', null);
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 20, 16, 16),
       child: Column(
@@ -290,50 +351,63 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
         children: [
           Expanded(
             child: Center(
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  ZyraProfileDetailsAvatar(
-                    size: avatarSize,
-                    profile: SeekerProfile(
-                      id: i == 0 ? 'draft-self' : 'draft-linked-yusuf',
-                      firstName: name,
-                      surnameLine: 'Khan',
-                      age: 0,
-                      city: '',
-                      gender: 'male',
-                      photos: i == 0 ? [?widget.adamPhoto] : const [],
-                      seekerPlan: one ? ZyraPlan.one : ZyraPlan.basic,
+              child: ZyraPhotoCardHeader(
+                identity: 'seeker_$i',
+                availableHeight: height - bodyHeight,
+                width: width,
+                portraitSize: avatarSize,
+                largeTextHeight: textHeight,
+                portraitBuilder: (size) => ZyraProfileDetailsAvatar(
+                  size: size,
+                  profile: SeekerProfile(
+                    id: i == 0 ? 'draft-self' : 'draft-linked-yusuf',
+                    firstName: name,
+                    surnameLine: 'Khan',
+                    age: 0,
+                    city: '',
+                    gender: 'male',
+                    photos: i == 0 ? [?widget.adamPhoto] : const [],
+                    seekerPlan: one ? ZyraPlan.one : ZyraPlan.basic,
+                  ),
+                  firstPhoto: i == 0 && widget.adamPhoto != null
+                      ? ZyraSeekerAvatar(
+                          photo: widget.adamPhoto,
+                          size: size - (one ? 9 : 0),
+                          alignmentX: widget.adamAvatarAlignment.dx,
+                          alignmentY: widget.adamAvatarAlignment.dy,
+                        )
+                      : null,
+                  showUnverifiedRing: false,
+                ),
+                textBuilder: (textWidth, compact) => Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: compact
+                      ? CrossAxisAlignment.start
+                      : CrossAxisAlignment.center,
+                  children: [
+                    zyraCardWords(
+                      context,
+                      '$name Khan',
+                      ZyraText.heading(
+                        size: compact ? 24 : 28,
+                      ).copyWith(height: 1.1),
+                      textWidth,
+                      align: compact ? TextAlign.start : TextAlign.center,
                     ),
-                    firstPhoto: i == 0 && widget.adamPhoto != null
-                        ? ZyraSeekerAvatar(
-                            photo: widget.adamPhoto,
-                            size: avatarSize - (one ? 9 : 0),
-                            alignmentX: widget.adamAvatarAlignment.dx,
-                            alignmentY: widget.adamAvatarAlignment.dy,
-                          )
-                        : null,
-                    showUnverifiedRing: false,
-                  ),
-                  const SizedBox(height: 12),
-                  Text(
-                    '$name Khan',
-                    textAlign: TextAlign.center,
-                    style: ZyraText.heading(size: 28).copyWith(height: 1.1),
-                  ),
-                  if (one) ...[const SizedBox(height: 7), const ZyraOnePill()],
-                  const SizedBox(height: 8),
-                  Text(
-                    i == 0 && widget.adamMain
-                        ? 'YOU ARE HIS MAIN GUARDIAN'
-                        : 'YOU ARE AN ADDITIONAL GUARDIAN',
-                    textAlign: TextAlign.center,
-                    style: ZyraText.body(
-                      size: 11,
-                      color: ZyraColors.goldText,
-                    ).copyWith(letterSpacing: 1.3),
-                  ),
-                ],
+                    if (one) ...[
+                      const SizedBox(height: 7),
+                      const ZyraOnePill(),
+                    ],
+                    const SizedBox(height: 8),
+                    zyraCardWords(
+                      context,
+                      role,
+                      roleStyle,
+                      textWidth,
+                      align: compact ? TextAlign.start : TextAlign.center,
+                    ),
+                  ],
+                ),
               ),
             ),
           ),

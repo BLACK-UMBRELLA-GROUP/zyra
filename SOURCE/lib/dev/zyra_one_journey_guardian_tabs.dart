@@ -21,8 +21,8 @@ import '../widgets/zyra_profiles_components.dart';
 import '../widgets/zyra_swipe_track.dart';
 import '../models/seeker_profile.dart';
 import 'zyra_request_activity_presentation.dart';
-import 'zyra_one_journey_tab.dart' show ZyraJourneyPhotoCard;
-import '../widgets/zyra_photo_text_fade.dart';
+import 'zyra_one_journey_tab.dart'
+    show ZyraJourneyTabCard, ZyraJourneyProfilesCard;
 import 'zyra_one_journey_guardian_seeker.dart';
 import 'zyra_one_journey_guardian_seekers.dart';
 import 'zyra_one_journey_guardian_action.dart';
@@ -241,8 +241,16 @@ class ZyraGuardianJourneyCard {
     required this.details,
     required this.stageLine,
     this.photo,
+    this.fullName,
+    this.location,
+    this.accessLabel,
+    this.nextStep,
+    this.seekerOne = false,
+    this.unavailable = false,
   });
   final String id, title, details, stageLine;
+  final String? fullName, location, accessLabel, nextStep;
+  final bool seekerOne, unavailable;
   final ImageProvider? photo;
 }
 
@@ -331,66 +339,69 @@ class _GuardianJourneyPagerState extends State<ZyraGuardianJourneyPager> {
               final card = widget.cards[page];
               return Semantics(
                 container: true,
-                label:
-                    '${card.title}, ${card.stageLine}, ${page + 1} of ${widget.cards.length}',
-                child: ZyraJourneyPhotoCard(
+                label: card.unavailable
+                    ? 'User not found, ${page + 1} of ${widget.cards.length}'
+                    : '${card.title}, ${card.stageLine}, ${page + 1} of ${widget.cards.length}',
+                child: ZyraJourneyProfilesCard(
                   surfaceKey: ValueKey('guardian_journey_person_${card.id}'),
                   scrollKey: ValueKey('guardian_journey_overlay_${card.id}'),
-                  photo: card.photo,
-                  fadeTone: ZyraPhotoFadeTone.guardian,
-                  goldOutline: true,
-                  children: [
-                    Text(
-                      card.stageLine.toUpperCase(),
-                      key: const ValueKey('guardian_journey_stage'),
-                      style: ZyraText.body(
-                        size: 11,
-                        color: Colors.white,
-                      ).copyWith(letterSpacing: 0, height: 1.4),
+                  guardian: true,
+                  card: ZyraJourneyTabCard(
+                    id: card.id,
+                    firstName: card.title,
+                    fullName: card.title,
+                    details: card.details,
+                    stageNumber:
+                        int.tryParse(
+                          RegExp(
+                                r'Stage (\d+)',
+                              ).firstMatch(card.stageLine)?.group(1) ??
+                              '',
+                        ) ??
+                        0,
+                    stageLabel: card.stageLine.contains(' · ')
+                        ? card.stageLine.split(' · ').skip(1).join(' · ')
+                        : card.stageLine,
+                    nextStep: card.nextStep ?? card.stageLine,
+                    photo: card.photo,
+                    seekerOne: card.seekerOne,
+                    unavailable: card.unavailable,
+                  ),
+                  unavailable: const Text('User not found'),
+                  facts: [
+                    ('WITH', card.fullName ?? card.details.split(' · ').first),
+                    ('LOCATION', card.location ?? ''),
+                    (
+                      'YOU',
+                      card.accessLabel ?? card.details.split('You: ').last,
                     ),
-                    const SizedBox(height: 12),
-                    Text(
-                      card.title,
-                      style: ZyraText.heading(
-                        size: 28,
-                        color: Colors.white,
-                      ).copyWith(fontWeight: FontWeight.w300, height: 1.2),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      card.details,
-                      style: ZyraText.body(
-                        size: 13,
-                        color: Colors.white.withValues(alpha: .78),
-                      ).copyWith(height: 1.4),
-                    ),
-                    const SizedBox(height: 16),
-                    FilledButton(
-                      key: const ValueKey('guardian_journey'),
-                      onPressed: ZyraTapFeedback.onTap(context, () {
-                        if (!current() || page != index || _track.isMoving) {
-                          return;
-                        }
-                        setState(() => _revision++);
-                        widget.onAction('journey_open_${card.id}');
-                      }, canAct: current),
-                      style: ZyraButtonStyle.defaultStyle(
-                        FilledButton.styleFrom(
-                          minimumSize: const Size(0, 42),
-                          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 16,
-                            vertical: 10,
-                          ),
-                          backgroundColor: ZyraColors.goldTextFill,
-                          foregroundColor: ZyraColors.foreground,
-                          textStyle: ZyraText.body(size: 14),
-                          shape: const StadiumBorder(),
-                        ),
-                      ),
-                      child: const Text('Open Journey'),
-                    ),
+                    ('NEXT STEP', card.nextStep ?? card.stageLine),
                   ],
+                  action: FilledButton(
+                    key: const ValueKey('guardian_journey'),
+                    onPressed: ZyraTapFeedback.onTap(context, () {
+                      if (!current() || page != index || _track.isMoving) {
+                        return;
+                      }
+                      setState(() => _revision++);
+                      widget.onAction('journey_open_${card.id}');
+                    }, canAct: current),
+                    style: ZyraButtonStyle.defaultStyle(
+                      FilledButton.styleFrom(
+                        minimumSize: const Size(0, 52),
+                        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 16,
+                          vertical: 10,
+                        ),
+                        backgroundColor: ZyraColors.goldTextFill,
+                        foregroundColor: ZyraColors.foreground,
+                        textStyle: ZyraText.body(size: 14),
+                        shape: const StadiumBorder(),
+                      ),
+                    ),
+                    child: const Text('Open Journey'),
+                  ),
                 ),
               );
             },
@@ -634,6 +645,7 @@ class _GuardianNetworkPagerState extends State<ZyraGuardianNetworkPager> {
                               mainGuardianDetail: false,
                               showUnverifiedRing: false,
                               requestAction: actions,
+                              requestActionHeight: 112,
                               firstPhoto: person.profilePhotoOne.isEmpty
                                   ? null
                                   : _photo(

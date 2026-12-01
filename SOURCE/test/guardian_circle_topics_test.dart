@@ -514,13 +514,13 @@ void main() {
       await _mount(tester, fixture);
       await _press(tester, _key('menu'));
       expect(find.text('Writes'), findsNWidgets(2));
-      expect(find.text('Reads only ›'), findsOneWidget);
+      expect(find.text('Reads only'), findsOneWidget);
       expect(tester.widget<InkWell>(_key('member_draft-self')).onTap, isNull);
       expect(tester.widget<InkWell>(_key('member_draft-hassan')).onTap, isNull);
       await _press(tester, _key('mute'));
-      expect(find.text('Unmute the whole Circle'), findsOneWidget);
+      expect(find.text('Unmute Circle'), findsOneWidget);
       await _press(tester, _key('mute'));
-      expect(find.text('Mute the whole Circle'), findsOneWidget);
+      expect(find.text('Mute Circle'), findsOneWidget);
       await _press(tester, _key('member_draft-yusuf'));
       expect(find.byType(ZyraGuardianFamilySheet), findsOneWidget);
       final sheet = tester.widget<ZyraGuardianFamilySheet>(
@@ -553,7 +553,7 @@ void main() {
         }
         await _press(tester, _key('report'));
         expect(
-          find.text('Press and hold a message to report it.'),
+          find.text('Press and hold a message, then choose Report.'),
           findsOneWidget,
         );
         expect(fixture.memberships, 0);
@@ -573,14 +573,14 @@ void main() {
       mute();
       await tester.pumpAndSettle();
       expect(haptics, before);
-      expect(find.text('Unmute the whole Circle'), findsOneWidget);
+      expect(find.text('Unmute Circle'), findsOneWidget);
       await _press(tester, _key('done'));
       final afterDone = haptics;
       mute();
       await tester.pumpAndSettle();
       expect(haptics, afterDone);
       await _press(tester, _key('menu'));
-      expect(find.text('Unmute the whole Circle'), findsOneWidget);
+      expect(find.text('Unmute Circle'), findsOneWidget);
     },
   );
 

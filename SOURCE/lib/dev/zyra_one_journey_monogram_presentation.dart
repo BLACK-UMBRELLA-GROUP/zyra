@@ -12,6 +12,10 @@ class ZyraGoldRingMonogram extends StatelessWidget {
     required this.size,
     required this.fontSize,
     this.ringColor,
+    this.gradient,
+    this.initialColor,
+    this.showRing,
+    this.ringWidth = 1,
     this.guardianOne,
     this.weight = FontWeight.w200,
     this.textScaler,
@@ -21,6 +25,13 @@ class ZyraGoldRingMonogram extends StatelessWidget {
   final String name;
   final double size, fontSize;
   final Color? ringColor;
+
+  /// Locked sheet avatars use their own gradient and a white initial. Other
+  /// surfaces retain their existing monogram paint when these are omitted.
+  final Gradient? gradient;
+  final Color? initialColor;
+  final bool? showRing;
+  final double ringWidth;
 
   /// A Guardian earns the ring only from a known One entitlement. Null
   /// keeps the shared decorative treatment for other kinds of artwork.
@@ -48,9 +59,11 @@ class ZyraGoldRingMonogram extends StatelessWidget {
           style:
               ZyraText.heading(
                 size: fontSize,
-                color: plainGuardian
-                    ? ZyraColors.secondaryText
-                    : ZyraColors.journeyGold,
+                color:
+                    initialColor ??
+                    (plainGuardian
+                        ? ZyraColors.secondaryText
+                        : ZyraColors.journeyGold),
               ).copyWith(
                 fontWeight: ZyraText.minimumReadingWeight(fontSize, weight),
               ),
@@ -61,17 +74,19 @@ class ZyraGoldRingMonogram extends StatelessWidget {
       alignment: Alignment.center,
       decoration: BoxDecoration(
         shape: BoxShape.circle,
-        color: plainGuardian ? ZyraColors.ivoryTop : null,
-        border: plainGuardian
+        color: gradient == null && plainGuardian ? ZyraColors.ivoryTop : null,
+        gradient: gradient,
+        border: !(showRing ?? !plainGuardian)
             ? null
             : Border.all(
+                width: ringWidth,
                 color:
                     ringColor ?? const Color(0xFFA9792E).withValues(alpha: .7),
               ),
       ),
       child: artworkOpacity == 1 || child != null ? foreground : null,
     );
-    final artwork = plainGuardian
+    final artwork = plainGuardian && gradient == null
         ? ZyraFloatingSurface(circle: true, child: monogram)
         : monogram;
     final content = artworkOpacity == 1

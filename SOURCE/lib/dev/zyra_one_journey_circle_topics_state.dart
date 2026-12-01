@@ -464,7 +464,7 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
         context: context,
         isScrollControlled: true,
         useSafeArea: true,
-        backgroundColor: ZyraColors.cardSurface,
+        backgroundColor: const Color(0xFFF7F2EA),
         barrierColor: const Color(0xFF1E1610).withValues(alpha: .38),
         shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(top: Radius.circular(26)),
@@ -500,7 +500,7 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
 
                 return _CircleTopicsMenu(
                   participants: _previewData!.participants,
-                  seekerAvatar: _seekerAvatar(36),
+                  seekerAvatar: _seekerAvatar,
                   readOnly: _topics!.readOnlyParticipantIds,
                   oneParticipantIds: _topics.oneParticipantIds,
                   viewerIsSeeker: widget.viewerIsSeeker,
@@ -533,7 +533,9 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
     }
     if (!_canActOnCircleRoute) return;
     _topicsChange(() => _readTopics(preserveDivider: true));
-    if (result == 'report') _notice('Press and hold a message to report it.');
+    if (result == 'report') {
+      _notice('Press and hold a message, then choose Report.');
+    }
     if (result == 'manage' && widget.viewerIsSeeker) {
       _topics!.onManageGuardians();
     }
@@ -625,7 +627,7 @@ class _CircleTopicsMenu extends StatelessWidget {
     required this.onBasic,
   });
   final List<ZyraFamilyCircleParticipant> participants;
-  final Widget seekerAvatar;
+  final Widget Function(double size) seekerAvatar;
   final Set<String> readOnly, oneParticipantIds;
   final bool viewerIsSeeker, muted, chatMuted;
   final String? chatLabel, toast;
@@ -634,160 +636,344 @@ class _CircleTopicsMenu extends StatelessWidget {
   final ValueChanged<String> onBasic;
   @override
   Widget build(BuildContext context) {
-    Widget row(
-      String text,
-      VoidCallback action, {
-      String? trailing,
-      Key? key,
-    }) => InkWell(
-      key: key,
-      onTap: bind(context, action),
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 15),
-        child: Row(
-          children: [
-            Expanded(child: Text(text, style: ZyraText.body(size: 14))),
-            if (trailing != null)
-              Text(trailing, style: ZyraText.subtext(size: 12)),
-            if (trailing == null) const Icon(Icons.chevron_right, size: 16),
+    Widget avatar(ZyraFamilyCircleParticipant person, double size) {
+      if (person.memberRole != 'guardian') {
+        return DecoratedBox(
+          decoration: BoxDecoration(
+            shape: BoxShape.circle,
+            boxShadow: [
+              BoxShadow(
+                color: const Color(0xFFE8C98A).withValues(alpha: .75),
+                spreadRadius: size < 60 ? 1 : 2,
+              ),
+            ],
+          ),
+          child: seekerAvatar(size),
+        );
+      }
+      return DecoratedBox(
+        decoration: BoxDecoration(
+          shape: BoxShape.circle,
+          boxShadow: [
+            if (person.isMainGuardian)
+              BoxShadow(
+                color: const Color(0xFFA9792E).withValues(alpha: .75),
+                spreadRadius: 2,
+              ),
           ],
         ),
-      ),
-    );
-    final menu = SingleChildScrollView(
-      padding: const EdgeInsets.fromLTRB(22, 14, 22, 22),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Center(
-            child: Container(
-              width: 40,
-              height: 4,
-              decoration: BoxDecoration(
-                color: ZyraColors.foregroundMuted.withValues(alpha: .3),
-                borderRadius: BorderRadius.circular(4),
+        child: ZyraGoldRingMonogram(
+          name: person.firstName,
+          guardianOne: oneParticipantIds.contains(person.userId),
+          showRing: false,
+          ringColor: const Color(0xFFA9792E).withValues(alpha: .75),
+          size: size,
+          fontSize: (size * .38).roundToDouble(),
+          weight: FontWeight.w300,
+          initialColor: Colors.white,
+          gradient: LinearGradient(
+            begin: Alignment(-.3420201433, -.9396926208),
+            end: Alignment(.3420201433, .9396926208),
+            colors: [
+              person.firstName == 'Ibrahim'
+                  ? const Color(0xFF6B7A6A)
+                  : const Color(0xFF8A7660),
+              const Color(0xFF3E3328),
+            ],
+          ),
+        ),
+      );
+    }
+
+    Widget action(
+      String label,
+      String semantics,
+      IconData icon,
+      VoidCallback callback,
+      String key, {
+      bool selected = false,
+    }) {
+      final activate = bind(context, callback);
+      return Semantics(
+        label: semantics,
+        button: true,
+        selected: selected,
+        excludeSemantics: true,
+        onTap: activate,
+        child: InkWell(
+          key: ValueKey(key),
+          onTap: activate,
+          borderRadius: BorderRadius.circular(14),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Container(
+                width: 52,
+                height: 52,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: selected
+                      ? const Color(0xFFA9792E).withValues(alpha: .14)
+                      : const Color(0xFFFBF7F0),
+                  border: Border.all(
+                    color: const Color(
+                      0xFFA9792E,
+                    ).withValues(alpha: selected ? .7 : .35),
+                  ),
+                ),
+                child: Icon(icon, size: 22, color: const Color(0xFFA9792E)),
               ),
-            ),
+              const SizedBox(height: 6),
+              Text(
+                label,
+                textAlign: TextAlign.center,
+                style: ZyraText.body(size: 11.5).copyWith(height: 1.2),
+              ),
+            ],
           ),
-          const SizedBox(height: 16),
-          Text('Guardian Circle', style: ZyraText.heading(size: 22)),
-          const SizedBox(height: 14),
-          Text(
-            'IN THE CIRCLE',
-            style: ZyraText.subtext(
-              size: 11,
-            ).copyWith(color: ZyraColors.goldTextStrong, letterSpacing: 1),
-          ),
-          const SizedBox(height: 6),
-          for (final p in participants) ...[
-            InkWell(
-              key: ValueKey('circle_topics_member_${p.userId}'),
-              onTap: viewerIsSeeker && readOnly.contains(p.userId)
-                  ? bind(context, () => onBasic(p.userId))
-                  : null,
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
-                child: Row(
-                  children: [
-                    if (p.memberRole == 'guardian')
-                      ZyraGoldRingMonogram(
-                        name: p.firstName,
-                        guardianOne: oneParticipantIds.contains(p.userId),
-                        size: 36,
-                        fontSize: 14,
-                      )
-                    else
-                      seekerAvatar,
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            p.isCurrentUser ? 'You' : p.firstName,
-                            style: ZyraText.body(size: 14),
-                          ),
-                          Text(
-                            p.memberRole == 'seeker'
-                                ? 'Seeker'
-                                : p.isMainGuardian
-                                ? 'Main Guardian'
-                                : 'Additional Guardian',
-                            style: ZyraText.subtext(size: 12).copyWith(
-                              color: p.isMainGuardian
-                                  ? ZyraColors.goldTextStrong
-                                  : ZyraColors.secondaryStrong,
-                            ),
-                          ),
-                        ],
-                      ),
+        ),
+      );
+    }
+
+    final actions = [
+      if (chatLabel case final label?)
+        action(
+          chatMuted ? 'Unmute chat' : 'Mute chat',
+          chatMuted ? 'Unmute $label' : 'Mute $label',
+          Icons.notifications_off,
+          onMuteChat,
+          'circle_topics_mute_chat',
+          selected: chatMuted,
+        ),
+      action(
+        muted ? 'Unmute Circle' : 'Mute Circle',
+        muted ? 'Unmute the whole Circle' : 'Mute the whole Circle',
+        Icons.notifications_off,
+        onMute,
+        'circle_topics_mute',
+        selected: muted,
+      ),
+      action(
+        'Report',
+        'Report a message',
+        Icons.flag_outlined,
+        onReport,
+        'circle_topics_report',
+      ),
+      if (viewerIsSeeker)
+        action(
+          'Guardians',
+          'Manage your Guardians',
+          Icons.groups_outlined,
+          onManage,
+          'circle_topics_manage',
+        ),
+    ];
+    Widget member(ZyraFamilyCircleParticipant person, int index) {
+      final readsOnly = readOnly.contains(person.userId);
+      final manageable =
+          viewerIsSeeker && person.memberRole == 'guardian' && readsOnly;
+      return InkWell(
+        key: ValueKey('circle_topics_member_${person.userId}'),
+        onTap: manageable ? bind(context, () => onBasic(person.userId)) : null,
+        child: Container(
+          padding: const EdgeInsets.symmetric(vertical: 11),
+          decoration: BoxDecoration(
+            border: index == 0
+                ? null
+                : Border(
+                    top: BorderSide(
+                      color: const Color(0xFF3E2E1E).withValues(alpha: .08),
                     ),
-                    const SizedBox(width: 6),
+                  ),
+          ),
+          child: Row(
+            children: [
+              avatar(person, 40),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
                     Text(
-                      readOnly.contains(p.userId)
-                          ? 'Reads only${viewerIsSeeker ? ' ›' : ''}'
-                          : 'Writes',
+                      person.isCurrentUser ? 'You' : person.firstName,
+                      style: ZyraText.body(size: 15),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      person.memberRole == 'seeker'
+                          ? 'SEEKER'
+                          : person.isMainGuardian
+                          ? 'MAIN GUARDIAN'
+                          : 'ADDITIONAL GUARDIAN',
                       style: ZyraText.subtext(
-                        size: 12,
-                        color: ZyraColors.secondaryStrong,
-                      ),
+                        size: 10.5,
+                        color: person.isMainGuardian
+                            ? const Color(0xFF845F24)
+                            : const Color(0xFF6E6257),
+                      ).copyWith(letterSpacing: 1),
                     ),
                   ],
                 ),
               ),
-            ),
-            Divider(
-              height: 1,
-              color: ZyraColors.foregroundMuted.withValues(alpha: .18),
-            ),
-          ],
-          if (chatLabel case final label?) ...[
-            row(
-              chatMuted ? 'Unmute $label' : 'Mute $label',
-              onMuteChat,
-              trailing: chatMuted ? 'Muted' : null,
-              key: const ValueKey('circle_topics_mute_chat'),
-            ),
-            Divider(
-              height: 1,
-              color: ZyraColors.foregroundMuted.withValues(alpha: .18),
-            ),
-          ],
-          row(
-            muted ? 'Unmute the whole Circle' : 'Mute the whole Circle',
-            onMute,
-            trailing: muted ? 'Muted' : null,
-            key: const ValueKey('circle_topics_mute'),
+              const SizedBox(width: 12),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 2),
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(999),
+                  border: Border.all(
+                    color: readsOnly
+                        ? const Color(0xFF3E2E1E).withValues(alpha: .18)
+                        : const Color(0xFFA9792E).withValues(alpha: .5),
+                  ),
+                ),
+                child: Text(
+                  readsOnly ? 'Reads only' : 'Writes',
+                  style: ZyraText.body(
+                    size: 11,
+                    color: readsOnly
+                        ? const Color(0xFF6E6257)
+                        : const Color(0xFF845F24),
+                  ),
+                ),
+              ),
+              if (manageable) ...[
+                const SizedBox(width: 12),
+                Icon(
+                  Icons.chevron_right,
+                  size: 18,
+                  color: const Color(0xFF3E2E1E).withValues(alpha: .3),
+                ),
+              ],
+            ],
           ),
-          Divider(
-            height: 1,
-            color: ZyraColors.foregroundMuted.withValues(alpha: .18),
-          ),
-          row(
-            'Report a message',
-            onReport,
-            key: const ValueKey('circle_topics_report'),
-          ),
-          if (viewerIsSeeker) ...[
-            Divider(
-              height: 1,
-              color: ZyraColors.foregroundMuted.withValues(alpha: .18),
+        ),
+      );
+    }
+
+    final menu = SingleChildScrollView(
+      key: const ValueKey('circle_topics_options_scroll'),
+      padding: const EdgeInsets.fromLTRB(18, 14, 18, 26),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Container(
+            width: 40,
+            height: 4,
+            decoration: BoxDecoration(
+              color: const Color(0xFF3E2E1E).withValues(alpha: .18),
+              borderRadius: BorderRadius.circular(2),
             ),
-            row(
-              'Manage your Guardians',
-              onManage,
-              key: const ValueKey('circle_topics_manage'),
+          ),
+          const SizedBox(height: 14),
+          LayoutBuilder(
+            builder: (context, constraints) {
+              final width = participants.isEmpty
+                  ? 0.0
+                  : 58.0 + (participants.length - 1) * 44;
+              return Center(
+                child: SizedBox(
+                  width: width.clamp(0.0, constraints.maxWidth),
+                  height: 64,
+                  child: SingleChildScrollView(
+                    key: const ValueKey('circle_topics_avatar_viewport'),
+                    scrollDirection: Axis.horizontal,
+                    padding: const EdgeInsets.symmetric(vertical: 3),
+                    child: SizedBox(
+                      key: const ValueKey('circle_topics_avatar_stack'),
+                      width: participants.isEmpty
+                          ? 0
+                          : 58 + (participants.length - 1) * 44,
+                      height: 58,
+                      child: Stack(
+                        clipBehavior: Clip.none,
+                        children: [
+                          for (var i = 0; i < participants.length; i++)
+                            Positioned(
+                              left: i * 44,
+                              child: DecoratedBox(
+                                decoration: const BoxDecoration(
+                                  shape: BoxShape.circle,
+                                  boxShadow: [
+                                    BoxShadow(
+                                      color: Color(0xFFF7F2EA),
+                                      spreadRadius: 3,
+                                    ),
+                                  ],
+                                ),
+                                child: avatar(participants[i], 58),
+                              ),
+                            ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              );
+            },
+          ),
+          const SizedBox(height: 10),
+          Text(
+            'Guardian Circle',
+            style: ZyraText.heading(
+              size: 22,
+            ).copyWith(fontWeight: FontWeight.w300),
+            textAlign: TextAlign.center,
+          ),
+          const SizedBox(height: 2),
+          Text(
+            '${participants.length} in this circle',
+            style: ZyraText.subtext(size: 12.5),
+            textAlign: TextAlign.center,
+          ),
+          const SizedBox(height: 16),
+          LayoutBuilder(
+            builder: (context, constraints) {
+              final minWidth = MediaQuery.textScalerOf(context).scale(66);
+              final columns = (constraints.maxWidth / (minWidth + 6))
+                  .floor()
+                  .clamp(1, actions.length);
+              final width =
+                  (constraints.maxWidth - (columns - 1) * 6) / columns;
+              return Wrap(
+                spacing: 6,
+                runSpacing: 12,
+                alignment: WrapAlignment.spaceBetween,
+                children: [
+                  for (final child in actions)
+                    SizedBox(width: width, child: child),
+                ],
+              );
+            },
+          ),
+          const SizedBox(height: 14),
+          Container(
+            key: const ValueKey('circle_topics_members_card'),
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 2),
+            decoration: BoxDecoration(
+              color: const Color(0xFFFAF5EC).withValues(alpha: .85),
+              borderRadius: BorderRadius.circular(16),
+              boxShadow: [
+                BoxShadow(
+                  color: const Color(0xFF3E2E1E).withValues(alpha: .06),
+                  offset: const Offset(0, 4),
+                  blurRadius: 14,
+                ),
+              ],
             ),
-          ],
-          Divider(
-            height: 1,
-            color: ZyraColors.foregroundMuted.withValues(alpha: .18),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                for (var i = 0; i < participants.length; i++)
+                  member(participants[i], i),
+              ],
+            ),
           ),
           const SizedBox(height: 16),
           SizedBox(
             width: double.infinity,
-            height: 46,
+            height: 48,
             child: FilledButton(
               key: const ValueKey('circle_topics_done'),
               onPressed: bind(context, onDone),

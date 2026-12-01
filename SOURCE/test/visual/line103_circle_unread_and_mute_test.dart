@@ -512,10 +512,10 @@ void main() {
         await scenario.screenshot('${role.toLowerCase()}_past_unread');
 
         await scenario.tap('menu');
-        expect(find.text('Mute the whole Circle'), findsOneWidget);
+        expect(find.text('Mute Circle'), findsOneWidget);
         expect(_circle('mute_chat'), findsNothing);
         await scenario.tap('mute');
-        expect(find.text('Unmute the whole Circle'), findsOneWidget);
+        expect(find.text('Unmute Circle'), findsOneWidget);
         expect(
           find.text('Circle muted — no alerts, messages still arrive.'),
           findsOneWidget,
@@ -528,15 +528,34 @@ void main() {
         expect(h.latest.circleReadMessageKeys, hasLength(11));
         expect(_topics(t).messages, hasLength(10));
         await scenario.tap('menu');
-        expect(find.text('Mute Zainab’s chat'), findsOneWidget);
-        expect(find.text('Unmute the whole Circle'), findsOneWidget);
         expect(
-          t.getTopLeft(_circle('mute_chat')).dy,
-          lessThan(t.getTopLeft(_circle('mute')).dy),
+          find.byWidgetPredicate(
+            (w) => w is Semantics && w.properties.label == 'Mute Zainab’s chat',
+          ),
+          findsOneWidget,
+        );
+        expect(find.text('Unmute Circle'), findsOneWidget);
+        expect(
+          t.getTopLeft(_circle('mute_chat')).dx,
+          lessThan(t.getTopLeft(_circle('mute')).dx),
         );
         await scenario.tap('mute_chat');
-        expect(find.text('Unmute Zainab’s chat'), findsOneWidget);
-        expect(find.text('Muted'), findsNWidgets(2));
+        expect(
+          find.byWidgetPredicate(
+            (w) =>
+                w is Semantics && w.properties.label == 'Unmute Zainab’s chat',
+          ),
+          findsOneWidget,
+        );
+        expect(
+          find.byWidgetPredicate(
+            (w) =>
+                w is Semantics &&
+                w.properties.selected == true &&
+                (w.properties.label?.startsWith('Unmute ') ?? false),
+          ),
+          findsNWidgets(2),
+        );
         expect(
           find.text('Zainab’s chat muted — no alerts, messages still arrive.'),
           findsOneWidget,
@@ -570,12 +589,24 @@ void main() {
         expect(_topics(t).messages.single.message.id, 'active');
         expect(_topics(t).unreadDividerId, 'active');
         await scenario.tap('menu');
-        expect(find.text('Mute ${journey.firstName}’s chat'), findsOneWidget);
+        expect(
+          find.byWidgetPredicate(
+            (w) =>
+                w is Semantics &&
+                w.properties.label == 'Mute ${journey.firstName}’s chat',
+          ),
+          findsOneWidget,
+        );
         await scenario.tap('done');
         await scenario.tap('all');
         await _expectMainDivider(t, null);
         await scenario.tap('menu');
-        expect(find.text('Mute the Main chat'), findsOneWidget);
+        expect(
+          find.byWidgetPredicate(
+            (w) => w is Semantics && w.properties.label == 'Mute the Main chat',
+          ),
+          findsOneWidget,
+        );
         await scenario.tap('mute_chat');
         expect(
           find.text('Main chat muted — no alerts, messages still arrive.'),

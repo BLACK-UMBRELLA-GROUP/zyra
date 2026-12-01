@@ -11,6 +11,7 @@ import '../theme/zyra_motion.dart';
 import 'zyra_floating_surface.dart';
 import 'zyra_profile_image.dart';
 import 'zyra_one_pill.dart';
+import 'zyra_photo_card_header.dart';
 
 /// LOCK 4 V5. Only the caller's public profile fields and admitted
 /// first photo reach this face. No private answers or photo lookup here.
@@ -28,6 +29,7 @@ class ZyraProfileDetailsPage extends StatelessWidget {
     this.locationLabel = 'LOCATION',
     this.showCompatibility = true,
     this.mainGuardianDetail = true,
+    this.requestActionHeight = 52,
   });
 
   final SeekerProfile profile;
@@ -38,6 +40,7 @@ class ZyraProfileDetailsPage extends StatelessWidget {
   final String? introductionByline;
   final bool familyIntroduction, showCompatibility, mainGuardianDetail;
   final String locationLabel;
+  final double requestActionHeight;
 
   /// Other-member cards retain the decorative ring while their authorized
   /// projection lacks a plan (Q84). Own Preview has a verified-plan source.
@@ -184,6 +187,71 @@ class ZyraProfileDetailsPage extends StatelessWidget {
           if (pending.isNotEmpty) {
             rows.add((facts: pending, fullWidth: false));
           }
+          final name = '${profile.firstName} ${profile.surnameLine ?? ''}'
+              .trim();
+          final nameStyle = ZyraText.heading(size: 28).copyWith(height: 1.1);
+          final byline = familyIntroduction
+              ? 'Both families agree to introduce you'
+              : introductionByline == null
+              ? null
+              : 'Put forward by $introductionByline';
+          final bylineStyle = ZyraText.body(
+            size: familyIntroduction ? 12 : 14,
+            color: familyIntroduction
+                ? ZyraColors.goldText
+                : ZyraColors.journeyGold,
+          );
+          final textHeight =
+              zyraCardTextHeight(context, name, nameStyle, fullWidth) +
+              (profile.seekerPlan == ZyraPlan.one
+                  ? 7 + zyraCardOneHeight(context)
+                  : 0) +
+              (byline == null
+                  ? 0
+                  : 8 +
+                        zyraCardTextHeight(
+                          context,
+                          byline,
+                          bylineStyle,
+                          fullWidth,
+                        ));
+          var bodyHeight = 36.0 + 12;
+          for (final row in rows) {
+            if (row != rows.first) bodyHeight += _tileGap;
+            bodyHeight += row.facts
+                .map(
+                  (fact) => ZyraProfileFactTile.heightFor(
+                    context,
+                    fact,
+                    row.fullWidth ? fullWidth : tileWidth,
+                  ),
+                )
+                .reduce(math.max);
+          }
+          if (profile.mainGuardianRelationship case final relation?) {
+            bodyHeight +=
+                _tileGap +
+                _InfoRow.heightFor(
+                  context,
+                  fullWidth,
+                  'Main Guardian · $relation',
+                  mainGuardianDetail
+                      ? 'Walks every Journey with ${profile.firstName}'
+                      : null,
+                  informationOnly: true,
+                );
+          }
+          if (showCompatibility) {
+            bodyHeight +=
+                _tileGap +
+                _InfoRow.heightFor(
+                  context,
+                  fullWidth,
+                  'Compatibility score',
+                  'See how your answers match',
+                );
+          }
+          if (requestAction != null) bodyHeight += 12 + requestActionHeight;
           return SingleChildScrollView(
             key: ValueKey('concept_browse_details_scroll_${profile.id}'),
             physics: fixedCard ? ZyraMotion.fixedCardScrollPhysics : null,
@@ -201,60 +269,73 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                     children: [
                       Expanded(
                         child: Center(
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              _avatar(avatarSize),
-                              const SizedBox(height: 12),
-                              Text(
-                                '${profile.firstName} ${profile.surnameLine ?? ''}'
-                                    .trim(),
-                                textAlign: TextAlign.center,
-                                softWrap: true,
-                                style: ZyraText.heading(
-                                  size: 28,
-                                ).copyWith(height: 1.1),
-                              ),
-                              if (profile.seekerPlan == ZyraPlan.one) ...[
-                                const SizedBox(height: 7),
-                                const ZyraOnePill(),
-                              ],
-                              if (familyIntroduction) ...[
-                                const SizedBox(height: 8),
-                                Row(
-                                  mainAxisSize: MainAxisSize.min,
-                                  children: [
-                                    Icon(
-                                      Icons.people_outline,
-                                      size: 16,
-                                      color: ZyraColors.goldText,
-                                    ),
-                                    const SizedBox(width: 6),
-                                    Flexible(
-                                      child: Text(
-                                        'Both families agree to introduce you',
-                                        style: ZyraText.body(
-                                          size: 12,
-                                          color: ZyraColors.goldText,
+                          child: ZyraPhotoCardHeader(
+                            identity: profile.id,
+                            availableHeight: constraints.maxHeight - bodyHeight,
+                            width: fullWidth,
+                            portraitSize: avatarSize,
+                            largeTextHeight: textHeight,
+                            portraitBuilder: _avatar,
+                            textBuilder: (textWidth, compact) => Column(
+                              mainAxisSize: MainAxisSize.min,
+                              crossAxisAlignment: compact
+                                  ? CrossAxisAlignment.start
+                                  : CrossAxisAlignment.center,
+                              children: [
+                                zyraCardWords(
+                                  context,
+                                  name,
+                                  ZyraText.heading(
+                                    size: compact ? 24 : 28,
+                                  ).copyWith(height: 1.1),
+                                  textWidth,
+                                  align: compact
+                                      ? TextAlign.start
+                                      : TextAlign.center,
+                                ),
+                                if (profile.seekerPlan == ZyraPlan.one) ...[
+                                  const SizedBox(height: 7),
+                                  const ZyraOnePill(),
+                                ],
+                                if (familyIntroduction) ...[
+                                  const SizedBox(height: 8),
+                                  Row(
+                                    mainAxisSize: MainAxisSize.min,
+                                    children: [
+                                      Icon(
+                                        Icons.people_outline,
+                                        size: 16,
+                                        color: ZyraColors.goldText,
+                                      ),
+                                      const SizedBox(width: 6),
+                                      Flexible(
+                                        child: Text(
+                                          'Both families agree to introduce you',
+                                          style: ZyraText.body(
+                                            size: 12,
+                                            color: ZyraColors.goldText,
+                                          ),
                                         ),
                                       ),
-                                    ),
-                                  ],
-                                ),
-                              ] else if (introductionByline
-                                  case final byline?) ...[
-                                const SizedBox(height: 8),
-                                Text(
-                                  'Put forward by $byline',
-                                  textAlign: TextAlign.center,
-                                  softWrap: true,
-                                  style: ZyraText.body(
-                                    size: 14,
-                                    color: ZyraColors.journeyGold,
+                                    ],
                                   ),
-                                ),
+                                ] else if (introductionByline
+                                    case final byline?) ...[
+                                  const SizedBox(height: 8),
+                                  Text(
+                                    'Put forward by $byline',
+                                    textAlign: compact
+                                        ? TextAlign.start
+                                        : TextAlign.center,
+                                    softWrap: true,
+                                    style: ZyraText.body(
+                                      size: 14,
+                                      color: ZyraColors.journeyGold,
+                                    ),
+                                  ),
+                                ],
                               ],
-                            ],
+                            ),
                           ),
                         ),
                       ),
@@ -367,6 +448,16 @@ class ZyraProfileFactTile extends StatelessWidget {
     size: 15,
     color: ZyraColors.foregroundBody,
   ).copyWith(letterSpacing: 0, height: 1.2);
+
+  static double heightFor(
+    BuildContext context,
+    (String, String) fact,
+    double width,
+  ) =>
+      _padding.vertical +
+      _gap +
+      zyraCardTextHeight(context, fact.$1, _labelStyle, _textWidth(width)) +
+      zyraCardTextHeight(context, fact.$2, _valueStyle, _textWidth(width));
 
   static double _textWidth(double tileWidth) =>
       math.max(1.0, tileWidth - _padding.horizontal - 2);
@@ -507,6 +598,36 @@ class _InfoRow extends StatelessWidget {
   final String? subtitle;
   final VoidCallback? onTap;
   final bool informationOnly;
+
+  static double heightFor(
+    BuildContext context,
+    double width,
+    String title,
+    String? subtitle, {
+    bool informationOnly = false,
+  }) {
+    final textWidth = width - 60;
+    final height =
+        math.max(
+          informationOnly ? 0.0 : 24.0,
+          zyraCardTextHeight(
+            context,
+            title,
+            ZyraText.body(size: 15),
+            textWidth - (informationOnly ? 0 : 28),
+          ),
+        ) +
+        (subtitle == null
+            ? 0
+            : 3 +
+                  zyraCardTextHeight(
+                    context,
+                    subtitle,
+                    ZyraText.body(size: 12),
+                    textWidth,
+                  ));
+    return 24 + math.max(22, height);
+  }
 
   @override
   Widget build(BuildContext context) => GestureDetector(

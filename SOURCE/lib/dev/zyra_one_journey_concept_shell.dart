@@ -9601,6 +9601,19 @@ class _ZyraOneJourneyConceptShellState
           ? _guardianTabs.stageLine
           : 'Stage ${stage?.order ?? 1} of 8 · ${stage?.label ?? _stateLabel(_model.stateFor(person.id)!)}',
       photo: _preparedGuardianJourneyPhoto(person),
+      fullName: '${person.firstName} ${person.surname}, ${person.age}',
+      location: person.city,
+      accessLabel: '$role · ${chat ? 'View and Chat' : 'View only'}',
+      seekerOne: person.seekerOne,
+      unavailable: _model.isBlocked(person.id),
+      nextStep: person.id == 'draft-sara'
+          ? switch (_guardianTabs.review) {
+              ZyraGuardianReview.open =>
+                'Family Review · ${_guardianTabs.hours} hours left',
+              ZyraGuardianReview.paused => 'Paused by the family',
+              ZyraGuardianReview.continued => 'Building a Life questions',
+            }
+          : _journeyNextStep(person),
     );
   }
 

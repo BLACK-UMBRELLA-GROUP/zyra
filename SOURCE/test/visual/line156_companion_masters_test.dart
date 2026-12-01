@@ -8,6 +8,7 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/widgets/zyra_one_pill.dart';
 import 'package:zyra/widgets/zyra_profile_details_page.dart';
+import 'package:zyra/widgets/zyra_photo_card_header.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import '../support/received_request_fixture.dart';
@@ -158,7 +159,7 @@ void main() {
           'LOCK15 Guardian Basic quick access.',
         );
 
-        // Current g09 masters retain the pre-batch-3 photo card. PF15 removes
+        // PF23 now shares the B Profiles card. PF15 removes
         // only the Ended row and keeps the card 16 pt above the real bar.
         for (final (master, review, basic) in [
           ('g09_journeys__adam', ZyraGuardianReview.open, false),
@@ -176,7 +177,7 @@ void main() {
               guardianTabs: ZyraGuardianTabsSnapshot(review: review),
             ),
           );
-          expect(find.byType(ZyraJourneyPhotoCard), findsOneWidget);
+          expect(find.byType(ZyraJourneyProfilesCard), findsOneWidget);
           expect(_key('guardian_ended'), findsNothing);
           expect(find.text('Ended Journeys'), findsNothing);
           expect(
@@ -208,10 +209,17 @@ void main() {
         final pill = find.byType(ZyraOnePill);
         expect(pill, findsOneWidget);
         expect(t.getRect(pill).top - t.getRect(name).bottom, closeTo(7, .02));
-        expect(t.getCenter(pill).dx, closeTo(t.getCenter(name).dx, .02));
+        final profilesHeader = t.widget<ZyraPhotoCardHeader>(
+          find.byType(ZyraPhotoCardHeader),
+        );
+        if (profilesHeader.compact) {
+          expect(t.getRect(pill).left, closeTo(t.getRect(name).left, .02));
+        } else {
+          expect(t.getCenter(pill).dx, closeTo(t.getCenter(name).dx, .02));
+        }
         await shot(
           'profiles_pf18',
-          'Actual Profiles ONE centered below its name.',
+          'Actual Profiles ONE below its name; left aligned when measured compact.',
         );
         await h.tap('concept_browse_menu');
         final options = t.widget<ZyraShellNavigation>(
@@ -246,13 +254,23 @@ void main() {
           t.getRect(journeyPill).top - t.getRect(journeyName).bottom,
           closeTo(7, .02),
         );
-        expect(
-          t.getCenter(journeyPill).dx,
-          closeTo(t.getCenter(journeyName).dx, .02),
+        final journeyHeader = t.widget<ZyraPhotoCardHeader>(
+          find.byType(ZyraPhotoCardHeader),
         );
+        if (journeyHeader.compact) {
+          expect(
+            t.getRect(journeyPill).left,
+            closeTo(t.getRect(journeyName).left, .02),
+          );
+        } else {
+          expect(
+            t.getCenter(journeyPill).dx,
+            closeTo(t.getCenter(journeyName).dx, .02),
+          );
+        }
         await shot(
           'journey_pf18',
-          'Existing locked B-only Journey; PF18 centered ONE.',
+          'Existing locked B-only Journey; ONE below name follows measured header.',
         );
       });
     }

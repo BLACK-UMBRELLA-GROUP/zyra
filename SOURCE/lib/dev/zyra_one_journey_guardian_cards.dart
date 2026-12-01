@@ -7,6 +7,7 @@ import '../services/zyra_wali_link_service.dart' show WaliLinkedPerson;
 import '../screens/wali/seeker_guardian_designs.dart';
 import '../theme/zyra_motion.dart';
 import '../theme/zyra_colors.dart';
+import '../theme/zyra_button_style.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/floating_nav_bar.dart';
 import '../widgets/zyra_floating_surface.dart';
@@ -34,6 +35,237 @@ class ZyraGuardianCardPerson {
   final String membership;
   final bool history, familyPlace;
   bool get basic => membership == 'Guardian Basic';
+}
+
+// PF-24 changes only the menu presentation. The owner above still issues the
+// same guarded intents and opens the existing LOCK 28 / Make Main B1 confirms.
+class _GuardianCardMenuContent extends StatelessWidget {
+  const _GuardianCardMenuContent({
+    required this.person,
+    required this.guardianOne,
+    required this.canAct,
+    required this.onSelect,
+    required this.onCancel,
+  });
+
+  final WaliLinkedPerson person;
+  final bool guardianOne;
+  final bool Function() canAct;
+  final ValueChanged<ZyraGuardianManagementAction> onSelect;
+  final VoidCallback onCancel;
+
+  @override
+  Widget build(BuildContext context) {
+    final main = person.isMain;
+    final role = main ? 'MAIN GUARDIAN' : 'ADDITIONAL GUARDIAN';
+    final relation = person.relationshipLabel;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Center(
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              border: main
+                  ? Border.all(
+                      color: ZyraColors.journeyGold.withValues(alpha: .75),
+                      width: 2,
+                      strokeAlign: BorderSide.strokeAlignOutside,
+                    )
+                  : null,
+            ),
+            child: ZyraGoldRingMonogram(
+              key: const ValueKey('guardian-card-menu-avatar'),
+              name: person.firstName,
+              guardianOne: guardianOne,
+              showRing: false,
+              size: 64,
+              fontSize: 24,
+              weight: FontWeight.w300,
+              textScaler: TextScaler.noScaling,
+              ringColor: Colors.transparent,
+              initialColor: Colors.white,
+              gradient: LinearGradient(
+                begin: const Alignment(-.342020, -.939693),
+                end: const Alignment(.342020, .939693),
+                colors: [
+                  person.firstName == 'Ibrahim'
+                      ? const Color(0xFF6B7A6A)
+                      : const Color(0xFF8A7660),
+                  const Color(0xFF3E3328),
+                ],
+              ),
+            ),
+          ),
+        ),
+        const SizedBox(height: 10),
+        Text(
+          person.firstName,
+          textAlign: TextAlign.center,
+          style: ZyraText.heading(
+            size: 22,
+          ).copyWith(fontWeight: FontWeight.w300, height: 1.45),
+        ),
+        const SizedBox(height: 3),
+        Text(
+          '$role${relation == null || relation.isEmpty ? '' : ' · ${relation.toUpperCase()}'}',
+          textAlign: TextAlign.center,
+          style: ZyraText.body(
+            size: 11,
+            color: main ? ZyraColors.goldText : ZyraColors.secondaryText,
+          ).copyWith(letterSpacing: 1.2, height: 1.45),
+        ),
+        const SizedBox(height: 16),
+        DecoratedBox(
+          decoration: BoxDecoration(
+            color: ZyraColors.cardSurface,
+            borderRadius: BorderRadius.circular(16),
+            boxShadow: const [
+              BoxShadow(
+                color: Color.fromRGBO(62, 46, 30, .06),
+                blurRadius: 14,
+                offset: Offset(0, 4),
+              ),
+            ],
+          ),
+          child: Material(
+            color: Colors.transparent,
+            borderRadius: BorderRadius.circular(16),
+            clipBehavior: Clip.antiAlias,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                _GuardianCardMenuAction(
+                  key: ValueKey(
+                    main ? 'guardian-clear-main' : 'guardian-make-main',
+                  ),
+                  icon: Icons.security,
+                  label: main
+                      ? 'Remove as Main Guardian'
+                      : 'Make Main Guardian',
+                  subtitle: main
+                      ? 'You choose who takes over'
+                      : '${person.firstName} walks every Journey with you',
+                  canAct: canAct,
+                  onTap: () => onSelect(
+                    main
+                        ? ZyraGuardianManagementAction.clearMain
+                        : ZyraGuardianManagementAction.makeMain,
+                  ),
+                  divider: true,
+                ),
+                _GuardianCardMenuAction(
+                  key: const ValueKey('guardian-remove'),
+                  icon: Icons.person_remove,
+                  label: 'Remove ${person.firstName}',
+                  subtitle: 'They leave your Guardian Circle',
+                  destructive: true,
+                  canAct: canAct,
+                  onTap: () => onSelect(ZyraGuardianManagementAction.remove),
+                ),
+              ],
+            ),
+          ),
+        ),
+        const SizedBox(height: 16),
+        OutlinedButton(
+          key: const ValueKey('guardian-card-menu-cancel'),
+          style: ZyraButtonStyle.defaultStyle(
+            OutlinedButton.styleFrom(
+              minimumSize: const Size.fromHeight(48),
+              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              shape: const StadiumBorder(),
+            ),
+          ),
+          onPressed: ZyraTapFeedback.onTap(context, onCancel, canAct: canAct),
+          child: Text(
+            'Cancel',
+            textAlign: TextAlign.center,
+            style: ZyraText.body(
+              size: 14,
+              color: ZyraColors.espresso,
+            ).copyWith(height: 1.45),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class _GuardianCardMenuAction extends StatelessWidget {
+  const _GuardianCardMenuAction({
+    super.key,
+    required this.icon,
+    required this.label,
+    required this.subtitle,
+    required this.canAct,
+    required this.onTap,
+    this.divider = false,
+    this.destructive = false,
+  });
+
+  final IconData icon;
+  final String label, subtitle;
+  final bool divider, destructive;
+  final bool Function() canAct;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => InkWell(
+    onTap: ZyraTapFeedback.onTap(context, onTap, canAct: canAct),
+    child: Container(
+      padding: const EdgeInsets.symmetric(vertical: 13, horizontal: 14),
+      decoration: BoxDecoration(
+        border: divider
+            ? const Border(
+                bottom: BorderSide(color: Color.fromRGBO(62, 46, 30, .08)),
+              )
+            : null,
+      ),
+      child: Row(
+        children: [
+          Icon(
+            icon,
+            size: 22,
+            color: destructive ? ZyraColors.dangerText : ZyraColors.journeyGold,
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  label,
+                  style: ZyraText.body(
+                    size: 14.5,
+                    color: destructive
+                        ? ZyraColors.dangerText
+                        : ZyraColors.espresso,
+                  ).copyWith(height: 1.45),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  subtitle,
+                  style: ZyraText.body(
+                    size: 12,
+                    color: ZyraColors.secondaryText,
+                  ).copyWith(height: 1.45),
+                ),
+              ],
+            ),
+          ),
+          const Icon(
+            Icons.chevron_right,
+            size: 18,
+            color: Color.fromRGBO(62, 46, 30, .3),
+          ),
+        ],
+      ),
+    ),
+  );
 }
 
 class ZyraGuardianCardJourney {
@@ -368,21 +600,17 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
 
         final sheet = ZyraMenuSheet(
           surfaceKey: const ValueKey('guardian-card-menu-sheet'),
+          horizontalPadding: 18,
+          handleTopSpacing: 14,
+          handleBottomSpacing: 14,
+          useBottomSafeArea: false,
           children: [
-            ZyraMenuHeader(
-              text:
-                  '${person.firstName} · ${person.isMain ? 'Main Guardian' : 'Additional Guardian'}',
-            ),
-            const SizedBox(height: 6),
-            zyraGuardianCardManageActions(
+            _GuardianCardMenuContent(
               person: person,
-              otherGuardians: widget.people
-                  .map((p) => p.person)
-                  .where((p) => p.id != person.id)
-                  .toList(),
+              guardianOne: _person?.basic == false,
               canAct: current,
               onSelect: choose,
-              closeMenu: () {
+              onCancel: () {
                 if (current()) Navigator.of(sheetContext).pop();
               },
             ),

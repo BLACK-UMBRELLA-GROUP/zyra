@@ -140,29 +140,27 @@ void main() {
           ZyraGuardianReview.continued => 'STAGE 5 OF 8 · BUILDING A LIFE',
         };
         expect(find.text(expected), findsOneWidget);
-        expect(t.widget<Text>(find.text(expected)).style!.color, Colors.white);
+        if (review == ZyraGuardianReview.continued) {
+          expect(find.text('Building a Life questions'), findsOneWidget);
+          expect(find.textContaining('send Salam'), findsNothing);
+        }
+        expect(
+          t.widget<Text>(find.text(expected)).style!.color,
+          ZyraColors.goldText,
+        );
         expect(find.text('Adam & Sara'), findsOneWidget);
         expect(
-          find.textContaining(
-            'Sara Ahmed · 27 · Birmingham · You: Main Guardian · View and Chat',
-          ),
+          find.textContaining('Main Guardian · View and Chat'),
           findsOneWidget,
         );
-        final photo = t.widget<ZyraJourneyPhotoCard>(
-          find.byType(ZyraJourneyPhotoCard),
+        final photo = t.widget<ZyraJourneyProfilesCard>(
+          find.byType(ZyraJourneyProfilesCard),
         );
-        expect(photo.photo, isA<MemoryImage>());
-        expect(photo.fadeTone, ZyraPhotoFadeTone.guardian);
-        final fade = t.renderObject<RenderZyraPhotoTextFade>(
-          find.byType(ZyraPhotoTextFade),
-        );
-        final geometry = fade.fadeGeometry;
-        expect(
-          geometry.darkTop,
-          lessThanOrEqualTo(
-            (geometry.firstTextTop! - 8).clamp(0.0, fade.size.height),
-          ),
-        );
+        expect(photo.card.photo, isA<MemoryImage>());
+        expect(photo.card.seekerOne, isTrue);
+        expect(find.text('Sara Ahmed, 27'), findsOneWidget);
+        expect(find.text('Birmingham'), findsOneWidget);
+        expect(find.byType(ZyraPhotoTextFade), findsNothing);
         expect(dots(t).count, 1);
         clearance(t);
         expect(find.text('S'), findsNothing);
@@ -215,7 +213,7 @@ void main() {
     (t) async {
       final h = await mount(t, model: fixture(0));
       expect(find.text('No current Journey'), findsOneWidget);
-      expect(find.byType(ZyraJourneyPhotoCard), findsNothing);
+      expect(find.byType(ZyraJourneyProfilesCard), findsNothing);
       expect(find.byType(ZyraProfilesDots), findsNothing);
       view(t).onAction('journey_open_draft-amira');
       await h.flush();
@@ -228,9 +226,9 @@ void main() {
       await mount(t, model: fixture(2), seeker: 1);
       expect(find.text('No current Journey'), findsOneWidget);
       expect(find.text('Yusuf'), findsOneWidget);
-      expect(find.byType(ZyraJourneyPhotoCard), findsNothing);
+      expect(find.byType(ZyraJourneyProfilesCard), findsNothing);
       final unlinked = await mount(t, linked: false);
-      expect(find.byType(ZyraJourneyPhotoCard), findsNothing);
+      expect(find.byType(ZyraJourneyProfilesCard), findsNothing);
       expect(find.text('Ended Journeys'), findsNothing);
       view(t).onAction('journey_open_$sara');
       await unlinked.flush();
@@ -458,41 +456,31 @@ void main() {
         await h.flush();
         expect(t.takeException(), isNull);
         clearance(t);
-        final photo = t.widget<ZyraJourneyPhotoCard>(
-          find.byType(ZyraJourneyPhotoCard),
+        final photo = t.widget<ZyraJourneyProfilesCard>(
+          find.byType(ZyraJourneyProfilesCard),
         );
-        expect(photo.fadeTone, ZyraPhotoFadeTone.guardian);
-        final fade = t.renderObject<RenderZyraPhotoTextFade>(
-          find.byType(ZyraPhotoTextFade),
-        );
-        final geometry = fade.fadeGeometry;
-        expect(
-          geometry.darkTop,
-          lessThanOrEqualTo(
-            (geometry.firstTextTop! - 8).clamp(0.0, fade.size.height),
-          ),
-        );
-        expect(
-          geometry.darkTop - geometry.clearTop,
-          closeTo(fade.size.height * .30, 1e-8),
-        );
-        // Q190's measured text region is at least .76 dark. Pure-white photo
-        // raster proof for all four locked tuples lives in photo_text_fade_test.
-        final background = Color.alphaBlend(
-          ZyraPhotoFadeTone.guardian.ink.withValues(alpha: .76),
-          Colors.white,
-        );
+        expect(photo.guardian, isTrue);
+        expect(find.byType(ZyraPhotoTextFade), findsNothing);
+        final background = ZyraColors.cardSurface;
         for (final finder in [
           key('guardian_journey_stage'),
           find.text('Adam & Sara'),
-          find.textContaining('You: Main Guardian'),
+          find.textContaining('Main Guardian ·'),
         ]) {
           final color = t.widget<Text>(finder).style!.color!;
           final foreground = Color.alphaBlend(color, background);
-          final ratio =
-              (foreground.computeLuminance() + .05) /
-              (background.computeLuminance() + .05);
-          expect(ratio, greaterThanOrEqualTo(4.5));
+          final hi =
+              foreground.computeLuminance() > background.computeLuminance()
+              ? foreground
+              : background;
+          final lo =
+              foreground.computeLuminance() > background.computeLuminance()
+              ? background
+              : foreground;
+          expect(
+            (hi.computeLuminance() + .05) / (lo.computeLuminance() + .05),
+            greaterThanOrEqualTo(4.5),
+          );
         }
         expect(
           find.textContaining(basic ? 'View only' : 'View and Chat'),

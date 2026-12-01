@@ -438,16 +438,17 @@ void main() {
             );
           }
           await _mount(tester, size, scale, child);
-          if (scene.startsWith('Seeker')) {
-            // PF-21 default B replaces the full-bleed Seeker photo. White
+          if (scene.startsWith('Seeker') || scene.startsWith('Guardian')) {
+            // PF-21 / PF23 default B replaces the full-bleed Seeker photo. White
             // photos no longer sit behind any Journey text.
             expect(find.byType(ZyraPhotoTextFade), findsNothing);
-            expect(find.text('Sara'), findsOneWidget);
+            expect(
+              find.text(scene.startsWith('Guardian') ? 'Adam & Sara' : 'Sara'),
+              findsOneWidget,
+            );
             final result = await auditZyraRenderedText(
               tester,
-              tester.renderObject<RenderRepaintBoundary>(
-                find.byKey(_boundary),
-              ),
+              tester.renderObject<RenderRepaintBoundary>(find.byKey(_boundary)),
             );
             expect(result.failures, isEmpty);
             expect(result.runs, greaterThan(0));

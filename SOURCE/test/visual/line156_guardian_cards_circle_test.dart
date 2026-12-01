@@ -8,6 +8,7 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/screens/wali/family_messaging_screens.dart';
 import 'package:zyra/widgets/zyra_one_pill.dart';
 import 'package:zyra/widgets/zyra_profile_details_page.dart';
+import 'package:zyra/widgets/zyra_photo_card_header.dart';
 
 import 'baseline_capture_support.dart';
 import 'line156_text_audit.dart';
@@ -104,7 +105,14 @@ void main() {
         final name = t.getRect(find.text('Adam Khan'));
         final one = t.getRect(find.byType(ZyraOnePill));
         expect(one.top - name.bottom, closeTo(7, .01));
-        expect(one.center.dx, closeTo(name.center.dx, .01));
+        final header = t.widget<ZyraPhotoCardHeader>(
+          find.byType(ZyraPhotoCardHeader),
+        );
+        if (header.compact) {
+          expect(one.left, closeTo(name.left, .01));
+        } else {
+          expect(one.center.dx, closeTo(name.center.dx, .01));
+        }
         await capture(h, 'g10_seekers__list');
         // A row carries its own Seeker even if the fixture-selected state differs.
         await h.tap('guardian_seekers_dot_target_1');

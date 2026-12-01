@@ -218,6 +218,24 @@ text proof at 375 × 812 and 430 × 932, scales 1.0 and 1.3. Network route tests
 use the existing admitted Founder scope with a synthetic local auth client.
 These changes add no live readers, device build or phone delivery.
 
+## Founder preview phone review batch 3
+
+PF-22–PF-24 / Q250 restyle the existing Circle options, Guardian Journey
+card and Guardian card options. Circle uses the member's shared profile
+photo 1 for a Seeker and white initials on each Guardian's own gradient.
+Mute actions, report guidance, membership access and the existing removal,
+Main Guardian and device-authentication routes keep their current owners.
+
+Profiles, Network, Seeker Journey, Guardian Journeys and Seekers use a
+64 pt portrait beside one text block when the measured header content
+cannot fit its available height. Larger layouts retain their locked
+measurements. This remains the local Founder preview. Phone delivery is
+the separate Founder-present step for lines 155, 156 and 157.
+
+Run the focused `test/visual/line157_*_test.dart` suites through the
+protected driver with `--no-pub`. `--dart-define=ZYRA_LINE157_CAPTURE=true`
+refreshes the named screenshots and strict text reports under `build/line157/`.
+
 ## Founder preview full profiles
 
 Profiles and full profiles share the LOCK 4 V5 card, including Main Guardian

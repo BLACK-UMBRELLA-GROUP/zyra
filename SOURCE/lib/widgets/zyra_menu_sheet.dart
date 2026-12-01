@@ -7,10 +7,20 @@ import 'zyra_confirm_sheet.dart';
 /// Action menus that lead to a LOCK 28 confirm share its surface and metrics.
 /// Callers keep ownership of selection, dismissal, permissions and feedback.
 class ZyraMenuSheet extends StatelessWidget {
-  const ZyraMenuSheet({super.key, this.surfaceKey, required this.children});
+  const ZyraMenuSheet({
+    super.key,
+    this.surfaceKey,
+    required this.children,
+    this.horizontalPadding = 20,
+    this.handleTopSpacing = 10,
+    this.handleBottomSpacing = 16,
+    this.useBottomSafeArea = true,
+  });
 
   final Key? surfaceKey;
   final List<Widget> children;
+  final double horizontalPadding, handleTopSpacing, handleBottomSpacing;
+  final bool useBottomSafeArea;
 
   @override
   Widget build(BuildContext context) {
@@ -30,6 +40,7 @@ class ZyraMenuSheet extends StatelessWidget {
             surfaceKey: surfaceKey,
             child: SafeArea(
               top: false,
+              bottom: useBottomSafeArea,
               minimum: ZyraIvorySheet.bottomPadding,
               child: LayoutBuilder(
                 builder: (context, constraints) => Column(
@@ -37,11 +48,16 @@ class ZyraMenuSheet extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     if (constraints.maxHeight >= 30)
-                      const ZyraIvorySheetHandle(bottomSpacing: 16),
+                      ZyraIvorySheetHandle(
+                        topSpacing: handleTopSpacing,
+                        bottomSpacing: handleBottomSpacing,
+                      ),
                     Flexible(
                       child: SingleChildScrollView(
                         primary: false,
-                        padding: const EdgeInsets.symmetric(horizontal: 20),
+                        padding: EdgeInsets.symmetric(
+                          horizontal: horizontalPadding,
+                        ),
                         child: Column(
                           mainAxisSize: MainAxisSize.min,
                           crossAxisAlignment: CrossAxisAlignment.stretch,

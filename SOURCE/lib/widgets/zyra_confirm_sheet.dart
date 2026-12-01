@@ -425,15 +425,16 @@ class ZyraIvorySheetHandle extends StatelessWidget {
   const ZyraIvorySheetHandle({
     super.key,
     this.handleKey,
+    this.topSpacing = 10,
     this.bottomSpacing = 12,
   });
 
   final Key? handleKey;
-  final double bottomSpacing;
+  final double topSpacing, bottomSpacing;
 
   @override
   Widget build(BuildContext context) => Padding(
-    padding: EdgeInsets.only(top: 10, bottom: bottomSpacing),
+    padding: EdgeInsets.only(top: topSpacing, bottom: bottomSpacing),
     child: Center(
       child: Container(
         key: handleKey,
