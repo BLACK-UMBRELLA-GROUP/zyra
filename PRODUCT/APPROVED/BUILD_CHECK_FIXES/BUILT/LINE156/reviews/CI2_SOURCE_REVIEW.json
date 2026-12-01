@@ -1,0 +1,94 @@
+{
+  "reviewed_utc": "2026-12-01T03:27:38.683898+00:00",
+  "reviewer": "network_guardian_tabs independent read-only CI2 candidate review; image-readiness addition also independently reviewed by guardian_cards_circle",
+  "scope": "Only accepted LOCK33 Guardian request-name restoration/fixture admission, explicit native brand-fill guard, stable Profiles pill wrapper/14pt metrics, and line156 current-provider readiness. No broad source/corpus gate, SDK execution or git writes.",
+  "verdict": "SCOPED_SOURCE_REVIEW_PASS_NO_OPEN_FINDINGS; EXACT_CODE_HOSTED_CI2_PENDING",
+  "outstanding_findings": [],
+  "findings_disposition": [
+    {
+      "id": "LOCK33_REQUEST_NAMES",
+      "status": "SOURCE_REVIEW_PASS",
+      "reason": "maxLines1,ellipsis and full semanticsLabel restore the existing18pt long-name contract. Only fixture Mainnames admission is explicit; no list, access or callback logic changes. Existing3names/equalheight/accessibility assertions remain. Ordinary named masters still require whole names without ellipsis."
+    },
+    {
+      "id": "PF17_EXPLICIT_BRAND_FILL",
+      "status": "SOURCE_REVIEW_PASS",
+      "reason": "Painter checks actual caller ButtonStyle background resolved for currentstates. A non-default explicit fill returns native child, preserving black/brand Material and its explicit label; default ivory still receives one enabled interior/border/shadow and disabled retains single translucent Material/no added shadow. No semantic enablement or geometry change."
+    },
+    {
+      "id": "PF17_PROFILES_STABLE_WRAPPER",
+      "status": "SOURCE_REVIEW_PASS",
+      "reason": "Always DecoratedBox preserves Material/Ink/InvitationLabel element path when sent changes; decoration changes only. Existing nested floating-surface shadow suppression retained for selected/sent controls. Normal default labels restore shared14pt,w400,1.25height,.1tracking; min48tap/back50/next72 geometry remains. Existing browse and inline animation/accessibility tests remain unchanged."
+    },
+    {
+      "id": "PF13_CURRENT_PROVIDER_READINESS",
+      "status": "SOURCE_REVIEW_PASS",
+      "reason": "Readiness resolves each mounted current Image provider before the ordinary paint/audit path, preventing stale RawImage from priorrequest. Each delivered ImageInfo disposed, duplicate completions guarded, listener removed in finally,10s timeout/error captured and rethrown with stack. Realshadows/fullrepaint/originalscene pixel identity/fullframe strict failures-empty assertion/JSON remain; no thresholds, exception filters or exemptions added."
+    }
+  ],
+  "authorization_and_intent": "Reviewed changes are paint/element continuity, text preservation and test-readiness only. Existing account/route/Seeker/family authorization and action semantics remain. No guard/consent bypass, reduced accessibility coverage, skipped test or auto-waiver introduced in these reviewed changes.",
+  "root_execution_receipts": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_ci1_failed_suites_replay.jsonl",
+      "sha256": "b4a6b22d7de050bbfadf1e4511e7faa91fc048f0397ec3540ae203f874d948e2",
+      "done": {
+        "success": true,
+        "type": "done",
+        "time": 35795
+      },
+      "errors": 0,
+      "testDone_events": 407
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+      "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+      "done": {
+        "success": true,
+        "type": "done",
+        "time": 95894
+      },
+      "errors": 0,
+      "testDone_events": 225
+    }
+  ],
+  "execution_limits": {
+    "reviewer_sdk_runs": 0,
+    "reviewer_git_writes": 0,
+    "reviewer_live_member_calls": 0,
+    "root_reported_final_cases": 197,
+    "root_reported_final_breakdown": "70feature+127guards,0fail,0skip",
+    "root_reported_analyzer": "Clean10.8s; root owns analyzer/exact-code hosted receipt.",
+    "CI1_report": "CI_RUN1_FAILURES.json continues to record original64failures; this review does not rewrite that failed result."
+  },
+  "image_readiness_independent_review": {
+    "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci2_image_readiness_review.json",
+    "sha256": "557208b6aa755cfa8dea5baee15d257342cc431678e94e6519b77af4fda26a7f"
+  },
+  "reviewed_sha256": {
+    "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart": "ee90b2ca62d9acf7ef7b4673f201f221ff41340195002dae193aa2ca374b2114",
+    "SOURCE/lib/theme/zyra_button_style.dart": "c64cd21a60f4a26ac50e9dc1bf3f1195adcf1250b1b612ce0f1f2452db6a1af4",
+    "SOURCE/lib/widgets/zyra_profiles_components.dart": "f7f2c10ba420bc296f589046afb669bb4c88882db67ac46dd9e1e1963e6f9676",
+    "SOURCE/test/visual/line156_text_audit.dart": "f368fde09e355fd35cb2d8329e1a50645985006145fbef6bc6c7a15f8a68b581",
+    "SOURCE/test/lock33_other_names_test.dart": "63e858f340f42886184899c51438b25dfa083aedab137fe09fd577b94159acdc",
+    "SOURCE/test/inline_invitation_presentation_test.dart": "50bdfcdff1653fcd3c9cd754b5a0dfdedaeb9190759a15a125ee2b4fbf4237e5",
+    "SOURCE/test/browse_photo_controls_polish_test.dart": "16406073aa335d1ab29e02517745b2a3d88c9cfdb190c60435e9705edfb5ff80"
+  },
+  "visual_followup": {
+    "delta_report": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci2_capture_delta.json",
+    "sha256": "8fd5f391215a8e5d4befb1d294af4b9cf64a6181a13e8e83207924d882830ccd",
+    "current_pngs": 136,
+    "paths_identical": true,
+    "unchanged_pngs": 129,
+    "changed_pngs": 7,
+    "changed_named26": [
+      "g06_network__for_adam"
+    ],
+    "pair_regeneration_pending": false,
+    "full_pixel_match_claimed": false,
+    "changed_named_pair_regenerated": "g06_network__for_adam",
+    "network_review_sha256": "e0a793c3130d04c15d0f6310c8fcb97075036fb0299dda459d17c153464643c0",
+    "master_comparison_sha256": "04f374cbbcdc55361c7a4044df3f34bc86281741044d202b1b9e76b9e4a9144d",
+    "all26frozenpaths_and_hashes_verified": true
+  },
+  "implementation_commit": "e817c3625a73affa02eeeecad8dec812b89df7d6"
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-01",
+  "reviewer": "guardian_cards_circle helper (read-only independent review)",
+  "scope": "Final root Guardian ended/history route, authorization, disclosure/count/order and lifecycle; no Flutter run",
+  "verdict": "NO_OUTSTANDING_CODE_REVIEW_FINDINGS; ROOT_TEST_VERIFICATION_PENDING",
+  "findings": [
+    {
+      "priority": "P2",
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10389,
+      "title": "Reserve My ZYRA navigation clearance for a long ended-history list",
+      "explanation": "The populated guardian_ended branch delegates to _pageScroll whose bottom padding is fixed24 within SafeArea. Root navigation paints over the full content Stack while My ZYRA is current. A list long enough to scroll can therefore leave its last row behind the navigation bar at maximum scroll. The new route owns its viewport and bypasses the normal quick-page clearance wrapper. Current one-row g24 route proof does not exercise this.",
+      "requested_fix": "Scope bottom clearance to guardian_ended and add actual many-row route proof that last row remains above compact-nav-surface at maximum scroll for375/430 and required text scale. Empty-state viewport should also stop above navigation.",
+      "status": "RESOLVED_IN_CODE_REVIEW; MEASURED_PROOF_PENDING_ROOT_RUN",
+      "resolution": "guardian_ended now computes My ZYRA contentBottomClearance, passes it to populated _pageScroll via a scoped optional bottomPadding, and pads empty viewport by the same clearance. Existing default pageScroll padding remains24 for other callers. Added actual seven-ended-record375x812@1.3 route test scrolls to maximum, asserts count7 and seven rows, last row at least16pt above compact-nav-surface, then strict raster text audit."
+    }
+  ],
+  "checked_invariants": [
+    "Tile count and list read the same fresh _guardianEndedRows projection.",
+    "Main/shared eligibility is per linked Seeker in helper and independent of Basic/One; source has Adam history and deliberately empty Yusuf data, no borrowing between owners.",
+    "Source filters blocked/departed/removed attempts, missing start dates, future/inconsistent ends; no invented history dates.",
+    "Rows expose only Seeker first name, other first name, dates and Journey ended; history icon only, no photos/actions/full-profile or compatibility route.",
+    "Normal action dispatch uses account/generation/route/revision/role bound Guardian callbacks; role switches and tab changes clear pages.",
+    "guardian_ended is included in Guardian-only checkpoint sanitation and My ZYRA quick page selection. Seeker checkpoint does not restore it.",
+    "Past request rows use sorted client history and exact Seeker outcomes, no mutation controller.",
+    "Rich compatibility guards retain their prior stricter authorization and are not granted by summary sharing."
+  ],
+  "reviewed_sha256": {
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "2bb970ff7cf95d5f75fb7e3b8bb80a0bff2ba96fdc1b75e61d1169b1732474e2",
+    "SOURCE/lib/dev/zyra_guardian_history_presentation.dart": "743346b9a5d84f0ba3314d46af79681f2e471d79f03258042b59a660c0653d04",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart": "4218d9e902a10517edbe7fd756bf45161360695ed2488d1e99ba67f83dd72da0",
+    "SOURCE/test/line156_history_routes_test.dart": "e08edc708c465cd6fdb1c384345eb18b40394882d0fa049bc4fe3e359685d466"
+  },
+  "outstanding_findings": [],
+  "test_verification": "Not independently executed; root26-suite run in progress. Do not treat this code-review resolution as a passing test receipt."
+}

@@ -1,0 +1,322 @@
+{
+  "review": "ZYRA line156 shared style, ONE, video and retained fixtures release review",
+  "reviewer": "styles_video_profiles helper; implementation-author source reread, separate from root release execution",
+  "timestamp_utc": "2026-12-01T02:49:09.190437+00:00",
+  "scope": [
+    "PF10 scoped Browse menu fixtures",
+    "PF16 visible and accessible no-sound copy removal",
+    "PF17 native/custom default action fill, outline, shadow, disabled label and font",
+    "PF18 shared pill geometry and eligible caller placement"
+  ],
+  "verdict": "PASS_SOURCE_REVIEW; final caller replay/analyzer and exact-code hosted gate owned by root",
+  "unresolved_pf16_pf17_pf18_source_concerns": [],
+  "findings": [
+    {
+      "id": "PF17-native-fill",
+      "status": "RESOLVED",
+      "result": "Enabled builder covers shadow interior with opaque ivory; disabled builder does not add a second translucent layer."
+    },
+    {
+      "id": "PF17-native-border",
+      "status": "RESOLVED",
+      "result": "Enabled builder copies caller geometry with one60% border; disabled builder has no stroke, preserving native30% border."
+    },
+    {
+      "id": "PF17-shadow-ownership",
+      "status": "RESOLVED",
+      "result": "Direct gold/native wrappers delegate; Offers and SizedBox-wrapped Signup duplicate shadows removed. Disabled default actions have no owned shadow."
+    },
+    {
+      "id": "PF17-regular-labels",
+      "status": "RESOLVED_IN_SOURCE",
+      "result": "Six explicit child overrides corrected from w500 to w400: tour, Pause action, paused Profiles action, Location Continue, Network upgrade, Join Guardian One. Rescan found no other heavy child override in explicit PF17, primaryButtonStyle or unstyled inherited FilledButton descendants."
+    },
+    {
+      "id": "PF16-copy-only",
+      "status": "PASS",
+      "result": "Video and trim badges removed; rendering/access/playback/export logic unchanged by PF16; semantic video page label is Video. Length badge10s remains in Manage photos."
+    },
+    {
+      "id": "PF18-eligibility-and-placement",
+      "status": "PASS",
+      "result": "Shared pill11pt, tracking1, padding3x8, border60%, radius999, gap7 below full name. Profiles uses seekerPlan eligibility; Journey uses actual card seekerOne. Existing no-photo gradient retained."
+    },
+    {
+      "id": "PF10-retained-filters",
+      "status": "PASS",
+      "result": "Eight inspected Filters selectors across five retained suites changed3to2 only within Browse options navigation. Existing Filter/gesture/edge/photo/role assertions retained."
+    }
+  ],
+  "test_review": {
+    "native_paint": "TextButton and FilledButton settled raster readback is scoped to its own boundary inside tester.runAsync. It checks16 interior points, three top border points and inside-border pixels per enabled/disabled state; opaque label pixels unchanged; exact geometry; one enabled/zero disabled decorated shadows.",
+    "other": "PF16 retained tests assert no badge while preserving actual video page presence; PF18 native routes and four required size/scale combinations use actual shared UI; LINE155 pill proof checks descendant Container after extraction.",
+    "parent_reported_validation": {
+      "cases_passed": 70,
+      "pngs": 136,
+      "audits": 137,
+      "raster_runs": 1641,
+      "failures": 0,
+      "qualifier": "Parent report before six final label-weight corrections; root owns affected caller replay and analyzer afterward."
+    },
+    "independent_execution": "No SDK, Flutter, native, signing, network or git write command run for this release review."
+  },
+  "limits": [
+    "This is implementation-author source/test reread, not independent execution or a whole-app visual MATCH claim.",
+    "Only specified shared controls, adapters and retained fixtures reviewed; role/history/privacy integration has separate reviewers.",
+    "Exact-code hosted validation and final commit/evidence publication remain root responsibilities."
+  ],
+  "reviewed_paths": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_developer_inactivity_email.dart",
+      "sha256": "4d08cef1181ce85db45a4e47592a6ea53681d93b7727746213889bf02617c7c0"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart",
+      "sha256": "569f231941e923403d21e72edbce7feb9b12515fd62aecd924c6a0bd330a408e"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_score_designs.dart",
+      "sha256": "e7697682900c949a5fbc1fe65dd7f955bd2913f4ed4b25a8f43abb1d262511cd"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "sha256": "f0a4584c0fd968c8a783ed8d6abb67a6bf22ef5d7240c03ab4e0910e5965b001"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_draft_local_code_page.dart",
+      "sha256": "c95321affc94dd44ec1ea748e4ffd1569f3e079d9806e8bf817b758cde66de1e"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_first_tour_overlay.dart",
+      "sha256": "1abcf721e8b2040c5749152f76aebbcbb5e84af2b2e1957244183c10f8210448"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_full_profile_preview.dart",
+      "sha256": "d3611dcdb2782f2e89fc55ce6c6cbce028c1e4466c63ec157ecaad0b8b8c4b60"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_guardian_before_pay_preview.dart",
+      "sha256": "1c1fa971c0bae9b1e9724e1fc261855dbab10669248ce7b23de34f2221673bd6"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_help_safety_preview.dart",
+      "sha256": "91a1a52c80316646f9ced3e0cec3b16df7bfa02a5ccab1dc11c47d5acfa8a186"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_legal_preview_content.dart",
+      "sha256": "71d35aa0aba71005234bde0745ccad686be7ca7343e12068a7cb42441b02ef19"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_limits_preview.dart",
+      "sha256": "7a4b7a750d50c247b5ce2aa73660bb03fb10eafcfb182474c18ad57cdd2d20c9"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_offers_preview.dart",
+      "sha256": "33304145cc07cf77a994b7f6dd4f28655b647c6230e86496ef608be53226a961"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_browse_designs.dart",
+      "sha256": "b43cbaebcc96a16467e316b66679dbb96c15045f8b5dd158dd48b4dddc331e36"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_circle_topics_state.dart",
+      "sha256": "c39dfde6b823a020474114806238ca618fdcba25165dbabe5c1646f1a8f2086c"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_filters_presentation.dart",
+      "sha256": "a6c899fa503aa91481ed92da2eabf99f995505048423f610a68bc4e0d8d64056"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_action.dart",
+      "sha256": "bae1222fd1c2fbb58f9b214d88876db91d0ce2d76fbfac6312cbda14006f0de8"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "sha256": "7a5189f3c69b07cb2880db8b73beece12e4e0513d27c8a21b25ad522da6564cb"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "sha256": "a16d14697750ab9c37a9dab819dbcac08c917fb0d5321097c83b28a9314089b1"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_location_sheet.dart",
+      "sha256": "6b2131fe68a409603b651904db487f535aa7189542e873785c46549943a58ad9"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_options_page.dart",
+      "sha256": "3af2f62f27b983659f410f2d22b35240a2fd6602d8a8bcf7b37531dc25bad25a"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "sha256": "7f42e4896efade912e4f87757c7ad2ae9bf7af9249d0e7e8cefd245402e58c13"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_pause_private_preview.dart",
+      "sha256": "986d17f5679975bd7d20653a60b75e57bd06a9269f6385c39bdcae1a92e51eba"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_profile_small_pages_preview.dart",
+      "sha256": "21db5ed79ea4e03691ec3a66328b0504416bed02e6766a1bfd0dd6dd480928ed"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_signup_preferences_preview.dart",
+      "sha256": "c28b689378d02b30772b3912d0a81ca4bdeac0ba1dd75b031c97a5a700ad4238"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_signup_preview.dart",
+      "sha256": "6696692a3a18d526b68e87264f90c6edbd8f0810d0da7f0ae2b05c47d5f82bbd"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/main.dart",
+      "sha256": "c3852b4e0ced84d6d03dca552fa47c3e3b96f1ec2dd7766194a2fe58e2d82ed3"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "sha256": "2c73cdfefa018d177de43c3d8e3421b89cbd13175e6283d3803f2b5692437b03"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "sha256": "5c2cd586541891243473ec3fcad72cdcc633109bb9c7ae74997c6ffcc3537723"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/screens/profile/compatibility_result_quick_check.dart",
+      "sha256": "35070b7b5e4533b8c267790733bc36c11488225762960a63fc5ee3406a032b29"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/screens/profile/zyra_profile_video_trim_screen.dart",
+      "sha256": "caacd22af8d3aeeadec5206aeb8d107499dd001a96070c4c173248e1c1babf34"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+      "sha256": "657998eb4901a1dfd7fb635cc044a1d7c56aaedd6c99c8877d57f24aaf563825"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/screens/wali/family_messaging_screens.dart",
+      "sha256": "593a775ec1ddd897fd65c69c242e9e0d58a92dcf851c5148bd279fb7a19e6862"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/screens/wali/wali_gn_shared.dart",
+      "sha256": "8d6e10be33c5a3104bd33e49a545125da8497c4327621752dd59953ff671d428"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/theme/zyra_button_style.dart",
+      "sha256": "cc85ca59c169abdcf2144f5d780c1cd2d5e33f60ac59e6d731694f212f23c1b9"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_browse_designs.dart",
+      "sha256": "84ed97268388cf98a72360e1fa793057b4e4e301b0644accba167f62abca0925"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_browse_options_button.dart",
+      "sha256": "d161da259cfb6d01d32ac2f604e48c64308b0b364e7bef4f3d8927eca52a6229"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_confirm_sheet.dart",
+      "sha256": "0e2b81b37027876572f8c999056a53b11c9f2efaa3af5de6b0427fe4beb1e8af"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_floating_surface.dart",
+      "sha256": "38871ac067a62dbe07941bd197fb31be336b6a7626241defed7fd3ed9e75e3f3"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_focus_dashboard.dart",
+      "sha256": "811d6bcc13b1a7b150776327d0ace9dca96aa6264be64cdf2ddf91ade9bf4642"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_full_screen_profile_gallery.dart",
+      "sha256": "1a719d17a1161c33a43178cb7c2ee60f4b9717f7f087e9b70dc2c9d5208baf8c"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_gold_action_pill.dart",
+      "sha256": "5b4d879a2c76e6218f11ee378fd9b7a8c77c451c750616ea69aa87816cd1c909"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_onboarding_direction_style.dart",
+      "sha256": "1fa7bc5b0695a4e4bf43004141d7bfab1397f70eb561bf72f5adb6e289e8b6cd"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_one_pill.dart",
+      "sha256": "84353858b7a4ea3dc792baadf3f4bb6fe973a47813a1759bff719de4c32b49ed"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "sha256": "959f6fac4424693e78194cfdc691cef8c851660783383f7ed05095f33fc85c0e"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_profile_video_player.dart",
+      "sha256": "c38bd9899b181c26543dc681b18198a79a177d0ed1055b322d6b5b2a5a66f146"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/widgets/zyra_profiles_components.dart",
+      "sha256": "f0511f006a03b20de0ca83eff1cce58ea687cd8a608f0c34f1bbfd32fcb963f3"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/journey_options_v3_layout_test.dart",
+      "sha256": "04f742418386b73da055e7112e9cd3d27327bc2b73ce68a25f1e358f8b0e13fd"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line156_shared_style_test.dart",
+      "sha256": "8bc0b5bf8dc090a91054fd88ebc2be5525e510fba82bb07aa9450ed92e6bfbb9"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_companion_masters_test.dart",
+      "sha256": "fa5a1e679f5fa2c66fafe00023b208dfb065de7b81ae7b61379a180ab0b95446"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart",
+      "sha256": "77591d6d62236411b647827c2cb47da6b23e634f5f9fd5535078a7cfabccbf01"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line82_swipe_edges_test.dart",
+      "sha256": "3244d17ebc5fd1194b1efbc3c95e792cbf8ce531b39daccfc8c9cb85fead4810"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock10_filters_capture_test.dart",
+      "sha256": "aa82e61fa650d316349d7771cb99fe893e406cb4669d7d7bfeef0047f291313b"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock10_v7fix_capture_test.dart",
+      "sha256": "65d17a720d8f45df0d931ca025c3bd048fc03164cec4db666c1349327bb7ebed"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock11_location_capture_test.dart",
+      "sha256": "375ef184854bf2e239300b662058059b9c85ce6c8a60308ee5469418eb63cef7"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock14_ivory_capture_test.dart",
+      "sha256": "58f70e1c17e23675cedf77924ea885f39f2aa6bcfb74792478f2967df46589b6"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock18_page_dots_capture_test.dart",
+      "sha256": "59071f6cd5166d14fe22dc2f78e49265ce2b8c0d04faccb3b5cc5f77cf76f47f"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart",
+      "sha256": "1959d60da595e67d8a0988d19564a8416bbd110620388d879cdcaeb5a8a9676d"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v7_guardian_action_test.dart",
+      "sha256": "30a82c24846291db424825b63cd65542f71881666345e7c1f8d2e4fdf5f868e2"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart",
+      "sha256": "0041f6799066646c7efdb8775e27481d39003c3362cefd3765685077cc1c45cd"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_developer_panel_entry_test.dart",
+      "sha256": "f2e379351ba6d001e6eb9ec42eb4c10046e31ede79856942e5e776c5af8995fc"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_gold_action_pill_test.dart",
+      "sha256": "8283cdd353f2f5a63979ccbed058e1ff57c9434ca10a8cbf7661a9526389115c"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_profile_video_trim_screen_test.dart",
+      "sha256": "18178d38a16d9e1ddac10e5a28feff6123196ac70f37f2b5882cee1197546fc5"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_profile_video_view_test.dart",
+      "sha256": "12e3ea8256fc8d321772cf778f3fbe7c181ad8cc36fa1f4d47cf36d73043db1e"
+    }
+  ]
+}

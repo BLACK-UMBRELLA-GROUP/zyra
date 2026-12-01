@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2026-12-01T04:18:12.269483+00:00",
+  "source_commit": "a6d77294c02865d8d1f01f035856bee86f5bfec6",
+  "source_status": "clean",
+  "source_released": true,
+  "outside_index_exact": true,
+  "outside_index_entries": 8583,
+  "prior_built_files_unchanged": 4328,
+  "required_ci": {
+    "id": 46571907303,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303",
+    "result": "PASS"
+  },
+  "queue_update": "Only working row156 BUILT; other rows exact. Original staged queue/admin snapshot preserved.",
+  "remaining_owner": "Coordinator/Fable: daily/queue/index document cross-check and eventual separate Founder-present phone delivery.",
+  "excluded_work_unchanged": "line153/Q246, line157/Q250, PF22+, PENDING_BATCH_3; accepted line155 B-only remains.",
+  "native_build_sign_install_live": "Not attempted",
+  "evidence_commit": "This new LINE156 evidence directory only; final commit ID returned to coordinator and daily report."
+}

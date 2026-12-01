@@ -1,0 +1,589 @@
+{
+  "code_commit": "a6d77294c02865d8d1f01f035856bee86f5bfec6",
+  "original_implementation_commit": "3722e46bd28d9c4fe615cb756b39ed44930e14cd",
+  "files": 116,
+  "paths": [
+    {
+      "path": "SOURCE/README.md",
+      "sha256": "fd584da9bad7c449831a19205fd679e241768ee3275f6e72395146a174522c9a",
+      "purpose": "Founder preview behaviour, entry points and client-only boundaries."
+    },
+    {
+      "path": "SOURCE/lib/data/help_content.dart",
+      "sha256": "4833457498bd53972b496da5ce2c51330d83f74b3cc8e1ed56c44144a4790776",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "sha256": "70084dc46778ad4f6af7b28aaef8278e30f6ecaf927abb42dfbe6f863734bc47",
+      "purpose": "Count-free unshared Past pill and corrected Seeker footer."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_developer_inactivity_email.dart",
+      "sha256": "4d08cef1181ce85db45a4e47592a6ea53681d93b7727746213889bf02617c7c0",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart",
+      "sha256": "569f231941e923403d21e72edbce7feb9b12515fd62aecd924c6a0bd330a408e",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_score_designs.dart",
+      "sha256": "e7697682900c949a5fbc1fe65dd7f955bd2913f4ed4b25a8f43abb1d262511cd",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "sha256": "f0a4584c0fd968c8a783ed8d6abb67a6bf22ef5d7240c03ab4e0910e5965b001",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_local_code_page.dart",
+      "sha256": "c95321affc94dd44ec1ea748e4ffd1569f3e079d9806e8bf817b758cde66de1e",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_first_tour_overlay.dart",
+      "sha256": "1abcf721e8b2040c5749152f76aebbcbb5e84af2b2e1957244183c10f8210448",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_first_tour_steps.dart",
+      "sha256": "5b8ba753ef91e27b60a9ee31cd4f6ef37bb1b463dbe9903a1769294d86cd6b65",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_full_profile_preview.dart",
+      "sha256": "d3611dcdb2782f2e89fc55ce6c6cbce028c1e4466c63ec157ecaad0b8b8c4b60",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_before_pay_preview.dart",
+      "sha256": "1c1fa971c0bae9b1e9724e1fc261855dbab10669248ce7b23de34f2221673bd6",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_circle_preview.dart",
+      "sha256": "992e8fb8a8cfc793e50d68877acd2c8019ea5ed797a9694f7bb80916af27204d",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_history_presentation.dart",
+      "sha256": "743346b9a5d84f0ba3314d46af79681f2e471d79f03258042b59a660c0653d04",
+      "purpose": "Per-linked-Seeker visibility/order filtering and read-only first-name/date rows."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_help_safety_preview.dart",
+      "sha256": "91a1a52c80316646f9ced3e0cec3b16df7bfa02a5ccab1dc11c47d5acfa8a186",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_legal_preview_content.dart",
+      "sha256": "71d35aa0aba71005234bde0745ccad686be7ca7343e12068a7cb42441b02ef19",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_limits_preview.dart",
+      "sha256": "7a4b7a750d50c247b5ce2aa73660bb03fb10eafcfb182474c18ad57cdd2d20c9",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_offers_preview.dart",
+      "sha256": "33304145cc07cf77a994b7f6dd4f28655b647c6230e86496ef608be53226a961",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_browse_designs.dart",
+      "sha256": "b43cbaebcc96a16467e316b66679dbb96c15045f8b5dd158dd48b4dddc331e36",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_circle_topics_state.dart",
+      "sha256": "c39dfde6b823a020474114806238ca618fdcba25165dbabe5c1646f1a8f2086c",
+      "purpose": "Main/Additional Past eligibility without extending richer profile access."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "2bb970ff7cf95d5f75fb7e3b8bb80a0bff2ba96fdc1b75e61d1169b1732474e2",
+      "purpose": "Fresh guarded route dispatch; selected-Seeker projections; requests/ended summary readers and navigation."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_filters_presentation.dart",
+      "sha256": "a6c899fa503aa91481ed92da2eabf99f995505048423f610a68bc4e0d8d64056",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_action.dart",
+      "sha256": "bae1222fd1c2fbb58f9b214d88876db91d0ce2d76fbfac6312cbda14006f0de8",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart",
+      "sha256": "321755fff80feadedb02af332ffa3e8d02fa0a016f9c7cf44e94e868b8c1125a",
+      "purpose": "Main Always shared presentation; preserve Additional consent control."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "sha256": "7a5189f3c69b07cb2880db8b73beece12e4e0513d27c8a21b25ad522da6564cb",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_info_presentation.dart",
+      "sha256": "af852736992f54f69c91ea101a90f846fbe50eef8557170c7c02fc41baa192f6",
+      "purpose": "Approved Guardian capability/privacy copy and retained narrow-screen scroll fit."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seeker.dart",
+      "sha256": "c3cb34695d1101dde705d053b6d15bbbbf41b064b851ae799e49e90e9949b9e8",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "sha256": "7fb17b8c3fd33f30d1f0624e5abb0df664f3587ffb815ca9cc3c82647a304612",
+      "purpose": "Shared Profiles-style linked-Seeker cards, named Circle dispatch and add-only header."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "sha256": "ee90b2ca62d9acf7ef7b4673f201f221ff41340195002dae193aa2ca374b2114",
+      "purpose": "Network shared card; request tabs/name chooser; My ZYRA tiles; retained Journeys contents."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_location_sheet.dart",
+      "sha256": "6b2131fe68a409603b651904db487f535aa7189542e873785c46549943a58ad9",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_monogram_presentation.dart",
+      "sha256": "b0506c1f45158a37b0258231e6dfe6555b1be84d82ec2e2e6347630f8aa00537",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_options_page.dart",
+      "sha256": "3af2f62f27b983659f410f2d22b35240a2fd6602d8a8bcf7b37531dc25bad25a",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "sha256": "7f42e4896efade912e4f87757c7ad2ae9bf7af9249d0e7e8cefd245402e58c13",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_pause_private_preview.dart",
+      "sha256": "986d17f5679975bd7d20653a60b75e57bd06a9269f6385c39bdcae1a92e51eba",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_profile_small_pages_preview.dart",
+      "sha256": "21db5ed79ea4e03691ec3a66328b0504416bed02e6766a1bfd0dd6dd480928ed",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preferences_preview.dart",
+      "sha256": "c28b689378d02b30772b3912d0a81ca4bdeac0ba1dd75b031c97a5a700ad4238",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "sha256": "6696692a3a18d526b68e87264f90c6edbd8f0810d0da7f0ae2b05c47d5f82bbd",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/main.dart",
+      "sha256": "c3852b4e0ced84d6d03dca552fa47c3e3b96f1ec2dd7766194a2fe58e2d82ed3",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "sha256": "2c73cdfefa018d177de43c3d8e3421b89cbd13175e6283d3803f2b5692437b03",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "sha256": "5c2cd586541891243473ec3fcad72cdcc633109bb9c7ae74997c6ffcc3537723",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_result_quick_check.dart",
+      "sha256": "35070b7b5e4533b8c267790733bc36c11488225762960a63fc5ee3406a032b29",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/zyra_profile_video_trim_screen.dart",
+      "sha256": "caacd22af8d3aeeadec5206aeb8d107499dd001a96070c4c173248e1c1babf34",
+      "purpose": "Remove no-sound trim badge while preserving controls/export."
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+      "sha256": "657998eb4901a1dfd7fb635cc044a1d7c56aaedd6c99c8877d57f24aaf563825",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/family_messaging_screens.dart",
+      "sha256": "593a775ec1ddd897fd65c69c242e9e0d58a92dcf851c5148bd279fb7a19e6862",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+      "sha256": "8d6e10be33c5a3104bd33e49a545125da8497c4327621752dd59953ff671d428",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_button_style.dart",
+      "sha256": "c64cd21a60f4a26ac50e9dc1bf3f1195adcf1250b1b612ce0f1f2452db6a1af4",
+      "purpose": "One default button palette, outline, shadow, regular label and disabled paint rules."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_browse_designs.dart",
+      "sha256": "84ed97268388cf98a72360e1fa793057b4e4e301b0644accba167f62abca0925",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_browse_options_button.dart",
+      "sha256": "d161da259cfb6d01d32ac2f604e48c64308b0b364e7bef4f3d8927eca52a6229",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_confirm_sheet.dart",
+      "sha256": "0e2b81b37027876572f8c999056a53b11c9f2efaa3af5de6b0427fe4beb1e8af",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_floating_surface.dart",
+      "sha256": "38871ac067a62dbe07941bd197fb31be336b6a7626241defed7fd3ed9e75e3f3",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_focus_dashboard.dart",
+      "sha256": "811d6bcc13b1a7b150776327d0ace9dca96aa6264be64cdf2ddf91ade9bf4642",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_full_screen_profile_gallery.dart",
+      "sha256": "1a719d17a1161c33a43178cb7c2ee60f4b9717f7f087e9b70dc2c9d5208baf8c",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_gold_action_pill.dart",
+      "sha256": "5b4d879a2c76e6218f11ee378fd9b7a8c77c451c750616ea69aa87816cd1c909",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_direction_style.dart",
+      "sha256": "1fa7bc5b0695a4e4bf43004141d7bfab1397f70eb561bf72f5adb6e289e8b6cd",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_one_pill.dart",
+      "sha256": "84353858b7a4ea3dc792baadf3f4bb6fe973a47813a1759bff719de4c32b49ed",
+      "purpose": "Shared below-name ONE geometry."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "sha256": "959f6fac4424693e78194cfdc691cef8c851660783383f7ed05095f33fc85c0e",
+      "purpose": "Apply approved default button/ONE/menu or PF-12 copy through the existing presentation and guards."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_video_player.dart",
+      "sha256": "c38bd9899b181c26543dc681b18198a79a177d0ed1055b322d6b5b2a5a66f146",
+      "purpose": "Remove visible/semantic no-sound label while preserving playback."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profiles_components.dart",
+      "sha256": "f7f2c10ba420bc296f589046afb669bb4c88882db67ac46dd9e1e1963e6f9676",
+      "purpose": "Reusable Profiles avatar/fact tiles and actual eligibility-aware ONE placement."
+    },
+    {
+      "path": "SOURCE/test/app_shell_correctness_test.dart",
+      "sha256": "57220b915704fa20059072ec3681e28d1e401feb0c6f820fc819de9b73797405",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/browse_edge_alignment_test.dart",
+      "sha256": "604715d9a9f322168c5d17b2eeb396fd5c4ff82ce73bfca02f8d9c60a2ccf70b",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/browse_options_menu_test.dart",
+      "sha256": "23a6b0c9514ac810351505e831b95f14d7a37333d1e448716da9b28f56a31217",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/guardian_card_interaction_test.dart",
+      "sha256": "dfa0e40803670e637bab7d71716fedec14ac23cd15b3ec1b0e8b8717b2bf093f",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "sha256": "fece71aeb66ced1c5c4ccd9d9ced07c254e97483583fbb4a35c5bf35e5610724",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/guardian_circle_topic_options_test.dart",
+      "sha256": "96e71f818c9e76003fa7e415032bc4e29166b1a5197e6188f3c83c960f37fafe",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/guardian_focus_dashboard_test.dart",
+      "sha256": "3957d3b07d004365790821068c7bd86b40574f1ef4a565ca13ab3a5d56bf7ecc",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/guardian_info_lock3_test.dart",
+      "sha256": "188013ad191ebac9145f3c23ff97508d1ff6003d4a71d6eb0fb0805eb68aa92c",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/journey_options_v3_layout_test.dart",
+      "sha256": "04f742418386b73da055e7112e9cd3d27327bc2b73ce68a25f1e358f8b0e13fd",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/line121_signup_preview_widget_test.dart",
+      "sha256": "0551109a9c47e1c99010c5a0048e28bf0a2a23f2f0b6b639ccaae0f41681c973",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/line127_unverified_preview_test.dart",
+      "sha256": "a36840d0e6666b5e4021563da9424efcabd8f1974819f1d8729e3e4d0c4d8f18",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/line156_history_routes_test.dart",
+      "sha256": "e27aa77ed82e59bd739c0e88efded8fa3cba8827fd881f26c1b83d6e8f4b8094",
+      "purpose": "New scoped interaction, route, raster or style proof."
+    },
+    {
+      "path": "SOURCE/test/line156_network_test.dart",
+      "sha256": "ac1b4af975870aa195ae3e3731c4c928340c4500b990d61b850096f17664eacc",
+      "purpose": "New scoped interaction, route, raster or style proof."
+    },
+    {
+      "path": "SOURCE/test/line156_shared_style_test.dart",
+      "sha256": "8bc0b5bf8dc090a91054fd88ebc2be5525e510fba82bb07aa9450ed92e6bfbb9",
+      "purpose": "New scoped interaction, route, raster or style proof."
+    },
+    {
+      "path": "SOURCE/test/lock33_other_names_test.dart",
+      "sha256": "63e858f340f42886184899c51438b25dfa083aedab137fe09fd577b94159acdc",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/one_journey_guardian_details_polish_test.dart",
+      "sha256": "01c70881271b7b5bfee4d48442e6c6c5c824a6e8983053fadb88a9365747a37f",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/one_journey_prior_compatibility_access_test.dart",
+      "sha256": "51a5a3bd74d89d35dbb3a24ac10ed2c2333740236a34e15daa1c23e15ed091b6",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/request_page_options_context_test.dart",
+      "sha256": "a4b72ec456851b3b0096c23ff383782e085f7804d04c510b770d8c1fb9cd9f39",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+      "sha256": "8f6a18ea773788fb4ac9ab3c314ba2440c35430a2fbeac875a8a0168cb00f54c",
+      "purpose": "Classify new Ended route as Guardian-only; explicit Seeker inapplicability; all legal role/plan obligations retained."
+    },
+    {
+      "path": "SOURCE/test/view_request_draft_widget_test.dart",
+      "sha256": "f1eaa46c92e3a4678cd0c04f410eab27f3bced27cb87c601e27753723235cef6",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/manifest.json",
+      "sha256": "38904f6c60237f41cfe620abdd3e3c2f05d36fa211334b31c8dddf05447db127",
+      "purpose": "Approved g11 byte/hash metadata only; all other baseline fields exact."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "sha256": "e1a59daed7da48adb6b08c250f6bf656f736a9196a44b19aaf3e7456bedd4118",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/baseline_capture_support.dart",
+      "sha256": "747a19e3b654b6ab3664c73f3a24a6069944ed2b109f455d3724fcc779b2f582",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/basic_plans_capture_test.dart",
+      "sha256": "6c871c0e543e83fb92526e31642e014bd2fe5624f236813526bb80587cf83340",
+      "purpose": "Observe actual Basic Guardian Seekers Invite held_action; preserve test blocks/capture paths/skip conditions."
+    },
+    {
+      "path": "SOURCE/test/visual/compatibility_loop_capture_test.dart",
+      "sha256": "c22bbcaa32737155607d6465e2c986c9b35640539b9a8432a1c60af482ff02eb",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/line101_guardian_card_visual_test.dart",
+      "sha256": "6474e6e468c218d69d809eb0019d7944f8eb64d353fe485a300bebd514a38fc0",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/line104_own_photo_test.dart",
+      "sha256": "02e554f6b993fdc60f96b42413c1ef61abab312b7430e7f1b6f29c23ce07e881",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/line137_help_support_capture_test.dart",
+      "sha256": "8d1086c58ca3c7c5ddbee313311803ca77c234dbef5a0cf3ae9d310d2b5b1075",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/line156_companion_masters_test.dart",
+      "sha256": "fa5a1e679f5fa2c66fafe00023b208dfb065de7b81ae7b61379a180ab0b95446",
+      "purpose": "New scoped interaction, route, raster or style proof."
+    },
+    {
+      "path": "SOURCE/test/visual/line156_guardian_cards_circle_test.dart",
+      "sha256": "95d13489d40186e0a543fce361f9044621ba2fc15e508694cce49971fc26acdf",
+      "purpose": "New scoped interaction, route, raster or style proof."
+    },
+    {
+      "path": "SOURCE/test/visual/line156_network_routes_test.dart",
+      "sha256": "36a08b220b3de89612567d84a8ba9db50ce9f86d63a1bc75e6c74b05dde6475e",
+      "purpose": "New scoped interaction, route, raster or style proof."
+    },
+    {
+      "path": "SOURCE/test/visual/line156_text_audit.dart",
+      "sha256": "f368fde09e355fd35cb2d8329e1a50645985006145fbef6bc6c7a15f8a68b581",
+      "purpose": "New scoped interaction, route, raster or style proof."
+    },
+    {
+      "path": "SOURCE/test/visual/line81_compatibility_topics_test.dart",
+      "sha256": "daadf1adf9d5f71ba92743145e4549844fe9144e50c14f83957df77761b9d70d",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/line82_swipe_edges_test.dart",
+      "sha256": "3244d17ebc5fd1194b1efbc3c95e792cbf8ce531b39daccfc8c9cb85fead4810",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "sha256": "5ac4a117c54a40aeefac1d948e6d6178d9cd3f2ecf1d624defd7186f8849f63a",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock10_filters_capture_test.dart",
+      "sha256": "aa82e61fa650d316349d7771cb99fe893e406cb4669d7d7bfeef0047f291313b",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock10_v7fix_capture_test.dart",
+      "sha256": "65d17a720d8f45df0d931ca025c3bd048fc03164cec4db666c1349327bb7ebed",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock11_location_capture_test.dart",
+      "sha256": "375ef184854bf2e239300b662058059b9c85ce6c8a60308ee5469418eb63cef7",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock14_ivory_capture_test.dart",
+      "sha256": "58f70e1c17e23675cedf77924ea885f39f2aa6bcfb74792478f2967df46589b6",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock15_focus_capture_test.dart",
+      "sha256": "cd9863ab0385fdeb67781ceb77da6087c4cb43ed9183664f1ebca98e30a765b9",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock18_page_dots_capture_test.dart",
+      "sha256": "59071f6cd5166d14fe22dc2f78e49265ce2b8c0d04faccb3b5cc5f77cf76f47f",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock22_v3_empty_states_test.dart",
+      "sha256": "d3ec1d57081b7e487c719008b5a34b17d1757320982d50a206cb515621b51d49",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock24_tab_spacing_test.dart",
+      "sha256": "36c73d2c0dc8f43a3e2c54a92915093d64e58d4b39e013919da7bbd6e3b8b6bc",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "sha256": "15f96e8d69e098c1f2a504482d8c9fca3547a585ddebb10dd097ea7f789fd3d0",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart",
+      "sha256": "9ef8b99d936fad718610203f6509a4d8b0b50428d1ed34c880856161761095ab",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart",
+      "sha256": "1959d60da595e67d8a0988d19564a8416bbd110620388d879cdcaeb5a8a9676d",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart",
+      "sha256": "0fd6958fe9c54332754b22ec59c3b3e020d918417aeb9e288156bbc2211a8e96",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_v7_guardian_action_test.dart",
+      "sha256": "30a82c24846291db424825b63cd65542f71881666345e7c1f8d2e4fdf5f868e2",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_v9_network_monogram_test.dart",
+      "sha256": "63d8245b5e69053a98f6df01eac4c02519ab05941360fc952fb1c7faaa96b964",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+      "sha256": "4aa82c79f6512387e5476b9f4f3cdd8d74f57977d76384616594d2b79d400749",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/oa316_seeker_baseline_capture_test.dart",
+      "sha256": "09e42e76ee84c0b5630a95b0a444fe36f26dafab8b534c0ef076c9eb8fa9ae6a",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/visual/zyra_visual_regression_test.dart",
+      "sha256": "a95b7925eb2f8ab6e8c3c895bbbc7bfee1fd012cb67d2556c60536cdfab8fb74",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/zyra_developer_panel_entry_test.dart",
+      "sha256": "f2e379351ba6d001e6eb9ec42eb4c10046e31ede79856942e5e776c5af8995fc",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+      "sha256": "22ae2cc71b3f31fed77b8c1fe8b08d79a9acb840878420d96b8e2115a3a24c9d",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/zyra_gold_action_pill_test.dart",
+      "sha256": "8283cdd353f2f5a63979ccbed058e1ff57c9434ca10a8cbf7661a9526389115c",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/zyra_profile_video_trim_screen_test.dart",
+      "sha256": "18178d38a16d9e1ddac10e5a28feff6123196ac70f37f2b5882cee1197546fc5",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SOURCE/test/zyra_profile_video_view_test.dart",
+      "sha256": "12e3ea8256fc8d321772cf778f3fbe7c181ad8cc36fa1f4d47cf36d73043db1e",
+      "purpose": "Retained privacy/layout/visual assertions migrated to approved batch-2 behaviour."
+    },
+    {
+      "path": "SYSTEM/tools/ui_gate/BASELINES/manifest.json",
+      "sha256": "97978b2be0b392d84a7538ce643cb1c435099091310b4659a3d7a99c2f9e088f",
+      "purpose": "Approved g11 byte/hash metadata only; all other baseline fields exact."
+    }
+  ],
+  "migrations": [],
+  "dependency_or_native_changes": []
+}

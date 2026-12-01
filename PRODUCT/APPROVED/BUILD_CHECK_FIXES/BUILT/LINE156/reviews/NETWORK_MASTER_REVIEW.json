@@ -1,0 +1,246 @@
+{
+  "reviewer": "network_guardian_tabs independent final screenshot inspection",
+  "reviewed_utc": "2026-12-01T02:13:14.605727+00:00",
+  "basis": "Current V407 masters versus current 430x932 @1.0 original-before-audit final_render PNGs, directly re-inspected with view_image. Native enabled gold-border regions independently decoded with Python standard library. No source changes or Flutter commands during this review.",
+  "verdict": "SCOPED_VISUAL_AND_CONTENT_PASS",
+  "scoped_content_pass": true,
+  "all_requested_visual_checks_pass": true,
+  "full_pixel_match": false,
+  "not_claimed": [
+    "No pixel-perfect MATCH claim.",
+    "No device/phone/signing/live-data proof.",
+    "These five normal-size screenshots alone do not prove unverified blur or all text scales; those rely on named focused component/route/raster tests."
+  ],
+  "findings": [
+    {
+      "id": "NETWORK-REVIEW-BUTTON-CHROME",
+      "status": "CLOSED",
+      "closed_utc": "2026-12-01T02:13:14.605727+00:00",
+      "screens": [
+        "g07",
+        "fi05",
+        "fi06"
+      ],
+      "resolution": "Direct final_render view_image review shows uniform ivory native buttons with visible gold outline. Read-only PNG decode counts7400warm-gold pixels in each actual primary region versus7418in each master. Former gray/crescent and overpainted/missing-border findings are resolved."
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "g06_network__for_adam",
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/network_routes/g06_network__for_adam_430x932_s1.0.png",
+        "sha256": "44ba99b311e382650a8d1e222684eec71f1de9c3a52ae9cb710f9d311911ad0d",
+        "bytes": 474872,
+        "pixel_size": [
+          1290,
+          2796
+        ],
+        "modified_utc": "2026-12-01T03:24:04.543922+00:00"
+      },
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g06_network__for_adam.png",
+        "sha256": "d7cd38bf44e273c264b6b90c80a3eaceb5a62f9e2fec35e83309be1d79f4464d",
+        "bytes": 650374,
+        "pixel_size": [
+          1290,
+          2796
+        ],
+        "modified_utc": "2026-12-01T00:24:25.562382+00:00"
+      },
+      "scoped_content_pass": true,
+      "full_pixel_match": false,
+      "button_chrome_normal": true,
+      "verified": [
+        "Network title and Adam chooser; four photo-page marks; circular admitted Aisha portrait; exact Aisha Khan / 29 / London disclosure; TOWN tile; one-line Main Guardian row; Connect above Introduce; no family arrows or family indicator; full shared navigation.",
+        "Network card top is 142 pt from layout 59 safe + 16 top + 38 header + 2 gap + 24 photo dots + 3 gap.",
+        "CI2 shared default action labels restore accepted14pt metrics. Current master-left/build-right pair directly re-viewed; both actions and all facts remain whole, cardtop142pt and ivory/gold chrome retained."
+      ],
+      "differences": [
+        "Actual client ethnicity label is Mixed heritage; prototype master says Mixed. Source value is the existing shared reference-data label, not an invented Network value.",
+        "Shared native title is 26 pt versus prototype rendering at 28; native type weights, glyphs, shadows and tile line metrics differ.",
+        "CI2 changes only shared default label metrics from prior15pt to accepted14pt; native/prototype raster and the existing Mixed heritage versus Mixed reference label remain explicitly different."
+      ]
+    },
+    {
+      "name": "g06b_network__photo_2",
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/network_routes/g06b_network__photo_2_430x932_s1.0.png",
+        "sha256": "cc42988034d181eed628f4fc4f5a7d814f50e7058bcdd6daa96254e0edc62577",
+        "bytes": 331179,
+        "pixel_size": [
+          1290,
+          2796
+        ],
+        "modified_utc": "2026-12-01T03:24:05.945260+00:00"
+      },
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g06b_network__photo_2.png",
+        "sha256": "108e35cdc4d0b1e48ab6f431849b8a358df92f377530f998ddb092448a01978c",
+        "bytes": 658940,
+        "pixel_size": [
+          1290,
+          2796
+        ],
+        "modified_utc": "2026-12-01T00:24:26.629772+00:00"
+      },
+      "scoped_content_pass": true,
+      "full_pixel_match": false,
+      "button_chrome_normal": null,
+      "verified": [
+        "Network remains on Adam; photo page 1 is active among four photo marks; full-card admitted silhouette; shared navigation; no duplicated actions overlay."
+      ],
+      "differences": [
+        "Shared native glyphs, gradients, shadow and photo raster/crop differ from HTML prototype."
+      ]
+    },
+    {
+      "name": "g07_introduce_to_adam__confirm",
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/network_routes/g07_introduce_to_adam__confirm_430x932_s1.0.png",
+        "sha256": "1e1f3c3ea7e24ddd221766af7d3900ca4c2e97cdb1b4d94eb5aac38f949536bf",
+        "bytes": 384705,
+        "pixel_size": [
+          1290,
+          2796
+        ],
+        "modified_utc": "2026-12-01T03:24:06.468915+00:00"
+      },
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g07_introduce_to_adam__confirm.png",
+        "sha256": "8c92fcae16207900df1abb3852cb8485f96ccbc517e20e9a910aeeed661b15a3",
+        "bytes": 1013650,
+        "pixel_size": [
+          1290,
+          2796
+        ],
+        "modified_utc": "2026-12-01T00:24:27.646423+00:00"
+      },
+      "scoped_content_pass": true,
+      "full_pixel_match": false,
+      "button_chrome_normal": true,
+      "verified": [
+        "96 pt shared head outer footprint contains admitted Aisha portrait (94 pt inside 1 pt ring).",
+        "Exact requested introduction rows and Adam recipient; Not now; Introduce action.",
+        "Primary control has uniform ivory interior, visible gold outline, opaque espresso label and no former crescent/gray interior artifact."
+      ],
+      "differences": [
+        "Native text metrics/weight and card shadows differ; fi05/fi06 reply explanation wraps three lines versus two in the master."
+      ],
+      "resolved_finding": "Gray/crescent native interior and missing gold outline both resolved in current final_render PNG.",
+      "gold_border_pixel_check": {
+        "region_pixels": [
+          60,
+          2370,
+          1230,
+          2560
+        ],
+        "actual_warm_gold_pixels": 7400,
+        "master_warm_gold_pixels": 7418,
+        "interpretation": "Gold border is present; 18-pixel native/prototype raster edge difference is not a pixel-MATCH claim."
+      }
+    },
+    {
+      "name": "fi05_connect__confirm_main",
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/network_routes/fi05_connect__confirm_main_430x932_s1.0.png",
+        "sha256": "6bf86d72b322b71f1627f0f0deabbf8f2d270b46ad6cd48119e1ea5fb332e352",
+        "bytes": 430091,
+        "pixel_size": [
+          1290,
+          2796
+        ],
+        "modified_utc": "2026-12-01T03:24:07.471204+00:00"
+      },
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/FAMILY_INTRODUCTION/MASTERS/fi05_connect__confirm_main.png",
+        "sha256": "cb61850d6f9582d519234dbdeca26d9a0c65f15a842edc774e0337c1846b2308",
+        "bytes": 1024820,
+        "pixel_size": [
+          1290,
+          2796
+        ],
+        "modified_utc": "2026-12-01T00:24:36.495846+00:00"
+      },
+      "scoped_content_pass": true,
+      "full_pixel_match": false,
+      "button_chrome_normal": true,
+      "verified": [
+        "96 pt shared head outer footprint contains admitted Aisha portrait (94 pt inside 1 pt ring).",
+        "Correct Main flow: Sent to her Main Guardian; fixed set replies; Adam/Aisha asked privately; both yes only.",
+        "Primary control has uniform ivory interior, visible gold outline, opaque espresso label and no former crescent/gray interior artifact."
+      ],
+      "differences": [
+        "Native text metrics/weight and card shadows differ; fi05/fi06 reply explanation wraps three lines versus two in the master."
+      ],
+      "resolved_finding": "Gray/crescent native interior and missing gold outline both resolved in current final_render PNG.",
+      "gold_border_pixel_check": {
+        "region_pixels": [
+          60,
+          2370,
+          1230,
+          2560
+        ],
+        "actual_warm_gold_pixels": 7400,
+        "master_warm_gold_pixels": 7418,
+        "interpretation": "Gold border is present; 18-pixel native/prototype raster edge difference is not a pixel-MATCH claim."
+      }
+    },
+    {
+      "name": "fi06_connect__confirm_needs_approval",
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/network_routes/fi06_connect__confirm_needs_approval_430x932_s1.0.png",
+        "sha256": "1740a2aa73d25b85b4f7a719dd0f2ec8eade4ef1df8dd79bc1360d057ea475d4",
+        "bytes": 451757,
+        "pixel_size": [
+          1290,
+          2796
+        ],
+        "modified_utc": "2026-12-01T03:24:08.669119+00:00"
+      },
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/FAMILY_INTRODUCTION/MASTERS/fi06_connect__confirm_needs_approval.png",
+        "sha256": "4a6a6620fa976f11a9218d1812afd51e090ac239446eb2f6466afaf09564b4eb",
+        "bytes": 1031375,
+        "pixel_size": [
+          1290,
+          2796
+        ],
+        "modified_utc": "2026-12-01T00:24:37.599361+00:00"
+      },
+      "scoped_content_pass": true,
+      "full_pixel_match": false,
+      "button_chrome_normal": true,
+      "verified": [
+        "96 pt shared head outer footprint contains admitted Aisha portrait (94 pt inside 1 pt ring).",
+        "Correct Additional flow: Yusuf\u2019s Main Guardian approves first; exact Yusuf/Aisha private both-yes rule.",
+        "Primary control has uniform ivory interior, visible gold outline, opaque espresso label and no former crescent/gray interior artifact."
+      ],
+      "differences": [
+        "Native text metrics/weight and card shadows differ; fi05/fi06 reply explanation wraps three lines versus two in the master."
+      ],
+      "resolved_finding": "Gray/crescent native interior and missing gold outline both resolved in current final_render PNG.",
+      "gold_border_pixel_check": {
+        "region_pixels": [
+          60,
+          2370,
+          1230,
+          2560
+        ],
+        "actual_warm_gold_pixels": 7400,
+        "master_warm_gold_pixels": 7418,
+        "interpretation": "Gold border is present; 18-pixel native/prototype raster edge difference is not a pixel-MATCH claim."
+      }
+    }
+  ],
+  "ci2_refresh": {
+    "reviewed_utc": "2026-12-01T03:31:27.359938+00:00",
+    "implementation_commit": "e817c3625a73affa02eeeecad8dec812b89df7d6",
+    "prior_review_sha256": "53f194ef68858bceaca8024f15e1d3937a358617e006f5d0df0cef5fad579bf0",
+    "changed_normal_named_frames": [
+      "g06_network__for_adam"
+    ],
+    "other4normal_actuals_and_all5masters_byte_identical": true,
+    "method": "Only changed g06 pair regenerated with existing png_proof.pair() and directly inspected with view_image; no SDK or source changes.",
+    "verdict": "SCOPED_VISUAL_AND_CONTENT_PASS; NO_PIXEL_MATCH_CLAIM"
+  }
+}

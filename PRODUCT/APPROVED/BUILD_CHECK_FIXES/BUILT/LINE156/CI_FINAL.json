@@ -1,0 +1,2118 @@
+{
+  "verified_utc": "2026-12-01T04:18:12.263895+00:00",
+  "source_commit": "a6d77294c02865d8d1f01f035856bee86f5bfec6",
+  "run_id": 46571907303,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303",
+  "required_result": "PASS",
+  "required_jobs": [
+    {
+      "completedAt": "2026-12-01T03:55:24Z",
+      "conclusion": "success",
+      "databaseId": 142384843794,
+      "name": "Select Flutter tests",
+      "startedAt": "2026-12-01T03:54:32Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:34Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:19Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:20Z",
+          "conclusion": "success",
+          "name": "Select affected tests or full suite shards",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:20Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 6,
+          "startedAt": "2026-12-01T03:55:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:20Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 7,
+          "startedAt": "2026-12-01T03:55:20Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384843794"
+    },
+    {
+      "completedAt": "2026-12-01T04:08:37Z",
+      "conclusion": "success",
+      "databaseId": 142385198169,
+      "name": "Flutter checks (shard 1)",
+      "startedAt": "2026-12-01T03:55:26Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:55:28Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:55:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:46Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:55:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:46Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:46Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:46Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:56:46Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:57:06Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:56:46Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:57:37Z",
+          "conclusion": "success",
+          "name": "Analyze",
+          "number": 6,
+          "startedAt": "2026-12-01T03:57:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:08:34Z",
+          "conclusion": "success",
+          "name": "Run the assigned Flutter tests",
+          "number": 7,
+          "startedAt": "2026-12-01T03:57:37Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:08:34Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 14,
+          "startedAt": "2026-12-01T04:08:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:08:34Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 15,
+          "startedAt": "2026-12-01T04:08:34Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142385198169"
+    },
+    {
+      "completedAt": "2026-12-01T04:09:07Z",
+      "conclusion": "success",
+      "databaseId": 142385198266,
+      "name": "Flutter checks (shard 2)",
+      "startedAt": "2026-12-01T04:00:25Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T04:00:27Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T04:00:26Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:58Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T04:00:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:59Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T04:00:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:59Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T04:01:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:11Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T04:01:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:36Z",
+          "conclusion": "success",
+          "name": "Analyze",
+          "number": 6,
+          "startedAt": "2026-12-01T04:02:11Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:09:05Z",
+          "conclusion": "success",
+          "name": "Run the assigned Flutter tests",
+          "number": 7,
+          "startedAt": "2026-12-01T04:02:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:09:05Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 14,
+          "startedAt": "2026-12-01T04:09:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:09:05Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 15,
+          "startedAt": "2026-12-01T04:09:05Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142385198266"
+    },
+    {
+      "completedAt": "2026-12-01T04:09:59Z",
+      "conclusion": "success",
+      "databaseId": 142385198288,
+      "name": "Flutter checks (shard 0)",
+      "startedAt": "2026-12-01T03:59:48Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:59:51Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:59:49Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:28Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:59:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:18Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T04:00:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:18Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T04:01:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:31Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T04:01:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:55Z",
+          "conclusion": "success",
+          "name": "Analyze",
+          "number": 6,
+          "startedAt": "2026-12-01T04:01:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:09:54Z",
+          "conclusion": "success",
+          "name": "Run the assigned Flutter tests",
+          "number": 7,
+          "startedAt": "2026-12-01T04:01:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:09:55Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 14,
+          "startedAt": "2026-12-01T04:09:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:09:55Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 15,
+          "startedAt": "2026-12-01T04:09:55Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142385198288"
+    }
+  ],
+  "workflow_status_at_verification": "completed",
+  "workflow_conclusion_at_verification": "success",
+  "nonblocking_audit_jobs": [
+    {
+      "completedAt": "2026-12-01T04:00:31Z",
+      "conclusion": "success",
+      "databaseId": 142384844065,
+      "name": "Full text audit (normal-430-2)",
+      "startedAt": "2026-12-01T03:54:32Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:35Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:09Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:35Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:03Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:03Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:56:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:15Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:56:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:26Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:26Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:00:26Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:28Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:00:26Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:28Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:00:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:28Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:00:28Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844065"
+    },
+    {
+      "completedAt": "2026-12-01T04:00:24Z",
+      "conclusion": "success",
+      "databaseId": 142384844282,
+      "name": "Full text audit (normal-430-4)",
+      "startedAt": "2026-12-01T03:54:32Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:35Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:05Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:35Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:54Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:54Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:06Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:19Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:19Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:00:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:21Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:00:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:21Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:00:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:21Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:00:21Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844282"
+    },
+    {
+      "completedAt": "2026-12-01T04:05:15Z",
+      "conclusion": "success",
+      "databaseId": 142384844285,
+      "name": "Full text audit (normal-375-3)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:33Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:04Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:04Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:04Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:56:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:23Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:56:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:05:10Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:05:10Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:05:10Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:05:11Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:05:10Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:05:12Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:05:11Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:05:12Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:05:12Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844285"
+    },
+    {
+      "completedAt": "2026-12-01T04:04:59Z",
+      "conclusion": "success",
+      "databaseId": 142384844294,
+      "name": "Full text audit (large-375-3)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:33Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:03Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:59Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:59Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:18Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:04:55Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:04:55Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:04:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:04:56Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:04:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:04:57Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:04:56Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:04:57Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:04:57Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844294"
+    },
+    {
+      "completedAt": "2026-12-01T03:59:46Z",
+      "conclusion": "success",
+      "databaseId": 142384844316,
+      "name": "Full text audit (normal-375-4)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:32Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:00Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:45Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:45Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:58Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:59:42Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:55:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:59:42Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T03:59:42Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:59:43Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T03:59:42Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:59:43Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T03:59:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:59:43Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T03:59:43Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844316"
+    },
+    {
+      "completedAt": "2026-12-01T04:01:45Z",
+      "conclusion": "success",
+      "databaseId": 142384844326,
+      "name": "Full text audit (large-430-2)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:34Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:01Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:53Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:53Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:05Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:42Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:42Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:01:42Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:43Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:01:42Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:43Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:01:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:43Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:01:43Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844326"
+    },
+    {
+      "completedAt": "2026-12-01T04:00:55Z",
+      "conclusion": "success",
+      "databaseId": 142384844335,
+      "name": "Full text audit (normal-430-1)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:32Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:01Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:50Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:50Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:03Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:51Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:52Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:00:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:53Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:00:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:53Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:00:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:00:53Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:00:53Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844335"
+    },
+    {
+      "completedAt": "2026-12-01T04:03:14Z",
+      "conclusion": "success",
+      "databaseId": 142384844381,
+      "name": "Full text audit (normal-375-1)",
+      "startedAt": "2026-12-01T03:54:32Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:35Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:08Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:35Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:57Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:57Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:10Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:09Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:10Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:09Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:03:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:11Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:03:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:11Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:03:11Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:11Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:03:11Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844381"
+    },
+    {
+      "completedAt": "2026-12-01T04:01:55Z",
+      "conclusion": "success",
+      "databaseId": 142384844395,
+      "name": "Full text audit (normal-430-5)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:33Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:03Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:58Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:58Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:12Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:50Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:50Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:01:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:52Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:01:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:52Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:01:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:52Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:01:52Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844395"
+    },
+    {
+      "completedAt": "2026-12-01T04:01:15Z",
+      "conclusion": "success",
+      "databaseId": 142384844400,
+      "name": "Full text audit (large-430-5)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:32Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:01Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:49Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:49Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:49Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:03Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:49Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:10Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:11Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:01:10Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:12Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:01:11Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:12Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:01:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:12Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:01:12Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844400"
+    },
+    {
+      "completedAt": "2026-12-01T04:08:01Z",
+      "conclusion": "success",
+      "databaseId": 142384844409,
+      "name": "Full text audit (large-375-4)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:33Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:08Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:13Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:14Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:56:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:32Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:56:14Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:07:57Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:07:57Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:07:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:07:58Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:07:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:07:58Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:07:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:07:58Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:07:58Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844409"
+    },
+    {
+      "completedAt": "2026-12-01T04:15:35Z",
+      "conclusion": "success",
+      "databaseId": 142384844417,
+      "name": "Full text audit (large-375-1)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:33Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:09Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:57:36Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:57:36Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:57:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:57:53Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:57:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:15:29Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:57:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:15:29Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:15:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:15:31Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:15:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:15:31Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:15:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:15:31Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:15:31Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844417"
+    },
+    {
+      "completedAt": "2026-12-01T04:03:49Z",
+      "conclusion": "success",
+      "databaseId": 142384844426,
+      "name": "Full text audit (large-430-3)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:33Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:03Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:52Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:52Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:06Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:43Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:43Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:03:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:45Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:03:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:45Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:03:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:45Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:03:45Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844426"
+    },
+    {
+      "completedAt": "2026-12-01T04:01:31Z",
+      "conclusion": "success",
+      "databaseId": 142384844431,
+      "name": "Full text audit (normal-375-2)",
+      "startedAt": "2026-12-01T03:54:32Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:36Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:10Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:59Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:10Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:59Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:13Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:25Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:26Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:01:25Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:28Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:01:26Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:28Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:01:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:28Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:01:28Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844431"
+    },
+    {
+      "completedAt": "2026-12-01T04:02:38Z",
+      "conclusion": "success",
+      "databaseId": 142384844481,
+      "name": "Full text audit (large-430-4)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:33Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:03Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:53Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:53Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:08Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:32Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:32Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:02:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:34Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:02:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:34Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:02:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:34Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:02:34Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844481"
+    },
+    {
+      "completedAt": "2026-12-01T04:02:33Z",
+      "conclusion": "success",
+      "databaseId": 142384844505,
+      "name": "Full text audit (normal-430-3)",
+      "startedAt": "2026-12-01T03:54:32Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:33Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:04Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:04Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:04Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:56:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:19Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:56:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:27Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:27Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:02:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:29Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:02:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:29Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:02:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:29Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:02:29Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844505"
+    },
+    {
+      "completedAt": "2026-12-01T04:01:46Z",
+      "conclusion": "success",
+      "databaseId": 142384844548,
+      "name": "Full text audit (normal-375-5)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:33Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:02Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:50Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:50Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:05Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:41Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:41Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:01:41Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:43Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:01:41Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:43Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:01:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:43Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:01:43Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844548"
+    },
+    {
+      "completedAt": "2026-12-01T04:01:59Z",
+      "conclusion": "success",
+      "databaseId": 142384844572,
+      "name": "Full text audit (large-430-1)",
+      "startedAt": "2026-12-01T03:54:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:32Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:00Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:47Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:47Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:55:47Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:02Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:55:47Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:55Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:55Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:01:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:56Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:01:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:56Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:01:56Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:01:56Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:01:56Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844572"
+    },
+    {
+      "completedAt": "2026-12-01T04:03:05Z",
+      "conclusion": "success",
+      "databaseId": 142384844583,
+      "name": "Full text audit (large-375-2)",
+      "startedAt": "2026-12-01T03:54:32Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T03:54:34Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T03:54:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:55:27Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T03:54:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:13Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-01T03:55:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:13Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-01T03:56:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T03:56:29Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-01T03:56:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:59Z",
+          "conclusion": "success",
+          "name": "Run this audit setting and shard",
+          "number": 6,
+          "startedAt": "2026-12-01T03:56:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:02:59Z",
+          "conclusion": "success",
+          "name": "Prepare audit report and record result",
+          "number": 7,
+          "startedAt": "2026-12-01T04:02:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:01Z",
+          "conclusion": "success",
+          "name": "Upload per-item raster report",
+          "number": 8,
+          "startedAt": "2026-12-01T04:02:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:01Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 16,
+          "startedAt": "2026-12-01T04:03:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:03:01Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-01T04:03:01Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142384844583"
+    },
+    {
+      "completedAt": "2026-12-01T04:16:14Z",
+      "conclusion": "success",
+      "databaseId": 142393268380,
+      "name": "Full text audit (strict union proof)",
+      "startedAt": "2026-12-01T04:15:37Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-01T04:15:39Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-01T04:15:38Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:16:07Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-01T04:15:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:16:08Z",
+          "conclusion": "success",
+          "name": "Run actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
+          "number": 3,
+          "startedAt": "2026-12-01T04:16:07Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:16:09Z",
+          "conclusion": "success",
+          "name": "Collect completed shard job timings",
+          "number": 4,
+          "startedAt": "2026-12-01T04:16:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:16:10Z",
+          "conclusion": "success",
+          "name": "Prove all four complete corpus unions",
+          "number": 5,
+          "startedAt": "2026-12-01T04:16:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:16:11Z",
+          "conclusion": "success",
+          "name": "Upload strict union proof",
+          "number": 6,
+          "startedAt": "2026-12-01T04:16:10Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:16:11Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 12,
+          "startedAt": "2026-12-01T04:16:11Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-01T04:16:11Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 13,
+          "startedAt": "2026-12-01T04:16:11Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46571907303/job/142393268380"
+    }
+  ],
+  "scope": "Existing hosted required3 Flutter shards and selector. Existing whole-text audit/report jobs are continue-on-error and not a new local landing gate."
+}

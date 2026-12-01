@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-01",
+  "reviewer": "guardian_cards_circle helper",
+  "review_kind": "Final read-only release review; no SDK or git writes",
+  "verdict": "NO_UNRESOLVED_PF9_PF11_PF12_CODE_CONCERNS",
+  "findings": [],
+  "exact_responsive_conditions": [
+    {
+      "source": "guardian_cards.dart _linked/_history",
+      "condition": "guardian.isMain && MediaQuery.textScaler.scale(14) > 18.21",
+      "behavior": "Main summary label/value use full-width rows, value right-aligned; the existing bounded card scroll absorbs added height. No font shrink, ellipsis, text change, toggle or action is added. Additional switch behavior is unchanged.",
+      "ordinary_geometry": "At scale1.0/1.3 the same Row, Expanded label,6pt gap,14pt gold Always shared value,min42pt row,6pt top padding and border remain. Main no-switch requirement holds in both branches."
+    },
+    {
+      "source": "guardian_info_presentation.dart",
+      "condition": "SafeArea viewport.maxWidth < 360 && MediaQuery.textScaler.scale(14) > 18.21",
+      "behavior": "Page title and20pt title gap remain fixed. Shared ZyraShadowScrollView owns the dots/bounded existing card pager/actions body; existing card content retains its internal scroll. Fonts, locked wording, shared dots/pager/action widgets, keys and authority callbacks are retained.",
+      "ordinary_geometry": "375pt and430pt required widths take the original dots + Expanded pager +16pt gap + actions arrangement, with the same20/16/20/16 padding, at1.0 and1.3."
+    }
+  ],
+  "checked_invariants": [
+    "PF9 Seekers use actual shared Profiles portrait/fact/ONE components; Adam own photo and Yusuf approved no-photo state remain distinct. Named Circle row targets its Seeker through root dispatch. No Batch3 photo-beside-name behavior introduced.",
+    "PF11 Seekers header has Invite plus only; named card Circle row is retained. Tour copy is Invite/Tap + to invite another Seeker.",
+    "PF12 Main summary row is Always shared with no switch; shell refuses Main onHistory writes. Additional consent stays per Guardian and does not become a Basic/One rule.",
+    "Circle metadata separates presence of Past from admitted archives. Unshared Additional Past is count-free and opens locked empty copy; Main sees summaries with sharing off. Header/pills stay present.",
+    "FAQs and What Guardians can do preserve the locked Main exception and no other disclosure.",
+    "Guardian ended projection is linked Main/shared, newest-first, count derives from exactly the projected rows; icon/first names/dates/Journey ended only, no photos or row actions. Missing start dates use empty fallback rather than invented values.",
+    "Root ended-history navigation-clearance finding was resolved in code; actual seven-row max-scroll route proof is present. Rich compatibility guards remain separate and stricter."
+  ],
+  "runtime_proof_scope": [
+    "line156_guardian_cards_circle_test:32 actual-route cases across375x812/430x932 @1/1.3, Main/Additional Basic/One with sharing off, no Main switch, named Circle routing, shared no-photo, strict text audits and scrolled footer proof.",
+    "guardian_card_interaction_test:fixed outer card/equal Journey rows/whole stage and progress bounds; exact2px retained375x667 footer wrap classification;320x568@2 card scrolling and Always shared reachability.",
+    "lock18_page_dots_capture_test:e09 actual Guardian info route includes retained320x568@2 and shared horizontal paging.",
+    "view_request_draft_widget_test:retained320x568@1.4/2 ordinary caller coverage (root final replay owns result).",
+    "line156_history_routes_test:seven actual ended records, count7/seven rows, max-scroll last-row at least16pt above My ZYRA navigation +strict audit; Main/shared authorization and read-only rows."
+  ],
+  "observed_completed_log_receipts": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_responsive_final.jsonl",
+      "sha256": "84463db9c0e535c57e26762683cd54f394452da475b224fb53b30b8556acd2e5",
+      "done": [
+        {
+          "success": true,
+          "type": "done",
+          "time": 35526
+        }
+      ],
+      "error_events": 0,
+      "testDone_events_including_internal": 140
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_final_routes.jsonl",
+      "sha256": "d13b0ebd11d591041039e0f497daaedf026a9a11bde314c4f22dfd485233be3a",
+      "done": [
+        {
+          "success": true,
+          "type": "done",
+          "time": 49959
+        }
+      ],
+      "error_events": 0,
+      "testDone_events_including_internal": 135
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_lock24_release.jsonl",
+      "sha256": "29dd9c26757de1bab4460126847675f9ad64c6f31511889efe5b4f9b96aecd2f",
+      "done": [
+        {
+          "success": true,
+          "type": "done",
+          "time": 25144
+        }
+      ],
+      "error_events": 0,
+      "testDone_events_including_internal": 19
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_final_render.jsonl",
+      "sha256": "8fc1aa6e1b019c99a060383a52b02d27dae501ffe8a37b150299e2a57092236c",
+      "done": [
+        {
+          "success": true,
+          "type": "done",
+          "time": 59242
+        }
+      ],
+      "error_events": 0,
+      "testDone_events_including_internal": 76
+    }
+  ],
+  "current_exact_commit_validation": "Root owns final replay/analyzer/hosted validation and evidence binding. Reviewer did not run SDK or infer exact-commit success from earlier logs.",
+  "reviewed_sha256": {
+    "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart": "321755fff80feadedb02af332ffa3e8d02fa0a016f9c7cf44e94e868b8c1125a",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_info_presentation.dart": "af852736992f54f69c91ea101a90f846fbe50eef8557170c7c02fc41baa192f6",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart": "7fb17b8c3fd33f30d1f0624e5abb0df664f3587ffb815ca9cc3c82647a304612",
+    "SOURCE/lib/dev/zyra_guardian_circle_preview.dart": "992e8fb8a8cfc793e50d68877acd2c8019ea5ed797a9694f7bb80916af27204d",
+    "SOURCE/lib/dev/zyra_circle_topics_presentation.dart": "70084dc46778ad4f6af7b28aaef8278e30f6ecaf927abb42dfbe6f863734bc47",
+    "SOURCE/lib/dev/zyra_one_journey_circle_topics_state.dart": "c39dfde6b823a020474114806238ca618fdcba25165dbabe5c1646f1a8f2086c",
+    "SOURCE/lib/dev/zyra_guardian_history_presentation.dart": "743346b9a5d84f0ba3314d46af79681f2e471d79f03258042b59a660c0653d04",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "2bb970ff7cf95d5f75fb7e3b8bb80a0bff2ba96fdc1b75e61d1169b1732474e2",
+    "SOURCE/test/visual/line156_guardian_cards_circle_test.dart": "95d13489d40186e0a543fce361f9044621ba2fc15e508694cce49971fc26acdf",
+    "SOURCE/test/line156_history_routes_test.dart": "e08edc708c465cd6fdb1c384345eb18b40394882d0fa049bc4fe3e359685d466",
+    "SOURCE/test/guardian_card_interaction_test.dart": "dfa0e40803670e637bab7d71716fedec14ac23cd15b3ec1b0e8b8717b2bf093f",
+    "SOURCE/test/visual/lock18_page_dots_capture_test.dart": "59071f6cd5166d14fe22dc2f78e49265ce2b8c0d04faccb3b5cc5f77cf76f47f",
+    "SOURCE/test/visual/lock24_tab_spacing_test.dart": "36c73d2c0dc8f43a3e2c54a92915093d64e58d4b39e013919da7bbd6e3b8b6bc",
+    "SOURCE/test/view_request_draft_widget_test.dart": "f1eaa46c92e3a4678cd0c04f410eab27f3bced27cb87c601e27753723235cef6"
+  }
+}

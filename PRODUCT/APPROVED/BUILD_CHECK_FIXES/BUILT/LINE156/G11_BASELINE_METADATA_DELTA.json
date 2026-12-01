@@ -1,0 +1,33 @@
+{
+  "authority": "Parent authorization PF12 Main always shared; work/g11_golden_delta.json label-only360pixel proof",
+  "changed_metadata": [
+    [
+      "SOURCE/test/visual/approved/manifest.json",
+      "/baselines/2/sha256",
+      "f90af2ed63b67ae891fb2dd8eea4b7ed8fea2e64ace6d638381d546904ae87f3",
+      "e1a59daed7da48adb6b08c250f6bf656f736a9196a44b19aaf3e7456bedd4118"
+    ],
+    [
+      "SOURCE/test/visual/approved/manifest.json",
+      "/baselines/2/bytes",
+      94447,
+      94957
+    ],
+    [
+      "SYSTEM/tools/ui_gate/BASELINES/manifest.json",
+      "/baselines/2/sha256",
+      "f90af2ed63b67ae891fb2dd8eea4b7ed8fea2e64ace6d638381d546904ae87f3",
+      "e1a59daed7da48adb6b08c250f6bf656f736a9196a44b19aaf3e7456bedd4118"
+    ],
+    [
+      "SYSTEM/tools/ui_gate/BASELINES/manifest.json",
+      "/baselines/2/bytes",
+      94447,
+      94957
+    ]
+  ],
+  "all_other_manifest_fields_identical_to_ci1": true,
+  "approved_png_changed_by_this_repair": false,
+  "both_manifest_baselines_identical": true,
+  "no_sdk": true
+}

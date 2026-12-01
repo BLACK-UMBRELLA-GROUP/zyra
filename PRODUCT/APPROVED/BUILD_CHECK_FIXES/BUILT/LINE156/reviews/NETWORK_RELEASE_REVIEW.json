@@ -1,0 +1,94 @@
+{
+  "reviewed_utc": "2026-12-01T02:47:38.093708+00:00",
+  "reviewer": "network_guardian_tabs independent read-only final review",
+  "scope": "PF8 Network/shared photo card, PF19 chooser, selected Seeker/family authorization and confirmation dispatch; known retained PF10 fixture callers and two Guardian assertions. Excludes live service, device, signing, unrelated source/corpus and whole-app security audit.",
+  "verdict": "NO_OPEN_FINDINGS_IN_REVIEWED_SCOPE",
+  "outstanding_findings": [],
+  "checked_invariants": [
+    "Network family selection accepts only known IDs on tab0 with no child page. Introduction/connect callbacks encode selected draft-self/draft-yusuf and exact selected family, checked before dispatch; confirm sends require corresponding current page.",
+    "Parent action lease captures user/generation, Guardian role, owner tab/page, UI revision and route stamp; pager also captures immutable render identity/revision and permanently revokes failed leases. Normal mismatched-family and retained-route refusal tests remain.",
+    "One membership, linked roster, verification and departed-family checks remain; Main/Additional connect routing retains needsApproval distinction. Verified developer sample sends are detached/local data only.",
+    "Network uses shared Profiles details with no Compatibility/private answer/history action; unverified projection strips surname and exact city, blurs initial and full photos. Confirmation photo uses same source/fallback and unverified blur; unverified normal route remains verification-gated.",
+    "Photo taps and photo dots are independent of family swipe; no family arrows/indicator. Static sole-Seeker chooser remains name-only38pt/14text/16horizontal padding. Network card top142pt.",
+    "PF10 source list is [Scan, Hide profile, Filters, Report] with currentIndex -1; retained helpers use Scan0/Hide1/Filters2/Report3 and actual profile-detail-compatibility-row for Compatibility. Physical taps, lease/identity/security/edge coverage and opt-in capture paths were preserved.",
+    "Basic Guardian retained test selects actual intended view target instead of missing Main switch; forged/stale permission writes remain tested. Unlinked privacy forbids other-family Sara identity while allowing own PF19 name-only chooser."
+  ],
+  "auth_and_network_limits": {
+    "synthetic_auth_only": true,
+    "live_calls_performed_by_reviewer": false,
+    "synthetic_auth_fixture": "line156_network_routes_test initializes Supabase with synthetic session/publishable key, EmptyLocalStorage, auto refresh disabled and injected MockClient; established local Founder/developer scope only.",
+    "actual_route_scope": "Normal shell controls within admitted local synthetic developer/Founder session; fi05/fi06 are not proof of live member/server routing. Unverified confirm blur has separate component fixture proof because normal unverified route denies entry."
+  },
+  "visual_signoff_reused": {
+    "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/network_master_review.json",
+    "sha256": "53f194ef68858bceaca8024f15e1d3937a358617e006f5d0df0cef5fad579bf0",
+    "verdict": "SCOPED_VISUAL_AND_CONTENT_PASS",
+    "current_five_actual_and_master_hashes_unchanged": true,
+    "full_pixel_match": false,
+    "limits": [
+      "Client ethnicity is Mixed heritage versus master Mixed; shared native fonts, raster, shadows and some wrapping differ.",
+      "Existing signoff closes gray/crescent and missing-gold-border native chrome findings.",
+      "No new screenshot render, SDK command, live call, production edit or git write during this review."
+    ]
+  },
+  "root_test_receipt_observed": {
+    "path": "SOURCE/build/line156_release_features.jsonl",
+    "done_success": true,
+    "errors": 0,
+    "note": "Read existing JSONL only; no test execution by reviewer. Other retained/hosted receipts remain parent-owned."
+  },
+  "reviewed_sha256": {
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "2bb970ff7cf95d5f75fb7e3b8bb80a0bff2ba96fdc1b75e61d1169b1732474e2",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart": "a16d14697750ab9c37a9dab819dbcac08c917fb0d5321097c83b28a9314089b1",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_action.dart": "bae1222fd1c2fbb58f9b214d88876db91d0ce2d76fbfac6312cbda14006f0de8",
+    "SOURCE/test/visual/line156_network_routes_test.dart": "36a08b220b3de89612567d84a8ba9db50ce9f86d63a1bc75e6c74b05dde6475e",
+    "SOURCE/test/line156_network_test.dart": "ac1b4af975870aa195ae3e3731c4c928340c4500b990d61b850096f17664eacc",
+    "SOURCE/test/browse_options_menu_test.dart": "23a6b0c9514ac810351505e831b95f14d7a37333d1e448716da9b28f56a31217",
+    "SOURCE/test/zyra_draft_compatibility_route_test.dart": "22ae2cc71b3f31fed77b8c1fe8b08d79a9acb840878420d96b8e2115a3a24c9d",
+    "SOURCE/test/browse_edge_alignment_test.dart": "604715d9a9f322168c5d17b2eeb396fd5c4ff82ce73bfca02f8d9c60a2ccf70b",
+    "SOURCE/test/request_page_options_context_test.dart": "a4b72ec456851b3b0096c23ff383782e085f7804d04c510b770d8c1fb9cd9f39",
+    "SOURCE/test/view_request_draft_widget_test.dart": "f1eaa46c92e3a4678cd0c04f410eab27f3bced27cb87c601e27753723235cef6",
+    "SOURCE/test/visual/line81_compatibility_topics_test.dart": "daadf1adf9d5f71ba92743145e4549844fe9144e50c14f83957df77761b9d70d",
+    "SOURCE/test/visual/lock9_code_page_capture_test.dart": "4aa82c79f6512387e5476b9f4f3cdd8d74f57977d76384616594d2b79d400749",
+    "SOURCE/test/visual/compatibility_loop_capture_test.dart": "c22bbcaa32737155607d6465e2c986c9b35640539b9a8432a1c60af482ff02eb",
+    "SOURCE/test/visual/oa316_seeker_baseline_capture_test.dart": "09e42e76ee84c0b5630a95b0a444fe36f26dafab8b534c0ef076c9eb8fa9ae6a",
+    "SOURCE/test/visual/line82_swipe_edges_test.dart": "3244d17ebc5fd1194b1efbc3c95e792cbf8ce531b39daccfc8c9cb85fead4810",
+    "SOURCE/test/visual/lock10_filters_capture_test.dart": "aa82e61fa650d316349d7771cb99fe893e406cb4669d7d7bfeef0047f291313b",
+    "SOURCE/test/visual/lock10_v7fix_capture_test.dart": "65d17a720d8f45df0d931ca025c3bd048fc03164cec4db666c1349327bb7ebed",
+    "SOURCE/test/visual/lock11_location_capture_test.dart": "375ef184854bf2e239300b662058059b9c85ce6c8a60308ee5469418eb63cef7",
+    "SOURCE/test/visual/lock18_page_dots_capture_test.dart": "59071f6cd5166d14fe22dc2f78e49265ce2b8c0d04faccb3b5cc5f77cf76f47f",
+    "SOURCE/test/line156_history_routes_test.dart": "e27aa77ed82e59bd739c0e88efded8fa3cba8827fd881f26c1b83d6e8f4b8094"
+  },
+  "final_scope_recheck": {
+    "reviewed_utc": "2026-12-01T02:51:34.322427+00:00",
+    "changed_files": [
+      {
+        "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "prior_sha256": "4218d9e902a10517edbe7fd756bf45161360695ed2488d1e99ba67f83dd72da0",
+        "final_sha256": "a16d14697750ab9c37a9dab819dbcac08c917fb0d5321097c83b28a9314089b1"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_one_journey_guardian_action.dart",
+        "prior_sha256": "80b9f2becedf356ab40a0cedf0bb041ae2e521f8f5dd8c6812695bd44877d889",
+        "final_sha256": "bae1222fd1c2fbb58f9b214d88876db91d0ce2d76fbfac6312cbda14006f0de8"
+      }
+    ],
+    "result": "Final Network pager lease/addressed dispatch, confirmation canAct, blur and selected IDs reread after final style/format changes; unchanged authorization conclusion. Network upgrade regular label is outside26 compared master states."
+  },
+  "populated_request_fixture_followup": {
+    "reviewed_utc": "2026-12-01T02:54:36.831642+00:00",
+    "change": "Only test fixture/model seeding and explicit populated-content assertions; production authorization unchanged.",
+    "received": "Existing Amira Rahman; Journey request to Adam.",
+    "sent": "Existing Noor Patel; Adam is waiting for a response. Master has Sara Ahmed; Sara retains separate ended attempt so existing Noor avoids conflicting current state without inventing source API/data.",
+    "past": "Existing seedPastRequest: Maryam Hussain Received20Oct/Adam declined; Aisha Khan Sent12Oct/Not taken up. Two passive outcomes, full identity assertions; no actions added.",
+    "preserved": "Actual guarded Main-Guardian route, static own chooser, roster/privacy/no-action assertions; all6 history cases and separate Sara ended proof.",
+    "root_receipt": {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_history_release.jsonl",
+      "sha256": "f0e87f7800174fa4b522223b3c5bd9b334f0b55d32feb2e04a86d69098f80122",
+      "done_success": true,
+      "errors": 0,
+      "duration_ms": 22503
+    },
+    "no_sdk_by_reviewer": true
+  }
+}

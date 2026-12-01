@@ -1,0 +1,2131 @@
+{
+  "created_utc": "2026-12-01T02:49:32.228445+00:00",
+  "count": 26,
+  "orientation": "Each PNG places the locked MASTER LEFT and normal430 scale1 BUILD RIGHT; no scaling/cropping/painting.",
+  "capture_basis": {
+    "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+    "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+    "done_success": true,
+    "errors": 0,
+    "duration_ms": 95894,
+    "nonhidden_passed": 197
+  },
+  "method": "Existing work/png_proof.py pair(), standard library PNG decode/join. No SDK, rerender, live call, source tree, prototype or compiled product copy.",
+  "honesty": "Comparison artifacts are for inspection, not pixel-MATCH claims. Visual review limitations are carried in review_basis and per-image differences.",
+  "review_basis": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/NETWORK_MASTER_REVIEW.json",
+      "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/network_master_review.json",
+      "sha256": "e0a793c3130d04c15d0f6310c8fcb97075036fb0299dda459d17c153464643c0",
+      "context": {
+        "reviewer": "network_guardian_tabs independent final screenshot inspection",
+        "basis": "Current V407 masters versus current 430x932 @1.0 original-before-audit final_render PNGs, directly re-inspected with view_image. Native enabled gold-border regions independently decoded with Python standard library. No source changes or Flutter commands during this review.",
+        "verdict": "SCOPED_VISUAL_AND_CONTENT_PASS",
+        "not_claimed": [
+          "No pixel-perfect MATCH claim.",
+          "No device/phone/signing/live-data proof.",
+          "These five normal-size screenshots alone do not prove unverified blur or all text scales; those rely on named focused component/route/raster tests."
+        ],
+        "findings": [
+          {
+            "id": "NETWORK-REVIEW-BUTTON-CHROME",
+            "status": "CLOSED",
+            "closed_utc": "2026-12-01T02:13:14.605727+00:00",
+            "screens": [
+              "g07",
+              "fi05",
+              "fi06"
+            ],
+            "resolution": "Direct final_render view_image review shows uniform ivory native buttons with visible gold outline. Read-only PNG decode counts7400warm-gold pixels in each actual primary region versus7418in each master. Former gray/crescent and overpainted/missing-border findings are resolved."
+          }
+        ],
+        "ci2_refresh": {
+          "reviewed_utc": "2026-12-01T03:31:27.359938+00:00",
+          "implementation_commit": "e817c3625a73affa02eeeecad8dec812b89df7d6",
+          "prior_review_sha256": "53f194ef68858bceaca8024f15e1d3937a358617e006f5d0df0cef5fad579bf0",
+          "changed_normal_named_frames": [
+            "g06_network__for_adam"
+          ],
+          "other4normal_actuals_and_all5masters_byte_identical": true,
+          "method": "Only changed g06 pair regenerated with existing png_proof.pair() and directly inspected with view_image; no SDK or source changes.",
+          "verdict": "SCOPED_VISUAL_AND_CONTENT_PASS; NO_PIXEL_MATCH_CLAIM"
+        }
+      }
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_MASTER_REVIEW.json",
+      "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/cards_master_review.json",
+      "sha256": "7cd9880683edcaec30ebc3bb650addf786eba787d28d4b38589956785bb07e3a",
+      "context": {
+        "reviewer": "guardian_cards_circle helper",
+        "method": "tools.view_image used on all seven actual 430x932 @1 PNGs and all seven current locked masters",
+        "scope": "Visual comparison only; runtime assertions and analyzer/test receipts belong to root",
+        "verdict": "SCOPED_PF9_PF11_PF12_VISUAL_PROOF_PRESENT; EXACT_MASTER_PIXEL_MATCH_NOT_CLAIMED",
+        "missing_captures": [],
+        "allowed_differences": "PF17 default ivory buttons and PF18 centred ONE below names only; neither licenses the other differences recorded here."
+      }
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+      "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+      "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f",
+      "context": {
+        "reviewer": "guardian_cards_circle independent visual review",
+        "scope": "Fourteen remaining named locked masters at logical 430x932, text scale 1.0; no Batch3 design changes.",
+        "status": "COMPLETE_SCOPED_REVIEW_WITH_DIFFERENCES",
+        "method": "Direct tools.view_image inspection of each master-left/build-right comparison; metadata/hash verification from current local originals. No SDK, app source edits or git writes.",
+        "allowed_differences": [
+          "PF17 replaces old solid gold default buttons with ivory shared buttons while preserving selected/sent gold states.",
+          "PF18 moves ONE below the name.",
+          "Q249 retains real navigation with My ZYRA current on request/history routes even where the master omits it."
+        ],
+        "global_visible_differences": [
+          "Actual Flutter/native glyph shapes, text metrics, surface shadows and some vertical spacing differ from the rendered prototype masters. These are recorded as visible differences and do not constitute a pixel MATCH."
+        ],
+        "missing_captures": [],
+        "blocking_scoped_visual_findings": [],
+        "findings_disposition": "Visible fixture/layout limits are recorded per image for parent line156/Q249 evidence; no additional design or broad pixel matching is asserted."
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "g02_journey_requests__received",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g02_journey_requests__received.png",
+        "sha256": "b87e9d4a02c2a2806060e19d77df0fe8b1151533c305c86da7de2f5a8fd8c3a9",
+        "bytes": 1159842,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/screens/g02_430_1.0.png",
+        "sha256": "3b550f741f5c671c731c2a54d26cf1aeb9b3b2208de2d82655c906624e0dd102",
+        "bytes": 474434,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/screens/g02_430_1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g02_journey_requests__received__master_left__build_right.png",
+        "sha256": "9a0d2a53858e71eada57fcfa5357801cd65825ae43418b92c1ead3a2828b7d61",
+        "bytes": 877038,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      },
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/screens/g02_430_1.0.png",
+        "sha256": "3b550f741f5c671c731c2a54d26cf1aeb9b3b2208de2d82655c906624e0dd102",
+        "bytes": 474434,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Exactly Received, Sent and Past tabs appear; Received has the gold selection outline.",
+            "The Adam pill has no arrow, and the title/menu row has no chat button.",
+            "Populated Amira Rahman, 28 \u00b7 Manchester, Journey request to Adam row and exact Main Guardian note match the master content.",
+            "Real My ZYRA navigation is current, as Q249 requires; no row or note text is clipped."
+          ],
+          "differences": [
+            "Actual inactive tabs and Adam pill have darker surface shading, stronger outer shadows and opaque darker labels compared with master.",
+            "Native text strokes, avatar silhouette rendering and small vertical offsets differ.",
+            "The master omits navigation; actual includes the approved real My ZYRA navigation."
+          ],
+          "limits": [
+            "The actual final populated fixture supersedes the earlier empty Received capture; only the final pair hashes are recorded."
+          ]
+        }
+      }
+    },
+    {
+      "name": "g03_journey_requests__sent",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g03_journey_requests__sent.png",
+        "sha256": "d70256b4436da9381e7914c3d0f2bcc644e888a24adbbfe8f97d85fc6a135c46",
+        "bytes": 1160072,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/screens/g03_430_1.0.png",
+        "sha256": "7035b8846a2a12a525d5117864d224b05b9b05ca0bd21467c3c088aeec39551c",
+        "bytes": 474627,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/screens/g03_430_1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g03_journey_requests__sent__master_left__build_right.png",
+        "sha256": "e60351225f50e0c5308102bc5c968859814fea5c8fb917968b3e438b861d9a01",
+        "bytes": 878539,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      },
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/screens/g03_430_1.0.png",
+        "sha256": "7035b8846a2a12a525d5117864d224b05b9b05ca0bd21467c3c088aeec39551c",
+        "bytes": 474627,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Exactly Received, Sent and Past tabs appear; Sent has the gold selection outline.",
+            "Static Adam pill has no arrow; Main Guardian note is exact.",
+            "A populated row shows Adam is waiting for a response; real My ZYRA navigation is current.",
+            "All name, age/location, status and note words are whole."
+          ],
+          "differences": [
+            "Actual canonical fixture is Noor Patel, 25 \u00b7 Nottingham, with a pink placeholder; master is Sara Ahmed, 27 \u00b7 Birmingham, with a green placeholder.",
+            "Actual inactive tabs and Adam pill have darker surface shading, stronger shadows and opaque darker labels; text/avatar rendering differs.",
+            "The master omits navigation; actual includes the approved real My ZYRA navigation."
+          ],
+          "limits": [
+            "Canonical Noor demonstrates the same Sent row structure/status; it does not reproduce the master's member image/data. Sara remains the independent completed-Journey fixture."
+          ]
+        }
+      }
+    },
+    {
+      "name": "g03b_journey_requests__past",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g03b_journey_requests__past.png",
+        "sha256": "122df1996225eecbf5966fc8c9aae07529101ad2e0a8c3e92308b6191c295787",
+        "bytes": 1128775,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/screens/g03b_430_1.0.png",
+        "sha256": "fdb1683763b7fd345686ff236575aa59ae1c596614caa66fc23f9956c05daa2a",
+        "bytes": 525920,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/screens/g03b_430_1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g03b_journey_requests__past__master_left__build_right.png",
+        "sha256": "87d008f26aff4ff5261d3b7fca97db513ef527b3c8e9b8111a6aefe3371622ef",
+        "bytes": 996254,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      },
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/screens/g03b_430_1.0.png",
+        "sha256": "fdb1683763b7fd345686ff236575aa59ae1c596614caa66fc23f9956c05daa2a",
+        "bytes": 525920,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Exactly Received, Sent and Past tabs appear; Past has the gold selection outline and Adam remains a static arrow-free pill.",
+            "Both master outcomes are present: Maryam Hussain, Received 20 Oct, Adam declined; Aisha Khan, Sent 12 Oct, Not taken up.",
+            "Exact Main Guardian note follows the two rows; real My ZYRA navigation is current.",
+            "Both rows and note are fully visible, with no clipped words or row arrows/actions."
+          ],
+          "differences": [
+            "Actual Past cards are taller, with larger avatars/names, more vertical separation between date/status lines and a lower second row/note than the master.",
+            "Actual inactive tabs and Adam pill use darker surface shading, stronger shadows and opaque darker labels.",
+            "The master omits navigation; actual includes the approved real My ZYRA navigation."
+          ],
+          "limits": [
+            "The final two-outcome fixture supersedes the earlier one-row Aisha capture; row geometry remains a recorded visual difference, not a pixel MATCH."
+          ]
+        }
+      }
+    },
+    {
+      "name": "g23_ended_journeys__empty",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g23_ended_journeys__empty.png",
+        "sha256": "d66b86da5c89d04199d6b6f28fd2745f1ad12332758680045b602dadfe685020",
+        "bytes": 1100114,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/screens/g23_430_1.0.png",
+        "sha256": "8c21e13a9684f9d7bf260a23734ed37d9cd7bde2cd82901548c070670f4982ef",
+        "bytes": 314421,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/screens/g23_430_1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g23_ended_journeys__empty__master_left__build_right.png",
+        "sha256": "4e18573abbf01e77d83a061b1dfd4fa96719c4721072fdec1034c2862418b3d0",
+        "bytes": 559141,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/screens/g23_430_1.0.png",
+        "sha256": "8c21e13a9684f9d7bf260a23734ed37d9cd7bde2cd82901548c070670f4982ef",
+        "bytes": 314421,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Correct Ended Journeys title, history motif, exact empty headline and supporting sentence.",
+            "Real five-icon navigation is present with My ZYRA current, as Q249 requires.",
+            "No avatars, member details, arrows or clipped text appear."
+          ],
+          "differences": [
+            "The actual empty group sits visibly lower than the master; its circle is larger and its history glyph has a different shape/stroke.",
+            "The master omits navigation; actual supplies the approved real My ZYRA navigation."
+          ],
+          "limits": []
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "g24_ended_journeys__list",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g24_ended_journeys__list.png",
+        "sha256": "b4ed036ad2b0ef592322946ce69f598f105f07b8286b472e8462aa94eb0354b7",
+        "bytes": 1012014,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/screens/g24_430_1.0.png",
+        "sha256": "cfc6880342ffd1591f7f683ac5a9febb42e64f8b11fc005989c1901d2ce826d1",
+        "bytes": 314872,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/screens/g24_430_1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g24_ended_journeys__list__master_left__build_right.png",
+        "sha256": "433dcf55bca55213aec124e1b2d4f464c62974c12c4fce6e776671b98745288a",
+        "bytes": 641000,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/screens/g24_430_1.0.png",
+        "sha256": "cfc6880342ffd1591f7f683ac5a9febb42e64f8b11fc005989c1901d2ce826d1",
+        "bytes": 314872,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Summary-only row uses first names, dates and Journey ended status; no photo, biography, arrow or action is visible.",
+            "Real navigation marks My ZYRA current.",
+            "All displayed row text is whole and clear of navigation."
+          ],
+          "differences": [
+            "Actual has one Adam & Sara row dated 1 Dec\u20131 Dec 2026; master has Adam & Zainab and Adam & Hana with older dates.",
+            "Actual row is taller and uses a larger/heavier name treatment; icon stroke, date positioning and shadow differ.",
+            "The master omits navigation; actual supplies the approved real My ZYRA navigation."
+          ],
+          "limits": [
+            "This single-record frame cannot visually establish multi-record sorting or long-list clearance; focused actual-history tests separately cover seven records and the final row above navigation."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "g06_network__for_adam",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g06_network__for_adam.png",
+        "sha256": "d7cd38bf44e273c264b6b90c80a3eaceb5a62f9e2fec35e83309be1d79f4464d",
+        "bytes": 650374,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/network_routes/g06_network__for_adam_430x932_s1.0.png",
+        "sha256": "44ba99b311e382650a8d1e222684eec71f1de9c3a52ae9cb710f9d311911ad0d",
+        "bytes": 474872,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/network_routes/g06_network__for_adam_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g06_network__for_adam__master_left__build_right.png",
+        "sha256": "f32ce7a73e1527a2afdc28ce986e44d0e59fddde86c02f7111591e0dad728c1d",
+        "bytes": 1079628,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/network_routes/g06_network__for_adam_430x932_s1.0.png",
+        "sha256": "44ba99b311e382650a8d1e222684eec71f1de9c3a52ae9cb710f9d311911ad0d",
+        "bytes": 474872,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/NETWORK_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/network_master_review.json",
+          "sha256": "e0a793c3130d04c15d0f6310c8fcb97075036fb0299dda459d17c153464643c0"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "scoped_content_pass": true,
+          "full_pixel_match": false,
+          "button_chrome_normal": true,
+          "verified": [
+            "Network title and Adam chooser; four photo-page marks; circular admitted Aisha portrait; exact Aisha Khan / 29 / London disclosure; TOWN tile; one-line Main Guardian row; Connect above Introduce; no family arrows or family indicator; full shared navigation.",
+            "Network card top is 142 pt from layout 59 safe + 16 top + 38 header + 2 gap + 24 photo dots + 3 gap.",
+            "CI2 shared default action labels restore accepted14pt metrics. Current master-left/build-right pair directly re-viewed; both actions and all facts remain whole, cardtop142pt and ivory/gold chrome retained."
+          ],
+          "differences": [
+            "Actual client ethnicity label is Mixed heritage; prototype master says Mixed. Source value is the existing shared reference-data label, not an invented Network value.",
+            "Shared native title is 26 pt versus prototype rendering at 28; native type weights, glyphs, shadows and tile line metrics differ.",
+            "CI2 changes only shared default label metrics from prior15pt to accepted14pt; native/prototype raster and the existing Mixed heritage versus Mixed reference label remain explicitly different."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "g06b_network__photo_2",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g06b_network__photo_2.png",
+        "sha256": "108e35cdc4d0b1e48ab6f431849b8a358df92f377530f998ddb092448a01978c",
+        "bytes": 658940,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/network_routes/g06b_network__photo_2_430x932_s1.0.png",
+        "sha256": "cc42988034d181eed628f4fc4f5a7d814f50e7058bcdd6daa96254e0edc62577",
+        "bytes": 331179,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/network_routes/g06b_network__photo_2_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g06b_network__photo_2__master_left__build_right.png",
+        "sha256": "8ba3c9e5f918defdb00e9eaee84a1372a9346bf3dee460608cbc0e8a50b9a34c",
+        "bytes": 1073751,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/network_routes/g06b_network__photo_2_430x932_s1.0.png",
+        "sha256": "cc42988034d181eed628f4fc4f5a7d814f50e7058bcdd6daa96254e0edc62577",
+        "bytes": 331179,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/NETWORK_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/network_master_review.json",
+          "sha256": "e0a793c3130d04c15d0f6310c8fcb97075036fb0299dda459d17c153464643c0"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "scoped_content_pass": true,
+          "full_pixel_match": false,
+          "button_chrome_normal": null,
+          "verified": [
+            "Network remains on Adam; photo page 1 is active among four photo marks; full-card admitted silhouette; shared navigation; no duplicated actions overlay."
+          ],
+          "differences": [
+            "Shared native glyphs, gradients, shadow and photo raster/crop differ from HTML prototype."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "g07_introduce_to_adam__confirm",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g07_introduce_to_adam__confirm.png",
+        "sha256": "8c92fcae16207900df1abb3852cb8485f96ccbc517e20e9a910aeeed661b15a3",
+        "bytes": 1013650,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/network_routes/g07_introduce_to_adam__confirm_430x932_s1.0.png",
+        "sha256": "1e1f3c3ea7e24ddd221766af7d3900ca4c2e97cdb1b4d94eb5aac38f949536bf",
+        "bytes": 384705,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/network_routes/g07_introduce_to_adam__confirm_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g07_introduce_to_adam__confirm__master_left__build_right.png",
+        "sha256": "bf13ebb92c7fdd73c3b75f765206d4316d6e1fec3bcdcb06dfad759a125dea16",
+        "bytes": 711237,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/network_routes/g07_introduce_to_adam__confirm_430x932_s1.0.png",
+        "sha256": "1e1f3c3ea7e24ddd221766af7d3900ca4c2e97cdb1b4d94eb5aac38f949536bf",
+        "bytes": 384705,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/NETWORK_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/network_master_review.json",
+          "sha256": "e0a793c3130d04c15d0f6310c8fcb97075036fb0299dda459d17c153464643c0"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "scoped_content_pass": true,
+          "full_pixel_match": false,
+          "button_chrome_normal": true,
+          "verified": [
+            "96 pt shared head outer footprint contains admitted Aisha portrait (94 pt inside 1 pt ring).",
+            "Exact requested introduction rows and Adam recipient; Not now; Introduce action.",
+            "Primary control has uniform ivory interior, visible gold outline, opaque espresso label and no former crescent/gray interior artifact."
+          ],
+          "differences": [
+            "Native text metrics/weight and card shadows differ; fi05/fi06 reply explanation wraps three lines versus two in the master."
+          ],
+          "resolved_finding": "Gray/crescent native interior and missing gold outline both resolved in current final_render PNG.",
+          "gold_border_pixel_check": {
+            "region_pixels": [
+              60,
+              2370,
+              1230,
+              2560
+            ],
+            "actual_warm_gold_pixels": 7400,
+            "master_warm_gold_pixels": 7418,
+            "interpretation": "Gold border is present; 18-pixel native/prototype raster edge difference is not a pixel-MATCH claim."
+          }
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "fi05_connect__confirm_main",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/FAMILY_INTRODUCTION/MASTERS/fi05_connect__confirm_main.png",
+        "sha256": "cb61850d6f9582d519234dbdeca26d9a0c65f15a842edc774e0337c1846b2308",
+        "bytes": 1024820,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/network_routes/fi05_connect__confirm_main_430x932_s1.0.png",
+        "sha256": "6bf86d72b322b71f1627f0f0deabbf8f2d270b46ad6cd48119e1ea5fb332e352",
+        "bytes": 430091,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/network_routes/fi05_connect__confirm_main_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/fi05_connect__confirm_main__master_left__build_right.png",
+        "sha256": "65f3d964a0d2c03d0802df768a4e455f109055c7c5225aae5f7913f1c254972c",
+        "bytes": 779423,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/network_routes/fi05_connect__confirm_main_430x932_s1.0.png",
+        "sha256": "6bf86d72b322b71f1627f0f0deabbf8f2d270b46ad6cd48119e1ea5fb332e352",
+        "bytes": 430091,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/NETWORK_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/network_master_review.json",
+          "sha256": "e0a793c3130d04c15d0f6310c8fcb97075036fb0299dda459d17c153464643c0"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "scoped_content_pass": true,
+          "full_pixel_match": false,
+          "button_chrome_normal": true,
+          "verified": [
+            "96 pt shared head outer footprint contains admitted Aisha portrait (94 pt inside 1 pt ring).",
+            "Correct Main flow: Sent to her Main Guardian; fixed set replies; Adam/Aisha asked privately; both yes only.",
+            "Primary control has uniform ivory interior, visible gold outline, opaque espresso label and no former crescent/gray interior artifact."
+          ],
+          "differences": [
+            "Native text metrics/weight and card shadows differ; fi05/fi06 reply explanation wraps three lines versus two in the master."
+          ],
+          "resolved_finding": "Gray/crescent native interior and missing gold outline both resolved in current final_render PNG.",
+          "gold_border_pixel_check": {
+            "region_pixels": [
+              60,
+              2370,
+              1230,
+              2560
+            ],
+            "actual_warm_gold_pixels": 7400,
+            "master_warm_gold_pixels": 7418,
+            "interpretation": "Gold border is present; 18-pixel native/prototype raster edge difference is not a pixel-MATCH claim."
+          }
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "fi06_connect__confirm_needs_approval",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/FAMILY_INTRODUCTION/MASTERS/fi06_connect__confirm_needs_approval.png",
+        "sha256": "4a6a6620fa976f11a9218d1812afd51e090ac239446eb2f6466afaf09564b4eb",
+        "bytes": 1031375,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/network_routes/fi06_connect__confirm_needs_approval_430x932_s1.0.png",
+        "sha256": "1740a2aa73d25b85b4f7a719dd0f2ec8eade4ef1df8dd79bc1360d057ea475d4",
+        "bytes": 451757,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/network_routes/fi06_connect__confirm_needs_approval_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/fi06_connect__confirm_needs_approval__master_left__build_right.png",
+        "sha256": "f9eeb86198c3e29733259a580ee7900c5d06fb39e6864e7542a5cb12e50bfed0",
+        "bytes": 810160,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/network_routes/fi06_connect__confirm_needs_approval_430x932_s1.0.png",
+        "sha256": "1740a2aa73d25b85b4f7a719dd0f2ec8eade4ef1df8dd79bc1360d057ea475d4",
+        "bytes": 451757,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/NETWORK_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/network_master_review.json",
+          "sha256": "e0a793c3130d04c15d0f6310c8fcb97075036fb0299dda459d17c153464643c0"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "scoped_content_pass": true,
+          "full_pixel_match": false,
+          "button_chrome_normal": true,
+          "verified": [
+            "96 pt shared head outer footprint contains admitted Aisha portrait (94 pt inside 1 pt ring).",
+            "Correct Additional flow: Yusuf\u2019s Main Guardian approves first; exact Yusuf/Aisha private both-yes rule.",
+            "Primary control has uniform ivory interior, visible gold outline, opaque espresso label and no former crescent/gray interior artifact."
+          ],
+          "differences": [
+            "Native text metrics/weight and card shadows differ; fi05/fi06 reply explanation wraps three lines versus two in the master."
+          ],
+          "resolved_finding": "Gray/crescent native interior and missing gold outline both resolved in current final_render PNG.",
+          "gold_border_pixel_check": {
+            "region_pixels": [
+              60,
+              2370,
+              1230,
+              2560
+            ],
+            "actual_warm_gold_pixels": 7400,
+            "master_warm_gold_pixels": 7418,
+            "interpretation": "Gold border is present; 18-pixel native/prototype raster edge difference is not a pixel-MATCH claim."
+          }
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "g09_journeys__adam",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09_journeys__adam.png",
+        "sha256": "81b6e79ca385a63f603d0323f32f226b5b3cacf8114b02de0516d8f29fd47255",
+        "bytes": 830342,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/companion/g09_journeys__adam_430x932_s1.0.png",
+        "sha256": "a10b9d0a6359c25a2c9321f95ad2499c614de549c39b1a8bc1bd12b16f82df6d",
+        "bytes": 430102,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/companion/g09_journeys__adam_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g09_journeys__adam__master_left__build_right.png",
+        "sha256": "875f82bdd3be84ba96495b6b31231b54290b277a5023c4264ecaaabb86cd258c",
+        "bytes": 1204614,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/g09_journeys__adam_430x932_s1.0.png",
+        "sha256": "a10b9d0a6359c25a2c9321f95ad2499c614de549c39b1a8bc1bd12b16f82df6d",
+        "bytes": 430102,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Stage 4 of 8 \u00b7 Family Review, Adam & Sara, Sara full name/age/location, Main Guardian \u00b7 View and Chat, and Open Journey are present.",
+            "The full photo card remains; no Ended Journeys row appears.",
+            "The card rests above the real navigation, with Journeys current and a named Adam selector.",
+            "No words are clipped."
+          ],
+          "differences": [
+            "Actual card begins about 10 logical pixels lower and ends about 11 higher than master; navigation is also about 10 pixels higher.",
+            "The placeholder silhouette and gradient are sharper/differently cropped.",
+            "Stage/detail typography has heavier strokes and different tracking; the lower text/action block sits higher.",
+            "Actual selector/menu and navigation icon shapes/surface treatment differ; the unselected My ZYRA icon is gold in actual versus muted in master."
+          ],
+          "limits": [
+            "Placeholder photo is fixture evidence, not a real-member image comparison."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "g09b_journeys__adam_paused",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09b_journeys__adam_paused.png",
+        "sha256": "dd6d3cf3a47be77903eb3952910d2994c36a219a2aa2c3f770ffdb5820ce11fe",
+        "bytes": 831489,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/companion/g09b_journeys__adam_paused_430x932_s1.0.png",
+        "sha256": "ca5fa685cfec62cef499d9f7d475029e603c887c1fcc887e837a819672417e68",
+        "bytes": 430810,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/companion/g09b_journeys__adam_paused_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g09b_journeys__adam_paused__master_left__build_right.png",
+        "sha256": "eb9077723276276de62a2165bd01ef177a160c191804f59d58d8411b721f6315",
+        "bytes": 1205315,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/g09b_journeys__adam_paused_430x932_s1.0.png",
+        "sha256": "ca5fa685cfec62cef499d9f7d475029e603c887c1fcc887e837a819672417e68",
+        "bytes": 430810,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Stage 4 of 8 \u00b7 Paused by family is visible with Adam & Sara and Main Guardian \u00b7 View and Chat.",
+            "Full photo card and Open Journey remain; no Ended Journeys row appears.",
+            "Journeys is current in real navigation; all text is whole."
+          ],
+          "differences": [
+            "Same card/navigation vertical offsets, sharper placeholder crop, heavier stage/detail text, selector surface and icon differences as g09."
+          ],
+          "limits": [
+            "Placeholder photo is fixture evidence, not a real-member image comparison."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "g09c_journeys__adam_guardian_basic",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09c_journeys__adam_guardian_basic.png",
+        "sha256": "58979629b866ee49ebdc2ab4227f78d2b058d46db10cbc7af050d1c64417a544",
+        "bytes": 827669,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/companion/g09c_journeys__adam_guardian_basic_430x932_s1.0.png",
+        "sha256": "ba61950993c039bc552562349a8e96aee980144959c0baf5eebdf794dd291751",
+        "bytes": 427333,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/companion/g09c_journeys__adam_guardian_basic_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g09c_journeys__adam_guardian_basic__master_left__build_right.png",
+        "sha256": "84b9f8c39e10288db3a50fa46d41ffac372a74ff8c9a92c6c4edb5c24250453e",
+        "bytes": 1201630,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/g09c_journeys__adam_guardian_basic_430x932_s1.0.png",
+        "sha256": "ba61950993c039bc552562349a8e96aee980144959c0baf5eebdf794dd291751",
+        "bytes": 427333,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Stage 4 of 8 \u00b7 Family Review and Main Guardian \u00b7 View only are visible for Basic.",
+            "Full photo card and Open Journey remain; no Ended Journeys row appears.",
+            "Journeys is current in real navigation; all text is whole."
+          ],
+          "differences": [
+            "Same card/navigation vertical offsets, sharper placeholder crop, heavier stage/detail text, selector surface and icon differences as g09."
+          ],
+          "limits": [
+            "The screenshot establishes the Basic label/state; action authorization is separately covered by runtime tests."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "gm01_family_review",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/MY_ZYRA/MASTERS/gm01_family_review.png",
+        "sha256": "cb830aa94e98a9e54962240209415b5fae926d63c08448217c32c7a7f81951a9",
+        "bytes": 1222345,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/companion/gm01_family_review_430x932_s1.0.png",
+        "sha256": "194eaebe2728d1412c2aba791331b1b005d70a79bc7f05811e553fffa1706254",
+        "bytes": 628138,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/companion/gm01_family_review_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gm01_family_review__master_left__build_right.png",
+        "sha256": "3824a567a8e586d799b66be92feb16f0e5cd995423789ea172d280f4215acf63",
+        "bytes": 1237027,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/gm01_family_review_430x932_s1.0.png",
+        "sha256": "194eaebe2728d1412c2aba791331b1b005d70a79bc7f05811e553fffa1706254",
+        "bytes": 628138,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Correct greeting, two-item indicator, Needs you \u00b7 1 of 2, Family Review for Adam and Sara, review explanation, Continue and Pause.",
+            "Five quick-access tiles appear in three then two equal-width columns, with Adam and Yusuf status pills.",
+            "My ZYRA is current; every label and count is readable without truncation.",
+            "Continue uses the PF17-approved ivory default button instead of the older solid gold master."
+          ],
+          "differences": [
+            "Actual body paragraph wraps to four lines versus three; actual Journey requests tile label wraps to two lines versus one.",
+            "Actual Ended Journeys count is None versus master 2 ended because actual history projection has no eligible completed record in this fixture.",
+            "Actual hero/status/tiles use different vertical spacing, heavier native icon strokes and stronger/different shadows.",
+            "At the initial actual scroll position, the bottom row tile chrome extends behind the navigation; labels/counts remain visible. Master shows the entire row above navigation."
+          ],
+          "limits": [
+            "Initial capture is not end-of-scroll evidence. Retained LOCK24 tests separately jump to actual outer maximum and require the last quick-access surface to clear navigation by at least 15 logical pixels."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "gm02_connect_request",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/MY_ZYRA/MASTERS/gm02_connect_request.png",
+        "sha256": "fffbe2c50b9362c4ea7f265eaf278b46eb764263152e1adec4196108ac1f6a62",
+        "bytes": 1173569,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/companion/gm02_connect_request_430x932_s1.0.png",
+        "sha256": "2845fdf9d9541ec81f75a5d8ecab7b94ffe9b2fcc1c62ce7c46bae3608f69270",
+        "bytes": 586469,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/companion/gm02_connect_request_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gm02_connect_request__master_left__build_right.png",
+        "sha256": "b70b1884b703c0188fd9f8235c9384a52d2dd83d76c4103fe1390b11a158f5af",
+        "bytes": 1169312,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/gm02_connect_request_430x932_s1.0.png",
+        "sha256": "2845fdf9d9541ec81f75a5d8ecab7b94ffe9b2fcc1c62ce7c46bae3608f69270",
+        "bytes": 586469,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Correct second item indicator, Needs you \u00b7 2 of 2, Adam \u00b7 Connect with Guardian, Noor Main Guardian request wording and View request action.",
+            "Five quick-access tiles retain three-plus-two layout, status pills and current My ZYRA navigation.",
+            "All tile surfaces and text are visible above navigation.",
+            "View request uses PF17-approved ivory default button."
+          ],
+          "differences": [
+            "Actual Ended Journeys is None rather than master 2 ended.",
+            "Journey requests wraps to two lines versus one.",
+            "The title/hero/status/tiles have different vertical spacing; glyph shapes and shadows differ."
+          ],
+          "limits": [
+            "The review is scoped to this reachable existing preview fixture, not the master history data."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "gm03_review_paused",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/MY_ZYRA/MASTERS/gm03_review_paused.png",
+        "sha256": "935f958d039d305fd2d70ba0ab9ebb3c43ab9174213e0fadc562e92a8bcbac4a",
+        "bytes": 1219009,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/companion/gm03_review_paused_430x932_s1.0.png",
+        "sha256": "9b401b380f4afae52114850a2d43d1f7418e40fb5813fdbf1775a4affcf8701c",
+        "bytes": 629157,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/companion/gm03_review_paused_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gm03_review_paused__master_left__build_right.png",
+        "sha256": "74a0f87ad7bcb9be00357b1c28f0f48df6e01623605287a39294d44916a49570",
+        "bytes": 1229454,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/gm03_review_paused_430x932_s1.0.png",
+        "sha256": "9b401b380f4afae52114850a2d43d1f7418e40fb5813fdbf1775a4affcf8701c",
+        "bytes": 629157,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Family Review for Adam and Sara, exact paused explanation, Reopen review and Adam \u00b7 Paused by family are present.",
+            "Five quick-access tiles retain three-plus-two layout and My ZYRA current navigation.",
+            "No text is clipped; all tile surfaces are above navigation.",
+            "Reopen review uses PF17-approved ivory default button."
+          ],
+          "differences": [
+            "Actual contains one focus dot and Needs you without 1 of 2; master has two dots and Needs you \u00b7 1 of 2.",
+            "Actual Connect tile says 0 seen today versus master 1 new; Notifications is 1 new versus 2 new; Ended Journeys is None versus 2 ended.",
+            "Actual hero/status/tiles are higher than the corresponding master positions; Journey requests wraps and icon strokes/shadows differ."
+          ],
+          "limits": [
+            "Existing paused preview fixture has different pending activity/counts from the master; this is not a full-content or pixel match."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "gm04_all_caught_up",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/MY_ZYRA/MASTERS/gm04_all_caught_up.png",
+        "sha256": "72457405217a27875bfbd3cc4e5ebd4f26e48bd1f7e5c2504f62b6e9845d1a82",
+        "bytes": 1117431,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/companion/gm04_all_caught_up_430x932_s1.0.png",
+        "sha256": "d02f1294b596681308c2c68ba2fd7ee6b43e81fff0cf5e09f8aec1fd9e6806eb",
+        "bytes": 545880,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/companion/gm04_all_caught_up_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gm04_all_caught_up__master_left__build_right.png",
+        "sha256": "94ef3cadac73906dc947565cf013f5c0b42d0f890505dc3bb90cbf93588bf934",
+        "bytes": 1075931,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/gm04_all_caught_up_430x932_s1.0.png",
+        "sha256": "d02f1294b596681308c2c68ba2fd7ee6b43e81fff0cf5e09f8aec1fd9e6806eb",
+        "bytes": 545880,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "All caught up, Nothing needs you right now, Adam \u00b7 Building a Life and Yusuf \u00b7 no Journey are visible.",
+            "No focus dot or review action is shown.",
+            "Five quick-access tiles appear three-plus-two; My ZYRA is current; no text is clipped."
+          ],
+          "differences": [
+            "Actual Ended Journeys is None versus master 2 ended.",
+            "Actual status/tiles are substantially higher, leaving a larger gap above navigation; Journey requests wraps to two lines.",
+            "Native icon shapes/strokes, header text weight and shadow rendering differ."
+          ],
+          "limits": [
+            "Counts follow actual fixture/model and cannot reproduce the master historical count."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "gm05_guardian_basic",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/MY_ZYRA/MASTERS/gm05_guardian_basic.png",
+        "sha256": "99ae4906eeed1337e2d6261c59874b244d95680753a5d25c68588ac02780b48d",
+        "bytes": 1230793,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/companion/gm05_guardian_basic_430x932_s1.0.png",
+        "sha256": "98b9bcd8ef24d320110ce060818989ed5a714e510927aee15bad15d4a17ef357",
+        "bytes": 657592,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/companion/gm05_guardian_basic_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gm05_guardian_basic__master_left__build_right.png",
+        "sha256": "ac253a0fecd6fc1df95a428ea503850ae63afd8cb74b3b3a2a9eed19079bd838",
+        "bytes": 1279401,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/gm05_guardian_basic_430x932_s1.0.png",
+        "sha256": "98b9bcd8ef24d320110ce060818989ed5a714e510927aee15bad15d4a17ef357",
+        "bytes": 657592,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Basic retains Family Review wording and Continue/Pause; no multi-item focus dots appear.",
+            "Connect with Guardian and Introductions show lock badges plus Guardian One text.",
+            "Five quick-access tiles remain three-plus-two; My ZYRA is current; all surfaces/text are above navigation.",
+            "Continue uses PF17-approved ivory default button."
+          ],
+          "differences": [
+            "Actual Ended Journeys is None versus master 2 ended.",
+            "Actual explanation wraps to four lines versus three; Journey requests wraps to two lines.",
+            "Lock badges are smaller and use outline glyphs; other icons/shadows and vertical spacing differ."
+          ],
+          "limits": [
+            "The screenshot demonstrates the locked Basic surfaces; navigation/access guards are separate runtime assertions."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "g10_seekers__list",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g10_seekers__list.png",
+        "sha256": "9ed409ebb1281cb28cd500e7aab2f47e4228f09b09d654cf68131678be6eabbb",
+        "bytes": 700483,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/cards_circle/g10_seekers__list_430x932_s1.0.png",
+        "sha256": "85538d6c0ad52738fb41ecb0f646c6981bf97d24d61c9df2c1c0e8f8a941cb87",
+        "bytes": 460722,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/cards_circle/g10_seekers__list_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g10_seekers__list__master_left__build_right.png",
+        "sha256": "5b7ec1d4106b6eeee21d3adc561ca060142dfc5af4a692888311e11beabd927d",
+        "bytes": 940058,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/g10_seekers__list_430x932_s1.0.png",
+        "sha256": "85538d6c0ad52738fb41ecb0f646c6981bf97d24d61c9df2c1c0e8f8a941cb87",
+        "bytes": 460722,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/cards_master_review.json",
+          "sha256": "7cd9880683edcaec30ebc3bb650addf786eba787d28d4b38589956785bb07e3a"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "sha256_reviewed": "85538d6c0ad52738fb41ecb0f646c6981bf97d24d61c9df2c1c0e8f8a941cb87",
+          "physical_size": [
+            1290,
+            2796
+          ],
+          "scoped_match": "Scoped PF9/PF11 structure and content match: shared photo portrait, full centred name, ONE below, Main role, RELATIONSHIP/LINKED and full-width MEMBERSHIP, Journey/Circle rows, header plus only.",
+          "differences_or_limits": [
+            "Native/shared surface tone, shadow strength, font weight, symbols and several vertical offsets differ; card bottom is higher than master. Silhouette photo is approved. No visible cropped text."
+          ],
+          "blocks_visual_proof": false
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "g10b_seekers__additional",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g10b_seekers__additional.png",
+        "sha256": "9d6552e9e6859825a1ea8e435c0aab95c6832a032ff893020f6493878f289aab",
+        "bytes": 787843,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/cards_circle/g10b_seekers__additional_430x932_s1.0.png",
+        "sha256": "a76f1d211b757c3323c2bd69a7a8be1011267319b317e5cf9f28f3531c3ba338",
+        "bytes": 472217,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/cards_circle/g10b_seekers__additional_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g10b_seekers__additional__master_left__build_right.png",
+        "sha256": "31fa9ecff203449b6de5a2e9591b69e0cc611a94888f349ab35fefcc7fe7da85",
+        "bytes": 966035,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/g10b_seekers__additional_430x932_s1.0.png",
+        "sha256": "a76f1d211b757c3323c2bd69a7a8be1011267319b317e5cf9f28f3531c3ba338",
+        "bytes": 472217,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/cards_master_review.json",
+          "sha256": "7cd9880683edcaec30ebc3bb650addf786eba787d28d4b38589956785bb07e3a"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "sha256_reviewed": "a76f1d211b757c3323c2bd69a7a8be1011267319b317e5cf9f28f3531c3ba338",
+          "physical_size": [
+            1290,
+            2796
+          ],
+          "scoped_match": "Scoped structure matches; Yusuf retains no photo, no ONE, Additional role and no current Journey.",
+          "differences_or_limits": [
+            "No-photo gradient is peach in actual and taupe in master; shared Profiles fallback used. Same native surface/shadow/font differences as g10. No visible cropped text."
+          ],
+          "blocks_visual_proof": false
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "gc04_seeker__past_list",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc04_seeker__past_list.png",
+        "sha256": "3474702d792c6ca7eadd39a815d6bcffad9ba25cca0917eaf7dc2cdc8fc7db55",
+        "bytes": 1108077,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/cards_circle/gc04_seeker__past_list_430x932_s1.0.png",
+        "sha256": "123583c5244bb187d1522807c9eea46abf7da0656e83a71765e5f78d4bdc4808",
+        "bytes": 557361,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/cards_circle/gc04_seeker__past_list_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gc04_seeker__past_list__master_left__build_right.png",
+        "sha256": "fc16de34f330d0b66a84d215366f615e03735f32584fc1559c034cb3b5dce117",
+        "bytes": 1044449,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/gc04_seeker__past_list_430x932_s1.0.png",
+        "sha256": "123583c5244bb187d1522807c9eea46abf7da0656e83a71765e5f78d4bdc4808",
+        "bytes": 557361,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/cards_master_review.json",
+          "sha256": "7cd9880683edcaec30ebc3bb650addf786eba787d28d4b38589956785bb07e3a"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "sha256_reviewed": "123583c5244bb187d1522807c9eea46abf7da0656e83a71765e5f78d4bdc4808",
+          "physical_size": [
+            1290,
+            2796
+          ],
+          "scoped_match": "Past row presentation retained. Additional scrolled footer proof directly shows exact corrected Main/Additional sharing wording, whole and visible.",
+          "differences_or_limits": [
+            "Twelve-row sample fixture differs from master two named rows and unread bubbles, so footer is below initial viewport. Scrolled proof is genuine list scroll, and leading partial row there is intentional viewport clipping."
+          ],
+          "blocks_visual_proof": false
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "gc09_guardian__everyone_sharing_off",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc09_guardian__everyone_sharing_off.png",
+        "sha256": "08a40c8566cfd9b1c330595cc711cbbdf6f826e1c8d1163f9b7b85f5591fb604",
+        "bytes": 1308752,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/cards_circle/gc09_guardian__everyone_sharing_off_430x932_s1.0.png",
+        "sha256": "23f42f1eee05b08c54bf25c6cad09a6af80492a831e0dd3ca1330f23bf097e46",
+        "bytes": 366588,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/cards_circle/gc09_guardian__everyone_sharing_off_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gc09_guardian__everyone_sharing_off__master_left__build_right.png",
+        "sha256": "785d2e2a53b756bd155358cfa5bceabbf578a4bc1bed7eedeb7ce1722807f87a",
+        "bytes": 771961,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/gc09_guardian__everyone_sharing_off_430x932_s1.0.png",
+        "sha256": "23f42f1eee05b08c54bf25c6cad09a6af80492a831e0dd3ca1330f23bf097e46",
+        "bytes": 366588,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/cards_master_review.json",
+          "sha256": "7cd9880683edcaec30ebc3bb650addf786eba787d28d4b38589956785bb07e3a"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "sha256_reviewed": "23f42f1eee05b08c54bf25c6cad09a6af80492a831e0dd3ca1330f23bf097e46",
+          "physical_size": [
+            1290,
+            2796
+          ],
+          "scoped_match": "Corrected final named image captures Main with Past pill visible despite sharing off; separate Past proof files show first-name/date-only rows.",
+          "differences_or_limits": [
+            "Transcript fixture has two messages and date12 Oct versus master several messages/Today/Yesterday; no unread bubbles, different shared/native font and symbol rendering. Same page state now."
+          ],
+          "blocks_visual_proof": false
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "gc15_guardian_basic__past_not_shared",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc15_guardian_basic__past_not_shared.png",
+        "sha256": "276a43638e04b678c1ec0aef627d8610f72ae4a3178a7d4a2298321adda653a0",
+        "bytes": 1161950,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/cards_circle/gc15_guardian_basic__past_not_shared_430x932_s1.0.png",
+        "sha256": "93cf8b3a9b3a8aa62c04859adc05c69083962654b9ced3b9155e1760e2ee21a5",
+        "bytes": 346077,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/cards_circle/gc15_guardian_basic__past_not_shared_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gc15_guardian_basic__past_not_shared__master_left__build_right.png",
+        "sha256": "17f3dbdac9ffd058e4f3461dca0359b2af6f2039f898320d6327a97941ee928a",
+        "bytes": 621990,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/gc15_guardian_basic__past_not_shared_430x932_s1.0.png",
+        "sha256": "93cf8b3a9b3a8aa62c04859adc05c69083962654b9ced3b9155e1760e2ee21a5",
+        "bytes": 346077,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/cards_master_review.json",
+          "sha256": "7cd9880683edcaec30ebc3bb650addf786eba787d28d4b38589956785bb07e3a"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "sha256_reviewed": "93cf8b3a9b3a8aa62c04859adc05c69083962654b9ced3b9155e1760e2ee21a5",
+          "physical_size": [
+            1290,
+            2796
+          ],
+          "scoped_match": "Final reinspection shows Guardian Circle title/menu, Main/Sara/Past pills, count-free selected Past, lock icon and exact locked empty wording; no private row or composer. No visible clipping.",
+          "differences_or_limits": [
+            "Native empty-state group sits lower than prototype master; icon and fonts use current shared native components. Earlier missing-header observation is superseded by final direct reinspection."
+          ],
+          "blocks_visual_proof": false
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "k01_card_front__hassan_main",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_CARD/MASTERS/k01_card_front__hassan_main.png",
+        "sha256": "5906a7458728e6852ba24445838ff6f869412112f0ea5301c4dcd3fb05115b18",
+        "bytes": 797134,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/cards_circle/k01_card_front__hassan_main_430x932_s1.0.png",
+        "sha256": "b2c015e2a25b1d1d8d451f6e6072488b5e8ae345514974bba3f731fb580e14a5",
+        "bytes": 473274,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/cards_circle/k01_card_front__hassan_main_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/k01_card_front__hassan_main__master_left__build_right.png",
+        "sha256": "0f56d40492efc7c4484687701aede1e05263eaf23687231f59082d694c2159e9",
+        "bytes": 1098375,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/k01_card_front__hassan_main_430x932_s1.0.png",
+        "sha256": "b2c015e2a25b1d1d8d451f6e6072488b5e8ae345514974bba3f731fb580e14a5",
+        "bytes": 473274,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/cards_master_review.json",
+          "sha256": "7cd9880683edcaec30ebc3bb650addf786eba787d28d4b38589956785bb07e3a"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "sha256_reviewed": "b2c015e2a25b1d1d8d451f6e6072488b5e8ae345514974bba3f731fb580e14a5",
+          "physical_size": [
+            1290,
+            2796
+          ],
+          "scoped_match": "PF12 row is fully visible: Past Journey summaries / Always shared, no switch.",
+          "differences_or_limits": [
+            "Preexisting actual gold card outline versus master ivory outline (verified identical in HEAD). Fixture stage1 Salam Exchange versus master stage4 Faith & Values; native layout/symbol/shadow differences. No visible cropped text."
+          ],
+          "blocks_visual_proof": false
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "k17_basic__card_front_hassan",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_CARD/MASTERS/k17_basic__card_front_hassan.png",
+        "sha256": "c61671867bd94f5d2b2335d4997c2e8daff449ef92b1e69f4768f59a2e1cbcc8",
+        "bytes": 728052,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/cards_circle/k17_basic__card_front_hassan_430x932_s1.0.png",
+        "sha256": "666dade49d04fe5153a33921d005a621ac8915d2cfb38792e7d3fb3337d61b80",
+        "bytes": 415812,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/cards_circle/k17_basic__card_front_hassan_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/k17_basic__card_front_hassan__master_left__build_right.png",
+        "sha256": "7e29d3db1f4e8a222fbe57361519f3f2d8242473236702e544618eb3991c826a",
+        "bytes": 1017448,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/k17_basic__card_front_hassan_430x932_s1.0.png",
+        "sha256": "666dade49d04fe5153a33921d005a621ac8915d2cfb38792e7d3fb3337d61b80",
+        "bytes": 415812,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/cards_master_review.json",
+          "sha256": "7cd9880683edcaec30ebc3bb650addf786eba787d28d4b38589956785bb07e3a"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "sha256_reviewed": "666dade49d04fe5153a33921d005a621ac8915d2cfb38792e7d3fb3337d61b80",
+          "physical_size": [
+            1290,
+            2796
+          ],
+          "scoped_match": "PF12 row fully visible with Always shared and no switch; one Journey place retained.",
+          "differences_or_limits": [
+            "Same preexisting gold-outline and stage1-versus-stage4 differences as k01; no unread bubble in fixture versus master2. No visible cropped text."
+          ],
+          "blocks_visual_proof": false
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    },
+    {
+      "name": "profiles_tab__options_bar",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/PROFILES_DETAILS_CARD/MASTERS/profiles_tab__options_bar.png",
+        "sha256": "e38b894b8a8d0e3ad9c92816e1c803a2b19e64c519d72cb71c45a0e1dd2793d2",
+        "bytes": 668671,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/captures/companion/profiles_tab__options_bar_430x932_s1.0.png",
+        "sha256": "12d502af981a1a7bd3b6f5964d11244e963ada79af6507a1b034560555c4ea43",
+        "bytes": 459922,
+        "physical_size": [
+          1290,
+          2796
+        ],
+        "relative_to_line156": "captures/companion/profiles_tab__options_bar_430x932_s1.0.png"
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/profiles_tab__options_bar__master_left__build_right.png",
+        "sha256": "f293a6e2b011b16e1437b54d7fe7c141ba60551f90b17df01f5bb188b05f2ef3",
+        "bytes": 1046618,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "layout": "MASTER LEFT / BUILD RIGHT",
+      "full_pixel_match_claimed": false,
+      "source_capture": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/profiles_tab__options_bar_430x932_s1.0.png",
+        "sha256": "12d502af981a1a7bd3b6f5964d11244e963ada79af6507a1b034560555c4ea43",
+        "bytes": 459922,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "visual_review": {
+        "review_reference": {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+          "source_review_path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/companion_master_review.json",
+          "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+        },
+        "reviewed_actual_sha256_matches_frozen": true,
+        "full_pixel_match_claimed": false,
+        "record": {
+          "viewed_via": "tools.view_image on master-left/build-right PNG",
+          "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+          "full_pixel_match_claimed": false,
+          "checks": [
+            "Exactly four options are visible: Scan, Hide profile, Filters and Report icons; none is highlighted.",
+            "Compatibility is absent from the options bar and remains a profile content row.",
+            "ONE is centered below the full name, as PF18 requires, instead of beside the name in the older master.",
+            "All displayed name, facts, Main Guardian row, Compatibility row and Request a Journey action are whole."
+          ],
+          "differences": [
+            "Actual fixture is Sara Ahmed, 27, Birmingham, Pakistani/Pakistani with a green placeholder; master is Amira Rahman, 28, Manchester, British/Arab with a yellow placeholder.",
+            "Actual has three profile dots versus master five.",
+            "Card begins lower and ends higher; avatar/name/fact/row spacing, border/shadow and chevron/icon treatments differ.",
+            "Actual options bar has a visible gold outer border; master has a soft light border. Icons are larger/heavier in actual."
+          ],
+          "limits": [
+            "Fixture differences prevent exact member-image/data comparison. ONE placement is an approved PF18 difference; other visible differences are recorded, not waived as PF18."
+          ]
+        }
+      },
+      "capture_basis": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release2_features_guards.jsonl",
+        "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+        "done_success": true,
+        "errors": 0,
+        "duration_ms": 95894,
+        "nonhidden_passed": 197
+      }
+    }
+  ],
+  "supplemental_capture_basis": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_history_release.jsonl",
+      "sha256": "f0e87f7800174fa4b522223b3c5bd9b334f0b55d32feb2e04a86d69098f80122",
+      "done_success": true,
+      "errors": 0
+    }
+  ],
+  "finalized_utc": "2026-12-01T03:31:27.389460+00:00",
+  "status": "COMPLETE_26_SCOPED_COMPARISONS_WITH_RECORDED_DIFFERENCES",
+  "implementation_commit": "e817c3625a73affa02eeeecad8dec812b89df7d6",
+  "full_pixel_match_claimed": false,
+  "frozen_captures_verified": 26,
+  "review_record_coverage": 26,
+  "join_validation": {
+    "original_dimensions": [
+      1290,
+      2796
+    ],
+    "paired_dimensions": [
+      2580,
+      2796
+    ],
+    "master_left_build_right": true,
+    "scaling_cropping_repainting": false,
+    "all_current_paths_and_hashes_verified": true,
+    "representative_pairs_viewed": [
+      "g07_introduce_to_adam__confirm",
+      "g24_ended_journeys__list",
+      "profiles_tab__options_bar"
+    ]
+  },
+  "limits": [
+    "All captures use local fixture data. Network confirmation routing uses synthetic offline Founder/developer admission; no live/member-server/device/signing proof.",
+    "Native typography/glyphs/shadows/layout and fixture data differ as explicitly recorded per image; scoped passes are not exact design or pixel-MATCH claims.",
+    "The refreshed g02/g03/g03b populated captures replace earlier empty/one-outcome comparisons. Sent Noor differs from master Sara to preserve separate Sara ended proof.",
+    "Current capture artifacts were frozen by parent under captures/. Reviewer ran no SDK, rerender, service call or git write."
+  ],
+  "previous_capture_basis": {
+    "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release_features.jsonl",
+    "sha256": "8b4ae376ac5e197a8e36042f1406a2fe336d45578d5bec459b6a65e5b7eb5562",
+    "done_success": true,
+    "errors": 0
+  },
+  "ci2_refresh": {
+    "implementation_commit": "e817c3625a73affa02eeeecad8dec812b89df7d6",
+    "capture_delta": {
+      "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci2_capture_delta.json",
+      "sha256": "8fd5f391215a8e5d4befb1d294af4b9cf64a6181a13e8e83207924d882830ccd"
+    },
+    "all_frames_compared": 136,
+    "byte_identical_to_original_frozen": 129,
+    "changed": 7,
+    "changed_named_pairs_regenerated": [
+      "g06_network__for_adam"
+    ],
+    "other25pair_pngs_byte_identical": true,
+    "network_review_refreshed": true,
+    "no_pixel_match_claim": true
+  },
+  "final_proof_commit": "a6d77294c02865d8d1f01f035856bee86f5bfec6",
+  "runtime_equivalence": "RUNTIME_EQUIVALENCE.json"
+}

@@ -1,0 +1,7 @@
+{
+  "current_commit": "a6d77294c02865d8d1f01f035856bee86f5bfec6",
+  "runtime_proof_commit": "e817c3625a73affa02eeeecad8dec812b89df7d6",
+  "SOURCE_lib_tree_sha": "8b54594e652d329c6d9c8a9aab0a4ea6edc981ea",
+  "identical": true,
+  "changes": "Only existing coverage role metadata and actual Basic Invite audit observation. Runtime and line156capture suites unchanged."
+}

@@ -1,0 +1,352 @@
+{
+  "created_utc": "2026-12-01T03:16:49.456946+00:00",
+  "reviewer": "network_guardian_tabs with independent guardian_cards_circle job/source check",
+  "repository": "BLACK-UMBRELLA-GROUP/zyra",
+  "run_id": 46564703863,
+  "head_sha": "3722e46bd28d9c4fe615cb756b39ed44930e14cd",
+  "scope": "All8 completed failed Full text audit matrix jobs from CI1; exact failure logs and bounded relevant source only. Required shard failures are separately reviewed and are not nonblocking.",
+  "workflow_fact": {
+    "path": ".github/workflows/zyra-ci.yml",
+    "line": 128,
+    "continue_on_error": true,
+    "report_only_define": "ZYRA_LINE126_REPORT_ONLY=true",
+    "fixture_assertions_remain_strict": true
+  },
+  "verdict": "EIGHT_FAILED_MATRIX_JOBS_DEDUPLICATE_TO_THREE_DIRECT_LINE156_RETAINED_FIXTURE_CLASSES; NO_BLANKET_INHERITED_CLAIM",
+  "jobs": [
+    {
+      "name": "Full text audit (normal-375-1)",
+      "job_id": 142360625824,
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46564703863/job/142360625824",
+      "conclusion": "failure",
+      "raw_log": {
+        "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci_normal375_1.log",
+        "sha256": "fcdb5170f2c2a772761ce9ec1718aaaca5852395ac8cc3550447c2bcb09dc036",
+        "bytes": 88802
+      },
+      "failed_test_count": 12,
+      "failing_tests": [
+        "Compatibility Guardian basic Past reader at 430x932",
+        "Compatibility Guardian one Past reader at 430x932",
+        "Compatibility Guardian basic Past reader at 375x667",
+        "Compatibility Guardian one Past reader at 375x667",
+        "Compatibility Reader CTA expires on plan, role, account and linked Seeker changes",
+        "Compatibility Past Compatibility requires share",
+        "Compatibility Past Compatibility requires archive View",
+        "Compatibility Past Compatibility requires mutual reveal",
+        "Compatibility Past Compatibility requires safety",
+        "Compatibility Past uses View and mutual reveal from each exact archived attempt",
+        "Compatibility Past row stays readable beyond the previous deadline",
+        "Compatibility Past reader stays readable beyond the previous deadline"
+      ],
+      "failure_classes": [
+        "PF15_RETIRED_JOURNEYS_ENDED_ENTRY",
+        "PF19_REMOVED_FOR_PREFIX"
+      ],
+      "last_reported_raster_progress": {
+        "frames": 1487,
+        "report_only_findings": 92,
+        "frame": "lock12_phone_access 375x667@1.0"
+      }
+    },
+    {
+      "name": "Full text audit (normal-430-1)",
+      "job_id": 142360625998,
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46564703863/job/142360625998",
+      "conclusion": "failure",
+      "raw_log": {
+        "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci_normal430_1.log",
+        "sha256": "ba916e215b0bb8e53e243ba08d08e9bbd6b435667bc8fe413b3ef0037534c89e",
+        "bytes": 87084
+      },
+      "failed_test_count": 12,
+      "failing_tests": [
+        "Compatibility Guardian basic Past reader at 430x932",
+        "Compatibility Guardian one Past reader at 430x932",
+        "Compatibility Guardian basic Past reader at 375x667",
+        "Compatibility Guardian one Past reader at 375x667",
+        "Compatibility Reader CTA expires on plan, role, account and linked Seeker changes",
+        "Compatibility Past Compatibility requires share",
+        "Compatibility Past Compatibility requires archive View",
+        "Compatibility Past Compatibility requires mutual reveal",
+        "Compatibility Past Compatibility requires safety",
+        "Compatibility Past uses View and mutual reveal from each exact archived attempt",
+        "Compatibility Past row stays readable beyond the previous deadline",
+        "Compatibility Past reader stays readable beyond the previous deadline"
+      ],
+      "failure_classes": [
+        "PF15_RETIRED_JOURNEYS_ENDED_ENTRY",
+        "PF19_REMOVED_FOR_PREFIX"
+      ],
+      "last_reported_raster_progress": {
+        "frames": 959,
+        "report_only_findings": 0,
+        "frame": "lock12_phone_access 430x932@1.0"
+      }
+    },
+    {
+      "name": "Full text audit (large-375-1)",
+      "job_id": 142360625884,
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46564703863/job/142360625884",
+      "conclusion": "failure",
+      "raw_log": {
+        "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci_large375_1.log",
+        "sha256": "092b93fce4797ecf7350de96b4c5ea5e35193e0b06bffb9f4c3658afe120bceb",
+        "bytes": 101159
+      },
+      "failed_test_count": 12,
+      "failing_tests": [
+        "Compatibility Guardian basic Past reader at 430x932",
+        "Compatibility Guardian one Past reader at 430x932",
+        "Compatibility Guardian basic Past reader at 375x667",
+        "Compatibility Guardian one Past reader at 375x667",
+        "Compatibility Reader CTA expires on plan, role, account and linked Seeker changes",
+        "Compatibility Past Compatibility requires share",
+        "Compatibility Past Compatibility requires archive View",
+        "Compatibility Past Compatibility requires mutual reveal",
+        "Compatibility Past Compatibility requires safety",
+        "Compatibility Past uses View and mutual reveal from each exact archived attempt",
+        "Compatibility Past row stays readable beyond the previous deadline",
+        "Compatibility Past reader stays readable beyond the previous deadline"
+      ],
+      "failure_classes": [
+        "PF15_RETIRED_JOURNEYS_ENDED_ENTRY",
+        "PF19_REMOVED_FOR_PREFIX"
+      ],
+      "last_reported_raster_progress": {
+        "frames": 3660,
+        "report_only_findings": 0,
+        "frame": "line126_entry_Seeker_Basic_scan 375x667@1.3"
+      }
+    },
+    {
+      "name": "Full text audit (large-430-1)",
+      "job_id": 142360626245,
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46564703863/job/142360626245",
+      "conclusion": "failure",
+      "raw_log": {
+        "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci_large430_1.log",
+        "sha256": "787a87b372f550d3ad811a07f1a2fd6a8056d097fc57f2fe7ae43046ee39f8a6",
+        "bytes": 86322
+      },
+      "failed_test_count": 12,
+      "failing_tests": [
+        "Compatibility Guardian basic Past reader at 430x932",
+        "Compatibility Guardian one Past reader at 430x932",
+        "Compatibility Guardian basic Past reader at 375x667",
+        "Compatibility Guardian one Past reader at 375x667",
+        "Compatibility Reader CTA expires on plan, role, account and linked Seeker changes",
+        "Compatibility Past Compatibility requires share",
+        "Compatibility Past Compatibility requires archive View",
+        "Compatibility Past Compatibility requires mutual reveal",
+        "Compatibility Past Compatibility requires safety",
+        "Compatibility Past uses View and mutual reveal from each exact archived attempt",
+        "Compatibility Past row stays readable beyond the previous deadline",
+        "Compatibility Past reader stays readable beyond the previous deadline"
+      ],
+      "failure_classes": [
+        "PF15_RETIRED_JOURNEYS_ENDED_ENTRY",
+        "PF19_REMOVED_FOR_PREFIX"
+      ],
+      "last_reported_raster_progress": {
+        "frames": 1074,
+        "report_only_findings": 0,
+        "frame": "lock12_phone_access 430x932@1.3"
+      }
+    },
+    {
+      "name": "Full text audit (normal-375-2)",
+      "job_id": 142360626072,
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46564703863/job/142360626072",
+      "conclusion": "failure",
+      "raw_log": {
+        "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci_normal375_2.log",
+        "sha256": "468739af6915839b53f59d6267cfcfc7dc3df25bafe810d7647da6ab989fd3a3",
+        "bytes": 55250
+      },
+      "failed_test_count": 1,
+      "failing_tests": [
+        "Focus LOCK15 320pt 200% Guardian Basic last tiles scroll fully above navigation (variant: TargetPlatform.iOS)"
+      ],
+      "failure_classes": [
+        "PF15_LOCK15_PRIOR_ROW_AT_FINAL_SCROLL"
+      ],
+      "last_reported_raster_progress": {
+        "frames": 1425,
+        "report_only_findings": 206,
+        "frame": "line144_help_guardian_basic_privacy_data 375x667@1.0"
+      }
+    },
+    {
+      "name": "Full text audit (normal-430-2)",
+      "job_id": 142360626177,
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46564703863/job/142360626177",
+      "conclusion": "failure",
+      "raw_log": {
+        "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci_normal430_2.log",
+        "sha256": "a103fca7e6e5e0b5206450b07bf56ad56f2018b675c130e8c1bae49a677650e1",
+        "bytes": 53691
+      },
+      "failed_test_count": 1,
+      "failing_tests": [
+        "Focus LOCK15 320pt 200% Guardian Basic last tiles scroll fully above navigation (variant: TargetPlatform.iOS)"
+      ],
+      "failure_classes": [
+        "PF15_LOCK15_PRIOR_ROW_AT_FINAL_SCROLL"
+      ],
+      "last_reported_raster_progress": {
+        "frames": 855,
+        "report_only_findings": 0,
+        "frame": "line144_help_guardian_basic_privacy_data 430x932@1.0"
+      }
+    },
+    {
+      "name": "Full text audit (large-375-2)",
+      "job_id": 142360625890,
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46564703863/job/142360625890",
+      "conclusion": "failure",
+      "raw_log": {
+        "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci_large375_2.log",
+        "sha256": "200c476efb8056dfbe02ff20bad160e1d0026f921c0209b2dc941e9acb803630",
+        "bytes": 55297
+      },
+      "failed_test_count": 1,
+      "failing_tests": [
+        "Focus LOCK15 320pt 200% Guardian Basic last tiles scroll fully above navigation (variant: TargetPlatform.iOS)"
+      ],
+      "failure_classes": [
+        "PF15_LOCK15_PRIOR_ROW_AT_FINAL_SCROLL"
+      ],
+      "last_reported_raster_progress": {
+        "frames": 1498,
+        "report_only_findings": 0,
+        "frame": "line144_help_guardian_basic_delete 375x667@1.3"
+      }
+    },
+    {
+      "name": "Full text audit (large-430-2)",
+      "job_id": 142360626073,
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46564703863/job/142360626073",
+      "conclusion": "failure",
+      "raw_log": {
+        "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci_large_430_2_failed.log",
+        "sha256": "70fc002021cc1a1f31bf59e220f29f7e6c76d8a53e9ab86a7df44f399a319547",
+        "bytes": 55332
+      },
+      "failed_test_count": 1,
+      "failing_tests": [
+        "Focus LOCK15 320pt 200% Guardian Basic last tiles scroll fully above navigation (variant: TargetPlatform.iOS)"
+      ],
+      "failure_classes": [
+        "PF15_LOCK15_PRIOR_ROW_AT_FINAL_SCROLL"
+      ],
+      "last_reported_raster_progress": {
+        "frames": 1146,
+        "report_only_findings": 0,
+        "frame": "line144_help_guardian_basic_privacy_data 430x932@1.3"
+      }
+    }
+  ],
+  "failure_classes": [
+    {
+      "id": "PF15_LOCK15_PRIOR_ROW_AT_FINAL_SCROLL",
+      "source": "SOURCE/test/visual/lock15_focus_capture_test.dart",
+      "ci_line": 488,
+      "test": "LOCK15 320pt 200% Guardian Basic last tiles scroll fully above navigation",
+      "assertion": "Each earlier Guardian One label rect.top >=59 after jumping outer scroll to absolute max.",
+      "expected": ">=59",
+      "actual": 29.0,
+      "passed_prior_checks": [
+        "Notification tile.top>=59 (479)",
+        "Notification bottom/nav gap16\u00b11 (480)",
+        "Exactly2Guardian One labels (483)"
+      ],
+      "classification": "Directly introduced retained-fixture mismatch after approved PF15 changes four tiles to3+2. Earlier locked tiles are now row1; final Notifications is row2. Earlier labels need individual scroll-into-view proof, not simultaneous final-row proof.",
+      "tracking": "DR-ZYRA-409 / Q249",
+      "status": "Authorized exact test repair saved by network helper; parent focused replay/hosted verification owns final pass.",
+      "repair": "Measure each Connect/Introductions lock label hit-testable and inside safe/nav bounds while its tile is scrolled into view; then preserve final maxscroll Notificationtop and16pt navgap. Alltestblocks/capturepaths retained.",
+      "product_bug_established": false
+    },
+    {
+      "id": "PF15_RETIRED_JOURNEYS_ENDED_ENTRY",
+      "source": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "ci_lines": [
+        321,
+        540,
+        577,
+        617
+      ],
+      "failed_tests_per_job": 11,
+      "assertion": "Find one guardian_ended action while old checkpoint starts at Journeys tab1, followed by old rich Past Compatibility reader expectations.",
+      "actual": "0widgets with key guardian_ended",
+      "classification": "Direct line156 caller migration needed. PF15 removes Ended entry from Journeys and Q249 new My ZYRA Ended page is read-only first-name/date summaries, with no Compatibility action. Neither redirecting blindly nor restoring rich summary access is valid.",
+      "tracking": "DR-ZYRA-409 / Q249",
+      "status": "Root assigned styles helper approved read-only summary/authorization fixture migration; parent verification pending.",
+      "product_bug_established": false
+    },
+    {
+      "id": "PF19_REMOVED_FOR_PREFIX",
+      "source": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "ci_line": 411,
+      "failed_tests_per_job": 1,
+      "assertion": "Find exactly1text containing for Yusuf",
+      "actual": "0matches; current chooser is Yusuf",
+      "classification": "Direct PF19 stale wording assertion; name-only38pt chooser deliberately omits for. Retain stale reader/CTA/account/role/link authorization checks.",
+      "tracking": "DR-ZYRA-409 / Q249",
+      "status": "Included in root-authorized styles helper line88 repair; parent verification pending.",
+      "product_bug_established": false
+    }
+  ],
+  "written_scope_disposition": {
+    "tracking": "DR-ZYRA-409 / Q249",
+    "introduced_fixture_failures": "Repair directly affected retained fixtures; do not label them inherited or silently waive hosted failures. CI1 jobs remain genuinely failed.",
+    "outside_scoped_review": "Aggregate report-only raster observations in normal375 logs are recorded below but their attached individual item reports were not inspected. Refuse a blanket inherited/accepted classification or broad scanner/style/corpus work solely from those totals; keep reports visible under the existing nonblocking audit owner. No production UI redesign or gate broadening authorized by this classification.",
+    "report_only_observations_not_assertion_cause": true
+  },
+  "separate_required_gate_notice": "CI1 required shard1 failed23tests, including actual PF17 chrome/animation and audit-stability concerns; root/assigned helpers are repairing those separately. This nonblocking classification does not approve or waive required gates.",
+  "no_sdk_execution": true,
+  "no_git_writes": true,
+  "no_live_member_service_calls": true,
+  "network_access": "Read-only public GitHub metadata/log endpoints through requested /opt/homebrew/bin/gh only.",
+  "independent_focus_receipt": {
+    "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci_focus_row_review.json",
+    "sha256": "9f7a98397dee32daf34550facf2762d70e6d4e276eb07afadc08528fde696c66",
+    "bytes": 7709
+  },
+  "limitations": [
+    "Public logs and exact source do not constitute device or live member proof.",
+    "All8jobconclusions remain failure at original frozen commit until a later exact-code run proves repairs.",
+    "Final metadata has19matrixjobs:11success/8failure; dependent strictunion alsofailed. No claim whole auditpassed."
+  ],
+  "union_proof": {
+    "conclusion": "failure",
+    "id": 142366452788,
+    "name": "Full text audit (strict union proof)",
+    "status": "completed",
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46564703863/job/142366452788",
+    "raw_log": {
+      "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci_audit_union.log",
+      "sha256": "1e498c07a21deb83a1aebec00a6e635c630e9f382b400e2a31d92a7e5ebdbb37",
+      "bytes": 41573
+    },
+    "failure_classes": [
+      "DEPENDENT_UNION_REFUSES_FAILED_MATRIX_JOB"
+    ],
+    "exact_reason": "Hosted job did not succeed: normal-375-1",
+    "additional_test_failures": 0,
+    "classification": "Expected strict dependency refusal after the8matrixjobs genuinely failed; not a passing proof and not a new product assertion."
+  },
+  "final_job_snapshot": {
+    "metadata": {
+      "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_audit_jobs_final.json",
+      "sha256": "244e6271b2d86eda77238d6f9bca9fa713a2b0b6cbfc73c829d5ff613adfb8bf",
+      "bytes": 4032
+    },
+    "run_status": "completed",
+    "run_conclusion": "failure",
+    "matrix_jobs": 19,
+    "matrix_success": 11,
+    "matrix_failure": 8,
+    "union_failure": 1
+  }
+}

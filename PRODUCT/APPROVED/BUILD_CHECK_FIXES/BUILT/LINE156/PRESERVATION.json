@@ -1,0 +1,20 @@
+{
+  "initial_head": "c753bc025e7c77408f10530e192f7c9bb574c550",
+  "ownership_time_utc": "2026-12-01T01:13:22.463391+00:00",
+  "outside_index_exact": true,
+  "outside_index_sha256": "71585489a2a63d17e933ddb883ec72a65b4a365eb3bffab89f45fac1c7fba8cf",
+  "outside_index_entries": 8583,
+  "prior_built_files": 4328,
+  "prior_built_changed": [],
+  "prior_built_manifest_sha256": "8c35078e0758da4f5e24e45b9aeef48e6657337eea30d84649c04b57d9d5272b",
+  "other_tracked_source_changes": [],
+  "ignored_generated_feedback_updated": [
+    "SOURCE/test/visual/failures/g11_seeker__adam_main_isolatedDiff.png",
+    "SOURCE/test/visual/failures/g11_seeker__adam_main_masterImage.png",
+    "SOURCE/test/visual/failures/g11_seeker__adam_main_maskedDiff.png",
+    "SOURCE/test/visual/failures/g11_seeker__adam_main_testImage.png"
+  ],
+  "feedback_note": "Comparator-generated ignored g11 feedback PNGs were regenerated, not source/evidence backups and not committed. No delete/restore/checkout/reset/stash used.",
+  "held_line154_and_line138": "No owned path; untouched.",
+  "scope_excluded": "line153/Q246; line157/Q250; PF22+; PENDING_BATCH_3; accepted line155 B-only choice remains."
+}

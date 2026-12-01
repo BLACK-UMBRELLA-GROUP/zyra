@@ -1,0 +1,54 @@
+{
+  "authority": "APP_COLOURS V9 PF17/Q249; PROFILES_DETAILS_CARD V5 PF18; locked batch2 brief fixedV407",
+  "full_pixel_match_claimed": false,
+  "PF17": {
+    "fill": "#FBF7F0",
+    "outline": {
+      "color": "#A9792E",
+      "alpha": 0.6,
+      "width_pt": 1
+    },
+    "label": {
+      "color": "#2B2420",
+      "weight": 400,
+      "disabled_alpha": 1
+    },
+    "shadow": {
+      "color": "#3E2E1E",
+      "alpha": 0.08,
+      "offset_pt": [
+        0,
+        6
+      ],
+      "blur_pt": 16
+    },
+    "disabled": {
+      "fill_alpha": 0.5,
+      "outline_alpha": 0.3,
+      "shadow": false,
+      "semantics_enabled": false
+    },
+    "geometry": "Existing caller height/radius retained. Native test300x52. Sent/selected status surfaces and branded dark/provider controls keep their roles.",
+    "proof": "All9 shared-style checks in final197 feature/guard run, plus unchanged footer geometry/animation and real provider contrast in final356-case failed-suite recovery replay. No opacity/geometry threshold waiver.",
+    "caller_typography": "Profiles request controls retain accepted14pt, tracking.1, line height1.25; stable wrapper preserves outgoing label animation."
+  },
+  "PF18": {
+    "text": "ONE",
+    "font_size_pt": 11,
+    "letter_spacing": 1,
+    "padding_pt": {
+      "vertical": 3,
+      "horizontal": 8
+    },
+    "gap_below_name_pt": 7,
+    "border": {
+      "color": "#A9792E",
+      "alpha": 0.6,
+      "width_pt": 1
+    },
+    "radius_pt": 999,
+    "placement": "Centered below eligible full name; existing seeker membership/profile eligibility retained.",
+    "proof": "Shared-style9 and named Network/Seekers/Profiles/Journey route captures; line155 B-only route retained."
+  },
+  "master_adjustment": "Masters with former gold-fill actions or beside-nameONE use these locked corrections. MyZYRA quick routes retain current tab bar per brief/Q249. Original masters are untouched; comparisons disclose native/fixture differences."
+}

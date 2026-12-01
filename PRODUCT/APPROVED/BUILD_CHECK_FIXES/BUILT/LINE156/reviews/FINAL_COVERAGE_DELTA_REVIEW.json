@@ -1,0 +1,170 @@
+{
+  "reviewed_utc": "2026-12-01T03:59:55.513222+00:00",
+  "reviewer": "styles_video_profiles read-only final coverage delta reviewer",
+  "candidate_commit": "a6d77294c02865d8d1f01f035856bee86f5bfec6",
+  "runtime_proof_commit": "e817c3625a73affa02eeeecad8dec812b89df7d6",
+  "verdict": "SCOPED_COVERAGE_DELTA_COHERENT; FINAL_EXACT_SOURCE_CI3_PENDING",
+  "material_unresolved_findings": [],
+  "scope": "Only the final two-file coverage correction,116-file source inventory/hash coherence, role proof, local validation receipts and runtime equivalence. Existing26image review and original runtime checks are reused; no image re-review or test execution.",
+  "source_inventory": {
+    "owned_files": 116,
+    "BUILD_and_CHANGED_path_sets_match": true,
+    "all_current_inventory_and_committed_blob_hashes_match": true,
+    "mismatches": []
+  },
+  "exact_commit_delta": [
+    {
+      "path": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+      "additions": 9,
+      "deletions": 0,
+      "sha256": "8f6a18ea773788fb4ac9ab3c314ba2440c35430a2fbeac875a8a0168cb00f54c"
+    },
+    {
+      "path": "SOURCE/test/visual/basic_plans_capture_test.dart",
+      "additions": 11,
+      "deletions": 0,
+      "sha256": "6c871c0e543e83fb92526e31642e014bd2fe5624f236813526bb80587cf83340"
+    }
+  ],
+  "runtime_equivalence": {
+    "SOURCE_lib_tree_old": "8b54594e652d329c6d9c8a9aab0a4ea6edc981ea",
+    "SOURCE_lib_tree_new": "8b54594e652d329c6d9c8a9aab0a4ea6edc981ea",
+    "identical": true,
+    "exact_commit_delta_contains_only_test_files": true,
+    "runtime_and_line156_capture_suites_unchanged": true,
+    "BUILD_points_to_e817_runtime_proof_and_equivalence_record": true
+  },
+  "role_and_route_proof": {
+    "guardian_ended": "Current shell restore common/seeker sets omit the route; guardianPages includes it. _boundGuardianAction explicitly rejects non-Guardian and stale account/UI/route/tab callbacks before the dispatcher opens guardian_ended. Guardian Basic and One remain required by _routeMatrix.",
+    "held_action": "It remains in guardianOnly and has no Basic exclusion in _routeMatrix. Existing Seekers header guardian_invite dispatches invite through the guarded Guardian callback; invite has no membership gate and opens actual held_action. New test taps this control on tab3 and asserts held_action, Guardian Basic plan and Invite your Seeker title before the strict audit.",
+    "test_preservation": "Diff adds observations within one existing Guardian Basic test. No test block, default opt-in skip condition, capture path, roster, role/account/consent/action guard, viewport/failure threshold, settings list, suite registration or workflow is changed.",
+    "excluded_role_scope": "Only guardian_ended is newly declared inapplicable for Seeker Basic/One; no general role/plan suppression is added."
+  },
+  "validation_receipts": {
+    "python_controls": {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_union_controls.log",
+      "sha256": "78ec46ba52cc1f6981962c6699398001274728cd166bbb5db979cacd89af7888",
+      "passed": 23,
+      "failed": 0,
+      "raw_log_hash_and_OK_checked": true,
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s .github/scripts -p test_zyra_text_audit_proof.py"
+    },
+    "flutter_runs": [
+      {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_basic_routes_final.jsonl",
+        "sha256": "8b43955726c58b7cabec34b8b00a4b1e32307f3908f5daeeb5fc4ee469d7cf56",
+        "passed": 0,
+        "skipped": 5,
+        "failed": 0,
+        "duration_ms": 3076,
+        "done_success": true
+      },
+      {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_invite_strict_final.jsonl",
+        "sha256": "a6cf819c01898fe21cd2d484a82cdc9d805e4e7b855754b7a054b62c4d981265",
+        "passed": 1,
+        "skipped": 0,
+        "failed": 0,
+        "duration_ms": 22012,
+        "done_success": true
+      }
+    ],
+    "focused_strict_report": {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/coverage/INVITE_FOCUSED_STRICT.json",
+      "sha256": "41d1655bbe781f8baa7f60f52022dcabff0acf9afdd4d5672e0548cdc22567d1",
+      "matches_raw_local_report": true,
+      "report_complete": true,
+      "report_only": false,
+      "status": "pass",
+      "whole_app_coverage_credit": false,
+      "focused_viewport_proof": [
+        {
+          "group": "basic_guardian",
+          "route_or_tab": "held_action",
+          "plan": "Guardian Basic",
+          "viewport": "430x932@1.0",
+          "text_frames": 2
+        }
+      ],
+      "coverage_gaps": [],
+      "failures": [],
+      "real_shadows": true,
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub --dart-define=ZYRA_FULL_TEXT_AUDIT=true --dart-define=ZYRA_FOCUSED_TEXT_REPLAY=basic_guardian/held_action/Guardian_Basic test/zyra_clearer_text_contrast_430_test.dart --plain-name 'capture Guardian Basic five current roots, upgrade and locked Network'"
+    },
+    "analyzer": {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_analyzer_ci3.log",
+      "sha256": "57a61ea7acd3fdf66448bda348710584eabca1d3e0a337c157c65cecc778e404",
+      "result": "No issues found",
+      "duration_seconds": 9.4,
+      "raw_log_hash_checked": true
+    }
+  },
+  "evidence_coherence": {
+    "BUILD_and_CHANGED_candidate": "a6d77294c02865d8d1f01f035856bee86f5bfec6",
+    "owned_file_total": 116,
+    "LOCAL_new_followup_names_candidate_and_separate_controls": true,
+    "prior197_and356_receipts": "Measured on e817 and explicitly carried by identical runtime/capture inputs; not rerun or re-added as unique cases in this delta review.",
+    "unchanged_visual_proof": "Master manifests identical; implementation_commit remains e817 and final_proof_commit names a6d772. FullpixelMATCH remainsfalse. No26image review repeated.",
+    "fixed_during_review": "TASK_NOTE stale final10.8s analyzer changed by root to current9.4s; current text and raw analyzer receipt agree.",
+    "release_status": "CI3 run46571907303 is pending per root; requiredCI2 passed on runtime commit e817 is historical evidence, not finalCI3 success. No queue/release completion inferred."
+  },
+  "reviewed_evidence": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/BUILD.json",
+      "sha256": "2bf504800f03857cc1ac9974660a20fba1f1ea239e03135b9a74b25f0dd77bea"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/CHANGED_FILES.json",
+      "sha256": "483ec1de5d38bf4c273ba65eab7c35c4e69bba00b5a425db5d8230df3f9c1c01"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/LOCAL_CHECKS.json",
+      "sha256": "1438e415092b2dd4e23c425512652d6c9d74695029eecb9feb34ea719be45115"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/RUNTIME_EQUIVALENCE.json",
+      "sha256": "026e8e86dcab79f8184b6c6bdf46c64d20589b77bff203029114fb92491de116"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/HANDOVER_2026-12-01.md",
+      "sha256": "b5145dc18a216ac7838055002bd135b2fedbd8e6c8bf9f841d6603d7c5a20173"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/TASK_NOTE_2026-12-01.md",
+      "sha256": "a56203c03675e64a261a6353e649e3733e9b333d5af4cd2dad6a58191bfcb425"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/CI2_UNION_COVERAGE_CORRECTION.json",
+      "sha256": "33439daffa955a74f8f036853aea6b7dda96b5ac8bce0122567e12cf6bc7f747"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/coverage/INVITE_FOCUSED_STRICT.json",
+      "sha256": "41d1655bbe781f8baa7f60f52022dcabff0acf9afdd4d5672e0548cdc22567d1"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/MASTER_COMPARISON.json",
+      "sha256": "9b159b5c663129ec2788d30cd128025a2cb797b74e71344c138e5cca7086011e"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/comparison_manifest.json",
+      "sha256": "9b159b5c663129ec2788d30cd128025a2cb797b74e71344c138e5cca7086011e"
+    }
+  ],
+  "read_only_runtime_role_sources": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "2bb970ff7cf95d5f75fb7e3b8bb80a0bff2ba96fdc1b75e61d1169b1732474e2"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "sha256": "7fb17b8c3fd33f30d1f0624e5abb0df664f3587ffb815ca9cc3c82647a304612"
+    }
+  ],
+  "limits": [
+    "No SDK, tests, local whole-app gate, git writes, product/source/evidence modifications, rerender or new image review by this reviewer. Only this work JSON was written.",
+    "Validation execution belongs to root; conclusions verify supplied raw local receipts and current hashes. Focused report has blank local head/run metadata and is not a hosted receipt.",
+    "Focused430BasicInvite proof does not claim allviewports or wholeappcoverage. Final hostedCI3 owns the complete final-source coverage verdict.",
+    "No product colourgate asserted, no492report-only corpus observations resolved or reclassified, and no native/device/server proof claimed.",
+    "Review is not Founder approval. Scope remains DR-ZYRA-409/Q249."
+  ]
+}

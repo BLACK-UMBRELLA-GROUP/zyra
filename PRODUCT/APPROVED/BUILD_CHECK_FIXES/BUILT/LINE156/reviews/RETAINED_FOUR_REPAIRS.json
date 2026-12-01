@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-12-01T03:16:04.611304+00:00",
+  "scope": "Only the four root-authorized directly obsolete retained tests",
+  "changes": [
+    {
+      "path": "SOURCE/test/guardian_circle_topic_options_test.dart",
+      "sha256": "96e71f818c9e76003fa7e415032bc4e29166b1a5197e6188f3c83c960f37fafe",
+      "old_to_new": "Main Circle now expects visible shared Past without consent; owner/sender binding, messages, Back and negative authorization cases preserved."
+    },
+    {
+      "path": "SOURCE/test/guardian_info_lock3_test.dart",
+      "sha256": "7a8a8de81e0765b52e5049bc97474d24e2b7b4cef70b14e1d1c5ea7ceb3fc53d",
+      "old_to_new": "Main always sees12Past topics even with explicit false grant. Additional Hassan (Yusuf Main) keeps per-person off/on and stale archive revocation. Consent mutation/removal/sanitization now uses Additional Yusuf; Main/default ownership unchanged."
+    },
+    {
+      "path": "SOURCE/test/visual/line137_help_support_capture_test.dart",
+      "sha256": "8d1086c58ca3c7c5ddbee313311803ca77c234dbef5a0cf3ae9d310d2b5b1075",
+      "old_to_new": "Exact full approved PF12 FAQ answer replaces retired uppercase ending-only expectation; uniqueness/category/negative/search checks preserved."
+    },
+    {
+      "path": "SOURCE/test/visual/lock22_v3_empty_states_test.dart",
+      "sha256": "9ec3bdbf86994ac929aba90b4671948e6f4a2147d65093c5546a4d20b99b8e01",
+      "old_to_new": "Ended opens from My ZYRA tab2 into guardian_ended with current nav2, exact empty headline/support and no full-profile/Network action. g23 center360.8\u2192437.0 reflects dedicated nav-visible route, same8pt tolerance; final430PNG ring pixel-center436.83pt measured read-only. All other center metrics and guarded empty routes preserved."
+    }
+  ],
+  "checks": [
+    "git diff --check passed for these four files",
+    "Manual source/fixture review only"
+  ],
+  "not_run": "No SDK, Flutter tests, formatter or git writes. Root owns formatting and replay.",
+  "no_new_skips": true,
+  "no_threshold_waivers": true,
+  "production_source_changes": false
+}

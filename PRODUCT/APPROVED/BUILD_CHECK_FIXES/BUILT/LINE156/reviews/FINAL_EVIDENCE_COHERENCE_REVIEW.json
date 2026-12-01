@@ -1,0 +1,194 @@
+{
+  "reviewed_utc": "2026-12-01T03:32:55.366006+00:00",
+  "reviewer": "styles_video_profiles independent final evidence coherence reread; prior shared-implementation author",
+  "candidate_commit": "e817c3625a73affa02eeeecad8dec812b89df7d6",
+  "head_matches_candidate": true,
+  "scope": "Read-only coherence of final evidence text, inventories, current/committed hashes, local raw receipts, CI1 action proof, strict-audit totals and current named comparison metadata. No source/evidence edits, SDK commands or git writes.",
+  "verdict": "COHERENT_CANDIDATE_EVIDENCE; REQUIRED_EXACT_SOURCE_HOSTED_CI2_PENDING",
+  "material_unresolved_findings": [],
+  "corrected_during_review": [
+    {
+      "id": "CI1_STALE_LOCAL_PENDING_STATUS",
+      "tracking": "DR-ZYRA-409/Q249",
+      "status": "RESOLVED_BY_ROOT_AND_RECHECKED",
+      "detail": "Original CI1 FAILED and64 cases preserved. Top verdict and every case/class now distinguish successful local356-case repair verification from pending hostedCI2; root_verification names exact candidate commit."
+    },
+    {
+      "id": "FINAL_G06_PAIR_METADATA",
+      "tracking": "DR-ZYRA-409/Q249",
+      "status": "RESOLVED_BY_NETWORK_HELPER_AND_RECHECKED",
+      "detail": "Named g06 actual/source/pair and network review hashes now current. Both manifests name candidate e817 and final197-case capture receipt. All26 master/actual/source/pair hash, byte and actual PNG-header dimension checks pass; all visual review reference hashes pass."
+    }
+  ],
+  "checks": {
+    "owned_source": {
+      "files": 114,
+      "build_changed_path_sets_identical": true,
+      "current_hashes_match_both_inventories": true,
+      "current_hashes_match_committed_blobs": true,
+      "commit": "e817c3625a73affa02eeeecad8dec812b89df7d6"
+    },
+    "locked_inputs": {
+      "source_documents": 22,
+      "all_current_hashes_match": true,
+      "fixed_V407_hash_matches": true,
+      "Q249_answer_hash": "Recorded in SOURCE_INPUTS; the answer slice was not independently re-extracted in this final reread."
+    },
+    "final_feature_guard_receipt": {
+      "path": "SOURCE/build/line156_release2_features_guards.jsonl",
+      "sha256": "7b0d6a82c7b4b8856a1ae0db18f8a16f6db352fcafafb27f964bf84c37a12702",
+      "passed": 197,
+      "feature": 70,
+      "guards": 127,
+      "skipped": 0,
+      "failed": 0,
+      "duration_ms": 95894,
+      "suites": 10
+    },
+    "final_ci1_failed_suite_replay": {
+      "path": "SOURCE/build/line156_ci1_failed_suites_replay.jsonl",
+      "sha256": "b4a6b22d7de050bbfadf1e4511e7faa91fc048f0397ec3540ae203f874d948e2",
+      "passed": 356,
+      "existing_skips": 4,
+      "failed": 0,
+      "duration_ms": 35795,
+      "suites": 19,
+      "replayed_suite_set_equals_all_CI1_failed_suites": true
+    },
+    "all_local_receipts": {
+      "count": 8,
+      "hashes_counts_case_lists_durations_done_success_and_zero_error_events_match": true,
+      "phase_separation": "Earlier70/631/history/responsive/spacing/routes receipts remain historical and are not added to final-source totals or treated as unique cases."
+    },
+    "analyzer": {
+      "result": "No issues found",
+      "duration_seconds": 10.8,
+      "hash_matches_raw_log": true,
+      "log": "SOURCE/build/line156_analyzer_ci2.log"
+    },
+    "ci1_action_proof": {
+      "failed_cases": 64,
+      "classes": 18,
+      "failed_suites": 19,
+      "all_case_ids_unique_and_assigned_once": true,
+      "class_case_counts_sum": 64,
+      "auto_waivers": 0,
+      "CI1_remains_failed": true,
+      "local_repair_verification_exact_source": "e817c3625a73affa02eeeecad8dec812b89df7d6"
+    },
+    "strict_raster_audits": {
+      "frames": 137,
+      "text_runs": 1669,
+      "failures": 0,
+      "real_shadow_frames": 137,
+      "every_audit_hash_and_raw_total_matches": true,
+      "original_png_frames": 136,
+      "every_frozen_PNG_hash_matches_current_runtime_capture": true
+    },
+    "named_comparisons": {
+      "count": 26,
+      "manifest_sha256": "04f374cbbcdc55361c7a4044df3f34bc86281741044d202b1b9e76b9e4a9144d",
+      "mirrored_manifest_identical": true,
+      "master_actual_source_pair_and_review_hashes_match": true,
+      "unscaled_original_dimensions": [
+        1290,
+        2796
+      ],
+      "pair_dimensions": [
+        2580,
+        2796
+      ],
+      "candidate_commit_matches": true,
+      "capture_basis_is_final197_log": true,
+      "full_pixel_match_claimed": false,
+      "final_capture_delta": "CI2_CAPTURE_DELTA records7of136 changed frames and1named26 change(g06); other25named pair bytes reported unchanged by generating reviewer."
+    },
+    "text_claims": "HANDOVER/TASK_NOTE/LOCAL_CHECKS use197(70+127),356with4existing skips,137/1669/0 and136 original frames. They distinguish full HTML/native pixel equality from scoped content/state proof; native/fixture/layout differences, no-device proof and server boundary remain explicit."
+  },
+  "expected_pending": {
+    "required_hosted_run": 46568526105,
+    "files_not_yet_present": [
+      "CI_FINAL.json",
+      "QUEUE_UPDATE.json",
+      "SOURCE_RELEASE.json"
+    ],
+    "interpretation": "Expected while exact-source hosted checks are pending. Present-tense final-release references in draft handover/task note must only be published after these receipts are completed; this review does not claim hosted success or queue/release completion."
+  },
+  "reviewed_evidence": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/HANDOVER_2026-12-01.md",
+      "sha256": "1b775d5ed6856ddfd9118d85181facf5b0af554addd34a0fad64dc5f47a2d9d9"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/TASK_NOTE_2026-12-01.md",
+      "sha256": "5df853fa99d850fc3689e74a184448d80fc359fdb7103de3a62b4c56bcc4826f"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/LOCAL_CHECKS.json",
+      "sha256": "96786138be50b220c971c2367fcb8f7a796eee9bae712627f71be36501a7277b"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/BUILD.json",
+      "sha256": "5474d65797a0b1d51aa7011edd4404cc63b028ee62f18ff174b05b152178f2af"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/CHANGED_FILES.json",
+      "sha256": "f24fbb143d557fb3b3cb6acb93472c93d237a3b70641727f048662f21b2dcafe"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/SOURCE_INPUTS.json",
+      "sha256": "b10452219cbb40177a2fe13957f25781e8c1a72d2c23998edac12b545c8ea724"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/CI_RUN1_FAILURES.json",
+      "sha256": "12d65ec8481910c4f12ebd588557c615c22448ea0452e817066a7152470a80e8"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/CI_RUN1_NONBLOCKING_AUDITS.json",
+      "sha256": "dc4015fe78a22b9d6b184261666675deb8d2958e316d537010cf368e2407d02b"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/TEXT_AUDIT.json",
+      "sha256": "8a3bcd96b0a51fce4208bb5ed956433abb8162003319b42e78bab46e8a4dc356"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/MASTER_COMPARISON.json",
+      "sha256": "04f374cbbcdc55361c7a4044df3f34bc86281741044d202b1b9e76b9e4a9144d"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/comparison_manifest.json",
+      "sha256": "04f374cbbcdc55361c7a4044df3f34bc86281741044d202b1b9e76b9e4a9144d"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/CI2_CAPTURE_DELTA.json",
+      "sha256": "8fd5f391215a8e5d4befb1d294af4b9cf64a6181a13e8e83207924d882830ccd"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CI2_SOURCE_REVIEW.json",
+      "sha256": "fe8eabffcaddd9429bb74700bbba3232925088342595cd5701563d42d43e7511"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CI2_IMAGE_READINESS_REVIEW.json",
+      "sha256": "557208b6aa755cfa8dea5baee15d257342cc431678e94e6519b77af4fda26a7f"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/NETWORK_MASTER_REVIEW.json",
+      "sha256": "e0a793c3130d04c15d0f6310c8fcb97075036fb0299dda459d17c153464643c0"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_MASTER_REVIEW.json",
+      "sha256": "7cd9880683edcaec30ebc3bb650addf786eba787d28d4b38589956785bb07e3a"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+      "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+    }
+  ],
+  "limitations": [
+    "No SDK/analyzer/test execution by reviewer; execution conclusions come from verified root-generated logs.",
+    "No independent hosted job query in this review. Required hosted status remains with root and CI_FINAL.",
+    "No rerender, new raster audit, full corpus gate, device/native/signing/install or live/server validation.",
+    "Source inventory hashes were checked for all114 paths against current files and candidate blobs; this is an evidence coherence check, not a fresh full implementation review.",
+    "This review is not Founder approval. Original input approval and written scope limitations remain DR-ZYRA-409/Q249."
+  ]
+}

@@ -1,0 +1,1104 @@
+{
+  "frames": 137,
+  "runs": 1669,
+  "failures": 0,
+  "waivers": [],
+  "audits": [
+    {
+      "path": "captures/audit/fi05_connect__confirm_main_375x812_s1.0_375_812_1.0.json",
+      "sha256": "cad596007dfcd01781071d4036fa72685ab3d8f69f8c1d18c1d990d72fd0e9b8",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/fi05_connect__confirm_main_375x812_s1.3_375_812_1.3.json",
+      "sha256": "068853a658cc38d08c3040c9b65be45a5773e31a0903c6295437458b8cb1a9d7",
+      "runs": 10,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/fi05_connect__confirm_main_430x932_s1.0_430_932_1.0.json",
+      "sha256": "a2e4f532eaac3caecb8bc26e6618efa952a93378fab6d8bf0420b521b373572a",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/fi05_connect__confirm_main_430x932_s1.3_430_932_1.3.json",
+      "sha256": "f98b1cf4c5d0ede0d2a7bbefecf8de2cdddc960218613821f5fc26b2b1d490d1",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/fi06_connect__confirm_needs_approval_375x812_s1.0_375_812_1.0.json",
+      "sha256": "75a712c4b5456099805bff97a4bdcb18d676fe97c90b36be213b67f6acb80dcd",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/fi06_connect__confirm_needs_approval_375x812_s1.3_375_812_1.3.json",
+      "sha256": "674731a5dd004dcfcf6198e5b39aa5530b745664594be63ba16a2125d157c739",
+      "runs": 10,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/fi06_connect__confirm_needs_approval_430x932_s1.0_430_932_1.0.json",
+      "sha256": "b165031b132baff54ed339549bfe8d43422b800359dd517b024c9d6e74ffa7c0",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/fi06_connect__confirm_needs_approval_430x932_s1.3_430_932_1.3.json",
+      "sha256": "38cbc24cc6f13d37337feb442bd4cd19dc1666b2a8a8c15cf70fef3627793725",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g02_375_1.0_375_812_1.0.json",
+      "sha256": "762235f8445b0166029184463178dd45f3d5b32217862737b0f89643bd4c1b7e",
+      "runs": 9,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g02_375_1.3_375_812_1.3.json",
+      "sha256": "3052f43060e60e598a2d8e1755281792a46c209ed262ae680834ce7aaf403012",
+      "runs": 9,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g02_430_1.0_430_932_1.0.json",
+      "sha256": "230f92156810e0c652b42481c582fd472688c81bc3002364ab98b13d4736f27c",
+      "runs": 9,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g02_430_1.3_430_932_1.3.json",
+      "sha256": "d80c880a0eeff219a7f4ef542f041b09c48ec89b575412672999eceff67a9b12",
+      "runs": 9,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g03_375_1.0_375_812_1.0.json",
+      "sha256": "34769bc091255fb28e42411921cd5e8934125097faabec7778e0656c0bf03263",
+      "runs": 9,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g03_375_1.3_375_812_1.3.json",
+      "sha256": "ee1819075babd8085a9c87d108e3511220ae42de9da52680dcd264f0a750f980",
+      "runs": 9,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g03_430_1.0_430_932_1.0.json",
+      "sha256": "2fcd8c7c6ca89cfc1de82093928cc152263f5f5b71bb7b3f1a1f40ddcbd9463f",
+      "runs": 9,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g03_430_1.3_430_932_1.3.json",
+      "sha256": "d636b4a789e6bf09e834fc5a4fceafa7074e6f395e7c085a16afc69233096285",
+      "runs": 9,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g03b_375_1.0_375_812_1.0.json",
+      "sha256": "d38f5c8dc23d4d33239888da0f0c73a082a1beefb2fb40b880d7f76105cd566a",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g03b_375_1.3_375_812_1.3.json",
+      "sha256": "bbc2565e9f2ade14350da3e8668d9e15ff8e91bf27b0aed1f7ebdefa98091ec6",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g03b_430_1.0_430_932_1.0.json",
+      "sha256": "63445de43ff98b6c70ac1a4afd05efa0a0035beb569208664a56ecbcb91eb1b7",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g03b_430_1.3_430_932_1.3.json",
+      "sha256": "0f7b16594a4a0369ff2625c3c44bada1070f2077a218ab381d6bd69c19bc7f98",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g06_network__for_adam_375x812_s1.0_375_812_1.0.json",
+      "sha256": "859ff879cf8d2c45301d94ab25afe6c8c5bcee983083ef9a795213ac6542c472",
+      "runs": 14,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g06_network__for_adam_375x812_s1.3_375_812_1.3.json",
+      "sha256": "956bc5d35db1332b0befa065656ae3273a12e1256cc0533f083c5558fcf8d92f",
+      "runs": 14,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g06_network__for_adam_430x932_s1.0_430_932_1.0.json",
+      "sha256": "77288faf01c00bc433683ec72383661b719faa6dc5ebbd28c897e950bea32dbf",
+      "runs": 14,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g06_network__for_adam_430x932_s1.3_430_932_1.3.json",
+      "sha256": "64cb30f6783d4ca58bf2c892bc103a587e14f17d146805614a3300ae9ffc9aaa",
+      "runs": 14,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g06b_network__photo_2_375x812_s1.0_375_812_1.0.json",
+      "sha256": "3bbb1571acff50f513703c2b07f0509379f516ab84e8ad727a28c756967dad07",
+      "runs": 2,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g06b_network__photo_2_375x812_s1.3_375_812_1.3.json",
+      "sha256": "0b44db4936dc869bcf65ed7f4d40af10787c14c1d751c0fd1b424bc7193924e7",
+      "runs": 2,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g06b_network__photo_2_430x932_s1.0_430_932_1.0.json",
+      "sha256": "3bbb1571acff50f513703c2b07f0509379f516ab84e8ad727a28c756967dad07",
+      "runs": 2,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g06b_network__photo_2_430x932_s1.3_430_932_1.3.json",
+      "sha256": "0b44db4936dc869bcf65ed7f4d40af10787c14c1d751c0fd1b424bc7193924e7",
+      "runs": 2,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g07_introduce_to_adam__confirm_375x812_s1.0_375_812_1.0.json",
+      "sha256": "caff8de05bfb33649dd5228c3ac22c1df06ba1454d3ac78c73b4b857f900042f",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g07_introduce_to_adam__confirm_375x812_s1.3_375_812_1.3.json",
+      "sha256": "b15a43ca8362cb83b76dbe69e6444b99216cee04ae92137e17931ff512d9236a",
+      "runs": 10,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g07_introduce_to_adam__confirm_430x932_s1.0_430_932_1.0.json",
+      "sha256": "4a1082e4b7d3b43369e6c285976d23f766756f99c82c6cc82dc509af514c3f00",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g07_introduce_to_adam__confirm_430x932_s1.3_430_932_1.3.json",
+      "sha256": "e36263320ac481a4960a6358eb66b2120423ba74b4d4954d020433e05b1e06f3",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g10_seekers__list_375_812_1.0.json",
+      "sha256": "9df80c6c3d46e5a1c669ea42fac2ef7c1767c9fc488538797823c4823d5ba925",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g10_seekers__list_375_812_1.3.json",
+      "sha256": "83f4f2e67bde3ef9985a4771ef59aaa5d74b19066afa8f461be4c7da76e0ff41",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g10_seekers__list_430_932_1.0.json",
+      "sha256": "d944f3e806b536785f4c8af2a76abbb1c32bdedd134599cf53818a61c1c658b8",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g10_seekers__list_430_932_1.3.json",
+      "sha256": "7c2414bcd27b74d16f081143bd6e77185c23fc8ede5cc7007e63c5b9655cf437",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g10b_seekers__additional_375_812_1.0.json",
+      "sha256": "f60c573fe71e276e212134cd1a19e11b0fb2ce240f4b3d66a20add9b6db5983a",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g10b_seekers__additional_375_812_1.3.json",
+      "sha256": "efb7c9395e2a9bb431c5b2d50fb19f395504278a030a17a1deb8f308d7b676b0",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g10b_seekers__additional_430_932_1.0.json",
+      "sha256": "f04b648b152872760c556e96005c1def8aef5a2b3de56843a61932379b561532",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g10b_seekers__additional_430_932_1.3.json",
+      "sha256": "1831d7ee034591ad3193eaf32dbb27d87043aab2c9882b432040c5685ccae540",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g23_375_1.0_375_812_1.0.json",
+      "sha256": "1dcfee3364f373a253fcd3fd337a1673bc6704cf0f0c4cc3ffd616a61e64c636",
+      "runs": 3,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g23_375_1.3_375_812_1.3.json",
+      "sha256": "3dfa9183da62d0b17445c45dfde7f2613df0db0e005637155917e45e4a7c049c",
+      "runs": 3,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g23_430_1.0_430_932_1.0.json",
+      "sha256": "88befcd70fb8eb612cb6a086781d04610437a2a13ce08f09da18d3800a6b37f4",
+      "runs": 3,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g23_430_1.3_430_932_1.3.json",
+      "sha256": "b291816f783900b5c5cedd33e4124340e2b4ac1fc3cf51ee2d04c37509d95268",
+      "runs": 3,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g24_375_1.0_375_812_1.0.json",
+      "sha256": "3ffb4c59caaf84e10072676eff58b79c92f5ddc4ac06d436e6b54e157bca2bf5",
+      "runs": 4,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g24_375_1.3_375_812_1.3.json",
+      "sha256": "c64b81158edfb5f904a4bc9e9e40f85341d5b6878dc19f8b51998c98b8aba586",
+      "runs": 4,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g24_430_1.0_430_932_1.0.json",
+      "sha256": "3ffb4c59caaf84e10072676eff58b79c92f5ddc4ac06d436e6b54e157bca2bf5",
+      "runs": 4,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g24_430_1.3_430_932_1.3.json",
+      "sha256": "c64b81158edfb5f904a4bc9e9e40f85341d5b6878dc19f8b51998c98b8aba586",
+      "runs": 4,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/g24_many_rows_last_375_812_1.3.json",
+      "sha256": "6dfa37a8dc665b712b57186e87a3468726b7e3290d8c4a170674912a25b6a0a2",
+      "runs": 15,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc04_seeker__past_footer_proof_375_812_1.0.json",
+      "sha256": "53bdf5af356b268991a94388c72736d59a36e559aac62fdb1d8e7ad446bea628",
+      "runs": 19,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc04_seeker__past_footer_proof_375_812_1.3.json",
+      "sha256": "5044e609885d3ba1fc75a9d8a637b40d4ab4cbe405045cfc658268219309f827",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc04_seeker__past_footer_proof_430_932_1.0.json",
+      "sha256": "6b284560f305d62d8842918b5bb38845472603a86a322691b2839572c63f95dd",
+      "runs": 21,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc04_seeker__past_footer_proof_430_932_1.3.json",
+      "sha256": "2e148d75d71d26f3fd8f7ddead0d5ce7496a5a23d222ae3584d71c05f3078c83",
+      "runs": 21,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc04_seeker__past_list_375_812_1.0.json",
+      "sha256": "7603df6f0d0366a462bbd7bf7da90eff25f071d986c8a5f0595f4fbbeb209e0b",
+      "runs": 20,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc04_seeker__past_list_375_812_1.3.json",
+      "sha256": "e5be594f6c5ff448db5fa91b98a5f2ff275fccdc675b261435ef031adad4a0d7",
+      "runs": 18,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc04_seeker__past_list_430_932_1.0.json",
+      "sha256": "e5f630468d8452bee9a4c9aad68aa9aabcb81757c535b3f44fa8dbe7572c5d6a",
+      "runs": 22,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc04_seeker__past_list_430_932_1.3.json",
+      "sha256": "88fd932366cf2205df66f4f1fffc2841aaf14e17ed478b500a9864732f660486",
+      "runs": 22,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__everyone_sharing_off_375_812_1.0.json",
+      "sha256": "0fcbe8aa718cbe7799b16c324dfcc5bbf206c08d1366ba280a74c6872afee460",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__everyone_sharing_off_375_812_1.3.json",
+      "sha256": "c8034475aaabab310be60783a1ef78999bf12b4c5474486fe634f6a642a226fc",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__everyone_sharing_off_430_932_1.0.json",
+      "sha256": "482b5459f00fceb3cb51addd5bc5f760e47b4e742021f30e0703c68a8d6f98bc",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__everyone_sharing_off_430_932_1.3.json",
+      "sha256": "83bd05d4b493b192e46a04fcf72448e570fe2e8b6167295b6ce33242272fa689",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__main_basic_proof_375_812_1.0.json",
+      "sha256": "61b7ed2e11ea5971d969b7dd203c388d0e314e375ecb9d147e87173df53c011e",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__main_basic_proof_375_812_1.3.json",
+      "sha256": "1d983b4fff8a86131fc1ea32bf3040d0ee8661b0f7e4223c7931986c68e106ad",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__main_basic_proof_430_932_1.0.json",
+      "sha256": "785247ee3608fc507a220c7dc56d7c4ea6ec399e80fee6430571930b1baee528",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__main_basic_proof_430_932_1.3.json",
+      "sha256": "7418e936300d3cde16360784a0cc540183dedcd5340e2b8cefb4044e32cdbe1a",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__past_basic_proof_375_812_1.0.json",
+      "sha256": "3d0cb58c577a42492fa8c837207614caaee76259babae41f8ce5441bf64a59cf",
+      "runs": 20,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__past_basic_proof_375_812_1.3.json",
+      "sha256": "98da6a743b6b3e718c4158226212f4ce35960e72dabbcc2f597bb3c128447cab",
+      "runs": 18,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__past_basic_proof_430_932_1.0.json",
+      "sha256": "d1e8ff2b422b6e2ee1696b934839514210b5837b175bc3eb3ab02d829c590114",
+      "runs": 22,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__past_basic_proof_430_932_1.3.json",
+      "sha256": "55eef2dd71718ff4ccd1944020da3bc53191ffb81714383d3d5b5cd744271c0b",
+      "runs": 22,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__past_main_proof_375_812_1.0.json",
+      "sha256": "be3d5763b77b72bf3d2dcc61cadc229b129a9ca83e86da5be48532244b26546a",
+      "runs": 20,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__past_main_proof_375_812_1.3.json",
+      "sha256": "861425dd5aa54a0429e024e1e7f6343407f979fc2cb1030e368e135819b94335",
+      "runs": 18,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__past_main_proof_430_932_1.0.json",
+      "sha256": "ae033761d98a2c6a4dab1cb7452c70940ec1b9ac33ddab8ad36004f535964eb9",
+      "runs": 22,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc09_guardian__past_main_proof_430_932_1.3.json",
+      "sha256": "dfb9f7a29a3fbdb0e75a38ab389aa10c5fa967659a28622474d8027c0679fc9b",
+      "runs": 22,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc15_guardian_basic__past_not_shared_375_812_1.0.json",
+      "sha256": "d2884eacfa3ed0866b63569f667baace7d9d182e34c702d783dd8e1bd80213b6",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc15_guardian_basic__past_not_shared_375_812_1.3.json",
+      "sha256": "d076be0cd05e3622fa2da4d0c4c8e41002538957399971bd8910781f962c1fd5",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc15_guardian_basic__past_not_shared_430_932_1.0.json",
+      "sha256": "740e436e7f1e9d272642c7797c174dd792ae0e7e1cb643382c39421bad225056",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc15_guardian_basic__past_not_shared_430_932_1.3.json",
+      "sha256": "d076be0cd05e3622fa2da4d0c4c8e41002538957399971bd8910781f962c1fd5",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc15_guardian_one__past_not_shared_proof_375_812_1.0.json",
+      "sha256": "e28499f75161c0dd57b780081e078610f1b551ba61dcd6228fec801bf850f243",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc15_guardian_one__past_not_shared_proof_375_812_1.3.json",
+      "sha256": "3b16101d159732cf07c9acb96f4d8738930571a813dc52a99831e959a9971acc",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc15_guardian_one__past_not_shared_proof_430_932_1.0.json",
+      "sha256": "334067c6360f50b7b08e87a2ce6141d78dcba9e118f5a059fb2fabae9f9c3c19",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gc15_guardian_one__past_not_shared_proof_430_932_1.3.json",
+      "sha256": "3b16101d159732cf07c9acb96f4d8738930571a813dc52a99831e959a9971acc",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gm01_375_1.0_375_812_1.0.json",
+      "sha256": "aaebb96df52f5c21f9253c453f0044e8aa3405be4b13658ce5236e093b280c8f",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gm01_375_1.3_375_812_1.3.json",
+      "sha256": "1640ff69bbaa73455d7824a568399900ee8361b66b02552797a982e1373774c1",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gm01_430_1.0_430_932_1.0.json",
+      "sha256": "aaebb96df52f5c21f9253c453f0044e8aa3405be4b13658ce5236e093b280c8f",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/gm01_430_1.3_430_932_1.3.json",
+      "sha256": "e526cf647843059effdb44e3d9e88dbdf55f286758e666bbbacf5126e4f4ab03",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/k01_card_front__hassan_main_375_812_1.0.json",
+      "sha256": "c7162adfe755bbca8850bf6efcc87347ca98f7cf1e8d8666f207f320042c3c8e",
+      "runs": 21,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/k01_card_front__hassan_main_375_812_1.3.json",
+      "sha256": "5030b60018ad1eff61856b93b8caa6f5c9f5a9c16ce68820dcfbe78b17bc5ed3",
+      "runs": 21,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/k01_card_front__hassan_main_430_932_1.0.json",
+      "sha256": "12f60a165bf7dd7d16d85b99684f83bb239ee9e702a6fd1c37a32802beeee3cc",
+      "runs": 21,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/k01_card_front__hassan_main_430_932_1.3.json",
+      "sha256": "47f2d373fd0188005d7095813dc1ab91d6767e2361168c4a6076afd941f4bc81",
+      "runs": 21,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/k17_basic__card_front_hassan_375_812_1.0.json",
+      "sha256": "90c558f7bf1475a713db79f295ef7b3599c452f8ae609c40ce61a177f3843d37",
+      "runs": 17,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/k17_basic__card_front_hassan_375_812_1.3.json",
+      "sha256": "55b4156d0eb1c7861ef769f36339ef14b13cbeedb9d358a57dd26c2bc5473cea",
+      "runs": 17,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/k17_basic__card_front_hassan_430_932_1.0.json",
+      "sha256": "e7a3ee9fa473148d043c05c518759bcb0cd6f5d43b7345f7eb0b5bea74a0bc73",
+      "runs": 17,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/audit/k17_basic__card_front_hassan_430_932_1.3.json",
+      "sha256": "75857ee506f557e8803dfcacf2ba421a7a7198e8e1b7874121d213a9d55d0e66",
+      "runs": 17,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09_journeys__adam_375_812_1.0.json",
+      "sha256": "02601595ce83c90fb4165751258742dcd497547044a7b0ccaf4f69d762f11bbf",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09_journeys__adam_375_812_1.3.json",
+      "sha256": "fa05250adedee58824943ec9fe849cc04608e2f2838a233eb130077872a2488b",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09_journeys__adam_430_932_1.0.json",
+      "sha256": "be81a45beddacb77e98d9ba45918710c1302d8ba962570cf0b2c2d5abc78cf44",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09_journeys__adam_430_932_1.3.json",
+      "sha256": "b9ad6b81ca2a7ab733ccb2e94e7d5399d9bab2663a8e4c6904357ef330560bee",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09b_journeys__adam_paused_375_812_1.0.json",
+      "sha256": "15a87d66f9ebaf101819a78217cca775f2fc28bed1edb644360c61f9cd553616",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09b_journeys__adam_paused_375_812_1.3.json",
+      "sha256": "84f8668df3800454a91af3ee22bb54c672122ad27f138f561558b70e252d225a",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09b_journeys__adam_paused_430_932_1.0.json",
+      "sha256": "e5510466a3ae3a54e56524d9ba6fe8e59734b2041636957c3962df3ddc75f93f",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09b_journeys__adam_paused_430_932_1.3.json",
+      "sha256": "aeb6639ab4adc70aaf22792e703c66327dda5d8790eb17a4122a6190afee4af4",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09c_journeys__adam_guardian_basic_375_812_1.0.json",
+      "sha256": "60a5f843db25c78bfa11005790060fdbc5f714e3cb8d867c980e874bbb8451e3",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09c_journeys__adam_guardian_basic_375_812_1.3.json",
+      "sha256": "03e2e8f74e0570d8a00a0ff4727407c44293cd716baafea96369a79808ca6ce5",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09c_journeys__adam_guardian_basic_430_932_1.0.json",
+      "sha256": "377874ada3ace476904ac44514fda5a6e9232dddb35de81f638e52a24739f2ee",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/g09c_journeys__adam_guardian_basic_430_932_1.3.json",
+      "sha256": "453926a848cc17cdbf53d5cccbe70d47f536a77d864bb68df9fe86261009f626",
+      "runs": 6,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm01_family_review_375_812_1.0.json",
+      "sha256": "eaa04c211f7a15ba676c15db1c5848f778cf5287b15a8408ac41d323d32f7308",
+      "runs": 9,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm01_family_review_375_812_1.3.json",
+      "sha256": "bf43931bb044d984465b37c0e5b8d6fb18321759488ca2f9a6de7e13ed32024a",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm01_family_review_430_932_1.0.json",
+      "sha256": "911970ec738a7e5e7221b5777712c60af58682ee3914de8b127a0e96f03a99d1",
+      "runs": 19,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm01_family_review_430_932_1.3.json",
+      "sha256": "8fcd744929adc56720ba424987977a9cb7bb45e707ca687649df3d66f85c890f",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm02_connect_request_375_812_1.0.json",
+      "sha256": "2b2eff86798dff904dc2710668de6159bb931ebfaa75089969b1ba5d63a2bbc3",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm02_connect_request_375_812_1.3.json",
+      "sha256": "8cabbb7f79a89746538940174d0405d521becd8c410b7668a75dba9bfccc6d64",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm02_connect_request_430_932_1.0.json",
+      "sha256": "eb033d3ff8cdeb315b44d096f503ad9a6d10af36b71c9bbfcf848e94007073b7",
+      "runs": 18,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm02_connect_request_430_932_1.3.json",
+      "sha256": "e56d93968de9fbc232d1cb9d0c7d67990c03403f7c4aa11224d0fdc07f37c5c5",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm03_review_paused_375_812_1.0.json",
+      "sha256": "43800ff47bf9bf3b64401c2322d6d3893aded03ba17e698ca027b72fda89db1a",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm03_review_paused_375_812_1.3.json",
+      "sha256": "137de4992bfb621cdf30db7235fe4987e1ce9f27e7a9e380c71773d92e701cde",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm03_review_paused_430_932_1.0.json",
+      "sha256": "7be8434a383bd7f931131819a472705a8ac5b891096e5c2eb943e3fa65559706",
+      "runs": 18,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm03_review_paused_430_932_1.3.json",
+      "sha256": "a05eec2345a9802c57cbb4fed7d9e8488a2aaca9a8598e221816fcd4bb37e3ff",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm04_all_caught_up_375_812_1.0.json",
+      "sha256": "6b07079265826d9014640c2f3d5b34e2c0e6d29adbb7e7822de8af4bb1926316",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm04_all_caught_up_375_812_1.3.json",
+      "sha256": "557628fa7df645a3088d894d774ad1dc8f15d5dc5f3a47d20caa90a1ae65aeab",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm04_all_caught_up_430_932_1.0.json",
+      "sha256": "980f0c9619babdd688af0ee73556401eff1fc5968a0bd921292c4481664a6f7a",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm04_all_caught_up_430_932_1.3.json",
+      "sha256": "4bbfd6f1e5945f02d6d13f387b0f706f0e5490051728a1d69ec4465be819ff40",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm05_guardian_basic_375_812_1.0.json",
+      "sha256": "9a59ad73efd6968663bf5681c6c6617562390cefad316b493ff8e28d93e9bc57",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm05_guardian_basic_375_812_1.3.json",
+      "sha256": "bbbfc78395f9dbf6e603eb3894862116243453c0a68b97a8b4e1fd92f3f36860",
+      "runs": 12,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm05_guardian_basic_430_932_1.0.json",
+      "sha256": "89decf80fba29738da1936423f7188afdfad7bdbb34c2c4a0150f75761847a31",
+      "runs": 19,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/gm05_guardian_basic_430_932_1.3.json",
+      "sha256": "b60d38caea25a2feba166856a400b17fd3d2e15b561138a635b86d133f4571d6",
+      "runs": 17,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/journey_pf18_375_812_1.0.json",
+      "sha256": "b730075a6d8965937ca2da71f0f2c2daa183ee1551db060bb51708704675ce97",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/journey_pf18_375_812_1.3.json",
+      "sha256": "5b1517fc7b888ed53db1cca6bc6bf86544c975ac7e37ef62909163bddb2b9370",
+      "runs": 10,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/journey_pf18_430_932_1.0.json",
+      "sha256": "75b71dc4bd424431885d30476e37b83ddd43d712997830432ba36995bffa62a2",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/journey_pf18_430_932_1.3.json",
+      "sha256": "1f5bd0e07516336739411df647f417c3c6643bee6a0b41bccfae2f91949341c0",
+      "runs": 11,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/profiles_pf18_375_812_1.0.json",
+      "sha256": "dbb29635fbbba63f7e36819039a6fde7fd7358c931fb3e547d5b4184477a3e78",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/profiles_pf18_375_812_1.3.json",
+      "sha256": "de76b7fa9a4557f24e0fe6b8c6e6c10e7cd4741ac72741b1e254a1577be1b34b",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/profiles_pf18_430_932_1.0.json",
+      "sha256": "34152fc6e652bf5c0609dc986e27bc0b54e4093ce983766f26cb60fb8998038d",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/profiles_pf18_430_932_1.3.json",
+      "sha256": "4fc6c22649dca54b6adb2023b726b3df0be7becdc31a1d6e8472d8ae9d2ca30d",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/profiles_tab__options_bar_375_812_1.0.json",
+      "sha256": "dbb29635fbbba63f7e36819039a6fde7fd7358c931fb3e547d5b4184477a3e78",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/profiles_tab__options_bar_375_812_1.3.json",
+      "sha256": "de76b7fa9a4557f24e0fe6b8c6e6c10e7cd4741ac72741b1e254a1577be1b34b",
+      "runs": 13,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/profiles_tab__options_bar_430_932_1.0.json",
+      "sha256": "34152fc6e652bf5c0609dc986e27bc0b54e4093ce983766f26cb60fb8998038d",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    },
+    {
+      "path": "captures/companion/audit/profiles_tab__options_bar_430_932_1.3.json",
+      "sha256": "4fc6c22649dca54b6adb2023b726b3df0be7becdc31a1d6e8472d8ae9d2ca30d",
+      "runs": 16,
+      "failures": [],
+      "real_shadows": true,
+      "raster_pixel_ratio": 1
+    }
+  ]
+}

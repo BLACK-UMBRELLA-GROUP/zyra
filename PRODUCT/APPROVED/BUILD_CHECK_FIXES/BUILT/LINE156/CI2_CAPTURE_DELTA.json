@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-12-01T03:26:28.035224+00:00",
+  "basis": "Root authorized after197pass final capture run completed; read-only SHA256 comparison of136PNGrelative paths.",
+  "current_count": 136,
+  "frozen_count": 136,
+  "paths_identical": true,
+  "unchanged_count": 129,
+  "changed_count": 7,
+  "changed_frames": [
+    {
+      "relative_path": "companion/journey_pf18_375x812_s1.0.png",
+      "current_sha256": "1b33b2d48450488fa525e03db9c65498090fa9797ec9954631adf17113d35ed0",
+      "frozen_sha256": "16539d268642167d44c47ba0580010adc22ec694a9d83340dfa1a18f3e8781d7"
+    },
+    {
+      "relative_path": "companion/journey_pf18_430x932_s1.0.png",
+      "current_sha256": "ea260c478ddeb9b5aaa79a22dd25434de63283810da94f9f61bfde84dc2881ba",
+      "frozen_sha256": "200f5eef9078754cc3d35afb76ae7eb46cef89a0c69f4329eb0e5109c6cfaa26"
+    },
+    {
+      "relative_path": "companion/journey_pf18_430x932_s1.3.png",
+      "current_sha256": "4882c4e56b5b1eb2a3d044c8da2258db4c724a379776e8cf55a10bcb747e3c05",
+      "frozen_sha256": "1ac08d44825292238e2b8254c0dc65a3963f3f3b1d65ead7b9f23a70b92a6629"
+    },
+    {
+      "relative_path": "network_routes/g06_network__for_adam_375x812_s1.0.png",
+      "current_sha256": "7a42dfb71f064478d44c08422c3dcbcbacbfc31bfda25140c107c9522337f969",
+      "frozen_sha256": "3cfa7a9f84b789dfaf80f953e361ed81100da661851154842db1b84a906d041d"
+    },
+    {
+      "relative_path": "network_routes/g06_network__for_adam_375x812_s1.3.png",
+      "current_sha256": "3ad6bd3955abd3786055927816950bc72d7005929e6c7b8bf3f65713ba2f7211",
+      "frozen_sha256": "ab10961cf599e0c49e912a1cf48eebe9e9d611bf06dc849f3c44de6e762812c0"
+    },
+    {
+      "relative_path": "network_routes/g06_network__for_adam_430x932_s1.0.png",
+      "current_sha256": "44ba99b311e382650a8d1e222684eec71f1de9c3a52ae9cb710f9d311911ad0d",
+      "frozen_sha256": "21c188d4285da38ba1d33b30466acda9157a86187c2bfedfcf352a5b7aa1c268"
+    },
+    {
+      "relative_path": "network_routes/g06_network__for_adam_430x932_s1.3.png",
+      "current_sha256": "ced47c21be336cea2935bc1b2ff9bdb71c459ccead96472591784c71b1427a89",
+      "frozen_sha256": "a54ebeb60c3ea175f6aaaae047ee28b57bb3a23ef5462c1f69ffce05d6e74cab"
+    }
+  ],
+  "changed_named26": [
+    "g06_network__for_adam"
+  ],
+  "unchanged_named26_count": 25,
+  "evidence_not_replaced_by_this_check": true
+}

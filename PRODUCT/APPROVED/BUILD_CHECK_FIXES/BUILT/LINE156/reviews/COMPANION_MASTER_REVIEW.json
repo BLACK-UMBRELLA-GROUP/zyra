@@ -1,0 +1,764 @@
+{
+  "reviewer": "guardian_cards_circle independent visual review",
+  "created_utc": "2026-12-01T02:55:55.932490+00:00",
+  "scope": "Fourteen remaining named locked masters at logical 430x932, text scale 1.0; no Batch3 design changes.",
+  "status": "COMPLETE_SCOPED_REVIEW_WITH_DIFFERENCES",
+  "full_pixel_match_claimed": false,
+  "method": "Direct tools.view_image inspection of each master-left/build-right comparison; metadata/hash verification from current local originals. No SDK, app source edits or git writes.",
+  "allowed_differences": [
+    "PF17 replaces old solid gold default buttons with ivory shared buttons while preserving selected/sent gold states.",
+    "PF18 moves ONE below the name.",
+    "Q249 retains real navigation with My ZYRA current on request/history routes even where the master omits it."
+  ],
+  "global_visible_differences": [
+    "Actual Flutter/native glyph shapes, text metrics, surface shadows and some vertical spacing differ from the rendered prototype masters. These are recorded as visible differences and do not constitute a pixel MATCH."
+  ],
+  "missing_captures": [],
+  "blocking_scoped_visual_findings": [],
+  "findings_disposition": "Visible fixture/layout limits are recorded per image for parent line156/Q249 evidence; no additional design or broad pixel matching is asserted.",
+  "scroll_clearance_review": {
+    "source": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart",
+    "source_lines": [
+      619,
+      877
+    ],
+    "checks": "Guardian My ZYRA uses five tiles arranged 3+2 with equal widths and 8pt gaps; test jumps to the actual outer scroll end before measuring quickLast bottom against navigation; lower-row clearance >=15pt.",
+    "receipt": "Successful retained release log read directly; parent owns final per-test count and release documentation."
+  },
+  "proof_logs": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_retained_release.jsonl",
+      "sha256": "72398d62771d5baabf350b7bb9a416afa6ee1a22ac86384125e0383196c215ca",
+      "done_success": true,
+      "error_events": 0
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_release_features.jsonl",
+      "sha256": "8b4ae376ac5e197a8e36042f1406a2fe336d45578d5bec459b6a65e5b7eb5562",
+      "done_success": true,
+      "error_events": 0
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156_history_release.jsonl",
+      "sha256": "f0e87f7800174fa4b522223b3c5bd9b334f0b55d32feb2e04a86d69098f80122",
+      "done_success": true,
+      "error_events": 0
+    }
+  ],
+  "strict_normal_audit_receipts": [
+    {
+      "name": "g09_journeys__adam",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/audit/g09_journeys__adam_430_932_1.0.json",
+      "sha256": "be81a45beddacb77e98d9ba45918710c1302d8ba962570cf0b2c2d5abc78cf44",
+      "real_shadows": true,
+      "failure_count": 0
+    },
+    {
+      "name": "g09b_journeys__adam_paused",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/audit/g09b_journeys__adam_paused_430_932_1.0.json",
+      "sha256": "e5510466a3ae3a54e56524d9ba6fe8e59734b2041636957c3962df3ddc75f93f",
+      "real_shadows": true,
+      "failure_count": 0
+    },
+    {
+      "name": "g09c_journeys__adam_guardian_basic",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/audit/g09c_journeys__adam_guardian_basic_430_932_1.0.json",
+      "sha256": "377874ada3ace476904ac44514fda5a6e9232dddb35de81f638e52a24739f2ee",
+      "real_shadows": true,
+      "failure_count": 0
+    },
+    {
+      "name": "gm01_family_review",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/audit/gm01_family_review_430_932_1.0.json",
+      "sha256": "911970ec738a7e5e7221b5777712c60af58682ee3914de8b127a0e96f03a99d1",
+      "real_shadows": true,
+      "failure_count": 0
+    },
+    {
+      "name": "gm02_connect_request",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/audit/gm02_connect_request_430_932_1.0.json",
+      "sha256": "eb033d3ff8cdeb315b44d096f503ad9a6d10af36b71c9bbfcf848e94007073b7",
+      "real_shadows": true,
+      "failure_count": 0
+    },
+    {
+      "name": "gm03_review_paused",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/audit/gm03_review_paused_430_932_1.0.json",
+      "sha256": "7be8434a383bd7f931131819a472705a8ac5b891096e5c2eb943e3fa65559706",
+      "real_shadows": true,
+      "failure_count": 0
+    },
+    {
+      "name": "gm04_all_caught_up",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/audit/gm04_all_caught_up_430_932_1.0.json",
+      "sha256": "980f0c9619babdd688af0ee73556401eff1fc5968a0bd921292c4481664a6f7a",
+      "real_shadows": true,
+      "failure_count": 0
+    },
+    {
+      "name": "gm05_guardian_basic",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/audit/gm05_guardian_basic_430_932_1.0.json",
+      "sha256": "89decf80fba29738da1936423f7188afdfad7bdbb34c2c4a0150f75761847a31",
+      "real_shadows": true,
+      "failure_count": 0
+    },
+    {
+      "name": "profiles_tab__options_bar",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/audit/profiles_tab__options_bar_430_932_1.0.json",
+      "sha256": "34152fc6e652bf5c0609dc986e27bc0b54e4093ce983766f26cb60fb8998038d",
+      "real_shadows": true,
+      "failure_count": 0
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "g02_journey_requests__received",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g02_journey_requests__received.png",
+        "sha256": "b87e9d4a02c2a2806060e19d77df0fe8b1151533c305c86da7de2f5a8fd8c3a9",
+        "bytes": 1159842,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/screens/g02_430_1.0.png",
+        "sha256": "3b550f741f5c671c731c2a54d26cf1aeb9b3b2208de2d82655c906624e0dd102",
+        "bytes": 474434,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g02_journey_requests__received__master_left__build_right.png",
+        "sha256": "9a0d2a53858e71eada57fcfa5357801cd65825ae43418b92c1ead3a2828b7d61",
+        "bytes": 877038,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Exactly Received, Sent and Past tabs appear; Received has the gold selection outline.",
+        "The Adam pill has no arrow, and the title/menu row has no chat button.",
+        "Populated Amira Rahman, 28 \u00b7 Manchester, Journey request to Adam row and exact Main Guardian note match the master content.",
+        "Real My ZYRA navigation is current, as Q249 requires; no row or note text is clipped."
+      ],
+      "differences": [
+        "Actual inactive tabs and Adam pill have darker surface shading, stronger outer shadows and opaque darker labels compared with master.",
+        "Native text strokes, avatar silhouette rendering and small vertical offsets differ.",
+        "The master omits navigation; actual includes the approved real My ZYRA navigation."
+      ],
+      "limits": [
+        "The actual final populated fixture supersedes the earlier empty Received capture; only the final pair hashes are recorded."
+      ]
+    },
+    {
+      "name": "g03_journey_requests__sent",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g03_journey_requests__sent.png",
+        "sha256": "d70256b4436da9381e7914c3d0f2bcc644e888a24adbbfe8f97d85fc6a135c46",
+        "bytes": 1160072,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/screens/g03_430_1.0.png",
+        "sha256": "7035b8846a2a12a525d5117864d224b05b9b05ca0bd21467c3c088aeec39551c",
+        "bytes": 474627,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g03_journey_requests__sent__master_left__build_right.png",
+        "sha256": "e60351225f50e0c5308102bc5c968859814fea5c8fb917968b3e438b861d9a01",
+        "bytes": 878539,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Exactly Received, Sent and Past tabs appear; Sent has the gold selection outline.",
+        "Static Adam pill has no arrow; Main Guardian note is exact.",
+        "A populated row shows Adam is waiting for a response; real My ZYRA navigation is current.",
+        "All name, age/location, status and note words are whole."
+      ],
+      "differences": [
+        "Actual canonical fixture is Noor Patel, 25 \u00b7 Nottingham, with a pink placeholder; master is Sara Ahmed, 27 \u00b7 Birmingham, with a green placeholder.",
+        "Actual inactive tabs and Adam pill have darker surface shading, stronger shadows and opaque darker labels; text/avatar rendering differs.",
+        "The master omits navigation; actual includes the approved real My ZYRA navigation."
+      ],
+      "limits": [
+        "Canonical Noor demonstrates the same Sent row structure/status; it does not reproduce the master's member image/data. Sara remains the independent completed-Journey fixture."
+      ]
+    },
+    {
+      "name": "g03b_journey_requests__past",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g03b_journey_requests__past.png",
+        "sha256": "122df1996225eecbf5966fc8c9aae07529101ad2e0a8c3e92308b6191c295787",
+        "bytes": 1128775,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/screens/g03b_430_1.0.png",
+        "sha256": "fdb1683763b7fd345686ff236575aa59ae1c596614caa66fc23f9956c05daa2a",
+        "bytes": 525920,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g03b_journey_requests__past__master_left__build_right.png",
+        "sha256": "87d008f26aff4ff5261d3b7fca97db513ef527b3c8e9b8111a6aefe3371622ef",
+        "bytes": 996254,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Exactly Received, Sent and Past tabs appear; Past has the gold selection outline and Adam remains a static arrow-free pill.",
+        "Both master outcomes are present: Maryam Hussain, Received 20 Oct, Adam declined; Aisha Khan, Sent 12 Oct, Not taken up.",
+        "Exact Main Guardian note follows the two rows; real My ZYRA navigation is current.",
+        "Both rows and note are fully visible, with no clipped words or row arrows/actions."
+      ],
+      "differences": [
+        "Actual Past cards are taller, with larger avatars/names, more vertical separation between date/status lines and a lower second row/note than the master.",
+        "Actual inactive tabs and Adam pill use darker surface shading, stronger shadows and opaque darker labels.",
+        "The master omits navigation; actual includes the approved real My ZYRA navigation."
+      ],
+      "limits": [
+        "The final two-outcome fixture supersedes the earlier one-row Aisha capture; row geometry remains a recorded visual difference, not a pixel MATCH."
+      ]
+    },
+    {
+      "name": "g23_ended_journeys__empty",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g23_ended_journeys__empty.png",
+        "sha256": "d66b86da5c89d04199d6b6f28fd2745f1ad12332758680045b602dadfe685020",
+        "bytes": 1100114,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/screens/g23_430_1.0.png",
+        "sha256": "8c21e13a9684f9d7bf260a23734ed37d9cd7bde2cd82901548c070670f4982ef",
+        "bytes": 314421,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g23_ended_journeys__empty__master_left__build_right.png",
+        "sha256": "4e18573abbf01e77d83a061b1dfd4fa96719c4721072fdec1034c2862418b3d0",
+        "bytes": 559141,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Correct Ended Journeys title, history motif, exact empty headline and supporting sentence.",
+        "Real five-icon navigation is present with My ZYRA current, as Q249 requires.",
+        "No avatars, member details, arrows or clipped text appear."
+      ],
+      "differences": [
+        "The actual empty group sits visibly lower than the master; its circle is larger and its history glyph has a different shape/stroke.",
+        "The master omits navigation; actual supplies the approved real My ZYRA navigation."
+      ],
+      "limits": []
+    },
+    {
+      "name": "g24_ended_journeys__list",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g24_ended_journeys__list.png",
+        "sha256": "b4ed036ad2b0ef592322946ce69f598f105f07b8286b472e8462aa94eb0354b7",
+        "bytes": 1012014,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/screens/g24_430_1.0.png",
+        "sha256": "cfc6880342ffd1591f7f683ac5a9febb42e64f8b11fc005989c1901d2ce826d1",
+        "bytes": 314872,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g24_ended_journeys__list__master_left__build_right.png",
+        "sha256": "433dcf55bca55213aec124e1b2d4f464c62974c12c4fce6e776671b98745288a",
+        "bytes": 641000,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Summary-only row uses first names, dates and Journey ended status; no photo, biography, arrow or action is visible.",
+        "Real navigation marks My ZYRA current.",
+        "All displayed row text is whole and clear of navigation."
+      ],
+      "differences": [
+        "Actual has one Adam & Sara row dated 1 Dec\u20131 Dec 2026; master has Adam & Zainab and Adam & Hana with older dates.",
+        "Actual row is taller and uses a larger/heavier name treatment; icon stroke, date positioning and shadow differ.",
+        "The master omits navigation; actual supplies the approved real My ZYRA navigation."
+      ],
+      "limits": [
+        "This single-record frame cannot visually establish multi-record sorting or long-list clearance; focused actual-history tests separately cover seven records and the final row above navigation."
+      ]
+    },
+    {
+      "name": "g09_journeys__adam",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09_journeys__adam.png",
+        "sha256": "81b6e79ca385a63f603d0323f32f226b5b3cacf8114b02de0516d8f29fd47255",
+        "bytes": 830342,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/g09_journeys__adam_430x932_s1.0.png",
+        "sha256": "a10b9d0a6359c25a2c9321f95ad2499c614de549c39b1a8bc1bd12b16f82df6d",
+        "bytes": 430102,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g09_journeys__adam__master_left__build_right.png",
+        "sha256": "875f82bdd3be84ba96495b6b31231b54290b277a5023c4264ecaaabb86cd258c",
+        "bytes": 1204614,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Stage 4 of 8 \u00b7 Family Review, Adam & Sara, Sara full name/age/location, Main Guardian \u00b7 View and Chat, and Open Journey are present.",
+        "The full photo card remains; no Ended Journeys row appears.",
+        "The card rests above the real navigation, with Journeys current and a named Adam selector.",
+        "No words are clipped."
+      ],
+      "differences": [
+        "Actual card begins about 10 logical pixels lower and ends about 11 higher than master; navigation is also about 10 pixels higher.",
+        "The placeholder silhouette and gradient are sharper/differently cropped.",
+        "Stage/detail typography has heavier strokes and different tracking; the lower text/action block sits higher.",
+        "Actual selector/menu and navigation icon shapes/surface treatment differ; the unselected My ZYRA icon is gold in actual versus muted in master."
+      ],
+      "limits": [
+        "Placeholder photo is fixture evidence, not a real-member image comparison."
+      ]
+    },
+    {
+      "name": "g09b_journeys__adam_paused",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09b_journeys__adam_paused.png",
+        "sha256": "dd6d3cf3a47be77903eb3952910d2994c36a219a2aa2c3f770ffdb5820ce11fe",
+        "bytes": 831489,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/g09b_journeys__adam_paused_430x932_s1.0.png",
+        "sha256": "ca5fa685cfec62cef499d9f7d475029e603c887c1fcc887e837a819672417e68",
+        "bytes": 430810,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g09b_journeys__adam_paused__master_left__build_right.png",
+        "sha256": "eb9077723276276de62a2165bd01ef177a160c191804f59d58d8411b721f6315",
+        "bytes": 1205315,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Stage 4 of 8 \u00b7 Paused by family is visible with Adam & Sara and Main Guardian \u00b7 View and Chat.",
+        "Full photo card and Open Journey remain; no Ended Journeys row appears.",
+        "Journeys is current in real navigation; all text is whole."
+      ],
+      "differences": [
+        "Same card/navigation vertical offsets, sharper placeholder crop, heavier stage/detail text, selector surface and icon differences as g09."
+      ],
+      "limits": [
+        "Placeholder photo is fixture evidence, not a real-member image comparison."
+      ]
+    },
+    {
+      "name": "g09c_journeys__adam_guardian_basic",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g09c_journeys__adam_guardian_basic.png",
+        "sha256": "58979629b866ee49ebdc2ab4227f78d2b058d46db10cbc7af050d1c64417a544",
+        "bytes": 827669,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/g09c_journeys__adam_guardian_basic_430x932_s1.0.png",
+        "sha256": "ba61950993c039bc552562349a8e96aee980144959c0baf5eebdf794dd291751",
+        "bytes": 427333,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/g09c_journeys__adam_guardian_basic__master_left__build_right.png",
+        "sha256": "84b9f8c39e10288db3a50fa46d41ffac372a74ff8c9a92c6c4edb5c24250453e",
+        "bytes": 1201630,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Stage 4 of 8 \u00b7 Family Review and Main Guardian \u00b7 View only are visible for Basic.",
+        "Full photo card and Open Journey remain; no Ended Journeys row appears.",
+        "Journeys is current in real navigation; all text is whole."
+      ],
+      "differences": [
+        "Same card/navigation vertical offsets, sharper placeholder crop, heavier stage/detail text, selector surface and icon differences as g09."
+      ],
+      "limits": [
+        "The screenshot establishes the Basic label/state; action authorization is separately covered by runtime tests."
+      ]
+    },
+    {
+      "name": "gm01_family_review",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/MY_ZYRA/MASTERS/gm01_family_review.png",
+        "sha256": "cb830aa94e98a9e54962240209415b5fae926d63c08448217c32c7a7f81951a9",
+        "bytes": 1222345,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/gm01_family_review_430x932_s1.0.png",
+        "sha256": "194eaebe2728d1412c2aba791331b1b005d70a79bc7f05811e553fffa1706254",
+        "bytes": 628138,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gm01_family_review__master_left__build_right.png",
+        "sha256": "3824a567a8e586d799b66be92feb16f0e5cd995423789ea172d280f4215acf63",
+        "bytes": 1237027,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Correct greeting, two-item indicator, Needs you \u00b7 1 of 2, Family Review for Adam and Sara, review explanation, Continue and Pause.",
+        "Five quick-access tiles appear in three then two equal-width columns, with Adam and Yusuf status pills.",
+        "My ZYRA is current; every label and count is readable without truncation.",
+        "Continue uses the PF17-approved ivory default button instead of the older solid gold master."
+      ],
+      "differences": [
+        "Actual body paragraph wraps to four lines versus three; actual Journey requests tile label wraps to two lines versus one.",
+        "Actual Ended Journeys count is None versus master 2 ended because actual history projection has no eligible completed record in this fixture.",
+        "Actual hero/status/tiles use different vertical spacing, heavier native icon strokes and stronger/different shadows.",
+        "At the initial actual scroll position, the bottom row tile chrome extends behind the navigation; labels/counts remain visible. Master shows the entire row above navigation."
+      ],
+      "limits": [
+        "Initial capture is not end-of-scroll evidence. Retained LOCK24 tests separately jump to actual outer maximum and require the last quick-access surface to clear navigation by at least 15 logical pixels."
+      ]
+    },
+    {
+      "name": "gm02_connect_request",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/MY_ZYRA/MASTERS/gm02_connect_request.png",
+        "sha256": "fffbe2c50b9362c4ea7f265eaf278b46eb764263152e1adec4196108ac1f6a62",
+        "bytes": 1173569,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/gm02_connect_request_430x932_s1.0.png",
+        "sha256": "2845fdf9d9541ec81f75a5d8ecab7b94ffe9b2fcc1c62ce7c46bae3608f69270",
+        "bytes": 586469,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gm02_connect_request__master_left__build_right.png",
+        "sha256": "b70b1884b703c0188fd9f8235c9384a52d2dd83d76c4103fe1390b11a158f5af",
+        "bytes": 1169312,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Correct second item indicator, Needs you \u00b7 2 of 2, Adam \u00b7 Connect with Guardian, Noor Main Guardian request wording and View request action.",
+        "Five quick-access tiles retain three-plus-two layout, status pills and current My ZYRA navigation.",
+        "All tile surfaces and text are visible above navigation.",
+        "View request uses PF17-approved ivory default button."
+      ],
+      "differences": [
+        "Actual Ended Journeys is None rather than master 2 ended.",
+        "Journey requests wraps to two lines versus one.",
+        "The title/hero/status/tiles have different vertical spacing; glyph shapes and shadows differ."
+      ],
+      "limits": [
+        "The review is scoped to this reachable existing preview fixture, not the master history data."
+      ]
+    },
+    {
+      "name": "gm03_review_paused",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/MY_ZYRA/MASTERS/gm03_review_paused.png",
+        "sha256": "935f958d039d305fd2d70ba0ab9ebb3c43ab9174213e0fadc562e92a8bcbac4a",
+        "bytes": 1219009,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/gm03_review_paused_430x932_s1.0.png",
+        "sha256": "9b401b380f4afae52114850a2d43d1f7418e40fb5813fdbf1775a4affcf8701c",
+        "bytes": 629157,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gm03_review_paused__master_left__build_right.png",
+        "sha256": "74a0f87ad7bcb9be00357b1c28f0f48df6e01623605287a39294d44916a49570",
+        "bytes": 1229454,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Family Review for Adam and Sara, exact paused explanation, Reopen review and Adam \u00b7 Paused by family are present.",
+        "Five quick-access tiles retain three-plus-two layout and My ZYRA current navigation.",
+        "No text is clipped; all tile surfaces are above navigation.",
+        "Reopen review uses PF17-approved ivory default button."
+      ],
+      "differences": [
+        "Actual contains one focus dot and Needs you without 1 of 2; master has two dots and Needs you \u00b7 1 of 2.",
+        "Actual Connect tile says 0 seen today versus master 1 new; Notifications is 1 new versus 2 new; Ended Journeys is None versus 2 ended.",
+        "Actual hero/status/tiles are higher than the corresponding master positions; Journey requests wraps and icon strokes/shadows differ."
+      ],
+      "limits": [
+        "Existing paused preview fixture has different pending activity/counts from the master; this is not a full-content or pixel match."
+      ]
+    },
+    {
+      "name": "gm04_all_caught_up",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/MY_ZYRA/MASTERS/gm04_all_caught_up.png",
+        "sha256": "72457405217a27875bfbd3cc4e5ebd4f26e48bd1f7e5c2504f62b6e9845d1a82",
+        "bytes": 1117431,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/gm04_all_caught_up_430x932_s1.0.png",
+        "sha256": "d02f1294b596681308c2c68ba2fd7ee6b43e81fff0cf5e09f8aec1fd9e6806eb",
+        "bytes": 545880,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gm04_all_caught_up__master_left__build_right.png",
+        "sha256": "94ef3cadac73906dc947565cf013f5c0b42d0f890505dc3bb90cbf93588bf934",
+        "bytes": 1075931,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "All caught up, Nothing needs you right now, Adam \u00b7 Building a Life and Yusuf \u00b7 no Journey are visible.",
+        "No focus dot or review action is shown.",
+        "Five quick-access tiles appear three-plus-two; My ZYRA is current; no text is clipped."
+      ],
+      "differences": [
+        "Actual Ended Journeys is None versus master 2 ended.",
+        "Actual status/tiles are substantially higher, leaving a larger gap above navigation; Journey requests wraps to two lines.",
+        "Native icon shapes/strokes, header text weight and shadow rendering differ."
+      ],
+      "limits": [
+        "Counts follow actual fixture/model and cannot reproduce the master historical count."
+      ]
+    },
+    {
+      "name": "gm05_guardian_basic",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/MY_ZYRA/MASTERS/gm05_guardian_basic.png",
+        "sha256": "99ae4906eeed1337e2d6261c59874b244d95680753a5d25c68588ac02780b48d",
+        "bytes": 1230793,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/gm05_guardian_basic_430x932_s1.0.png",
+        "sha256": "98b9bcd8ef24d320110ce060818989ed5a714e510927aee15bad15d4a17ef357",
+        "bytes": 657592,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/gm05_guardian_basic__master_left__build_right.png",
+        "sha256": "ac253a0fecd6fc1df95a428ea503850ae63afd8cb74b3b3a2a9eed19079bd838",
+        "bytes": 1279401,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Basic retains Family Review wording and Continue/Pause; no multi-item focus dots appear.",
+        "Connect with Guardian and Introductions show lock badges plus Guardian One text.",
+        "Five quick-access tiles remain three-plus-two; My ZYRA is current; all surfaces/text are above navigation.",
+        "Continue uses PF17-approved ivory default button."
+      ],
+      "differences": [
+        "Actual Ended Journeys is None versus master 2 ended.",
+        "Actual explanation wraps to four lines versus three; Journey requests wraps to two lines.",
+        "Lock badges are smaller and use outline glyphs; other icons/shadows and vertical spacing differ."
+      ],
+      "limits": [
+        "The screenshot demonstrates the locked Basic surfaces; navigation/access guards are separate runtime assertions."
+      ]
+    },
+    {
+      "name": "profiles_tab__options_bar",
+      "master": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/PROFILES_DETAILS_CARD/MASTERS/profiles_tab__options_bar.png",
+        "sha256": "e38b894b8a8d0e3ad9c92816e1c803a2b19e64c519d72cb71c45a0e1dd2793d2",
+        "bytes": 668671,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "actual": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/companion/profiles_tab__options_bar_430x932_s1.0.png",
+        "sha256": "12d502af981a1a7bd3b6f5964d11244e963ada79af6507a1b034560555c4ea43",
+        "bytes": 459922,
+        "physical_size": [
+          1290,
+          2796
+        ]
+      },
+      "comparison": {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/profiles_tab__options_bar__master_left__build_right.png",
+        "sha256": "f293a6e2b011b16e1437b54d7fe7c141ba60551f90b17df01f5bb188b05f2ef3",
+        "bytes": 1046618,
+        "physical_size": [
+          2580,
+          2796
+        ]
+      },
+      "viewed_via": "tools.view_image on master-left/build-right PNG",
+      "review_status": "SCOPED_CONTENT_STRUCTURE_PASS_WITH_RECORDED_DIFFERENCES",
+      "full_pixel_match_claimed": false,
+      "checks": [
+        "Exactly four options are visible: Scan, Hide profile, Filters and Report icons; none is highlighted.",
+        "Compatibility is absent from the options bar and remains a profile content row.",
+        "ONE is centered below the full name, as PF18 requires, instead of beside the name in the older master.",
+        "All displayed name, facts, Main Guardian row, Compatibility row and Request a Journey action are whole."
+      ],
+      "differences": [
+        "Actual fixture is Sara Ahmed, 27, Birmingham, Pakistani/Pakistani with a green placeholder; master is Amira Rahman, 28, Manchester, British/Arab with a yellow placeholder.",
+        "Actual has three profile dots versus master five.",
+        "Card begins lower and ends higher; avatar/name/fact/row spacing, border/shadow and chevron/icon treatments differ.",
+        "Actual options bar has a visible gold outer border; master has a soft light border. Icons are larger/heavier in actual."
+      ],
+      "limits": [
+        "Fixture differences prevent exact member-image/data comparison. ONE placement is an approved PF18 difference; other visible differences are recorded, not waived as PF18."
+      ]
+    }
+  ]
+}

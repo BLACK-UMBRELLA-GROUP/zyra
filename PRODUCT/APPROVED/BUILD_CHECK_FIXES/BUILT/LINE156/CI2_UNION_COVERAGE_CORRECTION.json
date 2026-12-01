@@ -1,0 +1,304 @@
+{
+  "reviewed_utc": "2026-12-01T03:45:23.220171+00:00",
+  "repository": "BLACK-UMBRELLA-GROUP/zyra",
+  "run_id": 46568526105,
+  "job_id": 142379481265,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46568526105/job/142379481265",
+  "head_sha": "e817c3625a73affa02eeeecad8dec812b89df7d6",
+  "run_attempt": "1",
+  "job_conclusion": "failure",
+  "nonblocking": true,
+  "method": "Only requested strict-union public job log plus supplied CI poll metadata; no otherCI2joblogs/artifacts, local scanner, SDK or git write. Parent separately authorized narrow obligation-builder investigation after exact summary was reported.",
+  "failed_step": "Prove all four complete corpus unions",
+  "exact_summary": {
+    "artifact_count": 19,
+    "head_sha": "e817c3625a73affa02eeeecad8dec812b89df7d6",
+    "product_colour_gate": "not asserted",
+    "run_attempt": "1",
+    "run_id": "46568526105",
+    "settings": {
+      "large-375": {
+        "coverage_gaps": [
+          "route_plan_viewport:guardian_ended:Seeker Basic:375x667@1.3",
+          "route_plan_viewport:guardian_ended:Seeker One:375x667@1.3",
+          "route_plan_viewport:held_action:Guardian Basic:375x667@1.3"
+        ],
+        "frames": 10116,
+        "raw_findings": 36,
+        "suite_counts": {
+          "Basic plans": 1,
+          "Chat": 1,
+          "Circle": 1,
+          "Compatibility": 1,
+          "Coverage entries": 1,
+          "Eid gifts": 1,
+          "Ended": 1,
+          "Family": 1,
+          "Filters": 1,
+          "Focus": 1,
+          "Guardian One": 1,
+          "Help and safety": 1,
+          "Membership": 1,
+          "Menus": 1,
+          "Phone": 1,
+          "Recovery": 1,
+          "Remaining routes": 1,
+          "Safety": 1,
+          "Seeker": 1,
+          "Seekers": 1,
+          "Settings": 1,
+          "Signup": 1,
+          "Walkthrough": 1
+        }
+      },
+      "large-430": {
+        "coverage_gaps": [
+          "route_plan_viewport:guardian_ended:Seeker Basic:430x932@1.3",
+          "route_plan_viewport:guardian_ended:Seeker One:430x932@1.3",
+          "route_plan_viewport:held_action:Guardian Basic:430x932@1.3"
+        ],
+        "frames": 6788,
+        "raw_findings": 14,
+        "suite_counts": {
+          "Basic plans": 1,
+          "Chat": 1,
+          "Circle": 1,
+          "Compatibility": 1,
+          "Coverage entries": 1,
+          "Eid gifts": 1,
+          "Ended": 1,
+          "Family": 1,
+          "Filters": 1,
+          "Focus": 1,
+          "Guardian One": 1,
+          "Help and safety": 1,
+          "Membership": 1,
+          "Menus": 1,
+          "Phone": 1,
+          "Recovery": 1,
+          "Remaining routes": 1,
+          "Safety": 1,
+          "Seeker": 1,
+          "Seekers": 1,
+          "Settings": 1,
+          "Signup": 1,
+          "Walkthrough": 1
+        }
+      },
+      "normal-375": {
+        "coverage_gaps": [
+          "route_plan_viewport:guardian_ended:Seeker Basic:375x667@1.0",
+          "route_plan_viewport:guardian_ended:Seeker One:375x667@1.0",
+          "route_plan_viewport:held_action:Guardian Basic:375x667@1.0"
+        ],
+        "frames": 8330,
+        "raw_findings": 424,
+        "suite_counts": {
+          "Basic plans": 1,
+          "Chat": 1,
+          "Circle": 1,
+          "Compatibility": 1,
+          "Coverage entries": 1,
+          "Eid gifts": 1,
+          "Ended": 1,
+          "Family": 1,
+          "Filters": 1,
+          "Focus": 1,
+          "Guardian One": 1,
+          "Help and safety": 1,
+          "Membership": 1,
+          "Menus": 1,
+          "Phone": 1,
+          "Recovery": 1,
+          "Remaining routes": 1,
+          "Safety": 1,
+          "Seeker": 1,
+          "Seekers": 1,
+          "Settings": 1,
+          "Signup": 1,
+          "Walkthrough": 1
+        }
+      },
+      "normal-430": {
+        "coverage_gaps": [
+          "route_plan_viewport:guardian_ended:Seeker Basic:430x932@1.0",
+          "route_plan_viewport:guardian_ended:Seeker One:430x932@1.0",
+          "route_plan_viewport:held_action:Guardian Basic:430x932@1.0"
+        ],
+        "frames": 5628,
+        "raw_findings": 18,
+        "suite_counts": {
+          "Basic plans": 1,
+          "Chat": 1,
+          "Circle": 1,
+          "Compatibility": 1,
+          "Coverage entries": 1,
+          "Eid gifts": 1,
+          "Ended": 1,
+          "Family": 1,
+          "Filters": 1,
+          "Focus": 1,
+          "Guardian One": 1,
+          "Help and safety": 1,
+          "Membership": 1,
+          "Menus": 1,
+          "Phone": 1,
+          "Recovery": 1,
+          "Remaining routes": 1,
+          "Safety": 1,
+          "Seeker": 1,
+          "Seekers": 1,
+          "Settings": 1,
+          "Signup": 1,
+          "Walkthrough": 1
+        }
+      }
+    },
+    "status": "fail"
+  },
+  "counts": {
+    "artifact_count": 19,
+    "settings": 4,
+    "coverage_gap_events": 12,
+    "frames": 30862,
+    "raw_findings": 492,
+    "each_setting_suite_counts_all_one": true
+  },
+  "findings": [
+    {
+      "id": "PF15_GUARDIAN_ENDED_ROLE_OBLIGATION",
+      "classification": "IN_SCOPE_PF15_ROUTE_ROLE_COVERAGE_CONTRACT_STALE; NO_PRODUCTION_ACCESS_BUG_ESTABLISHED",
+      "exact_gaps": [
+        "route_plan_viewport:guardian_ended:Seeker Basic:375x667@1.3",
+        "route_plan_viewport:guardian_ended:Seeker One:375x667@1.3",
+        "route_plan_viewport:guardian_ended:Seeker Basic:430x932@1.3",
+        "route_plan_viewport:guardian_ended:Seeker One:430x932@1.3",
+        "route_plan_viewport:guardian_ended:Seeker Basic:375x667@1.0",
+        "route_plan_viewport:guardian_ended:Seeker One:375x667@1.0",
+        "route_plan_viewport:guardian_ended:Seeker Basic:430x932@1.0",
+        "route_plan_viewport:guardian_ended:Seeker One:430x932@1.0"
+      ],
+      "reason": "Union requires guardian_ended under SeekerBasic and SeekerOne for each4settings. Approved PF15 Ended page is Guardian-only MyZYRA quickaccess; do not grant Seeker access to satisfy incorrect tuples.",
+      "tracking": "DR-ZYRA-409 / Q249",
+      "action": "ApprovednarrowguardianOnlyclassification and explanatoryrecordsaved; parentverificationpending."
+    },
+    {
+      "id": "PF15_HELD_ACTION_FIXTURE_COVERAGE",
+      "classification": "IN_SCOPE_PF15_FIXTURE_LOST_LEGAL_ROUTE_OBSERVATION; OBLIGATION_REMAINS_VALID",
+      "exact_gaps": [
+        "route_plan_viewport:held_action:Guardian Basic:375x667@1.3",
+        "route_plan_viewport:held_action:Guardian Basic:430x932@1.3",
+        "route_plan_viewport:held_action:Guardian Basic:375x667@1.0",
+        "route_plan_viewport:held_action:Guardian Basic:430x932@1.0"
+      ],
+      "reason": "OldEnded held_action observation disappeared afterPF15 migration, but GuardianBasic held_action remainslegally reachable throughactualSeekers+Invite. Preserve obligation and coverthatrealexistingusage; excluding Basicwould hidevalidmissingcoverage.",
+      "tracking": "DR-ZYRA-409 / Q249",
+      "action": "ExistingBasicfixture now reachesactuallegalInviteheldpageand auditsit; GenericBasicheldobligation retained; parentverificationpending."
+    },
+    {
+      "id": "REPORT_ONLY_RAW_FINDINGS",
+      "classification": "INDIVIDUAL_PRODUCT_SCOPE_UNCLASSIFIED_FROM_AGGREGATE_LOG; NOT_WAIVED",
+      "raw_counts": {
+        "large-375": 36,
+        "large-430": 14,
+        "normal-375": 424,
+        "normal-430": 18
+      },
+      "reason": "Summary explicitly marks product_colour_gate not asserted.492rawfindings are aggregate observations only; this log does not identify their individual text/pixels or prove accepted/inherited classification.",
+      "written_scope_disposition": "DR-ZYRA-409 / Q249 / S44: refuse expansion into generalcolour/corpus rework from aggregate424/18/36/14 alone. Existing report-only owner is Fable workflow. No inherited/accepted classification, individualfinding waiver or product-colour pass is asserted."
+    }
+  ],
+  "product_colour_gate_claim": "not asserted",
+  "auto_waivers": 0,
+  "concrete_new_product_bug_proved": false,
+  "required_gate_context": {
+    "full_gate_iteration": 2,
+    "separate_from_nonblocking_union": true,
+    "parent_report_at_request": "Requiredshards1/2success; shard0pending. Do not treat nonblocking unionfailure alone as required fullgatefailure.",
+    "required_status_not_independently_polled_by_this_review": true,
+    "parent_followup": "Parent now confirms all3requiredshards plus selector SUCCESS; CI_CODE2_REQUIRED_PASS retained. This nonblocking proof failure does not turn fullgate2 into a required failure."
+  },
+  "raw_log": {
+    "path": "/Users/shakeelahmad/Documents/Codex/2026-12-01/zyra-156-phone-review-batch-2/work/line156_ci2_union.log",
+    "sha256": "e70f8778dc31da4bb4d4538032e48b97f0aa6b5194dd044ac1bc1d1df6025433"
+  },
+  "limits": [
+    "This proof is genuinely failed; no complete-union success claim.",
+    "Coverage-obligation classification is exact and directPF15, not a blanket inherited claim.",
+    "No workflow/probe/suite/settingscounts or general missingcoverage checks changed."
+  ],
+  "builder_investigation": {
+    "investigated_utc": "2026-12-01T03:48:36.434134+00:00",
+    "source": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+    "logic": "_routeMatrix guardianOnly set306\u2013327 omits new guardian_ended; unclassified route falls through to bothSeeker/Guardian roles and bothtiers. _coverageGaps turns missingviewports into exact tuplegaps. Python strictunion script leaves probe/suite/settingschecks intact and sets fail only when coverage_gaps remain.",
+    "guardian_only_proof": [
+      "concept_shell guardianPages restore whitelist includes guardian_ended; common/Seeker whitelists omitit.",
+      "_boundGuardianAction requires currentGuardianrole/account/route owner.",
+      "quick_ended opens guardian_ended under Guardian dispatch."
+    ],
+    "held_action_basic_remains_legal": [
+      "zyra_one_journey_guardian_seekers.dart header guardian_invite\u2192invite has no membershipgate.",
+      "concept_shell invite\u2192_holdPreviewAction at10022 has no paidgate, after Guardian bound callback."
+    ],
+    "proposal": [
+      "Add onlyguardian_ended to guardianOnly and explicit SeekerBasic/One inapplicable explanation.",
+      "Preserve held_action GuardianBasic obligation. Add actualSeekers+Invite\u2192held_action observation within existingGuardianBasic rootsfixture; do not restore oldEnded alias or invent held screens."
+    ],
+    "approval_status": "Parent approved exact2testfileproposal; patchsaved without general role suppression.",
+    "no_general_suppression": true
+  },
+  "authorized_followup": {
+    "authority": "Parent approved exact2testfileproposal after existingrole/sanitizer/Invite caller proof; no production/workflow change.",
+    "saved_utc": "2026-12-01T03:51:52.955710+00:00",
+    "status": "PATCH_SAVED; PARENT_FOCUSED_VALIDATION_AND_NEXT_EXACT_CODE_CI_PENDING",
+    "changed_files": [
+      {
+        "path": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+        "sha256": "8f6a18ea773788fb4ac9ab3c314ba2440c35430a2fbeac875a8a0168cb00f54c"
+      },
+      {
+        "path": "SOURCE/test/visual/basic_plans_capture_test.dart",
+        "sha256": "6c871c0e543e83fb92526e31642e014bd2fe5624f236813526bb80587cf83340"
+      }
+    ],
+    "catalog_change": "Onlyguardian_ended classified Guardian-only, with explicit SeekerBasic/One inapplicable explanation. GuardianBasic/One bothremain required.",
+    "fixture_change": "WithinexistingGuardianBasicrootscase, afterSeekers observation tapactualguardian_invite, assertheld_action/title/plan, then auditwhenbaselineTextAuditOnly. Nextrootiteration remountsasbefore.",
+    "preserved": [
+      "held_actionGuardianBasicremainsrequired",
+      "actualrole/paid/actionguards",
+      "23suite registrations and fixed19hostedsettings/shards",
+      "probe/failure/viewport obligations",
+      "all existingtestblocks, skipconditions andcapturepaths",
+      "productcolourgate notasserted"
+    ],
+    "verification_by_reviewer": "Read scoped diff only; no SDK, gitwrite or wholecorpus execution.",
+    "validation_targets": [
+      ".github/scripts/test_zyra_text_audit_proof.py",
+      "SOURCE/test/zyra_rendered_text_audit_controls_test.dart",
+      "SOURCE/test/visual/basic_plans_capture_test.dart defaultskipmode",
+      "Existingstrictfocusedcorpus BasicGuardianheld_action replay; FocusedReplay mustnotcombine withreportOnly."
+    ]
+  },
+  "root_validation": {
+    "source_commit": "a6d77294c02865d8d1f01f035856bee86f5bfec6",
+    "python_coverage_controls": {
+      "passed": 23,
+      "failed": 0
+    },
+    "default_basic_fixture": {
+      "passed": 0,
+      "existing_opt_in_skips": 5,
+      "new_skips": 0
+    },
+    "actual_Invite_strict_focused_replay": {
+      "passed": 1,
+      "failed": 0
+    },
+    "analyzer": "No issues found;9.4s",
+    "hosted_followup": {
+      "source_commit": "a6d77294c02865d8d1f01f035856bee86f5bfec6",
+      "run_id": 46571907303,
+      "result": "All24jobsSUCCESS, including19matrixaudits andstrictunionproof"
+    }
+  }
+}

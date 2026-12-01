@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-01",
+  "reviewer": "guardian_cards_circle helper",
+  "method": "tools.view_image used on all seven actual 430x932 @1 PNGs and all seven current locked masters",
+  "scope": "Visual comparison only; runtime assertions and analyzer/test receipts belong to root",
+  "verdict": "SCOPED_PF9_PF11_PF12_VISUAL_PROOF_PRESENT; EXACT_MASTER_PIXEL_MATCH_NOT_CLAIMED",
+  "missing_captures": [],
+  "allowed_differences": "PF17 default ivory buttons and PF18 centred ONE below names only; neither licenses the other differences recorded here.",
+  "records": [
+    {
+      "name": "g10_seekers__list",
+      "actual": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/g10_seekers__list_430x932_s1.0.png",
+      "master": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g10_seekers__list.png",
+      "sha256_reviewed": "85538d6c0ad52738fb41ecb0f646c6981bf97d24d61c9df2c1c0e8f8a941cb87",
+      "physical_size": [
+        1290,
+        2796
+      ],
+      "scoped_match": "Scoped PF9/PF11 structure and content match: shared photo portrait, full centred name, ONE below, Main role, RELATIONSHIP/LINKED and full-width MEMBERSHIP, Journey/Circle rows, header plus only.",
+      "differences_or_limits": [
+        "Native/shared surface tone, shadow strength, font weight, symbols and several vertical offsets differ; card bottom is higher than master. Silhouette photo is approved. No visible cropped text."
+      ],
+      "blocks_visual_proof": false
+    },
+    {
+      "name": "g10b_seekers__additional",
+      "actual": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/g10b_seekers__additional_430x932_s1.0.png",
+      "master": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g10b_seekers__additional.png",
+      "sha256_reviewed": "a76f1d211b757c3323c2bd69a7a8be1011267319b317e5cf9f28f3531c3ba338",
+      "physical_size": [
+        1290,
+        2796
+      ],
+      "scoped_match": "Scoped structure matches; Yusuf retains no photo, no ONE, Additional role and no current Journey.",
+      "differences_or_limits": [
+        "No-photo gradient is peach in actual and taupe in master; shared Profiles fallback used. Same native surface/shadow/font differences as g10. No visible cropped text."
+      ],
+      "blocks_visual_proof": false
+    },
+    {
+      "name": "gc04_seeker__past_list",
+      "actual": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/gc04_seeker__past_list_430x932_s1.0.png",
+      "master": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc04_seeker__past_list.png",
+      "sha256_reviewed": "123583c5244bb187d1522807c9eea46abf7da0656e83a71765e5f78d4bdc4808",
+      "physical_size": [
+        1290,
+        2796
+      ],
+      "scoped_match": "Past row presentation retained. Additional scrolled footer proof directly shows exact corrected Main/Additional sharing wording, whole and visible.",
+      "differences_or_limits": [
+        "Twelve-row sample fixture differs from master two named rows and unread bubbles, so footer is below initial viewport. Scrolled proof is genuine list scroll, and leading partial row there is intentional viewport clipping."
+      ],
+      "blocks_visual_proof": false
+    },
+    {
+      "name": "gc09_guardian__everyone_sharing_off",
+      "actual": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/gc09_guardian__everyone_sharing_off_430x932_s1.0.png",
+      "master": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc09_guardian__everyone_sharing_off.png",
+      "sha256_reviewed": "23f42f1eee05b08c54bf25c6cad09a6af80492a831e0dd3ca1330f23bf097e46",
+      "physical_size": [
+        1290,
+        2796
+      ],
+      "scoped_match": "Corrected final named image captures Main with Past pill visible despite sharing off; separate Past proof files show first-name/date-only rows.",
+      "differences_or_limits": [
+        "Transcript fixture has two messages and date12 Oct versus master several messages/Today/Yesterday; no unread bubbles, different shared/native font and symbol rendering. Same page state now."
+      ],
+      "blocks_visual_proof": false
+    },
+    {
+      "name": "gc15_guardian_basic__past_not_shared",
+      "actual": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/gc15_guardian_basic__past_not_shared_430x932_s1.0.png",
+      "master": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_CIRCLE/MASTERS/gc15_guardian_basic__past_not_shared.png",
+      "sha256_reviewed": "93cf8b3a9b3a8aa62c04859adc05c69083962654b9ced3b9155e1760e2ee21a5",
+      "physical_size": [
+        1290,
+        2796
+      ],
+      "scoped_match": "Final reinspection shows Guardian Circle title/menu, Main/Sara/Past pills, count-free selected Past, lock icon and exact locked empty wording; no private row or composer. No visible clipping.",
+      "differences_or_limits": [
+        "Native empty-state group sits lower than prototype master; icon and fonts use current shared native components. Earlier missing-header observation is superseded by final direct reinspection."
+      ],
+      "blocks_visual_proof": false
+    },
+    {
+      "name": "k01_card_front__hassan_main",
+      "actual": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/k01_card_front__hassan_main_430x932_s1.0.png",
+      "master": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_CARD/MASTERS/k01_card_front__hassan_main.png",
+      "sha256_reviewed": "b2c015e2a25b1d1d8d451f6e6072488b5e8ae345514974bba3f731fb580e14a5",
+      "physical_size": [
+        1290,
+        2796
+      ],
+      "scoped_match": "PF12 row is fully visible: Past Journey summaries / Always shared, no switch.",
+      "differences_or_limits": [
+        "Preexisting actual gold card outline versus master ivory outline (verified identical in HEAD). Fixture stage1 Salam Exchange versus master stage4 Faith & Values; native layout/symbol/shadow differences. No visible cropped text."
+      ],
+      "blocks_visual_proof": false
+    },
+    {
+      "name": "k17_basic__card_front_hassan",
+      "actual": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/k17_basic__card_front_hassan_430x932_s1.0.png",
+      "master": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_CARD/MASTERS/k17_basic__card_front_hassan.png",
+      "sha256_reviewed": "666dade49d04fe5153a33921d005a621ac8915d2cfb38792e7d3fb3337d61b80",
+      "physical_size": [
+        1290,
+        2796
+      ],
+      "scoped_match": "PF12 row fully visible with Always shared and no switch; one Journey place retained.",
+      "differences_or_limits": [
+        "Same preexisting gold-outline and stage1-versus-stage4 differences as k01; no unread bubble in fixture versus master2. No visible cropped text."
+      ],
+      "blocks_visual_proof": false
+    }
+  ],
+  "final_reinspection": "Used view_image again for gc15, corrected gc09 Main capture and gc04 scrolled footer. Header/pills, Main state and exact footer wording are visible. No missing-capture or clipped-text blocker remains in those inspected frames.",
+  "footer_proof": {
+    "actual": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line156/cards_circle/gc04_seeker__past_footer_proof_430x932_s1.0.png",
+    "sha256_reviewed": "138a38860aefe7931f902e8abb8c5fa751f61cc66fe469a7eb9b5f2182d92b8d",
+    "visible_copy": "You can talk about a past Journey any time. Your Main Guardian always sees these. Other Guardians see them if you share past Journey summaries with them.",
+    "contrast": "Root reported a strict4.43 failure in owned footer text and corrected it to approved Q182(a) next ladder strongSecondaryText; final strict retest belongs to root, no contrast waiver."
+  }
+}

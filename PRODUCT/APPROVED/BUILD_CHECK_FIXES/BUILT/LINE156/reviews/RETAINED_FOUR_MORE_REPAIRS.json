@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-12-01T03:22:04.510227+00:00",
+  "changes": [
+    {
+      "path": "SOURCE/test/guardian_focus_dashboard_test.dart",
+      "sha256": "3957d3b07d004365790821068c7bd86b40574f1ef4a565ca13ab3a5d56bf7ecc",
+      "old_to_new": "Add approved quick_ended callback and guardian_ended tile ID immediately before Notifications, keeping exact order and all other action/status checks."
+    },
+    {
+      "path": "SOURCE/test/line121_signup_preview_widget_test.dart",
+      "sha256": "0551109a9c47e1c99010c5a0048e28bf0a2a23f2f0b6b639ccaae0f41681c973",
+      "old_to_new": "BorderSide.none becomes journeyGold alpha.6 BorderSide, preserving disabled onPressed, numeric error, ratios and remaining checks."
+    },
+    {
+      "path": "SOURCE/test/line127_unverified_preview_test.dart",
+      "sha256": "a36840d0e6666b5e4021563da9424efcabd8f1974819f1d8729e3e4d0c4d8f18",
+      "old_to_new": "Current approved PF8 TOWN placeholder is Verify to see. Hidden London and both gated-action tests remain; callback expectations now bind draft-self:draft-aisha identities using the approved Network event forms."
+    },
+    {
+      "path": "SOURCE/test/app_shell_correctness_test.dart",
+      "sha256": "57220b915704fa20059072ec3681e28d1e401feb0c6f820fc819de9b73797405",
+      "old_to_new": "surfaceEmphasisFill alpha.85 becomes opaque ivoryTop; foreground,48pt minimum and StadiumBorder expectations remain."
+    },
+    {
+      "path": "SOURCE/test/guardian_info_lock3_test.dart",
+      "sha256": "188013ad191ebac9145f3c23ff97508d1ff6003d4a71d6eb0fb0805eb68aa92c",
+      "old_to_new": "Followup to first four-file repair: select guardianPage1 when mounting Additional Yusuf before consent writes/reset; selected-person guard remains unchanged in source."
+    }
+  ],
+  "checks": [
+    "git diff --check passed"
+  ],
+  "new_skips": false,
+  "removed_assertions": false,
+  "product_source_changes": false,
+  "verification": "Root owns protected formatting/replay; no SDK or git writes by child."
+}

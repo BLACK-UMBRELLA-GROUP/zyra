@@ -1,0 +1,745 @@
+{
+  "files_checked": 116,
+  "hits": [
+    {
+      "path": "SOURCE/lib/data/help_content.dart",
+      "line": 155,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/data/help_content.dart",
+      "line": 178,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "line": 329,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "line": 330,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "line": 334,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "line": 335,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "line": 338,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "line": 345,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "line": 349,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart",
+      "line": 275,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart",
+      "line": 283,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "line": 674,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "line": 680,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_offers_preview.dart",
+      "line": 51,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3036,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11718,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11719,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_action.dart",
+      "line": 162,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 14,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 134,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 139,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 204,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 209,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 228,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 243,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 328,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 334,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 383,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 392,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 395,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 396,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 448,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 451,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 471,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "line": 476,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "line": 216,
+      "kind": "money",
+      "disposition": "Dart positional record access; no commercial data"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1648,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1672,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1673,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1677,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1678,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1681,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 2482,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 908,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 914,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_pause_private_preview.dart",
+      "line": 238,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_pause_private_preview.dart",
+      "line": 244,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_pause_private_preview.dart",
+      "line": 247,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_profile_small_pages_preview.dart",
+      "line": 70,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 708,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 752,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 755,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 784,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 836,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 11,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 41,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 78,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 95,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 108,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 110,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 113,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 148,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 161,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 307,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 321,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 334,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "line": 414,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "line": 32,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "line": 1651,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "line": 1656,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "line": 1661,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "line": 1663,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "line": 1670,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_result_quick_check.dart",
+      "line": 237,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_result_quick_check.dart",
+      "line": 515,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+      "line": 97,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+      "line": 371,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+      "line": 373,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+      "line": 374,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/family_messaging_screens.dart",
+      "line": 1895,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/family_messaging_screens.dart",
+      "line": 2167,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/family_messaging_screens.dart",
+      "line": 2591,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/family_messaging_screens.dart",
+      "line": 2626,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/family_messaging_screens.dart",
+      "line": 2630,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/family_messaging_screens.dart",
+      "line": 2637,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+      "line": 986,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+      "line": 1068,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+      "line": 1234,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+      "line": 1345,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 399,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 400,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 475,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 486,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 488,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 321,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 344,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 357,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/one_journey_guardian_details_polish_test.dart",
+      "line": 373,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/one_journey_guardian_details_polish_test.dart",
+      "line": 375,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/one_journey_guardian_details_polish_test.dart",
+      "line": 376,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/one_journey_guardian_details_polish_test.dart",
+      "line": 390,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+      "line": 194,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+      "line": 546,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+      "line": 1071,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+      "line": 1121,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 104,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 284,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 298,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 1013,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 1060,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 1137,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 1391,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 1420,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 1481,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 1560,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 1610,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 1659,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 2095,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 2171,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "line": 2212,
+      "kind": "money",
+      "disposition": "Compressed PNG byte pattern; approved g11 label-only delta separately verified."
+    },
+    {
+      "path": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "line": 327,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "line": 331,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    },
+    {
+      "path": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "line": 342,
+      "kind": "money",
+      "disposition": "Exact source line already in accepted initial HEAD"
+    }
+  ],
+  "unreviewed": 0,
+  "accepted_base": "c753bc025e7c77408f10530e192f7c9bb574c550"
+}

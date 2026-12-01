@@ -1,0 +1,119 @@
+{
+  "review": "LINE156 final evidence coherence, read-only",
+  "timestamp_utc": "2026-12-01T03:04:32.709764+00:00",
+  "source_commit": "3722e46bd28d9c4fe615cb756b39ed44930e14cd",
+  "verdict": "PASS_NO_MATERIAL_OVERCLAIM_OR_CONTRADICTION",
+  "findings": [],
+  "checks": {
+    "head_matches_requested_commit": true,
+    "build_and_changed_commit_match": true,
+    "source_hashes_all_current": true,
+    "changed_hashes_equal_build": true,
+    "owned_files_equal_commit": true,
+    "raw_run_receipt_hashes_match": true,
+    "audit_hashes_all_current": true,
+    "audit_counts_match_raw": true,
+    "named_comparison_hashes_all_current": true,
+    "review_hashes_all_current": true,
+    "comparison_manifest_identical": true,
+    "full_pixel_match_never_claimed": true,
+    "evidence_file_types_allowed": true
+  },
+  "verified_counts": {
+    "owned_source_and_test_files": 101,
+    "original_capture_pngs": 136,
+    "strict_audits": 137,
+    "raw_text_runs": 1669,
+    "audit_failures": 0,
+    "real_shadows_audits": 137,
+    "named_master_comparisons": 26,
+    "final_feature_cases": 70,
+    "later_retained_cases_passed": 631,
+    "later_retained_existing_skips": 10,
+    "later_retained_suites": 38,
+    "later_shared_style_cases_passed": 9,
+    "later_populated_history_cases": 6
+  },
+  "phase_distinctions": [
+    "The70 feature run preceded six regular-weight label fixes. LOCAL_CHECKS scope_note discloses this; later631-case run includes all9 shared-style checks and affected caller replays.",
+    "Final populated-history fixture replay has6 successful cases, including many-ended-rows proof. TEXT_AUDIT raw records establish current1669 text runs; historical styles review parent_reported_validation1641 is explicitly pre-final and is not summed or represented as the final count.",
+    "ROOT_HISTORY_REVIEW measured-proof-pending status is a historical review state; top-level REVIEW and LOCAL_CHECKS record the subsequent successful seven-row runtime proof.",
+    "26 comparisons are scoped content/structure/visual inspection with recorded native/fixture/allowed differences. HANDOVER, MASTER_COMPARISON and reviews explicitly decline full HTML/native pixel MATCH.",
+    "CI_FINAL, QUEUE_UPDATE and SOURCE_RELEASE are intentionally pending required hosted validation and release; absence at this review is expected."
+  ],
+  "limits": [
+    "No SDK, test, native, server, network or git write command run by this reviewer. Raw JSONL/hash receipts inspected independently; this is not a new runtime execution.",
+    "This coherence review does not redo all26 visual comparisons or independently rehash all4328 pre-existing BUILT files; those preservation counts remain supported by PRESERVATION.json and root receipts.",
+    "Hosted success and final source/index release cannot be asserted until their pending receipts are created."
+  ],
+  "reviewed_records": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/HANDOVER_2026-12-01.md",
+      "sha256": "8bdf86ee5fd057eb2c0d49f8098bf91139f53f4a5b41b31f60226c151a4ac824"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/TASK_NOTE_2026-12-01.md",
+      "sha256": "cc9a8daa7c23aa26bd6e168a5c675db00a9720d7f39f830779da0768150622d0"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/BUILD.json",
+      "sha256": "5c238676e1b06e5e22155ec04df17e069aa6dd774c7b4b2a8092283a04ecfb0e"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/CHANGED_FILES.json",
+      "sha256": "b64e00a6518a8d7b48325839cee0d6a889622751d5b53403f663d81ba423f194"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/LOCAL_CHECKS.json",
+      "sha256": "ec96091c95ad995fb56c19981661a93e2956b8cac3cd83a3ade2a3597d708856"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/TEXT_AUDIT.json",
+      "sha256": "79da5642a77603cd6229367096bab5e4004384464c219296b825803f40498072"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/MASTER_COMPARISON.json",
+      "sha256": "e1c03e7c22cb1504eca0965b7773e1f0d423da053eecfbf84248a8bc6d734538"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/comparisons/comparison_manifest.json",
+      "sha256": "e1c03e7c22cb1504eca0965b7773e1f0d423da053eecfbf84248a8bc6d734538"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/REVIEW.json",
+      "sha256": "a4024038e44fd2af2e4cea53dcdbd299c89990daa290f9fd97f86a0abdaf3a8e"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/PRESERVATION.json",
+      "sha256": "f418666ee256242e85ea3efbc05da18852513fa140c8725afe4066390fe4ba75"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_MASTER_REVIEW.json",
+      "sha256": "7cd9880683edcaec30ebc3bb650addf786eba787d28d4b38589956785bb07e3a"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/CARDS_RELEASE_REVIEW.json",
+      "sha256": "b785aeeead6e56320e5a687fb10ea39097136ef738f2b4e5a22bcb37c394bc58"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/COMPANION_MASTER_REVIEW.json",
+      "sha256": "be233b06deea2232faeaeb977790e6a8e30ae5c5cb987a3579323969c3f7b91f"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/NETWORK_MASTER_REVIEW.json",
+      "sha256": "53f194ef68858bceaca8024f15e1d3937a358617e006f5d0df0cef5fad579bf0"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/NETWORK_RELEASE_REVIEW.json",
+      "sha256": "7b2adf9e89940044f5a772a9c5c014bdc748008b33529b66dec8d2419cb419b8"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/ROOT_HISTORY_REVIEW.json",
+      "sha256": "1daf97534a6000eb8ad3ee892605f9ee5dc1294330b352a182ad238137e0625d"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/reviews/STYLES_RELEASE_REVIEW.json",
+      "sha256": "dc463d7ef450ecccf0eb2a035fcd4a4a87fdecf6ef7728fadd5fc11e0650f797"
+    }
+  ]
+}
