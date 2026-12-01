@@ -36,6 +36,7 @@ import 'package:zyra/dev/zyra_signup_preview_controller.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/widgets/zyra_developer_title.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
+import 'package:zyra/widgets/zyra_photo_card_header.dart';
 import 'package:zyra/main.dart' show supabase, ZyraApp;
 import 'package:zyra/screens/profile/edit_profile_screen.dart';
 import 'package:zyra/screens/onboarding/identity_verification_screen.dart';
@@ -2640,8 +2641,8 @@ void main() {
     );
     expect(shadow, findsOneWidget);
 
-    // PF-18 places the ONE pill on its own centered line, leaving the
-    // whole name its full width regardless of the viewer's membership.
+    // PF-18 keeps ONE below the name. Line 157 aligns both to the left of
+    // the measured compact text block; fitting stacked headers stay centered.
     final card = line155Tab(
       tester,
     ).journeys.singleWhere((card) => card.id == id);
@@ -2658,12 +2659,37 @@ void main() {
     expect(name, findsOneWidget);
     final personBounds = tester.getRect(person);
     final nameBounds = tester.getRect(name);
-    expect(nameBounds.center.dx, closeTo(personBounds.center.dx, .02));
+    final header = tester.widget<ZyraPhotoCardHeader>(
+      find.descendant(of: person, matching: find.byType(ZyraPhotoCardHeader)),
+    );
+    final nameText = tester.widget<Text>(name);
+    if (header.compact) {
+      final compact = _key('compact_photo_header_journey_$id');
+      expect(compact, findsOneWidget);
+      final row = tester.widget<Row>(compact);
+      final portrait = find.byWidget(row.children.first);
+      final textBlock = tester.getRect(find.byWidget(row.children.last));
+      final portraitBounds = tester.getRect(portrait);
+      expect(portraitBounds.size, const Size.square(64));
+      expect(textBlock.left - portraitBounds.right, closeTo(14, .02));
+      expect(textBlock.overlaps(portraitBounds), isFalse);
+      expect(nameBounds.left, closeTo(textBlock.left, .02));
+      expect(nameText.textAlign, TextAlign.start);
+      expect(nameText.style!.fontSize, 24);
+    } else {
+      expect(nameBounds.center.dx, closeTo(personBounds.center.dx, .02));
+      expect(nameText.textAlign, TextAlign.center);
+      expect(nameText.style!.fontSize, 28);
+    }
     final pill = _key('journey_tab_one_$id');
     expect(pill, card.seekerOne ? findsOneWidget : findsNothing);
     if (card.seekerOne) {
       final pillBounds = tester.getRect(pill);
-      expect(pillBounds.center.dx, closeTo(nameBounds.center.dx, .02));
+      if (header.compact) {
+        expect(pillBounds.left, closeTo(nameBounds.left, .02));
+      } else {
+        expect(pillBounds.center.dx, closeTo(nameBounds.center.dx, .02));
+      }
       expect(pillBounds.top - nameBounds.bottom, closeTo(7, .02));
       final container = tester.widget<Container>(
         find.descendant(of: pill, matching: find.byType(Container)).first,

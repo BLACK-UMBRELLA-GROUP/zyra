@@ -7,6 +7,7 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/zyra_profile_photo_geometry.dart';
 import 'package:zyra/screens/subscription/zyra_one_upgrade_page.dart';
 import 'package:zyra/widgets/floating_nav_bar.dart';
+import 'package:zyra/widgets/zyra_photo_card_header.dart';
 
 import 'baseline_capture_support.dart';
 
@@ -90,16 +91,35 @@ void main() {
         );
         expect(request.top - compatibility.bottom, closeTo(12, .01));
         expect(request.height, 52);
-        expect(
-          tester.getSize(harness.key('concept_browse_details_avatar_$id')),
-          isA<Size>()
-              .having((size) => size.width, 'width', inInclusiveRange(72, 150))
-              .having(
-                (size) => size.height,
-                'height',
-                inInclusiveRange(72, 150),
-              ),
+        final header = tester.widget<ZyraPhotoCardHeader>(
+          find.byWidgetPredicate(
+            (widget) => widget is ZyraPhotoCardHeader && widget.identity == id,
+          ),
         );
+        final avatar = tester.getSize(
+          harness.key('concept_browse_details_avatar_$id'),
+        );
+        if (header.compact) {
+          // Line 157 uses the measured compact header when its photo and
+          // text block cannot fit the height left above the facts/actions.
+          expect(harness.key('compact_photo_header_$id'), findsOneWidget);
+          expect(avatar, const Size.square(64));
+        } else {
+          expect(
+            avatar,
+            isA<Size>()
+                .having(
+                  (size) => size.width,
+                  'width',
+                  inInclusiveRange(72, 150),
+                )
+                .having(
+                  (size) => size.height,
+                  'height',
+                  inInclusiveRange(72, 150),
+                ),
+          );
+        }
         expect(
           tester.getRect(find.byType(FloatingNavBar)).top - card.bottom,
           closeTo(16, .01),

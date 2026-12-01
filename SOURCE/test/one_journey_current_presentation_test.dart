@@ -259,7 +259,14 @@ void main() {
             final details = _key('concept_browse_details_${profile.id}');
             expect(details, findsOneWidget);
             expect(
-              find.descendant(of: details, matching: find.text('Sara Ahmed')),
+              find.descendant(
+                of: details,
+                matching: find.byWidgetPredicate(
+                  (widget) =>
+                      widget is Text &&
+                      (widget.semanticsLabel ?? widget.data) == 'Sara Ahmed',
+                ),
+              ),
               findsOneWidget,
             );
             final avatar = tester.widget<ZyraProfileImage>(

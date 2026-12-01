@@ -96,7 +96,7 @@ Text zyraCardWords(
     rendered,
     key: key,
     semanticsLabel: text,
-    softWrap: explicitLines ? false : null,
+    softWrap: !explicitLines,
     overflow: explicitLines ? TextOverflow.visible : null,
     textAlign: align,
     style: style,

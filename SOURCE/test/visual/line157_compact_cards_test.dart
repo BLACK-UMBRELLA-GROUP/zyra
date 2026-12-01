@@ -78,21 +78,23 @@ void main() {
           evidenceRoot: _out,
         );
         Future<void> shot(String name) async {
-          if (_capture) {
-            final shadows = debugDisableShadows;
-            debugDisableShadows = false;
-            try {
-              await h.prepareRasterFrame();
-              await h.flush(auditText: false);
-              await t.pumpAndSettle();
-              await t.pump(const Duration(milliseconds: 2600));
-              void repaint(RenderObject object) {
-                object.markNeedsPaint();
-                object.visitChildren(repaint);
-              }
+          // Capture and ordinary hosted runs settle the same admitted source
+          // frame. Only the optional PNG write depends on the capture flag.
+          final shadows = debugDisableShadows;
+          debugDisableShadows = false;
+          try {
+            await h.prepareRasterFrame();
+            await h.flush(auditText: false);
+            await t.pumpAndSettle();
+            await t.pump(const Duration(milliseconds: 2600));
+            void repaint(RenderObject object) {
+              object.markNeedsPaint();
+              object.visitChildren(repaint);
+            }
 
-              repaint(t.renderObject(_key('zyra-founder-baseline-boundary')));
-              await t.pump();
+            repaint(t.renderObject(_key('zyra-founder-baseline-boundary')));
+            await t.pump();
+            if (_capture) {
               await h.capture(
                 'line157',
                 name,
@@ -100,9 +102,9 @@ void main() {
                 'Actual admitted route; compact measured header.',
                 fileName: '${name}_$suffix.png',
               );
-            } finally {
-              debugDisableShadows = shadows;
             }
+          } finally {
+            debugDisableShadows = shadows;
           }
           await line156Audit(h, name, outputRoot: '$_out/audit');
         }

@@ -418,7 +418,14 @@ void main() {
           }
           final card = _key('concept_browse_details_${_person.id}');
           expect(
-            find.descendant(of: card, matching: find.text('Sara Ahmed')),
+            find.descendant(
+              of: card,
+              matching: find.byWidgetPredicate(
+                (widget) =>
+                    widget is Text &&
+                    (widget.semanticsLabel ?? widget.data) == 'Sara Ahmed',
+              ),
+            ),
             findsOneWidget,
           );
           await _press(tester, 'concept_filters');

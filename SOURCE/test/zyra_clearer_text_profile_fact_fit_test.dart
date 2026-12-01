@@ -13,6 +13,7 @@ import 'package:zyra/dev/zyra_signup_preview_controller.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_browse_designs.dart';
+import 'package:zyra/widgets/zyra_photo_card_header.dart';
 
 const _report = String.fromEnvironment('ZYRA_LINE126_FACT_FIT_REPORT');
 const _font = 'Q191Poppins';
@@ -228,7 +229,18 @@ void main() {
                 const ValueKey('concept_browse_details_avatar_fact-fit'),
               ),
             );
-            expect(avatar.width, inInclusiveRange(72.0, 150.0));
+            final header = tester.widget<ZyraPhotoCardHeader>(
+              find.byType(ZyraPhotoCardHeader),
+            );
+            if (header.compact) {
+              expect(
+                find.byKey(const ValueKey('compact_photo_header_fact-fit')),
+                findsOneWidget,
+              );
+              expect(avatar.width, 64);
+            } else {
+              expect(avatar.width, inInclusiveRange(72.0, 150.0));
+            }
             expect(avatar.height, avatar.width);
             if (width == 430 && scale == 1) {
               expect(fullRows, isEmpty);

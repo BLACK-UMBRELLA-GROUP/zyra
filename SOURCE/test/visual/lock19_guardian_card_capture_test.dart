@@ -391,8 +391,32 @@ void main() {
       );
       await _cap(h, 'narrow_320_200_card_top');
       await h.tap('guardian-card-menu');
+      final menu = _key('guardian-card-menu-sheet');
+      final logicalHeight =
+          t.view.physicalSize.height / t.view.devicePixelRatio;
+      expect(t.getSize(menu).height, lessThanOrEqualTo(logicalHeight * .9));
+      final scroll = find.descendant(
+        of: menu,
+        matching: find.byType(Scrollable),
+      );
+      expect(scroll, findsOneWidget);
+      expect(
+        t.state<ScrollableState>(scroll).position.maxScrollExtent,
+        greaterThan(0),
+      );
+      // PF-24's avatar and descriptive rows grow with Larger Text. The bounded
+      // sheet scrolls to the action rather than requiring it above the fold.
+      await Scrollable.ensureVisible(
+        t.element(_key('guardian-remove')),
+        alignment: .5,
+      );
+      await h.flush();
       expect(_key('guardian-remove').hitTestable(), findsOneWidget);
       await _cap(h, 'narrow_320_200_management_menu');
+      await h.tap('guardian-remove');
+      expect(_key('guardian-remove-confirmation'), findsOneWidget);
+      await h.tap('guardian-remove-confirmation-keep');
+      await h.tap('guardian-card-menu');
       await h.tap('guardian-card-menu-cancel');
       await t.ensureVisible(_key('guardian-card-chat-$_ibrahim-draft-sara'));
       await h.flush();

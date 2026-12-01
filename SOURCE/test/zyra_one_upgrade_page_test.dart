@@ -11,6 +11,7 @@ import 'package:zyra/services/zyra_product_telemetry.dart';
 import 'package:zyra/state/app_state.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/widgets/zyra_profile_details_page.dart';
+import 'package:zyra/widgets/zyra_photo_card_header.dart';
 
 import 'visual/baseline_capture_support.dart';
 
@@ -209,7 +210,18 @@ void main() {
       await _capture(h, 'profiles-details-design-2');
       tester.view.physicalSize = const Size(1125, 2001);
       await h.flush();
-      expect(tester.getSize(avatar).width, inInclusiveRange(72, 150));
+      final header = tester.widget<ZyraPhotoCardHeader>(
+        find.descendant(
+          of: details,
+          matching: find.byType(ZyraPhotoCardHeader),
+        ),
+      );
+      if (header.compact) {
+        expect(_key('compact_photo_header_${profile.id}'), findsOneWidget);
+        expect(tester.getSize(avatar), const Size.square(64));
+      } else {
+        expect(tester.getSize(avatar).width, inInclusiveRange(72, 150));
+      }
       final ethnicity = _key('profile-detail-tile-ETHNICITY');
       await tester.ensureVisible(ethnicity);
       await h.flush();

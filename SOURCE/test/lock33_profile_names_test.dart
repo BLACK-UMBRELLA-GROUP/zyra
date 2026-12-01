@@ -8,6 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_profile_details_page.dart';
+import 'package:zyra/widgets/zyra_photo_card_header.dart';
 import 'package:zyra/widgets/zyra_profile_name_block.dart';
 
 const _capture = bool.fromEnvironment('ZYRA_LOCK33_CAPTURE');
@@ -95,13 +96,44 @@ void main() {
                   ),
           );
           if (details) {
-            // LOCK 4 V5 makes the full identity one wrapping line of text.
+            // PF-23 retains one complete identity Text with its original
+            // semantic label. Explicit whole-word newlines may be needed;
             // LOCK 33's separate ellipsis rule remains on photo pages.
-            final identity = tester.widget<Text>(find.text('$first $surname'));
-            expect(identity.softWrap, isTrue);
+            final fullName = '$first $surname';
+            final name = find.byWidgetPredicate(
+              (widget) =>
+                  widget is Text &&
+                  (widget.semanticsLabel ?? widget.data) == fullName,
+            );
+            expect(name, findsOneWidget);
+            final identity = tester.widget<Text>(name);
+            final explicitLines = identity.data != fullName;
+            expect(identity.softWrap, !explicitLines);
             expect(identity.maxLines, isNull);
-            expect(identity.overflow, isNull);
-            expect(identity.style!.fontSize, 28);
+            expect(identity.overflow, isNot(TextOverflow.ellipsis));
+            expect(identity.semanticsLabel, fullName);
+            expect(
+              identity.data!.split(RegExp(r'\s+')),
+              fullName.split(RegExp(r'\s+')),
+            );
+            final header = tester.widget<ZyraPhotoCardHeader>(
+              find.byType(ZyraPhotoCardHeader),
+            );
+            expect(identity.style!.fontSize, header.compact ? 24 : 28);
+            final paragraph = tester.renderObject<RenderParagraph>(
+              find.descendant(of: name, matching: find.byType(RichText)),
+            );
+            expect(paragraph.didExceedMaxLines, isFalse);
+            for (final word in RegExp(r'\S+').allMatches(identity.data!)) {
+              final boxes = paragraph.getBoxesForSelection(
+                TextSelection(baseOffset: word.start, extentOffset: word.end),
+              );
+              expect(
+                boxes.map((box) => box.top).toSet().length,
+                lessThanOrEqualTo(1),
+                reason: 'No split inside ${word.group(0)}',
+              );
+            }
           } else {
             final text = tester.widget<Text>(find.text(first));
             expect(text.maxLines, 1);

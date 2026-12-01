@@ -49,6 +49,7 @@ import 'package:zyra/theme/zyra_interaction_style.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/floating_nav_bar.dart';
 import 'package:zyra/widgets/zyra_profile_details_page.dart';
+import 'package:zyra/widgets/zyra_photo_card_header.dart';
 import 'package:zyra/widgets/zyra_browse_designs.dart';
 import 'package:zyra/widgets/zyra_guardian_dashboard_profile_card.dart';
 import 'package:zyra/widgets/zyra_journey_icon.dart';
@@ -119,6 +120,10 @@ const _requestLabels = ['Received', 'Sent', 'Past'];
 
 Finder _key(String value) => find.byKey(ValueKey(value));
 
+Finder _textWithOriginalLabel(String value) => find.byWidgetPredicate(
+  (widget) => widget is Text && (widget.semanticsLabel ?? widget.data) == value,
+);
+
 SeekerProfile _currentBrowseDetailsProfile(WidgetTester tester) {
   final browse = tester.widget<ZyraOneJourneyBrowseDesigns>(
     find.byType(ZyraOneJourneyBrowseDesigns),
@@ -144,7 +149,12 @@ SeekerProfile _currentBrowseDetailsProfile(WidgetTester tester) {
   ];
   for (final value in expectedValues.toSet()) {
     expect(
-      find.descendant(of: details, matching: find.text(value)),
+      find.descendant(
+        of: details,
+        matching: value == expectedValues.first
+            ? _textWithOriginalLabel(value)
+            : find.text(value),
+      ),
       findsNWidgets(expectedValues.where((item) => item == value).length),
     );
   }
@@ -152,7 +162,15 @@ SeekerProfile _currentBrowseDetailsProfile(WidgetTester tester) {
   final avatar = _key('concept_browse_details_avatar_${profile.id}');
   expect(avatar, findsOneWidget);
   final avatarSize = tester.getSize(avatar).width;
-  expect(avatarSize, inInclusiveRange(72, 150));
+  final header = tester.widget<ZyraPhotoCardHeader>(
+    find.descendant(of: details, matching: find.byType(ZyraPhotoCardHeader)),
+  );
+  if (header.compact) {
+    expect(_key('compact_photo_header_${profile.id}'), findsOneWidget);
+    expect(avatarSize, 64);
+  } else {
+    expect(avatarSize, inInclusiveRange(72, 150));
+  }
   expect(tester.getSize(avatar).height, closeTo(avatarSize, .01));
   final detailsImages = find.descendant(
     of: details,
@@ -4584,7 +4602,18 @@ void main() {
           expect(avatar, findsOneWidget);
           expect(photo, findsOneWidget);
           final avatarWidth = tester.getSize(avatar).width;
-          expect(avatarWidth, inInclusiveRange(72, 150));
+          final header = tester.widget<ZyraPhotoCardHeader>(
+            find.descendant(
+              of: details,
+              matching: find.byType(ZyraPhotoCardHeader),
+            ),
+          );
+          if (header.compact) {
+            expect(_key('compact_photo_header_${own.id}'), findsOneWidget);
+            expect(avatarWidth, 64);
+          } else {
+            expect(avatarWidth, inInclusiveRange(72, 150));
+          }
           expect(tester.getSize(avatar).height, closeTo(avatarWidth, .01));
           expect(
             tester.getSize(photo),
@@ -4968,7 +4997,7 @@ void main() {
       _currentBrowseDetailsProfile(tester);
       final initial = find.descendant(
         of: identity,
-        matching: find.text('Sara Ahmed'),
+        matching: _textWithOriginalLabel('Sara Ahmed'),
       );
       expect(initial, findsOneWidget);
       // Current remains a bounded portrait. At 200% text, vertical reading

@@ -855,7 +855,14 @@ void main() {
             .getSemanticsData();
         expect(returnSemantics.hasAction(ui.SemanticsAction.dismiss), isTrue);
         await Scrollable.ensureVisible(
-          tester.element(find.text('Amina Mariam Rahman Hussain')),
+          tester.element(
+            find.byWidgetPredicate(
+              (widget) =>
+                  widget is Text &&
+                  (widget.semanticsLabel ?? widget.data) ==
+                      'Amina Mariam Rahman Hussain',
+            ),
+          ),
           alignment: .5,
         );
         await tester.pumpAndSettle();

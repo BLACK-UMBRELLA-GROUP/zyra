@@ -67,7 +67,14 @@ void publicIdentity(WidgetTester t, String id, String name) {
   expect(details.showCompatibility, isFalse);
   expect(details.mainGuardianDetail, isFalse);
   final avatar = key('concept_browse_details_avatar_$id');
-  expect(t.getSize(avatar).width, inInclusiveRange(72, 150));
+  final compact = key('compact_photo_header_$id').evaluate().isNotEmpty;
+  expect(
+    key('${compact ? 'compact' : 'stacked'}_photo_header_$id'),
+    findsOneWidget,
+  );
+  // PF-22–24 permits the 64pt portrait only in the actual measured compact
+  // header. Fitting stacked cards retain their previous 72–150pt bounds.
+  expect(t.getSize(avatar).width, compact ? 64 : inInclusiveRange(72, 150));
   final decoration = t.widget<Container>(avatar).decoration! as BoxDecoration;
   final isOne = id == 'draft-noor';
   expect(details.profile.seekerPlan, isOne ? ZyraPlan.one : ZyraPlan.basic);
@@ -81,8 +88,8 @@ void publicIdentity(WidgetTester t, String id, String name) {
     expect(find.text('ONE'), findsNothing);
   }
   final text = t.widget<Text>(find.text(name));
-  expect(text.style!.fontSize, 28);
-  expect(text.textAlign, TextAlign.center);
+  expect(text.style!.fontSize, compact ? 24 : 28);
+  expect(text.textAlign, compact ? TextAlign.start : TextAlign.center);
   expect(
     find.descendant(of: avatar, matching: find.byType(Image)),
     findsOneWidget,
