@@ -8,6 +8,7 @@ import 'zyra_reference_label.dart';
 import 'zyra_tap_feedback.dart';
 import 'dart:ui';
 import 'package:flutter/material.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../dev/zyra_one_journey_monogram_presentation.dart';
@@ -51,7 +52,7 @@ class ZyraErrorBanner extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ClipRRect(
-      borderRadius: BorderRadius.circular(14),
+      borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
       child: BackdropFilter(
         filter: ImageFilter.blur(sigmaX: 16, sigmaY: 16),
         child: Container(
@@ -60,7 +61,7 @@ class ZyraErrorBanner extends StatelessWidget {
             color: referenceCode == null
                 ? ZyraColors.destructive.withValues(alpha: 0.16)
                 : ZyraColors.surfaceFill,
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
             border: Border.all(color: ZyraColors.ink(0.22), width: 1),
           ),
           child: Row(
@@ -70,17 +71,17 @@ class ZyraErrorBanner extends StatelessWidget {
               Expanded(
                 flex: 3,
                 child: referenceCode == null
-                    ? Text(message, style: ZyraText.body(size: 13))
+                    ? Text(message, style: ZyraText.mainText())
                     : Column(
                         mainAxisSize: MainAxisSize.min,
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(message, style: ZyraText.body(size: 13)),
+                          Text(message, style: ZyraText.mainText()),
                           const SizedBox(height: 4),
                           ZyraReferenceLabel(
                             prefix: 'Reference:',
                             code: referenceCode!,
-                            style: ZyraText.subtext(size: 11),
+                            style: ZyraText.helper(),
                           ),
                         ],
                       ),
@@ -154,9 +155,7 @@ class ZyraEmptyState extends StatelessWidget {
 
   Widget _heading(BuildContext context) => LayoutBuilder(
     builder: (context, constraints) {
-      final style = ZyraText.heading(
-        size: 21,
-      ).copyWith(fontWeight: FontWeight.w300, height: 1.2);
+      final style = ZyraText.bigLine().copyWith(height: 1.2);
       final scaler = MediaQuery.textScalerOf(context);
       var widest = 0.0;
       for (final word in title!.split(RegExp(r'\s+'))) {
@@ -213,7 +212,7 @@ class ZyraEmptyState extends StatelessWidget {
                 constraints: const BoxConstraints(maxWidth: 270),
                 child: Text(
                   message,
-                  style: ZyraText.subtext(size: 12.5).copyWith(height: 1.5),
+                  style: ZyraText.helper().copyWith(height: 1.5),
                   textAlign: TextAlign.center,
                 ),
               ),

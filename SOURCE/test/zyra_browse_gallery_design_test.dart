@@ -111,7 +111,7 @@ Widget _app(Widget presenter, {double scale = 1}) => MaterialApp(
   theme: ThemeData.dark(),
   builder: (context, child) => MediaQuery(
     data: MediaQuery.of(context).copyWith(
-      textScaler: TextScaler.linear(scale),
+      textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
       padding: const EdgeInsets.only(top: 44, bottom: 34),
       viewPadding: const EdgeInsets.only(top: 44, bottom: 34),
       disableAnimations: true,
@@ -201,7 +201,7 @@ void _expectHeader(WidgetTester tester) {
   final title = _key('concept_browse_title');
   final text = tester.widget<Text>(title);
   expect(text.data, 'Profiles');
-  expect(text.style!.fontSize, 26);
+  expect(text.style!.fontSize, 28);
   expect(text.textAlign, TextAlign.left);
   final rect = tester.getRect(title);
   expect(rect.left, 20);

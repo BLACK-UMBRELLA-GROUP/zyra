@@ -82,11 +82,8 @@ class ZyraMenuHeader extends StatelessWidget {
   final String text;
 
   @override
-  Widget build(BuildContext context) => Text(
-    text,
-    textAlign: TextAlign.center,
-    style: ZyraText.body(size: 12.5, color: ZyraColors.secondaryText),
-  );
+  Widget build(BuildContext context) =>
+      Text(text, textAlign: TextAlign.center, style: ZyraText.helper());
 }
 
 class ZyraMenuOption extends StatelessWidget {
@@ -113,7 +110,7 @@ class ZyraMenuOption extends StatelessWidget {
     final text = Text(
       label,
       textAlign: TextAlign.center,
-      style: ZyraText.body(size: 15, color: color),
+      style: ZyraText.mainText(color: color),
     );
     return TextButton(
       style: TextButton.styleFrom(
@@ -180,7 +177,7 @@ class ZyraMenuCancel extends StatelessWidget {
       child: Text(
         label,
         textAlign: TextAlign.center,
-        style: ZyraText.body(size: 15, color: ZyraColors.secondaryText),
+        style: ZyraText.button(size: 14, color: ZyraColors.secondaryText),
       ),
     ),
   );

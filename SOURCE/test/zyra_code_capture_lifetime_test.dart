@@ -292,7 +292,7 @@ void main() {
         expect(find.byKey(_manualKey), findsNothing);
         expect(find.byKey(_scanLineKey), findsOneWidget);
         expect(tester.widget<Text>(caption).data, 'Point at their ZYRA Code');
-        expect(tester.widget<Text>(caption).style!.fontSize, 12.5);
+        expect(tester.widget<Text>(caption).style!.fontSize, 12);
         expect(
           tester.getTopLeft(caption).dy - tester.getBottomLeft(frame).dy,
           10,

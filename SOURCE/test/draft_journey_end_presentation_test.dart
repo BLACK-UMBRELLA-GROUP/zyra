@@ -105,7 +105,7 @@ void main() {
           data: MediaQuery.of(context).copyWith(
             padding: EdgeInsets.only(top: top, bottom: 34),
             viewPadding: EdgeInsets.only(top: top, bottom: 34),
-            textScaler: TextScaler.linear(scale),
+            textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
             disableAnimations: !motion,
           ),
           child: RepaintBoundary(key: _boundary, child: child!),
@@ -150,7 +150,7 @@ void main() {
     ) async {
       await mount(tester, size: size);
       final title = find.text('End with Sara Ahmed?');
-      expect(tester.widget<Text>(title).style!.fontSize, 21);
+      expect(tester.widget<Text>(title).style!.fontSize, 20);
       expect(tester.getRect(title).left, 20);
       expect(find.text('S'), findsOneWidget);
       expect(
@@ -164,7 +164,10 @@ void main() {
       final end = _key('draft_confirm_end_$_subject');
       for (final target in [keep, end]) {
         expect(target.hitTestable(), findsOneWidget);
-        expect(tester.getSize(target).height, greaterThanOrEqualTo(48));
+        expect(
+          tester.getSize(target).height,
+          greaterThanOrEqualTo(target == end ? 52 : 44),
+        );
         expect(tester.getRect(target).left, 20);
         expect(tester.getRect(target).right, size.width - 20);
       }
@@ -193,7 +196,7 @@ void main() {
       );
       final name = find.text('End with Abdul Rahman Ahmed?');
       expect(tester.getSize(name).width, 280);
-      expect(tester.widget<Text>(name).style!.fontSize, 21);
+      expect(tester.widget<Text>(name).style!.fontSize, 20);
       await _captureFrame(tester, 'compact_top');
       for (final id in [
         'draft_cancel_end_$_subject',
@@ -235,7 +238,7 @@ void main() {
     'disabled confirmation stays disabled and has destructive styling',
     (tester) async {
       await mount(tester, disabled: true);
-      final end = tester.widget<TextButton>(
+      final end = tester.widget<OutlinedButton>(
         _key('draft_confirm_end_$_subject'),
       );
       expect(end.onPressed, isNull);

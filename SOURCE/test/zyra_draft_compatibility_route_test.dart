@@ -1,3 +1,5 @@
+import 'support/zyra_natural_scroll_expectation.dart';
+import 'support/lock52_card_navigation_driver.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 // Real local-shell routing with fictional peers only. No account ledger,
 // network, private answers, purchases or Journey consent is involved.
@@ -211,7 +213,7 @@ void _expectLockedActions(WidgetTester tester) {
   expect(tester.takeException(), isNull);
 }
 
-void _expectFittedPage(WidgetTester tester, Size size) {
+Future<void> _expectFittedPage(WidgetTester tester, Size size) async {
   final page = find.byType(ZyraDraftCompatibilityPresentation);
   expect(find.textContaining('Try Compatibility with'), findsNothing);
   expect(find.text('Developer demo'), findsNothing);
@@ -235,7 +237,8 @@ void _expectFittedPage(WidgetTester tester, Size size) {
   );
   for (final element in scrollables.evaluate()) {
     final scroll = (element as StatefulElement).state as ScrollableState;
-    expect(scroll.position.maxScrollExtent, closeTo(0, .5));
+    final finder = find.byElementPredicate((candidate) => candidate == element);
+    expectZyraNaturalScrollExtent(tester, finder);
     expect(scroll.position.pixels, closeTo(0, .5));
   }
   for (final key in [
@@ -245,6 +248,8 @@ void _expectFittedPage(WidgetTester tester, Size size) {
     'draft_compatibility_reveal',
   ]) {
     final target = _key(key);
+    await tester.ensureVisible(target);
+    await tester.pumpAndSettle();
     final rect = tester.getRect(target);
     expect(rect.top, greaterThanOrEqualTo(59));
     // G's fixed bottom spaces are the caller's16pt and its own16pt. The
@@ -254,6 +259,12 @@ void _expectFittedPage(WidgetTester tester, Size size) {
     expect(rect.right, lessThanOrEqualTo(size.width - 20 + .5));
     expect(target.hitTestable(), findsOneWidget);
   }
+  for (final element in scrollables.evaluate()) {
+    final finder = find.byElementPredicate((candidate) => candidate == element);
+    await expectZyraReadingTextReachable(tester, page, finder);
+    tester.state<ScrollableState>(finder).position.jumpTo(0);
+  }
+  await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }
 
@@ -280,10 +291,7 @@ void _expectHaloReader(WidgetTester tester, Size size) {
   expect(reader.right, lessThanOrEqualTo(size.width - 20 + .5));
   expect(reader.top, greaterThanOrEqualTo(59));
   expect(reader.bottom, lessThanOrEqualTo(size.height - 16 + .5));
-  expect(
-    tester.widget<Text>(_key('draft_compatibility_score_position')).data,
-    '1 / 2',
-  );
+  expect(compatibilityPageDots(tester).index, 0);
   expect(tester.takeException(), isNull);
 }
 
@@ -477,7 +485,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(_page(tester).balance, 0);
       _expectHaloReader(tester, const Size(393, 852));
-      await tester.tap(_key('draft_compatibility_score_next'));
+      await tapCompatibilityOtherPage(tester);
       await tester.pumpAndSettle();
       expect(_key('draft_compatibility_score_title_1'), findsOneWidget);
       expect(_key('draft_compatibility_areas'), findsOneWidget);
@@ -750,7 +758,7 @@ void main() {
     await tester.pumpAndSettle();
     _expectHaloReader(tester, const Size(393, 852));
     await _snapshot(tester, 'halo_overall');
-    await tester.tap(_key('draft_compatibility_score_next'));
+    await tapCompatibilityOtherPage(tester);
     await tester.pumpAndSettle();
     expect(_key('draft_compatibility_score_title_1'), findsOneWidget);
     await _snapshot(tester, 'every_area');
@@ -762,16 +770,33 @@ void main() {
       (tester) async {
         await _mount(tester, size: size, reduce: false);
         await _open(tester);
-        _expectFittedPage(tester, size);
+        await _expectFittedPage(tester, size);
         await _snapshot(tester, 'fitted_${size.width.toInt()}_locked');
         final cardRect = tester.getRect(_key('draft_compatibility_card'));
+        final reading = find.descendant(
+          of: _key('draft_compatibility_viewport'),
+          matching: find.byWidgetPredicate(
+            (widget) =>
+                widget is Scrollable &&
+                axisDirectionToAxis(widget.axisDirection) == Axis.vertical,
+          ),
+        );
+        final position = tester.state<ScrollableState>(reading).position;
+        final readingBounds = tester.getRect(reading);
+        final offsetBefore = position.pixels;
         await tester.drag(
           _key('draft_compatibility_card'),
           const Offset(0, -80),
         );
         await tester.pumpAndSettle();
-        expect(tester.getRect(_key('draft_compatibility_card')), cardRect);
-        _expectFittedPage(tester, size);
+        expect(
+          tester.getRect(_key('draft_compatibility_card')),
+          cardRect.shift(Offset(0, offsetBefore - position.pixels)),
+        );
+        expect(tester.getRect(reading), readingBounds);
+        position.jumpTo(offsetBefore);
+        await tester.pumpAndSettle();
+        await _expectFittedPage(tester, size);
         // Store navigation is available only while locked. It never purchases.
         await tester.tap(_key('draft_compatibility_buy_more'));
         await tester.pumpAndSettle();
@@ -831,7 +856,7 @@ void main() {
         expect(_page(tester).personName, 'Sara');
         expect(_page(tester).revealed, isFalse);
         expect(_page(tester).balance, 1);
-        _expectFittedPage(tester, size);
+        await _expectFittedPage(tester, size);
         // A real reveal removes the locked Halo and fills the same route
         // with the fixed Halo reader. No second unlock is exposed.
         await _reveal(tester);

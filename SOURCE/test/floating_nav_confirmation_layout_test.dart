@@ -41,7 +41,10 @@ void main() {
           await tester.pumpAndSettle();
           final bounds = tester.getRect(finder);
           final text = tester.getRect(find.text(label));
-          expect(bounds.height, greaterThanOrEqualTo(52));
+          expect(
+            bounds.height,
+            greaterThanOrEqualTo(key.endsWith('confirm') ? 52 : 44),
+          );
           expect(bounds.left, 20);
           expect(bounds.right, width - 20);
           expect(text.left, greaterThanOrEqualTo(bounds.left));

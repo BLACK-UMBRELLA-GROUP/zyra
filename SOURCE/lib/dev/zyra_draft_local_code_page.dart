@@ -15,6 +15,7 @@ import '../widgets/zyra_tab_title.dart';
 import '../widgets/zyra_developer_title.dart';
 
 import '../theme/zyra_motion.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_interaction_style.dart';
 import '../theme/zyra_text.dart';
@@ -564,7 +565,9 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
             code.replaceAll('-', ' · '),
             textAlign: TextAlign.center,
             semanticsLabel: code,
-            style: ZyraText.heading(size: 16).copyWith(letterSpacing: 1.6),
+            style: ZyraText.helper(
+              color: ZyraColors.foreground,
+            ).copyWith(letterSpacing: 1.6),
           );
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -630,7 +633,7 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
             onPressed: widget.onRotate == null
                 ? null
                 : ZyraTapFeedback.onTap(context, _bound(widget.onRotate!)),
-            child: Text('Get a new code', style: ZyraText.subtext(size: 12.5)),
+            child: Text('Get a new code', style: ZyraText.helper()),
           ),
         ],
         ?widget.myCodeStatus,
@@ -658,7 +661,7 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
         scan
             ? 'Scan or enter their ZYRA Code to find their profile.'
             : 'A code only sends a request. You choose who joins.',
-        style: ZyraText.subtext(size: 12.5),
+        style: ZyraText.helper(),
       ),
       const SizedBox(height: 12),
       if (!scan) ...[
@@ -738,7 +741,7 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
   // still grow when the keyboard, large type, or a result requires scrolling.
   Widget _fillCard(Widget child, {required bool their}) => _CodeGlass(
     key: const ValueKey('zyra-code-main-card'),
-    radius: 24,
+    radius: ZyraCardMetrics.requestRadius,
     padding: their
         ? const EdgeInsets.fromLTRB(16, 20, 16, 20)
         : EdgeInsets.symmetric(
@@ -788,7 +791,7 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
           'Point at their ZYRA Code',
           key: const ValueKey('local-code-camera-caption'),
           textAlign: TextAlign.center,
-          style: ZyraText.subtext(size: 12.5),
+          style: ZyraText.detail(),
         ),
       ],
       const SizedBox(height: 18),
@@ -826,10 +829,7 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
                 }
               }),
             ),
-            child: Text(
-              'Check an older invite code',
-              style: ZyraText.subtext(size: 11.5),
-            ),
+            child: Text('Check an older invite code', style: ZyraText.helper()),
           ),
         ),
       if (person != null) ...[
@@ -868,23 +868,17 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          person.firstName,
-                          style: ZyraText.heading(size: 18),
-                        ),
+                        Text(person.firstName, style: ZyraText.smallTitle()),
                         const SizedBox(height: 3),
                         Text(
                           '${person.role} · first name and role only',
-                          style: ZyraText.subtext(size: 12),
+                          style: ZyraText.helper(),
                         ),
                         if (_sent) ...[
                           const SizedBox(height: 4),
                           Text(
                             _expired ? 'Expired after 14 days' : 'Request sent',
-                            style: ZyraText.body(
-                              size: 12,
-                              color: ZyraColors.goldText,
-                            ),
+                            style: ZyraText.helper(color: ZyraColors.goldText),
                           ),
                         ],
                       ],
@@ -899,7 +893,9 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
                     widget.isLocal
                         ? '${person.firstName} has 14 days to accept. You’ll see them in ${widget.mode == ZyraLocalCodeContext.addGuardian ? 'Guardians' : 'Seekers'} once they accept.'
                         : '${person.firstName} chooses whether to link. You’ll see them in ${widget.mode == ZyraLocalCodeContext.addGuardian ? 'Guardians' : 'Seekers'} once they accept.',
-                    style: ZyraText.subtext(size: 12).copyWith(height: 1.5),
+                    style: ZyraText.mainText(
+                      color: ZyraColors.secondaryText,
+                    ).copyWith(height: 1.5),
                   )
                 else if (!_sent) ...[
                   if (widget.foundExtra case final extra?) ...[
@@ -947,11 +943,7 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
       if (_error != null)
         Padding(
           padding: const EdgeInsets.only(top: 12),
-          child: Text(
-            _error!,
-            key: _errorKey,
-            style: ZyraText.subtext(size: 12),
-          ),
+          child: Text(_error!, key: _errorKey, style: ZyraText.helper()),
         ),
     ],
   );
@@ -993,7 +985,7 @@ class _LocalCodeFormatter extends TextInputFormatter {
   }
 }
 
-class _CodeBoxes extends StatelessWidget {
+class _CodeBoxes extends StatefulWidget {
   const _CodeBoxes({
     required this.controller,
     required this.focus,
@@ -1009,111 +1001,221 @@ class _CodeBoxes extends StatelessWidget {
   final ValueChanged<String> onChanged;
   final bool allowLegacyInvite;
   final VoidCallback onCheck, onFocus;
+
   @override
-  Widget build(BuildContext context) => Semantics(
-    label: 'ZYRA Code, 20 characters',
-    textField: true,
-    child: Stack(
-      children: [
-        Opacity(
-          opacity: 0,
-          child: SizedBox(
-            height: 56,
-            child: TextField(
-              key: const ValueKey('local-code-field'),
-              controller: controller,
-              focusNode: focus,
-              inputFormatters: [
-                _LocalCodeFormatter(
-                  alias,
-                  allowLegacyInvite: allowLegacyInvite,
-                ),
-              ],
-              textCapitalization: TextCapitalization.characters,
-              textInputAction: TextInputAction.done,
-              autocorrect: false,
-              enableSuggestions: false,
-              onChanged: onChanged,
-              onSubmitted: (_) => onCheck(),
-              decoration: const InputDecoration(border: InputBorder.none),
-            ),
-          ),
-        ),
-        ExcludeSemantics(
-          child: GestureDetector(
-            behavior: HitTestBehavior.opaque,
-            onTap: ZyraTapFeedback.onTap(context, onFocus),
-            child: ListenableBuilder(
-              listenable: controller,
-              builder: (context, _) => Row(
-                children: [
-                  Text(
-                    'ZYRA',
-                    style: ZyraText.body(
-                      size: 12,
-                      color: ZyraColors.goldText,
-                    ).copyWith(letterSpacing: 1),
+  State<_CodeBoxes> createState() => _CodeBoxesState();
+}
+
+class _CodeBoxesState extends State<_CodeBoxes> {
+  final _scroll = ScrollController();
+  final _groups = List.generate(5, (_) => GlobalKey());
+  Object? _lastReveal;
+  int _revealRevision = 0;
+
+  @override
+  void dispose() {
+    ++_revealRevision;
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  void _revealCurrent(double groupWidth, double viewportWidth) {
+    final controller = widget.controller;
+    final value = controller.value;
+    final reveal = (
+      value,
+      groupWidth,
+      viewportWidth,
+      Directionality.of(context),
+    );
+    if (_lastReveal == reveal) return;
+    _lastReveal = reveal;
+    final revision = ++_revealRevision;
+    final caret = value.selection.extentOffset < 0
+        ? value.text.length
+        : value.selection.extentOffset;
+    final group = (caret ~/ 4).clamp(0, 4);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted ||
+          revision != _revealRevision ||
+          !identical(controller, widget.controller) ||
+          !_scroll.hasClients) {
+        return;
+      }
+      final object = _groups[group].currentContext?.findRenderObject();
+      if (object == null || !object.attached) return;
+      unawaited(_scroll.position.ensureVisible(object, alignment: .5));
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final controller = widget.controller;
+    final onCheck = widget.onCheck;
+    return Semantics(
+      label: 'ZYRA Code, 20 characters',
+      textField: true,
+      child: Stack(
+        children: [
+          Opacity(
+            opacity: 0,
+            child: SizedBox(
+              height: 56,
+              child: TextField(
+                style: ZyraText.subheading(),
+                key: const ValueKey('local-code-field'),
+                controller: controller,
+                focusNode: widget.focus,
+                inputFormatters: [
+                  _LocalCodeFormatter(
+                    widget.alias,
+                    allowLegacyInvite: widget.allowLegacyInvite,
                   ),
-                  const SizedBox(width: 10),
-                  for (int i = 0; i < 5; i++) ...[
-                    if (i != 0) const SizedBox(width: 6),
-                    Expanded(
-                      child: ZyraFloatingSurface(
-                        radius: 22,
-                        child: Container(
-                          key: ValueKey('local-code-box-$i'),
-                          height: 56,
-                          alignment: Alignment.center,
-                          decoration: BoxDecoration(
-                            color: ZyraColors.surfaceFill,
-                            borderRadius: BorderRadius.circular(12),
-                            border: Border.all(
-                              color:
-                                  controller.text.length < 20 &&
-                                      controller.text.length ~/ 4 == i
-                                  ? ZyraColors.journeyGold
-                                  : ZyraColors.warmOverlay.withValues(
-                                      alpha: .15,
-                                    ),
-                            ),
-                          ),
-                          child: FittedBox(
-                            fit: BoxFit.scaleDown,
-                            child: Padding(
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 3,
-                              ),
-                              child: Text(
-                                controller.text.length <= i * 4
-                                    ? '····'
-                                    : controller.text.substring(
-                                        i * 4,
-                                        math.min(
-                                          i * 4 + 4,
-                                          controller.text.length,
-                                        ),
-                                      ),
-                                style: ZyraText.body(
-                                  size: 14,
-                                  color: controller.text.length <= i * 4
-                                      ? ZyraColors.ink(.6)
-                                      : null,
-                                ).copyWith(letterSpacing: 1.3),
-                              ),
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                  ],
                 ],
+                textCapitalization: TextCapitalization.characters,
+                textInputAction: TextInputAction.done,
+                autocorrect: false,
+                enableSuggestions: false,
+                onChanged: widget.onChanged,
+                onSubmitted: (_) => onCheck(),
+                decoration: const InputDecoration(border: InputBorder.none),
               ),
             ),
           ),
-        ),
-      ],
-    ),
-  );
+          ExcludeSemantics(
+            child: GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              onTap: ZyraTapFeedback.onTap(context, widget.onFocus),
+              child: ListenableBuilder(
+                listenable: controller,
+                builder: (context, _) => LayoutBuilder(
+                  builder: (context, bounds) {
+                    final style = ZyraText.subheading().copyWith(
+                      letterSpacing: 1.3,
+                    );
+                    final prefixStyle = ZyraText.label(
+                      color: ZyraColors.goldText,
+                    );
+                    double width(String value, TextStyle textStyle) {
+                      var effective = DefaultTextStyle.of(
+                        context,
+                      ).style.merge(textStyle);
+                      if (MediaQuery.boldTextOf(context)) {
+                        effective = effective.copyWith(
+                          fontWeight: FontWeight.bold,
+                        );
+                      }
+                      final painter = TextPainter(
+                        text: TextSpan(text: value, style: effective),
+                        textDirection: Directionality.of(context),
+                        textScaler: MediaQuery.textScalerOf(context),
+                      )..layout();
+                      final result = painter.width;
+                      painter.dispose();
+                      return result;
+                    }
+
+                    final values = List.generate(
+                      5,
+                      (i) => controller.text.length <= i * 4
+                          ? '····'
+                          : controller.text.substring(
+                              i * 4,
+                              math.min(i * 4 + 4, controller.text.length),
+                            ),
+                    );
+                    final viewportWidth = math.max(
+                      1.0,
+                      bounds.maxWidth - width('ZYRA', prefixStyle) - 10,
+                    );
+                    final availableWidth = math.max(
+                      1.0,
+                      (viewportWidth - 24) / 5,
+                    );
+                    final minimumWidth = values
+                        .map((value) => width(value, style) + 8)
+                        .reduce(math.max);
+                    final scrolling = minimumWidth > availableWidth;
+                    final groupWidth = math.max(availableWidth, minimumWidth);
+                    if (scrolling) {
+                      _revealCurrent(groupWidth, viewportWidth);
+                    } else {
+                      _lastReveal = null;
+                      ++_revealRevision;
+                    }
+                    final groups = Row(
+                      children: [
+                        for (var i = 0; i < 5; i++) ...[
+                          if (i != 0) const SizedBox(width: 6),
+                          SizedBox(
+                            key: _groups[i],
+                            width: groupWidth,
+                            child: ZyraFloatingSurface(
+                              radius: 12,
+                              child: Container(
+                                key: ValueKey('local-code-box-$i'),
+                                height: 56,
+                                alignment: Alignment.center,
+                                decoration: BoxDecoration(
+                                  color: ZyraColors.surfaceFill,
+                                  borderRadius: BorderRadius.circular(12),
+                                  border: Border.all(
+                                    color:
+                                        controller.text.length < 20 &&
+                                            controller.text.length ~/ 4 == i
+                                        ? ZyraColors.journeyGold
+                                        : ZyraColors.warmOverlay.withValues(
+                                            alpha: .15,
+                                          ),
+                                  ),
+                                ),
+                                child: Padding(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 3,
+                                  ),
+                                  child: Text(
+                                    values[i],
+                                    softWrap: false,
+                                    style: style.copyWith(
+                                      color: controller.text.length <= i * 4
+                                          ? ZyraColors.ink(.6)
+                                          : style.color,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
+                      ],
+                    );
+                    return Row(
+                      children: [
+                        Text('ZYRA', style: prefixStyle),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: scrolling
+                              ? SingleChildScrollView(
+                                  key: const ValueKey(
+                                    'local-code-groups-scroll',
+                                  ),
+                                  controller: _scroll,
+                                  scrollDirection: Axis.horizontal,
+                                  child: groups,
+                                )
+                              : groups,
+                        ),
+                      ],
+                    );
+                  },
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 class _CodeAction extends StatelessWidget {
@@ -1162,7 +1264,7 @@ class _CodeAction extends StatelessWidget {
             textAlign: TextAlign.center,
             style: gold
                 ? ZyraText.button(size: 14, color: ZyraColors.espresso)
-                : ZyraText.body(size: 13),
+                : ZyraText.button(size: 13, color: ZyraColors.foreground),
           ),
         ),
       ),
@@ -1202,11 +1304,7 @@ class _CodeDivider extends StatelessWidget {
   Widget build(BuildContext context) {
     final text = Padding(
       padding: const EdgeInsets.symmetric(horizontal: 10),
-      child: Text(
-        label,
-        textAlign: TextAlign.center,
-        style: ZyraText.subtext(size: 10).copyWith(letterSpacing: .8),
-      ),
+      child: Text(label, textAlign: TextAlign.center, style: ZyraText.label()),
     );
     return Row(
       children: [
@@ -1416,6 +1514,6 @@ class _CodeHelper extends StatelessWidget {
   Widget build(BuildContext context) => Text(
     label,
     textAlign: TextAlign.center,
-    style: ZyraText.subtext(size: 12.5, color: color),
+    style: ZyraText.helper(color: color),
   );
 }

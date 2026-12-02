@@ -44,10 +44,7 @@ class ZyraCompatibilityAreaRow extends StatelessWidget {
               padding: const EdgeInsets.only(right: 10),
               child: Text(
                 area.label,
-                style: ZyraText.body(
-                  size: 13.5,
-                  color: ZyraColors.espresso,
-                ).copyWith(letterSpacing: 0),
+                style: ZyraText.mainText().copyWith(letterSpacing: 0),
               ),
             ),
           ),
@@ -98,7 +95,7 @@ class ZyraCompatibilityAreaRow extends StatelessWidget {
           color: strong
               ? ZyraColors.goldTextFill
               : good
-              ? const Color(0xFFA9792E).withValues(alpha: .6)
+              ? ZyraColors.edgeGold
               : ZyraColors.divider,
         ),
       ),
@@ -111,5 +108,5 @@ class ZyraCompatibilityAreaRow extends StatelessWidget {
   }
 
   TextStyle _statusStyle(Color color) =>
-      ZyraText.body(size: 12, color: color).copyWith(letterSpacing: 0);
+      ZyraText.helper(color: color).copyWith(letterSpacing: 0);
 }

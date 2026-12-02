@@ -26,7 +26,7 @@ import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_membership_choices.dart';
 import 'package:zyra/widgets/zyra_profile_image.dart';
 import 'package:zyra/widgets/zyra_profile_name_block.dart';
-import 'package:zyra/widgets/zyra_segmented_toggle.dart';
+import 'package:zyra/widgets/zyra_request_tab_pill.dart';
 
 class _NoNetwork extends HttpOverrides {
   int attempts = 0;
@@ -116,7 +116,7 @@ Widget _app(Widget child, {double scale = 1, bool reduce = true}) =>
       theme: ThemeData.dark(),
       builder: (context, child) => MediaQuery(
         data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           disableAnimations: reduce,
         ),
         child: child!,
@@ -624,7 +624,7 @@ void main() {
       find.byType(ZyraProfileNameBlock),
     );
     expect(name.profile, same(_profile));
-    expect(name.nameSize, 30);
+    expect(name.nameSize, 28);
     expect(name.onPhoto, isTrue);
     expect(name.showSurname, isTrue);
     expect(_key('sample-one'), findsOneWidget);
@@ -701,15 +701,15 @@ void main() {
     expect(find.byType(PageView), findsOneWidget);
     expect(
       tester.widget<Text>(find.text('Connections')).style,
-      ZyraText.heading(size: 26),
+      ZyraText.pageTitle(),
     );
     await tester.tap(_key('segment-1'));
     await tester.pumpAndSettle();
     expect(selected, 1);
     expect(
       tester
-          .widget<ZyraSegmentedToggle>(find.byType(ZyraSegmentedToggle))
-          .position,
+          .widget<ZyraRequestTabRow>(find.byType(ZyraRequestTabRow))
+          .selectedIndex,
       1,
     );
     await tester.drag(find.byType(PageView), const Offset(-350, 0));
@@ -717,8 +717,8 @@ void main() {
     expect(selected, 2);
     expect(
       tester
-          .widget<ZyraSegmentedToggle>(find.byType(ZyraSegmentedToggle))
-          .position,
+          .widget<ZyraRequestTabRow>(find.byType(ZyraRequestTabRow))
+          .selectedIndex,
       2,
     );
     await tester.drag(find.byType(PageView), const Offset(350, 0));
@@ -776,7 +776,7 @@ void main() {
             .whereType<BoxDecoration>()
             .where(
               (decoration) =>
-                  decoration.borderRadius == BorderRadius.circular(14),
+                  decoration.borderRadius == BorderRadius.circular(26),
             )
             .toList();
         expect(surfaces.map((surface) => surface.color), [
@@ -825,7 +825,7 @@ void main() {
         expect(_key('switch-account-button'), findsOneWidget);
         final title = tester.widget<Text>(_key('concept_profile_title'));
         expect(title.data, 'Profile');
-        expect(title.style?.fontSize, 26);
+        expect(title.style?.fontSize, 28);
         expect(title.textAlign, TextAlign.left);
         await _expectCopy(tester, 'concept-current-profile-scroll', [
           guardian ? 'Hassan Rahman' : 'Adam Khan',
@@ -1373,7 +1373,7 @@ void main() {
       if (secondary != null) expect(find.text(secondary), findsOneWidget);
       expect(
         tester.widget<Text>(find.text(stage.arrivalTitle ?? stage.label)).style,
-        ZyraText.heading(size: 25),
+        ZyraText.bigLine(),
       );
       expect(tester.takeException(), isNull);
     });
@@ -1410,7 +1410,7 @@ void main() {
     expect(find.text('Journey with Sara'), findsOneWidget);
     expect(
       tester.widget<Text>(find.text('Journey with Sara')).style,
-      ZyraText.heading(size: 16),
+      ZyraText.pageTitle(),
     );
     final pages = tester.widget<PageView>(
       _key('concept_current_journey_pages'),

@@ -57,14 +57,21 @@ Future<void> _expectMainDivider(WidgetTester t, String? id) async {
   }
 }
 
-ZyraConversationUnreadCount? _badge(WidgetTester t, String id) => t
-    .widgetList<ZyraConversationUnreadCount>(
-      find.descendant(
-        of: _circle(id),
-        matching: find.byType(ZyraConversationUnreadCount),
-      ),
-    )
-    .singleOrNull;
+ZyraConversationUnreadCount? _badge(WidgetTester t, String id) {
+  final wrapped = find.ancestor(
+    of: _circle(id),
+    matching: find.byType(ZyraConversationUnreadBadge),
+  );
+  final owner = wrapped.evaluate().isEmpty ? _circle(id) : wrapped.first;
+  return t
+      .widgetList<ZyraConversationUnreadCount>(
+        find.descendant(
+          of: owner,
+          matching: find.byType(ZyraConversationUnreadCount),
+        ),
+      )
+      .singleOrNull;
+}
 
 List<String> _pastOrder(WidgetTester t) =>
     _topics(t).past.map((tile) => tile.id).toList();

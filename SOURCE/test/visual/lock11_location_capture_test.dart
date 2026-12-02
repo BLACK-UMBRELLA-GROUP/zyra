@@ -1,3 +1,4 @@
+import '../support/lock52_card_navigation_driver.dart';
 // Real Flutter shell renders, mocked CoreLocation channel; never an iOS prompt.
 import 'dart:async';
 import 'package:flutter/material.dart';
@@ -71,7 +72,7 @@ void main() {
     );
     await h.mount();
     await openFilters(h);
-    await h.tap('filter_next');
+    await tapFilterStep(h.tester, 1);
     await h.tap('concept_where_0');
     expect(find.text('From London (home town)'), findsOneWidget);
     expect(calls, isEmpty);
@@ -154,7 +155,7 @@ void main() {
         ),
       );
       await h.flush();
-      await h.tap('filter_next');
+      await tapFilterStep(h.tester, 1);
       expect(find.text('From your current area'), findsOneWidget);
       await h.tap('concept_filter_origin');
       await h.tap('location_home');
@@ -277,7 +278,7 @@ void main() {
       expect(ready.isCompleted, isTrue);
       await h.flush();
       await openFilters(h);
-      await h.tap('filter_next');
+      await tapFilterStep(h.tester, 1);
       await h.tap('concept_where_0');
       await h.tap('concept_filter_origin');
       await h.tap('location_current');

@@ -1,3 +1,4 @@
+import 'support/lock52_card_navigation_driver.dart';
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -97,7 +98,7 @@ void main() {
           expect(filter.hasAgeRange, isTrue);
           final range = t.widget<RangeSlider>(k('concept_age_range'));
           expect(range.semanticFormatterCallback!(24), '24 years');
-          await t.tap(k('filter_next'));
+          await tapFilterStep(t, 1);
           await t.pumpAndSettle();
           expect(
             find.bySemanticsLabel('Location, filter 2 of 4'),
@@ -115,7 +116,7 @@ void main() {
           slider.onChanged!(10);
           await t.pumpAndSettle();
           expect(filter.radiusKm, 500);
-          await t.tap(k('filter_next'));
+          await tapFilterStep(t, 1);
           await t.pumpAndSettle();
           await t.enterText(k('filter_search_nationality'), 'alg');
           await t.pumpAndSettle();
@@ -128,10 +129,11 @@ void main() {
           await t.pumpAndSettle();
           level = ZyraHapticLevel.off;
           final before = ticks.length;
-          await t.tap(k('filter_next'));
+          await tapFilterStep(t, 1);
           await t.pumpAndSettle();
           expect(ticks.length, before);
-          expect(t.widget<InkWell>(k('filter_next')).onTap, isNull);
+          expect(find.byKey(const ValueKey('filter_next')), findsNothing);
+          expect(find.byKey(const ValueKey('filter_previous')), findsNothing);
           final stale = t
               .widget<TextButton>(k('concept_reset_filter_draft'))
               .onPressed!;

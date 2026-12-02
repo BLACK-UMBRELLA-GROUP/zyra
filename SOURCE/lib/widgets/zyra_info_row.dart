@@ -11,7 +11,7 @@ class ZyraInfoRow extends StatelessWidget {
     this.copy,
     this.onTap,
     this.iconGap = 14,
-    this.copySize = 12,
+    this.copySize = 13,
   });
   final IconData icon;
   final String title;
@@ -40,14 +40,15 @@ class ZyraInfoRow extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(title, style: ZyraText.body(size: 14)),
+                Text(title, style: ZyraText.mainText()),
                 if (copy != null) ...[
                   const SizedBox(height: 3),
                   Text(
                     copy!,
-                    style: ZyraText.subtext(
-                      size: copySize,
-                    ).copyWith(height: 1.4),
+                    style: ZyraText.helper().copyWith(
+                      fontSize: copySize,
+                      height: 1.4,
+                    ),
                   ),
                 ],
               ],

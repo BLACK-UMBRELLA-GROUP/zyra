@@ -1,3 +1,5 @@
+import '../widgets/zyra_confirm_sheet.dart';
+import '../widgets/zyra_profile_content_sheet.dart';
 import 'package:flutter/cupertino.dart' show CupertinoSwitch;
 import 'package:flutter/material.dart';
 
@@ -77,6 +79,16 @@ class _ZyraPrivacySecurityPreviewState
       ZyraPrivacySecurityPage.appLock => 'App lock',
       ZyraPrivacySecurityPage.signIn => 'Sign-in & security',
     };
+    if (ZyraProfileSheetScope.of(context) &&
+        page != ZyraPrivacySecurityPage.signIn) {
+      return ZyraProfileSheetBody(
+        key: ValueKey('privacy_security_${page.name}'),
+        title: title,
+        children: page == ZyraPrivacySecurityPage.appLock
+            ? _appLock()
+            : _hiddenBlocked(),
+      );
+    }
     return Material(
       key: ValueKey('privacy_security_${page.name}'),
       color: ZyraColors.ivoryTop,
@@ -138,47 +150,47 @@ class _ZyraPrivacySecurityPreviewState
     ),
   ];
 
-  Widget _personRow(
-    ZyraPrivacyPerson person, {
-    required bool blocked,
-  }) => Padding(
-    key: ValueKey('privacy_person_${person.id}'),
-    padding: const EdgeInsets.fromLTRB(16, 9, 16, 9),
-    child: Row(
-      children: [
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(person.firstName, style: ZyraText.body(size: 15)),
-              const SizedBox(height: 4),
-              Text(
-                '${blocked ? 'Blocked' : 'Hidden'} ${person.date}',
-                style: ZyraText.body(size: 12, color: ZyraColors.secondaryText),
+  Widget _personRow(ZyraPrivacyPerson person, {required bool blocked}) =>
+      Padding(
+        key: ValueKey('privacy_person_${person.id}'),
+        padding: const EdgeInsets.fromLTRB(16, 9, 16, 9),
+        child: Row(
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(person.firstName, style: ZyraText.mainText()),
+                  const SizedBox(height: 4),
+                  Text(
+                    '${blocked ? 'Blocked' : 'Hidden'} ${person.date}',
+                    style: ZyraText.helper(),
+                  ),
+                ],
               ),
-            ],
-          ),
+            ),
+            OutlinedButton(
+              key: ValueKey(
+                'privacy_${blocked ? 'unblock' : 'show'}_${person.id}',
+              ),
+              onPressed: ZyraTapFeedback.onTap(
+                context,
+                blocked
+                    ? () => _confirmUnblock(person)
+                    : () => widget.onShowAgain?.call(person.id),
+              ),
+              style: OutlinedButton.styleFrom(
+                foregroundColor: ZyraColors.goldText,
+                minimumSize: const Size(0, 46),
+                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                side: BorderSide(color: ZyraColors.journeyGold),
+                shape: const StadiumBorder(),
+              ),
+              child: Text(blocked ? 'Unblock' : 'Show again'),
+            ),
+          ],
         ),
-        OutlinedButton(
-          key: ValueKey('privacy_${blocked ? 'unblock' : 'show'}_${person.id}'),
-          onPressed: ZyraTapFeedback.onTap(
-            context,
-            blocked
-                ? () => _confirmUnblock(person)
-                : () => widget.onShowAgain?.call(person.id),
-          ),
-          style: OutlinedButton.styleFrom(
-            foregroundColor: ZyraColors.goldText,
-            minimumSize: const Size(0, 34),
-            tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-            side: BorderSide(color: ZyraColors.journeyGold),
-            shape: const StadiumBorder(),
-          ),
-          child: Text(blocked ? 'Unblock' : 'Show again'),
-        ),
-      ],
-    ),
-  );
+      );
 
   Future<void> _confirmUnblock(ZyraPrivacyPerson person) async {
     if (widget.onUnblock == null) return;
@@ -222,34 +234,27 @@ class _ZyraPrivacySecurityPreviewState
                 ),
               ),
               const SizedBox(height: 18),
-              Text('Unblock ${person.firstName}?', style: ZyraText.pageTitle()),
+              Text(
+                'Unblock ${person.firstName}?',
+                style: ZyraText.smallTitle(),
+              ),
               const SizedBox(height: 12),
               Text(
                 "${person.firstName} won’t be told. An ended Journey or an old request does not come back.",
                 textAlign: TextAlign.center,
-                style: ZyraText.body(size: 14, color: ZyraColors.secondaryText),
+                style: ZyraText.helper(),
               ),
               const SizedBox(height: 20),
-              Divider(color: ZyraColors.divider),
-              TextButton(
-                key: const ValueKey('privacy_confirm_unblock'),
-                onPressed: () {
+              ZyraConfirmActions(
+                primaryLabel: 'Unblock',
+                secondaryLabel: 'Keep blocked',
+                primaryKey: const ValueKey('privacy_confirm_unblock'),
+                secondaryKey: const ValueKey('privacy_keep_blocked'),
+                onConfirm: () {
                   Navigator.of(sheetContext).pop();
                   widget.onUnblock?.call(person.id);
                 },
-                child: const Text('Unblock'),
-              ),
-              const SizedBox(height: 8),
-              OutlinedButton(
-                key: const ValueKey('privacy_keep_blocked'),
-                onPressed: () => Navigator.of(sheetContext).pop(),
-                style: OutlinedButton.styleFrom(
-                  minimumSize: const Size.fromHeight(52),
-                  foregroundColor: ZyraColors.secondaryText,
-                  side: BorderSide(color: ZyraColors.surfaceBorder),
-                  shape: const StadiumBorder(),
-                ),
-                child: const Text('Keep blocked'),
+                onKeep: () => Navigator.of(sheetContext).pop(),
               ),
             ],
           ),
@@ -269,17 +274,11 @@ class _ZyraPrivacySecurityPreviewState
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
-                    'Lock ZYRA with Face ID',
-                    style: ZyraText.body(size: 15),
-                  ),
+                  Text('Lock ZYRA with Face ID', style: ZyraText.mainText()),
                   const SizedBox(height: 4),
                   Text(
                     "If Face ID doesn’t work, use your phone’s passcode.",
-                    style: ZyraText.body(
-                      size: 12,
-                      color: ZyraColors.secondaryText,
-                    ),
+                    style: ZyraText.helper(),
                   ),
                 ],
               ),
@@ -359,7 +358,7 @@ class _ZyraPrivacySecurityPreviewState
           ? ZyraColors.goldTextStrong
           : ZyraColors.espresso,
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
-      minimumSize: const Size(0, 34),
+      minimumSize: const Size(0, 46),
       tapTargetSize: MaterialTapTargetSize.shrinkWrap,
       side: BorderSide(
         color: value == widget.lockDelay
@@ -385,12 +384,9 @@ class _ZyraPrivacySecurityPreviewState
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(title, style: ZyraText.body(size: 15)),
+              Text(title, style: ZyraText.mainText()),
               const SizedBox(height: 3),
-              Text(
-                detail,
-                style: ZyraText.body(size: 12, color: ZyraColors.secondaryText),
-              ),
+              Text(detail, style: ZyraText.helper()),
             ],
           ),
         ),
@@ -416,7 +412,7 @@ class _ZyraPrivacySecurityPreviewState
             Expanded(
               child: Text(
                 'Signed in with ${widget.signedInWith}',
-                style: ZyraText.body(size: 15),
+                style: ZyraText.mainText(),
               ),
             ),
             Text(
@@ -440,7 +436,7 @@ class _ZyraPrivacySecurityPreviewState
       _copy(
         'If you ever lose your $_primaryAccount, you can still sign in '
         'with $_backupProvider.',
-        size: 12.5,
+        size: 13,
       ),
     ],
     const SizedBox(height: 31),
@@ -474,7 +470,7 @@ class _ZyraPrivacySecurityPreviewState
           Expanded(
             child: Text(
               added ? _backupProvider : 'Add $_backupProvider as a backup',
-              style: ZyraText.body(size: 15),
+              style: ZyraText.mainText(),
             ),
           ),
           const SizedBox(width: 8),
@@ -494,7 +490,7 @@ class _ZyraPrivacySecurityPreviewState
       color: Colors.transparent,
       child: InkWell(
         key: const ValueKey('privacy_add_backup_sign_in'),
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(20),
         onTap: ZyraTapFeedback.onTap(context, widget.onAddBackupSignIn),
         child: row,
       ),
@@ -506,12 +502,11 @@ class _ZyraPrivacySecurityPreviewState
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(name, style: ZyraText.body(size: 15)),
+        Text(name, style: ZyraText.mainText()),
         const SizedBox(height: 4),
         Text(
           detail,
-          style: ZyraText.body(
-            size: 12,
+          style: ZyraText.helper(
             color: current ? _activeGreen : ZyraColors.secondaryText,
           ),
         ),
@@ -562,7 +557,7 @@ class _ZyraPrivacySecurityPreviewState
   Widget _card(List<Widget> children) => DecoratedBox(
     decoration: BoxDecoration(
       color: ZyraColors.cardSurface,
-      borderRadius: BorderRadius.circular(16),
+      borderRadius: BorderRadius.circular(20),
       border: Border.all(color: ZyraColors.surfaceBorder),
       boxShadow: const [
         BoxShadow(

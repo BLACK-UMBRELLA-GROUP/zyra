@@ -7504,7 +7504,10 @@ class _RevealedGuardianPortrait extends StatelessWidget {
                   : null,
             ),
             child: hasName
-                ? Text(guardian.initials, style: ZyraText.heading(size: 20))
+                ? Text(
+                    guardian.initials,
+                    style: ZyraText.heading(size: 20, exempt: true),
+                  )
                 : Icon(
                     Icons.person_outline_rounded,
                     color: ZyraColors.ink(0.70),

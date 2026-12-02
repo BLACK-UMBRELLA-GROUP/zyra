@@ -5,6 +5,7 @@ import 'zyra_tap_feedback.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import 'zyra_invitation_label.dart';
@@ -141,7 +142,7 @@ Widget zyraProfilesPill({
                                           ),
                                         )
                                       : ZyraText.button(
-                                          size: 12.5,
+                                          size: 13,
                                           color: ZyraColors.ink(
                                             onTap == null &&
                                                     !previewEnabledAppearance
@@ -452,28 +453,43 @@ class ZyraProfilesDots extends StatelessWidget {
         label: itemLabel?.call(i) ?? 'Page ${i + 1} of $count',
         excludeSemantics: true,
         onTap: exposeSemanticAction && feedbackAction != null ? action : null,
-        child: GestureDetector(
-          key: targetKey?.call(i),
-          behavior: HitTestBehavior.opaque,
-          onTap: feedbackAction != null ? action : null,
-          child: Container(
-            height: targetHeight,
-            padding: const EdgeInsets.symmetric(horizontal: 3),
-            child: Center(
-              child: Transform.translate(
-                offset: Offset(0, lift),
-                child: AnimatedContainer(
-                  key: dotKey(i),
-                  duration: MediaQuery.disableAnimationsOf(context)
-                      ? Duration.zero
-                      : const Duration(milliseconds: 180),
-                  width: i == index ? activeWidth : size,
-                  height: size,
-                  decoration: BoxDecoration(
-                    color: i == index
-                        ? activeColor ?? ZyraColors.journeyGold
-                        : inactiveColor ?? ZyraColors.ink(.35),
-                    borderRadius: BorderRadius.circular(20),
+        child: FocusableActionDetector(
+          enabled: feedbackAction != null,
+          shortcuts: const {
+            SingleActivator(LogicalKeyboardKey.enter): ActivateIntent(),
+            SingleActivator(LogicalKeyboardKey.space): ActivateIntent(),
+          },
+          actions: {
+            ActivateIntent: CallbackAction<ActivateIntent>(
+              onInvoke: (_) {
+                action();
+                return null;
+              },
+            ),
+          },
+          child: GestureDetector(
+            key: targetKey?.call(i),
+            behavior: HitTestBehavior.opaque,
+            onTap: feedbackAction != null ? action : null,
+            child: Container(
+              height: targetHeight,
+              padding: const EdgeInsets.symmetric(horizontal: 3),
+              child: Center(
+                child: Transform.translate(
+                  offset: Offset(0, lift),
+                  child: AnimatedContainer(
+                    key: dotKey(i),
+                    duration: MediaQuery.disableAnimationsOf(context)
+                        ? Duration.zero
+                        : const Duration(milliseconds: 180),
+                    width: i == index ? activeWidth : size,
+                    height: size,
+                    decoration: BoxDecoration(
+                      color: i == index
+                          ? activeColor ?? ZyraColors.journeyGold
+                          : inactiveColor ?? ZyraColors.ink(.35),
+                      borderRadius: BorderRadius.circular(20),
+                    ),
                   ),
                 ),
               ),

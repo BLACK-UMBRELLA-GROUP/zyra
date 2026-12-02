@@ -72,7 +72,7 @@ class _Owner {
             padding: const EdgeInsets.only(top: 59, bottom: 34),
             viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
             disableAnimations: true,
-            textScaler: TextScaler.linear(textScale),
+            textScaler: ZyraText.limitScaler(TextScaler.linear(textScale)),
           ),
           child: child!,
         ),
@@ -116,6 +116,15 @@ class _Owner {
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
     expect(checkpoints, isNotEmpty);
+    expect(
+      MediaQuery.textScalerOf(
+        tester.element(find.byType(ZyraOneJourneyConceptShell)),
+      ).scale(17),
+      closeTo(
+        textScale > ZyraText.maximumTextScale ? 23 : 17 * textScale,
+        .0001,
+      ),
+    );
   }
 }
 
@@ -643,8 +652,10 @@ void main() {
         MediaQuery.textScalerOf(
           tester.element(name),
         ).scale(text.style!.fontSize!),
-        42,
+        closeTo(20 * ZyraText.maximumTextScale, .0001),
       );
+      expect(text.style!.fontSize, 20);
+      expect(MediaQuery.textScalerOf(tester.element(name)).scale(17), 23);
       await Scrollable.ensureVisible(
         tester.element(find.text('Not taken up')),
         alignment: .5,

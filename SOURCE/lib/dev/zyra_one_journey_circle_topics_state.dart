@@ -728,7 +728,9 @@ class _CircleTopicsMenu extends StatelessWidget {
               Text(
                 label,
                 textAlign: TextAlign.center,
-                style: ZyraText.body(size: 11.5).copyWith(height: 1.2),
+                style: ZyraText.detail(
+                  color: ZyraColors.espresso,
+                ).copyWith(height: 1.2),
               ),
             ],
           ),
@@ -798,7 +800,7 @@ class _CircleTopicsMenu extends StatelessWidget {
                   children: [
                     Text(
                       person.isCurrentUser ? 'You' : person.firstName,
-                      style: ZyraText.body(size: 15),
+                      style: ZyraText.mainText(),
                     ),
                     const SizedBox(height: 2),
                     Text(
@@ -807,12 +809,11 @@ class _CircleTopicsMenu extends StatelessWidget {
                           : person.isMainGuardian
                           ? 'MAIN GUARDIAN'
                           : 'ADDITIONAL GUARDIAN',
-                      style: ZyraText.subtext(
-                        size: 10.5,
+                      style: ZyraText.label(
                         color: person.isMainGuardian
                             ? const Color(0xFF845F24)
                             : const Color(0xFF6E6257),
-                      ).copyWith(letterSpacing: 1),
+                      ),
                     ),
                   ],
                 ),
@@ -830,8 +831,7 @@ class _CircleTopicsMenu extends StatelessWidget {
                 ),
                 child: Text(
                   readsOnly ? 'Reads only' : 'Writes',
-                  style: ZyraText.body(
-                    size: 11,
+                  style: ZyraText.helper(
                     color: readsOnly
                         ? const Color(0xFF6E6257)
                         : const Color(0xFF845F24),
@@ -916,15 +916,13 @@ class _CircleTopicsMenu extends StatelessWidget {
           const SizedBox(height: 10),
           Text(
             'Guardian Circle',
-            style: ZyraText.heading(
-              size: 22,
-            ).copyWith(fontWeight: FontWeight.w300),
+            style: ZyraText.smallTitle(),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 2),
           Text(
             '${participants.length} in this circle',
-            style: ZyraText.subtext(size: 12.5),
+            style: ZyraText.helper(),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 16),
@@ -973,11 +971,10 @@ class _CircleTopicsMenu extends StatelessWidget {
           const SizedBox(height: 16),
           SizedBox(
             width: double.infinity,
-            height: 48,
             child: FilledButton(
               key: const ValueKey('circle_topics_done'),
               onPressed: bind(context, onDone),
-              style: ZyraButtonStyle.defaultStyle(
+              style: ZyraButtonStyle.main(
                 FilledButton.styleFrom(
                   backgroundColor: ZyraColors.ivoryTop,
                   foregroundColor: ZyraColors.foreground,
@@ -1019,10 +1016,7 @@ class _CircleTopicsMenu extends StatelessWidget {
                     child: Text(
                       text,
                       textAlign: TextAlign.center,
-                      style: ZyraText.body(
-                        size: 12.5,
-                        color: const Color(0xFFFFFFFE),
-                      ),
+                      style: ZyraText.mainText(color: const Color(0xFFFFFFFE)),
                     ),
                   ),
                 ),

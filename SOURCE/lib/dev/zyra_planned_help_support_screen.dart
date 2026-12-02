@@ -1,4 +1,5 @@
 import '../widgets/zyra_developer_title.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../widgets/zyra_reference_label.dart';
 import '../widgets/zyra_state_widgets.dart';
 import '../widgets/zyra_help_support_page.dart';
@@ -286,7 +287,7 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
         elevation: 0,
         title: ZyraDeveloperTitle(
           enabled: widget.telemetrySurface == ZyraTelemetrySurface.seeker,
-          child: Text('Help & Support', style: ZyraText.heading(size: 17)),
+          child: Text('Help & Support', style: ZyraText.pageTitle()),
         ),
         iconTheme: IconThemeData(color: ZyraColors.ink(0.70)),
       ),
@@ -323,7 +324,7 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
                 icon: const Icon(Icons.verified_user_outlined, size: 18),
                 label: Text(
                   'Your safety reports',
-                  style: ZyraText.button(size: 12.5),
+                  style: ZyraText.button(size: 14),
                 ),
               ),
             SizedBox(height: 22),
@@ -356,7 +357,7 @@ class _SearchField extends StatelessWidget {
     return TextField(
       controller: controller,
       onChanged: onChanged,
-      style: ZyraText.body(size: 15, color: ZyraColors.foreground),
+      style: ZyraText.subheading(color: ZyraColors.foreground),
       decoration: InputDecoration(
         hintText: 'What do you need help with?',
         hintStyle: ZyraText.subtext(size: 14),
@@ -365,7 +366,7 @@ class _SearchField extends StatelessWidget {
         fillColor: ZyraColors.iconButtonBg,
         contentPadding: const EdgeInsets.symmetric(vertical: 14),
         border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
           borderSide: BorderSide.none,
         ),
       ),
@@ -435,7 +436,7 @@ class _HelpTileState extends State<_HelpTile> {
             padding: const EdgeInsets.fromLTRB(16, 14, 14, 14),
             decoration: BoxDecoration(
               color: ZyraColors.cardSurface,
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
               border: Border.all(color: ZyraColors.surfaceBorder),
               boxShadow: ZyraColors.cardShadows,
             ),
@@ -449,7 +450,7 @@ class _HelpTileState extends State<_HelpTile> {
                       child: Text(
                         widget.entry.question,
                         style: ZyraText.body(
-                          size: 14.5,
+                          size: 14,
                           color: ZyraColors.foreground,
                         ),
                       ),
@@ -468,10 +469,7 @@ class _HelpTileState extends State<_HelpTile> {
                 ),
                 if (_open) ...[
                   SizedBox(height: 10),
-                  Text(
-                    widget.entry.answer,
-                    style: ZyraText.subtext(size: 13.5),
-                  ),
+                  Text(widget.entry.answer, style: ZyraText.mainText()),
                 ],
               ],
             ),
@@ -567,7 +565,7 @@ class _ContactCard extends StatelessWidget {
         children: [
           Text(
             'Still need us?',
-            style: ZyraText.body(size: 15, color: ZyraColors.foreground),
+            style: ZyraText.mainText(color: ZyraColors.foreground),
           ),
           SizedBox(height: 6),
           Text(
@@ -598,7 +596,7 @@ class _ContactCard extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: ZyraText.body(
-                  size: 15.5,
+                  size: 14,
                   color: ZyraColors.foreground,
                 ).copyWith(fontWeight: FontWeight.w600),
               ),
@@ -612,14 +610,11 @@ class _ContactCard extends StatelessWidget {
               key: const ValueKey('help-support-signed-in-line'),
               TextSpan(
                 children: [
-                  TextSpan(
-                    text: 'Signed in as  ',
-                    style: ZyraText.subtext(size: 12.5),
-                  ),
+                  TextSpan(text: 'Signed in as  ', style: ZyraText.helper()),
                   TextSpan(
                     text: email,
                     style: ZyraText.body(
-                      size: 12.5,
+                      size: 13,
                       color: ZyraColors.foreground,
                     ),
                   ),

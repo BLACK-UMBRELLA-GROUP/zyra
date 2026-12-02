@@ -257,67 +257,105 @@ class ZyraText {
     font: font,
   );
 
-  /// Covers the small number of Material widgets that use theme defaults
-  /// instead of an explicit ZyraText style.
-  static TextTheme textTheme(TextTheme base) {
-    final selected = useTestFontStubs
-        ? base.apply(fontFamily: testReadingFontFamily ?? appFont.family)
-        : switch (appFont) {
-            ZyraAppFont.jost => GoogleFonts.jostTextTheme(base),
-            ZyraAppFont.manrope => GoogleFonts.manropeTextTheme(base),
-            ZyraAppFont.dmSans => GoogleFonts.dmSansTextTheme(base),
-            ZyraAppFont.plusJakartaSans => GoogleFonts.plusJakartaSansTextTheme(
-              base,
-            ),
-            ZyraAppFont.outfit => GoogleFonts.outfitTextTheme(base),
-            ZyraAppFont.urbanist => GoogleFonts.urbanistTextTheme(base),
-            ZyraAppFont.montserrat => GoogleFonts.montserratTextTheme(base),
-            ZyraAppFont.raleway => GoogleFonts.ralewayTextTheme(base),
-            ZyraAppFont.lora => GoogleFonts.loraTextTheme(base),
-            ZyraAppFont.cormorantGaramond =>
-              GoogleFonts.cormorantGaramondTextTheme(base),
-            ZyraAppFont.inter => GoogleFonts.interTextTheme(base),
-            ZyraAppFont.poppins => base.apply(
-              fontFamily: ZyraAppFont.poppins.family,
-            ),
-            ZyraAppFont.nunitoSans => GoogleFonts.nunitoSansTextTheme(base),
-            ZyraAppFont.sourceSans3 => GoogleFonts.sourceSans3TextTheme(base),
-            ZyraAppFont.workSans => GoogleFonts.workSansTextTheme(base),
-            ZyraAppFont.quicksand => GoogleFonts.quicksandTextTheme(base),
-            ZyraAppFont.libreBaskerville =>
-              GoogleFonts.libreBaskervilleTextTheme(base),
-            ZyraAppFont.merriweather => GoogleFonts.merriweatherTextTheme(base),
-          };
-    TextStyle? resolve(TextStyle? style) =>
-        style == null ? null : resolveReadingStyle(style);
-    return selected.copyWith(
-      displayLarge: resolve(selected.displayLarge),
-      displayMedium: resolve(selected.displayMedium),
-      displaySmall: resolve(selected.displaySmall),
-      headlineLarge: resolve(selected.headlineLarge),
-      headlineMedium: resolve(selected.headlineMedium),
-      headlineSmall: resolve(selected.headlineSmall),
-      titleLarge: resolve(selected.titleLarge),
-      titleMedium: resolve(selected.titleMedium),
-      titleSmall: resolve(selected.titleSmall),
-      bodyLarge: resolve(selected.bodyLarge),
-      bodyMedium: resolve(selected.bodyMedium),
-      bodySmall: resolve(selected.bodySmall),
-      labelLarge: resolve(selected.labelLarge),
-      labelMedium: resolve(selected.labelMedium),
-      labelSmall: resolve(selected.labelSmall),
-    );
-  }
+  /// LOCK 52: each reading job has one size. Legacy explicit-size helpers
+  /// remain for the separately specified logo, initials, glyphs and badges.
+  // Q256: with the shared 16 pt inset below the 59 pt safe area, Poppins
+  // Title has a measured baseline at 101.6 pt (locked target 101.7 ± 1).
+  static TextStyle title({Color? color}) => _appStyle(
+    size: 28,
+    weight: FontWeight.w300,
+    color: color ?? ZyraColors.espresso,
+    letterSpacing: .2,
+  ).copyWith(height: 1.2);
 
-  static TextStyle heading({double size = 20, Color? color}) => _appStyle(
-    size: size,
-    weight: FontWeight.w200,
-    color: color ?? ZyraColors.foreground,
+  static TextStyle bigLine({Color? color}) => _appStyle(
+    size: 24,
+    weight: FontWeight.w300,
+    color: color ?? ZyraColors.espresso,
   );
 
+  static TextStyle smallTitle({Color? color}) => _appStyle(
+    size: 20,
+    weight: FontWeight.w300,
+    color: color ?? ZyraColors.espresso,
+  );
+
+  static TextStyle subheading({Color? color}) => _appStyle(
+    size: 16,
+    weight: FontWeight.w300,
+    color: color ?? ZyraColors.espresso,
+  );
+
+  static TextStyle mainText({Color? color}) => _appStyle(
+    size: 14,
+    weight: FontWeight.w400,
+    color: color ?? ZyraColors.espresso,
+  );
+
+  static TextStyle helper({Color? color}) => _appStyle(
+    size: 13,
+    weight: FontWeight.w400,
+    color: color ?? ZyraColors.secondaryText,
+  );
+
+  static TextStyle detail({Color? color}) => _appStyle(
+    size: 12,
+    weight: FontWeight.w400,
+    color: color ?? ZyraColors.secondaryText,
+  );
+
+  static TextStyle label({Color? color}) => _appStyle(
+    size: 11,
+    weight: FontWeight.w400,
+    color: color ?? ZyraColors.secondaryText,
+    letterSpacing: 1,
+  );
+
+  /// The largest normal iPhone size is 23 pt over the 17 pt default. Preserve
+  /// the platform scaler below that limit, including nonlinear scaling.
+  static const double maximumTextScale = 23 / 17;
+  static TextScaler limitScaler(TextScaler scaler) =>
+      scaler.clamp(maxScaleFactor: maximumTextScale);
+
+  /// Material defaults use the same jobs as explicit app text.
+  static TextTheme textTheme(TextTheme base) => base.copyWith(
+    displayLarge: title(),
+    displayMedium: bigLine(),
+    displaySmall: smallTitle(),
+    headlineLarge: title(),
+    headlineMedium: bigLine(),
+    headlineSmall: smallTitle(),
+    titleLarge: smallTitle(),
+    titleMedium: subheading(),
+    titleSmall: mainText(),
+    bodyLarge: mainText(),
+    bodyMedium: mainText(),
+    bodySmall: helper(),
+    labelLarge: mainText(),
+    labelMedium: detail(),
+    labelSmall: label(),
+  );
+
+  /// Exact legacy aliases for the four heading jobs. Initials and numbers
+  /// inside circles retain their separately approved treatment with [exempt].
+  static TextStyle heading({
+    double size = 20,
+    Color? color,
+    bool exempt = false,
+  }) {
+    final resolvedColor = color ?? ZyraColors.foreground;
+    if (!exempt) {
+      if (size == 28) return title(color: resolvedColor);
+      if (size == 24) return bigLine(color: resolvedColor);
+      if (size == 20) return smallTitle(color: resolvedColor);
+      if (size == 16) return subheading(color: resolvedColor);
+    }
+    return _appStyle(size: size, weight: FontWeight.w200, color: resolvedColor);
+  }
+
   /// One reading-face size, weight and colour for the main tab headings.
-  static const double pageTitleSize = 26;
-  static TextStyle pageTitle() => heading(size: pageTitleSize);
+  static const double pageTitleSize = 28;
+  static TextStyle pageTitle() => title();
 
   // OA-ZYRA-122 §1 (2026-07-19): letterSpacing widened 1 -> 3 for a more
   // deliberate, premium feel on the wordmark — a full typeface swap was
@@ -375,13 +413,13 @@ class ZyraText {
           letterSpacing: 4,
         );
 
-  static TextStyle body({double size = 13, Color? color}) => _appStyle(
+  static TextStyle body({double size = 14, Color? color}) => _appStyle(
     size: size,
     weight: FontWeight.w300,
     color: color ?? ZyraColors.foregroundBody,
   );
 
-  static TextStyle subtext({double size = 12.5, Color? color}) => _appStyle(
+  static TextStyle subtext({double size = 13, Color? color}) => _appStyle(
     size: size,
     weight: FontWeight.w300,
     color: color ?? ZyraColors.foregroundSecondary,
@@ -435,23 +473,14 @@ class ZyraText {
   /// uses fall back to the dark theme's near-white default — visually
   /// what they showed before. Call sites that pass an explicit colour
   /// (e.g. End Journey coral) are unaffected.
-  static TextStyle button({double size = 15, Color? color}) => _appStyle(
+  static TextStyle button({double size = 14, Color? color}) => _appStyle(
     size: size,
     weight: FontWeight.w400,
     color: color,
     letterSpacing: 0.5,
   );
 
-  static TextStyle chapterLabel({Color? color}) => _appStyle(
-    size: 10,
-    weight: FontWeight.w300,
-    color: color ?? ZyraColors.foregroundSecondary,
-    letterSpacing: 0.8,
-  );
+  static TextStyle chapterLabel({Color? color}) => label(color: color);
 
-  static TextStyle privacyText({Color? color}) => _appStyle(
-    size: 11,
-    weight: FontWeight.w300,
-    color: color ?? ZyraColors.foregroundMuted,
-  );
+  static TextStyle privacyText({Color? color}) => detail(color: color);
 }

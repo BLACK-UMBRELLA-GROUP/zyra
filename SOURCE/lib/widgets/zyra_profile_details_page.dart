@@ -189,18 +189,13 @@ class ZyraProfileDetailsPage extends StatelessWidget {
           }
           final name = '${profile.firstName} ${profile.surnameLine ?? ''}'
               .trim();
-          final nameStyle = ZyraText.heading(size: 28).copyWith(height: 1.1);
+          final nameStyle = ZyraText.title();
           final byline = familyIntroduction
               ? 'Both families agree to introduce you'
               : introductionByline == null
               ? null
               : 'Put forward by $introductionByline';
-          final bylineStyle = ZyraText.body(
-            size: familyIntroduction ? 12 : 14,
-            color: familyIntroduction
-                ? ZyraColors.goldText
-                : ZyraColors.journeyGold,
-          );
+          final bylineStyle = ZyraText.helper(color: ZyraColors.goldText);
           final textHeight =
               zyraCardTextHeight(context, name, nameStyle, fullWidth) +
               (profile.seekerPlan == ZyraPlan.one
@@ -285,9 +280,7 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                                 zyraCardWords(
                                   context,
                                   name,
-                                  ZyraText.heading(
-                                    size: compact ? 24 : 28,
-                                  ).copyWith(height: 1.1),
+                                  ZyraText.title(),
                                   textWidth,
                                   align: compact
                                       ? TextAlign.start
@@ -440,12 +433,8 @@ class ZyraProfileFactTile extends StatelessWidget {
   static const _padding = EdgeInsets.symmetric(horizontal: 14, vertical: 12);
   static const _gap = 6.0;
 
-  static TextStyle get _labelStyle => ZyraText.body(
-    size: 11,
-    color: ZyraColors.secondaryText,
-  ).copyWith(letterSpacing: 1.1);
-  static TextStyle get _valueStyle => ZyraText.button(
-    size: 15,
+  static TextStyle get _labelStyle => ZyraText.label();
+  static TextStyle get _valueStyle => ZyraText.helper(
     color: ZyraColors.foregroundBody,
   ).copyWith(letterSpacing: 0, height: 1.2);
 
@@ -613,7 +602,7 @@ class _InfoRow extends StatelessWidget {
           zyraCardTextHeight(
             context,
             title,
-            ZyraText.body(size: 15),
+            ZyraText.mainText(),
             textWidth - (informationOnly ? 0 : 28),
           ),
         ) +
@@ -623,7 +612,7 @@ class _InfoRow extends StatelessWidget {
                   zyraCardTextHeight(
                     context,
                     subtitle,
-                    ZyraText.body(size: 12),
+                    ZyraText.helper(),
                     textWidth,
                   ));
     return 24 + math.max(22, height);
@@ -661,10 +650,7 @@ class _InfoRow extends StatelessWidget {
                             child: Text(
                               title,
                               softWrap: true,
-                              style: ZyraText.body(
-                                size: 15,
-                                color: ZyraColors.espresso,
-                              ),
+                              style: ZyraText.mainText(),
                             ),
                           ),
                           if (!informationOnly) ...[
@@ -678,14 +664,7 @@ class _InfoRow extends StatelessWidget {
                       ),
                       if (subtitle case final detail?) ...[
                         const SizedBox(height: 3),
-                        Text(
-                          detail,
-                          softWrap: true,
-                          style: ZyraText.body(
-                            size: 12,
-                            color: ZyraColors.secondaryText,
-                          ),
-                        ),
+                        Text(detail, softWrap: true, style: ZyraText.helper()),
                       ],
                     ],
                   ),

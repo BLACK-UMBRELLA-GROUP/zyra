@@ -90,7 +90,7 @@ Widget _app(
   theme: ThemeData.dark(),
   builder: (context, child) => MediaQuery(
     data: MediaQuery.of(context).copyWith(
-      textScaler: TextScaler.linear(largeText ? 2 : 1),
+      textScaler: ZyraText.limitScaler(TextScaler.linear(largeText ? 2 : 1)),
       disableAnimations: reducedMotion,
     ),
     child: child!,
@@ -384,7 +384,7 @@ void main() {
     expect(_state(tester).changes, 0);
     expect(find.text('Use this Guardian place?'), findsOneWidget);
     final staleConfirm = tester
-        .widget<TextButton>(_key('wallet_confirm'))
+        .widget<OutlinedButton>(_key('wallet_confirm'))
         .onPressed!;
     await _tap(tester, 'wallet_confirm');
     expect(_state(tester).changes, 1);
@@ -611,7 +611,9 @@ void main() {
     );
     await _familyPage(tester, 2);
     await _tap(tester, 'wallet_assign_sample-spare-guardian');
-    final old = tester.widget<TextButton>(_key('wallet_confirm')).onPressed!;
+    final old = tester
+        .widget<OutlinedButton>(_key('wallet_confirm'))
+        .onPressed!;
     _state(
       tester,
     ).replace(_state(tester).draft.copyWith(inventoryAvailable: false));
@@ -825,7 +827,7 @@ void main() {
         await _familyPage(tester, 2);
         await _tap(tester, 'wallet_assign_sample-spare-guardian');
         final retained = tester
-            .widget<TextButton>(_key('wallet_confirm'))
+            .widget<OutlinedButton>(_key('wallet_confirm'))
             .onPressed!;
         await _tap(tester, 'wallet_cancel');
         await _tap(
@@ -1014,7 +1016,7 @@ void main() {
         await tester.ensureVisible(message);
         await tester.pumpAndSettle();
         expect(message.hitTestable(), findsOneWidget);
-        expect(tester.widget<Text>(message).style!.fontSize, 12.5);
+        expect(tester.widget<Text>(message).style!.fontSize, 13);
         expect(find.textContaining('could not be checked'), findsNothing);
         expect(_key('wallet_family_pages'), findsNothing);
         expect(_key('wallet_availability'), findsNothing);
@@ -1044,7 +1046,7 @@ void main() {
         } else {
           expect(scroll.maxScrollExtent, greaterThan(0));
           final messageContext = tester.element(message);
-          expect(MediaQuery.textScalerOf(messageContext).scale(12.5), 25);
+          expect(MediaQuery.textScalerOf(messageContext).scale(17), 23);
           await tester.drag(_key('wallet_scroll'), const Offset(0, -120));
           await tester.pumpAndSettle();
           expect(scroll.pixels, greaterThan(0));

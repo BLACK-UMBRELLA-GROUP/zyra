@@ -58,7 +58,7 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
             setupOverview
                 ? 'A separate profile, with the same login. Here is what comes next.'
                 : 'Your $_current profile is ready. Add a $_target profile without another email or signing out.',
-            style: ZyraText.subtext(size: 14).copyWith(height: 1.5),
+            style: ZyraText.helper().copyWith(height: 1.5),
           ),
           const SizedBox(height: 24),
           if (setupOverview)
@@ -74,7 +74,7 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
           Text(
             'Setup preview · no profile is created.',
             textAlign: TextAlign.center,
-            style: ZyraText.subtext(size: 11.5),
+            style: ZyraText.detail(),
           ),
           const SizedBox(height: 16),
           _action(
@@ -98,14 +98,11 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('$_current profile', style: ZyraText.heading(size: 19)),
+              Text('$_current profile', style: ZyraText.smallTitle()),
               const SizedBox(height: 5),
               Text(currentMembership, style: ZyraText.subtext(size: 13)),
               const SizedBox(height: 12),
-              Text(
-                'CURRENT',
-                style: ZyraText.chapterLabel(color: ZyraColors.goldText),
-              ),
+              Text('CURRENT', style: ZyraText.label()),
             ],
           ),
         ),
@@ -128,7 +125,7 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('$_target profile', style: ZyraText.heading(size: 20)),
+                  Text('$_target profile', style: ZyraText.smallTitle()),
                   const SizedBox(height: 5),
                   Text(
                     'Not set up yet',
@@ -231,7 +228,7 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
                       const SizedBox(height: 6),
                       Text(
                         steps[index].$2,
-                        style: ZyraText.subtext(size: 12).copyWith(height: 1.5),
+                        style: ZyraText.helper().copyWith(height: 1.5),
                       ),
                     ],
                   ),
@@ -255,12 +252,16 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
         const SizedBox(height: 10),
         Text(
           'Your existing identity check stays with your login.',
-          style: ZyraText.subtext(size: 12.5).copyWith(height: 1.5),
+          style: ZyraText.mainText(
+            color: ZyraColors.secondaryText,
+          ).copyWith(height: 1.5),
         ),
         const SizedBox(height: 8),
         Text(
           ZyraAccountContextPolicy.separateSummary,
-          style: ZyraText.subtext(size: 12.5).copyWith(height: 1.5),
+          style: ZyraText.mainText(
+            color: ZyraColors.secondaryText,
+          ).copyWith(height: 1.5),
         ),
       ],
     ),

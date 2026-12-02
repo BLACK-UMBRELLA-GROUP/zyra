@@ -126,7 +126,7 @@ Future<void> _mount(
         data: MediaQuery.of(context).copyWith(
           padding: const EdgeInsets.only(top: 59, bottom: 34),
           viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
-          textScaler: TextScaler.linear(compact ? 2 : 1),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(compact ? 2 : 1)),
           disableAnimations: true,
         ),
         child: RepaintBoundary(key: _captureKey, child: child!),
@@ -140,6 +140,11 @@ Future<void> _mount(
     ),
   );
   await tester.pumpAndSettle();
+  expect(
+    MediaQuery.textScalerOf(tester.element(find.byKey(_captureKey))).scale(17),
+    closeTo(compact ? 23 : 17, .0001),
+    reason: 'The raw 200 percent input is capped at the normal iPhone top.',
+  );
   expect(tester.takeException(), isNull);
 }
 
@@ -324,23 +329,55 @@ void main() {
       );
       expect(scrollable, findsOneWidget);
       final position = tester.state<ScrollableState>(scrollable).position;
-      expect(position.maxScrollExtent, compact ? greaterThan(0) : 0);
-      final baseline = tester.getCenter(_key('membership-section-current')).dy;
-      for (final section in const [
+      expect(position.pixels, 0);
+      const sections = [
         ZyraMembershipSection.current,
         ZyraMembershipSection.seeker,
         ZyraMembershipSection.guardian,
         ZyraMembershipSection.family,
-      ]) {
+      ];
+      final naturalWidth = sections.fold<double>(
+        3 * 8,
+        (width, section) =>
+            width +
+            tester.getSize(_key('membership-section-${section.name}')).width,
+      );
+      expect(
+        position.maxScrollExtent,
+        closeTo(
+          (naturalWidth - position.viewportDimension).clamp(
+            0.0,
+            double.infinity,
+          ),
+          .001,
+        ),
+      );
+      final baseline = tester.getCenter(_key('membership-section-current')).dy;
+      Rect? previous;
+      for (final section in sections) {
         final pill = _key('membership-section-${section.name}');
+        final bounds = tester.getRect(pill);
+        if (previous case final previous?) {
+          expect(bounds.left - previous.right, closeTo(8, .001));
+        }
+        previous = bounds;
         expect(tester.getCenter(pill).dy, closeTo(baseline, .01));
-        expect(tester.getSize(pill).height, greaterThanOrEqualTo(44));
+        expect(bounds.height, 42);
         final text = find.descendant(of: pill, matching: find.byType(Text));
-        expect(tester.widget<Text>(text).maxLines, 1);
-        expect(
-          tester.renderObject<RenderParagraph>(text).didExceedMaxLines,
-          isFalse,
+        final label = tester.widget<Text>(text);
+        expect(label.softWrap, isFalse);
+        expect(DefaultTextStyle.of(tester.element(text)).style.fontSize, 13);
+        final paragraph = tester.renderObject<RenderParagraph>(text);
+        final wholeLabel = paragraph.getBoxesForSelection(
+          TextSelection(baseOffset: 0, extentOffset: label.data!.length),
         );
+        expect(wholeLabel, hasLength(1));
+        expect(wholeLabel.single.left, greaterThanOrEqualTo(-.001));
+        expect(
+          wholeLabel.single.right,
+          lessThanOrEqualTo(paragraph.size.width + .001),
+        );
+        expect(paragraph.didExceedMaxLines, isFalse);
       }
       expect(_key('membership-current'), findsOneWidget);
       await _capture(
@@ -349,10 +386,7 @@ void main() {
       );
       await tester.drag(strip, const Offset(-1200, 0));
       await tester.pumpAndSettle();
-      expect(
-        position.pixels,
-        position.maxScrollExtent > 0 ? greaterThan(0) : 0,
-      );
+      expect(position.pixels, closeTo(position.maxScrollExtent, .001));
       expect(_key('membership-current'), findsOneWidget);
       final family = _key('membership-section-family');
       expect(family.hitTestable(), findsOneWidget);
@@ -863,11 +897,24 @@ void main() {
       );
       expect(_walletPosition(tester).maxScrollExtent, greaterThan(0));
       expect(find.byType(FittedBox), findsNothing);
-      expect(_key('wallet_identity_seeker_stacked'), findsOneWidget);
+      expect(_key('wallet_identity_seeker_row'), findsOneWidget);
       _expectWholeIdentityWord(tester, 'Seeker profile', 'Seeker');
+      final title = find.text('Seeker profile');
+      final titleContext = tester.element(title);
+      final word = TextPainter(
+        text: TextSpan(text: 'Seeker', style: tester.widget<Text>(title).style),
+        textDirection: Directionality.of(titleContext),
+        textScaler: MediaQuery.textScalerOf(titleContext),
+      )..layout();
+      // The normal phone layout now fits. Retain the actual fallback branch
+      // with a bounded component one pixel below its measured word budget:
+      // page sides20, card sides16, halo80 and halo/name gap18.
+      final fallbackWidth = 40 + 32 + 80 + 18 + word.width - 1;
+      word.dispose();
+
       await _capture(tester, '24-subscription-wallet-320-200');
       await _walletFamilyPage(tester, 2);
-      expect(_key('wallet_identity_guardian_stacked'), findsOneWidget);
+      expect(_key('wallet_identity_guardian_row'), findsOneWidget);
       _expectWholeIdentityWord(tester, 'Guardian One', 'Guardian');
       await _tap(tester, 'wallet_assign_sample-spare-guardian');
       expect(_key('wallet_confirmation'), findsOneWidget);
@@ -884,6 +931,29 @@ void main() {
         find.text('Not active · awaiting recipient agreement'),
         findsOneWidget,
       );
+      expect(tester.takeException(), isNull);
+      await _mount(
+        tester,
+        Align(
+          alignment: Alignment.topCenter,
+          child: SizedBox(
+            width: fallbackWidth,
+            child: ZyraSubscriptionWalletPreview(
+              draft: ZyraSubscriptionWalletDraft.sample(),
+              showBackButton: false,
+              onChanged: (_) => fail('Layout cannot change the wallet.'),
+              onSwitch: (_) => fail('Layout cannot switch a role.'),
+              onSetup: (_) => fail('Layout cannot start setup.'),
+              onMembership: (_) => fail('Layout cannot buy membership.'),
+            ),
+          ),
+        ),
+        compact: true,
+      );
+      expect(_key('wallet_identity_seeker_stacked'), findsOneWidget);
+      expect(_key('wallet_identity_seeker_row'), findsNothing);
+      _expectWholeIdentityWord(tester, 'Seeker profile', 'Seeker');
+      expect(find.byType(FittedBox), findsNothing);
       expect(tester.takeException(), isNull);
     },
   );

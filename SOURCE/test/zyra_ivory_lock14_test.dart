@@ -26,12 +26,12 @@ void main() {
           (file) => file.readAsStringSync().contains('ZyraColors.$retiredFill'),
         );
     expect(callers, isEmpty);
-    expect(ZyraColors.cardSurface, const Color(0xD9FAF5EC));
+    expect(ZyraColors.cardSurface, const Color.fromRGBO(250, 245, 236, .85));
     expect(ZyraColors.lowerSurface, ZyraColors.ivoryTop);
-    expect(ZyraColors.modalSheetSurface, ZyraColors.ivoryTop);
+    expect(ZyraColors.modalSheetSurface, const Color(0xFFF7F2EA));
     expect(ZyraColors.frostSelectedFill, ZyraColors.ivoryTop);
     expect(ZyraColors.ink(.18), ZyraColors.warmOverlay.withValues(alpha: .18));
-    expect(ZyraColors.divider, const Color(0x1A3E2E1E));
+    expect(ZyraColors.divider, const Color.fromRGBO(62, 46, 30, .06));
     expect(ZyraColors.progressTrack, isNot(ZyraColors.surfaceFill));
   });
   test('LOCK14 opaque reading roles and gold text fills meet 4.5:1', () {

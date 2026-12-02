@@ -6,6 +6,7 @@ import '../widgets/zyra_floating_surface.dart';
 import 'package:flutter/material.dart';
 import '../data/zyra_reference_data.dart';
 import '../theme/zyra_colors.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_profiles_components.dart';
 import '../widgets/zyra_tap_feedback.dart';
@@ -217,7 +218,11 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
   }) => Text(
     value,
     textAlign: align,
-    style: ZyraText.body(size: size, color: color ?? ZyraColors.ink(.65)),
+    style: switch (size) {
+      14 => ZyraText.mainText(color: color ?? ZyraColors.secondaryText),
+      12 => ZyraText.detail(color: color ?? ZyraColors.secondaryText),
+      _ => ZyraText.helper(color: color ?? ZyraColors.secondaryText),
+    },
   );
   Widget _button(
     String key,
@@ -288,7 +293,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
               : null,
           child: _text(
             labels[i],
-            size: 12.5,
+            size: 13,
             color: ZyraColors.ink(i == selected ? .95 : .65),
             align: TextAlign.center,
           ),
@@ -314,9 +319,10 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             var vertical = large;
             for (var i = 0; i < labels.length && !vertical; i++) {
               var style = DefaultTextStyle.of(context).style.merge(
-                ZyraText.body(
-                  size: 12.5,
-                  color: ZyraColors.ink(i == selected ? .95 : .65),
+                ZyraText.helper(
+                  color: i == selected
+                      ? ZyraColors.espresso
+                      : ZyraColors.secondaryText,
                 ),
               );
               if (bold) {
@@ -423,7 +429,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
     IconData icon,
     String label,
     Widget action, {
-    double size = 12,
+    double size = 13,
   }) {
     final details = Row(
       children: [
@@ -680,7 +686,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             focusNode: active ? _focus : null,
             enabled: _paintEnabled,
             textInputAction: TextInputAction.done,
-            style: ZyraText.body(size: 14),
+            style: ZyraText.subheading(),
             onChanged: (_) {
               if (guard()) setState(() {});
             },
@@ -692,10 +698,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             },
             decoration: InputDecoration(
               hintText: 'Search any $kind',
-              hintStyle: ZyraText.body(
-                size: 13,
-                color: ZyraColors.secondaryText,
-              ),
+              hintStyle: ZyraText.subheading(color: ZyraColors.secondaryText),
               prefixIcon: Icon(
                 Icons.search,
                 size: 18,
@@ -709,15 +712,21 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                 vertical: 14,
               ),
               border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(15),
+                borderRadius: BorderRadius.circular(
+                  ZyraCardMetrics.innerRadius,
+                ),
                 borderSide: BorderSide(color: ZyraColors.surfaceBorder),
               ),
               focusedBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(15),
+                borderRadius: BorderRadius.circular(
+                  ZyraCardMetrics.innerRadius,
+                ),
                 borderSide: BorderSide(color: ZyraColors.surfaceBorder),
               ),
               enabledBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(15),
+                borderRadius: BorderRadius.circular(
+                  ZyraCardMetrics.innerRadius,
+                ),
                 borderSide: BorderSide(color: ZyraColors.surfaceBorder),
               ),
             ),
@@ -734,11 +743,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
           ),
         ],
         const SizedBox(height: 14),
-        _text(
-          query.isEmpty ? 'POPULAR' : 'MATCHES',
-          size: 10,
-          color: ZyraColors.ink(.5),
-        ),
+        Text(query.isEmpty ? 'POPULAR' : 'MATCHES', style: ZyraText.label()),
         const SizedBox(height: 8),
         if (suggestions.isEmpty && query.isNotEmpty)
           _text('No $kind called “$query”.', size: 12)
@@ -782,14 +787,14 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
     final guard = _guard(page);
     final canPage = widget.canPage;
     return ZyraFloatingSurface(
-      radius: 18,
+      radius: ZyraCardMetrics.floatingRadius,
       child: Container(
         key: const ValueKey('filter-heritage-lock-panel'),
         padding: const EdgeInsets.symmetric(vertical: 18, horizontal: 16),
         decoration: BoxDecoration(
           color: ZyraColors.cardSurface,
           border: Border.all(color: ZyraColors.surfaceBorder),
-          borderRadius: BorderRadius.circular(18),
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -803,9 +808,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             Text(
               'Comes with Seeker One',
               textAlign: TextAlign.center,
-              style: ZyraText.body(
-                size: 17,
-              ).copyWith(fontWeight: FontWeight.w300, height: 1.2),
+              style: ZyraText.smallTitle().copyWith(height: 1.2),
             ),
             const SizedBox(height: 6),
             Center(
@@ -814,7 +817,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                 child: Text(
                   'Seeker Basic filters by age and location. Seeker One adds nationality and ethnicity.',
                   textAlign: TextAlign.center,
-                  style: ZyraText.subtext(size: 12.5).copyWith(height: 1.3),
+                  style: ZyraText.helper().copyWith(height: 1.3),
                 ),
               ),
             ),
@@ -827,7 +830,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                 canAct: () =>
                     guard() && !widget.allFilters && (canPage?.call() ?? true),
               ),
-              style: ZyraButtonStyle.defaultStyle(
+              style: ZyraButtonStyle.inCard(
                 FilledButton.styleFrom(
                   minimumSize: const Size(0, 46),
                   tapTargetSize: MaterialTapTargetSize.shrinkWrap,
@@ -838,9 +841,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                   shape: const StadiumBorder(),
                   backgroundColor: ZyraColors.ivoryTop,
                   foregroundColor: ZyraColors.onPrimaryAction,
-                  textStyle: ZyraText.button(
-                    size: 14,
-                  ).copyWith(fontWeight: FontWeight.w500),
+                  textStyle: ZyraText.helper(),
                 ),
               ),
               child: const Text('See Seeker One', textAlign: TextAlign.center),
@@ -900,10 +901,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             locked ? 'SEEKER ONE' : _currentChoice(page),
             key: const ValueKey('filter_current_choice'),
             textAlign: TextAlign.center,
-            style: ZyraText.body(
-              size: 11,
-              color: ZyraColors.goldText,
-            ).copyWith(letterSpacing: 1.2),
+            style: ZyraText.label(color: ZyraColors.goldText),
           ),
           const SizedBox(height: 8),
           _text(_subtitles[page], align: TextAlign.center),
@@ -916,6 +914,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             _lockedHeritage(page)
           else
             _heritage(page),
+          if (page < 2) SizedBox(height: page == 0 ? 66 : 40),
         ],
       );
       return ZyraShadowScrollView(
@@ -948,7 +947,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
     final pageOwner = widget.canPage;
     bool canPage() => guard() && (pageOwner?.call() ?? true);
     final index = _index;
-    const sideInset = 21.0;
+    const sideInset = 20.0;
     return SafeArea(
       bottom: false,
       child: Padding(
@@ -962,10 +961,11 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Expanded(
                   child: ZyraDeveloperTitle(
-                    child: Text('Filters', style: ZyraText.heading(size: 28)),
+                    child: Text('Filters', style: ZyraText.pageTitle()),
                   ),
                 ),
                 _button(
@@ -991,6 +991,8 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                   size: 6,
                   lift: 0,
                   canAct: canPage,
+                  itemLabel: (i) => 'Show ${_names[i]}, filter ${i + 1} of 4',
+                  exposeSemanticAction: true,
                   onSelected: (value) {
                     if (canPage()) _track.animateTo(value);
                   },
@@ -1020,15 +1022,17 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                         if (guard()) _focus.unfocus();
                       },
                       child: ZyraFloatingSurface(
-                        radius: 22,
+                        radius: ZyraCardMetrics.floatingRadius,
                         circle: false,
                         gold: false,
                         child: Container(
                           clipBehavior: Clip.antiAlias,
                           decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(22),
-                            color: ZyraColors.cardSurface,
-                            border: Border.all(color: ZyraColors.surfaceBorder),
+                            borderRadius: BorderRadius.circular(
+                              ZyraCardMetrics.floatingRadius,
+                            ),
+                            color: ZyraColors.bigCardSurface,
+                            border: Border.all(color: ZyraColors.edgeGold),
                           ),
                           child: _cardContent(page),
                         ),
@@ -1045,30 +1049,19 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                   'filter_preferences',
                   'Your preferences also shape who you see ›',
                   can ? widget.onPreferences : null,
-                  size: 12,
+                  size: 13,
                   textColor: ZyraColors.goldTextStrong,
                 ),
               ),
-              ZyraProfilesRequestRow(
-                actionKey: const ValueKey('concept_apply_filter'),
-                label: 'Show profiles',
-                labels: const ['Show profiles'],
-                sent: false,
-                previousKey: const ValueKey('filter_previous'),
-                nextKey: const ValueKey('filter_next'),
-                previousLabel: 'Previous filter',
-                nextLabel: 'Next filter',
-                onPrevious: can && index > 0
-                    ? () {
-                        if (canPage()) _track.animateTo(index - 1);
-                      }
-                    : null,
-                onNext: can && index < 3
-                    ? () {
-                        if (canPage()) _track.animateTo(index + 1);
-                      }
-                    : null,
-                onRequest: can ? widget.onApply : null,
+              OutlinedButton(
+                key: const ValueKey('concept_apply_filter'),
+                style: ZyraButtonStyle.main(),
+                onPressed: ZyraTapFeedback.onTap(
+                  context,
+                  can ? widget.onApply : null,
+                  canAct: guard,
+                ),
+                child: const Text('Show profiles', textAlign: TextAlign.center),
               ),
             ],
           ],

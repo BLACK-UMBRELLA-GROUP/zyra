@@ -9,6 +9,20 @@ import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/dev/zyra_dev_scenario.dart';
 import 'package:zyra/theme/zyra_text.dart';
 
+Future<void> tapReadReceipt(WidgetTester tester) async {
+  final receipt = find.byKey(const ValueKey('message-read-receipt'));
+  await Scrollable.ensureVisible(tester.element(receipt), alignment: .5);
+  await tester.pumpAndSettle();
+  final viewport = tester.getRect(
+    find.byKey(const ValueKey('circle_transcript_viewport')),
+  );
+  final target = tester.getRect(receipt);
+  expect(target.top, greaterThanOrEqualTo(viewport.top - .001));
+  expect(target.bottom, lessThanOrEqualTo(viewport.bottom + .001));
+  expect(receipt.hitTestable(), findsOneWidget);
+  await tester.tap(receipt);
+}
+
 void main() {
   setUp(() {
     ZyraText.useTestFontStubs = true;
@@ -131,7 +145,7 @@ void main() {
       findsOneWidget,
     );
     expect(find.text('Seen by everyone'), findsOneWidget);
-    await tester.tap(find.byKey(const ValueKey('message-read-receipt')));
+    await tapReadReceipt(tester);
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('message-readers-sheet')), findsOneWidget);
     expect(find.text('Read by'), findsOneWidget);
@@ -168,11 +182,27 @@ void main() {
     expect(find.text('ACTIVE JOURNEYS'), findsOneWidget);
     expect(find.text('POTENTIAL'), findsOneWidget);
     expect(find.text('PAUSED'), findsOneWidget);
+    final pickerScroll = find.descendant(
+      of: find.byType(BottomSheet),
+      matching: find.byType(Scrollable),
+    );
+    await tester.scrollUntilVisible(
+      find.text('ENDED'),
+      180,
+      scrollable: pickerScroll,
+    );
     expect(find.text('ENDED'), findsOneWidget);
+    expect(find.text('ENDED').hitTestable(), findsOneWidget);
     expect(
       find.text('Archived history is never available here.'),
       findsOneWidget,
     );
+    await tester.scrollUntilVisible(
+      find.text('Potential'),
+      -180,
+      scrollable: pickerScroll,
+    );
+    expect(find.text('Potential').hitTestable(), findsOneWidget);
     await tester.tap(find.text('Potential'));
     await tester.pumpAndSettle();
     expect(find.text('M.'), findsOneWidget);

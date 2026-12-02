@@ -288,10 +288,7 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
             children: [
               Text(title, style: ZyraText.body(size: 14).copyWith(height: 1.3)),
               const SizedBox(height: 4),
-              Text(
-                body,
-                style: ZyraText.subtext(size: 12.5).copyWith(height: 1.3),
-              ),
+              Text(body, style: ZyraText.helper().copyWith(height: 1.3)),
             ],
           ),
         ),
@@ -456,7 +453,7 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
             return;
         }
       }),
-      style: ZyraButtonStyle.defaultStyle(
+      style: ZyraButtonStyle.main(
         FilledButton.styleFrom(
           minimumSize: const Size(double.infinity, 46),
           padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
@@ -476,7 +473,7 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
           _FamilyStep.price => 'Continue with Apple',
           _FamilyStep.invited => 'Done',
         },
-        style: ZyraText.button(size: 15, color: ZyraColors.espresso),
+        style: ZyraText.button(size: 14, color: ZyraColors.espresso),
         textAlign: TextAlign.center,
       ),
     ),

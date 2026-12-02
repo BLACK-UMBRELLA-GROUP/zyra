@@ -91,10 +91,7 @@ class ZyraDraftSafetyAdvicePresentation extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               ZyraDeveloperTitle(
-                child: Text(
-                  'Safety & advice',
-                  style: ZyraText.heading(size: 26),
-                ),
+                child: Text('Safety & advice', style: ZyraText.pageTitle()),
               ),
               const SizedBox(height: 20),
               Center(
@@ -123,16 +120,13 @@ class ZyraDraftSafetyAdvicePresentation extends StatelessWidget {
                     ? 'Support a safe Journey'
                     : 'Stay safe on your Journey',
                 textAlign: TextAlign.center,
-                style: ZyraText.heading(size: 26),
+                style: ZyraText.bigLine(),
               ),
               const SizedBox(height: 4),
               Text(
                 guardian ? 'ZYRA SAFETY · GUARDIANS' : 'ZYRA SAFETY',
                 textAlign: TextAlign.center,
-                style: ZyraText.body(
-                  size: 11,
-                  color: ZyraColors.goldText,
-                ).copyWith(letterSpacing: 1.2),
+                style: ZyraText.label(),
               ),
               const SizedBox(height: 12),
               _card([

@@ -104,7 +104,9 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                                 'draft_compatibility_balances',
                               ),
                               textAlign: TextAlign.center,
-                              style: ZyraText.body(size: 13.5),
+                              style: ZyraText.helper(
+                                color: ZyraColors.espresso,
+                              ),
                             ),
                           ),
                         ],
@@ -143,8 +145,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                         child: Text(
                           'Get more ›',
                           textAlign: TextAlign.center,
-                          style: ZyraText.body(
-                            size: 13.5,
+                          style: ZyraText.helper(
                             color: ZyraColors.goldTextStrong,
                           ),
                         ),
@@ -166,7 +167,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                 enabled ? onUnlock : null,
                 canAct: canAct,
               ),
-              style: ZyraButtonStyle.defaultStyle(
+              style: ZyraButtonStyle.main(
                 FilledButton.styleFrom(
                   minimumSize: const Size(44, 50),
                   padding: const EdgeInsets.symmetric(
@@ -282,7 +283,9 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                   Text(
                     fact.$2,
                     textAlign: TextAlign.center,
-                    style: ZyraText.body(size: 12).copyWith(height: 1.35),
+                    style: ZyraText.helper(
+                      color: ZyraColors.espresso,
+                    ).copyWith(height: 1.35),
                   ),
                 ],
               ),
@@ -321,8 +324,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                 Expanded(
                   child: Text(
                     label,
-                    style: ZyraText.body(
-                      size: 12.5,
+                    style: ZyraText.mainText(
                       color: index == 7
                           ? ZyraColors.secondaryText
                           : ZyraColors.espresso,
@@ -397,7 +399,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
           child: ConstrainedBox(
             constraints: const BoxConstraints(minHeight: 44),
             child: Align(
-              alignment: Alignment.centerLeft,
+              alignment: Alignment.topLeft,
               child: ZyraDeveloperTitle(
                 child: Text('Compatibility score', style: ZyraText.pageTitle()),
               ),
@@ -412,16 +414,13 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
               Text(
                 'You and $_visibleName',
                 textAlign: TextAlign.center,
-                style: ZyraText.heading(size: 24).copyWith(height: 1.2),
+                style: ZyraText.bigLine().copyWith(height: 1.2),
               ),
               const SizedBox(height: 5),
               Text(
                 'READY TO REVEAL',
                 textAlign: TextAlign.center,
-                style: ZyraText.body(
-                  size: 11,
-                  color: ZyraColors.goldText,
-                ).copyWith(letterSpacing: 1.2),
+                style: ZyraText.label(color: ZyraColors.goldText),
               ),
             ],
           ),
@@ -441,12 +440,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
       // Disclosure remains caller-owned. The locked-in score reader is
       // never mounted, even offstage, until the caller grants result access.
       if (revealed) {
-        final compactHeading =
-            constraints.maxWidth < 300 &&
-            MediaQuery.textScalerOf(context).scale(26) > 40;
-        final titleStyle =
-            (compactHeading ? ZyraText.heading(size: 20) : ZyraText.pageTitle())
-                .copyWith(height: 1.2);
+        final titleStyle = ZyraText.pageTitle();
         final heading = Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [

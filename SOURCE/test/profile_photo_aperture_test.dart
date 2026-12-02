@@ -14,6 +14,7 @@ import 'package:zyra/dev/zyra_planned_my_profile_preview_screen.dart';
 import 'package:zyra/screens/profile/photo_crop_review_screen.dart';
 import 'package:zyra/theme/zyra_interaction_style.dart';
 import 'package:zyra/theme/zyra_text.dart';
+import 'package:zyra/theme/zyra_preview_spacing.dart';
 import 'package:zyra/widgets/floating_nav_bar.dart';
 import 'package:zyra/widgets/zyra_pull_down_back_scope.dart';
 
@@ -150,15 +151,33 @@ void main() {
           ),
         );
         final profiles = await _expectFullPhoto(tester, _galleryPage);
-        expect(
-          profiles.aspectRatio,
-          closeTo(
-            viewport.width == 430
-                ? crop.aspectRatio
-                : zyraCompactProfilePhotoAspectRatio,
-            .000001,
-          ),
+        final header = tester.getRect(
+          find.byKey(const ValueKey('concept_browse_header')),
         );
+        final title = tester.getSize(
+          find.byKey(const ValueKey('concept_browse_title')),
+        );
+        final browseContext = tester.element(
+          find.byType(ZyraOneJourneyBrowseDesigns),
+        );
+        final safeTop = MediaQuery.paddingOf(browseContext).top;
+        final footer = ZyraNavBarMetrics.contentBottomClearance(browseContext);
+        // The locked frame fills the space after the shared title, 12pt gap,
+        // 24pt dot target and 3pt dot clearance, above the real navigation.
+        expect(
+          header.height,
+          closeTo(title.height + ZyraPreviewSpacing.titleToDots + 24, .000001),
+        );
+        final expected = Size(
+          viewport.width - 2 * ZyraPreviewSpacing.pageMargin,
+          viewport.height - safeTop - 16 - header.height - 3 - footer,
+        );
+        expect(profiles.width, closeTo(expected.width, .000001));
+        expect(profiles.height, closeTo(expected.height, .000001));
+        expect(profiles.aspectRatio, closeTo(expected.aspectRatio, .000001));
+        final photoBounds = tester.getRect(find.byKey(_galleryPage));
+        expect(photoBounds.top, closeTo(header.bottom + 3, .000001));
+        expect(photoBounds.bottom, closeTo(viewport.height - footer, .000001));
         expect(
           tester
               .widget<Image>(

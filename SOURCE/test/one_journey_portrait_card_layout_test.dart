@@ -92,7 +92,7 @@ Widget _app(
   theme: ThemeData.dark(),
   builder: (context, child) => MediaQuery(
     data: MediaQuery.of(context).copyWith(
-      textScaler: TextScaler.linear(scale),
+      textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
       padding: EdgeInsets.only(top: top, bottom: 34),
       viewPadding: EdgeInsets.only(top: top, bottom: 34),
       disableAnimations: true,
@@ -193,8 +193,8 @@ void _expectTitle(WidgetTester tester, {double top = 59}) {
   expect(title, findsOneWidget);
   final text = tester.widget<Text>(title);
   expect(text.data, 'Profiles');
-  expect(text.style!.fontSize, 26);
-  expect(text.style!.fontWeight, FontWeight.w200);
+  expect(text.style!.fontSize, 28);
+  expect(text.style!.fontWeight, FontWeight.w300);
   expect(text.style!.fontFamily, _font);
   final rect = tester.getRect(title);
   expect(rect.left, 20);

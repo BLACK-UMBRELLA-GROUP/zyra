@@ -144,6 +144,13 @@ example row keeps the tallest of all 14 pages at the current text size.
 An open sample Compatibility page withdraws its data and controls when its
 opening sample lease, profile route, caller admission or person visibility ends.
 
+The Founder preview uses shared text and control styles. Text follows the
+phone setting up to the largest normal iPhone size. Short Profile settings
+open as dismissible sheets; long settings stay full pages. Card collections
+use swipes and tappable dots, while their main action keeps its existing
+destination. Confirmation sheets put the action above a quiet dismissal link;
+the Basic Requests full ending remains under design review.
+
 The Founder preview's Compatibility reader has two pages, Overall and
 Every area. Seeker One and Guardian One see twelve areas with synthetic
 bands in admitted preview results. In a mutually revealed Journey,

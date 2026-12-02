@@ -511,10 +511,7 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
                 ),
                 child: Text(
                   'Verify your identity to see photos',
-                  style: ZyraText.body(
-                    size: 12.5,
-                    color: const Color(0xFF845F24),
-                  ),
+                  style: ZyraText.body(size: 13, color: ZyraColors.goldText),
                 ),
               ),
             ),
@@ -614,7 +611,7 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
                       textAlign: TextAlign.center,
                       style:
                           ZyraText.button(
-                            size: 15,
+                            size: 14,
                             color: sent
                                 ? const Color(0xFF845F24)
                                 : ZyraColors.espresso,
@@ -910,12 +907,12 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
           2 +
           _textHeight(
             profile.surnameLine!.trim(),
-            ZyraText.heading(size: 16.8).copyWith(fontWeight: FontWeight.w500),
+            ZyraText.smallTitle().copyWith(fontWeight: FontWeight.w500),
             width,
             maxLines: 2,
           );
     }
-    height += 4 + _textHeight('28 · City', ZyraText.body(size: 14.924), width);
+    height += 4 + _textHeight('28 · City', ZyraText.helper(), width);
     for (final detail in [
       if (profile.publicNationality?.trim().isNotEmpty ?? false)
         'Nationality: ${profile.publicNationality!.trim()}',

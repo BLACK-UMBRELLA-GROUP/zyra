@@ -534,7 +534,9 @@ void main() {
           findsNothing,
         );
       }
-      final next = find.byTooltip('Next page');
+      final next = find.byKey(
+        const ValueKey('draft_compatibility_score_dot_target_1'),
+      );
       expect(next, findsOneWidget);
       expect(checkCalls, [
         topics,
@@ -550,7 +552,9 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Every area'), findsOneWidget);
       expect(find.text('Good'), findsNWidgets(12));
-      await tester.tap(find.byTooltip('Previous page'));
+      await tester.tap(
+        find.byKey(const ValueKey('draft_compatibility_score_dot_target_0')),
+      );
       await tester.pumpAndSettle();
       if (retryRead) {
         final protected = identity != 'verified';

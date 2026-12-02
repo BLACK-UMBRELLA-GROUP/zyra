@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_segmented_toggle.dart';
@@ -150,7 +151,7 @@ class ZyraCircleTopicTag extends StatelessWidget {
     ),
     child: Text(
       _topicLabel(topic),
-      style: ZyraText.subtext(size: 11, color: ZyraColors.goldText),
+      style: ZyraText.detail(color: ZyraColors.goldText),
     ),
   );
 }
@@ -205,17 +206,14 @@ class ZyraCircleDiscussionBubble extends StatelessWidget {
                     topic.isGeneral
                         ? 'Back to general conversation'
                         : 'Discussing',
-                    style: ZyraText.subtext(
-                      size: 11,
-                      color: ZyraColors.goldText,
-                    ),
+                    style: ZyraText.detail(color: ZyraColors.goldText),
                   ),
                   if (!topic.isGeneral) ...[
                     const SizedBox(height: 4),
                     Text(
                       topic.sharedSummaryLabel ??
                           'Journey with ${topic.firstName}',
-                      style: ZyraText.heading(size: 18),
+                      style: ZyraText.smallTitle(),
                     ),
                     if (topic.sharedSummaryLabel == null) ...[
                       const SizedBox(height: 5),
@@ -223,7 +221,7 @@ class ZyraCircleDiscussionBubble extends StatelessWidget {
                         topic.isPast && topic.endedOn != null
                             ? 'Past Journey · Ended ${_topicDate(topic.endedOn!)}'
                             : 'Current Journey',
-                        style: ZyraText.subtext(size: 11.5),
+                        style: ZyraText.helper(),
                       ),
                     ],
                   ],
@@ -245,7 +243,10 @@ class ZyraCircleDiscussionBubble extends StatelessWidget {
                   style: _actionStyle(),
                   child: Text(
                     'View Journey',
-                    style: ZyraText.body(size: 12, color: ZyraColors.goldText),
+                    style: ZyraText.button(
+                      size: 13,
+                      color: ZyraColors.goldText,
+                    ),
                   ),
                 ),
               if (onViewProfile != null)
@@ -255,7 +256,10 @@ class ZyraCircleDiscussionBubble extends StatelessWidget {
                   style: _actionStyle(),
                   child: Text(
                     'View profile',
-                    style: ZyraText.body(size: 12, color: ZyraColors.goldText),
+                    style: ZyraText.button(
+                      size: 13,
+                      color: ZyraColors.goldText,
+                    ),
                   ),
                 ),
             ],
@@ -434,10 +438,7 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
                           crossAxisAlignment: CrossAxisAlignment.stretch,
                           children: [
                             if (widget.bubbleDesign == null)
-                              Text(
-                                widget.title,
-                                style: ZyraText.heading(size: 21),
-                              )
+                              Text(widget.title, style: ZyraText.smallTitle())
                             else
                               _presentationHeader(),
                             const SizedBox(height: 14),
@@ -480,10 +481,12 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
                                 onChanged: (_) {
                                   if (_allowed()) setState(() {});
                                 },
-                                style: ZyraText.body(size: 13),
+                                style: ZyraText.subheading(),
                                 decoration: InputDecoration(
                                   hintText: 'Search past Journeys',
-                                  hintStyle: ZyraText.subtext(size: 13),
+                                  hintStyle: ZyraText.subheading(
+                                    color: ZyraColors.secondaryText,
+                                  ),
                                   prefixIcon: Icon(
                                     Icons.search_rounded,
                                     size: 20,
@@ -496,19 +499,25 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
                                     vertical: 12,
                                   ),
                                   border: OutlineInputBorder(
-                                    borderRadius: BorderRadius.circular(13),
+                                    borderRadius: BorderRadius.circular(
+                                      ZyraCardMetrics.innerRadius,
+                                    ),
                                     borderSide: BorderSide(
                                       color: ZyraColors.surfaceBorder,
                                     ),
                                   ),
                                   enabledBorder: OutlineInputBorder(
-                                    borderRadius: BorderRadius.circular(13),
+                                    borderRadius: BorderRadius.circular(
+                                      ZyraCardMetrics.innerRadius,
+                                    ),
                                     borderSide: BorderSide(
                                       color: ZyraColors.surfaceBorder,
                                     ),
                                   ),
                                   focusedBorder: OutlineInputBorder(
-                                    borderRadius: BorderRadius.circular(13),
+                                    borderRadius: BorderRadius.circular(
+                                      ZyraCardMetrics.innerRadius,
+                                    ),
                                     borderSide: BorderSide(
                                       color: ZyraColors.journeyGold.withValues(
                                         alpha: .55,
@@ -532,7 +541,7 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
                                   : _tab == 1
                                   ? 'No past Journeys'
                                   : 'No current Journeys',
-                              style: ZyraText.subtext(size: 13),
+                              style: ZyraText.helper(),
                               textAlign: TextAlign.center,
                             ),
                           ),
@@ -563,9 +572,7 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
       Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Expanded(
-            child: Text(widget.title, style: ZyraText.heading(size: 22)),
-          ),
+          Expanded(child: Text(widget.title, style: ZyraText.smallTitle())),
           const SizedBox(width: 6),
           IconButton(
             key: const ValueKey('circle_topic_picker_close'),
@@ -586,7 +593,7 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
       const SizedBox(height: 8),
       Text(
         'Choose a Journey to bring into this conversation.',
-        style: ZyraText.subtext(size: 12.5),
+        style: ZyraText.helper(),
       ),
     ],
   );
@@ -605,7 +612,7 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
       children: [
         Text(
           topic.sharedSummaryLabel ?? topic.firstName,
-          style: ZyraText.body(size: 13),
+          style: ZyraText.mainText(),
         ),
         if (topic.sharedSummaryLabel == null &&
             !legacy &&
@@ -614,14 +621,14 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
           const SizedBox(height: 4),
           Text(
             topic.isPast ? 'Past Journey' : 'Current Journey',
-            style: ZyraText.subtext(size: 11),
+            style: ZyraText.helper(),
           ),
         ],
         if (topic.sharedSummaryLabel == null &&
             topic.isPast &&
             topic.endedOn != null) ...[
           const SizedBox(height: 3),
-          Text(_topicDate(topic.endedOn!), style: ZyraText.subtext(size: 11)),
+          Text(_topicDate(topic.endedOn!), style: ZyraText.detail()),
         ],
       ],
     );
@@ -677,13 +684,13 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
         color: selected
             ? ZyraColors.journeyGold.withValues(alpha: .075)
             : ZyraColors.surfaceFill,
-        borderRadius: BorderRadius.circular(13),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
         child: InkWell(
           onTap: ZyraTapFeedback.onTap(
             context,
             enabled ? () => _choose(topic) : null,
           ),
-          borderRadius: BorderRadius.circular(13),
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
           child: Container(
             key: ValueKey(
               'circle_topic_interior_${design?.name ?? 'legacy'}_${topic.id}',
@@ -691,7 +698,7 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
             constraints: const BoxConstraints(minHeight: 44),
             padding: EdgeInsets.symmetric(horizontal: 12, vertical: 10),
             decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(13),
+              borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
               border: Border.all(
                 color: selected
                     ? ZyraColors.journeyGold.withValues(alpha: .44)

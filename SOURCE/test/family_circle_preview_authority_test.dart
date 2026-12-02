@@ -8,6 +8,20 @@ import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_family_messaging_service.dart';
 import 'package:zyra/theme/zyra_text.dart';
 
+Future<void> tapReadReceipt(WidgetTester tester) async {
+  final receipt = find.byKey(const ValueKey('message-read-receipt'));
+  await Scrollable.ensureVisible(tester.element(receipt), alignment: .5);
+  await tester.pumpAndSettle();
+  final viewport = tester.getRect(
+    find.byKey(const ValueKey('circle_transcript_viewport')),
+  );
+  final target = tester.getRect(receipt);
+  expect(target.top, greaterThanOrEqualTo(viewport.top - .001));
+  expect(target.bottom, lessThanOrEqualTo(viewport.bottom + .001));
+  expect(receipt.hitTestable(), findsOneWidget);
+  await tester.tap(receipt);
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final scenario = ZyraDevScenario.instance;
@@ -145,7 +159,7 @@ void main() {
       if (sheet == 'members') {
         await tester.tap(find.byKey(const ValueKey('circle_header_members')));
       } else if (sheet == 'readers') {
-        await tester.tap(find.byKey(const ValueKey('message-read-receipt')));
+        await tapReadReceipt(tester);
       } else {
         await tester.tap(find.byTooltip('Discuss someone'));
       }
@@ -177,7 +191,7 @@ void main() {
     tester,
   ) async {
     await mountCircle(tester);
-    await tester.tap(find.byKey(const ValueKey('message-read-receipt')));
+    await tapReadReceipt(tester);
     await tester.pumpAndSettle();
     expect(find.text('Read by'), findsOneWidget);
     ZyraAccountState.resetForTesting();
@@ -258,12 +272,16 @@ void main() {
             ),
           )
           .onPressed!;
-      await tester.tap(
-        sheet == 'members'
-            ? find.byKey(const ValueKey('circle_header_members'))
-            : find.byKey(const ValueKey('message-read-receipt')),
-      );
+      if (sheet == 'members') {
+        await tester.tap(find.byKey(const ValueKey('circle_header_members')));
+      } else {
+        await tapReadReceipt(tester);
+      }
       await tester.pumpAndSettle();
+      expect(
+        find.text(sheet == 'members' ? 'Circle members' : 'Read by'),
+        findsOneWidget,
+      );
       navigator.currentState!.removeRoute(owner);
       await tester.pumpAndSettle();
       oldSend();

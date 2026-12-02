@@ -192,7 +192,7 @@ Future<void> _mount(
           data: MediaQuery.of(context).copyWith(
             padding: const EdgeInsets.only(top: 59, bottom: 34),
             viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
-            textScaler: TextScaler.linear(scale),
+            textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
             disableAnimations: reduceMotion,
             accessibleNavigation: accessibleNavigation,
           ),
@@ -225,6 +225,11 @@ Future<void> _mount(
     ),
   );
   await tester.pumpAndSettle();
+  expect(
+    MediaQuery.textScalerOf(tester.element(_key(_boundaryKey))).scale(17),
+    closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),
+    reason: 'The real-app fixture preserves phone size up to LOCK52 23/17.',
+  );
   expect(tester.takeException(), isNull);
 }
 
@@ -302,7 +307,7 @@ void _expectNaturalText(WidgetTester tester) {
       expect(text.maxLines, isNull);
       expect(text.overflow, isNot(TextOverflow.ellipsis));
       expect(text.semanticsLabel, text.data);
-      expect(text.style!.fontSize, 21);
+      expect(text.style!.fontSize, 20);
       continue;
     }
     expect(text.maxLines, isNull);
@@ -368,7 +373,7 @@ void _expectPlainEmpty(
   );
   expect(artwork.size, 34);
   expect(artwork.color, ZyraColors.journeyGold);
-  expect(tester.widget<Text>(find.text(title)).style!.fontSize, 21);
+  expect(tester.widget<Text>(find.text(title)).style!.fontSize, 24);
   final emptyState = tester.widget<ZyraEmptyState>(shared);
   expect(emptyState.ctaLabel, isNull);
   expect(emptyState.onCta, isNull);
@@ -589,7 +594,7 @@ void main() {
               .widget<Text>(find.text('No introductions yet'))
               .style!
               .fontSize,
-          21,
+          24,
         );
         _expectNaturalText(tester);
         await tester.drag(
@@ -677,7 +682,7 @@ void main() {
             lessThan(tester.getRect(find.text('Sara Ahmed')).top),
           );
           final nameContext = tester.element(find.text('Sara Ahmed'));
-          expect(MediaQuery.textScalerOf(nameContext).scale(21), 42);
+          expect(MediaQuery.textScalerOf(nameContext).scale(17), 23);
           await _press(tester, _key(_header));
           await _press(tester, _key(_accept));
           expect(accepts, 1);
@@ -691,7 +696,7 @@ void main() {
           final heading = tester.widget<Text>(
             find.text('No introductions yet'),
           );
-          expect(heading.style!.fontSize, 21);
+          expect(heading.style!.fontSize, 24);
           final headingContext = tester.element(
             find.text('No introductions yet'),
           );
@@ -699,7 +704,7 @@ void main() {
             MediaQuery.textScalerOf(
               headingContext,
             ).scale(heading.style!.fontSize!),
-            heading.style!.fontSize! * 2,
+            heading.style!.fontSize! * ZyraText.maximumTextScale,
           );
           await Scrollable.ensureVisible(
             tester.element(
@@ -762,11 +767,10 @@ void main() {
           _expectNaturalText(tester);
           _expectWholeWordsFit(tester, find.text(title));
           final heading = tester.widget<Text>(find.text(title));
+          expect(heading.style!.fontSize, 24);
           expect(
-            MediaQuery.textScalerOf(
-              tester.element(find.text(title)),
-            ).scale(heading.style!.fontSize!),
-            42,
+            MediaQuery.textScalerOf(tester.element(find.text(title))).scale(17),
+            23,
           );
           final empty = tester.widget<ZyraEmptyState>(
             find.descendant(
@@ -856,7 +860,7 @@ void main() {
       );
       expect(
         tester.widget<Text>(find.text('Sara Rahmanullah')).style!.fontSize,
-        21,
+        20,
       );
       final name = tester.widget<Text>(find.text('Sara Rahmanullah'));
       expect(name.maxLines, isNull);
@@ -954,7 +958,7 @@ void main() {
             final name = tester.widget<Text>(nameFinder);
             expect(name.maxLines, isNull);
             expect(name.overflow, isNot(TextOverflow.ellipsis));
-            expect(name.style!.fontSize, 21);
+            expect(name.style!.fontSize, 20);
             expect(name.semanticsLabel, fullName);
             expect(
               find.bySemanticsLabel(RegExp(RegExp.escape(fullName))),
@@ -1153,6 +1157,35 @@ void main() {
           isTrue,
         );
         await _press(tester, _key(_header));
+        for (final (key, enabled) in [(_primary, true), (_decline, false)]) {
+          final control = tester.widget<InkWell>(_key(key));
+          final container = control.child! as Container;
+          final chrome = container.decoration! as BoxDecoration;
+          expect(container.constraints!.minHeight, 46);
+          expect(
+            chrome.color,
+            const Color(0xFFFBF7F0).withValues(alpha: enabled ? 1 : .5),
+          );
+          expect(
+            (chrome.border! as Border).top.color,
+            const Color(0xFFA9792E).withValues(alpha: enabled ? .7 : .35),
+          );
+          if (enabled) {
+            expect(chrome.boxShadow, const [
+              BoxShadow(
+                color: Color(0x0F3E2E1E),
+                offset: Offset(0, 6),
+                blurRadius: 14.72,
+              ),
+            ]);
+          } else {
+            expect(chrome.boxShadow, isEmpty);
+            final label = tester.widget<Text>(
+              find.descendant(of: _key(key), matching: find.byType(Text)).first,
+            );
+            expect(label.style!.color, const Color(0xFF2B2420));
+          }
+        }
         expect(
           tester
               .getSemantics(find.bySemanticsLabel('View profile'))

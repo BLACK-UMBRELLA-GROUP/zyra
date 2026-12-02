@@ -236,7 +236,7 @@ class _ZyraDraftCompatibilityStorePresentationState
                     _previewNotice("Purchasing isn't available yet.");
                   }
                 : null,
-            style: ZyraButtonStyle.defaultStyle(
+            style: ZyraButtonStyle.main(
               FilledButton.styleFrom(
                 minimumSize: const Size(44, 48),
                 padding: const EdgeInsets.symmetric(
@@ -255,9 +255,7 @@ class _ZyraDraftCompatibilityStorePresentationState
             child: Text(
               'Continue',
               textAlign: TextAlign.center,
-              style: _buttonBody(
-                size: 14,
-              ).copyWith(color: ZyraColors.onPrimaryAction),
+              style: _buttonStyle.copyWith(color: ZyraColors.onPrimaryAction),
             ),
           ),
         ),
@@ -296,13 +294,13 @@ class _ZyraDraftCompatibilityStorePresentationState
                   disabledForegroundColor: ZyraColors.secondaryText,
                   tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                 ),
-                child: Text('Purchase terms', style: _muted(size: 12)),
+                child: Text('Purchase terms', style: _detailStyle),
               ),
               Text(
                 ' · Purchasing isn’t available yet',
                 key: const ValueKey('draft_compatibility_store_unavailable'),
                 textAlign: TextAlign.center,
-                style: _muted(size: 12),
+                style: _detailStyle,
               ),
             ],
           ),
@@ -577,7 +575,7 @@ class _PreviewRow extends StatelessWidget {
                       : ValueKey(
                           'draft_compatibility_store_example_title_$page',
                         ),
-                  style: _body(size: 14),
+                  style: _bodyStyle,
                 ),
                 Text(
                   subtitle,
@@ -586,7 +584,7 @@ class _PreviewRow extends StatelessWidget {
                       : ValueKey(
                           'draft_compatibility_store_example_score_$page',
                         ),
-                  style: _muted(size: 12.5),
+                  style: _helperStyle,
                 ),
               ],
             ),
@@ -734,9 +732,9 @@ class _SelectableOffer extends StatelessWidget {
               Text(
                 offer.quantity,
                 textAlign: TextAlign.center,
-                style: _muted(
-                  size: 13,
-                ).copyWith(color: selected ? ZyraColors.goldText : null),
+                style: _helperStyle.copyWith(
+                  color: selected ? ZyraColors.goldText : null,
+                ),
               ),
               const SizedBox(height: 4),
               Text(
@@ -748,7 +746,7 @@ class _SelectableOffer extends StatelessWidget {
               Text(
                 offer.unitLine,
                 textAlign: TextAlign.center,
-                style: _muted(size: 11),
+                style: _helperStyle,
               ),
             ],
           ),
@@ -795,9 +793,9 @@ double _preferredCardWidth(TextScaler scaler, TextDirection direction) {
   var width = 96.0;
   for (final offer in _offers) {
     for (final (text, style) in [
-      (offer.quantity, _muted(size: 13)),
+      (offer.quantity, _helperStyle),
       (ZyraMembershipCatalog.pounds(offer.pricePence), _priceStyle),
-      (offer.unitLine, _muted(size: 11)),
+      (offer.unitLine, _helperStyle),
     ]) {
       final candidate =
           _textSize(text, style, scaler, direction, double.infinity).width + 20;
@@ -813,7 +811,7 @@ double _cardHeight(double width, TextScaler scaler, TextDirection direction) {
     final candidate =
         _textSize(
           offer.quantity,
-          _muted(size: 13),
+          _helperStyle,
           scaler,
           direction,
           width - 14,
@@ -827,7 +825,7 @@ double _cardHeight(double width, TextScaler scaler, TextDirection direction) {
         ).height +
         _textSize(
           offer.unitLine,
-          _muted(size: 11),
+          _helperStyle,
           scaler,
           direction,
           width - 14,
@@ -859,14 +857,8 @@ double _previewHeight(
     for (final sample in _sampleScores) (sample.title, sample.subtitle),
   ]) {
     final height =
-        _textSize(title, _body(size: 14), scaler, direction, textWidth).height +
-        _textSize(
-          subtitle,
-          _muted(size: 12.5),
-          scaler,
-          direction,
-          textWidth,
-        ).height;
+        _textSize(title, _bodyStyle, scaler, direction, textWidth).height +
+        _textSize(subtitle, _helperStyle, scaler, direction, textWidth).height;
     if (height > textHeight) textHeight = height;
   }
   final navigationHeight = counter.height.clamp(44, double.infinity).toDouble();
@@ -876,9 +868,8 @@ double _previewHeight(
           : textHeight.clamp(navigationHeight, double.infinity));
 }
 
-TextStyle get _previewCounterStyle => _muted(
-  size: 12,
-).copyWith(fontFeatures: const [FontFeature.tabularFigures()]);
+TextStyle get _previewCounterStyle =>
+    _detailStyle.copyWith(fontFeatures: const [FontFeature.tabularFigures()]);
 
 Size _previewCounterSize(
   TextScaler scaler,
@@ -895,18 +886,18 @@ double _footerHeight(
   final button =
       (_textSize(
                 'Continue',
-                _buttonBody(size: 14),
+                _buttonStyle,
                 scaler,
                 direction,
                 width - 32,
               ).height +
               20)
-          .clamp(48, double.infinity)
+          .clamp(ZyraButtonStyle.mainHeight, double.infinity)
           .toDouble();
   if (founderPreview) {
     final copy = _textSize(
       ZyraPurchaseFinePrint.copyFor(ZyraPurchaseOffer.compatibilityUnlocks),
-      ZyraText.body(size: 11.5, color: const Color(0xFF6E6257)),
+      ZyraText.detail(),
       scaler,
       direction,
       width,
@@ -915,14 +906,14 @@ double _footerHeight(
   }
   final terms = _textSize(
     'Purchase terms',
-    _muted(size: 12),
+    _detailStyle,
     scaler,
     direction,
     width,
   );
   final notice = _textSize(
     ' · Purchasing isn’t available yet',
-    _muted(size: 12),
+    _detailStyle,
     scaler,
     direction,
     width,
@@ -935,31 +926,35 @@ double _footerHeight(
           : termsHeight + notice.height);
 }
 
-TextStyle _body({required double size}) =>
-    ZyraText.body(size: size, color: ZyraColors.foreground).copyWith(
-      height: 1.4,
-      leadingDistribution: TextLeadingDistribution.even,
-      textBaseline: TextBaseline.alphabetic,
-    );
-TextStyle _muted({required double size}) =>
-    ZyraText.subtext(size: size).copyWith(
-      height: 1.4,
-      leadingDistribution: TextLeadingDistribution.even,
-      textBaseline: TextBaseline.alphabetic,
-    );
-TextStyle _buttonBody({required double size}) =>
-    ZyraText.button(size: size, color: ZyraColors.foreground).copyWith(
-      height: 1.4,
-      leadingDistribution: TextLeadingDistribution.even,
-      textBaseline: TextBaseline.alphabetic,
-    );
-TextStyle get _pageTitleStyle =>
-    ZyraText.heading(size: 28).copyWith(height: 1.2);
-TextStyle get _headStyle => ZyraText.heading(size: 26).copyWith(height: 1.2);
-TextStyle get _capsStyle =>
-    _body(size: 11).copyWith(color: ZyraColors.goldText, letterSpacing: 1.2);
+TextStyle get _bodyStyle => ZyraText.mainText().copyWith(
+  height: 1.4,
+  leadingDistribution: TextLeadingDistribution.even,
+  textBaseline: TextBaseline.alphabetic,
+);
+TextStyle get _helperStyle => ZyraText.helper().copyWith(
+  height: 1.4,
+  leadingDistribution: TextLeadingDistribution.even,
+  textBaseline: TextBaseline.alphabetic,
+);
+TextStyle get _detailStyle => ZyraText.detail().copyWith(
+  height: 1.4,
+  leadingDistribution: TextLeadingDistribution.even,
+  textBaseline: TextBaseline.alphabetic,
+);
+TextStyle get _buttonStyle => ZyraText.button().copyWith(
+  height: 1.4,
+  leadingDistribution: TextLeadingDistribution.even,
+  textBaseline: TextBaseline.alphabetic,
+);
+TextStyle get _pageTitleStyle => ZyraText.title();
+TextStyle get _headStyle => ZyraText.bigLine().copyWith(height: 1.2);
+TextStyle get _capsStyle => ZyraText.label(color: ZyraColors.goldText).copyWith(
+  height: 1.4,
+  leadingDistribution: TextLeadingDistribution.even,
+  textBaseline: TextBaseline.alphabetic,
+);
 TextStyle get _balanceCountStyle => ZyraText.heading(
   size: 40,
   color: ZyraColors.journeyGold,
 ).copyWith(height: 1.1);
-TextStyle get _priceStyle => ZyraText.heading(size: 20).copyWith(height: 1.2);
+TextStyle get _priceStyle => ZyraText.smallTitle().copyWith(height: 1.2);

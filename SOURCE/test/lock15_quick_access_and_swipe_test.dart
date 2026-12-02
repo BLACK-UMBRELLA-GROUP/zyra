@@ -154,7 +154,7 @@ void main() {
   });
 
   testWidgets(
-    'empty Introductions keeps white selection on Received and Past',
+    'empty Introductions keeps shared ivory selection on Received and Past',
     (tester) async {
       final h = _h(tester);
       await h.mount(tab: 2);
@@ -170,7 +170,29 @@ void main() {
             .widgetList<ZyraRequestTabPill>(find.byType(ZyraRequestTabPill))
             .singleWhere((pill) => pill.selected);
         expect(selected.label, label);
-        expect(selected.selectedFill, ZyraColors.frostSelectedFill);
+        final selectedFinder = find.byWidget(selected);
+        final material = tester.widget<Material>(
+          find.descendant(of: selectedFinder, matching: find.byType(Material)),
+        );
+        expect(material.color, ZyraColors.solidSurface);
+        expect(tester.getSize(selectedFinder).height, 42);
+        final border =
+            tester
+                    .widget<Container>(
+                      find.descendant(
+                        of: selectedFinder,
+                        matching: find.byWidgetPredicate(
+                          (widget) =>
+                              widget is Container &&
+                              widget.decoration is BoxDecoration &&
+                              (widget.decoration! as BoxDecoration).border !=
+                                  null,
+                        ),
+                      ),
+                    )
+                    .decoration!
+                as BoxDecoration;
+        expect((border.border! as Border).top.color, ZyraColors.edgeGold);
       }
       expect(tester.takeException(), isNull);
     },

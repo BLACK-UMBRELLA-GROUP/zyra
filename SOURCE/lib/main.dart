@@ -562,9 +562,9 @@ class ZyraApp extends StatelessWidget {
           // (for example destructive red) continue to override the fill while
           // inheriting this shared geometry and minimum target size.
           filledButtonTheme: FilledButtonThemeData(
-            style: ZyraButtonStyle.defaultStyle(
+            style: ZyraButtonStyle.main(
               FilledButton.styleFrom(
-                minimumSize: const Size(0, 48),
+                minimumSize: const Size(0, ZyraButtonStyle.mainHeight),
                 padding: const EdgeInsets.symmetric(
                   horizontal: 20,
                   vertical: 13,
@@ -588,11 +588,18 @@ class ZyraApp extends StatelessWidget {
           // sites passing explicit colours (End Journey coral, subtext
           // greys) are unaffected.
           textButtonTheme: TextButtonThemeData(
-            style: TextButton.styleFrom(foregroundColor: ZyraColors.foreground),
+            style: TextButton.styleFrom(
+              foregroundColor: ZyraColors.foreground,
+              textStyle: ZyraText.button(),
+            ),
           ),
           outlinedButtonTheme: OutlinedButtonThemeData(
-            style: OutlinedButton.styleFrom(
-              foregroundColor: ZyraColors.foreground,
+            style: ZyraButtonStyle.main(
+              OutlinedButton.styleFrom(
+                foregroundColor: ZyraColors.foreground,
+                minimumSize: const Size(0, ZyraButtonStyle.mainHeight),
+                textStyle: ZyraText.button(),
+              ),
             ),
           ),
           iconTheme: IconThemeData(color: ZyraColors.foreground),
@@ -606,7 +613,7 @@ class ZyraApp extends StatelessWidget {
           snackBarTheme: SnackBarThemeData(
             backgroundColor: ZyraColors.toastSurface,
             contentTextStyle: ZyraText.body(
-              size: 13.5,
+              size: 14,
               color: ZyraColors.foreground,
             ),
             behavior: SnackBarBehavior.floating,
@@ -673,25 +680,28 @@ class ZyraApp extends StatelessWidget {
         //      behind a lock would disclose whose account it is before anyone
         //      authenticated — a small thing that defeats a real part of the
         //      point.
-        builder: (context, child) => AnnotatedRegion<SystemUiOverlayStyle>(
-          value: SystemUiOverlayStyle.dark,
-          child: ZyraKeyboardDismissScope(
-            child: ZyraDeveloperPanelSession(
-              child: ZyraAppLockGate(
-                child: ZyraAppGoldPreviewHost(
-                  child: ListenableBuilder(
-                    listenable: AppState.instance,
-                    builder: (context, _) => AnimatedContainer(
-                      duration: const Duration(milliseconds: 260),
-                      curve: Curves.easeOut,
-                      decoration: ZyraAppGoldDecoration(
-                        gradient: ZyraColors.genderGradient(
-                          AppState.instance.gender,
+        builder: (context, child) => MediaQuery.withClampedTextScaling(
+          maxScaleFactor: ZyraText.maximumTextScale,
+          child: AnnotatedRegion<SystemUiOverlayStyle>(
+            value: SystemUiOverlayStyle.dark,
+            child: ZyraKeyboardDismissScope(
+              child: ZyraDeveloperPanelSession(
+                child: ZyraAppLockGate(
+                  child: ZyraAppGoldPreviewHost(
+                    child: ListenableBuilder(
+                      listenable: AppState.instance,
+                      builder: (context, _) => AnimatedContainer(
+                        duration: const Duration(milliseconds: 260),
+                        curve: Curves.easeOut,
+                        decoration: ZyraAppGoldDecoration(
+                          gradient: ZyraColors.genderGradient(
+                            AppState.instance.gender,
+                          ),
                         ),
-                      ),
-                      child: ZyraAccountSessionHost(
-                        navigatorKey: zyraNavigatorKey,
-                        child: child ?? const SizedBox.shrink(),
+                        child: ZyraAccountSessionHost(
+                          navigatorKey: zyraNavigatorKey,
+                          child: child ?? const SizedBox.shrink(),
+                        ),
                       ),
                     ),
                   ),

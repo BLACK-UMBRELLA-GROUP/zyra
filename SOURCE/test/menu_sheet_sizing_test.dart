@@ -33,7 +33,7 @@ void main() {
               data: MediaQuery.of(context).copyWith(
                 padding: EdgeInsets.only(bottom: safeBottom),
                 viewPadding: EdgeInsets.only(bottom: safeBottom),
-                textScaler: TextScaler.linear(scale),
+                textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
               ),
               child: child!,
             ),
@@ -100,12 +100,12 @@ void main() {
           expect(menuCancel.height, 52);
         }
         expect(header.textAlign, TextAlign.center);
-        expect(header.style!.fontSize, 12.5);
+        expect(header.style!.fontSize, 13);
         expect(header.style!.color, ZyraColors.secondaryText);
-        expect(main.style!.fontSize, 15);
-        expect(remove.style!.fontSize, 15);
+        expect(main.style!.fontSize, 14);
+        expect(remove.style!.fontSize, 14);
         expect(remove.style!.color, ZyraColors.dangerText);
-        expect(cancel.style!.fontSize, 15);
+        expect(cancel.style!.fontSize, 14);
         await tester.tap(find.byKey(const ValueKey('menu-main')));
         await tester.tap(find.byKey(const ValueKey('menu-cancel')));
         expect(selected, 1);
@@ -143,19 +143,28 @@ void main() {
           confirmHandle.top - confirmBounds.top,
         );
         expect(menuHandle.size, confirmHandle.size);
+        final confirmRemove = tester.widget<Text>(find.text('Remove Hassan'));
+        final confirmKeep = tester.widget<Text>(find.text('Keep Hassan'));
+        final confirmBody = tester.widget<Text>(
+          find.text('Hassan can be invited again later.'),
+        );
+        for (final style in [remove.style!, confirmRemove.style!]) {
+          expect(style.fontSize, 14);
+          expect(style.fontWeight, FontWeight.w400);
+          expect(style.color, ZyraColors.dangerText);
+        }
+        expect(cancel.style!.fontSize, 14);
+        expect(confirmKeep.style!.fontSize, 13);
+        expect(confirmKeep.style!.color, ZyraColors.secondaryText);
+        expect(confirmBody.style!.fontSize, 13);
+        expect(confirmBody.style!.color, header.style!.color);
         expect(
-          remove.style,
-          tester.widget<Text>(find.text('Remove Hassan')).style,
+          tester.getSize(find.byKey(const ValueKey('confirm-remove'))).height,
+          greaterThanOrEqualTo(52),
         );
         expect(
-          cancel.style,
-          tester.widget<Text>(find.text('Keep Hassan')).style,
-        );
-        expect(
-          header.style,
-          tester
-              .widget<Text>(find.text('Hassan can be invited again later.'))
-              .style,
+          tester.getSize(find.byKey(const ValueKey('confirm-keep'))).height,
+          greaterThanOrEqualTo(44),
         );
         expect(tester.takeException(), isNull);
       });
@@ -212,7 +221,7 @@ void main() {
           MaterialApp(
             builder: (context, child) => MediaQuery(
               data: MediaQuery.of(context).copyWith(
-                textScaler: TextScaler.linear(scale),
+                textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
                 disableAnimations: true,
               ),
               child: child!,
@@ -263,12 +272,12 @@ void main() {
             tester.getTopLeft(end).dy,
             lessThan(tester.getTopLeft(cancel).dy),
           );
-          expect(tester.widget<Text>(pause).style!.fontSize, 15);
-          expect(tester.widget<Text>(end).style!.fontSize, 15);
+          expect(tester.widget<Text>(pause).style!.fontSize, 14);
+          expect(tester.widget<Text>(end).style!.fontSize, 14);
           expect(tester.widget<Text>(end).style!.color, ZyraColors.dangerText);
           expect(
             tester.widget<Text>(find.text('Journey options')).style!.fontSize,
-            12.5,
+            13,
           );
           for (final row in find.byType(ZyraMenuOption).evaluate()) {
             final bounds = tester.getRect(find.byWidget(row.widget));

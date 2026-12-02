@@ -210,6 +210,14 @@ void main() {
       await tester.pump(const Duration(milliseconds: 20));
       await tester.enterText(find.byType(TextField), 'Next draft');
       await tester.pump(const Duration(milliseconds: 150));
+      await tester.scrollUntilVisible(
+        find.text('First message'),
+        160,
+        scrollable: find.descendant(
+          of: find.byKey(const ValueKey('circle_transcript_viewport')),
+          matching: find.byType(Scrollable),
+        ),
+      );
       expect(find.text('First message'), findsOneWidget);
       expect(
         tester.widget<TextField>(find.byType(TextField)).controller!.text,

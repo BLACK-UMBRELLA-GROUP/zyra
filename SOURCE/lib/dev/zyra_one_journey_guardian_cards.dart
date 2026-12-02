@@ -103,18 +103,15 @@ class _GuardianCardMenuContent extends StatelessWidget {
         Text(
           person.firstName,
           textAlign: TextAlign.center,
-          style: ZyraText.heading(
-            size: 22,
-          ).copyWith(fontWeight: FontWeight.w300, height: 1.45),
+          style: ZyraText.smallTitle().copyWith(height: 1.45),
         ),
         const SizedBox(height: 3),
         Text(
           '$role${relation == null || relation.isEmpty ? '' : ' · ${relation.toUpperCase()}'}',
           textAlign: TextAlign.center,
-          style: ZyraText.body(
-            size: 11,
+          style: ZyraText.label(
             color: main ? ZyraColors.goldText : ZyraColors.secondaryText,
-          ).copyWith(letterSpacing: 1.2, height: 1.45),
+          ).copyWith(height: 1.45),
         ),
         const SizedBox(height: 16),
         DecoratedBox(
@@ -171,7 +168,7 @@ class _GuardianCardMenuContent extends StatelessWidget {
         const SizedBox(height: 16),
         OutlinedButton(
           key: const ValueKey('guardian-card-menu-cancel'),
-          style: ZyraButtonStyle.defaultStyle(
+          style: ZyraButtonStyle.main(
             OutlinedButton.styleFrom(
               minimumSize: const Size.fromHeight(48),
               tapTargetSize: MaterialTapTargetSize.shrinkWrap,
@@ -240,20 +237,14 @@ class _GuardianCardMenuAction extends StatelessWidget {
                 Text(
                   label,
                   style: ZyraText.body(
-                    size: 14.5,
+                    size: 14,
                     color: destructive
                         ? ZyraColors.dangerText
                         : ZyraColors.espresso,
                   ).copyWith(height: 1.45),
                 ),
                 const SizedBox(height: 2),
-                Text(
-                  subtitle,
-                  style: ZyraText.body(
-                    size: 12,
-                    color: ZyraColors.secondaryText,
-                  ).copyWith(height: 1.45),
-                ),
+                Text(subtitle, style: ZyraText.helper().copyWith(height: 1.45)),
               ],
             ),
           ),
@@ -1095,16 +1086,15 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                   Text(
                     name,
                     style: ZyraText.heading(
-                      size: 27,
+                      size: 28,
                     ).copyWith(fontWeight: FontWeight.w300),
                   ),
                   const SizedBox(height: 2),
                   Text(
                     role,
-                    style: ZyraText.body(
-                      size: 11,
+                    style: ZyraText.label(
                       color: main ? ZyraColors.goldText : ZyraColors.ink(.55),
-                    ).copyWith(letterSpacing: 1.2),
+                    ),
                   ),
                 ],
               ),
@@ -1137,7 +1127,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
         Expanded(
           child: Text(
             label,
-            style: ZyraText.body(size: 12, color: ZyraColors.ink(.55)),
+            style: ZyraText.mainText(color: ZyraColors.ink(.55)),
           ),
         ),
         const SizedBox(width: 8),
@@ -1147,7 +1137,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
             child: Text(
               value,
               textAlign: TextAlign.right,
-              style: ZyraText.body(size: 12),
+              style: ZyraText.helper(color: ZyraColors.espresso),
             ),
           ),
         ),
@@ -1210,10 +1200,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
         Text(
           'JOURNEY ACCESS',
           key: const ValueKey('guardian-card-journey-label'),
-          style: ZyraText.body(
-            size: 11.5,
-            color: ZyraColors.goldText,
-          ).copyWith(letterSpacing: 1),
+          style: ZyraText.label(),
         ),
         const SizedBox(height: ZyraPreviewSpacing.labelToCard),
         for (var i = 0; i < widget.capacity; i++)
@@ -1249,7 +1236,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
     final alwaysShared = Text(
       'Always shared',
       key: ValueKey('guardian-card-history-always-$id'),
-      style: ZyraText.body(size: 14, color: ZyraColors.goldText),
+      style: ZyraText.helper(color: ZyraColors.goldText),
     );
     return Container(
       key: const ValueKey('guardian-card-summary-row'),
@@ -1349,11 +1336,11 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(firstName, style: ZyraText.body(size: 15)),
+              Text(firstName, style: ZyraText.mainText()),
               Text(
                 'Stage ${journey.stageNumber} of 8\n${journey.stageName}',
                 style: ZyraText.body(
-                  size: 11,
+                  size: 13,
                   color: ZyraColors.ink(.55),
                 ).copyWith(height: 1.2, letterSpacing: 0),
               ),
@@ -1420,10 +1407,10 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('Free Journey place', style: ZyraText.body(size: 15)),
+              Text('Free Journey place', style: ZyraText.mainText()),
               Text(
                 "$name's access is set when a Journey begins",
-                style: ZyraText.body(size: 11, color: ZyraColors.ink(.55)),
+                style: ZyraText.helper(color: ZyraColors.ink(.55)),
               ),
             ],
           ),
@@ -1521,7 +1508,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                   Text(
                     label,
                     style: ZyraText.body(
-                      size: 11,
+                      size: 13,
                       color: locked || !enabled
                           ? ZyraColors.ink(.55)
                           : ZyraColors.goldTextStrong,
@@ -1602,7 +1589,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                           'to accept in their app. Access starts once they accept.',
                 textAlign: TextAlign.center,
                 style: ZyraText.body(
-                  size: 12.5,
+                  size: 13,
                   color: muted,
                 ).copyWith(height: 1.45),
               ),

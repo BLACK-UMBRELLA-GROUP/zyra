@@ -1,3 +1,4 @@
+import '../support/lock52_card_navigation_driver.dart';
 // Queue71 actual Founder routes. Outputs are isolated from the V7 handover.
 import 'dart:convert';
 import 'dart:io';
@@ -103,18 +104,19 @@ void main() {
             ? find
                   .ancestor(of: _key(action), matching: find.byType(Material))
                   .first
-            : _key('concept_request_row_surface');
+            : find
+                  .descendant(of: _key(action), matching: find.byType(Material))
+                  .first;
         final label = find.descendant(
           of: _key(action),
           matching: find.byType(Text),
         );
         final fill = tester.widget<Material>(surface).color!;
         final paintedLabel = tester.widget<Text>(label);
-        final ink = paintedLabel.style!.color!;
-        expect(
-          fill,
-          journeyButton ? ZyraColors.ivoryTop : ZyraColors.surfaceFill,
-        );
+        final ink =
+            paintedLabel.style?.color ??
+            DefaultTextStyle.of(tester.element(label)).style.color!;
+        expect(fill, ZyraColors.ivoryTop);
         expect(
           ink,
           paintedLabel.data == 'Request sent'
@@ -196,7 +198,7 @@ void main() {
       await h.mount(tab: 1, model: _faith());
       await checkAndCapture(h, 'c02_journey_tab', 'journey_tab_continue');
       await _filters(h);
-      await h.tap('filter_next');
+      await tapFilterStep(h.tester, 1);
       await h.tap('concept_where_0');
       await checkAndCapture(h, 'c06_filters_where', 'concept_apply_filter');
       await _filters(h);
@@ -205,7 +207,7 @@ void main() {
       await _filters(large);
       await checkAndCapture(large, 'f01_age__any_200', 'concept_apply_filter');
       for (var page = 1; page < 4; page++) {
-        await large.tap('filter_next');
+        await tapFilterStep(large.tester, 1);
         // Check all footer states; only the required Age frame is captured.
         final link = _key('filter_preferences');
         final text = find.descendant(of: link, matching: find.byType(Text));
@@ -214,9 +216,7 @@ void main() {
         expect(paragraph.size.height, greaterThanOrEqualTo(intrinsic));
         expect(
           tester.getRect(text).top + intrinsic,
-          lessThanOrEqualTo(
-            tester.getRect(_key('concept_request_row_surface')).top,
-          ),
+          lessThanOrEqualTo(tester.getRect(_key('concept_apply_filter')).top),
         );
       }
       if (_capture) {

@@ -140,14 +140,14 @@ class _ZyraSignupPreferencesPreviewState
       onPressed: ZyraTapFeedback.onTap(context, () {
         if (_current) _opening.onNext();
       }),
-      style: ZyraButtonStyle.defaultStyle(
+      style: ZyraButtonStyle.main(
         FilledButton.styleFrom(
           minimumSize: const Size(44, 40),
           side: BorderSide.none,
           padding: const EdgeInsets.symmetric(horizontal: 14),
           backgroundColor: ZyraColors.ivoryTop,
           foregroundColor: ZyraColors.onAction,
-          textStyle: ZyraText.button(size: 12),
+          textStyle: ZyraText.button(size: 14),
         ),
       ),
       child: const Text('Next ›'),

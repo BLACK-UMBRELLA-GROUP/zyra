@@ -1,5 +1,5 @@
-// LOCK14 V4: Ivory palette, warm floating surfaces and distinct gold roles.
-// Source: PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V4.md.
+// LOCK 52 / APP_COLOURS V11: named text, surface, edge and shadow jobs.
+// Retained contrast, photo and brand exceptions remain separate.
 // Retained comparison values are retired separately by queue44.
 
 import 'package:flutter/material.dart';
@@ -137,9 +137,9 @@ class ZyraColors {
   static const Color ivoryBottom = Color(0xFFEEE6D8);
   static const Color espresso = Color(0xFF2B2420);
   static const Color secondaryText = Color(0xFF6E6257);
-  static const Color strongSecondaryText = Color(0xFF4F443A);
-  static const Color quietText = Color(0xFF7A6E62);
-  static const Color mutedText = Color(0xFF857868);
+  static const Color strongSecondaryText = secondaryText;
+  static const Color quietText = secondaryText;
+  static const Color mutedText = secondaryText;
   static const Color warmOverlay = Color(0xFF3E2E1E);
 
   /// LOCK14 V9: reading inks below 24 pt, at every weight.
@@ -147,12 +147,23 @@ class ZyraColors {
   static const Color goldTextFill = Color(0xFFC08A3A);
   static const Color goldTextStrong = Color(0xFF5C4319);
   static const Color greenText = Color(0xFF326B4C);
-  static const Color secondaryStrong = strongSecondaryText;
+  static const Color secondaryStrong = espresso;
+  static const Color textInk = espresso;
+  static const Color textGrey = secondaryText;
+  static const Color textGold = goldText;
+  static const Color textRed = dangerText;
+  static const Color textGreen = greenText;
 
   /// Reading roles only: decorative fills, outlines and photo ink stay separate.
   static Color? readingTextColor(Color? color, double size) {
     if (color == null || size >= 24) return color;
     final opaque = color.withValues(alpha: 1);
+    if (opaque == const Color(0xFF4F443A)) return espresso;
+    if (opaque == const Color(0xFF857868) ||
+        opaque == const Color(0xFF867A6E) ||
+        opaque == const Color(0xFF7A6E62)) {
+      return secondaryText;
+    }
     if (color.a < 1 &&
         (opaque == journeyGold ||
             opaque == goldTextFill ||
@@ -181,20 +192,80 @@ class ZyraColors {
     return color;
   }
 
-  /// The My ZYRA tile and Profile group surface used for app cards.
-  static const Color cardSurface = Color(0xD9FAF5EC);
+  /// APP_COLOURS V11 contrast ladder on a measured, composited background.
+  /// Callers retain photo-white and brand roles; only the named reading inks
+  /// step darker when their real surface requires it.
+  static Color readingTextOn(
+    Color color,
+    Color background, {
+    double size = 14,
+  }) {
+    final ink = readingTextColor(color, size)!;
+    final minimum = size < 24 ? 4.5 : 3.0;
+    bool passes(Color candidate) {
+      final paint = Color.alphaBlend(candidate, background).computeLuminance();
+      final behind = background.computeLuminance();
+      final lighter = paint > behind ? paint : behind;
+      final darker = paint < behind ? paint : behind;
+      return (lighter + .05) / (darker + .05) >= minimum;
+    }
+
+    if (passes(ink)) return ink;
+    if (ink == goldText && passes(goldTextStrong)) return goldTextStrong;
+    if (ink == dangerText && passes(dangerTextStrong)) return dangerTextStrong;
+    if (ink == secondaryText ||
+        ink == goldText ||
+        ink == goldTextStrong ||
+        ink == dangerText ||
+        ink == dangerTextStrong ||
+        ink == greenText) {
+      return espresso;
+    }
+    return ink;
+  }
+
+  /// LOCK 52 §4b surface ladder. Existing aliases resolve to these jobs.
+  static const Color solidSurface = ivoryTop;
+  static const Color cardSurface = Color.fromRGBO(250, 245, 236, .85);
+  static const Color bigCardSurface = Color(0xFFF4EEE4);
+  static const Color confirmSheetSurface = Color(0xFFF7F2EA);
+  static const Color highlightSurface = Color(0xFFFFFDF8);
+  static const Color edgeSoft = Color.fromRGBO(62, 46, 30, .06);
+  static const Color edgeFirm = Color.fromRGBO(62, 46, 30, .16);
+  static const Color edgeSoftGold = Color.fromRGBO(169, 121, 46, .35);
+  static const Color edgeGold = Color.fromRGBO(169, 121, 46, .7);
+
+  // CSS blur is twice sigma; Flutter uses sigma = .57735 * radius + .5.
+  // Keep the Q208 conversion rather than copying CSS blur into blurRadius.
   static const cardShadows = [
     BoxShadow(
-      color: Color(0x1F3E2E1E),
+      color: Color(0x0F3E2E1E),
+      blurRadius: 14.72,
+      offset: Offset(0, 6),
+    ),
+  ];
+  static const raisedShadows = [
+    BoxShadow(
+      color: Color.fromRGBO(62, 46, 30, .12),
       blurRadius: 19.92,
       offset: Offset(0, 10),
     ),
-    BoxShadow(color: Color(0x123E2E1E), blurRadius: 4.33, offset: Offset(0, 2)),
+    BoxShadow(
+      color: Color.fromRGBO(62, 46, 30, .07),
+      blurRadius: 4.33,
+      offset: Offset(0, 2),
+    ),
   ];
-  static const Color lowerSurface = ivoryTop;
-  static const Color sheetIvory = ivoryTop;
-  static const Color confirmSheetSurface = Color(0xFFF7F2EA);
-  static const Color divider = Color(0x1A3E2E1E);
+  static const sheetShadows = [
+    BoxShadow(
+      color: Color.fromRGBO(62, 46, 30, .18),
+      blurRadius: 25.11,
+      offset: Offset(0, -10),
+    ),
+  ];
+  static const Color lowerSurface = solidSurface;
+  static const Color sheetIvory = confirmSheetSurface;
+  static const Color divider = edgeSoft;
 
   /// Shared light-gold fill for the no-photo Seeker silhouette.
   static const Color avatarPlaceholderFill = Color(0xFFEADFC8);
@@ -252,12 +323,12 @@ class ZyraColors {
   /// Compatibility name for shared surfaces and controls.
   static const Color surfaceFill = cardSurface;
 
-  static Color get surfaceBorder => const Color(0x0F3E2E1E);
+  static Color get surfaceBorder => edgeSoft;
 
   /// Selection controls share the card fill and can signal selection in gold.
   static Color get surfaceEmphasisFill => surfaceFill;
 
-  static Color get surfaceEmphasisBorder => journeyGold.withValues(alpha: 0.70);
+  static Color get surfaceEmphasisBorder => edgeGold;
 
   /// App-surface signal colour. Semantic colours remain authoritative where
   /// the domain has one (destructive, traffic light, Journey gold).

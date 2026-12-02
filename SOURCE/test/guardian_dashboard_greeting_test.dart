@@ -1632,9 +1632,21 @@ void main() {
 
     expect(find.text('Aaliyah needs your Family Review'), findsOneWidget);
     expect(find.text('Umar needs your Family Review'), findsNothing);
+    final aaliyahInsights = find.byKey(
+      const ValueKey('guardian-dashboard-insights-aaliyah'),
+    );
+    await tester.scrollUntilVisible(
+      aaliyahInsights,
+      200,
+      scrollable: find.descendant(
+        of: find.byKey(const PageStorageKey('guardian-dashboard-aaliyah')),
+        matching: find.byType(Scrollable),
+      ),
+    );
+    expect(aaliyahInsights, findsOneWidget);
     expect(
-      find.byKey(const ValueKey('guardian-dashboard-insights-aaliyah')),
-      findsOneWidget,
+      find.byKey(const ValueKey('guardian-dashboard-insights-umar')),
+      findsNothing,
     );
 
     await tester.tap(
@@ -1644,9 +1656,21 @@ void main() {
 
     expect(find.text('Aaliyah needs your Family Review'), findsNothing);
     expect(find.text('Umar needs your Family Review'), findsOneWidget);
+    final umarInsights = find.byKey(
+      const ValueKey('guardian-dashboard-insights-umar'),
+    );
+    await tester.scrollUntilVisible(
+      umarInsights,
+      200,
+      scrollable: find.descendant(
+        of: find.byKey(const PageStorageKey('guardian-dashboard-umar')),
+        matching: find.byType(Scrollable),
+      ),
+    );
+    expect(umarInsights, findsOneWidget);
     expect(
-      find.byKey(const ValueKey('guardian-dashboard-insights-umar')),
-      findsOneWidget,
+      find.byKey(const ValueKey('guardian-dashboard-insights-aaliyah')),
+      findsNothing,
     );
   });
 

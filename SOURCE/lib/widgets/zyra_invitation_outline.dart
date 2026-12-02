@@ -130,7 +130,9 @@ class _ZyraInvitationOutlineState extends State<ZyraInvitationOutline>
               decoration: BoxDecoration(
                 borderRadius: widget.borderRadius,
                 border: Border.all(
-                  color: ZyraColors.journeyGold.withValues(alpha: _ring.value),
+                  color: ZyraColors.edgeGold.withValues(
+                    alpha: ZyraColors.edgeGold.a * _ring.value,
+                  ),
                   width: 1.5,
                 ),
               ),

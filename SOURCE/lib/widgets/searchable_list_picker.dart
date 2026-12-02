@@ -86,11 +86,11 @@ class _PickerSheetState extends State<_PickerSheet> {
                 child: TextField(
                   controller: _search,
                   onChanged: (_) => setState(() {}),
-                  style: ZyraText.body(size: 15, color: Colors.white),
+                  style: ZyraText.body(size: 16, color: Colors.white),
                   decoration: InputDecoration(
                     hintText: 'Search…',
                     hintStyle: ZyraText.body(
-                      size: 15,
+                      size: 16,
                       color: ZyraColors.ink(0.38),
                     ),
                     prefixIcon: Icon(

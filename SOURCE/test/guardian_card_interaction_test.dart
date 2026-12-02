@@ -17,6 +17,38 @@ import 'package:zyra/theme/zyra_interaction_style.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_profiles_components.dart';
 import 'support/guardian_card_driver.dart';
+import 'support/zyra_natural_scroll_expectation.dart';
+
+void _expectWholeParagraph(WidgetTester tester, Finder target) {
+  final text = tester.widget<Text>(target);
+  final context = tester.element(target);
+  final inherited = DefaultTextStyle.of(context);
+  expect(text.maxLines, isNull);
+  expect(text.overflow, isNot(TextOverflow.ellipsis));
+  final painter = TextPainter(
+    text: TextSpan(text: text.data, style: inherited.style.merge(text.style)),
+    textDirection: Directionality.of(context),
+    textScaler: MediaQuery.textScalerOf(context),
+    textHeightBehavior: inherited.textHeightBehavior,
+    textWidthBasis: inherited.textWidthBasis,
+  )..layout(maxWidth: tester.getSize(target).width);
+  try {
+    expect(painter.height, closeTo(tester.getSize(target).height, .01));
+    for (final word in RegExp(r'\S+').allMatches(text.data!)) {
+      final boxes = painter.getBoxesForSelection(
+        TextSelection(baseOffset: word.start, extentOffset: word.end),
+      );
+      expect(boxes, isNotEmpty, reason: word.group(0));
+      for (final box in boxes) {
+        expect(box.top, closeTo(boxes.first.top, .01), reason: word.group(0));
+        expect(box.left, greaterThanOrEqualTo(-.01));
+        expect(box.right, lessThanOrEqualTo(painter.width + .01));
+      }
+    }
+  } finally {
+    painter.dispose();
+  }
+}
 
 const _hassanId = 'queue48-hassan';
 const _ibrahimId = 'queue48-ibrahim';
@@ -337,7 +369,7 @@ void main() {
       MaterialApp(
         builder: (context, child) => MediaQuery(
           data: MediaQuery.of(context).copyWith(
-            textScaler: TextScaler.linear(scale),
+            textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
             disableAnimations: disableAnimations,
           ),
           child: child!,
@@ -356,6 +388,10 @@ void main() {
       ),
     );
     await tester.pump();
+    expect(
+      MediaQuery.textScalerOf(host.currentContext!).scale(17),
+      closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),
+    );
   }
 
   _HarnessState state() => host.currentState!;
@@ -410,7 +446,7 @@ void main() {
     await tester.pumpAndSettle();
     final confirm = _key('$actionKey-confirmation-approve');
     expect(confirm, findsOneWidget);
-    return tester.widget<TextButton>(confirm).onPressed!;
+    return tester.widget<OutlinedButton>(confirm).onPressed!;
   }
 
   test('Model starts Main Chat on and Additional Chat off', () {
@@ -757,8 +793,17 @@ void main() {
       expect(dots.index, 0);
       expect(_dotTarget(count), findsNothing);
       final firstDot = tester
-          .element(_dotTarget(0))
-          .findAncestorWidgetOfExactType<Semantics>()!
+          .widget<Semantics>(
+            find.ancestor(
+              of: _dotTarget(0),
+              matching: find.byWidgetPredicate(
+                (widget) =>
+                    widget is Semantics &&
+                    widget.properties.button == true &&
+                    widget.properties.label == 'Hassan',
+              ),
+            ),
+          )
           .properties;
       expect(firstDot.label, 'Hassan');
       expect(firstDot.selected, isTrue);
@@ -771,8 +816,17 @@ void main() {
       expect(find.text('JOURNEY ACCESS'), findsOneWidget);
       if (count > 1) {
         final lastDot = tester
-            .element(_dotTarget(count - 1))
-            .findAncestorWidgetOfExactType<Semantics>()!
+            .widget<Semantics>(
+              find.ancestor(
+                of: _dotTarget(count - 1),
+                matching: find.byWidgetPredicate(
+                  (widget) =>
+                      widget is Semantics &&
+                      widget.properties.button == true &&
+                      widget.properties.label == 'Omar',
+                ),
+              ),
+            )
             .properties;
         expect(lastDot.label, 'Omar');
         final semanticHaptics = haptics();
@@ -920,7 +974,7 @@ void main() {
             of: tile,
             matching: find.text('Stage 1 of 8\n$_wrappedStage'),
           );
-          expect(tester.widget<Text>(stage).style!.fontSize, 11);
+          expect(tester.widget<Text>(stage).style!.fontSize, 13);
           final photo = find.descendant(
             of: tile,
             matching: find.byType(ZyraGoldRingMonogram),
@@ -959,19 +1013,17 @@ void main() {
             of: _card(_hassanId),
             matching: find.byType(Scrollable),
           );
-          // PF-12's opaque "Always shared" label allows the summary title
-          // to wrap. At the retained 375x667 three-place fixture this adds
-          // exactly 2px of reachable content; the Journey rows stay equal.
+          // Shared text and reader padding determine the natural reading
+          // extent; the fixed card and equal Journey rows remain unchanged.
           final position = reader.evaluate().isEmpty
               ? null
               : tester.state<ScrollableState>(reader).position;
-          final maxExpectedScroll = size.width < 400 && places == 3
-              ? 2.01
-              : .01;
-          expect(
-            position?.maxScrollExtent ?? 0,
-            lessThanOrEqualTo(maxExpectedScroll),
-          );
+          if (size.width < 400 && places == 3 && position != null) {
+            expectZyraNaturalScrollExtent(tester, reader);
+          } else {
+            expect(position?.maxScrollExtent ?? 0, lessThanOrEqualTo(.01));
+          }
+          _expectWholeParagraph(tester, stage);
           await tester.dragFrom(first.center, const Offset(0, -100));
           await tester.pumpAndSettle();
           expect(tester.getRect(_card(_hassanId)), card);
@@ -1005,11 +1057,7 @@ void main() {
         of: card,
         matching: find.byType(Scrollable),
       );
-      expect(
-        tester.state<ScrollableState>(reader).position.maxScrollExtent,
-        lessThanOrEqualTo(2.01),
-        reason: '$label; PF-12 Always shared adds at most 2px at 375x667',
-      );
+      expectZyraNaturalScrollExtent(tester, reader);
       final rows = [
         _tile(_journeyId),
         for (var i = 1; i < 3; i++) _tile('$_journeyId-$i'),
@@ -1018,9 +1066,13 @@ void main() {
       for (final row in rows) {
         expect(tester.getSize(row).height, closeTo(height, .1), reason: label);
         final tile = tester.getRect(row);
-        final stageText = tester.getRect(
-          find.descendant(of: row, matching: find.text(label)),
+        final stageFinder = find.descendant(
+          of: row,
+          matching: find.text(label),
         );
+        final stageText = tester.getRect(stageFinder);
+        expect(tester.widget<Text>(stageFinder).style!.fontSize, 13);
+        _expectWholeParagraph(tester, stageFinder);
         expect(tile.intersect(stageText), stageText, reason: label);
         final progress = find.descendant(
           of: row,
@@ -1634,9 +1686,9 @@ void main() {
     final heading = tester.widget<Text>(find.text('JOURNEY ACCESS'));
     final view = tester.widget<Text>(find.text('View'));
     expect(role.style!.fontSize, 11);
-    expect(role.style!.letterSpacing, 1.2);
+    expect(role.style!.letterSpacing, 1);
     expect(role.style!.color, ZyraColors.goldText);
-    expect(heading.style!.color, ZyraColors.goldText);
+    expect(heading.style!.color, ZyraColors.secondaryText);
     expect(view.style!.color, ZyraColors.goldTextStrong);
     final contrast =
         (const Color(0xFFEBE1CF).computeLuminance() + .05) /

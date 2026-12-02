@@ -57,7 +57,7 @@ void main() {
             theme: ThemeData.dark(),
             builder: (context, child) => MediaQuery(
               data: MediaQuery.of(context).copyWith(
-                textScaler: TextScaler.linear(scale),
+                textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
                 disableAnimations: true,
               ),
               child: RepaintBoundary(key: _boundary, child: child!),
@@ -108,11 +108,42 @@ void main() {
         expect(label, findsOneWidget);
         final paragraph = tester.renderObject<RenderParagraph>(label);
         expect(paragraph.didExceedMaxLines, isFalse);
-        expect(paragraph.maxLines, 1);
-        expect(paragraph.softWrap, isFalse);
+        expect(paragraph.maxLines, isNull);
+        expect(paragraph.softWrap, isTrue);
+        expect(paragraph.overflow, isNot(TextOverflow.ellipsis));
+        expect(paragraph.overflow, isNot(TextOverflow.fade));
+        final labelStyle = tester.widget<Text>(label).style!;
+        expect(labelStyle.fontSize, 13);
+        final scaler = MediaQuery.textScalerOf(tester.element(label));
+        expect(scaler.scale(17), closeTo(scale == 1 ? 17 : 23, .0001));
         final actualScale = paragraph.getTransformTo(null).getMaxScaleOnAxis();
-        final effectiveSize = 12.5 * scale * actualScale;
-        expect(effectiveSize, greaterThanOrEqualTo(scale == 1 ? 11.5 : 19));
+        expect(actualScale, closeTo(1, .0001));
+        expect(
+          paragraph.textScaler.scale(13),
+          closeTo(scaler.scale(13), .0001),
+        );
+        final action = find.byKey(const ValueKey('ui_round_continue'));
+        final buttonBounds = tester.getRect(
+          find.ancestor(of: action, matching: find.byType(Material)).first,
+        );
+        expect(buttonBounds.height, greaterThanOrEqualTo(46));
+        expect(buttonBounds.height - tester.getSize(action).height, 2);
+        for (final word in RegExp(r'\S+').allMatches('Continue Journey')) {
+          final boxes = paragraph.getBoxesForSelection(
+            TextSelection(baseOffset: word.start, extentOffset: word.end),
+          );
+          expect(boxes.map((box) => box.top).toSet(), hasLength(1));
+          for (final box in boxes) {
+            final visibleWord = MatrixUtils.transformRect(
+              paragraph.getTransformTo(null),
+              box.toRect(),
+            );
+            expect(visibleWord.left, greaterThanOrEqualTo(buttonBounds.left));
+            expect(visibleWord.right, lessThanOrEqualTo(buttonBounds.right));
+            expect(visibleWord.top, greaterThanOrEqualTo(buttonBounds.top));
+            expect(visibleWord.bottom, lessThanOrEqualTo(buttonBounds.bottom));
+          }
+        }
         await tester.tap(find.byKey(const ValueKey('ui_round_continue')));
         expect(continues, 1);
         expect(tester.takeException(), isNull);

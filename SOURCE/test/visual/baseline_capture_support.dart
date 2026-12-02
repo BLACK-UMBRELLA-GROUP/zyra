@@ -561,7 +561,9 @@ class _ProductionPreviewFrame extends StatelessWidget {
                   data: MediaQuery.of(context).copyWith(
                     padding: viewport?.safePadding ?? safePadding,
                     viewPadding: viewport?.safePadding ?? safePadding,
-                    textScaler: TextScaler.linear(viewport?.scale ?? textScale),
+                    textScaler: ZyraText.limitScaler(
+                      TextScaler.linear(viewport?.scale ?? textScale),
+                    ),
                     highContrast: highContrast,
                     // Measured viewports force Reduced Motion. Between
                     // probes the fixture retains its original gesture mode.
@@ -770,8 +772,18 @@ class BaselineHarness {
       final media = MediaQuery.of(context);
       if ((media.size.width - viewport.size.width).abs() > .001 ||
           (media.size.height - viewport.size.height).abs() > .001 ||
-          (media.textScaler.scale(10) - 10 * viewport.scale).abs() > .0001 ||
-          (media.textScaler.scale(24) - 24 * viewport.scale).abs() > .0001) {
+          (media.textScaler.scale(10) -
+                      ZyraText.limitScaler(
+                        TextScaler.linear(viewport.scale),
+                      ).scale(10))
+                  .abs() >
+              .0001 ||
+          (media.textScaler.scale(24) -
+                      ZyraText.limitScaler(
+                        TextScaler.linear(viewport.scale),
+                      ).scale(24))
+                  .abs() >
+              .0001) {
         return 'Actual ${context.widget.runtimeType} MediaQuery '
             '${media.size}, scaler10=${media.textScaler.scale(10)} '
             'differs from assigned ${viewport.id}';

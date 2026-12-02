@@ -823,7 +823,7 @@ class _SeekersHeader extends StatelessWidget {
       'Seekers',
       key: const ValueKey('guardian-seekers-title'),
       textAlign: titleAlignment.x > 0 ? TextAlign.right : TextAlign.left,
-      style: ZyraText.heading(size: 26),
+      style: ZyraText.pageTitle(),
     ),
   );
 

@@ -1,3 +1,4 @@
+import 'support/lock52_card_navigation_driver.dart';
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
@@ -124,11 +125,11 @@ void main() {
         );
         expect(paragraph.size.height, greaterThanOrEqualTo(naturalHeight));
         expect(paragraph.didExceedMaxLines, isFalse);
-        final pillTop = tester.getRect(_key('concept_request_row_surface')).top;
+        final pillTop = tester.getRect(_key('concept_apply_filter')).top;
         expect(tester.getRect(text).bottom, lessThanOrEqualTo(pillTop));
         expect(tester.getRect(link).bottom, lessThanOrEqualTo(pillTop));
         expect(tester.takeException(), isNull);
-        if (index < 3) await _tap(tester, 'filter_next');
+        if (index < 3) await tapFilterStep(tester, 1);
       }
     });
   }
@@ -157,11 +158,11 @@ void main() {
         expect(title.style!.fontWeight, FontWeight.w300);
         final choice = tester.widget<Text>(_key('filter_current_choice'));
         expect(choice.style!.fontSize, 11);
-        expect(choice.style!.letterSpacing, 1.2);
+        expect(choice.style!.letterSpacing, 1);
         expect(choice.style!.color, ZyraColors.goldText);
         expect(choice.textAlign, TextAlign.center);
         expect(choice.maxLines, isNull);
-        if (index < 3) await _tap(tester, 'filter_next');
+        if (index < 3) await tapFilterStep(tester, 1);
       }
       expect(tester.takeException(), isNull);
     },
@@ -193,7 +194,7 @@ void main() {
     'V7 Location choice follows country, radius, worldwide and Clear',
     (tester) async {
       final harness = await _pump(tester);
-      await _tap(tester, 'filter_next');
+      await tapFilterStep(tester, 1);
       _choice(tester, 'UNITED KINGDOM');
       await _tap(tester, 'concept_country');
       _choice(tester, 'BOSNIA AND HERZEGOVINA');
@@ -220,7 +221,7 @@ void main() {
         final nationality = kind == 'Nationality';
         final index = nationality ? 2 : 3;
         for (var i = 0; i < index; i++) {
-          await _tap(tester, 'filter_next');
+          await tapFilterStep(tester, 1);
         }
         final first = nationality ? 'GB' : 'pakistani';
         final second = nationality ? 'PK' : 'arab';
@@ -264,15 +265,15 @@ void main() {
         _placement(tester);
         await _tap(tester, 'concept_age_1');
         _placement(tester);
-        await _tap(tester, 'filter_next');
+        await tapFilterStep(tester, 1);
         _placement(tester);
         await _tap(tester, 'concept_where_0');
         _placement(tester);
         await _tap(tester, 'concept_where_2');
         _placement(tester);
-        await _tap(tester, 'filter_next');
+        await tapFilterStep(tester, 1);
         _placement(tester, fromTop: true);
-        await _tap(tester, 'filter_next');
+        await tapFilterStep(tester, 1);
         _placement(tester, fromTop: true);
       },
     );
@@ -282,7 +283,7 @@ void main() {
     'V7 narrow Larger Text wraps current choice and scrolls full controls',
     (tester) async {
       await _pump(tester, size: const Size(320, 852), scale: 2);
-      await _tap(tester, 'filter_next');
+      await tapFilterStep(tester, 1);
       await _tap(tester, 'concept_country');
       // Bring the head back into view after ensuring the lower Change control.
       await tester.ensureVisible(_key('filter_current_choice'));
@@ -328,7 +329,7 @@ void main() {
     'V7 short Larger Text viewport keeps nonnegative scroll constraints',
     (tester) async {
       await _pump(tester, size: const Size(320, 600), scale: 2);
-      await _tap(tester, 'filter_next');
+      await tapFilterStep(tester, 1);
       await _tap(tester, 'concept_country');
       _choice(tester, 'BOSNIA AND HERZEGOVINA');
       expect(tester.takeException(), isNull);

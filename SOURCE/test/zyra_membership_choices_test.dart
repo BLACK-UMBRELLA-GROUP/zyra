@@ -54,7 +54,7 @@ void main() {
           data: MediaQueryData(
             size: Size(width, height),
             padding: const EdgeInsets.only(top: 59, bottom: 34),
-            textScaler: TextScaler.linear(scale),
+            textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
             disableAnimations: reduceMotion,
           ),
           child: Scaffold(
@@ -77,6 +77,13 @@ void main() {
       ),
     );
     await tester.pump();
+    expect(
+      MediaQuery.textScalerOf(
+        tester.element(find.byType(Scaffold).first),
+      ).scale(17),
+      closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),
+      reason: 'The fixture follows the app-wide 23/17 normal-text cap.',
+    );
   }
 
   Finder keyed(String key) => find.byKey(ValueKey(key));
@@ -104,7 +111,9 @@ void main() {
           .jumpTo(0);
       await tester.pumpAndSettle();
     }
-    await tester.ensureVisible(keyed(key));
+    await Scrollable.ensureVisible(tester.element(keyed(key)), alignment: .5);
+    await tester.pumpAndSettle();
+    expect(keyed(key).hitTestable(), findsOneWidget);
     await tester.tap(keyed(key));
     await tester.pumpAndSettle();
   }
@@ -332,7 +341,7 @@ void main() {
               await tester.pumpAndSettle();
               final rect = tester.getRect(pill);
               expect(rect.width, greaterThanOrEqualTo(44));
-              expect(rect.height, greaterThanOrEqualTo(44));
+              expect(rect.height, 42);
               expect(tester.getRect(strip).contains(rect.center), isTrue);
               expect(pill.hitTestable(), findsOneWidget);
               final label = find.descendant(
@@ -341,10 +350,16 @@ void main() {
               );
               final text = tester.widget<Text>(label);
               expect(text.data, _sectionLabels[section]);
-              expect(text.style!.fontSize, 12);
               expect(
-                MediaQuery.textScalerOf(tester.element(label)).scale(12),
-                12 * viewport.scale,
+                DefaultTextStyle.of(tester.element(label)).style.fontSize,
+                13,
+              );
+              expect(
+                MediaQuery.textScalerOf(tester.element(label)).scale(13),
+                13 *
+                    (viewport.scale > ZyraText.maximumTextScale
+                        ? ZyraText.maximumTextScale
+                        : viewport.scale),
               );
               expect(
                 find.descendant(of: pill, matching: find.byType(FittedBox)),
@@ -669,10 +684,9 @@ void main() {
         canAct: () => allowed,
         onChanged: (_) => changes++,
       );
-      final oldGuardian = outlined(
-        tester,
-        'membership-section-guardian',
-      ).onPressed!;
+      final oldGuardian = tester
+          .widget<InkWell>(keyed('membership-section-guardian'))
+          .onTap!;
       final strip = keyed('membership-section-slider');
       final beforeScroll = sectionPosition(tester).pixels;
       await tester.drag(strip, const Offset(-180, 0));

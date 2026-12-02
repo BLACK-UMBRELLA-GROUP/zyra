@@ -80,7 +80,10 @@ class ZyraCompatibilityPortrait extends StatelessWidget {
       child: ClipOval(
         child: photo == null || photo!.isEmpty
             ? Center(
-                child: Text(initial, style: ZyraText.heading(size: size * .4)),
+                child: Text(
+                  initial,
+                  style: ZyraText.heading(size: size * .4, exempt: true),
+                ),
               )
             : _photo(),
       ),

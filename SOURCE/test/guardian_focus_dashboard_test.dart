@@ -148,7 +148,7 @@ void main() {
         matching: find.text('Guardian One'),
       );
       final status = tester.widget<Text>(statusFinder);
-      expect(status.style!.fontSize, 10.5);
+      expect(status.style!.fontSize, 12);
       final paragraph = tester.renderObject<RenderParagraph>(
         find.descendant(of: statusFinder, matching: find.byType(RichText)),
       );

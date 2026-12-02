@@ -1,3 +1,4 @@
+import 'support/lock52_card_navigation_driver.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
@@ -273,7 +274,9 @@ void main() {
                       padding: const EdgeInsets.only(top: 59, bottom: 34),
                       viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
                       disableAnimations: true,
-                      textScaler: TextScaler.linear(textScale),
+                      textScaler: ZyraText.limitScaler(
+                        TextScaler.linear(textScale),
+                      ),
                     ),
                     child: RepaintBoundary(key: _captureRoot, child: child!),
                   ),
@@ -1826,7 +1829,7 @@ void main() {
       expect(find.text('Father · Main Guardian'), findsOneWidget);
       expect(find.text('Mother'), findsOneWidget);
       expect(find.text('Brother'), findsOneWidget);
-      await tap(tester, _key('draft_compatibility_score_next'));
+      await tapCompatibilityOtherPage(tester);
       expect(find.text('Every area'), findsOneWidget);
       expect(find.textContaining('Ahmed'), findsNothing);
       await tester.binding.handlePopRoute();
@@ -2619,27 +2622,48 @@ void main() {
     );
     final outline = (ink.decoration! as BoxDecoration).border! as Border;
     expect(outline.top.width, 1);
-    expect(outline.top.color, const Color(0xFFA9792E).withValues(alpha: .6));
+    expect(outline.top.color, const Color(0xFFA9792E).withValues(alpha: .7));
     final actionText = tester.widget<Text>(
       find.descendant(of: action, matching: find.text('Continue Journey')),
     );
     expect(actionText.style!.color, const Color(0xFF2B2420));
     expect(actionText.style!.fontWeight, FontWeight.w400);
-    final shadow = find.ancestor(
+    final controlBounds = tester.getRect(
+      find.ancestor(of: action, matching: find.byType(Material)).first,
+    );
+    List<BoxShadow> shadowsOf(Decoration decoration) => switch (decoration) {
+      BoxDecoration(:final boxShadow) => boxShadow ?? const [],
+      ShapeDecoration(:final shadows) => shadows ?? const [],
+      _ => const [],
+    };
+    final shadowSurfaces = find.ancestor(
       of: action,
       matching: find.byWidgetPredicate(
         (widget) =>
-            widget is DecoratedBox &&
-            widget.decoration is BoxDecoration &&
-            ((widget.decoration as BoxDecoration).boxShadow ?? []).any(
-              (shadow) =>
-                  shadow.color == const Color.fromRGBO(62, 46, 30, .08) &&
-                  shadow.offset == const Offset(0, 6) &&
-                  shadow.blurRadius == 16,
-            ),
+            widget is DecoratedBox && shadowsOf(widget.decoration).isNotEmpty,
       ),
     );
-    expect(shadow, findsOneWidget);
+    final controlShadowSurfaces = shadowSurfaces.evaluate().where((element) {
+      final render = element.findRenderObject();
+      if (render is! RenderBox) return false;
+      final bounds = MatrixUtils.transformRect(
+        render.getTransformTo(null),
+        Offset.zero & render.size,
+      );
+      return bounds == controlBounds;
+    }).toList();
+    expect(controlShadowSurfaces, hasLength(1));
+    final controlDecoration =
+        (controlShadowSurfaces.single.widget as DecoratedBox).decoration;
+    final controlShadows = shadowsOf(controlDecoration);
+    expect(controlShadows, hasLength(1));
+    expect(
+      controlShadows.single.color.toARGB32(),
+      const Color.fromRGBO(62, 46, 30, .06).toARGB32(),
+    );
+    expect(controlShadows.single.offset, const Offset(0, 6));
+    expect(controlShadows.single.blurRadius, 14.72);
+    expect(material.elevation, 0);
 
     // PF-18 keeps ONE below the name. Line 157 aligns both to the left of
     // the measured compact text block; fitting stacked headers stay centered.
@@ -2675,7 +2699,7 @@ void main() {
       expect(textBlock.overlaps(portraitBounds), isFalse);
       expect(nameBounds.left, closeTo(textBlock.left, .02));
       expect(nameText.textAlign, TextAlign.start);
-      expect(nameText.style!.fontSize, 24);
+      expect(nameText.style!.fontSize, 28);
     } else {
       expect(nameBounds.center.dx, closeTo(personBounds.center.dx, .02));
       expect(nameText.textAlign, TextAlign.center);

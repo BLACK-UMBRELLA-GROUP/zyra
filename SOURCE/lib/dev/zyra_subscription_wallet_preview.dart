@@ -1,3 +1,7 @@
+import '../widgets/zyra_request_tab_pill.dart';
+import '../theme/zyra_button_style.dart';
+import '../theme/zyra_card_metrics.dart';
+import '../widgets/zyra_profile_content_sheet.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_swipe_track.dart';
 import '../widgets/zyra_confirm_sheet.dart';
@@ -218,8 +222,8 @@ double _actionHeight(
               direction,
               width - 32,
             ).height +
-            28)
-        .clamp(48, double.infinity)
+            20)
+        .clamp(46, double.infinity)
         .toDouble();
 
 bool _identityStacks(
@@ -386,6 +390,25 @@ class _ZyraSubscriptionWalletPreviewState
   Widget build(BuildContext context) {
     final fresh = _fresh(++_renderEpoch);
     if (!widget.switchOnly) return _haloWallet(fresh);
+    if (ZyraProfileSheetScope.of(context)) {
+      return ZyraProfileSheetBody(
+        scrollKey: const ValueKey('wallet_switch_scroll'),
+        title: 'Switch profile',
+        children: [
+          _body(
+            'Check the membership already covering your ${widget.currentRole.other.label} profile before you continue.',
+            size: 13,
+          ),
+          const SizedBox(height: 12),
+          _body(
+            'No purchase, account or invitation is changed here.',
+            size: 12,
+          ),
+          const SizedBox(height: 24),
+          _roleCard(widget.currentRole.other, fresh),
+        ],
+      );
+    }
     return SafeArea(
       child: SingleChildScrollView(
         key: const ValueKey('wallet_switch_scroll'),
@@ -430,7 +453,7 @@ class _ZyraSubscriptionWalletPreviewState
             const SizedBox(height: 12),
             _body(
               'No purchase, account or invitation is changed here.',
-              size: 11.5,
+              size: 12,
             ),
             const SizedBox(height: 24),
             _roleCard(widget.currentRole.other, fresh),
@@ -468,7 +491,7 @@ class _ZyraSubscriptionWalletPreviewState
         final direction = Directionality.of(context);
         double text(String value, TextStyle style, double available) =>
             _walletTextSize(value, style, scaler, direction, available).height;
-        final titleStyle = _walletHeading(width < scaler.scale(220) ? 20 : 26);
+        final titleStyle = ZyraText.pageTitle();
         final stacked =
             _walletTextSize(
               'subscriptions',
@@ -486,10 +509,7 @@ class _ZyraSubscriptionWalletPreviewState
         final headerHeight = stacked
             ? titleHeight + 44
             : titleHeight.clamp(44, double.infinity).toDouble();
-        final pillHeight =
-            (text('Family places', _walletButtonStyle, double.infinity) + 20)
-                .clamp(48, double.infinity)
-                .toDouble();
+        const pillHeight = 42.0;
         final navigationHeight =
             (text(
                       _family
@@ -692,7 +712,9 @@ class _ZyraSubscriptionWalletPreviewState
               decoration: BoxDecoration(
                 color: _walletGold.withValues(alpha: .08),
                 border: Border.all(color: _walletGold.withValues(alpha: .35)),
-                borderRadius: BorderRadius.circular(18),
+                borderRadius: BorderRadius.circular(
+                  ZyraCardMetrics.floatingRadius,
+                ),
               ),
               child: Text(_availabilityLabel, style: _walletBodyStyle(13)),
             ),
@@ -796,86 +818,24 @@ class _ZyraSubscriptionWalletPreviewState
     double height,
     TextScaler scaler,
     TextDirection direction,
-  ) {
-    final labels = ['Profiles', 'Family places'];
-    final preferred = labels
-        .map(
-          (label) =>
-              _walletTextSize(
-                label,
-                _walletButtonStyle,
-                scaler,
-                direction,
-                double.infinity,
-              ).width +
-              32,
-        )
-        .reduce((a, b) => a > b ? a : b);
-    Widget pill(int index) => Semantics(
-      selected: _family == (index == 1),
-      inMutuallyExclusiveGroup: true,
-      child: OutlinedButton(
-        key: ValueKey(
-          index == 0 ? 'wallet_group_profiles' : 'wallet_group_family',
-        ),
-        onPressed: ZyraTapFeedback.onTap(
-          context,
-          _guard(fresh, () {
-            if (_family == (index == 1)) return;
-            setState(() {
-              _discardConfirmation();
-              _family = index == 1;
-            });
-          }),
-        ),
-        style: OutlinedButton.styleFrom(
-          minimumSize: Size(44, height),
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-          backgroundColor: _family == (index == 1)
-              ? _walletGold.withValues(alpha: .18)
-              : ZyraColors.surfaceFill,
-          side: BorderSide(
-            color: _family == (index == 1)
-                ? _walletGold
-                : ZyraColors.surfaceBorder,
-          ),
-          shape: const StadiumBorder(),
-        ),
-        child: Text(
-          labels[index],
-          softWrap: false,
-          style: _family == (index == 1)
-              ? _walletButtonStyle.copyWith(color: ZyraColors.goldTextStrong)
-              : _walletButtonStyle,
-        ),
-      ),
-    );
-    if ((width - 8) / 2 < preferred) {
-      return SingleChildScrollView(
-        key: const ValueKey('wallet_groups_rail'),
-        scrollDirection: Axis.horizontal,
-        child: Row(
-          children: [
-            for (var index = 0; index < 2; index++) ...[
-              if (index > 0) const SizedBox(width: 8),
-              SizedBox(width: preferred, height: height, child: pill(index)),
-            ],
-          ],
-        ),
-      );
-    }
-    return SizedBox(
-      height: height,
-      child: Row(
-        children: [
-          Expanded(child: pill(0)),
-          const SizedBox(width: 8),
-          Expanded(child: pill(1)),
-        ],
-      ),
-    );
-  }
+  ) => KeyedSubtree(
+    key: const ValueKey('wallet_groups_rail'),
+    child: ZyraRequestTabRow(
+      labels: const ['Profiles', 'Family places'],
+      selectedIndex: _family ? 1 : 0,
+      segmentKeys: const [
+        ValueKey('wallet_group_profiles'),
+        ValueKey('wallet_group_family'),
+      ],
+      onChanged: (index) {
+        if (!fresh() || _family == (index == 1)) return;
+        setState(() {
+          _discardConfirmation();
+          _family = index == 1;
+        });
+      },
+    ),
+  );
 
   void _showInformation() {
     showDialog<void>(
@@ -1052,7 +1012,7 @@ class _ZyraSubscriptionWalletPreviewState
             role,
             title: '${role.label} profile',
             subtitle: facts.coverageLabel(role),
-            titleSize: 23,
+            titleSize: 20,
           ),
           const SizedBox(height: 16),
           _body(facts.readinessLabel),
@@ -1102,11 +1062,11 @@ class _ZyraSubscriptionWalletPreviewState
         ),
         if (place.state == ZyraWalletPlaceState.invitationPending) ...[
           const SizedBox(height: 12),
-          _body('Not active · awaiting recipient agreement', size: 11.5),
+          _body('Not active · awaiting recipient agreement', size: 12),
         ],
         if (place.state == ZyraWalletPlaceState.fundedUntilRenewal) ...[
           const SizedBox(height: 12),
-          _body('Not available to reassign', size: 11.5),
+          _body('Not available to reassign', size: 12),
         ],
         if (place.state == ZyraWalletPlaceState.available) ...[
           const SizedBox(height: 18),
@@ -1206,11 +1166,11 @@ class _ZyraSubscriptionWalletPreviewState
           12 +
           text(
             'Not active · awaiting recipient agreement',
-            _walletBodyStyle(11.5),
+            _walletBodyStyle(12),
           );
     }
     if (place.state == ZyraWalletPlaceState.fundedUntilRenewal) {
-      height += 12 + text('Not available to reassign', _walletBodyStyle(11.5));
+      height += 12 + text('Not available to reassign', _walletBodyStyle(12));
     }
     if (place.state == ZyraWalletPlaceState.available) {
       height +=
@@ -1355,6 +1315,7 @@ class _ZyraSubscriptionWalletPreviewState
     final recipient = place.role == ZyraWalletRole.seeker ? 'Amina' : 'Omar';
     try {
       final pending = showZyraConfirm(
+        destructive: false,
         context: context,
         title: forSelf
             ? 'Use this ${place.role.label} place?'
@@ -1403,10 +1364,10 @@ class _ZyraSubscriptionWalletPreviewState
 
   Widget _card({String? id, required Widget child}) => Container(
     key: id == null ? null : ValueKey(id),
-    padding: const EdgeInsets.all(18),
+    padding: const EdgeInsets.all(16),
     decoration: BoxDecoration(
       color: ZyraColors.cardSurface,
-      borderRadius: BorderRadius.circular(24),
+      borderRadius: BorderRadius.circular(20),
       border: Border.all(color: ZyraColors.surfaceBorder),
       boxShadow: ZyraColors.cardShadows,
     ),
@@ -1419,37 +1380,17 @@ class _ZyraSubscriptionWalletPreviewState
     required VoidCallback? onPressed,
   }) => OutlinedButton(
     key: ValueKey(id),
-    style: OutlinedButton.styleFrom(
-      foregroundColor: ZyraColors.goldText,
-      disabledForegroundColor: ZyraColors.foregroundSecondary,
-      minimumSize: const Size(48, 48),
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-      tapTargetSize: widget.switchOnly
-          ? null
-          : MaterialTapTargetSize.shrinkWrap,
-      side: BorderSide(
-        color: onPressed == null
-            ? ZyraColors.surfaceBorder
-            : ZyraColors.journeyGold.withValues(alpha: 0.65),
+    style: ZyraButtonStyle.inCard(
+      OutlinedButton.styleFrom(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+        shape: const StadiumBorder(),
       ),
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
     ),
     onPressed: ZyraTapFeedback.onTap(context, onPressed),
     child: Text(
       label,
       textAlign: TextAlign.center,
-      style: widget.switchOnly
-          ? ZyraText.button(
-              size: 13,
-              color: onPressed == null
-                  ? ZyraColors.foregroundSecondary
-                  : ZyraColors.goldText,
-            )
-          : _walletButtonStyle.copyWith(
-              color: onPressed == null
-                  ? ZyraColors.foregroundSecondary
-                  : ZyraColors.goldText,
-            ),
+      style: ZyraText.button(size: 13),
     ),
   );
 }

@@ -1,3 +1,4 @@
+import '../support/lock52_card_navigation_driver.dart';
 // LOCK14 V5 actual planned routes; asset launch projection is labelled explicitly.
 import 'dart:io';
 import 'package:flutter/material.dart';
@@ -218,13 +219,13 @@ void main() {
         ),
       );
       await h.flush();
-      await h.tap('filter_next');
+      await tapFilterStep(h.tester, 1);
       await h.tap('concept_where_0');
       expect(find.text('Location'), findsOneWidget);
       expect(find.textContaining('London'), findsWidgets);
       expect(
         t.getRect(k('filters_card')),
-        const Rect.fromLTWH(21, 147, 388, 648),
+        const Rect.fromLTWH(20, 147, 390, 652),
       );
       await cap(
         h,
@@ -351,7 +352,7 @@ void main() {
         }
       }
       await filters(h);
-      await h.tap('filter_next');
+      await tapFilterStep(h.tester, 1);
       await h.tap('concept_where_0');
       await cap(
         h,

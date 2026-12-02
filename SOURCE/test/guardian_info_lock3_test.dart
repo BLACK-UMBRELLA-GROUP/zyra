@@ -9,6 +9,7 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/dev/zyra_planned_family_messaging_screens.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_cards.dart';
 import 'visual/baseline_capture_support.dart';
+import 'package:zyra/widgets/zyra_profiles_components.dart';
 
 const _hassan = 'draft-guardian-hassan';
 const _yusuf = 'draft-guardian-yusuf';
@@ -28,6 +29,12 @@ BaselineHarness _h(WidgetTester tester) {
     evidenceRoot: _evidence,
     flatOutput: true,
   );
+}
+
+Future<void> _guardianStep(BaselineHarness h, int direction) async {
+  final dots = h.tester.widget<ZyraProfilesDots>(find.byType(ZyraProfilesDots));
+  final next = (dots.index + direction).clamp(0, dots.count - 1);
+  await h.tap('guardian_info_dot_target_$next');
 }
 
 ZyraPreviewNavigationCheckpoint _checkpoint({
@@ -125,6 +132,9 @@ void main() {
           find.bySemanticsLabel('${titles[i]}, card ${i + 1} of 4'),
           findsOneWidget,
         );
+        final cardTitle = tester.widget<Text>(find.text(titles[i]));
+        expect(cardTitle.style!.fontSize, 28);
+        expect(cardTitle.style!.fontWeight, FontWeight.w300);
         if (_capture) {
           await h.capture(
             'profile',
@@ -134,12 +144,13 @@ void main() {
           );
         }
         if (i < 3) {
-          await h.tap('guardian_info_next');
+          await _guardianStep(h, 1);
           await tester.pumpAndSettle();
         }
       }
       semantics.dispose();
-      expect(tester.widget<InkWell>(_key('guardian_info_next')).onTap, isNull);
+      expect(_key('guardian_info_next'), findsNothing);
+      expect(_key('guardian_info_previous'), findsNothing);
       await h.tap('guardian_info_manage');
       expect(h.latest.tab, 3);
       expect(h.latest.pages, isEmpty);
@@ -163,17 +174,14 @@ void main() {
   );
 
   testWidgets(
-    'Tap halves, swipe, back arrow and endpoints never wrap; no Main wording',
+    'Tap halves, swipe, dots and endpoints never wrap; no Main wording',
     (tester) async {
       final h = _h(tester);
       await h.mount(
         checkpoint: _checkpoint(tab: 4, pages: ['guardian_info'], noMain: true),
       );
       expect(find.text('You have no Main Guardian yet'), findsOneWidget);
-      expect(
-        tester.widget<InkWell>(_key('guardian_info_previous')).onTap,
-        isNull,
-      );
+      expect(_key('guardian_info_previous'), findsNothing);
       final cards = _key('guardian_info_cards');
       var rect = tester.getRect(cards);
       await tester.tapAt(Offset(rect.left + 30, rect.center.dy));
@@ -185,22 +193,23 @@ void main() {
       await tester.drag(cards, const Offset(-360, 0));
       await tester.pumpAndSettle();
       expect(find.text('Other Seekers’ Guardians'), findsOneWidget);
-      await h.tap('guardian_info_previous');
+      await _guardianStep(h, -1);
       await tester.pumpAndSettle();
       expect(find.text('Your Additional Guardians'), findsOneWidget);
       await tester.drag(cards, const Offset(360, 0));
       await tester.pumpAndSettle();
       expect(find.text('Your Main Guardian'), findsOneWidget);
-      await h.tap('guardian_info_next');
+      await _guardianStep(h, 1);
       await tester.pumpAndSettle();
-      await h.tap('guardian_info_next');
+      await _guardianStep(h, 1);
       await tester.pumpAndSettle();
-      await h.tap('guardian_info_next');
+      await _guardianStep(h, 1);
       await tester.pumpAndSettle();
       rect = tester.getRect(cards);
       await tester.tapAt(Offset(rect.right - 30, rect.center.dy));
       await tester.pumpAndSettle();
-      expect(tester.widget<InkWell>(_key('guardian_info_next')).onTap, isNull);
+      expect(_key('guardian_info_next'), findsNothing);
+      expect(_key('guardian_info_previous'), findsNothing);
       expect(find.text('No Guardian ever sees'), findsOneWidget);
     },
     variant: TargetPlatformVariant.only(TargetPlatform.iOS),

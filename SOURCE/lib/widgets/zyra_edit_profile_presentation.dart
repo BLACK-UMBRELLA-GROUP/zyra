@@ -67,7 +67,7 @@ class _ZyraEditProfilePresentationState
         child: Text(
           title,
           style: ZyraText.body(
-            size: 10.5,
+            size: 11,
             color: ZyraColors.secondaryText,
           ).copyWith(letterSpacing: 1),
         ),
@@ -106,7 +106,7 @@ class _ZyraEditProfilePresentationState
     smooth: false,
     locked: locked,
     wrapValue: true,
-    valueSize: locked ? 14 : 13,
+    valueSize: 13,
     horizontalPadding: 16,
     verticalPadding: 8,
     minHeight: 51,
@@ -205,7 +205,7 @@ class _ZyraEditProfilePresentationState
           child: Text(
             'Your Journey Bio is shown only to someone you are in a Journey with.',
             style: ZyraText.body(
-              size: 12.5,
+              size: 13,
               color: ZyraColors.secondaryStrong,
             ).copyWith(height: 1.5),
           ),
@@ -270,7 +270,7 @@ class _ZyraEditProfilePresentationState
             ),
             key: const ValueKey('edit_profile_open_support'),
             style: ZyraText.body(
-              size: 12.5,
+              size: 13,
               color: ZyraColors.secondaryStrong,
             ).copyWith(height: 1.5),
           ),

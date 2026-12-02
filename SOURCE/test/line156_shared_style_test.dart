@@ -49,7 +49,7 @@ void main() {
       expect(style.foregroundColor!.resolve(states), ZyraColors.espresso);
       expect(
         style.side!.resolve(states)!.color,
-        ZyraColors.journeyGold.withValues(alpha: disabled ? .3 : .6),
+        ZyraColors.journeyGold.withValues(alpha: disabled ? .35 : .7),
       );
       expect(style.side!.resolve(states)!.width, 1);
       expect(style.elevation!.resolve(states), 0);
@@ -285,7 +285,7 @@ void main() {
       expect(material.color, ZyraColors.ivoryTop.withValues(alpha: .5));
       expect(
         ((ink.decoration! as BoxDecoration).border! as Border).top.color,
-        ZyraColors.journeyGold.withValues(alpha: .3),
+        ZyraColors.journeyGold.withValues(alpha: .35),
       );
       expect(
         tester.widget<Text>(find.text('Continue Journey')).style!.color,
@@ -396,7 +396,9 @@ void main() {
             (style.start - 80).clamp(0, source.length),
             style.start,
           );
-          if (!context.contains('ZyraButtonStyle.defaultStyle')) {
+          if (!context.contains('ZyraButtonStyle.defaultStyle') &&
+              !context.contains('ZyraButtonStyle.main') &&
+              !context.contains('ZyraButtonStyle.inCard')) {
             violations.add(
               '${file.path}:${source.substring(0, style.start).split('\n').length}',
             );

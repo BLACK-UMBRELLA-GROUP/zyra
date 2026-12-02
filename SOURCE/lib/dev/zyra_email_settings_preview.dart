@@ -29,71 +29,83 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
         ),
       ),
       child: SafeArea(
-        child: ListView(
-          key: const ValueKey('zyra_email_settings_scroll'),
-          padding: const EdgeInsets.fromLTRB(22, 16, 22, 36),
-          physics: const ScrollPhysics(),
-          children: [
-            Text('Notifications & emails', style: ZyraText.pageTitle()),
-            const SizedBox(height: 49),
-            _sectionLabel('ON YOUR PHONE'),
-            const SizedBox(height: 12),
-            _card(
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 16),
+        child: LayoutBuilder(
+          builder: (context, bounds) => SingleChildScrollView(
+            key: const ValueKey('zyra_email_settings_scroll'),
+            padding: const EdgeInsets.fromLTRB(20, 16, 20, 36),
+            physics: const ScrollPhysics(),
+            child: ConstrainedBox(
+              constraints: BoxConstraints(
+                minHeight: (bounds.maxHeight - 52).clamp(0.0, double.infinity),
+              ),
+              child: IntrinsicHeight(
                 child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    _switchRow(
-                      'Journey requests',
-                      ZyraEmailSetting.journeyRequests,
+                    Text('Notifications & emails', style: ZyraText.pageTitle()),
+                    const SizedBox(height: 49),
+                    _sectionLabel('ON YOUR PHONE'),
+                    const SizedBox(height: 12),
+                    Expanded(
+                      flex: 4,
+                      child: _card(
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 16),
+                          child: _stretchRows([
+                            _switchRow(
+                              'Journey requests',
+                              ZyraEmailSetting.journeyRequests,
+                            ),
+                            _switchRow(
+                              'Journey stages and updates',
+                              ZyraEmailSetting.journeyStages,
+                            ),
+                            _switchRow('Messages', ZyraEmailSetting.messages),
+                            _switchRow(
+                              'Guardian activity',
+                              ZyraEmailSetting.guardianActivity,
+                            ),
+                          ]),
+                        ),
+                      ),
                     ),
-                    _switchRow(
-                      'Journey stages and updates',
-                      ZyraEmailSetting.journeyStages,
+                    const SizedBox(height: 35),
+                    _sectionLabel('EMAILS'),
+                    const SizedBox(height: 12),
+                    Expanded(
+                      flex: 3,
+                      child: _card(
+                        child: Padding(
+                          padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                          child: _stretchRows([
+                            _switchRow(
+                              'Journey emails',
+                              ZyraEmailSetting.journeyEmails,
+                              detail:
+                                  'New Journey requests and Journeys that begin',
+                            ),
+                            _fixedRow(
+                              'Membership reminders',
+                              'Before a free trial ends and before renewals',
+                            ),
+                            _fixedRow(
+                              'Account and safety',
+                              'Sign-up, identity check, reports, your data, closing your account',
+                            ),
+                          ]),
+                        ),
+                      ),
                     ),
-                    _switchRow('Messages', ZyraEmailSetting.messages),
-                    _switchRow(
-                      'Guardian activity',
-                      ZyraEmailSetting.guardianActivity,
+                    const SizedBox(height: 4),
+                    Text(
+                      'Membership reminders and account and safety emails are always sent, because the law or your safety needs them.',
+                      style: ZyraText.detail().copyWith(height: 1.5),
                     ),
                   ],
                 ),
               ),
             ),
-            const SizedBox(height: 35),
-            _sectionLabel('EMAILS'),
-            const SizedBox(height: 12),
-            _card(
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
-                child: Column(
-                  children: [
-                    _switchRow(
-                      'Journey emails',
-                      ZyraEmailSetting.journeyEmails,
-                      detail: 'New Journey requests and Journeys that begin',
-                    ),
-                    _fixedRow(
-                      'Membership reminders',
-                      'Before a free trial ends and before renewals',
-                    ),
-                    _fixedRow(
-                      'Account and safety',
-                      'Sign-up, identity check, reports, your data, closing your account',
-                    ),
-                  ],
-                ),
-              ),
-            ),
-            const SizedBox(height: 4),
-            Text(
-              'Membership reminders and account and safety emails are always sent, because the law or your safety needs them.',
-              style: ZyraText.body(
-                size: 12.5,
-                color: ZyraColors.secondaryText,
-              ).copyWith(height: 1.5),
-            ),
-          ],
+          ),
         ),
       ),
     ),
@@ -101,27 +113,19 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
 
   Widget _card({required Widget child}) => DecoratedBox(
     decoration: BoxDecoration(
-      color: const Color(0xD9FAF5EC),
-      borderRadius: BorderRadius.circular(16),
-      border: Border.all(color: const Color(0x0F3E2E1E)),
-      boxShadow: const [
-        BoxShadow(
-          color: Color(0x0F3E2E1E),
-          blurRadius: 18,
-          offset: Offset(0, 6),
-        ),
-      ],
+      color: ZyraColors.cardSurface,
+      borderRadius: BorderRadius.circular(20),
+      border: Border.all(color: ZyraColors.edgeSoft),
+      boxShadow: ZyraColors.cardShadows,
     ),
     child: child,
   );
 
-  Widget _sectionLabel(String label) => Text(
-    label,
-    style: ZyraText.body(
-      size: 9.5,
-      color: ZyraColors.secondaryText,
-    ).copyWith(letterSpacing: 1.4),
-  );
+  Widget _stretchRows(List<Widget> rows) =>
+      Column(children: [for (final row in rows) Expanded(child: row)]);
+
+  Widget _sectionLabel(String label) =>
+      Text(label, style: ZyraText.label(color: ZyraColors.secondaryText));
 
   Widget _switchRow(String label, ZyraEmailSetting setting, {String? detail}) =>
       ConstrainedBox(
@@ -138,7 +142,7 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
                     Text(
                       label,
                       style: ZyraText.body(
-                        size: 15,
+                        size: 14,
                         color: ZyraColors.espresso,
                       ),
                     ),
@@ -206,7 +210,7 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(label, style: ZyraText.body(size: 15)),
+                Text(label, style: ZyraText.body(size: 14)),
                 Text(
                   detail,
                   style: ZyraText.body(

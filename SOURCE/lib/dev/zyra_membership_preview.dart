@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../data/zyra_membership_catalog.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_developer_title.dart';
@@ -107,13 +108,7 @@ class ZyraMembershipPreview extends StatelessWidget {
                     const SizedBox(height: 30),
                     Padding(
                       padding: const EdgeInsets.only(left: 2, bottom: 10),
-                      child: Text(
-                        'MORE',
-                        style: ZyraText.body(
-                          size: 10.5,
-                          color: ZyraColors.secondaryText,
-                        ).copyWith(letterSpacing: 1),
-                      ),
+                      child: Text('MORE', style: ZyraText.label()),
                     ),
                     _more(),
                     const SizedBox(height: 14),
@@ -181,10 +176,7 @@ class ZyraMembershipPreview extends StatelessWidget {
                 ),
                 child: Text(
                   'ONE',
-                  style: ZyraText.body(
-                    size: 11,
-                    color: ZyraColors.goldText,
-                  ).copyWith(letterSpacing: 1),
+                  style: ZyraText.label(color: ZyraColors.goldText),
                 ),
               ),
               const SizedBox(width: 12),
@@ -192,18 +184,12 @@ class ZyraMembershipPreview extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      _plan,
-                      style: ZyraText.body(
-                        size: 21,
-                      ).copyWith(fontWeight: FontWeight.w300),
-                    ),
+                    Text(_plan, style: ZyraText.smallTitle()),
                     const SizedBox(height: 2),
                     Text(
                       _billing,
                       key: const ValueKey('membership_billing'),
-                      style: ZyraText.body(
-                        size: 12.5,
+                      style: ZyraText.helper(
                         color: _trial
                             ? ZyraColors.greenText
                             : ZyraColors.secondaryText,
@@ -227,7 +213,7 @@ class ZyraMembershipPreview extends StatelessWidget {
                   Icon(perks[i].$1, size: 20, color: ZyraColors.journeyGold),
                   const SizedBox(width: 12),
                   Expanded(
-                    child: Text(perks[i].$2, style: ZyraText.body(size: 14)),
+                    child: Text(perks[i].$2, style: ZyraText.mainText()),
                   ),
                 ],
               ),
@@ -299,7 +285,7 @@ class ZyraMembershipPreview extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
       decoration: BoxDecoration(
         color: ink.withValues(alpha: .045),
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
         border: Border.all(color: ink.withValues(alpha: .3)),
       ),
       child: Row(
@@ -312,8 +298,7 @@ class ZyraMembershipPreview extends StatelessWidget {
               children: [
                 Text(
                   title,
-                  style: ZyraText.body(
-                    size: 15,
+                  style: ZyraText.mainText(
                     color: covered
                         ? ZyraColors.espresso
                         : ZyraColors.dangerTextStrong,
@@ -322,10 +307,7 @@ class ZyraMembershipPreview extends StatelessWidget {
                 const SizedBox(height: 2),
                 Text(
                   detail,
-                  style: ZyraText.body(
-                    size: 12,
-                    color: ZyraColors.secondaryText,
-                  ),
+                  style: ZyraText.helper(color: ZyraColors.secondaryText),
                 ),
               ],
             ),
@@ -340,7 +322,7 @@ class ZyraMembershipPreview extends StatelessWidget {
     if (covered) return content;
     return InkWell(
       onTap: ZyraTapFeedback.onTap(context, onCancel),
-      borderRadius: BorderRadius.circular(18),
+      borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
       child: content,
     );
   }

@@ -15,6 +15,7 @@ import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_photo_text_fade.dart';
+import 'package:zyra/widgets/zyra_profile_name_block.dart';
 
 import 'support/zyra_rendered_text_contrast.dart';
 
@@ -236,6 +237,19 @@ Future<void> _proof(WidgetTester tester, String state) async {
   });
   final audit = await auditZyraRenderedText(tester, boundary);
   expect(audit.runs, greaterThan(0));
+  final identity = find.byType(ZyraProfileNameBlock);
+  final action = find.byType(ZyraOneJourneyConnectionsActionButton);
+  expect(identity, findsOneWidget);
+  expect(action, findsOneWidget);
+  expect(
+    tester.getRect(identity).bottom,
+    lessThanOrEqualTo(tester.getRect(action).top),
+    reason: 'The ivory action must never cover white identity text.',
+  );
+  expect(tester.getSize(action).height, greaterThanOrEqualTo(46));
+  if (MediaQuery.textScalerOf(tester.element(action)).scale(1) == 1) {
+    expect(tester.getSize(action).height, 46);
+  }
   final photoInkFailures = audit.failures
       .where(
         (failure) =>

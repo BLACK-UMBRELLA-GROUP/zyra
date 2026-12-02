@@ -153,9 +153,9 @@ void main() {
                 final original = index == 0 ? fact.$1 : fact.$2;
                 final display = render.text.toPlainText();
                 expect(display.replaceAll(RegExp(r'\s+'), ' '), original);
-                expect(widget.style!.fontSize, index == 0 ? 11 : 15);
+                expect(widget.style!.fontSize, index == 0 ? 11 : 13);
                 expect(widget.style!.fontWeight, FontWeight.w400);
-                expect(widget.style!.letterSpacing, index == 0 ? 1.1 : 0);
+                expect(widget.style!.letterSpacing, index == 0 ? 1 : 0);
                 expect(widget.textScaler, isNull);
                 expect(widget.maxLines, isNull);
                 expect(render.didExceedMaxLines, isFalse);
@@ -313,7 +313,12 @@ void main() {
       final page = tester.getRect(
         find.byKey(const ValueKey('concept_browse_details_fact-words')),
       );
-      expect(tester.getSize(tile).width, closeTo(page.width - 32, .01));
+      // At Helper13 the short bold city fits its half-width tile; the
+      // hyphenated multi-word city still needs a complete row.
+      expect(
+        tester.getSize(tile).width,
+        closeTo(bold ? (page.width - 42) / 2 : page.width - 32, .01),
+      );
       final value = find
           .descendant(of: tile, matching: find.byType(Text))
           .at(1);
@@ -323,7 +328,7 @@ void main() {
       );
       final display = render.text.toPlainText();
       expect(display.replaceAll(RegExp(r'\s+'), ' '), city);
-      expect(widget.style!.fontSize, 15);
+      expect(widget.style!.fontSize, 13);
       expect(
         render.text.style!.fontWeight,
         bold ? FontWeight.bold : FontWeight.w400,

@@ -1,3 +1,4 @@
+import 'support/lock52_card_navigation_driver.dart';
 import 'support/confirm_sheet_test_entry.dart';
 import 'support/profile_swipe_driver.dart';
 // Actual protected local shell, with synthetic records and offline photos.
@@ -733,8 +734,8 @@ void main() {
       await _tapBar(tester, 'Filters');
       expect(find.text('Filters'), findsOneWidget);
       // LOCK10 V7: Age → Location → Nationality cards; master f06_nationality__popular.png.
-      await _press(tester, 'filter_next');
-      await _press(tester, 'filter_next');
+      await tapFilterStep(tester, 1);
+      await tapFilterStep(tester, 1);
       final field = find.byType(TextField);
       expect(field, findsOneWidget);
       await tester.enterText(field, 'Pakistani');
@@ -805,7 +806,7 @@ void main() {
       expect(find.textContaining('Demo'), findsNothing);
       expect(_key('draft_compatibility_score_reader'), findsOneWidget);
       expect(_key('draft_compatibility_guardian_result'), findsOneWidget);
-      await _press(tester, 'draft_compatibility_score_next');
+      await tapCompatibilityOtherPage(tester);
       expect(find.text('Every area'), findsOneWidget);
       expect(find.text(ZyraCompatibilityArea.deen.label), findsOneWidget);
       expect(find.text(ZyraCompatibilityArea.culture.label), findsOneWidget);
@@ -823,7 +824,7 @@ void main() {
       );
       expect(repeated.balance, 0);
       expect(repeated.revealed, isTrue);
-      expect(find.text('2 / 2'), findsOneWidget);
+      expect(compatibilityPageDots(tester).index, 1);
       expect(find.text('Your shared result'), findsNothing);
       expect(_key('draft_reveal_$_sara'), findsNothing);
       expect(_key('draft_peer_reveal_$_sara'), findsNothing);
@@ -1082,7 +1083,7 @@ void main() {
       expect(_key('browse-hide-confirm').hitTestable(), findsOneWidget);
       await _snapshot(tester, 'hide_profile_confirmation');
       final retained = tester
-          .widget<TextButton>(_key('browse-hide-confirm'))
+          .widget<OutlinedButton>(_key('browse-hide-confirm'))
           .onPressed!;
       expect(_browse(tester).profiles.map((profile) => profile.id), ids);
       await _press(tester, 'browse-hide-cancel');
@@ -1118,7 +1119,7 @@ void main() {
     await _openMenu(tester);
     await _tapBar(tester, 'Hide profile');
     final retained = tester
-        .widget<TextButton>(_key('browse-hide-confirm'))
+        .widget<OutlinedButton>(_key('browse-hide-confirm'))
         .onPressed!;
     allowed = false;
     retained();
@@ -1142,7 +1143,10 @@ void main() {
       await tester.tap(find.text('Open confirmation'));
       await tester.pumpAndSettle();
       expect(_key('zyra-confirm-sheet'), findsOneWidget);
-      expect(tester.getSize(_key(key)).height, greaterThanOrEqualTo(52));
+      expect(
+        tester.getSize(_key(key)).height,
+        greaterThanOrEqualTo(key == 'browse-hide-confirm' ? 52 : 44),
+      );
       await _press(tester, key);
     }
     expect(choices, [false, true]);

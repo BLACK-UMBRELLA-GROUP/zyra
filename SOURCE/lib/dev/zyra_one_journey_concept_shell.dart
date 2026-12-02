@@ -1,3 +1,4 @@
+import '../widgets/zyra_profile_content_sheet.dart';
 import 'zyra_guardian_history_presentation.dart';
 import '../widgets/zyra_floating_surface.dart';
 // Disposable methodology comparison using the current app's presentation.
@@ -14,6 +15,7 @@ import 'zyra_pause_private_preview_state.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:flutter/material.dart';
+import '../theme/zyra_button_style.dart';
 import 'package:flutter/services.dart'
     show
         SystemUiOverlayStyle,
@@ -1536,6 +1538,65 @@ class _ZyraOneJourneyConceptShellState
   );
 
   bool get _allowed => mounted && widget.canAct();
+  final _profileSheetBackdrops = <int, ({Object owner, Widget widget})>{};
+  Object get _profileSheetOwner => (
+    ZyraAccountState.userId,
+    ZyraAccountState.generation,
+    _guardianRole,
+    _developerBridge?.verifiedLifetime,
+    _developerSamples.profileSmallPageEpoch,
+    _developerPresetEpoch,
+  );
+  Widget get _profileSheetBackdrop {
+    final saved = _profileSheetBackdrops[_pages.length];
+    return saved?.owner == _profileSheetOwner ? saved!.widget : _ownProfile();
+  }
+
+  void _rememberProfileSheetBackdrop() {
+    final content = _content();
+    final backdrop = _shortProfilePage
+        ? ZyraProfileContentSheet(
+            backdrop: _profileSheetBackdrop,
+            onDismiss: () {},
+            child: content,
+          )
+        : content;
+    final depth = _pages.length + 1;
+    _profileSheetBackdrops.removeWhere((key, _) => key >= depth);
+    _profileSheetBackdrops[depth] = (
+      owner: _profileSheetOwner,
+      widget: backdrop,
+    );
+  }
+
+  void _dismissProfileSheet() {
+    if (!_allowed ||
+        !(ModalRoute.of(context)?.isCurrent ?? false) ||
+        _ownedConfirmRoute != null ||
+        _locationSheet != 0 ||
+        _browseOptionsOpen ||
+        _journeyOptionsOpen ||
+        _capacityConfirmOpen ||
+        !_accountSession.current) {
+      return;
+    }
+    _back();
+  }
+
+  bool get _shortProfilePage => switch (_page) {
+    'help_privacy' ||
+    'help_data' ||
+    'switch_account_signup' ||
+    'ended_restart' => true,
+    'subscriptions' => _guardianRole,
+    'account_action' => {
+      ZyraConceptAccountAction.appLock,
+      ZyraConceptAccountAction.hiddenProfiles,
+      ZyraConceptAccountAction.invite,
+      ZyraConceptAccountAction.privateMode,
+    }.contains(_accountDestination),
+    _ => false,
+  };
   String? get _page => _pages.isEmpty ? null : _pages.last;
   bool _isMyZyraQuickPage(String? page) => _guardianRole
       ? page == 'guardian_requests' ||
@@ -2650,6 +2711,15 @@ class _ZyraOneJourneyConceptShellState
             _model.isBlocked(person!))) {
       return;
     }
+    if ({
+      'help_privacy',
+      'help_data',
+      'switch_account_signup',
+      'ended_restart',
+      'subscriptions',
+    }.contains(page)) {
+      _rememberProfileSheetBackdrop();
+    }
     final receivedBeingOpened =
         page == 'profile' &&
             !_guardianRole &&
@@ -3316,9 +3386,17 @@ class _ZyraOneJourneyConceptShellState
       ],
     );
     final bioGallery = _currentBioGallery;
-    final rootContent = _bioGalleryEnabled
-        ? ExcludeFocus(excluding: bioGallery != null, child: content)
+    final pageContent = _shortProfilePage
+        ? ZyraProfileContentSheet(
+            key: const ValueKey('profile_content_sheet'),
+            backdrop: _profileSheetBackdrop,
+            onDismiss: _bound(_dismissProfileSheet),
+            child: _content(),
+          )
         : content;
+    final rootContent = _bioGalleryEnabled
+        ? ExcludeFocus(excluding: bioGallery != null, child: pageContent)
+        : pageContent;
     return ZyraTapFeedback(
       level: () => _accountSession.hapticLevel,
       canAct: () => _allowed,
@@ -4098,13 +4176,16 @@ class _ZyraOneJourneyConceptShellState
                 _model.capacity == 1
                     ? 'Your Journey has your focus.'
                     : 'Your Journey places are full.',
-                size: 24,
+                style: _model.capacity == 1
+                    ? ZyraText.bigLine()
+                    : ZyraText.title(),
               ),
               const SizedBox(height: 12),
               _body(
                 _model.capacity == 1
                     ? 'You are out of search while your Journey place is reserved or active.'
                     : 'You are out of search while all ${_model.capacity} Journey places are reserved or active.',
+                small: true,
               ),
               if (_focus != null) ...[
                 const SizedBox(height: 24),
@@ -5244,10 +5325,7 @@ class _ZyraOneJourneyConceptShellState
             Icons.visibility_outlined,
             requestAction(p, () => _open('profile', person: p.id)),
           ),
-          pairedActions:
-              _hasDeveloperPreview &&
-                  tab == 0 &&
-                  !_model.isAcceptedWaiting(p.id)
+          pairedActions: tab == 0 && !_model.isAcceptedWaiting(p.id)
               ? (
                   _connectionAction(
                     'draft_decline_${p.id}',
@@ -5304,29 +5382,8 @@ class _ZyraOneJourneyConceptShellState
                           ),
                         ),
                       ]
-              : tab == 0 && _hasDeveloperPreview
-              ? const []
               : tab == 0
-              ? [
-                  _connectionAction(
-                    'draft_accept_${p.id}',
-                    'Accept request',
-                    Icons.check,
-                    _model.canAttemptAccept(p.id)
-                        ? requestAction(p, () => _accept(p, true))
-                        : null,
-                  ),
-                  _connectionAction(
-                    'draft_decline_${p.id}',
-                    'Decline',
-                    Icons.close,
-                    requestAction(
-                      p,
-                      () => _act(() => _result(_model.declineReceived(p.id))),
-                    ),
-                    dangerLabel: true,
-                  ),
-                ]
+              ? const []
               : [
                   _connectionAction(
                     'draft_recipient_${p.id}',
@@ -5795,8 +5852,11 @@ class _ZyraOneJourneyConceptShellState
         _heading('Compatibility score', ''),
         _card([
           _eyebrow('COMPATIBILITY REVEAL COMPLETE'),
-          _title('Your result', size: 25),
-          _body('You both chose to reveal. Your result is not available yet.'),
+          _title('Your result'),
+          _body(
+            'You both chose to reveal. Your result is not available yet.',
+            small: true,
+          ),
         ]),
       ]);
     }
@@ -5919,7 +5979,7 @@ class _ZyraOneJourneyConceptShellState
                             bio
                                 ? 'A little further together'
                                 : 'Your result stays private',
-                            style: ZyraText.heading(size: 23),
+                            style: ZyraText.bigLine(),
                             textAlign: TextAlign.center,
                           ),
                           const SizedBox(height: 12),
@@ -5929,7 +5989,7 @@ class _ZyraOneJourneyConceptShellState
                             padding: const EdgeInsets.symmetric(horizontal: 20),
                             child: Text(
                               message,
-                              style: ZyraText.subtext(size: 14),
+                              style: ZyraText.helper(),
                               textAlign: TextAlign.center,
                             ),
                           ),
@@ -6211,7 +6271,6 @@ class _ZyraOneJourneyConceptShellState
       _card([
         _title(
           bio ? 'Not shared in this Journey' : 'No saved Guardian details',
-          size: 23,
         ),
         _body(
           bio
@@ -6219,6 +6278,7 @@ class _ZyraOneJourneyConceptShellState
                     'Opening its archive does not unlock private details.'
               : 'No Guardian details were saved in this archive. '
                     'Today’s Guardian list is not a record of this past Journey.',
+          small: true,
         ),
       ]),
     ], key: ValueKey('draft_ended_${bio ? 'bio' : 'guardians'}_${person.id}'));
@@ -6284,10 +6344,11 @@ class _ZyraOneJourneyConceptShellState
       final askAgain = _model.pastRequestAskAgainAfter(close);
       return _pageScroll([
         _card([
-          _title('Not taken up', size: 23),
+          _title('Not taken up'),
           if (askAgain != null)
             _body(
               'You can ask again after ${askAgain.difference(close.movedAt).inDays} days.',
+              small: true,
             ),
         ]),
       ]);
@@ -6319,7 +6380,7 @@ class _ZyraOneJourneyConceptShellState
                     child: Text(
                       'Journey with ${p.firstName}',
                       textAlign: TextAlign.center,
-                      style: ZyraText.heading(size: 16),
+                      style: ZyraText.title(),
                     ),
                   ),
                 ),
@@ -6370,7 +6431,7 @@ class _ZyraOneJourneyConceptShellState
                 child: Text(
                   'Journey with ${person.firstName}',
                   textAlign: TextAlign.center,
-                  style: ZyraText.heading(size: 16),
+                  style: ZyraText.title(),
                 ),
               ),
             ),
@@ -6383,14 +6444,18 @@ class _ZyraOneJourneyConceptShellState
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                _title('A chapter kept, not reopened.', size: 25),
+                _title(
+                  'A chapter kept, not reopened.',
+                  style: ZyraText.bigLine(),
+                ),
                 _body(
                   'This ended Journey is read-only. No messages or new request can reopen this attempt.',
+                  small: true,
                 ),
                 const SizedBox(height: 16),
                 _timeline(person.id),
                 const SizedBox(height: 16),
-                _title('Messages', size: 18),
+                _title('Messages'),
                 _body('No real conversation is loaded.', small: true),
                 for (final message in _messages[person.id] ?? <String>[])
                   _body('You · $message'),
@@ -6442,10 +6507,11 @@ class _ZyraOneJourneyConceptShellState
       children: [
         if (state == DraftJourneyState.preparing)
           _card([
-            _title('Choose to begin, together.', size: 26),
+            _title('Choose to begin, together.', style: ZyraText.bigLine()),
             _body(
               'You both accepted the invitation. Each person still chooses '
               'to begin. Until then, no conversation or private compatibility result opens.',
+              small: true,
             ),
             _body(
               'You: ${_model.isReady(id) ? 'ready' : 'not yet confirmed'}',
@@ -6464,6 +6530,7 @@ class _ZyraOneJourneyConceptShellState
                   ? null
                   : () => _act(() => _model.markReady(id)),
               primary: true,
+              inCard: true,
             ),
             _button(
               'draft_peer_ready_$id',
@@ -6471,20 +6538,23 @@ class _ZyraOneJourneyConceptShellState
               _model.peerIsReady(id)
                   ? null
                   : () => _act(() => _model.simulatePeerReady(id)),
+              inCard: true,
             ),
             _button(
               'draft_begin_$id',
               'Begin your Journey',
               _model.isReady(id) && _model.peerIsReady(id) ? begin : null,
               primary: true,
+              inCard: true,
             ),
           ])
         else if (state == DraftJourneyState.ended)
           _card([
-            _title('A chapter kept, not reopened.', size: 25),
+            _title('A chapter kept, not reopened.', style: ZyraText.bigLine()),
             _body(
               'This attempt has ended. Its Timeline remains read-only. '
               'No messages or new request can reopen this attempt.',
+              small: true,
             ),
           ])
         else if (stage != null) ...[
@@ -6524,7 +6594,7 @@ class _ZyraOneJourneyConceptShellState
               waitingOnOther
                   ? 'This Journey is waiting'
                   : 'Choose a Main Guardian',
-              style: ZyraText.heading(size: 24),
+              style: ZyraText.bigLine(),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 10),
@@ -6532,7 +6602,7 @@ class _ZyraOneJourneyConceptShellState
               waitingOnOther
                   ? '${p.firstName} needs to choose a Main Guardian before this Journey can continue.'
                   : 'This Journey is held until you choose the Guardian who leads.',
-              style: ZyraText.subtext(size: 13),
+              style: ZyraText.helper(),
               textAlign: TextAlign.center,
             ),
             if (!waitingOnOther) ...[
@@ -6587,13 +6657,13 @@ class _ZyraOneJourneyConceptShellState
                 children: [
                   Text(
                     stage.completionHeading,
-                    style: ZyraText.heading(size: 18),
+                    style: ZyraText.bigLine(),
                     textAlign: TextAlign.center,
                   ),
                   const SizedBox(height: 4),
                   Text(
                     'You both chose to reveal.',
-                    style: ZyraText.subtext(),
+                    style: ZyraText.helper(),
                     textAlign: TextAlign.center,
                   ),
                   const SizedBox(height: 10),
@@ -6608,7 +6678,7 @@ class _ZyraOneJourneyConceptShellState
                   Text(
                     'There is not enough between you yet to work out a figure. '
                     'It appears here once you have both covered more ground.',
-                    style: ZyraText.subtext(),
+                    style: ZyraText.helper(),
                     textAlign: TextAlign.center,
                   ),
                   const SizedBox(height: 24),
@@ -6642,13 +6712,13 @@ class _ZyraOneJourneyConceptShellState
           children: [
             Text(
               stage.completionHeading,
-              style: ZyraText.heading(size: 20),
+              style: ZyraText.bigLine(),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 6),
             Text(
               stage.completionLine,
-              style: ZyraText.subtext(),
+              style: ZyraText.helper(),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 24),
@@ -6671,37 +6741,41 @@ class _ZyraOneJourneyConceptShellState
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(stage.label, style: ZyraText.heading(size: 18)),
+            Text(stage.label, style: ZyraText.smallTitle()),
             const SizedBox(height: 6),
             Text(
               'Your families meet your Journey here. '
               "${p.firstName}'s Guardian asks you their questions; "
               'yours asks theirs. Answer as if they were sitting across from you — they are.',
-              style: ZyraText.subtext(),
+              style: ZyraText.helper(),
             ),
             const SizedBox(height: 18),
             Text(
               "${p.firstName}'s family asks:",
-              style: ZyraText.body(size: 13, color: ZyraColors.ink(0.70)),
+              style: ZyraText.helper(color: ZyraColors.ink(0.70)),
             ),
             const SizedBox(height: 10),
             for (final q in JourneyQuestions.waliToSeeker) ...[
-              Text(q.text, style: ZyraText.body(size: 14)),
+              Text(q.text, style: ZyraText.mainText()),
               const SizedBox(height: 6),
               TextField(
                 key: ValueKey('concept_family_display_${q.id}'),
                 readOnly: true,
                 maxLines: 3,
-                style: TextStyle(color: ZyraColors.foreground),
+                style: ZyraText.subheading(),
                 decoration: InputDecoration(
                   filled: true,
                   fillColor: ZyraColors.ivoryTop,
                   border: OutlineInputBorder(
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(
+                      ZyraCardMetrics.innerRadius,
+                    ),
                     borderSide: BorderSide.none,
                   ),
                   hintText: 'Your answer…',
-                  hintStyle: TextStyle(color: ZyraColors.secondaryText),
+                  hintStyle: ZyraText.subheading(
+                    color: ZyraColors.secondaryText,
+                  ),
                 ),
               ),
               const SizedBox(height: 16),
@@ -6716,22 +6790,19 @@ class _ZyraOneJourneyConceptShellState
           children: [
             Text(
               stage.completionHeading,
-              style: ZyraText.heading(size: 22),
+              style: ZyraText.bigLine(),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 10),
             Text(
               '${stage.completionLine} Your Timeline keeps going, and your Guardians remain part of it.',
-              style: ZyraText.subtext(),
+              style: ZyraText.helper(),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 20),
             TextButton(
               onPressed: _tap(_bound(() => _open('timeline'))),
-              child: Text(
-                'Read your story so far',
-                style: ZyraText.subtext(size: 12),
-              ),
+              child: Text('Read your story so far', style: ZyraText.detail()),
             ),
           ],
         ),
@@ -6747,7 +6818,7 @@ class _ZyraOneJourneyConceptShellState
           TextField(
             key: const ValueKey('concept_message'),
             controller: _message,
-            style: ZyraText.body(),
+            style: ZyraText.mainText(),
             maxLength: 280,
             enabled: _model.conversationOpen(id),
             decoration: const InputDecoration(labelText: 'Sample message'),
@@ -6976,10 +7047,11 @@ class _ZyraOneJourneyConceptShellState
     return _pageScroll([
       _heading('Guardian access', ''),
       _card([
-        _title('For this new Journey', size: 25),
+        _title('For this new Journey'),
         _body(
           'These paid Additional Guardians will be able to view this Journey '
           'and join its conversation when Chat becomes available:',
+          small: true,
         ),
         for (final guardian in _conceptGuardianPeople)
           if (agreed.paidIds.contains(guardian.id))
@@ -7011,6 +7083,7 @@ class _ZyraOneJourneyConceptShellState
             });
           },
           primary: true,
+          inCard: true,
         ),
       ]),
     ], key: const ValueKey('draft_guardian_access_agreement'));
@@ -8400,13 +8473,13 @@ class _ZyraOneJourneyConceptShellState
               children: [
                 Text(
                   '${person.firstName} ${person.surname}',
-                  style: ZyraText.body(size: 13),
+                  style: ZyraText.mainText(),
                 ),
                 Text(
                   share.guardianName == null
                       ? 'Family introduction'
                       : 'Introduction · put forward by ${share.guardianName}',
-                  style: ZyraText.subtext(size: 11),
+                  style: ZyraText.helper(),
                 ),
               ],
             ),
@@ -9123,9 +9196,10 @@ class _ZyraOneJourneyConceptShellState
           )
         else
           _card([
-            _title('Adam & ${journey.partner.firstName}', size: 25),
+            _title('Adam & ${journey.partner.firstName}'),
             _body(
               _model.stageFor(journey.partner.id)?.label ?? _guardianTabs.stage,
+              small: true,
             ),
             if (journey.isJourneyLocked)
               _body(
@@ -9191,6 +9265,7 @@ class _ZyraOneJourneyConceptShellState
   void _switchRole(bool guardian) {
     if (!_allowed) return;
     _move(() {
+      _profileSheetBackdrops.clear();
       _clearActivityFixture();
       _paidGuardianAgreement = null;
       _guardianRole = guardian;
@@ -9378,6 +9453,7 @@ class _ZyraOneJourneyConceptShellState
           curve: ZyraSegmentedMotion.selectionCurve,
           builder: (context, position, _) => ZyraSegmentedToggle(
             labels: people.map((p) => p.firstName).toList(),
+            labelSize: 13,
             position: position,
             segmentKeys: [
               for (final p in people)
@@ -10836,6 +10912,14 @@ class _ZyraOneJourneyConceptShellState
       case ZyraConceptAccountAction.managePhotos:
         _open('manage_photos');
       default:
+        if ({
+          ZyraConceptAccountAction.appLock,
+          ZyraConceptAccountAction.hiddenProfiles,
+          ZyraConceptAccountAction.invite,
+          ZyraConceptAccountAction.privateMode,
+        }.contains(action)) {
+          _rememberProfileSheetBackdrop();
+        }
         _move(() {
           _accountDestination = action;
           _pages.add('account_action');
@@ -12013,7 +12097,7 @@ class _ZyraOneJourneyConceptShellState
                       action == null
                           ? 'Unavailable'
                           : _accountActionLabel(action),
-                      style: ZyraText.heading(size: 18),
+                      style: ZyraText.title(),
                     ),
                   ),
                 ],
@@ -12027,7 +12111,7 @@ class _ZyraOneJourneyConceptShellState
                 children: [
                   Text(
                     'This action is not available here. It does not open your live account, edit member records, change security or device preferences, send invitations or feedback, or manage billing.',
-                    style: ZyraText.subtext(size: 13.5),
+                    style: ZyraText.mainText(color: ZyraColors.secondaryText),
                   ),
                 ],
               ),
@@ -12080,7 +12164,7 @@ class _ZyraOneJourneyConceptShellState
     final source = _displayProfile(person).photoUrl;
     if (source.isEmpty || !_browsePhotoRenderer.isReady(source)) return null;
     return ClipRRect(
-      borderRadius: BorderRadius.circular(18),
+      borderRadius: BorderRadius.circular(ZyraCardMetrics.photoRadius),
       child: _browsePhotoRenderer.build(
         context,
         source,
@@ -12149,7 +12233,7 @@ class _ZyraOneJourneyConceptShellState
             padding: const EdgeInsets.symmetric(horizontal: 14),
             minimumSize: const Size(0, 34),
             tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-            textStyle: ZyraText.body(size: 12.5),
+            textStyle: ZyraText.helper(color: ZyraColors.espresso),
           ),
           onPressed: ZyraTapFeedback.onTap(
             context,
@@ -12200,10 +12284,11 @@ class _ZyraOneJourneyConceptShellState
         _heading('Journey Bio', 'You and ${person.firstName}'),
         _card([
           _eyebrow('ACCESS ALREADY UNLOCKED'),
-          _title('Ready when you both are', size: 23),
+          _title('Ready when you both are', style: ZyraText.bigLine()),
           _body(
             'Your earlier Compatibility Unlock is still active. '
             'Biography details will appear when you both choose to share.',
+            small: true,
           ),
         ]),
       ], key: ValueKey('draft_journey_bio_waiting_${person.id}'));
@@ -12284,12 +12369,13 @@ class _ZyraOneJourneyConceptShellState
                   mine
                       ? 'Your choice is shared'
                       : 'Meet the person behind the profile',
-                  size: 24,
+                  style: ZyraText.bigLine(),
                 ),
                 _body(
                   mine
                       ? 'Waiting for ${person.firstName} to share. Your stories open together.'
                       : 'Your biographies open only when you both choose to share. Only selected details are included.',
+                  small: true,
                 ),
                 if (!mine)
                   _button(
@@ -12297,6 +12383,7 @@ class _ZyraOneJourneyConceptShellState
                     'Share Journey Bio',
                     _bioStepAction(person, () => _model.chooseBioReveal(id)),
                     primary: true,
+                    inCard: true,
                   ),
               ]),
             if (revealed) ...[
@@ -12306,7 +12393,7 @@ class _ZyraOneJourneyConceptShellState
                   padding: const EdgeInsets.only(bottom: 12),
                   child: Text(
                     'Waiting for ${person.firstName} to continue.',
-                    style: ZyraText.subtext(),
+                    style: ZyraText.helper(),
                     textAlign: TextAlign.center,
                   ),
                 ),
@@ -12347,9 +12434,10 @@ class _ZyraOneJourneyConceptShellState
       return _pageScroll([
         _heading('Compatibility score', ''),
         _card([
-          _title('Compatibility score is private', size: 23),
+          _title('Compatibility score is private'),
           _body(
             'You can view the result you revealed together or used a profile Unlock to open.',
+            small: true,
           ),
         ]),
       ], key: ValueKey('draft_ended_compatibility_locked_${person.id}'));
@@ -12490,7 +12578,9 @@ class _ZyraOneJourneyConceptShellState
   Widget _notificationsView() => KeyedSubtree(
     key: const ValueKey('concept_notifications_end_card'),
     child: _card([
-      ZyraDeveloperTitle(child: _title('Only what matters to you.', size: 26)),
+      ZyraDeveloperTitle(
+        child: _title('Only what matters to you.', style: ZyraText.bigLine()),
+      ),
       _body(
         _currentJourneys.length > 1
             ? '${_currentJourneys.length} Journeys are in progress. Open Journey to choose one.'
@@ -12501,6 +12591,7 @@ class _ZyraOneJourneyConceptShellState
             : _model.isBlocked(_focus!.id)
             ? 'This Journey is unavailable. Its place is retained until you end it.'
             : 'Your Journey with ${_focus!.firstName} is ${_stateLabel(_model.stateFor(_focus!.id)!)}.',
+        small: true,
       ),
       _button(
         'concept_updates_connections',
@@ -12522,6 +12613,7 @@ class _ZyraOneJourneyConceptShellState
             _journey(_focus!.id);
           }
         },
+        inCard: true,
       ),
       _body(
         'No real notifications are fetched, marked read or sent.',
@@ -13006,8 +13098,13 @@ class _ZyraOneJourneyConceptShellState
   }
 
   Widget _unavailable() => _card([
-    _title('Nothing to open here.', size: 23),
-    _button('concept_return_connections', 'Go to Journey', () => _tabTo(1)),
+    _title('Nothing to open here.'),
+    _button(
+      'concept_return_connections',
+      'Go to Journey',
+      () => _tabTo(1),
+      inCard: true,
+    ),
   ]);
   Widget _mainHeading(String title) => Padding(
     padding: const EdgeInsets.only(bottom: 12),
@@ -13024,7 +13121,7 @@ class _ZyraOneJourneyConceptShellState
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        ZyraDeveloperTitle(child: _title(title, size: 26)),
+        ZyraDeveloperTitle(child: Text(title, style: ZyraText.pageTitle())),
         if (description.isNotEmpty) ...[
           const SizedBox(height: 8),
           _body(description, small: true),
@@ -13038,14 +13135,17 @@ class _ZyraOneJourneyConceptShellState
       color: ZyraColors.foregroundMuted.withValues(alpha: .7),
     ),
   );
-  Widget _title(String text, {double size = 24}) =>
-      Text(text, style: ZyraText.heading(size: size));
+  Widget _title(String text, {TextStyle? style}) =>
+      Text(text, style: style ?? ZyraText.smallTitle());
   Widget _body(String text, {bool small = false, bool gold = false}) => Text(
     text,
-    style: ZyraText.body(
-      size: small ? 12 : 15,
-      color: gold ? ZyraColors.goldText : ZyraColors.foregroundMuted,
-    ),
+    style: small
+        ? ZyraText.helper(
+            color: gold ? ZyraColors.goldText : ZyraColors.foregroundMuted,
+          )
+        : ZyraText.mainText(
+            color: gold ? ZyraColors.goldText : ZyraColors.foregroundMuted,
+          ),
   );
   Widget _pageScroll(
     List<Widget> children, {
@@ -13091,30 +13191,22 @@ class _ZyraOneJourneyConceptShellState
     String label,
     VoidCallback? action, {
     bool primary = false,
+    bool inCard = false,
     IconData? icon,
     bool alignStart = false,
     bool fitLabel = false,
   }) => ZyraFloatingSurface(
     radius: 999,
     circle: false,
-    gold: false,
+    gold: true,
     child: OutlinedButton(
       key: ValueKey(id),
       onPressed: _tap(action == null ? null : _bound(action)),
-      style: OutlinedButton.styleFrom(
-        minimumSize: const Size(48, 48),
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-        foregroundColor: ZyraColors.foreground,
-        disabledForegroundColor: ZyraColors.secondaryText,
-        backgroundColor: primary
-            ? ZyraColors.surfaceEmphasisFill
-            : ZyraColors.surfaceFill,
-        side: BorderSide(
-          color: primary
-              ? ZyraColors.surfaceEmphasisBorder
-              : ZyraColors.surfaceBorder,
+      style: (inCard ? ZyraButtonStyle.inCard : ZyraButtonStyle.main)(
+        OutlinedButton.styleFrom(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+          shape: const StadiumBorder(),
         ),
-        shape: const StadiumBorder(),
       ),
       child: Row(
         mainAxisSize: alignStart ? MainAxisSize.max : MainAxisSize.min,
@@ -13127,7 +13219,7 @@ class _ZyraOneJourneyConceptShellState
             const SizedBox(width: 12),
           ],
           Flexible(
-            child: fitLabel
+            child: fitLabel && MediaQuery.textScalerOf(context).scale(1) <= 1
                 ? FittedBox(
                     fit: BoxFit.scaleDown,
                     child: Text(
@@ -13135,10 +13227,8 @@ class _ZyraOneJourneyConceptShellState
                       maxLines: 1,
                       softWrap: false,
                       style: ZyraText.button(
-                        size: 14,
-                        color: action == null
-                            ? ZyraColors.foregroundMuted.withValues(alpha: .5)
-                            : ZyraColors.foreground,
+                        size: inCard ? 13 : 14,
+                        color: ZyraColors.espresso,
                       ),
                     ),
                   )
@@ -13149,7 +13239,7 @@ class _ZyraOneJourneyConceptShellState
                       Text(
                         label.split('\n').first,
                         style: ZyraText.button(
-                          size: 14,
+                          size: inCard ? 13 : 14,
                           color: ZyraColors.foreground,
                         ),
                       ),
@@ -13164,10 +13254,8 @@ class _ZyraOneJourneyConceptShellState
                     label,
                     textAlign: alignStart ? TextAlign.start : TextAlign.center,
                     style: ZyraText.button(
-                      size: 14,
-                      color: action == null
-                          ? ZyraColors.foregroundMuted.withValues(alpha: .5)
-                          : ZyraColors.foreground,
+                      size: inCard ? 13 : 14,
+                      color: ZyraColors.espresso,
                     ),
                   ),
           ),

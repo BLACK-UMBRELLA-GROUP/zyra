@@ -3,6 +3,7 @@ import 'dart:async';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import 'package:flutter/material.dart';
+import '../theme/zyra_card_metrics.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/rendering.dart' show ScrollDirection;
 import 'zyra_app_gold_preview.dart';
@@ -1806,18 +1807,15 @@ class _CircleHeader extends StatelessWidget {
                                 child: Text(
                                   'Guardian Circle',
                                   softWrap: false,
-                                  style: ZyraText.heading(size: 20),
+                                  style: ZyraText.title(),
                                 ),
                               )
-                            : Text(
-                                'Guardian Circle',
-                                style: ZyraText.heading(size: 20),
-                              ),
+                            : Text('Guardian Circle', style: ZyraText.title()),
                       ),
                       const SizedBox(height: 2),
                       Text(
                         '$participantCount ${participantCount == 1 ? 'member' : 'members'}',
-                        style: ZyraText.subtext(size: 10.5),
+                        style: ZyraText.helper(),
                       ),
                     ],
                   ),
@@ -1896,7 +1894,7 @@ class _CircleMembersSheetState extends State<_CircleMembersSheet> {
       padding: const EdgeInsets.fromLTRB(18, 10, 18, 18),
       decoration: BoxDecoration(
         color: ZyraColors.waliSheetBg,
-        borderRadius: BorderRadius.circular(28),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.requestRadius),
         border: Border.all(color: ZyraColors.surfaceBorder),
       ),
       child: Column(
@@ -1914,11 +1912,11 @@ class _CircleMembersSheetState extends State<_CircleMembersSheet> {
             ),
           ),
           const SizedBox(height: 18),
-          Text('Circle members', style: ZyraText.heading(size: 21)),
+          Text('Circle members', style: ZyraText.smallTitle()),
           const SizedBox(height: 5),
           Text(
             '${widget.expectedCount} ${widget.expectedCount == 1 ? 'person' : 'people'} in this private conversation.',
-            style: ZyraText.subtext(size: 12),
+            style: ZyraText.helper(),
           ),
           const SizedBox(height: 17),
           if (_loading)
@@ -1935,7 +1933,7 @@ class _CircleMembersSheetState extends State<_CircleMembersSheet> {
                   children: [
                     Text(
                       "Members couldn't be loaded.",
-                      style: ZyraText.body(size: 14),
+                      style: ZyraText.mainText(),
                     ),
                     const SizedBox(height: 10),
                     OutlinedButton(
@@ -1984,7 +1982,7 @@ class _CircleMemberRow extends StatelessWidget {
     padding: const EdgeInsets.all(12),
     decoration: BoxDecoration(
       color: ZyraColors.cardSurface,
-      borderRadius: BorderRadius.circular(17),
+      borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
       border: Border.all(color: ZyraColors.surfaceBorder),
       boxShadow: ZyraColors.cardShadows,
     ),
@@ -2004,9 +2002,9 @@ class _CircleMemberRow extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(participant.firstName, style: ZyraText.body(size: 14.5)),
+              Text(participant.firstName, style: ZyraText.mainText()),
               const SizedBox(height: 2),
-              Text(participant.roleLabel, style: ZyraText.subtext(size: 11.5)),
+              Text(participant.roleLabel, style: ZyraText.helper()),
             ],
           ),
         ),
@@ -2020,7 +2018,7 @@ class _CircleMemberRow extends StatelessWidget {
             ),
             child: Text(
               'You',
-              style: ZyraText.subtext(size: 10.5, color: ZyraColors.goldText),
+              style: ZyraText.detail(color: ZyraColors.goldText),
             ),
           ),
       ],
@@ -2088,7 +2086,7 @@ class _FamilyMessageBubble extends StatelessWidget {
         child: Text(
           message.body,
           textAlign: TextAlign.center,
-          style: ZyraText.subtext(size: 11.5),
+          style: ZyraText.mainText(color: ZyraColors.secondaryText),
         ),
       );
     }
@@ -2190,10 +2188,7 @@ class _FamilyMessageBubble extends StatelessWidget {
                   if (!mine && senderIdentity != null) ...[
                     Text(
                       senderIdentity,
-                      style: ZyraText.subtext(
-                        size: 11,
-                        color: ZyraColors.actionFill,
-                      ),
+                      style: ZyraText.helper(color: ZyraColors.actionFill),
                     ),
                     const SizedBox(height: 3),
                   ],
@@ -2209,13 +2204,13 @@ class _FamilyMessageBubble extends StatelessWidget {
                     ZyraCircleTopicTag(topic: discussionTopic!),
                     const SizedBox(height: 8),
                   ],
-                  Text(message.body, style: ZyraText.body(size: 13.5)),
+                  Text(message.body, style: ZyraText.mainText()),
                   const SizedBox(height: 4),
                   Align(
                     alignment: Alignment.centerRight,
                     child: Text(
                       _messageTime(message.createdAt),
-                      style: ZyraText.subtext(size: 9.5),
+                      style: ZyraText.detail(),
                     ),
                   ),
                 ],
@@ -2270,7 +2265,7 @@ class _ReadOnlyBanner extends StatelessWidget {
       width: double.infinity,
       padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
       color: ZyraColors.surfaceFill,
-      child: Text(text, textAlign: TextAlign.center, style: ZyraText.subtext()),
+      child: Text(text, textAlign: TextAlign.center, style: ZyraText.helper()),
     );
   }
 }
@@ -2399,10 +2394,7 @@ class ZyraFamilyMessageComposer extends StatelessWidget {
                         'circle_pending_discussion_topic_${topic.id}',
                       ),
                       softWrap: false,
-                      style: ZyraText.subtext(
-                        size: 12,
-                        color: ZyraColors.goldText,
-                      ),
+                      style: ZyraText.helper(color: ZyraColors.goldText),
                     ),
                   ),
                 ),
@@ -2433,7 +2425,7 @@ class ZyraFamilyMessageComposer extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(7, 6, 4, 6),
             decoration: BoxDecoration(
               color: ZyraColors.cardSurface,
-              borderRadius: BorderRadius.circular(18),
+              borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
               border: Border.all(color: ZyraColors.surfaceBorder, width: 0.7),
             ),
             child: Row(
@@ -2525,9 +2517,7 @@ class ZyraFamilyMessageComposer extends StatelessWidget {
                         ),
                         child: TextField(
                           controller: controller,
-                          style: privateGuardian
-                              ? ZyraText.body(size: 13.5)
-                              : null,
+                          style: ZyraText.mainText(),
                           maxLength: 2000,
                           maxLines: 4,
                           minLines: 1,
@@ -2537,8 +2527,7 @@ class ZyraFamilyMessageComposer extends StatelessWidget {
                             hintText: hint,
                             isDense: privateGuardian,
                             hintMaxLines: compactDiscussion ? 1 : null,
-                            hintStyle: ZyraText.subtext(
-                              size: 13.5,
+                            hintStyle: ZyraText.mainText(
                               color: ZyraColors.ink(0.48),
                             ),
                             counterText: '',
@@ -2592,7 +2581,7 @@ class _MessageContextPicker extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(18, 10, 18, 18),
         decoration: BoxDecoration(
           color: ZyraColors.waliSheetBg,
-          borderRadius: BorderRadius.circular(28),
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.requestRadius),
           border: Border.all(color: ZyraColors.surfaceBorder),
         ),
         child: Column(
@@ -2610,11 +2599,11 @@ class _MessageContextPicker extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 18),
-            Text('Discuss someone', style: ZyraText.heading(size: 21)),
+            Text('Discuss someone', style: ZyraText.smallTitle()),
             const SizedBox(height: 5),
             Text(
               'Add a person to your next message so everyone knows who the conversation is about.',
-              style: ZyraText.subtext(size: 12),
+              style: ZyraText.helper(),
             ),
             const SizedBox(height: 17),
             Flexible(
@@ -2657,7 +2646,7 @@ class _MessageContextPicker extends StatelessWidget {
                 Expanded(
                   child: Text(
                     'Archived history is never available here.',
-                    style: ZyraText.subtext(size: 10.5),
+                    style: ZyraText.helper(),
                   ),
                 ),
               ],
@@ -2677,9 +2666,9 @@ class _MessageContextChoice extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Material(
     color: ZyraColors.cardSurface,
-    borderRadius: BorderRadius.circular(17),
+    borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
     child: InkWell(
-      borderRadius: BorderRadius.circular(17),
+      borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
       onTap: ZyraTapFeedback.onTap(
         context,
         () => Navigator.of(context).pop(item),
@@ -2687,7 +2676,7 @@ class _MessageContextChoice extends StatelessWidget {
       child: Container(
         padding: const EdgeInsets.all(11),
         decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(17),
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
           border: Border.all(color: ZyraColors.surfaceBorder, width: 0.7),
         ),
         child: Row(
@@ -2698,9 +2687,9 @@ class _MessageContextChoice extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(item.firstName, style: ZyraText.body(size: 14.5)),
+                  Text(item.firstName, style: ZyraText.mainText()),
                   const SizedBox(height: 2),
-                  Text(item.stateLabel, style: ZyraText.subtext(size: 11.5)),
+                  Text(item.stateLabel, style: ZyraText.helper()),
                 ],
               ),
             ),
@@ -2732,18 +2721,18 @@ class _MessageContextCard extends StatelessWidget {
     label: 'Open ${this.context.firstName} ${this.context.stateLabel}',
     child: Material(
       color: ZyraColors.cardSurface,
-      borderRadius: BorderRadius.circular(13),
+      borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
       child: InkWell(
         key: ValueKey('open-message-context-${this.context.referenceId}'),
         onTap: ZyraTapFeedback.onTap(context, onTap),
-        borderRadius: BorderRadius.circular(13),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
         child: Container(
           padding: EdgeInsets.symmetric(
             horizontal: compact ? 9 : 8,
             vertical: compact ? 8 : 6,
           ),
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(13),
+            borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
             border: Border.all(color: ZyraColors.surfaceBorder, width: 0.6),
           ),
           child: Row(
@@ -2760,13 +2749,13 @@ class _MessageContextCard extends StatelessWidget {
                       this.context.firstName,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: ZyraText.body(size: compact ? 12 : 12.5),
+                      style: ZyraText.mainText(),
                     ),
                     Text(
                       this.context.stateLabel,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: ZyraText.subtext(size: compact ? 9.5 : 10),
+                      style: ZyraText.helper(),
                     ),
                   ],
                 ),

@@ -1,5 +1,4 @@
 import '../theme/zyra_button_style.dart';
-import '../widgets/zyra_profile_name_block.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/floating_nav_bar.dart';
 import '../widgets/zyra_floating_surface.dart';
@@ -47,33 +46,16 @@ class ZyraOneJourneyOptionsPage extends StatelessWidget {
         child: ZyraSeekerAvatar(photo: photo, size: 84, applyAvatarCrop: false),
       ),
       const SizedBox(height: 12),
-      ZyraFittedProfileFirstName(
-        firstName,
-        semanticsLabel: '$firstName $surname'.trim(),
+      Text(
+        '$firstName $surname'.trim(),
         textAlign: TextAlign.center,
-        style: ZyraText.heading(
-          size: 24,
-        ).copyWith(height: 1.2, fontWeight: FontWeight.w300),
+        style: ZyraText.bigLine().copyWith(height: 1.2),
       ),
-      if (surname.trim().isNotEmpty)
-        Text(
-          surname.trim(),
-          maxLines: 2,
-          overflow: TextOverflow.ellipsis,
-          semanticsLabel: '',
-          textAlign: TextAlign.center,
-          style: ZyraText.heading(
-            size: 24,
-          ).copyWith(height: 1.2, fontWeight: FontWeight.w300),
-        ),
       const SizedBox(height: 8),
       Text(
         'STAGE $stageNumber OF 8 · ${stageLabel.toUpperCase()}',
         textAlign: TextAlign.center,
-        style: ZyraText.body(
-          size: 11,
-          color: ZyraColors.goldText,
-        ).copyWith(height: 1.3, letterSpacing: 1.2),
+        style: ZyraText.label(color: ZyraColors.goldText).copyWith(height: 1.3),
       ),
       const SizedBox(height: 10),
       Text(
@@ -101,7 +83,7 @@ class ZyraOneJourneyOptionsPage extends StatelessWidget {
           circle: false,
           gold: true,
           child: Container(
-            constraints: const BoxConstraints(minHeight: 44),
+            constraints: const BoxConstraints(minHeight: 52),
             alignment: Alignment.center,
             decoration: ZyraButtonStyle.decoration(),
             child: Padding(
@@ -132,10 +114,7 @@ class ZyraOneJourneyOptionsPage extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           ZyraDeveloperTitle(
-            child: Text(
-              'Journey',
-              style: ZyraText.heading(size: 26).copyWith(height: 1.2),
-            ),
+            child: Text('Journey', style: ZyraText.pageTitle()),
           ),
           const SizedBox(height: 22),
           Expanded(
@@ -143,7 +122,19 @@ class ZyraOneJourneyOptionsPage extends StatelessWidget {
               key: ValueKey('journey_options_card_$id'),
               child: LayoutBuilder(
                 builder: (context, bounds) {
+                  final namePainter = TextPainter(
+                    text: TextSpan(
+                      text: '$firstName $surname'.trim(),
+                      style: ZyraText.bigLine().copyWith(height: 1.2),
+                    ),
+                    textDirection: Directionality.of(context),
+                    textScaler: MediaQuery.textScalerOf(context),
+                    maxLines: 1,
+                  )..layout(maxWidth: bounds.maxWidth);
+                  final nameWraps = namePainter.didExceedMaxLines;
+                  namePainter.dispose();
                   final reading =
+                      nameWraps ||
                       MediaQuery.textScalerOf(context).scale(1) > 1 ||
                       MediaQuery.boldTextOf(context) ||
                       // The full V4 tab bar leaves 696 pt in the locked

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart' show CustomSemanticsAction;
 import 'package:flutter/services.dart' show SystemUiOverlayStyle;
 
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import 'zyra_browse_designs.dart' show ZyraBrowsePhotoBuilder;
 import 'zyra_profile_video_player.dart';
@@ -154,7 +155,9 @@ class _ZyraFullScreenProfileGalleryState
                               canAct: widget.canAct,
                               onSettled: select!,
                               itemBuilder: (context, index) => ClipRRect(
-                                borderRadius: BorderRadius.circular(24),
+                                borderRadius: BorderRadius.circular(
+                                  ZyraCardMetrics.photoRadius,
+                                ),
                                 child: ColoredBox(
                                   color: const Color(0xFF3A2F28),
                                   child: _page(context, index),

@@ -60,7 +60,7 @@ Future<void> _mount(
             data: MediaQuery.of(context).copyWith(
               padding: const EdgeInsets.only(top: 59, bottom: 34),
               viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
-              textScaler: TextScaler.linear(scale),
+              textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
               boldText: bold,
               disableAnimations: true,
             ),
@@ -143,7 +143,14 @@ void _verify(
       final render = _paragraph(tester, finder);
       final display = render.text.toPlainText();
       expect(display.replaceAll(RegExp(r'\s+'), ' '), values[column]);
-      expect(text.style!.fontSize, index == 0 && column > 0 ? 11 : 13);
+      expect(
+        text.style!.fontSize,
+        index == 0 && column > 0
+            ? 11
+            : column == 0
+            ? 14
+            : 13,
+      );
       expect(
         text.style!.fontWeight,
         column == 2 ? FontWeight.w500 : FontWeight.w400,
@@ -153,7 +160,13 @@ void _verify(
       expect(render.didExceedMaxLines, isFalse);
       if (values[column].isNotEmpty) {
         expect(render.text.style!.fontFamily, 'Poppins');
-        expect(render.textScaler.scale(13), closeTo(13 * scale, .0001));
+        expect(
+          render.textScaler.scale(13),
+          closeTo(
+            ZyraText.limitScaler(TextScaler.linear(scale)).scale(13),
+            .0001,
+          ),
+        );
         expect(
           render.text.style!.fontWeight,
           bold ? FontWeight.bold : text.style!.fontWeight,
@@ -307,7 +320,7 @@ void main() {
         final painter = TextPainter(
           text: TextSpan(text: word.word, style: word.style),
           textDirection: word.direction,
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
         )..layout();
         if (painter.width > result) result = painter.width;
         painter.dispose();

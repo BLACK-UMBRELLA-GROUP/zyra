@@ -218,6 +218,23 @@ void main() {
         await check('rl04', find.byType(ZyraSentRequestCount));
         await h.tap('concept_request_draft-sara_header');
         await h.tap('draft_cancel_draft-sara');
+        expect(
+          h.shellFixture.model.waitingSentProfileIds,
+          isNot(contains('draft-sara')),
+        );
+        await t.scrollUntilVisible(
+          h.key('lock48_sent_waiting'),
+          -160,
+          scrollable: find
+              .descendant(
+                of: find.byKey(
+                  const PageStorageKey('concept_connections_page_1'),
+                ),
+                matching: find.byType(Scrollable),
+              )
+              .first,
+        );
+        await h.flush();
         expect(find.text('4 of 5 requests waiting'), findsOneWidget);
         await t.binding.handlePopRoute();
         await h.flush();

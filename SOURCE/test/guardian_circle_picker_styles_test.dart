@@ -148,7 +148,7 @@ Widget _app(Widget child, {double scale = 1}) => MaterialApp(
     data: MediaQuery.of(context).copyWith(
       padding: const EdgeInsets.only(top: 59, bottom: 34),
       viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
-      textScaler: TextScaler.linear(scale),
+      textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
       disableAnimations: true,
     ),
     child: RepaintBoundary(key: _captureKey, child: child!),
@@ -175,6 +175,11 @@ Future<void> _mount(
   );
   await tester.pumpWidget(_app(fixture.screen(), scale: scale));
   await tester.pumpAndSettle();
+  expect(
+    MediaQuery.textScalerOf(tester.element(find.byKey(_captureKey))).scale(17),
+    closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),
+    reason: 'The app fixture applies the locked 23/17 normal-text cap.',
+  );
   expect(tester.takeException(), isNull);
 }
 

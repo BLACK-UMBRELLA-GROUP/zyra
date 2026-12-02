@@ -33,22 +33,21 @@ Future<void> cap(
       matching: find.byType(ZyraGoldRingMonogram),
     ),
   );
-  final expectedCenters = {
-    // LOCK 2 V4 adds the shared 44pt pills plus 18pt gap above this body.
-    'e01': 391.8,
-    'e02': 360.8,
-    'g05': 329.8,
-    'g16': 367.8,
-    'g20': 398.8,
-    // PF15 dedicated My ZYRA history route keeps the real navigation and
-    // centers the shared empty body below its fixed title.
-    'g23': 437.0,
-  };
   if (scale == 1) {
     expect(ring.size, const Size(96, 96));
+    final group = find.descendant(
+      of: find.byType(ZyraEmptyState),
+      matching: find.byType(Column),
+    );
+    expect(group, findsOneWidget);
+    final center = find
+        .ancestor(of: group, matching: find.byType(Center))
+        .first;
     expect(
-      (ring.center.dy - expectedCenters[name.substring(0, 3)]!).abs(),
-      lessThanOrEqualTo(8),
+      h.tester.getRect(group).center.dy,
+      closeTo(h.tester.getRect(center).center.dy, .01),
+      reason:
+          'The whole approved text/icon group stays centered as text jobs change.',
     );
   }
   if (!capture) return;

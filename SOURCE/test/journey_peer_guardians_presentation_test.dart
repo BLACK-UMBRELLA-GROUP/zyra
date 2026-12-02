@@ -10,6 +10,7 @@ import 'package:zyra/dev/zyra_journey_peer_guardians_presentation.dart';
 import 'package:zyra/services/zyra_guardian_info_service.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
+import 'support/zyra_natural_scroll_expectation.dart';
 import 'package:zyra/widgets/zyra_pull_down_back_scope.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
@@ -204,7 +205,7 @@ Future<void> _mount(
       theme: ThemeData.dark(),
       builder: (context, child) => MediaQuery(
         data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           padding: EdgeInsets.only(top: top, bottom: 34),
           viewPadding: EdgeInsets.only(top: top, bottom: 34),
           disableAnimations: true,
@@ -463,10 +464,10 @@ void main() {
     expect(monogram.textScaler, TextScaler.noScaling);
     final reader = _key('peer_guardian_reader_${_subject}_0');
     final fullName = find.text(_longGuardian.firstName);
-    expect(tester.widget<Text>(fullName).style!.fontSize, 27);
+    expect(tester.widget<Text>(fullName).style!.fontSize, 28);
     expect(tester.widget<Text>(fullName).maxLines, isNull);
     expect(tester.widget<Text>(fullName).textScaler, isNull);
-    expect(MediaQuery.textScalerOf(tester.element(fullName)).scale(27), 54);
+    expect(MediaQuery.textScalerOf(tester.element(fullName)).scale(17), 23);
     await Scrollable.ensureVisible(tester.element(fullName), alignment: 0);
     await tester.pumpAndSettle();
     final viewport = tester.getRect(reader);
@@ -488,8 +489,8 @@ void main() {
     expect(
       MediaQuery.textScalerOf(
         tester.element(find.text('Additional Guardian')),
-      ).scale(12.25),
-      24.5,
+      ).scale(17),
+      23,
     );
     final roleRect = tester.getRect(role);
     expect(roleRect.top, greaterThanOrEqualTo(viewport.top));
@@ -678,8 +679,13 @@ void main() {
       final dots = tester.getRect(_key('peer_guardians_position_$_subject'));
       expect(dots.top, greaterThanOrEqualTo(0));
       final reader = _reader(tester, 1);
-      expect(reader.position.maxScrollExtent, greaterThan(120));
-      reader.position.jumpTo(100);
+      final reading = find.byElementPredicate(
+        (element) => identical(element, reader.context),
+      );
+      final extent = expectZyraNaturalScrollExtent(tester, reading);
+      expect(extent, greaterThan(0));
+      final readingOffset = extent * .75;
+      reader.position.jumpTo(readingOffset);
       await tester.pumpAndSettle();
       final bounds = tester.getRect(_key('peer_guardian_reader_${_subject}_1'));
       await tester.timedDragFrom(
@@ -691,7 +697,7 @@ void main() {
       _expectNoException(tester);
       expect(returns, 0);
       expect(_track(tester).index, 1);
-      expect(reader.position.pixels, lessThan(100));
+      expect(reader.position.pixels, lessThan(readingOffset));
       final retainedBack = captureZyraAccessibleBack(tester);
       await swipeZyraBack(tester);
       _expectNoException(tester);

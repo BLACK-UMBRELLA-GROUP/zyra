@@ -84,7 +84,7 @@ Future<void> _mount(
       theme: ThemeData.dark(),
       builder: (context, child) => MediaQuery(
         data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           padding: EdgeInsets.only(top: topInset, bottom: 34),
           viewPadding: EdgeInsets.only(top: topInset, bottom: 34),
           disableAnimations: true,
@@ -448,9 +448,9 @@ void main() {
     );
     expect(title, findsOneWidget);
     expect(message, findsOneWidget);
-    expect(tester.widget<Text>(title).style?.fontSize, 21);
+    expect(tester.widget<Text>(title).style?.fontSize, 24);
     expect(tester.widget<Text>(title).style?.fontWeight, FontWeight.w300);
-    expect(tester.widget<Text>(message).style?.fontSize, 12.5);
+    expect(tester.widget<Text>(message).style?.fontSize, 13);
     expect(tester.widget<Text>(message).style?.height, 1.5);
     expect(
       tester.getTopLeft(message).dy,

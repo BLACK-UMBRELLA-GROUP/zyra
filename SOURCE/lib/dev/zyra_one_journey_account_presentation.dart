@@ -333,10 +333,9 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
               data.membership.toUpperCase(),
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
-              style: ZyraText.body(
-                size: 11,
+              style: ZyraText.label(
                 color: ZyraColors.goldText,
-              ).copyWith(letterSpacing: 1.2, height: 1.45),
+              ).copyWith(height: 1.45),
             ),
             const SizedBox(height: 5),
             Wrap(
@@ -581,7 +580,7 @@ class _ProfileRow extends StatelessWidget {
     this.destructive = false,
   });
 
-  static const titleSize = 14.5;
+  static const titleSize = 14.0;
 
   final String title;
   final IconData icon;
@@ -720,7 +719,7 @@ class ZyraConceptSettingsPresentation extends StatelessWidget {
                 child: Text(
                   'Settings',
                   key: const ValueKey('concept_settings_title'),
-                  style: ZyraText.heading(size: 28),
+                  style: ZyraText.pageTitle(),
                 ),
               ),
             ),
@@ -994,7 +993,7 @@ class _SettingsSummary extends StatelessWidget {
             textAlign: TextAlign.right,
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
-            style: ZyraText.body(size: 14, color: ZyraColors.foreground),
+            style: ZyraText.helper(color: ZyraColors.foreground),
           ),
         ),
       ],
@@ -1173,7 +1172,7 @@ class ZyraSettingsRow extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text(label, style: ZyraText.body(size: 15)),
+                  Text(label, style: ZyraText.mainText()),
                   if (subtitle != null) ...[
                     const SizedBox(height: 2),
                     Text(
@@ -1246,7 +1245,7 @@ class ZyraSettingsRow extends StatelessWidget {
                         Text(
                           label,
                           style: ZyraText.body(
-                            size: 15,
+                            size: 14,
                             color: ZyraColors.foreground,
                           ),
                         ),
@@ -1263,10 +1262,7 @@ class ZyraSettingsRow extends StatelessWidget {
                             ),
                             child: Text(
                               'NEW',
-                              style: ZyraText.body(
-                                size: 10,
-                                color: ZyraColors.espresso,
-                              ),
+                              style: ZyraText.label(color: ZyraColors.espresso),
                             ),
                           ),
                       ],
@@ -1384,7 +1380,7 @@ class _MembershipAction extends StatelessWidget {
                         style: ZyraText.body(size: 14, color: accent),
                       ),
                       const SizedBox(height: 3),
-                      Text(detail, style: ZyraText.subtext(size: 11.5)),
+                      Text(detail, style: ZyraText.detail()),
                     ],
                   ),
                 ),

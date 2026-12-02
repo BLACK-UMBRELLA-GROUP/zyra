@@ -19,6 +19,7 @@ import 'package:zyra/widgets/zyra_shell_navigation.dart';
 import 'package:zyra/widgets/zyra_state_widgets.dart';
 import '../support/zyra_hidden_dev_controls_driver.dart';
 import 'baseline_capture_support.dart';
+import '../support/zyra_natural_scroll_expectation.dart';
 
 // Optional private evidence. A normal test run only checks geometry.
 const _captureRoot = String.fromEnvironment('ZYRA_SPACING_CAPTURE_ROOT');
@@ -947,11 +948,18 @@ void main() {
                   screen == 'Guardian — populated' &&
                   overflow != null;
               if (pf12SmallMainScroll) {
-                expect(
-                  overflow.maxScrollExtent,
-                  closeTo(2, .01),
-                  reason:
-                      'PF12 Always shared wraps the summary title at 375x667.',
+                expectZyraNaturalScrollExtent(
+                  t,
+                  find.byElementPredicate((element) {
+                    if (element is! StatefulElement ||
+                        element.state is! ScrollableState) {
+                      return false;
+                    }
+                    return identical(
+                      (element.state as ScrollableState).position,
+                      overflow,
+                    );
+                  }),
                 );
               }
               if ((large ||

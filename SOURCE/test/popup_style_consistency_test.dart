@@ -124,7 +124,7 @@ void main() {
             data: MediaQuery.of(context).copyWith(
               padding: const EdgeInsets.only(top: 24, bottom: 34),
               viewInsets: EdgeInsets.only(bottom: keyboard ? 200 : 0),
-              textScaler: TextScaler.linear(2),
+              textScaler: ZyraText.limitScaler(TextScaler.linear(2)),
             ),
             child: child!,
           ),
@@ -223,15 +223,15 @@ void main() {
       );
       expect(
         tester
-            .getSize(find.widgetWithText(TextButton, 'Cancel invitation'))
+            .getSize(find.widgetWithText(OutlinedButton, 'Cancel invitation'))
             .height,
         52,
       );
       expect(
         tester
-            .getSize(find.widgetWithText(OutlinedButton, 'Keep invitation'))
+            .getSize(find.widgetWithText(TextButton, 'Keep invitation'))
             .height,
-        52,
+        greaterThanOrEqualTo(44),
       );
       final barrier = tester.widget<AnimatedModalBarrier>(
         find.byType(AnimatedModalBarrier),
@@ -276,7 +276,7 @@ void main() {
             MaterialApp(
               builder: (context, child) => MediaQuery(
                 data: MediaQuery.of(context).copyWith(
-                  textScaler: TextScaler.linear(scale),
+                  textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
                   disableAnimations: true,
                 ),
                 child: child!,

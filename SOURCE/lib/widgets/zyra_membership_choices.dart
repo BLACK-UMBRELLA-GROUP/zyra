@@ -1,3 +1,4 @@
+import 'zyra_request_tab_pill.dart';
 import 'zyra_developer_title.dart';
 import 'zyra_tap_feedback.dart';
 import 'dart:math' as math;
@@ -9,6 +10,7 @@ import '../data/zyra_membership_catalog.dart';
 import '../models/zyra_membership_draft.dart';
 import '../theme/zyra_motion.dart';
 import '../theme/zyra_colors.dart';
+import '../theme/zyra_button_style.dart';
 import '../theme/zyra_text.dart';
 
 export '../models/zyra_membership_draft.dart';
@@ -272,7 +274,7 @@ class _ZyraMembershipChoicesState extends State<ZyraMembershipChoices> {
                             children: [
                               Text(
                                 widget.currentSummary,
-                                style: ZyraText.heading(size: 23),
+                                style: ZyraText.smallTitle(),
                               ),
                               if (widget.currentDetail?.isNotEmpty ??
                                   false) ...[
@@ -668,6 +670,7 @@ class _MembershipSectionSliderState extends State<_MembershipSectionSlider> {
         key: const ValueKey('membership-section-slider'),
         controller: _controller,
         scrollDirection: Axis.horizontal,
+        clipBehavior: Clip.none,
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -702,47 +705,36 @@ class _SectionPill extends StatelessWidget {
   final VoidCallback? onPressed;
 
   @override
-  Widget build(BuildContext context) => MergeSemantics(
-    child: Semantics(
-      selected: selected,
-      child: OutlinedButton(
-        key: ValueKey('membership-section-${section.name}'),
-        onPressed: ZyraTapFeedback.onTap(context, onPressed),
-        style: OutlinedButton.styleFrom(
-          foregroundColor: selected
-              ? ZyraColors.journeyGold
-              : ZyraColors.foregroundSecondary,
-          backgroundColor: selected ? ZyraColors.surfaceEmphasisFill : null,
-          minimumSize: const Size(44, 44),
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-          side: BorderSide(
-            color: selected ? ZyraColors.journeyGold : ZyraColors.surfaceBorder,
-          ),
-          shape: const StadiumBorder(),
-        ),
-        child: Text(
-          switch (section) {
-            ZyraMembershipSection.current => 'Current',
-            ZyraMembershipSection.seeker => 'Seeker',
-            ZyraMembershipSection.guardian => 'Guardian',
-            ZyraMembershipSection.family => 'ZYRA Family',
-            ZyraMembershipSection.unlocks => 'Compatibility Unlocks',
-          },
-          textAlign: TextAlign.center,
-          softWrap: false,
-          maxLines: 1,
-          style: ZyraText.button(
-            size: 12,
-            color: onPressed == null
-                ? ZyraColors.ink(.4)
-                : selected
-                ? ZyraColors.goldText
-                : ZyraColors.foregroundSecondary,
+  Widget build(BuildContext context) {
+    final action = onPressed;
+    final label = switch (section) {
+      ZyraMembershipSection.current => 'Current',
+      ZyraMembershipSection.seeker => 'Seeker',
+      ZyraMembershipSection.guardian => 'Guardian',
+      ZyraMembershipSection.family => 'ZYRA Family',
+      ZyraMembershipSection.unlocks => 'Compatibility Unlocks',
+    };
+    return Semantics(
+      enabled: action != null,
+      child: ExcludeFocus(
+        excluding: action == null,
+        child: IgnorePointer(
+          ignoring: action == null,
+          child: ZyraRequestTabPill(
+            label: label,
+            selected: selected,
+            tapKey: ValueKey('membership-section-${section.name}'),
+            onTap: () => action?.call(),
+            bind: (context, callback) => ZyraTapFeedback.onTap(
+              context,
+              callback,
+              canAct: () => action != null,
+            )!,
           ),
         ),
       ),
-    ),
-  );
+    );
+  }
 }
 
 class _PersonalCard extends StatelessWidget {
@@ -819,15 +811,12 @@ class _PersonalCard extends StatelessWidget {
               children: [
                 Text(
                   ZyraMembershipCatalog.title(product),
-                  style: ZyraText.heading(size: 23),
+                  style: ZyraText.smallTitle(),
                 ),
                 if (current || selected)
                   Text(
                     current ? 'Current' : 'Selected change',
-                    style: ZyraText.subtext(
-                      size: 11,
-                      color: ZyraColors.goldText,
-                    ),
+                    style: ZyraText.helper(color: ZyraColors.goldText),
                   ),
               ],
             ),
@@ -847,6 +836,7 @@ class _PersonalCard extends StatelessWidget {
                 final amountStyle = ZyraText.heading(
                   size: 28,
                   color: ZyraColors.journeyGold,
+                  exempt: !basic,
                 );
                 final periodStyle = ZyraText.subtext(size: 11);
                 final innerSize = diameter - stroke * 2 - 28;
@@ -961,6 +951,7 @@ class _PersonalCard extends StatelessWidget {
             if (measureOnly) const SizedBox(height: 16) else const Spacer(),
             _GoldButton(
               key: ValueKey('membership-select-${product.name}'),
+              inCard: true,
               label: selected
                   ? 'Selected'
                   : current
@@ -978,7 +969,7 @@ class _PersonalCard extends StatelessWidget {
                 child: Text(
                   _seeker ? 'Remove Seeker choice' : 'Remove Guardian choice',
                   textAlign: TextAlign.center,
-                  style: ZyraText.button(size: 12, color: ZyraColors.goldText),
+                  style: ZyraText.button(size: 13, color: ZyraColors.goldText),
                 ),
               ),
           ],
@@ -1003,7 +994,7 @@ class _FamilyCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text('ZYRA Family', style: ZyraText.heading(size: 23)),
+            Text('ZYRA Family', style: ZyraText.smallTitle()),
             const SizedBox(height: 14),
             Text(
               'Choose the paid places your family needs.',
@@ -1039,10 +1030,7 @@ class _FamilyCard extends StatelessWidget {
                     ? ZyraMembershipCatalog.pounds(quote.formulaMonthlyPence)
                     : 'Choose places',
                 key: const ValueKey('membership-family-total'),
-                style: ZyraText.heading(
-                  size: 32,
-                  color: ZyraColors.journeyGold,
-                ),
+                style: ZyraText.bigLine(color: ZyraColors.journeyGold),
               ),
             ),
             const SizedBox(height: 8),
@@ -1081,11 +1069,11 @@ class _FamilyStepper extends StatelessWidget {
         final label = Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('$role One', style: ZyraText.body(size: 15)),
+            Text('$role One', style: ZyraText.mainText()),
             const SizedBox(height: 4),
             Text(
               '${ZyraMembershipCatalog.pounds(pricePence)} each / month before savings',
-              style: ZyraText.subtext(size: 11),
+              style: ZyraText.helper(),
             ),
           ],
         );
@@ -1112,7 +1100,7 @@ class _FamilyStepper extends StatelessWidget {
                   key: ValueKey(
                     'membership-family-${role.toLowerCase()}-count',
                   ),
-                  style: ZyraText.body(size: 17),
+                  style: ZyraText.helper(color: ZyraColors.espresso),
                 ),
               ),
             ),
@@ -1191,7 +1179,7 @@ class ZyraMembershipTermsSheet extends StatelessWidget {
       ),
       decoration: BoxDecoration(
         color: ZyraColors.waliSheetBg,
-        borderRadius: BorderRadius.circular(24),
+        borderRadius: BorderRadius.circular(26),
         border: Border.all(color: ZyraColors.surfaceBorder),
       ),
       child: SingleChildScrollView(
@@ -1280,7 +1268,7 @@ class ZyraMembershipReviewPresentation extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   if (family != null) ...[
-                    Text('ZYRA Family', style: ZyraText.heading(size: 23)),
+                    Text('ZYRA Family', style: ZyraText.smallTitle()),
                     const SizedBox(height: 18),
                     _ReviewLine(
                       title:
@@ -1295,10 +1283,7 @@ class ZyraMembershipReviewPresentation extends StatelessWidget {
                     const SizedBox(height: 8),
                     Text(
                       ZyraMembershipCatalog.pounds(family.formulaMonthlyPence),
-                      style: ZyraText.heading(
-                        size: 32,
-                        color: ZyraColors.journeyGold,
-                      ),
+                      style: ZyraText.bigLine(color: ZyraColors.journeyGold),
                     ),
                     Text(
                       '${family.discountPercent}% saving',
@@ -1385,7 +1370,7 @@ class _MembershipPanel extends StatelessWidget {
   Widget build(BuildContext context) => DecoratedBox(
     decoration: BoxDecoration(
       color: ZyraColors.cardSurface,
-      borderRadius: BorderRadius.circular(26),
+      borderRadius: BorderRadius.circular(20),
       border: Border.all(color: ZyraColors.surfaceBorder),
       boxShadow: ZyraColors.cardShadows,
     ),
@@ -1418,25 +1403,21 @@ class _GoldButton extends StatelessWidget {
     required this.label,
     required this.onPressed,
     this.icon,
+    this.inCard = false,
   });
   final String label;
   final VoidCallback? onPressed;
   final IconData? icon;
+  final bool inCard;
 
   @override
   Widget build(BuildContext context) => OutlinedButton(
     onPressed: ZyraTapFeedback.onTap(context, onPressed),
-    style: OutlinedButton.styleFrom(
-      foregroundColor: ZyraColors.journeyGold,
-      disabledForegroundColor: ZyraColors.ink(.4),
-      minimumSize: const Size(0, 50),
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
-      side: BorderSide(
-        color: onPressed != null
-            ? ZyraColors.journeyGold
-            : ZyraColors.surfaceBorder,
+    style: (inCard ? ZyraButtonStyle.inCard : ZyraButtonStyle.main)(
+      OutlinedButton.styleFrom(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
+        shape: const StadiumBorder(),
       ),
-      shape: const StadiumBorder(),
     ),
     child: Row(
       mainAxisAlignment: MainAxisAlignment.center,
@@ -1446,9 +1427,8 @@ class _GoldButton extends StatelessWidget {
             label,
             textAlign: TextAlign.center,
             style: ZyraText.button(
-              color: onPressed == null
-                  ? ZyraColors.ink(.4)
-                  : ZyraColors.goldText,
+              size: inCard ? 13 : 14,
+              color: ZyraColors.espresso,
             ),
           ),
         ),

@@ -1,3 +1,4 @@
+import 'support/lock52_card_navigation_driver.dart';
 import 'support/profile_swipe_driver.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'dart:async';
@@ -242,7 +243,7 @@ Widget _app({
   theme: ThemeData.dark(),
   builder: (context, child) => MediaQuery(
     data: MediaQuery.of(context).copyWith(
-      textScaler: TextScaler.linear(scale),
+      textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
       padding: const EdgeInsets.only(top: 44, bottom: 34),
       viewPadding: const EdgeInsets.only(top: 44, bottom: 34),
       disableAnimations: reduce,
@@ -311,6 +312,14 @@ Future<void> _mount(
     ),
   );
   await tester.pumpAndSettle();
+  final effectiveScaler = MediaQuery.textScalerOf(
+    tester.element(find.byKey(_boundary)),
+  );
+  expect(
+    effectiveScaler.scale(17),
+    closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),
+    reason: 'The real-app fixture preserves phone size up to LOCK52 23/17.',
+  );
   // Real image codecs finish outside the fake test clock. Wait for the shell's
   // guarded first-frame publication, not an arbitrary number of fake pumps.
   if (!launcher && enabled && generation == null) {
@@ -814,7 +823,7 @@ Future<void> _filterPage(WidgetTester tester, int target) async {
       ? 2
       : 3;
   while (active() != target) {
-    await _press(tester, active() < target ? 'filter_next' : 'filter_previous');
+    await tapFilterStep(tester, active() < target ? 1 : -1);
   }
 }
 
@@ -1121,7 +1130,7 @@ void _expectRequestTabs(
   for (var index = 0; index < _requestLabels.length; index++) {
     final tab = _key('draft_requests_$index');
     expect(tab, findsOneWidget);
-    expect(tester.getSize(tab).height, greaterThanOrEqualTo(44));
+    expect(tester.getSize(tab).height, 42);
     final semantics = tester
         .widgetList<Semantics>(
           find.ancestor(of: tab, matching: find.byType(Semantics)),
@@ -1473,7 +1482,7 @@ void main() {
         await _nav(tester, 1);
         final titleFinder = find.text('Journey');
         final title = tester.widget<Text>(titleFinder);
-        expect(title.style?.fontSize, 26);
+        expect(title.style?.fontSize, 28);
         final titleRect = tester.getRect(titleFinder);
         expect(titleRect.left, closeTo(20, .1));
         expect(titleRect.top, lessThan(85));
@@ -2526,6 +2535,10 @@ void main() {
               final callbacks = [
                 card.primary.onTap,
                 ...card.actions.map((button) => button.onTap),
+                if (card.pairedActions case (final decline, final accept)) ...[
+                  decline.onTap,
+                  accept.onTap,
+                ],
                 card.onReport,
               ];
               expect(callbacks, hasLength(4));
@@ -3566,11 +3579,13 @@ void main() {
       final person = browse().profiles.firstWhere((p) => p.id == _fixture);
       expect(browse().requestLabel!(person), 'Request sent');
       final pager = _key('concept_browse_photo_swipe_$_fixture');
-      await _press(tester, 'concept_browse_photo_tap_$_fixture');
+      // The avatar is a real, noninteractive part of the details photo surface.
+      // The card center can belong to a Guardian or Compatibility row.
+      await _press(tester, 'concept_browse_details_avatar_$_fixture');
       expect(tester.widget<PageView>(pager).controller!.page, closeTo(1, .01));
       await _press(tester, 'concept_browse_dot_target_0');
       expect(tester.widget<PageView>(pager).controller!.page, closeTo(0, .01));
-      await _press(tester, 'concept_browse_photo_tap_$_fixture');
+      await _press(tester, 'concept_browse_details_avatar_$_fixture');
       expect(tester.widget<PageView>(pager).controller!.page, closeTo(1, .01));
       expect(find.byType(ZyraOneJourneyBrowsePresentation), findsNothing);
       expect(browse().selectedIndex, before.selectedIndex);
@@ -3614,7 +3629,7 @@ void main() {
       expect(find.byType(ZyraOneJourneyBrowseDesigns), findsOneWidget);
       expect(tester.widget<PageView>(pager).controller!.page, closeTo(0, .01));
       expect(find.text('Request sent'), findsOneWidget);
-      await _press(tester, 'concept_browse_photo_tap_$_fixture');
+      await _press(tester, 'concept_browse_details_avatar_$_fixture');
       expect(tester.widget<PageView>(pager).controller!.page, closeTo(1, .01));
       await _nav(tester, 2);
       stale(tapDetails);
@@ -3926,7 +3941,7 @@ void main() {
       await _nav(tester, 1);
       final header = tester
           .widgetList<Text>(find.text('Journey'))
-          .where((text) => text.style?.fontSize == 26);
+          .where((text) => text.style?.fontSize == 28);
       expect(header, hasLength(1));
       expect(find.byType(ZyraSegmentedToggle), findsNothing);
       expect(find.text('Requests'), findsNothing);

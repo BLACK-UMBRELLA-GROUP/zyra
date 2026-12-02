@@ -235,7 +235,10 @@ void _expectPhotoOutline(WidgetTester tester, String id, {required bool sent}) {
   final border = decoration.border! as Border;
   for (final side in [border.top, border.right, border.bottom, border.left]) {
     expect(side.width, 1.5);
-    expect(side.color, ZyraColors.journeyGold.withValues(alpha: sent ? 1 : 0));
+    expect(
+      side.color,
+      sent ? ZyraColors.edgeGold : ZyraColors.journeyGold.withValues(alpha: 0),
+    );
   }
   final ignores = tester.widgetList<IgnorePointer>(
     find.descendant(
@@ -386,8 +389,9 @@ void main() {
       expect(tester.getRect(find.byType(FloatingNavBar)), navBounds);
       expect(find.text('Request sent'), findsOneWidget);
       await _capturePage(tester, 'browse_photo_frame_sent_393');
-      // The decoration must not consume actual photo or invitation taps.
-      await _tap(tester, 'concept_browse_photo_tap_$_sara');
+      // The real avatar is a noninteractive part of the photo surface;
+      // the details-card center may belong to a Guardian or Compatibility row.
+      await _tap(tester, 'concept_browse_details_avatar_$_sara');
       expect(_selectedId(tester), _sara);
       final selectedDot = tester.widget<AnimatedContainer>(
         _key('concept_browse_photo_dot_${_sara}_1'),

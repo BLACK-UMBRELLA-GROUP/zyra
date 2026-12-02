@@ -48,7 +48,7 @@ Future<void> _mount(WidgetTester tester, {bool enlarged = false}) async {
       theme: ThemeData.dark(),
       builder: (context, child) => MediaQuery(
         data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(enlarged ? 2 : 1),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(enlarged ? 2 : 1)),
           padding: EdgeInsets.only(top: top, bottom: 34),
           viewPadding: EdgeInsets.only(top: top, bottom: 34),
           disableAnimations: true,

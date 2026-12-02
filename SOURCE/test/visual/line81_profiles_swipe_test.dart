@@ -4,12 +4,35 @@ import 'package:zyra/dev/zyra_browse_filter.dart';
 import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
-import 'package:zyra/models/zyra_profile_photo_geometry.dart';
+import 'package:zyra/theme/zyra_preview_spacing.dart';
 import 'package:zyra/dev/zyra_planned_zyra_one_upgrade_page.dart';
 import 'package:zyra/widgets/floating_nav_bar.dart';
 import 'package:zyra/widgets/zyra_photo_card_header.dart';
-
 import 'baseline_capture_support.dart';
+
+// Derive the tile from Label11/Helper13, 12 pt vertical padding and a 6 pt gap.
+double _factHeight(WidgetTester tester, Finder tile) {
+  final texts = find.descendant(of: tile, matching: find.byType(Text));
+  expect(texts, findsNWidgets(2));
+  var content = 0.0;
+  final widgets = tester.widgetList<Text>(texts).toList();
+  expect(widgets[0].style!.fontSize, 11);
+  expect(widgets[1].style!.fontSize, 13);
+  for (final text in widgets) {
+    final context = tester.element(find.byWidget(text));
+    final inherited = DefaultTextStyle.of(context);
+    final painter = TextPainter(
+      text: TextSpan(text: text.data, style: inherited.style.merge(text.style)),
+      textDirection: Directionality.of(context),
+      textScaler: MediaQuery.textScalerOf(context),
+      textHeightBehavior: inherited.textHeightBehavior,
+      textWidthBasis: inherited.textWidthBasis,
+    )..layout(maxWidth: tester.getSize(tile).width - 2 * 14 - 2);
+    content += painter.height;
+    painter.dispose();
+  }
+  return 2 * 12 + 6 + content;
+}
 
 const _captures = String.fromEnvironment('ZYRA_LINE81_PROFILES_CAPTURE_DIR');
 const _card = ValueKey('concept_browse_portrait_card');
@@ -73,7 +96,16 @@ void main() {
         final ethnicity = tile('ETHNICITY');
         final request = tester.getRect(_request(id));
         final value = tester.widget<Text>(find.text('Birmingham'));
-        expect(age.height, greaterThanOrEqualTo(64));
+        final expectedFactHeight =
+            ['AGE', 'LOCATION', 'NATIONALITY', 'ETHNICITY']
+                .map(
+                  (label) => _factHeight(
+                    tester,
+                    harness.key('profile-detail-tile-$label'),
+                  ),
+                )
+                .reduce((a, b) => a > b ? a : b);
+        expect(age.height, closeTo(expectedFactHeight, .01));
         expect(age.height, closeTo(nationality.height, .01));
         expect(age.height, closeTo(location.height, .01));
         expect(age.height, closeTo(ethnicity.height, .01));
@@ -82,7 +114,7 @@ void main() {
         expect(nationality.top - age.bottom, closeTo(10, .01));
         expect(nationality.top, ethnicity.top);
         expect(ethnicity.left - nationality.right, closeTo(10, .01));
-        expect(value.style!.fontSize, 15);
+        expect(value.style!.fontSize, 13);
         expect(value.style!.height, 1.2);
         expect(request.left, age.left);
         expect(request.right, location.right);
@@ -140,15 +172,31 @@ void main() {
           harness.key('concept_browse_photo_${id}_0'),
         );
         expect(photo, card);
+        final headerBounds = tester.getRect(
+          harness.key('concept_browse_header'),
+        );
+        final title = tester.getSize(harness.key('concept_browse_title'));
+        final browseContext = tester.element(
+          find.byType(ZyraOneJourneyBrowseDesigns),
+        );
+        final safeTop = MediaQuery.paddingOf(browseContext).top;
+        final footer = ZyraNavBarMetrics.contentBottomClearance(browseContext);
+        expect(
+          headerBounds.height,
+          closeTo(title.height + ZyraPreviewSpacing.titleToDots + 24, .000001),
+        );
+        final expectedPhoto = Size(
+          size.width - 2 * ZyraPreviewSpacing.pageMargin,
+          size.height - safeTop - 16 - headerBounds.height - 3 - footer,
+        );
+        expect(photo.width, closeTo(expectedPhoto.width, .000001));
+        expect(photo.height, closeTo(expectedPhoto.height, .000001));
         expect(
           photo.size.aspectRatio,
-          closeTo(
-            size.width == 430
-                ? zyraProfilePhotoAspectRatio
-                : zyraCompactProfilePhotoAspectRatio,
-            .000001,
-          ),
+          closeTo(expectedPhoto.aspectRatio, .000001),
         );
+        expect(photo.top, closeTo(headerBounds.bottom + 3, .000001));
+        expect(photo.bottom, closeTo(size.height - footer, .000001));
         expect(_request(id).hitTestable(), findsNothing);
         retainedRequest();
         await harness.flush();

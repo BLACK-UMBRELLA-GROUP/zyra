@@ -9,6 +9,7 @@ import 'package:flutter/services.dart';
 
 import '../data/zyra_membership_catalog.dart';
 import '../data/zyra_reference_data.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_motion.dart';
 import '../theme/zyra_preview_spacing.dart';
@@ -375,9 +376,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                       children: [
                         Text(
                           'LOST YOUR APPLE OR GOOGLE ACCOUNT?',
-                          style: ZyraText.chapterLabel(
-                            color: ZyraColors.goldText,
-                          ),
+                          style: ZyraText.label(),
                         ),
                         const Divider(height: 12),
                         _recoveryStep(
@@ -437,12 +436,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(title, style: ZyraText.body(size: 15)),
+              Text(title, style: ZyraText.mainText()),
               const SizedBox(height: 5),
-              Text(
-                copy,
-                style: ZyraText.subtext(size: 12.5).copyWith(height: 1.45),
-              ),
+              Text(copy, style: ZyraText.helper().copyWith(height: 1.45)),
             ],
           ),
         ),
@@ -509,7 +505,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       Text(title, style: ZyraText.pageTitle()),
       if (detail != null) ...[
         const SizedBox(height: 7),
-        Text(detail, style: ZyraText.subtext(size: 14).copyWith(height: 1.45)),
+        Text(detail, style: ZyraText.helper().copyWith(height: 1.45)),
       ],
     ],
   );
@@ -546,11 +542,25 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     bool currentVisit = false,
     Widget? leading,
   }) {
+    final height = dark ? 54.0 : ZyraButtonStyle.mainHeight;
+    final textSize = dark ? 16.0 : ZyraButtonStyle.mainTextSize;
+    final filledGeometry = FilledButton.styleFrom(
+      backgroundColor: dark ? ZyraColors.espresso : ZyraColors.ivoryTop,
+      foregroundColor: dark ? ZyraColors.ivoryTop : ZyraColors.onAction,
+      disabledBackgroundColor: ZyraColors.ivoryTop.withValues(alpha: .42),
+      disabledForegroundColor: ZyraColors.secondaryStrong,
+      elevation: 0,
+      padding: const EdgeInsets.symmetric(horizontal: 12),
+      side: BorderSide.none,
+      shape: const StadiumBorder(),
+      minimumSize: Size(0, height),
+      textStyle: ZyraText.button(size: textSize),
+    );
     final button = SizedBox(
       width: double.infinity,
       height: math.max(
-        52,
-        52 * MediaQuery.textScalerOf(context).scale(14) / 14,
+        height,
+        height * MediaQuery.textScalerOf(context).scale(textSize) / textSize,
       ),
       child: outlined
           ? OutlinedButton(
@@ -578,25 +588,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               onPressed: onPressed == null
                   ? null
                   : _action(onPressed, currentVisit: currentVisit),
-              style: ZyraButtonStyle.defaultStyle(
-                FilledButton.styleFrom(
-                  backgroundColor: dark
-                      ? ZyraColors.espresso
-                      : ZyraColors.ivoryTop,
-                  foregroundColor: dark
-                      ? ZyraColors.ivoryTop
-                      : ZyraColors.onAction,
-                  disabledBackgroundColor: ZyraColors.ivoryTop.withValues(
-                    alpha: .42,
-                  ),
-                  disabledForegroundColor: ZyraColors.secondaryStrong,
-                  elevation: 0,
-                  padding: const EdgeInsets.symmetric(horizontal: 12),
-                  side: BorderSide.none,
-                  shape: const StadiumBorder(),
-                ),
-                apply: !dark,
-              ),
+              style: dark
+                  ? filledGeometry
+                  : ZyraButtonStyle.main(filledGeometry),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -605,9 +599,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                     child: Text(
                       label,
                       textAlign: TextAlign.center,
-                      style: ZyraText.button(
-                        size: label.length > 40 ? 12.5 : 14,
-                      ),
+                      style: ZyraText.button(size: textSize),
                     ),
                   ),
                 ],
@@ -736,14 +728,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(title, style: ZyraText.heading(size: 30)),
+                        Text(title, style: ZyraText.smallTitle()),
                         const SizedBox(height: 3),
-                        Text(
-                          eyebrow,
-                          style: ZyraText.chapterLabel(
-                            color: ZyraColors.goldText,
-                          ),
-                        ),
+                        Text(eyebrow, style: ZyraText.label()),
                       ],
                     ),
                   ),
@@ -751,10 +738,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               ),
               if (price != null) ...[
                 const SizedBox(height: 20),
-                Text(
-                  price,
-                  style: ZyraText.body(size: 15, color: ZyraColors.goldText),
-                ),
+                Text(price, style: ZyraText.helper(color: ZyraColors.goldText)),
               ],
             ],
           ),
@@ -928,13 +912,10 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                 children: [
                   ZyraGoldRingMonogram(name: label, size: 84, fontSize: 36),
                   const SizedBox(height: 16),
-                  Text(label, style: ZyraText.heading(size: 24)),
+                  Text(label, style: ZyraText.smallTitle()),
                   if (selected) ...[
                     const SizedBox(height: 8),
-                    Text(
-                      '✓ CHOSEN',
-                      style: ZyraText.chapterLabel(color: ZyraColors.goldText),
-                    ),
+                    Text('✓ CHOSEN', style: ZyraText.label()),
                   ],
                 ],
               ),
@@ -1028,11 +1009,11 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       if (numeric) FilteringTextInputFormatter.digitsOnly,
       if (limit != null) LengthLimitingTextInputFormatter(limit),
     ],
-    style: ZyraText.body(size: 15),
+    style: ZyraText.subheading(),
     cursorColor: ZyraColors.journeyGold,
     decoration: InputDecoration(
       hintText: hint,
-      hintStyle: ZyraText.subtext(size: 15),
+      hintStyle: ZyraText.subheading(color: ZyraColors.secondaryText),
       suffixIconConstraints: const BoxConstraints(minHeight: 24),
       suffixIcon:
           limit != null &&
@@ -1057,7 +1038,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       isDense: true,
       contentPadding: const EdgeInsets.symmetric(horizontal: 15, vertical: 16),
       border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(17),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
         borderSide: BorderSide(
           color: error != null
               ? ZyraColors.dangerText
@@ -1066,7 +1047,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         ),
       ),
       enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(17),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
         borderSide: BorderSide(
           color: error != null
               ? ZyraColors.dangerText
@@ -1075,7 +1056,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         ),
       ),
       focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(17),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
         borderSide: BorderSide(
           color: error != null ? ZyraColors.dangerText : ZyraColors.journeyGold,
           width: error != null ? 1.5 : 1,
@@ -1558,7 +1539,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             Text(
               key: const ValueKey('signup_verify_deferred_message'),
               'You can look around, but profiles stay hidden and membership can’t start until you’re verified. No one sees you either.',
-              style: ZyraText.subtext(size: 11),
+              style: ZyraText.helper(),
               textAlign: TextAlign.center,
             ),
         ],
@@ -1594,7 +1575,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
           Text(
             'Your account is ready. Here’s what’s left.',
             textAlign: TextAlign.center,
-            style: ZyraText.subtext(size: 14),
+            style: ZyraText.helper(),
           ),
           const SizedBox(height: 20),
           ZyraFloatingSurface(
@@ -1660,7 +1641,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
           Text(
             'You need a finished profile to start a Journey.',
             textAlign: TextAlign.center,
-            style: ZyraText.subtext(size: 11),
+            style: ZyraText.helper(),
           ),
         ],
       ),
@@ -1708,8 +1689,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             child: Text(
               detail,
               textAlign: TextAlign.end,
-              style: ZyraText.subtext(
-                size: 12,
+              style: ZyraText.helper(
                 color: done ? ZyraColors.secondaryText : ZyraColors.goldText,
               ),
             ),
@@ -1787,7 +1767,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                   Text(
                     _displayCode,
                     textAlign: TextAlign.center,
-                    style: ZyraText.body(size: 16).copyWith(letterSpacing: 1.8),
+                    style: ZyraText.helper().copyWith(letterSpacing: 1.8),
                   ),
                   const SizedBox(height: 12),
                   OutlinedButton(
@@ -1800,8 +1780,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                     ),
                     child: Text(
                       'Share my code',
-                      style: ZyraText.body(
-                        size: 14,
+                      style: ZyraText.button(
+                        size: 13,
                         color: ZyraColors.goldText,
                       ),
                     ),
@@ -1837,8 +1817,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                     ),
                     child: Text(
                       'Verify now',
-                      style: ZyraText.body(
-                        size: 14,
+                      style: ZyraText.button(
+                        size: 13,
                         color: ZyraColors.goldText,
                       ),
                     ),
@@ -1852,7 +1832,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             ? 'You can also do this later from the Guardian tab.'
             : 'Once you’re verified, add a Guardian from the Guardian tab.',
         textAlign: TextAlign.center,
-        style: ZyraText.subtext(size: 12),
+        style: ZyraText.helper(),
       ),
     ],
   );
@@ -1875,7 +1855,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       Text(
         'Your profile is complete. You can now start Journeys.',
         textAlign: TextAlign.center,
-        style: ZyraText.subtext(size: 14).copyWith(height: 1.45),
+        style: ZyraText.helper().copyWith(height: 1.45),
       ),
     ],
   );

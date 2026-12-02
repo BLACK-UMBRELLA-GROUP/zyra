@@ -1,5 +1,8 @@
+import '../widgets/zyra_confirm_sheet.dart';
+import '../widgets/zyra_profile_content_sheet.dart';
 import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
+import '../theme/zyra_card_metrics.dart';
 import 'package:flutter/services.dart';
 
 import '../theme/zyra_colors.dart';
@@ -94,6 +97,21 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
       ZyraHelpSafetyScreen.closed => '',
       ZyraHelpSafetyScreen.privacy => 'Privacy & data',
     };
+    if (ZyraProfileSheetScope.of(context) &&
+        (screen == ZyraHelpSafetyScreen.privacy ||
+            screen == ZyraHelpSafetyScreen.data)) {
+      return ZyraProfileSheetBody(
+        key: ValueKey('help_safety_${screen.name}'),
+        title: title,
+        children: [
+          ...switch (screen) {
+            ZyraHelpSafetyScreen.privacy => _privacy(),
+            _ => _data(),
+          },
+          _footer(screen),
+        ],
+      );
+    }
     return Material(
       key: ValueKey('help_safety_${screen.name}'),
       color: ZyraColors.ivoryTop,
@@ -183,19 +201,19 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
       maxLengthEnforcement: MaxLengthEnforcement.enforced,
       minLines: 5,
       maxLines: 5,
-      style: ZyraText.body(size: 15, color: ZyraColors.espresso),
+      style: ZyraText.body(size: 16, color: ZyraColors.espresso),
       onChanged: (_) => setState(() {}),
       decoration: InputDecoration(
         hintText: 'Tell us what happened and what you expected.',
-        hintStyle: ZyraText.body(size: 15, color: ZyraColors.secondaryText),
+        hintStyle: ZyraText.body(size: 16, color: ZyraColors.secondaryText),
         filled: true,
         fillColor: ZyraColors.ivoryTop,
         border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(18),
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
           borderSide: BorderSide(color: ZyraColors.divider),
         ),
         enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(18),
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
           borderSide: BorderSide(color: ZyraColors.divider),
         ),
       ),
@@ -218,9 +236,12 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
     const SizedBox(height: 220),
     _symbol(Icons.check, ZyraColors.positiveGreen),
     const SizedBox(height: 22),
-    _center('Message sent', 25),
+    _center('Message sent', ZyraText.bigLine(color: ZyraColors.espresso)),
     const SizedBox(height: 14),
-    _center('We’ll reply by email within 2 working days.', 15, secondary: true),
+    _center(
+      'We’ll reply by email within 2 working days.',
+      ZyraText.helper(color: ZyraColors.secondaryText),
+    ),
     const SizedBox(height: 20),
     Center(child: _referenceChip('ZS-48213')),
   ];
@@ -231,9 +252,15 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
       const SizedBox(height: 40),
       _symbol(Icons.security, ZyraColors.journeyGold),
       const SizedBox(height: 24),
-      _center('Thank you for telling us', 25),
+      _center(
+        'Thank you for telling us',
+        ZyraText.bigLine(color: ZyraColors.espresso),
+      ),
       const SizedBox(height: 2),
-      _center('Your report about $name has been sent.', 14, secondary: true),
+      _center(
+        'Your report about $name has been sent.',
+        ZyraText.helper(color: ZyraColors.secondaryText),
+      ),
       const SizedBox(height: 14),
       _section('WHAT HAPPENS NEXT'),
       _card([
@@ -386,12 +413,14 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
       const SizedBox(height: 220),
       _symbol(Icons.check, ZyraColors.goldTextStrong),
       const SizedBox(height: 22),
-      _center('Your account is closed', 25),
+      _center(
+        'Your account is closed',
+        ZyraText.bigLine(color: ZyraColors.espresso),
+      ),
       const SizedBox(height: 12),
       _center(
         'Thank you for being part of ZYRA, ${widget.firstName}. If you change your mind, sign in again before $until and everything comes back.',
-        15,
-        secondary: true,
+        ZyraText.helper(color: ZyraColors.secondaryText),
       ),
     ];
   }
@@ -446,7 +475,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
                 border: Border.all(
                   color: ZyraColors.positiveGreen.withValues(alpha: .4),
                 ),
-                borderRadius: BorderRadius.circular(16),
+                borderRadius: BorderRadius.circular(20),
                 color: ZyraColors.positiveGreen.withValues(alpha: .07),
               ),
               child: Text(
@@ -492,33 +521,27 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
                     : widget.firstName[0].toUpperCase(),
               ),
               const SizedBox(height: 16),
-              _center('Delete your account?', 24),
+              _center(
+                'Delete your account?',
+                ZyraText.smallTitle(color: ZyraColors.espresso),
+              ),
               const SizedBox(height: 12),
               _center(
                 'Your profile disappears now. Sign in within 30 days to change your mind.',
-                14,
-                secondary: true,
+                ZyraText.mainText(color: ZyraColors.secondaryText),
               ),
               const SizedBox(height: 22),
-              TextButton(
-                key: const ValueKey('help_delete_confirm'),
-                onPressed: () {
+              ZyraConfirmActions(
+                primaryLabel: 'Delete my account',
+                secondaryLabel: 'Keep my account',
+                destructive: true,
+                primaryKey: const ValueKey('help_delete_confirm'),
+                secondaryKey: const ValueKey('help_delete_keep'),
+                onConfirm: () {
                   Navigator.of(sheetContext).pop();
                   widget.onDelete();
                 },
-                child: Text(
-                  'Delete my account',
-                  style: ZyraText.body(
-                    size: 16,
-                    color: ZyraColors.dangerTextStrong,
-                  ),
-                ),
-              ),
-              const SizedBox(height: 12),
-              _mainButton(
-                'Keep my account',
-                () => Navigator.of(sheetContext).pop(),
-                key: const ValueKey('help_delete_keep'),
+                onKeep: () => Navigator.of(sheetContext).pop(),
               ),
             ],
           ),
@@ -558,13 +581,8 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
     style: ZyraText.body(size: 14, color: ZyraColors.secondaryText),
   );
 
-  Widget _center(String text, double size, {bool secondary = false}) => Text(
-    text,
-    textAlign: TextAlign.center,
-    style: secondary
-        ? ZyraText.body(size: size, color: ZyraColors.secondaryText)
-        : ZyraText.heading(size: size, color: ZyraColors.espresso),
-  );
+  Widget _center(String text, TextStyle style) =>
+      Text(text, textAlign: TextAlign.center, style: style);
 
   Widget _referenceChip(String code) => Container(
     padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 10),
@@ -598,7 +616,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
   Widget _card(List<Widget> children) => DecoratedBox(
     decoration: BoxDecoration(
       color: ZyraColors.cardSurface,
-      borderRadius: BorderRadius.circular(16),
+      borderRadius: BorderRadius.circular(20),
       border: Border.all(color: ZyraColors.surfaceBorder),
       boxShadow: const [
         BoxShadow(
@@ -634,7 +652,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
             child: Text(
               title,
               style: ZyraText.body(
-                size: 15,
+                size: 14,
                 color: danger
                     ? ZyraColors.dangerTextStrong
                     : ZyraColors.espresso,
@@ -698,7 +716,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
   }) => FilledButton(
     key: key ?? ValueKey('help_action_$text'),
     onPressed: onTap == null ? null : ZyraTapFeedback.onTap(context, onTap),
-    style: ZyraButtonStyle.defaultStyle(
+    style: ZyraButtonStyle.main(
       FilledButton.styleFrom(
         minimumSize: const Size.fromHeight(52),
         backgroundColor: goldFill ? ZyraColors.ivoryTop : ZyraColors.ivoryTop,
@@ -711,7 +729,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
     ),
     child: Text(
       text,
-      style: ZyraText.button(size: 15, color: ZyraColors.espresso),
+      style: ZyraText.button(size: 14, color: ZyraColors.espresso),
     ),
   );
 

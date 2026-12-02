@@ -785,6 +785,7 @@ class ZyraSampleEndedJourneyCard extends StatelessWidget {
       return;
     }
     final confirm = await showZyraConfirm(
+      destructive: false,
       context: context,
       title: 'Request a new Journey?',
       body: 'Send a new Journey request to ${row.person.firstName}.',
@@ -998,7 +999,7 @@ class _ZyraSampleEndedJourneyArchiveState
                                 bio
                                     ? 'Not shared in this Journey'
                                     : 'No saved Guardian details',
-                                style: ZyraText.heading(size: 23),
+                                style: ZyraText.smallTitle(),
                               ),
                               const SizedBox(height: 10),
                               Text(
@@ -1088,7 +1089,7 @@ class _SampleJourneyScreen extends StatelessWidget {
                       if (row.preparing) ...[
                         Text(
                           'Choose to begin, together.',
-                          style: ZyraText.heading(size: 26),
+                          style: ZyraText.bigLine(),
                         ),
                         const SizedBox(height: 12),
                         Text(
@@ -1143,7 +1144,7 @@ class _SampleJourneyScreen extends StatelessWidget {
                           child: const Text('Begin your Journey'),
                         ),
                       ] else if (stage != null) ...[
-                        Text(stage.label, style: ZyraText.heading(size: 26)),
+                        Text(stage.label, style: ZyraText.bigLine()),
                         const SizedBox(height: 12),
                         Text(
                           stage.introduction,

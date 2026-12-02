@@ -87,7 +87,7 @@ class _Owner {
           data: MediaQuery.of(context).copyWith(
             padding: const EdgeInsets.only(top: 59, bottom: 34),
             viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
-            textScaler: TextScaler.linear(scale),
+            textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
             disableAnimations: true,
           ),
           child: child!,

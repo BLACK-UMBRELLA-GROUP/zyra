@@ -2,6 +2,7 @@ import '../widgets/zyra_developer_title.dart';
 // LOCK 8 V6. Display facts and leased actions supplied by the admitted shell.
 import 'package:flutter/material.dart';
 import '../theme/zyra_colors.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_tap_feedback.dart';
@@ -34,10 +35,17 @@ class ZyraGuardianSeekerPage extends StatelessWidget {
 
   Text _text(String value, {bool muted = false, double size = 14}) => Text(
     value,
-    style: ZyraText.body(
-      size: size,
-      color: muted ? ZyraColors.ink(.55) : ZyraColors.foreground,
-    ).copyWith(height: 1.45),
+    style: (switch (size) {
+      12 => ZyraText.detail(
+        color: muted ? ZyraColors.ink(.55) : ZyraColors.foreground,
+      ),
+      13 => ZyraText.helper(
+        color: muted ? ZyraColors.ink(.55) : ZyraColors.foreground,
+      ),
+      _ => ZyraText.mainText(
+        color: muted ? ZyraColors.ink(.55) : ZyraColors.foreground,
+      ),
+    }).copyWith(height: 1.45),
   );
 
   Widget _card(Widget child, String key) => ZyraFloatingSurface(
@@ -101,20 +109,22 @@ class ZyraGuardianSeekerPage extends StatelessWidget {
                 TextSpan(text: ' · linked $linkedDate'),
               ],
             ),
-            style: ZyraText.body(size: 14).copyWith(height: 1.45),
+            style: ZyraText.helper(
+              color: ZyraColors.foregroundBody,
+            ).copyWith(height: 1.45),
           ),
           expanded,
         ),
         _divider(),
         _fact(
           'Role',
-          _text(main ? 'Main Guardian' : 'Additional Guardian'),
+          _text(main ? 'Main Guardian' : 'Additional Guardian', size: 13),
           expanded,
         ),
         _divider(),
-        _fact('Journeys', _text(journeys), expanded),
+        _fact('Journeys', _text(journeys, size: 13), expanded),
         _divider(),
-        _fact('Journey requests', _text(requests), expanded),
+        _fact('Journey requests', _text(requests, size: 13), expanded),
         _divider(),
         _fact(
           'Past summaries',
@@ -124,6 +134,7 @@ class ZyraGuardianSeekerPage extends StatelessWidget {
                 : pastSummariesShared
                 ? 'Shared'
                 : 'Not shared',
+            size: 13,
           ),
           expanded,
         ),
@@ -235,10 +246,9 @@ class ZyraGuardianSeekerPage extends StatelessWidget {
             ? 'YOU ARE ${gender.toLowerCase() == 'female' ? 'HER' : 'HIS'} MAIN GUARDIAN'
             : 'YOU ARE AN ADDITIONAL GUARDIAN',
         textAlign: TextAlign.center,
-        style: ZyraText.body(
-          size: 11,
+        style: ZyraText.label(
           color: ZyraColors.goldText,
-        ).copyWith(letterSpacing: 1.1, height: 1.45),
+        ).copyWith(height: 1.45),
       ),
     ],
   );
@@ -255,20 +265,20 @@ class ZyraGuardianSeekerPage extends StatelessWidget {
         if (expanded) {
           return ZyraShadowScrollView(
             key: const PageStorageKey('guardian_seeker_scroll'),
-            padding: const EdgeInsets.fromLTRB(22, 16, 22, 110),
+            padding: const EdgeInsets.fromLTRB(20, 16, 20, 110),
             child: Column(
               children: [
                 _head(),
                 const SizedBox(height: 20),
                 _access(true),
-                const SizedBox(height: 16),
+                const SizedBox(height: ZyraCardMetrics.gap),
                 _targets(context),
               ],
             ),
           );
         }
         return Padding(
-          padding: const EdgeInsets.fromLTRB(22, 75, 22, 30),
+          padding: const EdgeInsets.fromLTRB(20, 75, 20, 30),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -278,17 +288,16 @@ class ZyraGuardianSeekerPage extends StatelessWidget {
                 child: LayoutBuilder(
                   builder: (context, cards) {
                     // V6 cards grow 5:2 above their content heights.
-                    final free = (cards.maxHeight - 16 - 292 - 144).clamp(
-                      0.0,
-                      double.infinity,
-                    );
+                    final free =
+                        (cards.maxHeight - ZyraCardMetrics.gap - 292 - 144)
+                            .clamp(0.0, double.infinity);
                     return Column(
                       children: [
                         SizedBox(
                           height: 292 + free * 5 / 7,
                           child: _access(false),
                         ),
-                        const SizedBox(height: 16),
+                        const SizedBox(height: ZyraCardMetrics.gap),
                         Expanded(child: _targets(context)),
                       ],
                     );

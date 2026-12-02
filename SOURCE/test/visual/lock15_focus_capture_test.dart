@@ -24,6 +24,15 @@ const root = '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA';
 const evidence = '$root/REPORTS/EVIDENCE/LOCK15_FOCUS_V2_2026-10-31';
 const capture = bool.fromEnvironment('ZYRA_LOCK15_CAPTURE');
 Finder k(String value) => find.byKey(ValueKey(value));
+Finder get _newCircleMessage => find.byWidgetPredicate(
+  (widget) =>
+      widget is Text &&
+      (widget.semanticsLabel ?? widget.data ?? '').replaceAll(
+            RegExp(r'\s+'),
+            ' ',
+          ) ==
+          'New message in Guardian Circle',
+);
 const circleToken = VisualCircleArrivalFixture.focusToken;
 BaselineHarness harness(
   WidgetTester t, {
@@ -136,7 +145,7 @@ void main() {
       final arrivals = VisualCircleArrivalFixture();
       final h = harness(t, arrivals: arrivals);
       await h.mount(tab: 2, model: one());
-      expect(find.text('New message in\nGuardian Circle'), findsNothing);
+      expect(_newCircleMessage, findsNothing);
       arrivals.deliver();
       h.shellFixture.circleArrivalsChanged();
       await h.flush();
@@ -147,7 +156,7 @@ void main() {
       expect(t.getSize(k('focus-dot-target-1')).height, 24);
       await t.tap(k('focus-dot-target-1'));
       await h.flush();
-      expect(find.text('New message in\nGuardian Circle'), findsOneWidget);
+      expect(_newCircleMessage, findsOneWidget);
       await cap(h, 'm02_needs_you_2_of_2');
       await h.tap('focus-open-guardian_circle');
       h.assertPage('guardian_circle');

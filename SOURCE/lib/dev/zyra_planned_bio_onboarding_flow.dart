@@ -459,7 +459,7 @@ class _BioOnboardingFlowState extends State<BioOnboardingFlow> {
                 _showAboutMe = true;
               }
             }),
-            style: ZyraText.body(size: 15.5),
+            style: ZyraText.subheading(),
             cursorColor: ZyraColors.unlockText,
             decoration: InputDecoration(
               hintText:
@@ -607,13 +607,13 @@ class _BioFieldEditor extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(definition.prompt, style: ZyraText.body(size: 13.5)),
+          Text(definition.prompt, style: ZyraText.mainText()),
           SizedBox(height: 10),
           if (definition.usesFreeText)
             TextField(
               controller: controller,
               onChanged: onChanged,
-              style: ZyraText.body(size: 14.5),
+              style: ZyraText.subheading(),
               decoration: InputDecoration(
                 hintText: 'Optional answer',
                 hintStyle: ZyraText.subtext(color: ZyraColors.ink(0.30)),
@@ -683,7 +683,7 @@ class _JourneyShareSwitch extends StatelessWidget {
         title: Text(
           label,
           style: ZyraText.subtext(
-            size: 11.5,
+            size: 12,
             color: enabled ? ZyraColors.ink(0.70) : ZyraColors.ink(0.30),
           ),
         ),
@@ -725,12 +725,12 @@ class _BioVisibilityReview extends StatelessWidget {
           children: [
             Icon(Icons.notes_rounded, color: ZyraColors.ink(0.54), size: 30),
             SizedBox(height: 10),
-            Text('No Bio added', style: ZyraText.heading(size: 18)),
+            Text('No Bio added', style: ZyraText.smallTitle()),
             SizedBox(height: 6),
             Text(
               'That is completely fine. Your Journey will simply explain that you chose not to add one.',
               textAlign: TextAlign.center,
-              style: ZyraText.subtext(size: 12.5),
+              style: ZyraText.helper(),
             ),
           ],
         ),
@@ -759,7 +759,7 @@ class _BioVisibilityReview extends StatelessWidget {
           alignment: Alignment.centerLeft,
           child: Text(
             '${bio.sharedItemCount} item${bio.sharedItemCount == 1 ? '' : 's'} selected for Journey reveal',
-            style: ZyraText.subtext(size: 11.5, color: ZyraColors.goldText),
+            style: ZyraText.subtext(size: 12, color: ZyraColors.goldText),
           ),
         ),
       ],
@@ -796,13 +796,13 @@ class _ReviewToggle extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(title, style: ZyraText.body(size: 13.5)),
+                Text(title, style: ZyraText.mainText()),
                 SizedBox(height: 3),
                 Text(
                   value,
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
-                  style: ZyraText.subtext(size: 11.5),
+                  style: ZyraText.detail(),
                 ),
               ],
             ),

@@ -167,8 +167,8 @@ _TitleMetrics _expectTitle(
   final style = title.style!;
   expect(title.data, label);
   expect(title.textAlign, TextAlign.left, reason: label);
-  expect(style.fontSize, 26, reason: label);
-  expect(style.fontWeight, FontWeight.w200, reason: label);
+  expect(style.fontSize, 28, reason: label);
+  expect(style.fontWeight, FontWeight.w300, reason: label);
   expect(style.fontFamily, _font, reason: label);
   final rect = tester.getRect(target);
   expect(rect.left, closeTo(20, .01), reason: label);

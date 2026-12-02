@@ -352,7 +352,7 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
                   : 'You can see this again any time from Settings. Bismillah — let’s begin.',
               textAlign: TextAlign.center,
               style: ZyraText.body(
-                size: 15,
+                size: 13,
                 color: _muted,
               ).copyWith(fontWeight: FontWeight.w400, height: 1.55),
             ),
@@ -402,10 +402,7 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
             ExcludeSemantics(
               child: Text(
                 '${page.toUpperCase()} · PAGE ${step.tab + 1} OF 5',
-                style: ZyraText.body(
-                  size: 11,
-                  color: _gold,
-                ).copyWith(letterSpacing: 1.4),
+                style: ZyraText.label(),
               ),
             ),
             const SizedBox(height: 6),
@@ -415,7 +412,7 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
               child: Text(
                 step.title,
                 style: ZyraText.body(
-                  size: 19,
+                  size: 20,
                   color: _ink,
                 ).copyWith(fontWeight: FontWeight.w400),
               ),
@@ -426,7 +423,7 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
               child: Text(
                 step.body,
                 style: ZyraText.body(
-                  size: 14.5,
+                  size: 14,
                   color: _muted,
                 ).copyWith(fontWeight: FontWeight.w400, height: 1.5),
               ),

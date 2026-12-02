@@ -102,7 +102,7 @@ Future<void> _mount(
         data: MediaQuery.of(context).copyWith(
           padding: const EdgeInsets.only(top: 59, bottom: 34),
           viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           disableAnimations: true,
         ),
         child: page!,
@@ -111,6 +111,13 @@ Future<void> _mount(
     ),
   );
   await tester.pumpAndSettle();
+  expect(
+    MediaQuery.textScalerOf(
+      tester.element(find.byType(Scaffold).first),
+    ).scale(17),
+    closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),
+    reason: 'The fixture follows the app-wide 23/17 normal-text cap.',
+  );
   expect(tester.takeException(), isNull);
 }
 
@@ -460,8 +467,15 @@ void main() {
           find.byType(ZyraInvitePreview),
         );
         expect(invite.guardian, role.guardian);
-        expect(_key('small_pages_invite_scroll'), findsOneWidget);
-        expect(find.text('Invite someone to ZYRA'), findsOneWidget);
+        final inviteContent = _key('small_pages_invite_scroll');
+        expect(inviteContent, findsOneWidget);
+        expect(
+          find.descendant(
+            of: inviteContent,
+            matching: find.text('Invite someone to ZYRA'),
+          ),
+          findsOneWidget,
+        );
         expect(
           find.text(
             role.guardian ? 'zyra.app/i/HASSAN3K' : 'zyra.app/i/ADAM7Q',

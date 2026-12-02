@@ -10,9 +10,21 @@ Future<void> _expectScreen(
   String route,
 ) async {
   harness.assertPage(route);
-  final presenter = harness.tester.widget<ZyraHelpSafetyPreview>(
-    find.byType(ZyraHelpSafetyPreview),
-  );
+  final current = find.byElementPredicate((element) {
+    if (element.widget is! ZyraHelpSafetyPreview) return false;
+    var active = true;
+    element.visitAncestorElements((ancestor) {
+      final widget = ancestor.widget;
+      if (widget is IgnorePointer && widget.ignoring) {
+        active = false;
+        return false;
+      }
+      return true;
+    });
+    return active;
+  }, description: 'the active Help & safety presenter');
+  expect(current, findsOneWidget);
+  final presenter = harness.tester.widget<ZyraHelpSafetyPreview>(current);
   expect(presenter.screen, screen);
   expect(presenter.guardian, harness.guardian);
   await harness.auditText(route);

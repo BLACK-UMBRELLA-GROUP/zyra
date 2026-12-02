@@ -412,7 +412,7 @@ class _MyProfilePreviewScreenState extends State<MyProfilePreviewScreen> {
                   Text(
                     'This is how others see your profile.',
                     style: ZyraText.body(
-                      size: 12.5,
+                      size: 13,
                       color: ZyraColors.secondaryText,
                     ),
                   ),
@@ -484,7 +484,7 @@ class _MyProfilePreviewScreenState extends State<MyProfilePreviewScreen> {
                       child: Text(
                         'Others tap here to request a Journey with you.',
                         textAlign: TextAlign.center,
-                        style: ZyraText.body(size: 12.5, color: Colors.white),
+                        style: ZyraText.body(size: 13, color: Colors.white),
                       ),
                     ),
                   ),

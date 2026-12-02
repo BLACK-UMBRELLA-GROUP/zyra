@@ -69,8 +69,8 @@ void _expectLockedTokens(WidgetTester tester) {
 void _expectRevealedTokens(WidgetTester tester) {
   final readerSurface = tester.widget<DecoratedBox>(
     find
-        .descendant(
-          of: _key('draft_compatibility_score_reader'),
+        .ancestor(
+          of: _key('draft_compatibility_score_pages'),
           matching: find.byType(DecoratedBox),
         )
         .first,

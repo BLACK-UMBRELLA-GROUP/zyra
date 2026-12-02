@@ -23,7 +23,10 @@ void main() {
         expect(ZyraColors.frostSelectedFill, ZyraColors.ivoryTop);
         expect(ZyraColors.accentBg, ZyraColors.surfaceFill);
         expect(ZyraColors.glassFill, ZyraColors.surfaceFill);
-        expect(ZyraColors.surfaceFill, const Color(0xD9FAF5EC));
+        expect(
+          ZyraColors.surfaceFill,
+          const Color.fromRGBO(250, 245, 236, .85),
+        );
         final edge = ZyraColors.journeyGold.withValues(alpha: .70);
         expect(ZyraColors.surfaceEmphasisBorder, edge);
         expect(ZyraColors.frostSelectedBorder, edge);

@@ -77,7 +77,7 @@ Widget _dashboard({Alignment alignment = Alignment.centerLeft}) =>
 
 Widget _guardianPage({
   Alignment alignment = Alignment.centerLeft,
-  double? titleSize = 26,
+  double? titleSize = 28,
 }) => SafeArea(
   bottom: false,
   child: SeekerGuardianPage(
@@ -125,7 +125,7 @@ Future<void> _mount(
       builder: (context, child) => MediaQuery(
         data: MediaQuery.of(context).copyWith(
           padding: const EdgeInsets.only(top: 24, bottom: 24),
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           disableAnimations: true,
         ),
         child: child!,
@@ -147,7 +147,7 @@ void _expectTitle(WidgetTester tester, String key, String label, double width) {
   expect(finder, findsOneWidget);
   final text = tester.widget<Text>(finder);
   expect(text.data, label);
-  expect(text.style?.fontSize, 26);
+  expect(text.style?.fontSize, 28);
   expect(text.textAlign, TextAlign.left);
   final rect = tester.getRect(finder);
   expect(rect.top, closeTo(40, .1));
@@ -252,17 +252,17 @@ void main() {
       (
         key: 'my-zyra-main-title',
         child: ZyraQuietDashboard(resolution: _dashboardResolution()),
-        size: 26,
+        size: 28,
       ),
       (
         key: 'guardian-manager-title',
         child: _guardianPage(alignment: Alignment.centerLeft, titleSize: null),
-        size: 26,
+        size: 28,
       ),
       (
         key: 'guardian-seekers-title',
         child: _roster(alignment: Alignment.centerLeft),
-        size: 26,
+        size: 28,
       ),
     ]) {
       await _mount(tester, page.child);

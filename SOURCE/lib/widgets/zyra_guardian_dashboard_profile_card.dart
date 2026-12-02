@@ -88,7 +88,7 @@ class GuardianDashboardProfileCard extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(person.firstName, style: ZyraText.heading(size: 18)),
+                      Text(person.firstName, style: ZyraText.smallTitle()),
                       const SizedBox(height: 3),
                       Semantics(
                         label:
@@ -97,7 +97,7 @@ class GuardianDashboardProfileCard extends StatelessWidget {
                         excludeSemantics: true,
                         child: Text(
                           '$relationship · $role',
-                          style: ZyraText.subtext(size: 11.5),
+                          style: ZyraText.helper(),
                         ),
                       ),
                       const SizedBox(height: 5),
@@ -106,7 +106,7 @@ class GuardianDashboardProfileCard extends StatelessWidget {
                             ? 'Loading profile details…'
                             : '$age · $location',
                         style: ZyraText.subtext(
-                          size: 11.5,
+                          size: 13,
                           color: ZyraColors.ink(.75),
                         ),
                       ),

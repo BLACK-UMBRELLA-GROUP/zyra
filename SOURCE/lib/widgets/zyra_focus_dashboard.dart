@@ -186,7 +186,7 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
   Widget balancedTitle(String title) => LayoutBuilder(
     builder: (context, box) {
       final style = ZyraText.body(
-        size: 25,
+        size: 24,
       ).copyWith(fontWeight: FontWeight.w300, height: 1.25);
       double width(String value) {
         final painter = TextPainter(
@@ -248,10 +248,7 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
           widget.items.length == 1
               ? 'NEEDS YOU'
               : 'NEEDS YOU · ${page + 1} OF ${widget.items.length}',
-          style: ZyraText.body(
-            size: 11.5,
-            color: ZyraColors.goldText,
-          ).copyWith(letterSpacing: .5),
+          style: ZyraText.label(),
         ),
         const SizedBox(height: 12),
         balancedTitle(item.title),
@@ -423,7 +420,7 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
                   tile.status,
                   textAlign: TextAlign.center,
                   style: ZyraText.body(
-                    size: 10.5,
+                    size: 12,
                     color: tile.isNew
                         ? ZyraColors.goldTextStrong
                         : ZyraColors.secondaryStrong,
@@ -442,7 +439,7 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
     // 0.06 pt more than the nominal padded box. Give only the label a
     // quarter point inside the existing inset without moving the tile.
     final compactText =
-        width < 66 && MediaQuery.textScalerOf(context).scale(11.5) > 11.5;
+        width < 66 && MediaQuery.textScalerOf(context).scale(13) > 13;
     return compactText && label == 'Introductions' ? width + .25 : width;
   }
 
@@ -478,7 +475,7 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
     final direction = Directionality.of(context);
     final inherited = DefaultTextStyle.of(context).style;
     var style = inherited
-        .merge(ZyraText.body(size: 11.5))
+        .merge(ZyraText.helper())
         .copyWith(fontWeight: FontWeight.w400, letterSpacing: 0, height: 1.25);
     double measure(String text, TextStyle atStyle) {
       final painter = TextPainter(
@@ -504,11 +501,11 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
     // Check the actual scaler rather than replacing it with a linear or
     // no-scaling override. Larger Text retains its selected size unchanged.
     final standardScale =
-        (scaler.scale(11.5) - 11.5).abs() < .0001 &&
+        (scaler.scale(13) - 13).abs() < .0001 &&
         (scaler.scale(10) - 10).abs() < .0001;
-    if (standardScale && longest(11.5) > width) {
+    if (standardScale && longest(13) > width) {
       var low = 10.0;
-      var high = 11.5;
+      var high = 13.0;
       if (longest(low) <= width) {
         for (var step = 0; step < 24; step++) {
           final middle = (low + high) / 2;
@@ -631,7 +628,7 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
         _tileLabelWidth(context, tile.label, textWidth),
       );
       final value =
-          84 + label.height + height(tile.status, 10.5, textWidth, 1.45);
+          84 + label.height + height(tile.status, 12, textWidth, 1.45);
       if (value > result) result = value;
     }
     return result.ceilToDouble() + 1;
@@ -740,10 +737,7 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
                     ZyraTabTitle(widget.title),
                     if (widget.greeting != null) ...[
                       const SizedBox(height: 14),
-                      Text(
-                        widget.greeting!,
-                        style: ZyraText.subtext(size: 12.5),
-                      ),
+                      Text(widget.greeting!, style: ZyraText.helper()),
                     ],
                     if (widget.items.length > 1) ...[
                       const SizedBox(height: ZyraPreviewSpacing.titleToDots),

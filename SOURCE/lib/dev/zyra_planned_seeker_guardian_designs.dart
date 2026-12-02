@@ -50,6 +50,7 @@ Future<bool?> showZyraGuardianManagementConfirm({
     ),
   };
   return showZyraConfirm(
+    destructive: action != ZyraGuardianManagementAction.makeMain,
     context: context,
     title: title,
     body: body,

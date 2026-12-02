@@ -249,7 +249,7 @@ class ZyraGuardianActionPage extends StatelessWidget {
             ),
             canAct: canAct,
           ),
-          style: ZyraButtonStyle.defaultStyle(
+          style: ZyraButtonStyle.main(
             TextButton.styleFrom(
               minimumSize: const Size(0, 48),
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
@@ -461,7 +461,7 @@ class ZyraGuardianFreePlacePage extends StatelessWidget {
                           onJoin,
                           canAct: canAct,
                         ),
-                        style: ZyraButtonStyle.defaultStyle(
+                        style: ZyraButtonStyle.main(
                           TextButton.styleFrom(
                             minimumSize: const Size.fromHeight(48),
                             shape: const StadiumBorder(),

@@ -59,6 +59,7 @@ class ZyraGoldRingMonogram extends StatelessWidget {
           style:
               ZyraText.heading(
                 size: fontSize,
+                exempt: true,
                 color:
                     initialColor ??
                     (plainGuardian
@@ -149,10 +150,7 @@ class ZyraMonogramHead extends StatelessWidget {
       Text(
         eyebrow,
         textAlign: TextAlign.center,
-        style: ZyraText.body(
-          size: 11,
-          color: ZyraColors.goldText,
-        ).copyWith(letterSpacing: 1.1, height: 1.45),
+        style: ZyraText.label().copyWith(height: 1.45),
       ),
     ],
   );

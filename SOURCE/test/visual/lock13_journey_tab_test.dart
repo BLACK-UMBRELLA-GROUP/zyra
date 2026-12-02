@@ -2,6 +2,7 @@ import '../support/zyra_hidden_dev_controls_driver.dart';
 // LOCK13 actual admitted sample shell: local portraits, state, routes and gates.
 import 'dart:async';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
@@ -243,14 +244,18 @@ void main() {
         expect(page.stageNumber, id == sara ? 4 : 1);
         final firstName = id == sara ? 'Sara' : 'Aisha';
         final surname = id == sara ? 'Ahmed' : 'Khan';
-        expect(find.text(firstName), findsOneWidget);
-        expect(find.text(surname), findsOneWidget);
-        expect(
-          t.widget<Text>(find.text(firstName)).semanticsLabel,
-          '$firstName $surname',
+        final fullName = find.descendant(
+          of: find.byType(ZyraOneJourneyOptionsPage),
+          matching: find.text('$firstName $surname'),
         );
-        expect(t.widget<Text>(find.text(firstName)).maxLines, 1);
-        expect(t.widget<Text>(find.text(surname)).maxLines, 2);
+        expect(fullName, findsOneWidget);
+        final nameText = t.widget<Text>(fullName);
+        expect(nameText.semanticsLabel ?? nameText.data, '$firstName $surname');
+        expect(nameText.style!.fontSize, 24);
+        expect(nameText.maxLines, isNull);
+        expect(nameText.overflow, isNot(TextOverflow.ellipsis));
+        final paragraph = t.renderObject<RenderParagraph>(fullName);
+        expect(paragraph.didExceedMaxLines, isFalse);
         expect(t.takeException(), isNull);
         if (const bool.fromEnvironment('ZYRA_LOCK13_V3_CAPTURE')) {
           final name = basic

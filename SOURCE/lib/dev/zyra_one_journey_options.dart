@@ -77,7 +77,7 @@ class ZyraConceptJourneyOptions extends StatelessWidget {
                       text: entry.$3,
                       style: DefaultTextStyle.of(
                         context,
-                      ).style.merge(ZyraText.button(size: 13)),
+                      ).style.merge(ZyraText.mainText()),
                     ),
                     textDirection: Directionality.of(context),
                     textScaler: MediaQuery.textScalerOf(context),
@@ -305,14 +305,16 @@ class ZyraConceptJourneyOptions extends StatelessWidget {
               child: Icon(
                 icon,
                 size: 18,
-                color: option == ZyraConceptJourneyOption.end
+                color:
+                    option == ZyraConceptJourneyOption.end ||
+                        option == ZyraConceptJourneyOption.report
                     ? ZyraColors.destructive
                     : locked
                     ? ZyraColors.ink(.42)
                     : ZyraColors.foreground,
               ),
             ),
-            subtitle: Text(explanation, style: ZyraText.subtext(size: 10.5)),
+            subtitle: Text(explanation, style: ZyraText.helper()),
             trailing: Icon(
               locked ? Icons.lock_outline : Icons.chevron_right,
               key: locked
@@ -451,7 +453,9 @@ Widget _journeyOptionRow({
               Icon(
                 icon,
                 size: 20,
-                color: option == ZyraConceptJourneyOption.end
+                color:
+                    option == ZyraConceptJourneyOption.end ||
+                        option == ZyraConceptJourneyOption.report
                     ? ZyraColors.destructive
                     : locked
                     ? ZyraColors.ink(.4)
@@ -468,7 +472,9 @@ Widget _journeyOptionRow({
                 child: Icon(
                   icon,
                   size: 18,
-                  color: option == ZyraConceptJourneyOption.end
+                  color:
+                      option == ZyraConceptJourneyOption.end ||
+                          option == ZyraConceptJourneyOption.report
                       ? ZyraColors.destructive
                       : locked
                       ? ZyraColors.ink(.42)
@@ -483,11 +489,11 @@ Widget _journeyOptionRow({
                 children: [
                   Text(
                     title,
-                    style: ZyraText.button(
-                      size: lockedPage ? 15 : 13,
+                    style: ZyraText.mainText(
                       color:
                           option == ZyraConceptJourneyOption.end ||
-                              option == ZyraConceptJourneyOption.report
+                              (!lockedPage &&
+                                  option == ZyraConceptJourneyOption.report)
                           ? ZyraColors.dangerText
                           : locked
                           ? ZyraColors.ink(.5)
@@ -496,7 +502,7 @@ Widget _journeyOptionRow({
                   ),
                   if (!inline) ...[
                     const SizedBox(height: 3),
-                    Text(explanation, style: ZyraText.subtext(size: 10.5)),
+                    Text(explanation, style: ZyraText.helper()),
                   ],
                 ],
               ),

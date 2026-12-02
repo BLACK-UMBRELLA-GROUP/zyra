@@ -88,7 +88,7 @@ void publicIdentity(WidgetTester t, String id, String name) {
     expect(find.text('ONE'), findsNothing);
   }
   final text = t.widget<Text>(find.text(name));
-  expect(text.style!.fontSize, compact ? 24 : 28);
+  expect(text.style!.fontSize, 28);
   expect(text.textAlign, compact ? TextAlign.start : TextAlign.center);
   expect(
     find.descendant(of: avatar, matching: find.byType(Image)),

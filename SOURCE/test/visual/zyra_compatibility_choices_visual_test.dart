@@ -1,3 +1,4 @@
+import '../support/lock52_card_navigation_driver.dart';
 // Review-only fixed fictional compatibility UI, never real answers or spending.
 import 'dart:io';
 import 'dart:ui' as ui;
@@ -261,7 +262,7 @@ void main() {
       findsOneWidget,
     );
     await tester.ensureVisible(
-      find.byKey(const ValueKey('draft_compatibility_score_next')),
+      find.byKey(const ValueKey('draft_compatibility_score_dot_target_1')),
     );
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
@@ -289,7 +290,7 @@ void main() {
       await _frame(tester, 'score_halo_${compact ? 'compact200' : 'overall'}');
       if (compact) {
         await tester.ensureVisible(
-          find.byKey(const ValueKey('draft_compatibility_score_next')),
+          find.byKey(const ValueKey('draft_compatibility_score_dot_target_1')),
         );
         await tester.pumpAndSettle();
         await _frame(tester, 'score_halo_compact200_navigation');
@@ -299,23 +300,14 @@ void main() {
         await tester.pumpAndSettle();
         await _frame(tester, 'score_halo_compact200_score');
         final next = find.byKey(
-          const ValueKey('draft_compatibility_score_next'),
+          const ValueKey('draft_compatibility_score_dot_target_1'),
         );
         await tester.ensureVisible(next);
         await tester.pumpAndSettle();
         expect(next.hitTestable(), findsOneWidget);
         await tester.tap(next);
         await tester.pumpAndSettle();
-        expect(
-          tester
-              .widget<Text>(
-                find.byKey(
-                  const ValueKey('draft_compatibility_score_position'),
-                ),
-              )
-              .data,
-          '2 / 2',
-        );
+        expect(compatibilityPageDots(tester).index, 1);
         await tester.ensureVisible(
           find.byKey(const ValueKey('draft_compatibility_score_title_1')),
         );

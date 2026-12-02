@@ -13,6 +13,7 @@ import '../models/journey_bio.dart';
 import '../services/zyra_onboarding_answers_service.dart';
 import '../state/app_state.dart';
 import '../theme/zyra_colors.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_preview_spacing.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_pull_down_back_scope.dart';
@@ -24,7 +25,7 @@ void showZyraPreferenceToast(BuildContext context, String text) {
     content: Text(
       text,
       textAlign: TextAlign.center,
-      style: ZyraText.subtext(size: 12.5, color: const Color(0xFFFFFFFE)),
+      style: ZyraText.subtext(size: 13, color: const Color(0xFFFFFFFE)),
     ),
     duration: const Duration(milliseconds: 1700),
     backgroundColor: const Color(0xF02B2420),
@@ -879,7 +880,7 @@ class _CompatibilityEditorScreenState extends State<CompatibilityEditorScreen> {
           alignment: Alignment.centerLeft,
           child: Text(
             kind.description,
-            style: ZyraText.subtext(size: 12.5, color: ZyraColors.ink(0.56)),
+            style: ZyraText.subtext(size: 13, color: ZyraColors.ink(0.56)),
           ),
         ),
       ),
@@ -968,7 +969,7 @@ class _CompatibilityEditorScreenState extends State<CompatibilityEditorScreen> {
                   ? BackButton(onPressed: ZyraTapFeedback.onTap(context, _back))
                   : null,
               title: ZyraDeveloperTitle(
-                child: Text(kind.label, style: ZyraText.heading(size: 17)),
+                child: Text(kind.label, style: ZyraText.pageTitle()),
               ),
               iconTheme: IconThemeData(color: ZyraColors.ink(0.70)),
             ),
@@ -1134,7 +1135,7 @@ class _AnswerQuestionEditorState extends State<_AnswerQuestionEditor> {
       physics: const ScrollPhysics(),
       padding: const EdgeInsets.fromLTRB(20, 16, 20, 110),
       children: [
-        Text(widget.question.prompt, style: ZyraText.heading(size: 21)),
+        Text(widget.question.prompt, style: ZyraText.smallTitle()),
         const SizedBox(height: 20),
         GenericSelectQuestionScreen(
           key: ValueKey('answer-options-${widget.question.responseKey}'),
@@ -1366,10 +1367,7 @@ class _PreferenceCategoryEditorState extends State<_PreferenceCategoryEditor> {
                 padding: EdgeInsets.fromLTRB(2, isSetup ? 2 : 14, 2, 8),
                 child: Text(
                   isSetup ? 'FROM YOUR PROFILE SET-UP' : 'PARTNER PREFERENCES',
-                  style: ZyraText.subtext(
-                    size: 11,
-                    color: isSetup ? _quickCheckInk : null,
-                  ).copyWith(letterSpacing: 1.2),
+                  style: ZyraText.label(),
                 ),
               ),
               door,
@@ -1552,7 +1550,7 @@ class _PreferenceQuestionEditorState extends State<_PreferenceQuestionEditor> {
             ),
             const SizedBox(height: 16),
           ],
-          Text(widget.question.prompt, style: ZyraText.heading(size: 21)),
+          Text(widget.question.prompt, style: ZyraText.smallTitle()),
           const SizedBox(height: 20),
           TrafficLightQuestionScreen(
             key: ValueKey('edit-preference-${widget.question.responseKey}'),
@@ -1632,12 +1630,12 @@ class _HardRequirementsEditor extends StatelessWidget {
                 color: ZyraColors.ink(0.42),
               ),
               const SizedBox(height: 14),
-              Text('No hard requirements', style: ZyraText.heading(size: 18)),
+              Text('No hard requirements', style: ZyraText.smallTitle()),
               const SizedBox(height: 8),
               Text(
                 'First mark an answer Not for me in Partner preferences. You can then decide here whether it must block an introduction.',
                 textAlign: TextAlign.center,
-                style: ZyraText.subtext(size: 12.5),
+                style: ZyraText.subtext(size: 13),
               ),
             ],
           ),
@@ -1718,7 +1716,7 @@ class _HardQuestionCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(question.prompt, style: ZyraText.body(size: 13.5)),
+          Text(question.prompt, style: ZyraText.mainText()),
           const SizedBox(height: 12),
           for (final option in redOptions)
             InkWell(
@@ -1741,7 +1739,7 @@ class _HardQuestionCard extends StatelessWidget {
                     ),
                     const SizedBox(width: 10),
                     Expanded(
-                      child: Text(option, style: ZyraText.subtext(size: 12.5)),
+                      child: Text(option, style: ZyraText.subtext(size: 13)),
                     ),
                   ],
                 ),
@@ -1771,24 +1769,18 @@ class _QuickCheckCard extends StatelessWidget {
     padding: const EdgeInsets.all(16),
     decoration: BoxDecoration(
       color: ZyraColors.cardSurface,
-      borderRadius: BorderRadius.circular(18),
+      borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
       border: Border.all(color: ZyraColors.surfaceBorder),
       boxShadow: ZyraColors.cardShadows,
     ),
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(
-          'QUICK CHECK',
-          style: ZyraText.subtext(
-            size: 11,
-            color: _quickCheckInk,
-          ).copyWith(letterSpacing: 1.2),
-        ),
+        Text('QUICK CHECK', style: ZyraText.label()),
         const SizedBox(height: 6),
         Text(
           '$count ${count == 1 ? 'answer' : 'answers'} to check',
-          style: ZyraText.heading(size: 17),
+          style: ZyraText.smallTitle(),
         ),
         if (!hasMissing) ...[
           const SizedBox(height: 4),
@@ -1799,7 +1791,7 @@ class _QuickCheckCard extends StatelessWidget {
                 TextSpan(
                   text: '“Open to this”',
                   style: ZyraText.subtext(
-                    size: 12.5,
+                    size: 13,
                   ).copyWith(fontWeight: FontWeight.w500),
                 ),
                 const TextSpan(
@@ -1808,16 +1800,16 @@ class _QuickCheckCard extends StatelessWidget {
                 ),
               ],
             ),
-            style: ZyraText.subtext(size: 12.5),
+            style: ZyraText.subtext(size: 13),
           ),
         ],
         const SizedBox(height: 12),
         FilledButton(
           key: const ValueKey('partner-preferences-check-now'),
           onPressed: ZyraTapFeedback.onTap(context, onCheck),
-          style: ZyraButtonStyle.defaultStyle(
+          style: ZyraButtonStyle.inCard(
             FilledButton.styleFrom(
-              fixedSize: const Size.fromHeight(44),
+              minimumSize: const Size.fromHeight(46),
               tapTargetSize: MaterialTapTargetSize.shrinkWrap,
               backgroundColor: ZyraColors.ivoryTop,
               foregroundColor: ZyraColors.espresso,
@@ -1882,7 +1874,7 @@ class _LightMeaning extends StatelessWidget {
         decoration: BoxDecoration(color: color, shape: BoxShape.circle),
       ),
       const SizedBox(height: 6),
-      Text(label, style: ZyraText.subtext(size: 10.5)),
+      Text(label, style: ZyraText.detail()),
     ],
   );
 }
@@ -1936,7 +1928,7 @@ class _CategoryDoor extends StatelessWidget {
                                 TextSpan(
                                   text: '$toCheck to check',
                                   style: ZyraText.subtext(
-                                    size: 11.5,
+                                    size: 12,
                                     color: _quickCheckInk,
                                   ),
                                 ),
@@ -1947,7 +1939,7 @@ class _CategoryDoor extends StatelessWidget {
                               ),
                             ],
                           ),
-                          style: ZyraText.subtext(size: 11.5),
+                          style: ZyraText.detail(),
                         ),
                       ],
                     ),
@@ -1988,15 +1980,15 @@ class _QuestionDoor extends StatelessWidget {
       radius: 16,
       child: Material(
         color: ZyraColors.cardSurface,
-        borderRadius: BorderRadius.circular(15),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
         child: Ink(
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(15),
+            borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
             border: Border.all(color: ZyraColors.surfaceBorder),
           ),
           child: InkWell(
             onTap: ZyraTapFeedback.onTap(context, onTap),
-            borderRadius: BorderRadius.circular(15),
+            borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
             child: Padding(
               padding: const EdgeInsets.all(14),
               child: Row(
@@ -2005,14 +1997,14 @@ class _QuestionDoor extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(question, style: ZyraText.body(size: 13.5)),
+                        Text(question, style: ZyraText.mainText()),
                         const SizedBox(height: 6),
                         Text(
                           value,
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
                           style: ZyraText.subtext(
-                            size: 11.5,
+                            size: 12,
                             color: needsCheck
                                 ? _quickCheckInk
                                 : value == 'Not answered'
@@ -2107,7 +2099,7 @@ class _EditorScaffold extends StatelessWidget {
                     )
                   : null,
               title: ZyraDeveloperTitle(
-                child: Text(title, style: ZyraText.heading(size: 17)),
+                child: Text(title, style: ZyraText.pageTitle()),
               ),
               iconTheme: IconThemeData(color: ZyraColors.ink(0.70)),
             ),
@@ -2174,7 +2166,7 @@ class _BottomSave extends StatelessWidget {
           gold: true,
           child: FilledButton(
             key: const ValueKey('question-save'),
-            style: ZyraButtonStyle.defaultStyle(
+            style: ZyraButtonStyle.main(
               FilledButton.styleFrom(
                 backgroundColor: ZyraColors.ivoryTop,
                 foregroundColor: ZyraColors.espresso,
@@ -2186,9 +2178,7 @@ class _BottomSave extends StatelessWidget {
             ),
             child: Text(
               'Use this answer',
-              style: TextStyle(
-                color: enabled ? ZyraColors.espresso : ZyraColors.secondaryText,
-              ),
+              style: ZyraText.button(size: 14, color: ZyraColors.espresso),
             ),
           ),
         ),

@@ -206,14 +206,14 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
               child: Text(
                 label,
                 textAlign: TextAlign.center,
-                style: ZyraText.body(
+                style: ZyraText.button(
                   size: outline ? 13 : 14,
                   color:
                       color ??
                       (filled
                           ? ZyraColors.luxuryDarkPurple
                           : ZyraColors.goldText),
-                ).copyWith(fontWeight: FontWeight.w400),
+                ),
               ),
             ),
           ),
@@ -241,13 +241,13 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
               Text(
                 'More Journeys come with Seeker One',
                 textAlign: TextAlign.center,
-                style: ZyraText.body(size: 14),
+                style: ZyraText.mainText(),
               ),
               const SizedBox(height: 4),
               Text(
                 'Up to 3 at once.',
                 textAlign: TextAlign.center,
-                style: ZyraText.subtext(size: 12, color: ZyraColors.ink(.65)),
+                style: ZyraText.helper(color: ZyraColors.ink(.65)),
               ),
               const SizedBox(height: 8),
               _button(
@@ -304,58 +304,60 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
     ),
   );
 
-  Widget _freePlace(
-    bool Function() current, {
-    int page = 0,
-  }) => _DashedJourneySurface(
-    key: ValueKey('journey_tab_free_$page'),
-    freePlace: true,
-    child: Material(
-      color: Colors.transparent,
-      child: InkWell(
-        key: const ValueKey('journey_tab_browse'),
-        borderRadius: BorderRadius.circular(22),
-        onTap: ZyraTapFeedback.onTap(context, widget.onBrowse, canAct: current),
-        child: Padding(
-          padding: const EdgeInsets.all(14),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              CustomPaint(
-                painter: _JourneyDashedBorder(
-                  color: ZyraColors.journeyGold.withValues(alpha: .6),
-                  radius: 32,
-                  strokeWidth: 1.5,
-                ),
-                child: SizedBox.square(
-                  dimension: 64,
-                  child: Center(
-                    child: Icon(
-                      Icons.add,
-                      size: 26,
-                      color: ZyraColors.journeyGold,
+  Widget _freePlace(bool Function() current, {int page = 0}) =>
+      _DashedJourneySurface(
+        key: ValueKey('journey_tab_free_$page'),
+        freePlace: true,
+        child: Material(
+          color: Colors.transparent,
+          child: InkWell(
+            key: const ValueKey('journey_tab_browse'),
+            borderRadius: BorderRadius.circular(22),
+            onTap: ZyraTapFeedback.onTap(
+              context,
+              widget.onBrowse,
+              canAct: current,
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(14),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  CustomPaint(
+                    painter: _JourneyDashedBorder(
+                      color: ZyraColors.journeyGold.withValues(alpha: .6),
+                      radius: 32,
+                      strokeWidth: 1.5,
+                    ),
+                    child: SizedBox.square(
+                      dimension: 64,
+                      child: Center(
+                        child: Icon(
+                          Icons.add,
+                          size: 26,
+                          color: ZyraColors.journeyGold,
+                        ),
+                      ),
                     ),
                   ),
-                ),
+                  const SizedBox(height: 8),
+                  Text(
+                    'Free place',
+                    textAlign: TextAlign.center,
+                    style: ZyraText.smallTitle(),
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    'Find someone in Profiles',
+                    textAlign: TextAlign.center,
+                    style: ZyraText.helper(color: ZyraColors.secondaryText),
+                  ),
+                ],
               ),
-              const SizedBox(height: 8),
-              Text(
-                'Free place',
-                textAlign: TextAlign.center,
-                style: ZyraText.heading(size: 18),
-              ),
-              const SizedBox(height: 8),
-              Text(
-                'Find someone in Profiles',
-                textAlign: TextAlign.center,
-                style: ZyraText.body(size: 12, color: ZyraColors.secondaryText),
-              ),
-            ],
+            ),
           ),
         ),
-      ),
-    ),
-  );
+      );
 
   Widget _continueButton(ZyraJourneyTabCard card, bool Function() current) =>
       zyraProfilesPill(
@@ -377,12 +379,12 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
     children: [
       const ZyraJourneyIcon(size: 64, color: ZyraColors.secondaryText),
       const SizedBox(height: 12),
-      Text('User not found', style: ZyraText.heading(size: 24)),
+      Text('User not found', style: ZyraText.smallTitle()),
       const SizedBox(height: 8),
       Text(
         'This Journey place is retained. The profile and conversation are unavailable.',
         textAlign: TextAlign.center,
-        style: ZyraText.body(color: ZyraColors.secondaryText),
+        style: ZyraText.helper(color: ZyraColors.secondaryText),
       ),
       if (widget.onEndUnavailable != null) ...[
         const SizedBox(height: 12),
@@ -560,10 +562,7 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
   }
 }
 
-TextStyle get _journeyCaps => ZyraText.body(
-  size: 11,
-  color: ZyraColors.goldText,
-).copyWith(letterSpacing: 1.2);
+TextStyle get _journeyCaps => ZyraText.label(color: ZyraColors.goldText);
 
 BoxDecoration get _journeyTileDecoration => BoxDecoration(
   color: ZyraColors.cardSurface,
@@ -773,7 +772,7 @@ class _JourneyName extends StatelessWidget {
       _journeyWords(
         context,
         card.displayName,
-        ZyraText.heading(size: compact ? 24 : 28).copyWith(height: 1.15),
+        ZyraText.title(),
         width,
         align: compact ? TextAlign.start : TextAlign.center,
       ),
@@ -819,12 +818,10 @@ class _JourneyTile extends StatelessWidget {
   final String label, value;
   final double width;
 
-  static TextStyle get labelStyle => ZyraText.body(
-    size: 11,
-    color: ZyraColors.secondaryText,
-  ).copyWith(letterSpacing: 1);
+  static TextStyle get labelStyle =>
+      ZyraText.label(color: ZyraColors.secondaryText);
   static TextStyle get valueStyle =>
-      ZyraText.body(size: 15, color: ZyraColors.espresso).copyWith(height: 1.3);
+      ZyraText.helper(color: ZyraColors.espresso).copyWith(height: 1.3);
 
   @override
   Widget build(BuildContext context) => Container(
@@ -922,7 +919,7 @@ class ZyraJourneyProfilesCard extends StatelessWidget {
             zyraCardTextHeight(
               context,
               card.displayName,
-              ZyraText.heading(size: 28).copyWith(height: 1.15),
+              ZyraText.title(),
               width,
             ) +
             (card.seekerOne ? 7 + zyraCardOneHeight(context) : 0) +

@@ -43,8 +43,8 @@ class OnboardingPreviewStyle extends InheritedWidget {
 
   bool get centered => true;
   bool get spacious => true;
-  double get titleSize => 29;
-  double get cardRadiusValue => 30;
+  double get titleSize => 28;
+  double get cardRadiusValue => 20;
   BorderRadius get cardRadius => BorderRadius.circular(cardRadiusValue);
   double get buttonRadius => 999;
   double get cardVerticalPadding => 21;
@@ -64,7 +64,7 @@ class OnboardingPreviewStyle extends InheritedWidget {
     );
   }
 
-  ButtonStyle get primaryButtonStyle => ZyraButtonStyle.defaultStyle(
+  ButtonStyle get primaryButtonStyle => ZyraButtonStyle.main(
     FilledButton.styleFrom(
       backgroundColor: ZyraColors.ivoryTop,
       foregroundColor: ZyraColors.luxuryDarkPurple,

@@ -1,3 +1,4 @@
+import 'support/lock52_card_navigation_driver.dart';
 // Display fixtures only. No SDK, service, payment, scoring or disclosure grant.
 import 'dart:io';
 
@@ -93,30 +94,28 @@ Future<void> _mount(WidgetTester tester, {bool compact = false}) async {
 
 void _expectPage(WidgetTester tester, int index) {
   expect(find.text('Swipe left or right to explore'), findsNothing);
+  expect(compatibilityPageDots(tester).index, index);
   expect(
-    tester
-        .widget<Text>(
-          find.byKey(const ValueKey('draft_compatibility_score_position')),
-        )
-        .data,
-    '${index + 1} / 2',
+    find.byKey(const ValueKey('draft_compatibility_score_position')),
+    findsNothing,
   );
+  expect(find.byKey(_previous), findsNothing);
+  expect(find.byKey(_next), findsNothing);
   final title = find.byKey(ValueKey('draft_compatibility_score_title_$index'));
   expect(
     tester.widget<Text>(title).data,
     index == 0 ? 'OVERALL COMPATIBILITY' : _names[index],
   );
-  final counter = tester.widget<Text>(
-    find.byKey(const ValueKey('draft_compatibility_score_position')),
-  );
-  expect(counter.semanticsLabel, 'Page ${index + 1} of 2: ${_names[index]}');
-  for (final (key, label) in [
-    (_previous, 'Previous page'),
-    (_next, 'Next page'),
-  ]) {
-    final arrow = tester.widget<IconButton>(find.byKey(key));
-    expect(arrow.onPressed, isNotNull);
-    expect(arrow.tooltip, label);
+  final dots = compatibilityPageDots(tester);
+  expect(dots.count, 2);
+  expect(dots.onSelected, isNotNull);
+  expect(dots.exposeSemanticAction, isTrue);
+  for (var page = 0; page < 2; page++) {
+    final dot = find.byKey(
+      ValueKey('draft_compatibility_score_dot_target_$page'),
+    );
+    expect(tester.widget<GestureDetector>(dot).onTap, isNotNull);
+    expect(dots.itemLabel!(page), 'Show ${_names[page]}');
   }
   expect(
     find.byKey(
@@ -125,14 +124,6 @@ void _expectPage(WidgetTester tester, int index) {
           : _areaPage,
     ),
     findsOneWidget,
-  );
-  expect(
-    tester.getSize(find.byKey(_previous)).shortestSide,
-    greaterThanOrEqualTo(44),
-  );
-  expect(
-    tester.getSize(find.byKey(_next)).shortestSide,
-    greaterThanOrEqualTo(44),
   );
 }
 
@@ -198,7 +189,7 @@ void main() {
     expect(score.data, '83%');
     expect(score.semanticsLabel, contains('with Sara Noor,'));
     expect(find.text('You and Sara Noor'), findsOneWidget);
-    await tester.tap(find.byKey(_next));
+    await tapCompatibilityOtherPage(tester);
     await tester.pumpAndSettle();
     _expectPage(tester, 1);
     _expectValues(1);
@@ -236,10 +227,10 @@ void main() {
       ),
       findsNothing,
     );
-    await tester.tap(find.byKey(_next));
+    await tapCompatibilityOtherPage(tester);
     await tester.pumpAndSettle();
     _expectPage(tester, 0);
-    await tester.tap(find.byKey(_previous));
+    await tapCompatibilityOtherPage(tester);
     await tester.pumpAndSettle();
     _expectPage(tester, 1);
   });
@@ -249,7 +240,7 @@ void main() {
   ) async {
     await _mount(tester);
     await tester.pumpWidget(_app(synthetic: false));
-    await tester.tap(find.byKey(_next));
+    await tapCompatibilityOtherPage(tester);
     await tester.pumpAndSettle();
     _expectValues(1);
     expect(find.text('Not enough answers'), findsNWidgets(12));
@@ -283,7 +274,7 @@ void main() {
           findsNothing,
         );
         if (index == 0) {
-          await tester.tap(find.byKey(_next));
+          await tapCompatibilityOtherPage(tester);
           await tester.pumpAndSettle();
         }
       }
@@ -361,7 +352,7 @@ void main() {
       expect(portraits.last.initial, 'C');
       expect(find.text('Y. Ahmed'), findsNothing);
       expect(find.byType(Image), findsNothing);
-      await tester.tap(find.byKey(_next));
+      await tapCompatibilityOtherPage(tester);
       await tester.pumpAndSettle();
       expect(find.text('Every area'), findsOneWidget);
       expect(find.text('Strong'), findsOneWidget);
@@ -418,7 +409,7 @@ void main() {
         findsOneWidget,
       );
       expect(find.text('Strong'), findsOneWidget);
-      await tester.tap(find.byKey(_next));
+      await tapCompatibilityOtherPage(tester);
       await tester.pumpAndSettle();
       expect(
         find.text('How you and Current line up, area by area.'),
@@ -451,7 +442,7 @@ void main() {
       expect(find.text('STRONGEST AREAS'), findsNothing);
       expect(find.text('Strong'), findsNothing);
       expect(find.textContaining('Demo'), findsNothing);
-      await tester.tap(find.byKey(_next));
+      await tapCompatibilityOtherPage(tester);
       await tester.pumpAndSettle();
       expect(find.text('Locked'), findsNWidgets(12));
       expect(find.text('Strong'), findsNothing);
@@ -492,7 +483,7 @@ void main() {
         expect(find.bySemanticsLabel('Page 1 of 2: Overall'), findsOneWidget);
         _expectValues(0);
       }
-      await tester.tap(find.byKey(_next));
+      await tapCompatibilityOtherPage(tester);
       await tester.pumpAndSettle();
       _expectPage(tester, 1);
     } finally {
@@ -500,26 +491,26 @@ void main() {
     }
   });
 
-  testWidgets('a second arrow during a wrap continues to the adjacent page', (
+  testWidgets('a different dot during animation returns to its named page', (
     tester,
   ) async {
     await _mount(tester);
     await tester.pumpWidget(_app(disableAnimations: false));
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(_previous));
+    await tapCompatibilityOtherPage(tester, settle: false);
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 100));
-    await tester.tap(find.byKey(_previous));
+    await tapCompatibilityOtherPage(tester, settle: false);
     await tester.pumpAndSettle();
     _expectPage(tester, 0);
     for (final index in [1, 0, 1]) {
-      await tester.tap(find.byKey(_next));
+      await tapCompatibilityOtherPage(tester);
       await tester.pumpAndSettle();
       _expectPage(tester, index);
     }
   });
 
-  testWidgets('animated wraps travel one adjacent page in either direction', (
+  testWidgets('dot selections animate one adjacent page in either direction', (
     tester,
   ) async {
     await _mount(tester);
@@ -527,8 +518,8 @@ void main() {
     await tester.pumpAndSettle();
     final controller = tester.widget<PageView>(find.byKey(_pager)).controller!;
     for (final (arrow, direction, destination) in [
-      (_previous, -1, 1),
-      (_next, 1, 0),
+      (const ValueKey('draft_compatibility_score_dot_target_1'), 1, 1),
+      (const ValueKey('draft_compatibility_score_dot_target_0'), -1, 0),
     ]) {
       final start = controller.page!;
       await tester.tap(find.byKey(arrow));
@@ -549,7 +540,7 @@ void main() {
       await tester.pumpWidget(
         _app(disableAnimations: false, accessibleNavigation: true),
       );
-      await tester.tap(find.byKey(_previous));
+      await tapCompatibilityOtherPage(tester);
       await tester.pump();
       _expectPage(tester, 1);
       await tester.pumpWidget(_app(personName: 'Aisha'));
@@ -558,8 +549,76 @@ void main() {
     },
   );
 
+  testWidgets('dot keyboard Enter and Space navigate with one haptic', (
+    tester,
+  ) async {
+    final pulses = <Object?>[];
+    ZyraInteractionStyle.selectHapticLevel(ZyraHapticLevel.medium);
+    TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+        .setMockMethodCallHandler(SystemChannels.platform, (call) async {
+          if (call.method == 'HapticFeedback.vibrate') {
+            pulses.add(call.arguments);
+          }
+          return null;
+        });
+    addTearDown(() {
+      ZyraInteractionStyle.restoreDefaults();
+      TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+          .setMockMethodCallHandler(SystemChannels.platform, null);
+    });
+    await _mount(tester);
+    final second = find.byKey(
+      const ValueKey('draft_compatibility_score_dot_target_1'),
+    );
+    final focus = Focus.of(tester.element(second));
+    expect(focus.canRequestFocus, isTrue);
+    focus.requestFocus();
+    await tester.pump();
+    expect(focus.hasPrimaryFocus, isTrue);
+    await tester.sendKeyEvent(LogicalKeyboardKey.enter);
+    await tester.pumpAndSettle();
+    _expectPage(tester, 1);
+    expect(pulses, ['HapticFeedbackType.mediumImpact']);
+    pulses.clear();
+    Focus.of(
+      tester.element(
+        find.byKey(const ValueKey('draft_compatibility_score_dot_target_0')),
+      ),
+    ).requestFocus();
+    await tester.pump();
+    await tester.sendKeyEvent(LogicalKeyboardKey.space);
+    await tester.pumpAndSettle();
+    _expectPage(tester, 0);
+    expect(pulses, ['HapticFeedbackType.mediumImpact']);
+  });
+
+  testWidgets('retained dot keyboard action rejects a replaced reader', (
+    tester,
+  ) async {
+    await _mount(tester);
+    final second = find.byKey(
+      const ValueKey('draft_compatibility_score_dot_target_1'),
+    );
+    final target = tester.widget<FocusableActionDetector>(
+      find
+          .ancestor(of: second, matching: find.byType(FocusableActionDetector))
+          .first,
+    );
+    final stale = target.actions![ActivateIntent] as Action<ActivateIntent>;
+    await tester.pumpWidget(_app(personName: 'Aisha'));
+    await tester.pumpAndSettle();
+    const ActionDispatcher().invokeAction(stale, const ActivateIntent());
+    await tester.pumpAndSettle();
+    _expectPage(tester, 0);
+    Focus.of(tester.element(second)).requestFocus();
+    await tester.pump();
+    await tester.sendKeyEvent(LogicalKeyboardKey.space);
+    await tester.pumpAndSettle();
+    _expectPage(tester, 1);
+  });
+
   testWidgets(
-    'wrap arrows emit one selected haptic; swipes and Off stay silent',
+    'dot buttons emit one selected haptic; swipes and Off stay silent',
     (tester) async {
       final pulses = <Object?>[];
       ZyraInteractionStyle.selectHapticLevel(ZyraHapticLevel.medium);
@@ -576,12 +635,12 @@ void main() {
             .setMockMethodCallHandler(SystemChannels.platform, null);
       });
       await _mount(tester);
-      await tester.tap(find.byKey(_previous));
+      await tapCompatibilityOtherPage(tester);
       await tester.pumpAndSettle();
       _expectPage(tester, 1);
       expect(pulses, ['HapticFeedbackType.mediumImpact']);
       pulses.clear();
-      await tester.tap(find.byKey(_next));
+      await tapCompatibilityOtherPage(tester);
       await tester.pumpAndSettle();
       _expectPage(tester, 0);
       expect(pulses, ['HapticFeedbackType.mediumImpact']);
@@ -591,7 +650,7 @@ void main() {
       _expectPage(tester, 1);
       expect(pulses, isEmpty);
       ZyraInteractionStyle.selectHapticLevel(ZyraHapticLevel.off);
-      await tester.tap(find.byKey(_next));
+      await tapCompatibilityOtherPage(tester);
       await tester.pumpAndSettle();
       _expectPage(tester, 0);
       expect(pulses, isEmpty);
@@ -602,7 +661,7 @@ void main() {
     tester,
   ) async {
     await _mount(tester);
-    await tester.tap(find.byKey(_next));
+    await tapCompatibilityOtherPage(tester);
     await tester.pumpAndSettle();
     _expectPage(tester, 1);
     for (var rebuild = 0; rebuild < 3; rebuild++) {
@@ -617,7 +676,7 @@ void main() {
     tester,
   ) async {
     await _mount(tester);
-    await tester.tap(find.byKey(_next));
+    await tapCompatibilityOtherPage(tester);
     await tester.pumpAndSettle();
     _expectPage(tester, 1);
     await tester.pumpWidget(_app(personName: 'Aisha'));
@@ -631,7 +690,7 @@ void main() {
           .semanticsLabel,
       contains('with Aisha,'),
     );
-    await tester.tap(find.byKey(_next));
+    await tapCompatibilityOtherPage(tester);
     await tester.pumpAndSettle();
     _expectPage(tester, 1);
     await tester.pumpWidget(_app(personName: 'Aisha', overallScore: 100));
@@ -668,7 +727,7 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(_next));
+    await tapCompatibilityOtherPage(tester);
     await tester.pumpAndSettle();
     _expectPage(tester, 1);
     visible.value = false;

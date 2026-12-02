@@ -1,3 +1,5 @@
+import 'support/zyra_natural_scroll_expectation.dart';
+import 'support/lock52_card_navigation_driver.dart';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
@@ -41,7 +43,7 @@ Future<void> _mount(
       theme: ThemeData.dark(),
       builder: (context, child) => MediaQuery(
         data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           disableAnimations: reducedMotion,
           accessibleNavigation: accessibleNavigation,
           boldText: boldText,
@@ -171,14 +173,7 @@ void _expectRevealed(WidgetTester tester, {String person = 'Sara'}) {
     find.byKey(const ValueKey('draft_compatibility_score_artwork_halo_0')),
     findsOneWidget,
   );
-  expect(
-    tester
-        .widget<Text>(
-          find.byKey(const ValueKey('draft_compatibility_score_position')),
-        )
-        .data,
-    '1 / 2',
-  );
+  expect(compatibilityPageDots(tester).index, 0);
 }
 
 void _expectInsideWidth(WidgetTester tester, double width) {
@@ -362,12 +357,12 @@ void main() {
         expect(find.bySemanticsLabel('Page 1 of 2: Overall'), findsOneWidget);
         expect(
           tester
-              .widget<IconButton>(
+              .widget<GestureDetector>(
                 find.byKey(
-                  const ValueKey('draft_compatibility_score_previous'),
+                  const ValueKey('draft_compatibility_score_dot_target_0'),
                 ),
               )
-              .onPressed,
+              .onTap,
           isNotNull,
         );
         _expectInsideWidth(tester, 393);
@@ -414,8 +409,9 @@ void main() {
       addTearDown(tester.view.resetDevicePixelRatio);
       await _mount(tester, revealed: true);
       expect(find.byKey(_pages), findsOneWidget);
-      await _tap(tester, const ValueKey('draft_compatibility_score_next'));
-      expect(find.text('2 / 2'), findsOneWidget);
+      await tapCompatibilityOtherPage(tester);
+      await tester.pumpAndSettle();
+      expect(compatibilityPageDots(tester).index, 1);
       expect(find.text('Every area'), findsOneWidget);
       expect(find.textContaining('%'), findsNothing);
       for (final area in ZyraCompatibilityArea.values) {
@@ -443,17 +439,10 @@ void main() {
       );
       _expectRevealed(tester);
       await tester.tap(
-        find.byKey(const ValueKey('draft_compatibility_score_next')),
+        find.byKey(const ValueKey('draft_compatibility_score_dot_target_1')),
       );
       await tester.pump();
-      expect(
-        tester
-            .widget<Text>(
-              find.byKey(const ValueKey('draft_compatibility_score_position')),
-            )
-            .data,
-        '2 / 2',
-      );
+      expect(compatibilityPageDots(tester).index, 1);
       expect(find.text('Revealing'), findsNothing);
     });
   }
@@ -464,7 +453,8 @@ void main() {
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
     await _mount(tester, revealed: true, name: 'Sara');
-    await _tap(tester, const ValueKey('draft_compatibility_score_next'));
+    await tapCompatibilityOtherPage(tester);
+    await tester.pumpAndSettle();
     await _mount(tester, name: 'Aisha');
     expect(find.text('Compatibility score'), findsOneWidget);
     expect(find.text('You and Aisha'), findsOneWidget);
@@ -486,14 +476,6 @@ void main() {
       await _mount(tester, viewport: size, onUnlock: () {});
       _expectLocked(tester, 1);
       _expectInsideWidth(tester, size.width);
-      final scroll = tester
-          .state<ScrollableState>(
-            find.descendant(
-              of: find.byKey(_viewport),
-              matching: find.byType(Scrollable),
-            ),
-          )
-          .position;
       final header = find
           .ancestor(
             of: find.text('Compatibility score'),
@@ -513,9 +495,26 @@ void main() {
           tester.getRect(find.byKey(_card)).bottom;
       expect(lowerGap, greaterThanOrEqualTo(7.99));
       if (size.width == 430) expect(upperGap, closeTo(40, .01));
-      if (size.width != 375) {
-        expect(scroll.maxScrollExtent, closeTo(0, .5));
-      } else {
+      final reading = find.descendant(
+        of: find.byKey(_viewport),
+        matching: find.byType(Scrollable),
+      );
+      expectZyraNaturalScrollExtent(tester, reading);
+      await expectZyraReadingTextReachable(
+        tester,
+        find.byKey(_viewport),
+        reading,
+      );
+      for (final target in [
+        find.text('+ 6 more areas'),
+        find.byKey(_more),
+        find.byKey(_reveal),
+      ]) {
+        await tester.ensureVisible(target);
+        await tester.pumpAndSettle();
+        expect(target.hitTestable(), findsOneWidget);
+      }
+      if (size.width == 375) {
         // G adds the seven locked rows; this shorter standalone fixture also
         // keeps its native bottom inset. Every row and action must be reachable.
         expect(upperGap, closeTo(6, .01));
@@ -558,11 +557,14 @@ void main() {
       );
       _expectRevealed(tester, person: 'Sara Alexandra Ahmed');
       _expectInsideWidth(tester, 320);
-      final next = find.byKey(const ValueKey('draft_compatibility_score_next'));
+      final next = find.byKey(
+        const ValueKey('draft_compatibility_score_dot_target_1'),
+      );
       await tester.ensureVisible(next);
       await tester.pumpAndSettle();
       expect(next.hitTestable(), findsOneWidget);
-      expect(tester.getSize(next).height, greaterThanOrEqualTo(44));
+      expect(tester.widget<GestureDetector>(next).onTap, isNotNull);
+      expect(compatibilityPageDots(tester).exposeSemanticAction, isTrue);
       await tester.tap(next);
       await tester.pumpAndSettle();
       expect(

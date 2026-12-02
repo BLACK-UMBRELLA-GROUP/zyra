@@ -1,3 +1,4 @@
+import '../support/zyra_natural_scroll_expectation.dart';
 import 'dart:convert';
 import 'dart:io';
 
@@ -129,13 +130,20 @@ void main() {
           }
           if (sample.scale == 1) {
             expect(inheritedInsets.bottom, 34);
-            expect(position.maxScrollExtent, 0);
+            expectZyraNaturalScrollExtent(t, scroll);
+            await expectZyraReadingTextReachable(
+              t,
+              h.key('draft_safety_advice_scroll'),
+              scroll,
+            );
             expect(position.pixels, 0);
             for (final id in [
               'draft_safety_advice_report',
               'draft_safety_advice_help',
               'draft_safety_advice_emergency',
             ]) {
+              await t.ensureVisible(h.key(id));
+              await h.flush();
               expect(h.key(id).hitTestable(), findsOneWidget);
               expect(t.getBottomRight(h.key(id)).dy, lessThanOrEqualTo(898));
             }

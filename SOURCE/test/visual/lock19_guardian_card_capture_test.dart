@@ -15,6 +15,7 @@ import 'package:zyra/widgets/zyra_shell_navigation.dart';
 import 'package:zyra/widgets/floating_nav_bar.dart';
 import '../support/guardian_card_driver.dart';
 import 'baseline_capture_support.dart';
+import '../support/zyra_natural_scroll_expectation.dart';
 
 const _reviewDirectory = String.fromEnvironment('ZYRA_LOCK19_REVIEW_DIR');
 const _hassan = 'draft-guardian-hassan', _ibrahim = 'draft-guardian-yusuf';
@@ -400,10 +401,8 @@ void main() {
         matching: find.byType(Scrollable),
       );
       expect(scroll, findsOneWidget);
-      expect(
-        t.state<ScrollableState>(scroll).position.maxScrollExtent,
-        greaterThan(0),
-      );
+      expectZyraNaturalScrollExtent(t, scroll);
+      await expectZyraReadingTextReachable(t, menu, scroll);
       // PF-24's avatar and descriptive rows grow with Larger Text. The bounded
       // sheet scrolls to the action rather than requiring it above the fold.
       await Scrollable.ensureVisible(

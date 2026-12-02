@@ -8,11 +8,10 @@ import '../support/guardian_card_driver.dart';
 import 'baseline_capture_support.dart';
 
 const _captures = String.fromEnvironment('ZYRA_LINE114_CAPTURE_DIR');
-const _fill = Color(0xD9FAF5EC);
-const _border = BorderSide(color: Color(0x0F3E2E1E));
+const _fill = Color.fromRGBO(250, 245, 236, .85);
+const _border = BorderSide(color: Color.fromRGBO(62, 46, 30, .06));
 const _shadows = [
-  BoxShadow(color: Color(0x1F3E2E1E), blurRadius: 19.92, offset: Offset(0, 10)),
-  BoxShadow(color: Color(0x123E2E1E), blurRadius: 4.33, offset: Offset(0, 2)),
+  BoxShadow(color: Color(0x0F3E2E1E), blurRadius: 14.72, offset: Offset(0, 6)),
 ];
 
 BaselineHarness _harness(WidgetTester tester) {
@@ -92,7 +91,7 @@ void main() {
   );
   tearDownAll(baselineTearDown);
 
-  test('Line 114 keeps the original card fill, border and shadow', () {
+  test('Line 114 cards inherit LOCK52 surface jobs', () {
     expect(ZyraColors.cardSurface, _fill);
     expect(ZyraColors.surfaceBorder, _border.color);
     expect(ZyraColors.cardShadows, _shadows);

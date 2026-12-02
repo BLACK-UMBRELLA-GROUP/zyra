@@ -231,17 +231,11 @@ class _ZyraOnboardingAccountExitState extends State<ZyraOnboardingAccountExit> {
           child: _busy
               ? Text(
                   'Signing out…',
-                  style: ZyraText.subtext(
-                    size: 11.5,
-                    color: ZyraColors.ink(0.54),
-                  ),
+                  style: ZyraText.helper(color: ZyraColors.ink(0.54)),
                 )
               : Text(
                   'Use a different account',
-                  style: ZyraText.subtext(
-                    size: 11.5,
-                    color: ZyraColors.ink(0.70),
-                  ),
+                  style: ZyraText.helper(color: ZyraColors.ink(0.70)),
                 ),
         ),
         if (_error != null)
@@ -250,7 +244,7 @@ class _ZyraOnboardingAccountExitState extends State<ZyraOnboardingAccountExit> {
             child: Text(
               _error!,
               textAlign: TextAlign.center,
-              style: ZyraText.subtext(size: 10.5),
+              style: ZyraText.detail(),
             ),
           ),
       ],

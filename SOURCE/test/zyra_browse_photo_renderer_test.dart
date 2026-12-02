@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_browse_designs.dart' as sample;
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/theme/zyra_colors.dart';
+import 'package:zyra/theme/zyra_card_metrics.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_browse_designs.dart' as shared;
 import 'package:zyra/widgets/zyra_profile_image.dart';
@@ -175,9 +176,12 @@ void main() {
         );
         for (final call in renderer.calls) {
           expect(_member.photos, contains(call.photo));
-          // Current's photo now occupies the former 26px card inset too;
-          // its bounded outer card and footer budget have not grown.
-          expect(call.height, inInclusiveRange(48, 646));
+          // The existing photo budget is620; the outer card adds the shared
+          // side padding on both edges and its two1pt borders.
+          expect(
+            call.height,
+            inInclusiveRange(48, 620 + 2 * ZyraCardMetrics.padding + 2),
+          );
           if (call.width == 141 && call.height == 141) {
             expect(call.photo, _member.photos.first);
             expect(call.alignment, ZyraProfileDetailsPage.photoAlignment);

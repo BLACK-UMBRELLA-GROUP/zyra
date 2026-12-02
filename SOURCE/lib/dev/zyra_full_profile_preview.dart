@@ -294,7 +294,7 @@ class _ZyraFullProfilePreviewState extends State<ZyraFullProfilePreview> {
             : () {
                 if (widget.canAct()) action();
               },
-        style: ZyraButtonStyle.defaultStyle(
+        style: ZyraButtonStyle.mainWith(
           OutlinedButton.styleFrom(
             backgroundColor: ZyraColors.ivoryTop,
             foregroundColor: ZyraColors.espresso,
@@ -311,7 +311,7 @@ class _ZyraFullProfilePreviewState extends State<ZyraFullProfilePreview> {
           label,
           textAlign: TextAlign.center,
           softWrap: true,
-          style: ZyraText.button(size: 15, color: ZyraColors.espresso),
+          style: ZyraText.button(size: 14, color: ZyraColors.espresso),
         ),
       ),
     ),
@@ -325,8 +325,8 @@ class _ZyraFullProfilePreviewState extends State<ZyraFullProfilePreview> {
     if (_page > widget.profile.photos.length) _page = 0;
     final scale = MediaQuery.textScalerOf(context).scale(1);
     final buttonHeight = scale <= 1.2
-        ? 50.0
-        : math.max(50.0, 15 * scale * 2 * 1.25 + 12);
+        ? ZyraButtonStyle.mainHeight
+        : math.max(ZyraButtonStyle.mainHeight, 14 * scale * 2 * 1.25 + 12);
     return SafeArea(
       bottom: false,
       child: Padding(

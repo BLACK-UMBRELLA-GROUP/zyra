@@ -1,3 +1,4 @@
+import '../support/lock52_card_navigation_driver.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_score_designs.dart';
@@ -12,7 +13,6 @@ import '../support/zyra_hidden_dev_controls_driver.dart';
 import 'baseline_capture_support.dart';
 
 const _person = 'draft-sara';
-const _next = 'draft_compatibility_score_next';
 const _action = 'draft_compatibility_area_action';
 const _upgrade = 'draft_compatibility_area_upgrade';
 Finder get _reader => find.byType(ZyraCompatibilityScoreReader);
@@ -73,7 +73,7 @@ Future<void> _openCompatibility(BaselineHarness harness) async {
 }
 
 void _expectAreas(WidgetTester tester, {required bool locked}) {
-  expect(find.text('2 / 2'), findsOneWidget);
+  expect(compatibilityPageDots(tester).index, 1);
   expect(find.text('Every area'), findsOneWidget);
   final areaPage = find.byKey(const ValueKey('draft_compatibility_areas'));
   final rows = find.descendant(
@@ -141,7 +141,7 @@ void main() {
       final harness = harnessFor(tester, 'journey_basic');
       await harness.mount(checkpoint: _basicJourney());
       await _openCompatibility(harness);
-      expect(find.text('1 / 2'), findsOneWidget);
+      expect(compatibilityPageDots(tester).index, 0);
       expect(harness.key('draft_compatibility_overall_score'), findsOneWidget);
       expect(find.text('See every area for Sara'), findsNothing);
       await _capture(
@@ -161,9 +161,9 @@ void main() {
         'Seeker Basic Journey → Every area',
       );
 
-      await harness.tap(_next);
-      expect(find.text('1 / 2'), findsOneWidget);
-      await harness.tap(_next);
+      await tapCompatibilityOtherPage(tester);
+      expect(compatibilityPageDots(tester).index, 0);
+      await tapCompatibilityOtherPage(tester);
       final unlockAction = harness.key(_action);
       final upgrade = harness.key(_upgrade);
       await tester.ensureVisible(upgrade);
@@ -193,18 +193,18 @@ void main() {
       await harness.tapFinder(upgrade);
       expect(find.byType(ZyraOneUpgradePage), findsOneWidget);
       await harness.tapText('Not now');
-      await harness.tap(_next);
+      await tapCompatibilityOtherPage(tester);
       final stale = tester.widget<FilledButton>(unlockAction).onPressed!;
       await harness.tapFinder(unlockAction);
       stale();
       await harness.flush();
-      expect(find.text('1 / 2'), findsOneWidget);
+      expect(compatibilityPageDots(tester).index, 0);
       final notice = find.text('Every area is now open for Sara.');
       expect(notice, findsOneWidget);
       await tester.pump(const Duration(seconds: 3));
       await harness.flush();
       expect(notice, findsNothing);
-      await harness.tap(_next);
+      await tapCompatibilityOtherPage(tester);
       _expectAreas(tester, locked: false);
       await _capture(
         harness,
@@ -216,7 +216,12 @@ void main() {
         await tester.ensureVisible(lastArea);
         await harness.flush();
         expect(lastArea.hitTestable(), findsOneWidget);
-        expect(find.text('2 / 2').hitTestable(), findsOneWidget);
+        expect(
+          find
+              .byKey(const ValueKey('draft_compatibility_score_dot_target_1'))
+              .hitTestable(),
+          findsOneWidget,
+        );
       }
       expect(harness.latest.compatibilityBalance, 0);
       expect(harness.latest.compatibilityRevealed, isTrue);
@@ -233,20 +238,25 @@ void main() {
       await harness.tap('draft_compatibility_reveal');
       final access = harness.shellFixture.compatibilityAccess!;
       final result = access.resultFor(_person)!;
-      expect(find.text('1 / 2'), findsOneWidget);
+      expect(compatibilityPageDots(tester).index, 0);
       await _capture(
         harness,
         'profiles_overall_$dimensions',
         'Profiles card row → Compatibility score → local Unlock → Overall',
       );
-      await harness.tap(_next);
+      await tapCompatibilityOtherPage(tester);
       _expectAreas(tester, locked: false);
       final lastRow = find.byKey(const ValueKey(ZyraCompatibilityArea.culture));
       final areaPage = harness.key('draft_compatibility_areas');
+      if (tester.getRect(lastRow).bottom > tester.getRect(areaPage).bottom) {
+        await tester.drag(areaPage, const Offset(0, -240));
+        await tester.pumpAndSettle();
+      }
       expect(
         tester.getRect(lastRow).bottom,
         lessThanOrEqualTo(tester.getRect(areaPage).bottom + .5),
-        reason: 'The final area is fully visible in the first admitted frame.',
+        reason:
+            'The final area remains fully reachable by scrolling at the member text size.',
       );
       expect(
         tester.widget<ZyraCompatibilityScoreReader>(_reader).areaBands,
@@ -277,13 +287,13 @@ void main() {
       expect(access.unlock(_person), isTrue);
       expect(harness.shellFixture.refresh(), isTrue);
       await harness.flush();
-      expect(find.text('1 / 2'), findsOneWidget);
+      expect(compatibilityPageDots(tester).index, 0);
       await _capture(
         harness,
         'journey_one_overall_$dimensions',
         'Seeker One Journey options → Compatibility score with saved result',
       );
-      await harness.tap(_next);
+      await tapCompatibilityOtherPage(tester);
       _expectAreas(tester, locked: false);
       expect(
         tester.widget<ZyraCompatibilityScoreReader>(_reader).areaBands,
@@ -307,13 +317,13 @@ void main() {
         );
         await _openCompatibility(harness);
         harness.assertPage('ended_compatibility');
-        expect(find.text('1 / 2'), findsOneWidget);
+        expect(compatibilityPageDots(tester).index, 0);
         await _capture(
           harness,
           '${historyPage}_overall_$dimensions',
           'Seeker $historyPage → View Timeline → Timeline → Compatibility score',
         );
-        await harness.tap(_next);
+        await tapCompatibilityOtherPage(tester);
         _expectAreas(tester, locked: true);
         expect(harness.key(_action), findsNothing);
         expect(harness.key(_upgrade), findsNothing);
@@ -326,8 +336,8 @@ void main() {
         expect(access.unlock(_person), isTrue);
         expect(harness.shellFixture.refresh(), isTrue);
         await harness.flush();
-        expect(find.text('1 / 2'), findsOneWidget);
-        await harness.tap(_next);
+        expect(compatibilityPageDots(tester).index, 0);
+        await tapCompatibilityOtherPage(tester);
         _expectAreas(tester, locked: false);
         expect(
           tester.widget<ZyraCompatibilityScoreReader>(_reader).areaBands,
@@ -355,7 +365,7 @@ void main() {
     final access = zyraShellFixtureFor(tester).compatibilityAccess!;
     expect(access.setBalance(count: 0), isTrue);
     await _openCompatibility(harness);
-    await harness.tap('draft_compatibility_score_next');
+    await tapCompatibilityOtherPage(harness.tester);
     expect(find.text('0 Unlocks left'), findsOneWidget);
     await harness.tapText('Get an Unlock for Sara');
     expect(
@@ -396,7 +406,7 @@ void main() {
       checkpoint: _basicJourney(archived: true),
       previewClock: () => now,
     );
-    await harness.tap('draft_compatibility_score_next');
+    await tapCompatibilityOtherPage(harness.tester);
     _expectAreas(tester, locked: true);
     final action = harness.key(_action);
     expect(action, findsNothing);
@@ -415,7 +425,7 @@ void main() {
     expect(access.unlock(_person), isTrue);
     expect(fixture.refresh(), isTrue);
     await harness.flush();
-    await harness.tap('draft_compatibility_score_next');
+    await tapCompatibilityOtherPage(harness.tester);
     _expectAreas(tester, locked: false);
     expect(action, findsNothing);
     expect(access.balance, 0);
@@ -450,8 +460,8 @@ void main() {
           ),
         ),
       );
-      expect(find.text('1 / 2'), findsOneWidget);
-      await harness.tap('draft_compatibility_score_next');
+      expect(compatibilityPageDots(tester).index, 0);
+      await tapCompatibilityOtherPage(harness.tester);
       _expectAreas(tester, locked: true);
       expect(find.textContaining('Unlock'), findsNothing);
       await harness.tapText('See Guardian One');

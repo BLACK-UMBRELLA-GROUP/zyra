@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:zyra/theme/zyra_interaction_style.dart';
 import 'package:zyra/widgets/zyra_tap_feedback.dart';
@@ -41,9 +42,60 @@ Future<void> enterCode(WidgetTester t, String value) async {
   await t.pumpAndSettle();
 }
 
+Future<void> loadEntryFonts() async {
+  final loader = FontLoader('PoppinsCodeEntryFit')
+    ..addFont(rootBundle.load('assets/fonts/Poppins-Light.ttf'))
+    ..addFont(rootBundle.load('assets/fonts/Poppins-Regular.ttf'));
+  await loader.load();
+}
+
+void useEntryFonts() {
+  final previous = ZyraText.testReadingFontFamily;
+  ZyraText.testReadingFontFamily = 'PoppinsCodeEntryFit';
+  addTearDown(() => ZyraText.testReadingFontFamily = previous);
+}
+
+Future<void> pumpEntryFrames(WidgetTester tester) async {
+  // First frame lays out the rail and reveals its caret group; the second
+  // paints that zero-duration scroll while the real TextField stays focused.
+  await tester.pump();
+  await tester.pump();
+}
+
+void expectWholeCodeGroups(WidgetTester t, double scale) {
+  for (var i = 0; i < 5; i++) {
+    final box = key('local-code-box-$i');
+    final text = find.descendant(of: box, matching: find.byType(Text));
+    final paragraph = t.renderObject<RenderParagraph>(text);
+    final painter = TextPainter(
+      text: paragraph.text,
+      textDirection: paragraph.textDirection,
+      textScaler: paragraph.textScaler,
+    )..layout();
+    expect(t.widget<Text>(text).style!.fontSize, 16);
+    expect(paragraph.textScaler.scale(17), closeTo(17 * scale, .0001));
+    expect(
+      painter.width,
+      lessThanOrEqualTo(paragraph.size.width + .001),
+      reason:
+          'Group $i must fit at its actual text size, including border insets.',
+    );
+    expect(painter.height, lessThanOrEqualTo(paragraph.size.height + .001));
+    final origin = paragraph.localToGlobal(Offset.zero);
+    final unit = paragraph.localToGlobal(const Offset(1, 0));
+    expect((unit - origin).distance, closeTo(1, .0001));
+    expect(
+      find.ancestor(of: text, matching: find.byType(FittedBox)),
+      findsNothing,
+    );
+    painter.dispose();
+  }
+}
+
 void main() {
   late NoCodeNetwork network;
   final prior = HttpOverrides.current;
+  setUpAll(loadEntryFonts);
   setUp(() {
     network = NoCodeNetwork();
     HttpOverrides.global = network;
@@ -81,7 +133,7 @@ void main() {
         theme: ThemeData.dark(),
         builder: (context, child) => MediaQuery(
           data: MediaQuery.of(context).copyWith(
-            textScaler: TextScaler.linear(scale),
+            textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
             disableAnimations: disableAnimations,
           ),
           child: child!,
@@ -109,6 +161,11 @@ void main() {
       ),
     );
     await t.pumpAndSettle();
+    expect(
+      MediaQuery.textScalerOf(t.element(find.byType(Scaffold).first)).scale(17),
+      closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),
+      reason: 'The app fixture applies the locked 23/17 normal-text cap.',
+    );
     if (mode != ZyraLocalCodeContext.scan &&
         key('zyra-their-code-tab').evaluate().isNotEmpty) {
       await t.ensureVisible(key('zyra-their-code-tab'));
@@ -206,6 +263,79 @@ void main() {
       }
     },
   );
+
+  testWidgets(
+    'fitting normal code entry keeps all five groups without a rail',
+    (t) async {
+      useEntryFonts();
+      await mount(t);
+      expect(key('local-code-groups-scroll'), findsNothing);
+      final first = t.getRect(key('local-code-box-0'));
+      final last = t.getRect(key('local-code-box-4'));
+      expect(first.width, closeTo(last.width, .001));
+      expect(last.right, lessThanOrEqualTo(430));
+      expectWholeCodeGroups(t, 1);
+      expect(t.takeException(), isNull);
+    },
+  );
+
+  for (final scale in [1.0, ZyraText.maximumTextScale]) {
+    testWidgets(
+      'code group rail preserves glyphs and current input at scale $scale',
+      (t) async {
+        useEntryFonts();
+        var allowed = true;
+        var lookups = 0;
+        await mount(
+          t,
+          size: const Size(375, 812),
+          scale: scale,
+          canAct: () => allowed,
+          lookup: (_) async {
+            lookups++;
+            return null;
+          },
+        );
+        final input = find.byKey(fieldKey);
+        await t.ensureVisible(input);
+        await t.enterText(input, 'wwww');
+        await pumpEntryFrames(t);
+        final field = t.widget<TextField>(input);
+        final controller = field.controller!;
+        final focus = field.focusNode!;
+        expect(controller.text, 'WWWW');
+        expect(focus.hasFocus, isTrue);
+        final rail = key('local-code-groups-scroll');
+        expect(rail, findsOneWidget);
+        expectWholeCodeGroups(t, scale);
+        await t.enterText(input, 'wwww wwww wwww wwww wwww');
+        await pumpEntryFrames(t);
+        expect(t.widget<TextField>(input).controller, same(controller));
+        expect(t.widget<TextField>(input).focusNode, same(focus));
+        expect(controller.text, 'W' * 20);
+        final viewport = t.getRect(rail);
+        final last = t.getRect(key('local-code-box-4'));
+        expect(last.left, greaterThanOrEqualTo(viewport.left - .001));
+        expect(last.right, lessThanOrEqualTo(viewport.right + .001));
+        expectWholeCodeGroups(t, scale);
+        controller.selection = const TextSelection.collapsed(offset: 0);
+        await pumpEntryFrames(t);
+        final first = t.getRect(key('local-code-box-0'));
+        expect(first.left, greaterThanOrEqualTo(viewport.left - .001));
+        expect(first.right, lessThanOrEqualTo(viewport.right + .001));
+        await t.enterText(input, 'ZYRA-DRAFT-SARA');
+        await pumpEntryFrames(t);
+        expect(controller.text, ZyraLocalCodeAliases.master);
+        expectWholeCodeGroups(t, scale);
+        final retained = t.widget<TextField>(input).onSubmitted!;
+        allowed = false;
+        retained(controller.text);
+        await pumpEntryFrames(t);
+        expect(lookups, 0);
+        expect(t.takeException(), isNull);
+      },
+    );
+  }
 
   testWidgets(
     'every length0 through19 errors before lookup; Check is enabled gold',

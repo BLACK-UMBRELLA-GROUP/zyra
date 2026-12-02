@@ -250,10 +250,10 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    _text(label, 15),
+                    _text(label, 14),
                     if (detail != null) ...[
                       const SizedBox(height: 4),
-                      _text(detail, 12.5, muted: true),
+                      _text(detail, 13, muted: true),
                     ],
                   ],
                 ),
@@ -288,10 +288,7 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
         ? 'YOU ARE HIS MAIN GUARDIAN'
         : 'YOU ARE AN ADDITIONAL GUARDIAN';
     final nameStyle = ZyraText.heading(size: 28).copyWith(height: 1.1);
-    final roleStyle = ZyraText.body(
-      size: 11,
-      color: ZyraColors.goldText,
-    ).copyWith(letterSpacing: 1.3);
+    final roleStyle = ZyraText.label(color: ZyraColors.goldText);
     final textHeight =
         zyraCardTextHeight(context, '$name Khan', nameStyle, width) +
         (one ? 7 + zyraCardOneHeight(context) : 0) +
@@ -307,19 +304,14 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
         26 +
         math.max(
           22,
-          zyraCardTextHeight(
-                context,
-                label,
-                ZyraText.body(size: 15),
-                width - 88,
-              ) +
+          zyraCardTextHeight(context, label, ZyraText.mainText(), width - 88) +
               (detail == null
                   ? 0
                   : 4 +
                         zyraCardTextHeight(
                           context,
                           detail,
-                          ZyraText.body(size: 12.5),
+                          ZyraText.helper(),
                           width - 88,
                         )),
         );
@@ -388,9 +380,7 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
                     zyraCardWords(
                       context,
                       '$name Khan',
-                      ZyraText.heading(
-                        size: compact ? 24 : 28,
-                      ).copyWith(height: 1.1),
+                      ZyraText.title().copyWith(height: 1.1),
                       textWidth,
                       align: compact ? TextAlign.start : TextAlign.center,
                     ),
@@ -471,7 +461,7 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
           const SizedBox(height: 14),
           _text('Invite a Seeker', 20),
           const SizedBox(height: 14),
-          _text('You can support up to 10 Seekers', 12.5, muted: true),
+          _text('You can support up to 10 Seekers', 13, muted: true),
         ],
       ),
     ),

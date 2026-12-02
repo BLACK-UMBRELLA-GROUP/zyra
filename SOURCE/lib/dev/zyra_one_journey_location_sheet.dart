@@ -1,4 +1,5 @@
 import '../theme/zyra_button_style.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../widgets/zyra_floating_surface.dart';
 import 'package:flutter/material.dart';
 import '../theme/zyra_colors.dart';
@@ -53,12 +54,12 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
       child: InkWell(
         key: ValueKey(area ? 'location_current' : 'location_home'),
         onTap: _tap(context, area ? onCurrent : onHome),
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
         child: Container(
           padding: const EdgeInsets.all(14),
           decoration: BoxDecoration(
             color: ZyraColors.surfaceFill,
-            borderRadius: BorderRadius.circular(18),
+            borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
             border: Border.all(
               color: selected
                   ? ZyraColors.journeyGold.withValues(alpha: .65)
@@ -79,7 +80,7 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                   children: [
                     _text(
                       area ? 'My current area' : 'Home town',
-                      size: 15,
+                      size: 14,
                       color: ZyraColors.ink(.95),
                     ),
                     const SizedBox(height: 5),
@@ -146,13 +147,13 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                   color: ZyraColors.sheetIvory,
                   border: Border.all(color: ZyraColors.ink(.12)),
                   borderRadius: const BorderRadius.vertical(
-                    top: Radius.circular(34),
+                    top: Radius.circular(26),
                   ),
                 ),
                 child: ZyraShadowScrollView(
                   key: ValueKey(('location_sheet_scroll', explain)),
                   primary: false,
-                  padding: const EdgeInsets.fromLTRB(21, 10, 21, 32),
+                  padding: const EdgeInsets.fromLTRB(20, 10, 20, 32),
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -177,7 +178,7 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                         const SizedBox(height: 12),
                         _text(
                           'Use your current area?',
-                          size: 21,
+                          size: 20,
                           color: ZyraColors.ink(.95),
                           align: TextAlign.center,
                           weight: FontWeight.w300,
@@ -187,7 +188,7 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                           'ZYRA uses your approximate area only to measure distance in Filters. '
                           'It is never shown on your profile or to anyone else, and you can '
                           'switch it off in Phone access.',
-                          size: 12.5,
+                          size: 13,
                           align: TextAlign.center,
                         ),
                         const SizedBox(height: 20),
@@ -198,7 +199,7 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                           child: FilledButton(
                             key: const ValueKey('location_continue'),
                             onPressed: _tap(context, onContinue),
-                            style: ZyraButtonStyle.defaultStyle(
+                            style: ZyraButtonStyle.main(
                               FilledButton.styleFrom(
                                 backgroundColor: ZyraColors.ivoryTop,
                                 foregroundColor: ZyraColors.luxuryDarkPurple,

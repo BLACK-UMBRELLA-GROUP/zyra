@@ -9,6 +9,8 @@ import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_compatibility_area_row.dart';
 import '../widgets/zyra_floating_surface.dart';
+import '../widgets/zyra_profiles_components.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import 'zyra_compatibility_artwork.dart';
 
@@ -163,18 +165,24 @@ class _ZyraCompatibilityScoreReaderState
       return SizedBox(
         key: const ValueKey('draft_compatibility_score_reader'),
         height: height,
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            color: ZyraColors.cardSurface,
-            borderRadius: BorderRadius.circular(26),
-            border: Border.all(color: ZyraColors.surfaceBorder),
-            boxShadow: ZyraColors.cardShadows,
-          ),
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(26),
-            child: Column(
-              children: [
-                Expanded(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            _navigation(),
+            Expanded(
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: ZyraColors.cardSurface,
+                  borderRadius: BorderRadius.circular(
+                    ZyraCardMetrics.floatingRadius,
+                  ),
+                  border: Border.all(color: ZyraColors.surfaceBorder),
+                  boxShadow: ZyraColors.cardShadows,
+                ),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(
+                    ZyraCardMetrics.floatingRadius,
+                  ),
                   child: NotificationListener<ScrollEndNotification>(
                     onNotification: _settleLoop,
                     child: PageView.builder(
@@ -188,51 +196,34 @@ class _ZyraCompatibilityScoreReaderState
                     ),
                   ),
                 ),
-                _navigation(),
-              ],
+              ),
             ),
-          ),
+          ],
         ),
       );
     },
   );
 
-  Widget _navigation() => Padding(
-    padding: const EdgeInsets.fromLTRB(12, 6, 12, 12),
-    child: Row(
-      children: [
-        _arrow(previous: true),
-        Expanded(
-          child: Text(
-            '${_page + 1} / $_pageCount',
-            key: const ValueKey('draft_compatibility_score_position'),
-            semanticsLabel: 'Page ${_page + 1} of $_pageCount: ${_name(_page)}',
-            textAlign: TextAlign.center,
-            style: ZyraText.body(size: 13, color: _ink),
-          ),
-        ),
-        _arrow(previous: false),
-      ],
-    ),
-  );
-
-  Widget _arrow({required bool previous}) {
-    return IconButton(
-      key: ValueKey(
-        'draft_compatibility_score_${previous ? 'previous' : 'next'}',
-      ),
-      tooltip: previous ? 'Previous page' : 'Next page',
-      enableFeedback: false,
-      constraints: const BoxConstraints.tightFor(width: 48, height: 48),
-      padding: const EdgeInsets.all(12),
-      color: ZyraColors.journeyGold,
-      onPressed: ZyraTapFeedback.onTap(
-        context,
-        () => _goTo(_page + (previous ? -1 : 1)),
-      ),
-      icon: Icon(
-        previous ? Icons.arrow_back_rounded : Icons.arrow_forward_rounded,
-        size: 22,
+  Widget _navigation() {
+    final owner = widget;
+    final revision = _personRevision;
+    bool current() =>
+        mounted && identical(widget, owner) && revision == _personRevision;
+    return Semantics(
+      container: true,
+      label: 'Page ${_page + 1} of $_pageCount: ${_name(_page)}',
+      child: ZyraProfilesDots(
+        count: _pageCount,
+        index: _page,
+        dotKey: (index) => ValueKey('draft_compatibility_score_dot_$index'),
+        targetKey: (index) =>
+            ValueKey('draft_compatibility_score_dot_target_$index'),
+        itemLabel: (index) => 'Show ${_name(index)}',
+        exposeSemanticAction: true,
+        canAct: current,
+        onSelected: (index) {
+          if (current()) _goTo(index);
+        },
       ),
     );
   }
@@ -299,17 +290,14 @@ class _ZyraCompatibilityScoreReaderState
                 Text(
                   'You and $_personName',
                   textAlign: TextAlign.center,
-                  style: ZyraText.heading(size: 22, color: _ink),
+                  style: ZyraText.bigLine(color: _ink),
                 ),
                 const SizedBox(height: 4),
                 Text(
                   'OVERALL COMPATIBILITY',
                   key: const ValueKey('draft_compatibility_score_title_0'),
                   textAlign: TextAlign.center,
-                  style: ZyraText.body(
-                    size: 11,
-                    color: ZyraColors.goldText,
-                  ).copyWith(letterSpacing: 1.2),
+                  style: ZyraText.label(color: ZyraColors.goldText),
                 ),
                 const Spacer(flex: 5),
                 const SizedBox(height: 8),
@@ -332,24 +320,18 @@ class _ZyraCompatibilityScoreReaderState
 
   Widget _label(String title) => Padding(
     padding: const EdgeInsets.fromLTRB(2, 14, 2, 6),
-    child: Text(
-      title,
-      style: ZyraText.body(
-        size: 10.5,
-        color: ZyraColors.goldText,
-      ).copyWith(letterSpacing: 1),
-    ),
+    child: Text(title, style: ZyraText.label()),
   );
 
   BoxDecoration _ivoryCard() => BoxDecoration(
     color: ZyraColors.cardSurface,
-    borderRadius: BorderRadius.circular(16),
+    borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
     border: Border.all(color: ZyraColors.surfaceBorder),
   );
 
   Widget _guardians() => Container(
     key: const ValueKey('draft_compatibility_guardian'),
-    padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 2),
+    padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 2),
     decoration: _ivoryCard(),
     child: Column(
       key: const ValueKey('draft_compatibility_guardian_result'),
@@ -366,9 +348,7 @@ class _ZyraCompatibilityScoreReaderState
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
                     color: ZyraColors.ivoryTop,
-                    border: Border.all(
-                      color: const Color(0xFFA9792E).withValues(alpha: .55),
-                    ),
+                    border: Border.all(color: ZyraColors.edgeSoftGold),
                   ),
                   alignment: Alignment.center,
                   child: Text(
@@ -385,11 +365,11 @@ class _ZyraCompatibilityScoreReaderState
                         widget.unverifiedViewer
                             ? '${person.initial}.'
                             : '${person.initial}. ${person.surname}',
-                        style: ZyraText.body(size: 14, color: _ink),
+                        style: ZyraText.mainText(color: _ink),
                       ),
                       Text(
                         '${person.relation}${person.main ? ' · Main Guardian' : ''}',
-                        style: ZyraText.body(size: 12, color: _muted),
+                        style: ZyraText.helper(color: _muted),
                       ),
                     ],
                   ),
@@ -426,7 +406,7 @@ class _ZyraCompatibilityScoreReaderState
         Container(
           key: const ValueKey('draft_compatibility_strongest_areas'),
           decoration: _ivoryCard(),
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 2),
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 2),
           child: Column(
             children: [
               for (final (index, area) in areas.indexed) ...[
@@ -438,7 +418,7 @@ class _ZyraCompatibilityScoreReaderState
                       Expanded(
                         child: Text(
                           area.label,
-                          style: ZyraText.body(size: 13, color: _ink),
+                          style: ZyraText.mainText(color: _ink),
                         ),
                       ),
                       const SizedBox(width: 10),
@@ -454,8 +434,7 @@ class _ZyraCompatibilityScoreReaderState
                         ),
                         child: Text(
                           ZyraCompatibilityBand.strong.label,
-                          style: ZyraText.body(
-                            size: 12,
+                          style: ZyraText.helper(
                             color: _ink,
                           ).copyWith(letterSpacing: 0),
                         ),
@@ -476,7 +455,7 @@ class _ZyraCompatibilityScoreReaderState
       final gate = widget.areaGate;
       // At compact heights, one wrapping label should grow only its own row.
       final shareHeight = constraints.maxHeight >= 540;
-      final width = math.max(0.0, constraints.maxWidth - 40);
+      final width = math.max(0.0, constraints.maxWidth - 32);
       final rows = [
         for (final area in ZyraCompatibilityArea.values)
           ZyraCompatibilityAreaRow(
@@ -492,7 +471,7 @@ class _ZyraCompatibilityScoreReaderState
       return SingleChildScrollView(
         key: const ValueKey('draft_compatibility_areas'),
         primary: false,
-        padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
+        padding: const EdgeInsets.fromLTRB(16, 20, 16, 0),
         child: ConstrainedBox(
           constraints: BoxConstraints(
             minHeight: math.max(0, constraints.maxHeight - 20),
@@ -504,12 +483,12 @@ class _ZyraCompatibilityScoreReaderState
                 Text(
                   'Every area',
                   key: const ValueKey('draft_compatibility_score_title_1'),
-                  style: ZyraText.heading(size: 26, color: _ink),
+                  style: ZyraText.smallTitle(color: _ink),
                 ),
                 const SizedBox(height: 4),
                 Text(
                   'How you and $_personName line up, area by area.',
-                  style: ZyraText.subtext(size: 12, color: _muted),
+                  style: ZyraText.helper(color: _muted),
                 ),
                 const SizedBox(height: 6),
                 for (final row in rows)
@@ -550,9 +529,9 @@ class _ZyraCompatibilityScoreReaderState
               primary,
               canAct: gate.canAct,
             ),
-            style: ZyraButtonStyle.defaultStyle(
+            style: ZyraButtonStyle.inCard(
               FilledButton.styleFrom(
-                minimumSize: const Size.fromHeight(48),
+                minimumSize: const Size.fromHeight(46),
                 backgroundColor: ZyraColors.ivoryTop,
                 foregroundColor: ZyraColors.onPrimaryAction,
                 shape: const StadiumBorder(),
@@ -565,7 +544,7 @@ class _ZyraCompatibilityScoreReaderState
                   ? 'See every area for $_personName'
                   : 'Get an Unlock for $_personName',
               textAlign: TextAlign.center,
-              style: ZyraText.button(size: 14),
+              style: ZyraText.helper(color: ZyraColors.espresso),
             ),
           ),
         ),
@@ -576,9 +555,7 @@ class _ZyraCompatibilityScoreReaderState
                 ? 'Uses 1 Unlock · ${gate.balance} left'
                 : '0 Unlocks left',
             textAlign: TextAlign.center,
-            style: ZyraText.subtext(
-              size: 11.5,
-            ).copyWith(height: 1.2, letterSpacing: 0),
+            style: ZyraText.helper().copyWith(height: 1.2, letterSpacing: 0),
           ),
           TextButton(
             key: const ValueKey('draft_compatibility_area_upgrade'),
@@ -595,8 +572,7 @@ class _ZyraCompatibilityScoreReaderState
             child: Text(
               'Seeker One shows every area in every Journey ›',
               textAlign: TextAlign.center,
-              style: ZyraText.body(
-                size: 13,
+              style: ZyraText.helper(
                 color: ZyraColors.goldText,
               ).copyWith(height: 1.35, letterSpacing: 0),
             ),
@@ -693,7 +669,7 @@ class _OverallRing extends CustomPainter {
       ..style = PaintingStyle.stroke
       ..strokeWidth = 9
       ..strokeCap = StrokeCap.round
-      ..color = const Color(0xFFA9792E).withValues(alpha: .18);
+      ..color = ZyraColors.journeyGold.withValues(alpha: .18);
     canvas.drawCircle(center, radius, paint);
     paint.color = ZyraColors.goldTextFill;
     canvas.drawArc(rect, -math.pi / 2, math.pi * 2 * score / 100, false, paint);

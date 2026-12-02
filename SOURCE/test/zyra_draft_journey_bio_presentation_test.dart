@@ -73,7 +73,7 @@ Future<void> _mount(
       theme: ThemeData.dark(),
       builder: (context, child) => MediaQuery(
         data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           padding: EdgeInsets.only(
             top: size.height < 700 ? 44 : 59,
             bottom: 34,
@@ -337,7 +337,7 @@ void main() {
     final title = tester.widget<Text>(_key('draft_journey_bio_title'));
     expect(title.data, 'Journey Bio');
     expect(title.style, ZyraText.pageTitle());
-    expect(title.style!.fontSize, 26);
+    expect(title.style!.fontSize, 28);
     expect(title.textAlign, TextAlign.left);
     expect(tester.getTopLeft(_key('draft_journey_bio_title')).dx, 20);
     expect(tester.getTopLeft(_key('draft_journey_bio_title')).dy, 75);
@@ -418,7 +418,7 @@ void main() {
           await tester.ensureVisible(message);
           await tester.pumpAndSettle();
           expect(message.hitTestable(), findsOneWidget);
-          expect(tester.widget<Text>(message).style!.fontSize, 21);
+          expect(tester.widget<Text>(message).style!.fontSize, 24);
           expect(
             find.descendant(of: empty, matching: find.byType(FittedBox)),
             findsNothing,

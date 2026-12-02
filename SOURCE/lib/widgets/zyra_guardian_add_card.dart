@@ -29,12 +29,12 @@ class ZyraGuardianAddCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ZyraFloatingSurface(
-    radius: 22,
+    radius: 26,
     child: DecoratedBox(
       decoration: BoxDecoration(
         color: ZyraColors.cardSurface,
         border: Border.all(color: ZyraColors.surfaceBorder),
-        borderRadius: BorderRadius.circular(22),
+        borderRadius: BorderRadius.circular(26),
       ),
       child: _content(context),
     ),
@@ -69,7 +69,7 @@ class ZyraGuardianAddCard extends StatelessWidget {
           Text(
             'Add a Guardian',
             textAlign: TextAlign.center,
-            style: ZyraText.heading(size: 24),
+            style: ZyraText.smallTitle(),
           ),
           const SizedBox(height: 8),
           Text(
@@ -182,12 +182,12 @@ class ZyraGuardianAddCard extends StatelessWidget {
       padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 6),
       child: Column(
         children: [
-          Text(value, style: ZyraText.heading(size: 17)),
+          Text(value, style: ZyraText.helper(color: ZyraColors.espresso)),
           const SizedBox(height: 3),
           Text(
             label,
             textAlign: TextAlign.center,
-            style: ZyraText.body(size: 11, color: ZyraColors.ink(.66)),
+            style: ZyraText.helper(color: ZyraColors.ink(.66)),
           ),
         ],
       ),

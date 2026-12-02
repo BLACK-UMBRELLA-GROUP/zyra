@@ -16,6 +16,7 @@ import '../models/seeker_profile.dart';
 import 'zyra_planned_connections_section_controller.dart';
 import '../theme/zyra_motion.dart';
 import '../theme/zyra_card_metrics.dart';
+import '../theme/zyra_button_style.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_profile_image.dart';
@@ -25,6 +26,7 @@ import '../widgets/zyra_profile_name_block.dart';
 import '../widgets/zyra_photo_text_fade.dart';
 import '../widgets/zyra_pull_down_back_scope.dart';
 import '../widgets/zyra_segmented_toggle.dart';
+import '../widgets/zyra_request_tab_pill.dart';
 import '../widgets/floating_nav_bar.dart' show ZyraNavBarMetrics;
 import 'zyra_one_journey_card_content.dart';
 
@@ -225,35 +227,41 @@ class _ZyraOneJourneyBrowsePresentationState
                 Positioned(
                   left: 20,
                   right: 20,
-                  bottom: identityBottom,
-                  child: IgnorePointer(
-                    child: ZyraProfileNameBlock(profile: profile),
-                  ),
-                ),
-                if (widget.showActions)
-                  Positioned(
-                    left: 20,
-                    right: 20,
-                    bottom: actionsBottom,
-                    child: Row(
-                      children: [
-                        Expanded(
-                          flex: 2,
-                          child: ZyraOneJourneyConnectionsActionButton(
-                            invitationSent: widget.invitationSent,
-                            semanticLabel: widget.requestSemanticLabel,
-                            action: ZyraOneJourneyConnectionsAction(
-                              key: widget.requestKey,
-                              label: widget.requestLabel,
-                              icon: Icons.route_outlined,
-                              onTap: widget.onRequest,
-                            ),
-                            primary: true,
+                  bottom: widget.showActions ? actionsBottom : identityBottom,
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      IgnorePointer(
+                        child: ZyraProfileNameBlock(profile: profile),
+                      ),
+                      if (widget.showActions) ...[
+                        // The action's real scaled height owns clearance.
+                        // Retain a caller's larger identity inset without
+                        // letting the ivory action cover the photo reading ink.
+                        SizedBox(
+                          height: math.max(
+                            0.0,
+                            identityBottom -
+                                actionsBottom -
+                                ZyraButtonStyle.inCardHeight,
                           ),
                         ),
+                        ZyraOneJourneyConnectionsActionButton(
+                          invitationSent: widget.invitationSent,
+                          semanticLabel: widget.requestSemanticLabel,
+                          action: ZyraOneJourneyConnectionsAction(
+                            key: widget.requestKey,
+                            label: widget.requestLabel,
+                            icon: Icons.route_outlined,
+                            onTap: widget.onRequest,
+                          ),
+                          primary: true,
+                        ),
                       ],
-                    ),
+                    ],
                   ),
+                ),
                 SafeArea(
                   bottom: false,
                   child: Align(
@@ -582,9 +590,9 @@ class _ZyraOneJourneyConnectionsPresentationState
           if (widget.labels.length > 1)
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 4),
-              child: ZyraSegmentedToggle(
+              child: ZyraRequestTabRow(
                 labels: widget.labels,
-                position: _position,
+                selectedIndex: _position.round(),
                 badges: widget.badges,
                 segmentKeys: widget.segmentKeys,
                 onChanged: (index) {
@@ -699,6 +707,7 @@ class ZyraOneJourneyConnectionsActionButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final borderWidth = primary ? 1.0 : .6;
     final tint = action.onTap == null
         ? ZyraColors.ink(.34)
         : primary
@@ -723,14 +732,18 @@ class ZyraOneJourneyConnectionsActionButton extends StatelessWidget {
               color: invitationSent == true
                   ? ZyraColors.journeyGold.withValues(alpha: .85)
                   : ZyraColors.surfaceBorder,
-              width: primary ? 1 : .6,
+              width: borderWidth,
             ),
           ),
           child: InkWell(
             key: action.key,
             borderRadius: BorderRadius.circular(999),
             onTap: ZyraTapFeedback.onTap(context, action.onTap),
-            child: Padding(
+            child: Container(
+              constraints: BoxConstraints(
+                // Ink adds its decoration's border padding around this child.
+                minHeight: ZyraButtonStyle.inCardHeight - borderWidth * 2,
+              ),
               padding: EdgeInsets.symmetric(
                 horizontal: primary ? 14 : 10,
                 vertical: primary ? 11 : 8,
@@ -744,38 +757,15 @@ class ZyraOneJourneyConnectionsActionButton extends StatelessWidget {
                     const SizedBox(width: 6),
                   ],
                   Flexible(
-                    child: action.fitLabel
-                        ? FittedBox(
-                            fit: BoxFit.scaleDown,
-                            child: Text(
-                              action.label,
-                              maxLines: 1,
-                              softWrap: false,
-                              style: ZyraText.button(
-                                size: primary ? 12.5 : 10.5,
-                                color: textTint,
-                              ),
-                            ),
-                          )
-                        : invitationSent != null
+                    child: invitationSent != null
                         ? ZyraInvitationLabel(
                             label: action.label,
                             sent: invitationSent!,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: ZyraText.button(
-                              size: primary ? 12.5 : 10.5,
-                              color: textTint,
-                            ),
+                            style: ZyraText.button(size: 13, color: textTint),
                           )
                         : Text(
                             action.label,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: ZyraText.button(
-                              size: primary ? 12.5 : 10.5,
-                              color: textTint,
-                            ),
+                            style: ZyraText.button(size: 13, color: textTint),
                           ),
                   ),
                 ],
@@ -961,7 +951,9 @@ class _ZyraOneJourneyConnectionsPersonCardState
           child: DecoratedBox(
             decoration: BoxDecoration(
               color: ZyraColors.cardSurface,
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(
+                ZyraCardMetrics.requestRadius,
+              ),
               border: Border.all(color: ZyraColors.surfaceBorder),
               boxShadow: ZyraColors.cardShadows,
             ),
@@ -971,7 +963,9 @@ class _ZyraOneJourneyConnectionsPersonCardState
                 children: [
                   InkWell(
                     key: widget.headerKey,
-                    borderRadius: BorderRadius.circular(14),
+                    borderRadius: BorderRadius.circular(
+                      ZyraCardMetrics.requestRadius,
+                    ),
                     onTap: ZyraTapFeedback.onTap(context, _toggle),
                     child: Padding(
                       padding: const EdgeInsets.all(ZyraCardMetrics.padding),
@@ -1007,7 +1001,7 @@ class _ZyraOneJourneyConnectionsPersonCardState
                                 const SizedBox(height: 3),
                                 Text(
                                   widget.subtitle,
-                                  style: ZyraText.subtext(size: 11.5),
+                                  style: ZyraText.helper(),
                                   maxLines: 1,
                                   overflow: TextOverflow.ellipsis,
                                 ),
@@ -1137,7 +1131,7 @@ class ZyraOneJourneyConnectionsActiveCard extends StatelessWidget {
     final identityWidth = width - 96 - 16 - referenceReportWidth;
     var identity = textHeight(
       '${profile.firstName} ${profile.surnameLine ?? ''}'.trim(),
-      ZyraText.heading(size: 19),
+      ZyraText.smallTitle(),
       identityWidth,
       singleLine: true,
     );
@@ -1145,7 +1139,7 @@ class ZyraOneJourneyConnectionsActiveCard extends StatelessWidget {
         6 +
         textHeight(
           '${profile.age} · ${profile.city}',
-          ZyraText.subtext(size: 12.5),
+          ZyraText.helper(),
           identityWidth,
         );
     if (stateLabel != null) {
@@ -1162,7 +1156,7 @@ class ZyraOneJourneyConnectionsActiveCard extends StatelessWidget {
           14.0,
           textHeight(
             label,
-            ZyraText.button(size: 12.5),
+            ZyraText.button(size: 13),
             width - 50,
             singleLine: true,
           ),
@@ -1235,11 +1229,13 @@ class ZyraOneJourneyConnectionsActiveCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-    padding: EdgeInsets.only(bottom: bottomGap ?? (compact ? 0 : 14)),
+    padding: EdgeInsets.only(
+      bottom: bottomGap ?? (compact ? 0 : ZyraCardMetrics.gap),
+    ),
     child: DecoratedBox(
       decoration: BoxDecoration(
         color: ZyraColors.cardSurface,
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.requestRadius),
         border: Border.all(color: ZyraColors.surfaceBorder),
         boxShadow: ZyraColors.cardShadows,
       ),

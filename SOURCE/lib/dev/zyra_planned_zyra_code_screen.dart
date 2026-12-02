@@ -432,7 +432,7 @@ class _ZyraCodeScreenState extends State<ZyraCodeScreen>
           child: Text(
             _localNotice!,
             key: const ValueKey('zyra_code_local_notice'),
-            style: ZyraText.subtext(size: 12.5),
+            style: ZyraText.helper(),
           ),
         );
 
@@ -830,7 +830,7 @@ class _ZyraCodeScreenState extends State<ZyraCodeScreen>
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('How are you related?', style: ZyraText.heading(size: 19)),
+            Text('How are you related?', style: ZyraText.smallTitle()),
             const SizedBox(height: 12),
             for (final relationship in zyraGuardianRelationships)
               ListTile(
@@ -1198,7 +1198,7 @@ class _ZyraCodeScreenState extends State<ZyraCodeScreen>
                   Text(
                     _signupPreviewNotice!,
                     key: const ValueKey('signup_code_action_info'),
-                    style: ZyraText.subtext(size: 12.5),
+                    style: ZyraText.helper(),
                   ),
               ],
             )
@@ -1257,19 +1257,19 @@ class _RequestCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(request.otherFirstName, style: ZyraText.body(size: 15)),
+          Text(request.otherFirstName, style: ZyraText.mainText()),
           const SizedBox(height: 3),
           Text(
             request.isIncoming
                 ? 'Wants to link with you'
                 : 'Waiting for their answer',
-            style: ZyraText.subtext(size: 11.5),
+            style: ZyraText.helper(),
           ),
           if (request.isIncoming) ...[
             const SizedBox(height: 8),
             Text(
               ZyraMembershipCatalog.guardianAccessTerms,
-              style: ZyraText.subtext(size: 10.75),
+              style: ZyraText.detail(),
             ),
           ],
           const SizedBox(height: 12),

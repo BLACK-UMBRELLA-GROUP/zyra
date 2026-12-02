@@ -108,7 +108,7 @@ class ZyraGuardianEndedHistoryRow extends StatelessWidget {
               children: [
                 Text(
                   '${row.seekerName} & ${row.otherFirstName}',
-                  style: ZyraText.body(size: 18),
+                  style: ZyraText.smallTitle(),
                 ),
                 const SizedBox(height: 3),
                 Text(

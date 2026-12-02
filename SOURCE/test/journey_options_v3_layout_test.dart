@@ -166,18 +166,19 @@ void main() {
           photoWidget.decoration is BoxDecoration &&
           (photoWidget.decoration as BoxDecoration).shape == BoxShape.circle;
       expect(photoIsRound || roundPhoto.evaluate().isNotEmpty, isTrue);
-      // LOCK 33 keeps the first name fitted and surname on its own line.
-      final name = find.text('Sara');
-      final surname = find.text('Ahmed');
+      // LOCK52 dr03/JOURNEY_TAB V5: the full name shares one Big-line job.
+      final name = find.text('Sara Ahmed');
       expect(name, findsOneWidget);
-      expect(surname, findsOneWidget);
-      expect(tester.widget<Text>(name).style!.fontSize, 24);
-      expect(tester.widget<Text>(name).style!.fontWeight, FontWeight.w300);
-      expect(tester.widget<Text>(name).maxLines, 1);
-      expect(tester.widget<Text>(name).overflow, TextOverflow.ellipsis);
-      expect(tester.widget<Text>(name).semanticsLabel, 'Sara Ahmed');
-      expect(tester.widget<Text>(surname).maxLines, 2);
-      expect(tester.widget<Text>(surname).overflow, TextOverflow.ellipsis);
+      final nameWidget = tester.widget<Text>(name);
+      expect(nameWidget.style!.fontSize, 24);
+      expect(nameWidget.style!.fontWeight, FontWeight.w300);
+      expect(nameWidget.maxLines, isNull);
+      expect(nameWidget.overflow, isNull);
+      final paragraph = tester.renderObject<RenderParagraph>(
+        find.descendant(of: name, matching: find.byType(RichText)),
+      );
+      expect(paragraph.didExceedMaxLines, isFalse);
+      expect(paragraph.size.height, lessThan(40));
       expect(find.text('STAGE 4 OF 8 · FAITH & VALUES'), findsOneWidget);
       final details = find.text('27 · Birmingham · British');
       expect(details, findsOneWidget);

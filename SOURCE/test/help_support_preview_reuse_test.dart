@@ -63,7 +63,7 @@ Widget _harness(
     data: MediaQuery.of(context).copyWith(
       padding: const EdgeInsets.only(top: 24, bottom: 24),
       viewPadding: const EdgeInsets.only(top: 24, bottom: 24),
-      textScaler: TextScaler.linear(textScale),
+      textScaler: ZyraText.limitScaler(TextScaler.linear(textScale)),
     ),
     child: child!,
   ),
@@ -224,7 +224,7 @@ void main() {
     expect(find.text('What do you need help with?'), findsOneWidget);
     expect(
       tester.widget<Text>(find.text(retained.question)).style!.fontSize,
-      14.5,
+      14,
     );
     expect(find.text(retained.answer), findsNothing);
     _noAccountTools();
@@ -232,10 +232,7 @@ void main() {
     await tester.tap(find.text(retained.question));
     await tester.pumpAndSettle();
     expect(find.text(retained.answer), findsOneWidget);
-    expect(
-      tester.widget<Text>(find.text(retained.answer)).style!.fontSize,
-      13.5,
-    );
+    expect(tester.widget<Text>(find.text(retained.answer)).style!.fontSize, 14);
     expect(find.byType(AnimatedRotation), findsOneWidget);
     expect(navigation.pushes, 1);
     _noAccountTools();
@@ -404,7 +401,11 @@ void main() {
     expect(find.text(retained.answer), findsOneWidget);
     final scroll = find.descendant(
       of: find.byKey(const ValueKey('help-support-preview-scroll')),
-      matching: find.byType(Scrollable),
+      matching: find.byWidgetPredicate(
+        (widget) =>
+            widget is Scrollable &&
+            axisDirectionToAxis(widget.axisDirection) == Axis.vertical,
+      ),
     );
     expect(
       tester.state<ScrollableState>(scroll).position.maxScrollExtent,

@@ -65,7 +65,7 @@ Widget _app(Widget screen, {double scale = 1, bool reduce = true}) =>
         data: MediaQuery.of(context).copyWith(
           padding: const EdgeInsets.only(top: 59, bottom: 34),
           viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           disableAnimations: reduce,
         ),
         child: RepaintBoundary(key: _captureKey, child: child!),
@@ -86,6 +86,11 @@ Future<void> _mount(
   addTearDown(tester.view.resetDevicePixelRatio);
   await tester.pumpWidget(_app(screen, scale: scale, reduce: reduce));
   await tester.pumpAndSettle();
+  expect(
+    MediaQuery.textScalerOf(tester.element(find.byKey(_captureKey))).scale(17),
+    closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),
+    reason: 'The app fixture applies the locked 23/17 normal-text cap.',
+  );
   expect(tester.takeException(), isNull);
 }
 
@@ -727,8 +732,8 @@ void main() {
         findsNothing,
       );
       final text = tester.widget<Text>(label);
-      expect(text.style?.fontSize, 11.5);
-      expect(text.style?.color, ZyraColors.goldText);
+      expect(text.style?.fontSize, 11);
+      expect(text.style?.color, ZyraColors.secondaryText);
       expect(tester.takeException(), isNull);
       await _capture(tester, 'guardian-access-text-only');
     },

@@ -284,7 +284,7 @@ class ZyraPhoneAccessPresentation extends StatelessWidget {
             const SizedBox(height: 16),
             Text(
               'What ZYRA can use on this phone.',
-              style: ZyraText.heading(size: 22),
+              style: ZyraText.helper(color: ZyraColors.secondaryText),
             ),
             const SizedBox(height: 18),
             ZyraFloatingSurface(
@@ -352,7 +352,7 @@ class ZyraPhoneAccessPresentation extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(row.name, style: ZyraText.body(size: 15)),
+                  Text(row.name, style: ZyraText.mainText()),
                   const SizedBox(height: 4),
                   Text(
                     row.why,
@@ -377,7 +377,7 @@ class ZyraPhoneAccessPresentation extends StatelessWidget {
               child: Text(
                 controller.label(row.permission),
                 style: ZyraText.body(
-                  size: 11.5,
+                  size: 12,
                   color: gold ? ZyraColors.goldText : color,
                 ),
               ),

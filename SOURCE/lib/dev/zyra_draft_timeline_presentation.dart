@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 
 import '../data/zyra_journey_stages.dart';
 import '../data/zyra_timeline_milestones.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_state_widgets.dart';
@@ -70,13 +71,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
 
   Widget _chapterHeading(String label, {bool dim = false}) => Padding(
     padding: const EdgeInsets.only(top: 12, bottom: 14),
-    child: Text(
-      label.toUpperCase(),
-      style: ZyraText.subtext(
-        size: 11,
-        color: dim ? ZyraColors.foregroundMuted : ZyraColors.goldText,
-      ).copyWith(letterSpacing: 1.1),
-    ),
+    child: Text(label.toUpperCase(), style: ZyraText.label()),
   );
 
   Widget _rail({
@@ -165,9 +160,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
                 entry.invitationAccepted
                     ? 'Journey invitation accepted'
                     : ZyraTimelineMilestones.labelFor(entry.type),
-                style: quiet
-                    ? ZyraText.subtext(size: 13)
-                    : ZyraText.body(size: 15),
+                style: quiet ? ZyraText.subtext(size: 13) : ZyraText.mainText(),
               ),
               if (entry.occurredOn case final date?) ...[
                 const SizedBox(height: 4),
@@ -201,7 +194,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
                   child: Text(
                     'View compatibility',
                     style: ZyraText.button(
-                      size: 12.5,
+                      size: 13,
                       color: ZyraColors.goldText,
                     ),
                   ),
@@ -262,7 +255,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
             padding: const EdgeInsets.only(top: 12, bottom: 4),
             child: Text(
               'Journey ${entry.attemptNumber}',
-              style: ZyraText.heading(size: 21),
+              style: ZyraText.smallTitle(),
             ),
           ),
         );
@@ -291,7 +284,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
           content: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(stage.label, style: ZyraText.body(size: 15)),
+              Text(stage.label, style: ZyraText.mainText()),
               const SizedBox(height: 4),
               Text(
                 view.frozen ? 'Reached this stage' : 'In progress',
@@ -300,10 +293,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
               const SizedBox(height: 7),
               Text(
                 'YOU ARE HERE · ${stage.order} OF ${ZyraJourneyStages.count}',
-                style: ZyraText.subtext(
-                  size: 10.5,
-                  color: ZyraColors.goldText,
-                ).copyWith(letterSpacing: .5),
+                style: ZyraText.label(color: ZyraColors.goldText),
               ),
             ],
           ),
@@ -337,7 +327,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
     final busy = pending.state == ZyraDraftTimelinePendingState.confirming;
     return Builder(
       builder: (context) => ZyraFloatingSurface(
-        radius: 18,
+        radius: ZyraCardMetrics.floatingRadius,
         circle: false,
         gold: false,
         child: Container(
@@ -346,7 +336,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(
             color: ZyraColors.surfaceFill,
-            borderRadius: BorderRadius.circular(18),
+            borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
             border: Border.all(color: ZyraColors.surfaceBorder),
           ),
           child: Column(
@@ -361,7 +351,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
               const SizedBox(height: 6),
               Text(
                 '$label · ${dateLabel(pending.occurredOn)}',
-                style: ZyraText.subtext(size: 12.5),
+                style: ZyraText.helper(),
               ),
               if (!waiting) ...[
                 const SizedBox(height: 10),
@@ -375,10 +365,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
                         context,
                         busy ? null : onNotYet,
                       ),
-                      child: Text(
-                        'Not yet',
-                        style: ZyraText.button(size: 12.5),
-                      ),
+                      child: Text('Not yet', style: ZyraText.button(size: 13)),
                     ),
                     ZyraFloatingSurface(
                       radius: 999,
@@ -396,7 +383,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
                         child: Text(
                           busy ? 'Confirming…' : 'Confirm',
                           style: ZyraText.button(
-                            size: 12.5,
+                            size: 13,
                             color: ZyraColors.goldText,
                           ),
                         ),
@@ -674,22 +661,13 @@ class _TimelineAnswerState extends State<_TimelineAnswer> {
                   ),
                   if (open) ...[
                     const SizedBox(height: 12),
-                    Text(
-                      'YOU',
-                      style: ZyraText.subtext(
-                        size: 10.5,
-                        color: ZyraColors.goldText,
-                      ),
-                    ),
+                    Text('YOU', style: ZyraText.label()),
                     const SizedBox(height: 3),
                     Text(widget.pair.mine, style: ZyraText.body(size: 13)),
                     const SizedBox(height: 12),
                     Text(
                       widget.theirName.toUpperCase(),
-                      style: ZyraText.subtext(
-                        size: 10.5,
-                        color: ZyraColors.goldText,
-                      ),
+                      style: ZyraText.label(),
                     ),
                     const SizedBox(height: 3),
                     Text(widget.pair.theirs, style: ZyraText.body(size: 13)),

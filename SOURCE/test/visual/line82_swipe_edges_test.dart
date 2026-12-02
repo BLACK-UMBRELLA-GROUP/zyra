@@ -129,7 +129,7 @@ void main() {
         final headerBefore = tester.getRect(header);
         final card = tester.getRect(clip);
         final selected = tester.widget<ZyraSwipeTrack>(track).index;
-        final inset = route == _Route.filters ? 21.0 : 20.0;
+        const inset = 20.0;
         expect(card.left, closeTo(inset, .01));
         expect(card.right, closeTo(size.width - inset, .01));
         final last = switch (route) {

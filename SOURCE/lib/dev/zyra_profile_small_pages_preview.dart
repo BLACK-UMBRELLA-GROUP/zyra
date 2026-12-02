@@ -1,3 +1,4 @@
+import '../widgets/zyra_profile_content_sheet.dart';
 import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
@@ -172,7 +173,7 @@ class ZyraInvitePreview extends StatelessWidget {
             Text(
               link,
               textAlign: TextAlign.center,
-              style: ZyraText.body(size: 17).copyWith(letterSpacing: .3),
+              style: ZyraText.helper().copyWith(letterSpacing: .3),
             ),
             const SizedBox(height: 14),
             Wrap(
@@ -183,14 +184,14 @@ class ZyraInvitePreview extends StatelessWidget {
                 _Action(
                   key: const ValueKey('small_pages_copy_link'),
                   label: 'Copy link',
-                  minimumHeight: 40,
+                  inCard: true,
                   outlined: true,
                   onPressed: onCopy,
                 ),
                 _Action(
                   key: const ValueKey('small_pages_share_link'),
                   label: 'Share',
-                  minimumHeight: 40,
+                  inCard: true,
                   onPressed: onShare,
                 ),
               ],
@@ -249,7 +250,7 @@ class ZyraRequestRestartPreview extends StatelessWidget {
         buttonKey: ValueKey('draft_restart_send_$subjectId'),
         label: sent ? 'Request sent' : 'Request restart',
         outlined: sent || reason != null,
-        minimumHeight: 50,
+
         onPressed: sent || reason != null ? null : onRequest,
       ),
       children: [
@@ -260,7 +261,7 @@ class ZyraRequestRestartPreview extends StatelessWidget {
             children: [
               Text(
                 'A new Journey, not a reopened one',
-                style: ZyraText.heading(size: 21).copyWith(height: 1.3),
+                style: ZyraText.smallTitle().copyWith(height: 1.3),
               ),
               const SizedBox(height: 8),
               Text(
@@ -309,50 +310,57 @@ class _Page extends StatelessWidget {
   final Widget? footer;
 
   @override
-  Widget build(BuildContext context) => Material(
-    key: ValueKey(id),
-    color: Colors.transparent,
-    child: DecoratedBox(
-      decoration: BoxDecoration(gradient: ZyraColors.brandGradient),
-      child: SafeArea(
-        child: KeyedSubtree(
-          key: ValueKey('${id}_scroll'),
-          child: CustomScrollView(
-            physics: const ScrollPhysics(),
-            slivers: [
-              SliverPadding(
-                padding: const EdgeInsets.fromLTRB(22, 20, 22, 0),
-                sliver: SliverToBoxAdapter(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Text(title, style: ZyraText.pageTitle()),
-                      const SizedBox(height: 18),
-                      ...children,
-                    ],
-                  ),
+  Widget build(BuildContext context) => ZyraProfileSheetScope.of(context)
+      ? ZyraProfileSheetBody(
+          key: ValueKey(id),
+          scrollKey: ValueKey('${id}_scroll'),
+          title: title,
+          children: [...children, ?footer],
+        )
+      : Material(
+          key: ValueKey(id),
+          color: Colors.transparent,
+          child: DecoratedBox(
+            decoration: BoxDecoration(gradient: ZyraColors.brandGradient),
+            child: SafeArea(
+              child: KeyedSubtree(
+                key: ValueKey('${id}_scroll'),
+                child: CustomScrollView(
+                  physics: const ScrollPhysics(),
+                  slivers: [
+                    SliverPadding(
+                      padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
+                      sliver: SliverToBoxAdapter(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            Text(title, style: ZyraText.pageTitle()),
+                            const SizedBox(height: 18),
+                            ...children,
+                          ],
+                        ),
+                      ),
+                    ),
+                    if (footer case final action?)
+                      SliverFillRemaining(
+                        hasScrollBody: false,
+                        child: Padding(
+                          padding: const EdgeInsets.fromLTRB(20, 14, 20, 0),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            mainAxisAlignment: MainAxisAlignment.end,
+                            children: [action],
+                          ),
+                        ),
+                      )
+                    else
+                      const SliverToBoxAdapter(child: SizedBox(height: 16)),
+                  ],
                 ),
               ),
-              if (footer case final action?)
-                SliverFillRemaining(
-                  hasScrollBody: false,
-                  child: Padding(
-                    padding: const EdgeInsets.fromLTRB(22, 14, 22, 0),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      mainAxisAlignment: MainAxisAlignment.end,
-                      children: [action],
-                    ),
-                  ),
-                )
-              else
-                const SliverToBoxAdapter(child: SizedBox(height: 16)),
-            ],
+            ),
           ),
-        ),
-      ),
-    ),
-  );
+        );
 }
 
 class _ListSection extends StatelessWidget {
@@ -418,7 +426,7 @@ class ZyraProfileSmallPageRow extends StatelessWidget {
               Text(title, style: ZyraText.body(size: 14)),
               if (subtitle case final text?) ...[
                 const SizedBox(height: 3),
-                Text(text, style: _secondary(12.5, height: 1.45)),
+                Text(text, style: _secondary(13, height: 1.45)),
               ],
             ],
           ),
@@ -463,10 +471,10 @@ class _RoleCard extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text('$role profile', style: ZyraText.body(size: 17)),
+                      Text('$role profile', style: ZyraText.body(size: 20)),
                       if (plan case final text?) ...[
                         const SizedBox(height: 2),
-                        Text(text, style: _secondary(12.5)),
+                        Text(text, style: _secondary(13)),
                       ],
                     ],
                   ),
@@ -502,7 +510,7 @@ class _RoleCard extends StatelessWidget {
                     : 'small_pages_switch_role',
               ),
               label: plan == null ? 'Add a $role profile' : 'Switch to $role',
-              minimumHeight: 44,
+              inCard: true,
               onPressed: onAction,
             ),
           ],
@@ -525,11 +533,11 @@ class _Card extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ZyraFloatingSurface(
-    radius: 16,
+    radius: 20,
     child: DecoratedBox(
       decoration: BoxDecoration(
         color: ZyraColors.cardSurface,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(20),
         border: Border.all(
           color: selected
               ? ZyraColors.journeyGold.withValues(alpha: .6)
@@ -546,14 +554,14 @@ class _Action extends StatelessWidget {
   const _Action({
     super.key,
     required this.label,
-    required this.minimumHeight,
+    this.inCard = false,
     required this.onPressed,
     this.outlined = false,
     this.buttonKey,
   });
 
   final String label;
-  final double minimumHeight;
+  final bool inCard;
   final VoidCallback? onPressed;
   final bool outlined;
   final Key? buttonKey;
@@ -563,13 +571,12 @@ class _Action extends StatelessWidget {
     final action = OutlinedButton(
       key: buttonKey,
       onPressed: ZyraTapFeedback.onTap(context, onPressed),
-      style: ZyraButtonStyle.defaultStyle(
+      style: (inCard ? ZyraButtonStyle.inCardWith : ZyraButtonStyle.mainWith)(
         OutlinedButton.styleFrom(
           backgroundColor: outlined ? Colors.transparent : ZyraColors.ivoryTop,
           foregroundColor: outlined ? ZyraColors.goldText : ZyraColors.espresso,
           disabledForegroundColor: ZyraColors.strongSecondaryText,
           padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
-          minimumSize: Size(0, minimumHeight),
           tapTargetSize: MaterialTapTargetSize.shrinkWrap,
           shape: const StadiumBorder(),
           side: BorderSide(
@@ -585,7 +592,7 @@ class _Action extends StatelessWidget {
       child: Text(
         label,
         textAlign: TextAlign.center,
-        style: ZyraText.button(size: 14),
+        style: ZyraText.button(size: inCard ? 13 : 14),
       ),
     );
     if (outlined) return action;
@@ -619,7 +626,7 @@ class _Caption extends StatelessWidget {
     // These captions can sit under the floating card’s shadow.
     child: Text(
       text,
-      style: _secondary(12.5).copyWith(color: ZyraColors.strongSecondaryText),
+      style: _secondary(13).copyWith(color: ZyraColors.strongSecondaryText),
     ),
   );
 }

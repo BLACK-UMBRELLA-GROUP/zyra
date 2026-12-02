@@ -1,3 +1,4 @@
+import '../support/lock52_card_navigation_driver.dart';
 import 'dart:convert';
 import 'dart:io';
 // Actual LOCK10 V7 local shell interactions. Insets prove layout only:
@@ -90,11 +91,12 @@ void main() {
       final semantics = t.ensureSemantics();
 
       expect(find.bySemanticsLabel('Age, filter 1 of 4'), findsOneWidget);
-      expect(t.widget<InkWell>(key('filter_previous')).onTap, isNull);
+      expect(find.byKey(const ValueKey('filter_next')), findsNothing);
+      expect(find.byKey(const ValueKey('filter_previous')), findsNothing);
       expect(find.text('Clear'), findsOneWidget);
       expect(
         t.getRect(key('filters_card')),
-        const Rect.fromLTWH(21, 147, 388, 648),
+        const Rect.fromLTWH(20, 147, 390, 652),
       );
       await cap('f01_age__any');
       final neighbour = key('filter_scroll_1');
@@ -111,7 +113,7 @@ void main() {
       await h.flush();
       await t.pump();
       expect(find.bySemanticsLabel('Location, filter 2 of 4'), findsOneWidget);
-      await h.tap('filter_previous');
+      await tapFilterStep(h.tester, -1);
       await t.pump();
       expect(key('concept_age_range'), findsNothing);
       await h.tap('concept_age_1');
@@ -164,7 +166,7 @@ void main() {
       expect(find.text('18 – 70'), findsNWidgets(2));
       expect(key('concept_age_range'), findsOneWidget);
       await h.tap('concept_reset_filter_draft');
-      await h.tap('filter_next');
+      await tapFilterStep(h.tester, 1);
       expect(find.bySemanticsLabel('Location, filter 2 of 4'), findsOneWidget);
       expect(find.text('Location'), findsOneWidget);
       expect(find.text('United Kingdom'), findsOneWidget);
@@ -226,7 +228,7 @@ void main() {
       await h.flush();
       await t.pump();
       expect(key('filter_search_ethnicity'), findsOneWidget);
-      await h.tap('filter_previous');
+      await tapFilterStep(h.tester, -1);
       await t.pump();
       expect(key('filter_add_2_GB'), findsOneWidget);
       expect(key('filter_remove_2_GB'), findsNothing);
@@ -265,9 +267,10 @@ void main() {
       expect(find.text('Dominican (Dominican Republic)'), findsOneWidget);
       FocusManager.instance.primaryFocus?.unfocus();
       await h.flush();
-      await h.tap('filter_next');
+      await tapFilterStep(h.tester, 1);
       expect(find.bySemanticsLabel('Ethnicity, filter 4 of 4'), findsOneWidget);
-      expect(t.widget<InkWell>(key('filter_next')).onTap, isNull);
+      expect(find.byKey(const ValueKey('filter_next')), findsNothing);
+      expect(find.byKey(const ValueKey('filter_previous')), findsNothing);
       await cap('f09_ethnicity__popular');
       oldChip();
       oldSearch.onChanged!('stale');
@@ -339,11 +342,11 @@ void main() {
     }
 
     await capLarge('large_age');
-    await h.tap('filter_next');
+    await tapFilterStep(h.tester, 1);
     await capLarge('large_location');
-    await h.tap('filter_next');
+    await tapFilterStep(h.tester, 1);
     await capLarge('large_nationality');
-    await h.tap('filter_next');
+    await tapFilterStep(h.tester, 1);
     await capLarge('large_ethnicity');
   });
   testWidgets('Filters link opens detached traffic-light preferences', (
@@ -427,10 +430,10 @@ void main() {
     expect(find.text('Clear'), findsOneWidget);
     await h.tap('concept_age_1');
     expect(key('concept_age_range'), findsOneWidget);
-    await h.tap('filter_next');
+    await tapFilterStep(h.tester, 1);
     await h.tap('concept_where_2');
     expect(find.text('Members anywhere in the world.'), findsOneWidget);
-    await h.tap('filter_next');
+    await tapFilterStep(h.tester, 1);
     expect(find.text('Nationality'), findsOneWidget);
     expect(find.text('SEEKER ONE'), findsOneWidget);
     expect(find.text('Comes with Seeker One'), findsOneWidget);
@@ -443,14 +446,14 @@ void main() {
     await h.tapText('Not now');
     h.assertPage('filters');
     expect(find.text('Nationality'), findsOneWidget);
-    await h.tap('filter_next');
+    await tapFilterStep(h.tester, 1);
     expect(find.text('Ethnicity'), findsOneWidget);
     expect(find.text('Comes with Seeker One'), findsOneWidget);
     expect(key('filter_search_ethnicity'), findsNothing);
-    await h.tap('filter_previous');
-    await h.tap('filter_previous');
+    await tapFilterStep(h.tester, -1);
+    await tapFilterStep(h.tester, -1);
     expect(find.text('Members anywhere in the world.'), findsOneWidget);
-    await h.tap('filter_previous');
+    await tapFilterStep(h.tester, -1);
     expect(key('concept_age_range'), findsOneWidget);
     await h.tap('concept_reset_filter_draft');
     expect(find.text('Clear'), findsOneWidget);
@@ -465,11 +468,11 @@ void main() {
     expect(find.text('No profiles in this view.'), findsOneWidget);
     await h.tap('concept_edit_filters');
     expect(find.text('Clear (2)'), findsOneWidget);
-    await h.tap('filter_next');
-    await h.tap('filter_next');
+    await tapFilterStep(h.tester, 1);
+    await tapFilterStep(h.tester, 1);
     expect(key('filter_search_nationality'), findsOneWidget);
     expect(key('filter_remove_2_JP'), findsOneWidget);
-    await h.tap('filter_next');
+    await tapFilterStep(h.tester, 1);
     expect(key('filter_search_ethnicity'), findsOneWidget);
     expect(key('filter_remove_3_somali'), findsOneWidget);
   });

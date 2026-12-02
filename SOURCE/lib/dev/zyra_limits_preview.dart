@@ -141,7 +141,7 @@ class ZyraProfilesLimitCard extends StatelessWidget {
                     'You’ve seen your 25 for now',
                     textAlign: TextAlign.center,
                     style: ZyraText.heading(
-                      size: 22,
+                      size: 24,
                     ).copyWith(fontWeight: FontWeight.w300),
                   ),
                   const SizedBox(height: 8),
@@ -234,7 +234,7 @@ class ZyraRequestsFullSheet extends StatelessWidget {
                 'Your requests are full',
                 textAlign: TextAlign.center,
                 style: ZyraText.heading(
-                  size: 21,
+                  size: 20,
                 ).copyWith(fontWeight: FontWeight.w300),
               ),
               const SizedBox(height: 8),
@@ -310,33 +310,47 @@ class _LimitButton extends StatelessWidget {
   final bool quiet;
 
   @override
-  Widget build(BuildContext context) => DecoratedBox(
-    decoration: BoxDecoration(
-      borderRadius: const BorderRadius.all(Radius.circular(999)),
-      boxShadow: primary ? const [] : ZyraFloatingSurface.standardShadows,
-    ),
-    child: FilledButton(
-      style: ZyraButtonStyle.defaultStyle(
-        FilledButton.styleFrom(
-          minimumSize: const Size(0, 50),
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-          backgroundColor: primary
-              ? ZyraColors.ivoryTop
-              : quiet
-              ? ZyraColors.ivoryTop
-              : ZyraColors.confirmSheetSurface,
-          foregroundColor: quiet
-              ? ZyraColors.secondaryText
-              : ZyraColors.espresso,
-          side: primary
-              ? BorderSide.none
-              : BorderSide(color: ZyraColors.ink(.10)),
-          textStyle: ZyraText.button(size: 14),
-        ),
-        apply: primary,
-      ),
-      onPressed: ZyraTapFeedback.onTap(context, onPressed),
-      child: Text(label, textAlign: TextAlign.center),
-    ),
-  );
+  Widget build(BuildContext context) => quiet
+      ? TextButton(
+          onPressed: ZyraTapFeedback.onTap(context, onPressed),
+          style: TextButton.styleFrom(
+            minimumSize: const Size.fromHeight(44),
+            foregroundColor: ZyraColors.secondaryText,
+            backgroundColor: Colors.transparent,
+            textStyle: ZyraText.button(size: 13),
+          ),
+          child: Text(label, textAlign: TextAlign.center),
+        )
+      : DecoratedBox(
+          decoration: BoxDecoration(
+            borderRadius: const BorderRadius.all(Radius.circular(999)),
+            boxShadow: primary ? const [] : ZyraFloatingSurface.standardShadows,
+          ),
+          child: FilledButton(
+            style: ZyraButtonStyle.mainWith(
+              FilledButton.styleFrom(
+                minimumSize: const Size(0, 52),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 10,
+                ),
+                backgroundColor: primary
+                    ? ZyraColors.ivoryTop
+                    : quiet
+                    ? ZyraColors.ivoryTop
+                    : ZyraColors.confirmSheetSurface,
+                foregroundColor: quiet
+                    ? ZyraColors.secondaryText
+                    : ZyraColors.espresso,
+                side: primary
+                    ? BorderSide.none
+                    : BorderSide(color: ZyraColors.ink(.10)),
+                textStyle: ZyraText.button(size: 14),
+              ),
+              apply: primary,
+            ),
+            onPressed: ZyraTapFeedback.onTap(context, onPressed),
+            child: Text(label, textAlign: TextAlign.center),
+          ),
+        );
 }

@@ -97,7 +97,7 @@ class ZyraAccountSwitchScreen extends StatelessWidget {
                     child: Text(
                       'Switch Account',
                       textAlign: TextAlign.center,
-                      style: ZyraText.heading(size: 17),
+                      style: ZyraText.pageTitle(),
                     ),
                   ),
                   const SizedBox(width: 48),
@@ -144,29 +144,18 @@ class ZyraAccountSwitchScreen extends StatelessWidget {
                           color: ZyraColors.unlockText,
                         ),
                         SizedBox(width: 9),
-                        Text(
-                          'ONE TRUSTED IDENTITY',
-                          style: ZyraText.chapterLabel(
-                            color: ZyraColors.goldText,
-                          ),
-                        ),
+                        Text('ONE TRUSTED IDENTITY', style: ZyraText.label()),
                       ],
                     ),
                     SizedBox(height: 12),
                     Text(
                       ZyraAccountContextPolicy.sharedSummary,
-                      style: ZyraText.subtext(
-                        size: 11.5,
-                        color: ZyraColors.ink(0.56),
-                      ),
+                      style: ZyraText.mainText(color: ZyraColors.ink(0.56)),
                     ),
                     SizedBox(height: 5),
                     Text(
                       ZyraAccountContextPolicy.separateSummary,
-                      style: ZyraText.subtext(
-                        size: 11.5,
-                        color: ZyraColors.ink(0.46),
-                      ),
+                      style: ZyraText.mainText(color: ZyraColors.ink(0.46)),
                     ),
                   ],
                 ),
@@ -196,7 +185,7 @@ class ZyraAccountSwitchButton extends StatelessWidget {
           key: const ValueKey('switch-account-button'),
           onPressed: ZyraTapFeedback.onTap(context, onPressed),
           icon: const Icon(Icons.swap_horiz_rounded, size: 16),
-          label: Text('Switch', style: ZyraText.subtext(size: 11.5)),
+          label: Text('Switch', style: ZyraText.button(size: 13)),
           style: OutlinedButton.styleFrom(
             foregroundColor: ZyraColors.foreground,
             backgroundColor: ZyraColors.surfaceFill,
@@ -277,12 +266,7 @@ class _AccountOption extends StatelessWidget {
                           SizedBox(height: 3),
                           Text(
                             option.subtitle,
-                            maxLines: 2,
-                            overflow: TextOverflow.ellipsis,
-                            style: ZyraText.subtext(
-                              size: 10.5,
-                              color: ZyraColors.ink(0.38),
-                            ),
+                            style: ZyraText.helper(color: ZyraColors.ink(0.38)),
                           ),
                         ],
                       ),

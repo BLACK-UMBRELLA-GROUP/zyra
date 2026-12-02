@@ -56,29 +56,52 @@ void main() {
     ZyraErrorKind.offline,
     ZyraErrorKind.serviceUnavailable,
   ]) {
-    testWidgets('$kind retains the locked tan retry surface while connecting', (
+    testWidgets('$kind uses the normal main button while connecting', (
       tester,
     ) async {
       final pending = Completer<void>();
       await _mount(tester, kind, () => pending.future);
       final button = tester.widget<OutlinedButton>(_primary);
-      const tan = Color(0xFFF1EADE);
+      expect(button.onPressed, isNotNull);
+      expect(button.style!.backgroundColor!.resolve({}), ZyraColors.ivoryTop);
+      expect(button.style!.foregroundColor!.resolve({}), ZyraColors.espresso);
       expect(
-        button.style!.backgroundColor!.resolve({})!.toARGB32(),
-        tan.toARGB32(),
+        button.style!.side!.resolve({})!.color,
+        ZyraColors.journeyGold.withValues(alpha: .7),
       );
-      expect(button.style!.foregroundColor!.resolve({}), ZyraColors.goldText);
+      expect(button.style!.minimumSize!.resolve({})!.height, 52);
+      expect(button.style!.textStyle!.resolve({})!.fontSize, 14);
+      expect(button.style!.textStyle!.resolve({})!.fontFamily, 'Poppins');
+      expect(tester.getSize(_primary).height, 52);
+      expect(
+        tester.widget<Text>(find.text(kind.content.title)).style!.fontSize,
+        28,
+      );
       await tester.tap(_primary);
       await tester.pump();
       expect(find.text('Connecting…'), findsOneWidget);
       final connecting = tester.widget<OutlinedButton>(_primary);
       expect(connecting.onPressed, isNull);
+      const disabled = {WidgetState.disabled};
       expect(
-        connecting.style!.backgroundColor!.resolve({
-          WidgetState.disabled,
-        })!.toARGB32(),
-        tan.toARGB32(),
+        connecting.style!.backgroundColor!.resolve(disabled),
+        ZyraColors.ivoryTop.withValues(alpha: .5),
       );
+      expect(
+        connecting.style!.foregroundColor!.resolve(disabled),
+        ZyraColors.espresso,
+      );
+      expect(
+        connecting.style!.side!.resolve(disabled)!.color,
+        ZyraColors.journeyGold.withValues(alpha: .35),
+      );
+      expect(connecting.style!.minimumSize!.resolve(disabled)!.height, 52);
+      expect(connecting.style!.textStyle!.resolve(disabled)!.fontSize, 14);
+      expect(
+        connecting.style!.textStyle!.resolve(disabled)!.fontFamily,
+        'Poppins',
+      );
+      expect(tester.getSize(_primary).height, 52);
       await tester.pumpWidget(const SizedBox.shrink());
       pending.complete();
       await tester.pump();

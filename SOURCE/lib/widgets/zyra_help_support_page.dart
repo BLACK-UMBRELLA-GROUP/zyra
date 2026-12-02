@@ -5,6 +5,7 @@ import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import 'zyra_developer_title.dart';
 import 'zyra_floating_surface.dart';
+import 'zyra_request_tab_pill.dart';
 import 'zyra_tap_feedback.dart';
 
 /// LOCK 43 presentation. The retained Help owner supplies its immutable FAQ
@@ -125,10 +126,7 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
                                 ),
                                 child: Text(
                                   category.title.toUpperCase(),
-                                  style: ZyraText.body(
-                                    size: 10.5,
-                                    color: ZyraColors.secondaryText,
-                                  ).copyWith(letterSpacing: 1),
+                                  style: ZyraText.label(),
                                 ),
                               ),
                               _card(
@@ -198,14 +196,11 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
             onChanged: widget.onQuery,
             minLines: 1,
             maxLines: null,
-            style: ZyraText.body(size: 15, color: ZyraColors.espresso),
+            style: ZyraText.subheading(),
             decoration: InputDecoration(
               hintText: 'What do you need help with?',
               hintMaxLines: 3,
-              hintStyle: ZyraText.body(
-                size: 15,
-                color: ZyraColors.secondaryText,
-              ),
+              hintStyle: ZyraText.subheading(color: ZyraColors.secondaryText),
               isDense: true,
               contentPadding: const EdgeInsets.symmetric(vertical: 12),
               border: InputBorder.none,
@@ -222,46 +217,17 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
   Widget _topics() => SingleChildScrollView(
     key: const ValueKey('help-support-topics'),
     scrollDirection: Axis.horizontal,
+    clipBehavior: Clip.none,
     child: Row(
       children: [
         for (final topic in ['All', ...widget.categories.map((c) => c.title)])
           Padding(
             padding: const EdgeInsets.only(right: 8),
-            child: Semantics(
+            child: ZyraRequestTabPill(
+              label: topic,
               selected: _topic == topic,
-              child: OutlinedButton(
-                key: ValueKey('help-topic:$topic'),
-                style: OutlinedButton.styleFrom(
-                  minimumSize: const Size(0, 34),
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 14,
-                    vertical: 6,
-                  ),
-                  backgroundColor: ZyraColors.ivoryTop,
-                  side: BorderSide(
-                    color: _topic == topic
-                        ? ZyraColors.journeyGold
-                        : ZyraColors.ink(0.16),
-                  ),
-                  shape: const StadiumBorder(),
-                  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                  visualDensity: VisualDensity.standard,
-                ),
-                onPressed: ZyraTapFeedback.onTap(
-                  context,
-                  () => _act(() => setState(() => _topic = topic)),
-                ),
-                child: Text(
-                  topic,
-                  softWrap: false,
-                  style: ZyraText.body(
-                    size: 13,
-                    color: _topic == topic
-                        ? ZyraColors.goldTextStrong
-                        : ZyraColors.espresso,
-                  ),
-                ),
-              ),
+              tapKey: ValueKey('help-topic:$topic'),
+              onTap: () => _act(() => setState(() => _topic = topic)),
             ),
           ),
       ],
@@ -288,13 +254,7 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
               child: Row(
                 children: [
                   Expanded(
-                    child: Text(
-                      entry.question,
-                      style: ZyraText.body(
-                        size: 14.5,
-                        color: ZyraColors.espresso,
-                      ),
-                    ),
+                    child: Text(entry.question, style: ZyraText.mainText()),
                   ),
                   const SizedBox(width: 10),
                   Icon(
@@ -313,7 +273,7 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
             child: Text(
               entry.answer,
               style: ZyraText.body(
-                size: 13.5,
+                size: 14,
                 color: ZyraColors.strongSecondaryText,
               ).copyWith(height: 1.55),
             ),
@@ -347,14 +307,11 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
         final text = Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
-              'Still need help?',
-              style: ZyraText.body(size: 14.5, color: ZyraColors.espresso),
-            ),
+            Text('Still need help?', style: ZyraText.mainText()),
             const SizedBox(height: 2),
             Text(
               'We reply by email within 2 working days.',
-              style: ZyraText.body(size: 12.5, color: ZyraColors.secondaryText),
+              style: ZyraText.helper(),
             ),
           ],
         );
@@ -374,7 +331,7 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
             12 +
             12 +
             30 +
-            textWidth('Still need help?', ZyraText.body(size: 14.5)) +
+            textWidth('Still need help?', ZyraText.mainText()) +
             textWidth('Contact us', ZyraText.body(size: 13));
         final stacked = requiredWidth > MediaQuery.sizeOf(context).width - 72;
         return Column(

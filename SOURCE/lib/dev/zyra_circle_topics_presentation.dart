@@ -7,6 +7,7 @@ import '../theme/zyra_text.dart';
 import '../widgets/zyra_profile_image.dart';
 import '../widgets/zyra_loading.dart';
 import '../widgets/zyra_state_widgets.dart';
+import '../widgets/zyra_request_tab_pill.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import '../theme/zyra_interaction_style.dart';
 import 'zyra_conversation_unread_badge.dart';
@@ -139,7 +140,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
     'Nov',
     'Dec',
   ];
-  static const _side = 21.0;
+  static const _side = 20.0;
 
   bool get _pastList => pastSelected && selected == null;
   bool get _pastTopic => pastSelected && selected != null;
@@ -207,12 +208,13 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
   );
 
   Widget _titleBar(BuildContext context) => Padding(
-    padding: const EdgeInsets.fromLTRB(_side, 14, _side, 5),
+    padding: const EdgeInsets.fromLTRB(_side, 16, _side, 5),
     child: Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Expanded(
           child: ZyraDeveloperTitle(
-            child: Text('Guardian Circle', style: ZyraText.heading(size: 28)),
+            child: Text('Guardian Circle', style: ZyraText.pageTitle()),
           ),
         ),
         const SizedBox(width: 8),
@@ -248,6 +250,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
     children: [
       SingleChildScrollView(
         scrollDirection: Axis.horizontal,
+        clipBehavior: Clip.none,
         padding: const EdgeInsets.fromLTRB(_side, 5, _side, 0),
         child: Row(
           children: [
@@ -398,13 +401,10 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
                       children: [
                         _chatName(
                           _pastName(tile),
-                          ZyraText.body(size: 15),
+                          ZyraText.mainText(),
                           muted: tile.muted,
                         ),
-                        Text(
-                          _pastDates(tile),
-                          style: ZyraText.subtext(size: 11.5),
-                        ),
+                        Text(_pastDates(tile), style: ZyraText.helper()),
                       ],
                     ),
                   ),
@@ -432,8 +432,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
         'You can talk about a past Journey any time.'
         '${viewerIsSeeker ? '\nYour Main Guardian always sees these. Other Guardians see them if you share past Journey summaries with them.' : ''}',
         textAlign: TextAlign.center,
-        style: ZyraText.body(
-          size: 11.5,
+        style: ZyraText.detail(
           // LOCK14 V9 Q182(a): the scrolled footer crosses the darker gradient.
           color: ZyraColors.strongSecondaryText,
         ).copyWith(height: 1.45),
@@ -468,12 +467,12 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
                   children: [
                     Text(
                       _pastTopic ? _pastName(tile) : tile.name,
-                      style: ZyraText.body(size: 16),
+                      style: ZyraText.smallTitle(),
                     ),
                     if (_pastTopic || tile.stage != null)
                       Text(
                         _pastTopic ? _pastDates(tile) : tile.stage!,
-                        style: ZyraText.subtext(size: 12),
+                        style: ZyraText.helper(),
                       ),
                     if (compact) ...[
                       const SizedBox(height: 6),
@@ -537,7 +536,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
         child: Text(
           message.body,
           textAlign: TextAlign.center,
-          style: ZyraText.subtext(size: 12),
+          style: ZyraText.mainText(color: ZyraColors.secondaryText),
         ),
       );
     }
@@ -578,7 +577,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
                       if (!own && message.senderIdentityLabel != null) ...[
                         Text(
                           message.senderIdentityLabel!,
-                          style: ZyraText.subtext(size: 12),
+                          style: ZyraText.helper(),
                         ),
                         const SizedBox(height: 4),
                       ],
@@ -596,8 +595,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
                           ),
                           child: Text(
                             'About ${item.about}',
-                            style: ZyraText.subtext(
-                              size: 11,
+                            style: ZyraText.detail(
                               color: ZyraColors.goldTextStrong,
                             ),
                           ),
@@ -608,13 +606,13 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
                         introduction,
                         const SizedBox(height: 5),
                       ],
-                      Text(message.body, style: ZyraText.body(size: 13)),
+                      Text(message.body, style: ZyraText.mainText()),
                       const SizedBox(height: 6),
                       Align(
                         alignment: Alignment.centerRight,
                         child: Text(
                           _time(message.createdAt.toLocal()),
-                          style: ZyraText.subtext(size: 10.5),
+                          style: ZyraText.detail(),
                         ),
                       ),
                     ],
@@ -629,7 +627,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
               child: Text(
                 _receipt(message),
                 textAlign: TextAlign.end,
-                style: ZyraText.subtext(size: 13, color: ZyraColors.goldText),
+                style: ZyraText.helper(color: ZyraColors.goldText),
               ),
             ),
         ],
@@ -664,12 +662,11 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
               child: Text(
                 label,
                 textAlign: TextAlign.center,
-                style: ZyraText.subtext(
-                  size: 11,
+                style: ZyraText.label(
                   color: gold
                       ? ZyraColors.goldText
                       : ZyraColors.foregroundMuted,
-                ).copyWith(letterSpacing: 1),
+                ),
               ),
             ),
           ),
@@ -702,10 +699,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
                 Expanded(
                   child: Text(
                     "You're reading only. Chat comes with Guardian One.",
-                    style: ZyraText.body(
-                      size: 12,
-                      color: ZyraColors.foregroundMuted,
-                    ),
+                    style: ZyraText.helper(color: ZyraColors.foregroundMuted),
                   ),
                 ),
               ],
@@ -752,13 +746,10 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
               maxLines: compactViewport ? 2 : 4,
               textInputAction: TextInputAction.send,
               onSubmitted: sending ? null : (_) => send(),
-              style: ZyraText.body(size: 14),
+              style: ZyraText.mainText(),
               decoration: InputDecoration(
                 hintText: 'Message your Circle',
-                hintStyle: ZyraText.body(
-                  size: 14,
-                  color: ZyraColors.foregroundMuted,
-                ),
+                hintStyle: ZyraText.mainText(color: ZyraColors.foregroundMuted),
                 filled: true,
                 fillColor: ZyraColors.surfaceFill,
                 contentPadding: const EdgeInsets.symmetric(
@@ -871,6 +862,32 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
     bool muted = false,
   }) {
     final count = selected ? 0 : unread;
+    final tab = id == 'all' || id == 'past' || id.startsWith('topic_');
+    if (tab) {
+      final pill = ZyraRequestTabPill(
+        semanticsKey: ValueKey('circle_topics_$id'),
+        label: label,
+        semanticLabel: _attentionLabel(label, unread: count, muted: muted),
+        selected: selected,
+        onTap: onTap,
+        bind: bind,
+        child: _chatName(
+          label,
+          ZyraText.helper(
+            color: selected ? ZyraColors.foreground : ZyraColors.secondaryText,
+          ),
+          muted: muted,
+        ),
+      );
+      return count == 0
+          ? pill
+          : ZyraConversationUnreadBadge(
+              unreadCount: count,
+              backgroundColor: ZyraColors.ivoryTop,
+              muted: muted,
+              child: pill,
+            );
+    }
     final pill = Container(
       constraints: const BoxConstraints(minHeight: 32),
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
@@ -885,8 +902,7 @@ class ZyraCircleTopicsPresentation extends StatelessWidget {
       ),
       child: _chatName(
         label,
-        ZyraText.body(
-          size: 13,
+        ZyraText.helper(
           color: selected || gold
               ? ZyraColors.goldText
               : ZyraColors.foregroundMuted,

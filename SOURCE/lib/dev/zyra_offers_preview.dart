@@ -37,31 +37,30 @@ class ZyraPauseBeforeDeleteCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  'Need a break instead?',
-                  style: ZyraText.heading(size: 17),
-                ),
+                Text('Need a break instead?', style: ZyraText.smallTitle()),
                 const SizedBox(height: 5),
                 _copy(
                   'Pause My Profile hides you and keeps everything as it is. Come back whenever you’re ready.',
-                  12.5,
+                  13,
                 ),
                 const SizedBox(height: 7),
                 _copy(
                   'If you delete and come back later, you start again: a new identity check, and the ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.basicJoiningPence)} joining fee if you choose Seeker Basic.',
-                  12.5,
+                  13,
                 ),
                 const SizedBox(height: 10),
                 OutlinedButton(
                   key: const ValueKey('offer_pause_before_delete'),
-                  style: OutlinedButton.styleFrom(
-                    minimumSize: const Size(0, 39),
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 18,
-                      vertical: 9,
+                  style: ZyraButtonStyle.inCardWith(
+                    OutlinedButton.styleFrom(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 18,
+                        vertical: 9,
+                      ),
+                      side: const BorderSide(color: ZyraColors.journeyGold),
+                      foregroundColor: ZyraColors.goldTextStrong,
                     ),
-                    side: const BorderSide(color: ZyraColors.journeyGold),
-                    foregroundColor: ZyraColors.goldTextStrong,
+                    apply: false,
                   ),
                   onPressed: ZyraTapFeedback.onTap(context, onPause),
                   child: const Text('Pause my profile'),
@@ -106,7 +105,7 @@ class ZyraRetentionPreviewSheet extends StatelessWidget {
               Text(
                 offer.title,
                 textAlign: TextAlign.center,
-                style: ZyraText.heading(size: 21),
+                style: ZyraText.smallTitle(),
               ),
               const SizedBox(height: 6),
               Center(
@@ -114,7 +113,7 @@ class ZyraRetentionPreviewSheet extends StatelessWidget {
                   width: 300,
                   child: _copy(
                     '${offer.amountLine} ${offer.afterLine}',
-                    13.5,
+                    13,
                     center: true,
                   ),
                 ),
@@ -133,24 +132,20 @@ class ZyraRetentionPreviewSheet extends StatelessWidget {
               const SizedBox(height: 16),
               _GoldAction(label: offer.stayLabel, onPressed: onStay),
               const SizedBox(height: 8),
-              ZyraFloatingSurface(
-                radius: 999,
-                child: OutlinedButton(
-                  key: const ValueKey('retention_offer_continue'),
-                  style: OutlinedButton.styleFrom(
-                    minimumSize: const Size.fromHeight(48),
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 15,
-                      vertical: 12,
-                    ),
-                    backgroundColor: ZyraColors.cardSurface,
-                    foregroundColor: ZyraColors.secondaryText,
-                    side: BorderSide.none,
-                    shape: const StadiumBorder(),
+              TextButton(
+                key: const ValueKey('retention_offer_continue'),
+                style: TextButton.styleFrom(
+                  minimumSize: const Size.fromHeight(44),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 15,
+                    vertical: 12,
                   ),
-                  onPressed: ZyraTapFeedback.onTap(context, onContinue),
-                  child: const Text('Continue to cancel'),
+                  backgroundColor: Colors.transparent,
+                  foregroundColor: ZyraColors.secondaryText,
+                  textStyle: ZyraText.button(size: 13),
                 ),
+                onPressed: ZyraTapFeedback.onTap(context, onContinue),
+                child: const Text('Continue to cancel'),
               ),
             ],
           ),
@@ -183,14 +178,14 @@ class ZyraEidGiftPreviewPage extends StatelessWidget {
       Text(
         'Eid Mubarak, $firstName',
         textAlign: TextAlign.center,
-        style: ZyraText.heading(size: 27),
+        style: ZyraText.bigLine(),
       ),
       const SizedBox(height: 8),
       Padding(
         padding: const EdgeInsets.symmetric(horizontal: 25),
         child: _copy(
           'Thank you for being part of ZYRA. May Allah accept from you and your family.',
-          14,
+          13,
           center: true,
         ),
       ),
@@ -200,18 +195,15 @@ class ZyraEidGiftPreviewPage extends StatelessWidget {
           padding: const EdgeInsets.all(18),
           child: Column(
             children: [
-              Text(
-                'YOUR EID GIFT',
-                style: ZyraText.chapterLabel(color: ZyraColors.goldTextStrong),
-              ),
+              Text('YOUR EID GIFT', style: ZyraText.label()),
               const SizedBox(height: 8),
               Text(
                 gift.title,
                 textAlign: TextAlign.center,
-                style: ZyraText.heading(size: 21),
+                style: ZyraText.smallTitle(),
               ),
               const SizedBox(height: 8),
-              _copy(gift.detail, 13.5, center: true),
+              _copy(gift.detail, 13, center: true),
             ],
           ),
         ),
@@ -270,10 +262,7 @@ class _ZyraRamadanDrawPreviewPageState
                 Expanded(
                   child: Text(
                     'You’re in. We’ll tell you on Eid al-Fitr if you’ve won. Ramadan Mubarak.',
-                    style: ZyraText.body(
-                      size: 13.5,
-                      color: ZyraColors.espresso,
-                    ),
+                    style: ZyraText.mainText(),
                   ),
                 ),
               ],
@@ -287,14 +276,14 @@ class _ZyraRamadanDrawPreviewPageState
       Text(
         'Ramadan Mubarak',
         textAlign: TextAlign.center,
-        style: ZyraText.heading(size: 26),
+        style: ZyraText.bigLine(),
       ),
       const SizedBox(height: 10),
       Padding(
         padding: const EdgeInsets.symmetric(horizontal: 26),
         child: _copy(
           'Enter once for a chance to win 6 months of ZYRA One. Free to enter — no payment and nothing to buy.',
-          14,
+          13,
           center: true,
         ),
       ),
@@ -339,9 +328,7 @@ class _ZyraRamadanDrawPreviewPageState
         ),
         child: Row(
           children: [
-            Expanded(
-              child: Text('Official rules', style: ZyraText.body(size: 15)),
-            ),
+            Expanded(child: Text('Official rules', style: ZyraText.mainText())),
             _copy(_rulesOpen ? 'Hide' : 'Read', 13),
           ],
         ),
@@ -349,7 +336,7 @@ class _ZyraRamadanDrawPreviewPageState
       if (_rulesOpen)
         _copy(
           'ZYRA (Black Umbrella Group) runs this draw. Free to enter, one entry per person, open to members aged 18 and over. Winners are chosen at random after Ramadan and must have a verified ZYRA account to claim. The prize is 6 months of Seeker One or Guardian One, with no renewal charge. Apple is not a sponsor of this draw and is not involved in it in any way.',
-          13.5,
+          14,
         ),
     ],
   );
@@ -365,7 +352,7 @@ class _ZyraRamadanDrawPreviewPageState
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(title, style: ZyraText.body(size: 15)),
+              Text(title, style: ZyraText.mainText()),
               const SizedBox(height: 3),
               _copy(detail, 13),
             ],
@@ -465,14 +452,14 @@ class _GoldAction extends StatelessWidget {
     // disabled; this historical wrapper contributes no second shadow.
     decoration: const BoxDecoration(),
     child: FilledButton(
-      style: ZyraButtonStyle.defaultStyle(
+      style: ZyraButtonStyle.main(
         FilledButton.styleFrom(
           minimumSize: const Size.fromHeight(50),
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
           backgroundColor: ZyraColors.ivoryTop,
           foregroundColor: ZyraColors.espresso,
           shape: const StadiumBorder(side: BorderSide.none),
-          textStyle: ZyraText.body(size: 15),
+          textStyle: ZyraText.button(size: 14),
         ),
       ),
       onPressed: ZyraTapFeedback.onTap(context, onPressed),

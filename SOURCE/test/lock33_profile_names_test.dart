@@ -8,7 +8,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/models/seeker_profile.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_profile_details_page.dart';
-import 'package:zyra/widgets/zyra_photo_card_header.dart';
 import 'package:zyra/widgets/zyra_profile_name_block.dart';
 
 const _capture = bool.fromEnvironment('ZYRA_LOCK33_CAPTURE');
@@ -35,9 +34,10 @@ Future<void> _mount(
   await tester.pumpWidget(
     MaterialApp(
       builder: (context, child) => MediaQuery(
-        data: MediaQuery.of(
-          context,
-        ).copyWith(textScaler: TextScaler.linear(scale), boldText: bold),
+        data: MediaQuery.of(context).copyWith(
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
+          boldText: bold,
+        ),
         child: child!,
       ),
       home: Scaffold(
@@ -116,10 +116,7 @@ void main() {
               identity.data!.split(RegExp(r'\s+')),
               fullName.split(RegExp(r'\s+')),
             );
-            final header = tester.widget<ZyraPhotoCardHeader>(
-              find.byType(ZyraPhotoCardHeader),
-            );
-            expect(identity.style!.fontSize, header.compact ? 24 : 28);
+            expect(identity.style!.fontSize, 28);
             final paragraph = tester.renderObject<RenderParagraph>(
               find.descendant(of: name, matching: find.byType(RichText)),
             );
@@ -138,7 +135,7 @@ void main() {
             final text = tester.widget<Text>(find.text(first));
             expect(text.maxLines, 1);
             expect(text.overflow, TextOverflow.ellipsis);
-            expect(text.style!.fontSize, inInclusiveRange(22.5, 30));
+            expect(text.style!.fontSize, inInclusiveRange(28 * .75, 28));
             expect(text.semanticsLabel, '$first $surname');
             final sur = tester.widget<Text>(find.text(surname));
             expect(sur.maxLines, 2);
@@ -230,7 +227,7 @@ void main() {
       bold: true,
     );
     final text = tester.widget<Text>(find.text('Fatima-Zahra'));
-    expect(text.style!.fontSize, inInclusiveRange(22.5, 30));
+    expect(text.style!.fontSize, inInclusiveRange(28 * .75, 28));
     final painter = TextPainter(
       text: TextSpan(
         text: text.data,

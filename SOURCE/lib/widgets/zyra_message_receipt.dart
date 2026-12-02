@@ -1,6 +1,7 @@
 import 'zyra_tap_feedback.dart';
 import 'package:flutter/material.dart';
 
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 
@@ -84,8 +85,7 @@ class ZyraMessageReceipt extends StatelessWidget {
               const SizedBox(width: 4),
               Text(
                 summary,
-                style: ZyraText.subtext(
-                  size: 10,
+                style: ZyraText.detail(
                   color: readBy.isEmpty
                       ? ZyraColors.foregroundSecondary
                       : ZyraColors.goldText,
@@ -112,7 +112,9 @@ class ZyraMessageReceipt extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(18, 10, 18, 18),
             decoration: BoxDecoration(
               color: ZyraColors.waliSheetBg,
-              borderRadius: BorderRadius.circular(28),
+              borderRadius: BorderRadius.circular(
+                ZyraCardMetrics.requestRadius,
+              ),
               border: Border.all(color: ZyraColors.surfaceBorder),
             ),
             child: Column(
@@ -130,7 +132,7 @@ class ZyraMessageReceipt extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 18),
-                Text('Read by', style: ZyraText.heading(size: 21)),
+                Text('Read by', style: ZyraText.smallTitle()),
                 const SizedBox(height: 14),
                 for (final reader in readBy)
                   Padding(
@@ -159,10 +161,7 @@ class ZyraMessageReceipt extends StatelessWidget {
                           ),
                         ),
                         if (reader.readAt case final readAt?)
-                          Text(
-                            _receiptTime(readAt),
-                            style: ZyraText.subtext(size: 10.5),
-                          ),
+                          Text(_receiptTime(readAt), style: ZyraText.detail()),
                       ],
                     ),
                   ),

@@ -215,15 +215,12 @@ class _PeerGuardianContent extends StatelessWidget {
     final identity = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          name.isEmpty ? 'Guardian' : name,
-          style: ZyraText.heading(size: 27),
-        ),
+        Text(name.isEmpty ? 'Guardian' : name, style: ZyraText.title()),
         if (relationship != null) ...[
           const SizedBox(height: 3),
           Text(
             relationship,
-            style: ZyraText.subtext(size: 12.5, color: ZyraColors.ink(.58)),
+            style: ZyraText.helper(color: ZyraColors.ink(.58)),
           ),
         ],
       ],
@@ -280,7 +277,7 @@ class _PeerGuardianContent extends StatelessWidget {
                   child: Text(
                     guardian.isMain ? 'Main Guardian' : 'Additional Guardian',
                     style: ZyraText.body(
-                      size: 12.25,
+                      size: 13,
                       color: guardian.isMain ? ZyraColors.goldText : null,
                     ),
                   ),
@@ -312,9 +309,9 @@ class _RecordedDetail extends StatelessWidget {
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      Text(label, style: ZyraText.subtext(size: 11.5)),
+      Text(label, style: ZyraText.detail()),
       const SizedBox(height: 4),
-      Text(value, style: ZyraText.body(size: 15)),
+      Text(value, style: ZyraText.helper()),
     ],
   );
 }

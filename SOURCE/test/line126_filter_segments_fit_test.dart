@@ -43,9 +43,10 @@ Future<_Harness> _mount(
           builder: (context, set) {
             h.update = set;
             return MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(textScaler: TextScaler.linear(scale), boldText: bold),
+              data: MediaQuery.of(context).copyWith(
+                textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
+                boldText: bold,
+              ),
               child: DefaultTextStyle.merge(
                 style: TextStyle(letterSpacing: letterSpacing),
                 child: ZyraOneJourneyFiltersPresentation(
@@ -83,7 +84,7 @@ Map<String, Object?> _checkWords(WidgetTester tester) {
   for (var i = 0; i < _labels.length; i++) {
     final paragraph = _paragraph(tester, i);
     expect(paragraph.text.style!.fontFamily, _font);
-    expect(paragraph.text.style!.fontSize, 12.5);
+    expect(paragraph.text.style!.fontSize, 13);
     for (final word in RegExp(r'\S+').allMatches(_labels[i])) {
       final boxes = paragraph.getBoxesForSelection(
         TextSelection(baseOffset: word.start, extentOffset: word.end),

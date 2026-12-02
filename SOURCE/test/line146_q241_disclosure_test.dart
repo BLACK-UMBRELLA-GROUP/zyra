@@ -1,3 +1,4 @@
+import 'support/lock52_card_navigation_driver.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/data/zyra_membership_catalog.dart';
@@ -34,7 +35,7 @@ void _expectFinePrint(
   final paragraph = tester.widget<Text>(
     find.descendant(of: finePrint, matching: find.text(copy)),
   );
-  expect(paragraph.style?.fontSize, 11.5);
+  expect(paragraph.style?.fontSize, 12);
   expect(paragraph.style?.color, ink);
   expect(paragraph.textAlign, TextAlign.center);
   for (final label in [
@@ -196,7 +197,7 @@ void main() {
         offer: offer,
         familyMonthlyPence: offer == ZyraPurchaseOffer.zyraFamily ? 4998 : null,
         ink: offer == ZyraPurchaseOffer.compatibilityUnlocks
-            ? ZyraColors.strongSecondaryText
+            ? ZyraColors.espresso
             : _existingInk,
       );
       expect(tester.takeException(), isNull);
@@ -237,7 +238,7 @@ void main() {
     harness.assertPage('guardian');
     await harness.tap('draft_guardian_compatibility_$subject');
     harness.assertPage('guardian_compatibility');
-    await harness.tap('draft_compatibility_score_next');
+    await tapCompatibilityOtherPage(harness.tester);
     await harness.tap('draft_compatibility_area_action');
     harness.assertPage('guardian_compatibility_upgrade');
     expect(

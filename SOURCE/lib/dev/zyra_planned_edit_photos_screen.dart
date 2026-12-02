@@ -1777,7 +1777,7 @@ class _CompactPhotoView extends StatelessWidget {
             photos.length >= maximumPhotos
                 ? 'All photo spaces used'
                 : '${maximumPhotos - photos.length} photo ${maximumPhotos - photos.length == 1 ? 'space' : 'spaces'} available',
-            style: ZyraText.subtext(size: 11.5),
+            style: ZyraText.detail(),
           ),
         ),
       ),
@@ -2000,13 +2000,13 @@ class _PhotoEmptyState extends StatelessWidget {
           const SizedBox(height: 14),
           Text(
             'No photos yet',
-            style: ZyraText.heading(size: 15),
+            style: ZyraText.smallTitle(),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 6),
           Text(
             'Add your first profile photo to begin.',
-            style: ZyraText.subtext(size: 13.5),
+            style: ZyraText.helper(),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 18),
@@ -2092,7 +2092,7 @@ class _WorkingPill extends StatelessWidget {
             ),
             if (hasLabel) ...[
               const SizedBox(width: 10),
-              Text(label, style: ZyraText.subtext(size: 12.5)),
+              Text(label, style: ZyraText.helper()),
             ],
           ],
         ),

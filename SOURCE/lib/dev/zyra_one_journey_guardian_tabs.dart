@@ -1,4 +1,5 @@
 import '../theme/zyra_button_style.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/floating_nav_bar.dart';
 import '../widgets/zyra_floating_surface.dart';
@@ -10,6 +11,7 @@ import '../theme/zyra_preview_spacing.dart';
 import '../theme/zyra_text.dart';
 import '../theme/zyra_interaction_style.dart';
 import '../widgets/zyra_tab_title.dart';
+import '../widgets/zyra_request_tab_pill.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import '../widgets/zyra_state_widgets.dart';
 import '../widgets/zyra_profile_image.dart';
@@ -386,7 +388,7 @@ class _GuardianJourneyPagerState extends State<ZyraGuardianJourneyPager> {
                       setState(() => _revision++);
                       widget.onAction('journey_open_${card.id}');
                     }, canAct: current),
-                    style: ZyraButtonStyle.defaultStyle(
+                    style: ZyraButtonStyle.inCard(
                       FilledButton.styleFrom(
                         minimumSize: const Size(0, 52),
                         tapTargetSize: MaterialTapTargetSize.shrinkWrap,
@@ -396,7 +398,7 @@ class _GuardianJourneyPagerState extends State<ZyraGuardianJourneyPager> {
                         ),
                         backgroundColor: ZyraColors.goldTextFill,
                         foregroundColor: ZyraColors.foreground,
-                        textStyle: ZyraText.body(size: 14),
+                        textStyle: ZyraText.button(size: 13),
                         shape: const StadiumBorder(),
                       ),
                     ),
@@ -969,8 +971,8 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    _text(title, size: 15),
-                    _text(detail, size: 12, muted: true),
+                    _text(title, size: 14),
+                    _text(detail, size: 13, muted: true),
                   ],
                 ),
               ),
@@ -1057,52 +1059,16 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
   );
   Widget _segments(List<String> labels, int selected, String action) => Padding(
     padding: const EdgeInsets.only(bottom: 16),
-    child: Builder(
-      builder: (context) => Row(
-        children: [
-          for (var i = 0; i < labels.length; i++) ...[
-            if (i > 0) const SizedBox(width: 8),
-            Expanded(
-              child: ZyraFloatingSurface(
-                radius: 28,
-                child: TextButton(
-                  key: ValueKey('guardian_$action$i'),
-                  onPressed: ZyraTapFeedback.onTap(
-                    context,
-                    () => onAction('$action$i'),
-                  ),
-                  style: TextButton.styleFrom(
-                    minimumSize: const Size(0, 42),
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 8,
-                      vertical: 10,
-                    ),
-                    tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                    backgroundColor: selected == i
-                        ? ZyraColors.surfaceFill
-                        : Colors.transparent,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(24),
-                      side: BorderSide(
-                        color: selected == i
-                            ? ZyraColors.journeyGold.withValues(alpha: .75)
-                            : ZyraColors.surfaceBorder,
-                      ),
-                    ),
-                  ),
-                  child: Text(
-                    labels[i],
-                    style: ZyraText.body(size: 13),
-                    textAlign: TextAlign.center,
-                  ),
-                ),
-              ),
-            ),
-          ],
-        ],
-      ),
+    child: ZyraRequestTabRow(
+      labels: labels,
+      selectedIndex: selected,
+      segmentKeys: [
+        for (var i = 0; i < labels.length; i++) ValueKey('guardian_$action$i'),
+      ],
+      onChanged: (index) => onAction('$action$index'),
     ),
   );
+
   Widget _viewport(Widget child, {bool scroll = true, double bottom = 104}) =>
       Builder(
         builder: (context) {
@@ -1390,20 +1356,20 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                             semanticsLabel:
                                 '${person.firstName} ${person.surname}'.trim(),
                             style: ZyraText.body(
-                              size: 18,
+                              size: 20,
                               color: ZyraColors.foreground,
                             ).copyWith(height: 1.45),
                           ),
                           _text(
                             '${person.age} · ${person.city}',
-                            size: 12,
+                            size: 13,
                             muted: true,
                           ),
                           _text(
                             state.requestsTab == 1
                                 ? '$seeker is waiting for a response'
                                 : 'Journey request to $seeker',
-                            size: 12,
+                            size: 13,
                             gold: true,
                           ),
                         ],
@@ -1425,7 +1391,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
             const SizedBox(height: 10),
             _text(
               'You see these as their Main Guardian. Each Seeker decides on their own requests.',
-              size: 12,
+              size: 13,
               muted: true,
             ),
           ],
@@ -1725,9 +1691,9 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  _text(title, size: 18),
-                  _text(subtitle, size: 12, muted: true),
-                  _text(status, size: 12, gold: true),
+                  _text(title, size: 20),
+                  _text(subtitle, size: 13, muted: true),
+                  _text(status, size: 13, gold: true),
                 ],
               ),
             ),
@@ -1752,10 +1718,10 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    _text("${person.name}'s Main Guardian", size: 18),
+                    _text("${person.name}'s Main Guardian", size: 20),
                     _text(
                       'For ${person.name}, ${person.age} · ${person.city}',
-                      size: 12,
+                      size: 13,
                       muted: true,
                     ),
                     _text(
@@ -1764,7 +1730,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                                 ? 'Connected · private chat'
                                 : 'Asks to connect about Adam'
                           : 'Waiting for a response',
-                      size: 12,
+                      size: 13,
                       gold: true,
                     ),
                   ],
@@ -1893,12 +1859,12 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(title, style: ZyraText.body(size: 15)),
+                Text(title, style: ZyraText.mainText()),
                 const SizedBox(height: 2),
                 Text(
                   detail,
                   style: ZyraText.body(
-                    size: 12.5,
+                    size: 13,
                     color: ZyraColors.foregroundMuted,
                   ),
                 ),
@@ -1959,13 +1925,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                                     ),
                                   ),
                                   const SizedBox(height: 18),
-                                  Text(
-                                    'NETWORK',
-                                    style: ZyraText.body(
-                                      size: 11,
-                                      color: ZyraColors.journeyGold,
-                                    ).copyWith(letterSpacing: 1.2),
-                                  ),
+                                  Text('NETWORK', style: ZyraText.label()),
                                   const SizedBox(height: 6),
                                   Text(
                                     'Network is part\nof Guardian One',
@@ -2000,7 +1960,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                               'Everything else you do for $seeker stays the same.',
                               textAlign: TextAlign.center,
                               style: ZyraText.body(
-                                size: 12.5,
+                                size: 13,
                                 color: ZyraColors.foregroundMuted,
                               ),
                             ),
@@ -2011,7 +1971,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                               context,
                               () => onAction('membership'),
                             ),
-                            style: ZyraButtonStyle.defaultStyle(
+                            style: ZyraButtonStyle.inCard(
                               TextButton.styleFrom(
                                 minimumSize: const Size(double.infinity, 52),
                                 backgroundColor: ZyraColors.primaryAction,
@@ -2022,7 +1982,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                             child: Text(
                               'View Guardian One',
                               style: ZyraText.body(
-                                size: 14,
+                                size: 13,
                                 color: ZyraColors.onPrimaryAction,
                               ).copyWith(fontWeight: FontWeight.w400),
                             ),
@@ -2356,13 +2316,15 @@ class _ZyraGuardianPrivateChatState extends State<ZyraGuardianPrivateChat> {
                           ),
                           const SizedBox(height: 20),
                           ZyraFloatingSurface(
-                            radius: 18,
+                            radius: ZyraCardMetrics.floatingRadius,
                             child: Container(
                               key: const ValueKey('guardian_chat_header'),
                               padding: const EdgeInsets.all(10),
                               decoration: BoxDecoration(
                                 color: ZyraColors.surfaceFill,
-                                borderRadius: BorderRadius.circular(18),
+                                borderRadius: BorderRadius.circular(
+                                  ZyraCardMetrics.floatingRadius,
+                                ),
                                 border: Border.all(
                                   color: ZyraColors.surfaceBorder,
                                 ),
@@ -2395,15 +2357,12 @@ class _ZyraGuardianPrivateChatState extends State<ZyraGuardianPrivateChat> {
                                       children: [
                                         Text(
                                           "Noor’s Main Guardian",
-                                          style: ZyraText.body(size: 15),
+                                          style: ZyraText.mainText(),
                                         ),
                                         const SizedBox(height: 2),
                                         Text(
                                           'ABOUT ADAM AND NOOR',
-                                          style: ZyraText.body(
-                                            size: 11,
-                                            color: ZyraColors.goldText,
-                                          ).copyWith(letterSpacing: 1.1),
+                                          style: ZyraText.label(),
                                         ),
                                       ],
                                     ),
@@ -2464,7 +2423,7 @@ class _ZyraGuardianPrivateChatState extends State<ZyraGuardianPrivateChat> {
                                       Text(
                                         'A private chat',
                                         textAlign: TextAlign.center,
-                                        style: ZyraText.body(size: 15),
+                                        style: ZyraText.smallTitle(),
                                       ),
                                       const SizedBox(height: 6),
                                       Text(
@@ -2515,12 +2474,12 @@ class _ZyraGuardianPrivateChatState extends State<ZyraGuardianPrivateChat> {
                                           children: [
                                             Text(
                                               message,
-                                              style: ZyraText.body(size: 13),
+                                              style: ZyraText.mainText(),
                                             ),
                                             const SizedBox(height: 4),
                                             Text(
                                               'now',
-                                              style: ZyraText.subtext(size: 10),
+                                              style: ZyraText.detail(),
                                             ),
                                           ],
                                         ),
@@ -2591,12 +2550,7 @@ class ZyraGuardianChatOptions extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 14),
-            Text(
-              'Guardian chat',
-              style: ZyraText.heading(
-                size: 22,
-              ).copyWith(fontWeight: FontWeight.w300),
-            ),
+            Text('Guardian chat', style: ZyraText.smallTitle()),
             const SizedBox(height: 20),
             ListTile(
               key: const ValueKey('guardian_chat_options_report'),
@@ -2605,7 +2559,7 @@ class ZyraGuardianChatOptions extends StatelessWidget {
               dense: true,
               title: Text(
                 'Report a message',
-                style: ZyraText.body(size: 15, color: ZyraColors.dangerText),
+                style: ZyraText.mainText(color: ZyraColors.dangerText),
               ),
               trailing: const Icon(Icons.chevron_right, size: 14),
               onTap: ZyraTapFeedback.onTap(context, onReport),
@@ -2618,7 +2572,7 @@ class ZyraGuardianChatOptions extends StatelessWidget {
               dense: true,
               title: Text(
                 'Block Noor’s Main Guardian',
-                style: ZyraText.body(size: 15, color: ZyraColors.dangerText),
+                style: ZyraText.mainText(color: ZyraColors.dangerText),
               ),
               trailing: const Icon(Icons.chevron_right, size: 14),
               onTap: ZyraTapFeedback.onTap(context, onBlock),
@@ -2629,7 +2583,7 @@ class ZyraGuardianChatOptions extends StatelessWidget {
               gold: true,
               child: FilledButton(
                 key: const ValueKey('guardian_chat_options_done'),
-                style: ZyraButtonStyle.defaultStyle(
+                style: ZyraButtonStyle.main(
                   FilledButton.styleFrom(
                     backgroundColor: ZyraColors.actionFill,
                     foregroundColor: ZyraColors.onAction,

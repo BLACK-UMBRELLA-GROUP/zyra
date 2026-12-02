@@ -3,23 +3,71 @@
 import 'package:flutter/material.dart';
 
 import 'zyra_colors.dart';
+import 'zyra_text.dart';
 
 class ZyraButtonStyle {
   ZyraButtonStyle._();
 
-  static const shadows = [
-    BoxShadow(
-      color: Color.fromRGBO(62, 46, 30, .08),
-      blurRadius: 16,
-      offset: Offset(0, 6),
+  static const double mainHeight = 52;
+  static const double mainTextSize = 14;
+  static const double inCardHeight = 46;
+  static const double inCardTextSize = 13;
+
+  /// Shared geometry for ordinary actions. A minimum permits wrapped labels
+  /// to grow at the locked text limit without reducing their text setting.
+  static ButtonStyle main([ButtonStyle? geometry]) => _job(
+    geometry ?? const ButtonStyle(),
+    height: mainHeight,
+    textSize: mainTextSize,
+  );
+
+  static ButtonStyle inCard([ButtonStyle? geometry]) => _job(
+    geometry ?? const ButtonStyle(),
+    height: inCardHeight,
+    textSize: inCardTextSize,
+  );
+
+  /// The same job geometry with an existing semantic/outlined treatment.
+  static ButtonStyle mainWith(ButtonStyle geometry, {bool apply = true}) =>
+      _job(geometry, height: mainHeight, textSize: mainTextSize, apply: apply);
+
+  static ButtonStyle inCardWith(ButtonStyle geometry, {bool apply = true}) =>
+      _job(
+        geometry,
+        height: inCardHeight,
+        textSize: inCardTextSize,
+        apply: apply,
+      );
+
+  static ButtonStyle _job(
+    ButtonStyle geometry, {
+    required double height,
+    required double textSize,
+    bool apply = true,
+  }) => defaultStyle(
+    geometry.copyWith(
+      minimumSize: WidgetStateProperty.resolveWith(
+        (states) =>
+            Size(geometry.minimumSize?.resolve(states)?.width ?? 0, height),
+      ),
+      textStyle: WidgetStateProperty.resolveWith((states) {
+        final app = ZyraText.button(size: textSize);
+        return app
+            .merge(geometry.textStyle?.resolve(states))
+            .copyWith(fontSize: textSize, fontFamily: app.fontFamily);
+      }),
     ),
-  ];
+    apply: apply,
+  );
+
+  // Q257(1): default actions use the LOCK52 Card shadow.
+  static const shadows = ZyraColors.cardShadows;
 
   static Color fill(bool disabled) =>
       ZyraColors.ivoryTop.withValues(alpha: disabled ? .5 : 1);
 
   static BorderSide border(bool disabled) => BorderSide(
-    color: ZyraColors.journeyGold.withValues(alpha: disabled ? .3 : .6),
+    color: disabled ? ZyraColors.edgeSoftGold : ZyraColors.edgeGold,
   );
 
   static BoxDecoration decoration({
@@ -36,6 +84,9 @@ class ZyraButtonStyle {
       !apply
       ? geometry
       : geometry.copyWith(
+          minimumSize:
+              geometry.minimumSize ??
+              const WidgetStatePropertyAll(Size(0, mainHeight)),
           backgroundColor: WidgetStateProperty.resolveWith(
             (states) => fill(states.contains(WidgetState.disabled)),
           ),
@@ -46,15 +97,22 @@ class ZyraButtonStyle {
           elevation: const WidgetStatePropertyAll(0),
           shadowColor: const WidgetStatePropertyAll(Colors.transparent),
           surfaceTintColor: const WidgetStatePropertyAll(Colors.transparent),
-          textStyle: WidgetStateProperty.resolveWith(
-            (states) =>
-                (geometry.textStyle?.resolve(states) ?? const TextStyle())
-                    .copyWith(
-                      color: ZyraColors.espresso,
-                      fontWeight: FontWeight.w400,
-                    ),
-          ),
+          textStyle: WidgetStateProperty.resolveWith((states) {
+            final appStyle = ZyraText.button();
+            return appStyle
+                .merge(geometry.textStyle?.resolve(states))
+                .copyWith(
+                  fontFamily: appStyle.fontFamily,
+                  color: ZyraColors.espresso,
+                  fontWeight: FontWeight.w400,
+                );
+          }),
           backgroundBuilder: (context, states, child) {
+            // Disabled Material already owns its translucent fill and edge.
+            // Painting that edge again changes the locked alpha.
+            if (states.contains(WidgetState.disabled)) {
+              return child ?? const SizedBox.shrink();
+            }
             // A caller's semantic/brand fill overrides the theme. Its native
             // Material must remain visible instead of inheriting ivory paint.
             final explicitStyle = switch (context.widget) {
@@ -71,11 +129,15 @@ class ZyraButtonStyle {
             return DecoratedBox(
               decoration: ShapeDecoration(
                 shape:
-                    (geometry.shape?.resolve(states) ?? const StadiumBorder())
+                    (explicitStyle?.shape?.resolve(states) ??
+                            geometry.shape?.resolve(states) ??
+                            const StadiumBorder())
                         .copyWith(
-                          side: states.contains(WidgetState.disabled)
-                              ? BorderSide.none
-                              : border(false),
+                          side:
+                              explicitStyle?.side?.resolve(states) ??
+                              (states.contains(WidgetState.disabled)
+                                  ? BorderSide.none
+                                  : border(false)),
                         ),
                 // Shadows fill their own interior. Cover that area for enabled
                 // controls; disabled controls have one translucent Material

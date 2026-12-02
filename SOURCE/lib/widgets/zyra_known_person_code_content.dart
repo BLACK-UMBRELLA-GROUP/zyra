@@ -52,7 +52,7 @@ class ZyraKnownPersonCodePill extends StatelessWidget {
                 overflow: MediaQuery.textScalerOf(context).scale(12.5) > 18.75
                     ? TextOverflow.visible
                     : TextOverflow.ellipsis,
-                style: ZyraText.body(size: 12.5, color: ZyraColors.goldText),
+                style: ZyraText.helper(color: ZyraColors.goldText),
               ),
             ),
           ],
@@ -280,7 +280,7 @@ class _ZyraCodeCaptureState extends State<ZyraCodeCapture>
                   Text(
                     widget.unavailableMessage,
                     textAlign: TextAlign.center,
-                    style: ZyraText.subtext(size: 12.5),
+                    style: ZyraText.helper(),
                   ),
                 ],
               ),

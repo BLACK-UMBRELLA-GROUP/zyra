@@ -79,7 +79,7 @@ class ZyraRequestCapacityChoice extends StatelessWidget {
                         acceptedSent
                             ? '$firstName accepted your request.'
                             : 'Your Journey places are full.',
-                        style: ZyraText.heading(size: 26).copyWith(height: 1.2),
+                        style: ZyraText.title(),
                       ),
                     ),
                   ),
@@ -91,7 +91,7 @@ class ZyraRequestCapacityChoice extends StatelessWidget {
                         ? 'Choose which Journey would end to begin with $firstName. Nothing ends until $firstName confirms too.'
                         : 'Choose a Journey to end before beginning with $firstName, '
                               'or keep your Journeys and leave the request for now.',
-                    style: ZyraText.subtext(size: 14).copyWith(height: 1.4),
+                    style: ZyraText.helper().copyWith(height: 1.4),
                   ),
                 ],
               ),
@@ -150,7 +150,7 @@ class ZyraRequestCapacityChoice extends StatelessWidget {
                             : 'End & accept request',
                         textAlign: TextAlign.center,
                         style: ZyraText.button(
-                          size: 13,
+                          size: 14,
                           color: canContinue
                               ? ZyraColors.goldText
                               : ZyraColors.secondaryStrong,
@@ -263,14 +263,14 @@ class _CapacityRow extends StatelessWidget {
                         children: [
                           Text(
                             item.name,
-                            style: ZyraText.heading(size: 17),
+                            style: ZyraText.smallTitle(),
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             semanticsLabel: item.name,
                           ),
                           if (subtitle != null && subtitle.isNotEmpty) ...[
                             const SizedBox(height: 4),
-                            Text(subtitle, style: ZyraText.subtext(size: 12)),
+                            Text(subtitle, style: ZyraText.helper()),
                           ],
                         ],
                       ),

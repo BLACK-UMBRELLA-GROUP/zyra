@@ -1,3 +1,5 @@
+import '../support/zyra_natural_scroll_expectation.dart';
+import '../support/lock52_card_navigation_driver.dart';
 // Review-only real-font frames for the locked action and fixed Golden Halo.
 // Uses a local Stateful callback fixture: no accounts, answers, credits,
 // providers, backend calls, purchases, or approved golden-file promotions.
@@ -26,7 +28,7 @@ const _reveal = ValueKey('draft_compatibility_reveal');
 const _more = ValueKey('draft_compatibility_buy_more');
 const _score = ValueKey('draft_compatibility_overall_score');
 const _reader = ValueKey('draft_compatibility_score_reader');
-const _next = ValueKey('draft_compatibility_score_next');
+const _next = ValueKey('draft_compatibility_score_dot_target_1');
 const _font = 'PoppinsCompatibilityRevealAudit';
 
 class _RevealFixture extends StatefulWidget {
@@ -168,9 +170,12 @@ Future<void> _expectNormalFit(WidgetTester tester, Size size) async {
   );
   expect(scrollable, findsOneWidget);
   final position = tester.state<ScrollableState>(scrollable).position;
-  if (size.width >= 393) {
-    expect(position.maxScrollExtent, closeTo(0, .01));
-  }
+  expectZyraNaturalScrollExtent(tester, scrollable);
+  await expectZyraReadingTextReachable(
+    tester,
+    find.byKey(_viewport),
+    scrollable,
+  );
   expect(position.pixels, 0);
   final card = tester.getRect(find.byKey(_card));
   // PF4 locked G: the photo pair/padlock sits above the locked area list;
@@ -253,7 +258,7 @@ void _expectReader(WidgetTester tester, {int page = 0}) {
   expect(find.byKey(_more), findsNothing);
   expect(find.text('Compatibility score'), findsOneWidget);
   expect(find.text('You and Sara'), page == 0 ? findsOneWidget : findsNothing);
-  expect(find.text('${page + 1} / 2'), findsOneWidget);
+  expect(compatibilityPageDots(tester).index, page);
   expect(
     find.byKey(
       ValueKey(
@@ -265,7 +270,8 @@ void _expectReader(WidgetTester tester, {int page = 0}) {
     findsOneWidget,
   );
   final target = find.byKey(_next);
-  expect(tester.getSize(target).shortestSide, greaterThanOrEqualTo(44));
+  expect(tester.widget<GestureDetector>(target).onTap, isNotNull);
+  expect(compatibilityPageDots(tester).exposeSemanticAction, isTrue);
   expect(target.hitTestable(), findsOneWidget);
   expect(tester.takeException(), isNull);
 }

@@ -1,31 +1,26 @@
-// LOCK14 V4 floating surfaces. Presentation only; no sizing or action authority.
+// LOCK 52 floating surfaces. Presentation only; no sizing or action authority.
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_button_style.dart';
 
 class ZyraFloatingSurface extends StatelessWidget {
   const ZyraFloatingSurface({
     super.key,
     required this.child,
-    this.radius = 22,
+    this.radius = ZyraCardMetrics.floatingRadius,
     this.gold = false,
     this.tabBar = false,
+    this.raised = false,
     this.circle = false,
   });
   final Widget child;
   final double radius;
-  final bool gold, tabBar, circle;
+  final bool gold, tabBar, raised, circle;
 
   static const standardShadows = ZyraColors.cardShadows;
-  static const tabShadows = [
-    BoxShadow(
-      color: Color(0x293E2E1E),
-      blurRadius: 23.38,
-      offset: Offset(0, 12),
-    ),
-    BoxShadow(color: Color(0x143E2E1E), blurRadius: 6.06, offset: Offset(0, 3)),
-  ];
+  static const tabShadows = ZyraColors.raisedShadows;
   static const goldShadows = ZyraButtonStyle.shadows;
   @override
   Widget build(BuildContext context) {
@@ -38,7 +33,7 @@ class ZyraFloatingSurface extends StatelessWidget {
       decoration: BoxDecoration(
         shape: circle ? BoxShape.circle : BoxShape.rectangle,
         borderRadius: circle ? null : BorderRadius.circular(radius),
-        boxShadow: tabBar
+        boxShadow: tabBar || raised
             ? tabShadows
             : gold
             ? goldShadows

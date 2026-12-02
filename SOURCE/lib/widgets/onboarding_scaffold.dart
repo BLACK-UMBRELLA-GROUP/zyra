@@ -196,11 +196,7 @@ class OnboardingScaffold extends StatelessWidget {
                 textAlign: previewStyle?.centered == true
                     ? TextAlign.center
                     : TextAlign.left,
-                style: previewStyle == null
-                    ? ZyraText.heading()
-                    : ZyraText.heading(
-                        size: compactPreview ? 22 : previewStyle.titleSize,
-                      ),
+                style: ZyraText.pageTitle(),
               ),
             ),
             if (subtext != null) ...[
@@ -338,7 +334,7 @@ class _OnboardingBackCue extends StatelessWidget {
                 Text(
                   'Previous page',
                   style: ZyraText.subtext(
-                    size: 9.5,
+                    size: 13,
                     color: ZyraColors.ink(0.54),
                   ),
                 ),
@@ -378,10 +374,7 @@ class _OnboardingContinueCue extends StatelessWidget {
             children: [
               Icon(Icons.keyboard_arrow_down_rounded, color: color, size: 25),
               SizedBox(height: 3),
-              Text(
-                'Continue',
-                style: ZyraText.subtext(size: 11.5, color: color),
-              ),
+              Text('Continue', style: ZyraText.helper(color: color)),
             ],
           ),
         ),

@@ -544,7 +544,7 @@ class _InitialIdentityCheckScreenState
         Text(
           'Close and reopen ZYRA to continue with your current account. '
           'No verification access has been granted from this page.',
-          style: ZyraText.body(size: 14.2).copyWith(height: 1.5),
+          style: ZyraText.mainText().copyWith(height: 1.5),
         ),
         const Spacer(),
       ],
@@ -601,7 +601,7 @@ class _InitialIdentityCheckScreenState
                 const SizedBox(height: 14),
                 Text(
                   kIdentityVerificationConsentBody,
-                  style: ZyraText.body(size: 14.2).copyWith(height: 1.55),
+                  style: ZyraText.mainText().copyWith(height: 1.55),
                 ),
                 const SizedBox(height: 10),
                 TextButton(
@@ -691,7 +691,7 @@ class _InitialIdentityCheckScreenState
                 const SizedBox(height: 12),
                 Text(
                   presentation.body,
-                  style: ZyraText.body(size: 14.2).copyWith(height: 1.5),
+                  style: ZyraText.mainText().copyWith(height: 1.5),
                 ),
                 if (_error != null) _ErrorText(_error!),
               ],
@@ -787,7 +787,7 @@ class _InitialIdentityCheckScreenState
           'Without identity verification, a ZYRA account cannot be created '
           'and the app cannot open. You can return and consent, or delete '
           'this verification attempt.',
-          style: ZyraText.body(size: 14.2).copyWith(height: 1.5),
+          style: ZyraText.mainText().copyWith(height: 1.5),
         ),
         if (_error != null) _ErrorText(_error!),
         const Spacer(),
@@ -1175,7 +1175,7 @@ class _IdentityVerificationPrivacyScreenState
                 ZyraDeveloperTitle(
                   child: Text(
                     'Identity verification privacy',
-                    style: ZyraText.heading(size: 27),
+                    style: ZyraText.pageTitle(),
                   ),
                 ),
                 const SizedBox(height: 12),

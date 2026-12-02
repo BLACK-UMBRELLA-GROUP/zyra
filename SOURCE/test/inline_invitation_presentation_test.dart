@@ -276,7 +276,7 @@ void _expectCardOutline(WidgetTester tester, String id, {required bool sent}) {
   );
   expect(
     (decoration.decoration as BoxDecoration).border!.top.color,
-    ZyraColors.journeyGold.withValues(alpha: sent ? 1 : 0),
+    ZyraColors.journeyGold.withValues(alpha: sent ? .7 : 0),
   );
 }
 

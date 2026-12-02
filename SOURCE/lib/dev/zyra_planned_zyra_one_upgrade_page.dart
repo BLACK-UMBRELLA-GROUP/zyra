@@ -100,12 +100,12 @@ class ZyraOneUpgradePage extends StatelessWidget {
       builder: (dialogContext) => Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Text(_title, style: ZyraText.heading(size: 18)),
+          Text(_title, style: ZyraText.smallTitle()),
           const SizedBox(height: 8),
           Text(
             ZyraMembershipCatalog.availability,
             textAlign: TextAlign.center,
-            style: ZyraText.subtext(color: ZyraColors.secondaryStrong),
+            style: ZyraText.helper(color: ZyraColors.secondaryStrong),
           ),
           const SizedBox(height: 20),
           FilledButton(
@@ -169,7 +169,7 @@ class ZyraOneUpgradePage extends StatelessWidget {
               child: Semantics(
                 header: true,
                 child: ZyraDeveloperTitle(
-                  child: Text(_title, style: ZyraText.heading(size: 26)),
+                  child: Text(_title, style: ZyraText.title()),
                 ),
               ),
             ),
@@ -178,7 +178,7 @@ class ZyraOneUpgradePage extends StatelessWidget {
         if (founderPreview) ...[
           Text(
             '${ZyraMembershipCatalog.pounds(guardian ? ZyraMembershipCatalog.guardianOneMonthlyPence : ZyraMembershipCatalog.seekerOneMonthlyPence)} a month · 14 days free to start',
-            style: ZyraText.body(size: 13, color: ZyraColors.secondaryText),
+            style: ZyraText.helper(),
           ),
           const SizedBox(height: 8),
         ],
@@ -195,8 +195,7 @@ class ZyraOneUpgradePage extends StatelessWidget {
               : founderPreview
               ? 'You keep everything you have now.'
               : 'You keep everything you have now.',
-          style: ZyraText.subtext(
-            size: 12,
+          style: ZyraText.detail(
             color: guardian
                 ? ZyraColors.strongSecondaryText
                 : ZyraColors.secondaryText,
@@ -214,7 +213,7 @@ class ZyraOneUpgradePage extends StatelessWidget {
               () => _continue(context),
               canAct: canContinue,
             ),
-            style: ZyraButtonStyle.defaultStyle(
+            style: ZyraButtonStyle.main(
               FilledButton.styleFrom(
                 backgroundColor: ZyraColors.ivoryTop,
                 foregroundColor: ZyraColors.espresso,
@@ -343,12 +342,11 @@ class _ComparisonRow extends StatelessWidget {
   final double? stackedPlanWidth;
 
   static TextStyle _basicStyle(bool header) =>
-      ZyraText.body(size: header ? 11 : 13, color: ZyraColors.secondaryText);
+      header ? ZyraText.label() : ZyraText.helper();
 
-  static TextStyle _oneStyle(bool header) => ZyraText.body(
-    size: header ? 11 : 13,
-    color: ZyraColors.goldText,
-  ).copyWith(fontWeight: FontWeight.w500);
+  static TextStyle _oneStyle(bool header) =>
+      (header ? ZyraText.label() : ZyraText.helper(color: ZyraColors.goldText))
+          .copyWith(fontWeight: FontWeight.w500);
 
   static TextStyle _resolvedStyle(BuildContext context, TextStyle style) {
     final effective = DefaultTextStyle.of(context).style.merge(style);
@@ -456,7 +454,7 @@ class _ComparisonRow extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text(label, style: ZyraText.body(size: 13)),
+              Text(label, style: ZyraText.mainText()),
               Row(
                 children: [
                   _planCell(context, basic, _basicStyle(header)),
@@ -470,7 +468,7 @@ class _ComparisonRow extends StatelessWidget {
               if (stackedPlanWidth == null)
                 Expanded(
                   flex: 46,
-                  child: Text(label, style: ZyraText.body(size: 13)),
+                  child: Text(label, style: ZyraText.mainText()),
                 ),
               _planCell(context, basic, _basicStyle(header)),
               _planCell(context, one, _oneStyle(header)),

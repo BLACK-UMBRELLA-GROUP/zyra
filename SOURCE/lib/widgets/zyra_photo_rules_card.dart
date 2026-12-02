@@ -39,9 +39,7 @@ class ZyraPhotoRulesCard extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(rule.$2, style: ZyraText.body(size: 12.5)),
-                  ),
+                  Expanded(child: Text(rule.$2, style: ZyraText.mainText())),
                 ],
               ),
             ),

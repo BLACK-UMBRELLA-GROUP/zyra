@@ -129,7 +129,9 @@ void main() {
                   theme: ThemeData.dark(),
                   builder: (context, child) => MediaQuery(
                     data: MediaQuery.of(context).copyWith(
-                      textScaler: TextScaler.linear(scale),
+                      textScaler: ZyraText.limitScaler(
+                        TextScaler.linear(scale),
+                      ),
                       disableAnimations: true,
                     ),
                     child: child!,
@@ -156,14 +158,7 @@ void main() {
                 find.descendant(of: name, matching: find.byType(RichText)),
               );
               expect(paragraph.maxLines, 1);
-              expect(
-                text.style!.fontSize,
-                surface == 'journey'
-                    ? 19
-                    : surface == 'guardian_request'
-                    ? 18
-                    : 16,
-              );
+              expect(text.style!.fontSize, 20);
               final measured = surface == 'journey'
                   ? find.byKey(const ValueKey('lock33_measured_card'))
                   : find.ancestor(of: name, matching: find.byType(Row)).first;

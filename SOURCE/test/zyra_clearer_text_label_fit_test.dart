@@ -19,6 +19,62 @@ final _normalHeights = <String, double>{};
 String _words(String text) =>
     text.replaceAll('-\n', '').replaceAll(RegExp(r'\s+'), ' ').trim();
 
+const _approvedSyllables = <String, List<String>>{
+  'Journey': ['Jour', 'ney'],
+  'Journeys': ['Jour', 'neys'],
+  'request': ['re', 'quest'],
+  'requests': ['re', 'quests'],
+  'Introductions': ['In', 'tro', 'duc', 'tions'],
+  'Notifications': ['No', 'ti', 'fi', 'ca', 'tions'],
+  'Connect': ['Con', 'nect'],
+  'Guardian': ['Guar', 'dian'],
+  'Ended': ['End', 'ed'],
+};
+
+void _expectSyllableBreaks(
+  String display,
+  String canonical,
+  TextStyle style,
+  TextScaler scaler,
+  TextDirection direction,
+  double width,
+) {
+  final words = _words(canonical).split(' ');
+  var wordIndex = 0;
+  var prefix = '';
+  for (final fragment in display.split(RegExp(r'\s+'))) {
+    final hyphenated = fragment.endsWith('-');
+    prefix += hyphenated
+        ? fragment.substring(0, fragment.length - 1)
+        : fragment;
+    final word = words[wordIndex];
+    expect(word.startsWith(prefix), isTrue);
+    if (hyphenated) {
+      final syllables = _approvedSyllables[word]!;
+      final boundaries = <int>[];
+      var boundary = 0;
+      for (final syllable in syllables.take(syllables.length - 1)) {
+        boundary += syllable.length;
+        boundaries.add(boundary);
+      }
+      expect(boundaries, contains(prefix.length), reason: fragment);
+      final painter = TextPainter(
+        text: TextSpan(text: word, style: style),
+        textDirection: direction,
+        textScaler: scaler,
+      )..layout();
+      expect(painter.width, greaterThan(width), reason: word);
+      painter.dispose();
+    } else {
+      expect(prefix, word);
+      prefix = '';
+      wordIndex++;
+    }
+  }
+  expect(prefix, isEmpty);
+  expect(wordIndex, words.length);
+}
+
 Future<void> _mount(
   WidgetTester tester, {
   required Widget child,
@@ -135,23 +191,23 @@ void main() {
               final scaler = MediaQuery.textScalerOf(element);
               expect(style.fontWeight, FontWeight.w400);
               expect(style.letterSpacing, 0);
-              expect(style.fontSize, inInclusiveRange(10, 11.5));
+              expect(style.fontSize, inInclusiveRange(10, 13));
               expect(widget.textScaler, isNull);
-              expect(scaler.scale(11.5), closeTo(11.5 * scale, .0001));
-              if (scale > 1) expect(style.fontSize, 11.5);
+              expect(scaler.scale(13), closeTo(13 * scale, .0001));
+              if (scale > 1) expect(style.fontSize, 13);
               expect(_words(widget.data!), _words(labels[index]));
               expect(widget.semanticsLabel, labels[index]);
               expect(widget.maxLines, isNull);
               expect(widget.overflow, TextOverflow.visible);
               final displayLines = widget.data!.split('\n');
-              if (width == 375 && scale == 1.3) {
-                if (labels[index] == 'Introductions') {
-                  expect(widget.data, 'Intro-\nductions');
-                }
-                if (labels[index] == 'Notifications') {
-                  expect(widget.data, 'Notifi-\ncations');
-                }
-              }
+              _expectSyllableBreaks(
+                widget.data!,
+                labels[index],
+                style,
+                scaler,
+                Directionality.of(element),
+                render.constraints.maxWidth,
+              );
               for (final line in displayLines) {
                 final painter = TextPainter(
                   text: TextSpan(text: line, style: style),
@@ -166,13 +222,10 @@ void main() {
                 painter.dispose();
               }
               if (width == 430 && scale == 1) {
-                expect(style.fontSize, 11.5);
-                expect(widget.data, labels[index]);
                 expect(tileRects[index].width, 88.5);
               }
               if (guardian && width == 375 && scale == 1.3 && index == 1) {
-                expect(widget.data, 'Connect\nwith\nGuar-\ndian');
-                expect(displayLines.length, 4);
+                expect(displayLines.length, greaterThan(2));
                 expect(
                   tileRects[index].height,
                   greaterThan(_normalHeights[role]!),
@@ -188,7 +241,7 @@ void main() {
                 'font_size': style.fontSize,
                 'weight': style.fontWeight!.value,
                 'letter_spacing': style.letterSpacing,
-                'scaled_down': style.fontSize! < 11.5,
+                'scaled_down': style.fontSize! < 13,
                 'hyphenated': widget.data!.contains('-\n'),
                 'line_count': displayLines.length,
                 'available_label_width': render.constraints.maxWidth,

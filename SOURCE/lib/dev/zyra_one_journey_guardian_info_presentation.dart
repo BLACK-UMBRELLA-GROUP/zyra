@@ -3,6 +3,7 @@ import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import 'package:flutter/material.dart';
 import '../theme/zyra_card_metrics.dart';
+import '../theme/zyra_button_style.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_profiles_components.dart';
@@ -85,6 +86,8 @@ class _ZyraGuardianInfoPresentationState
       dotKey: (i) => ValueKey('guardian_info_dot_$i'),
       targetKey: (i) => ValueKey('guardian_info_dot_target_$i'),
       canAct: current,
+      itemLabel: (i) => 'Show ${cards[i].title}, card ${i + 1} of 4',
+      exposeSemanticAction: true,
       onSelected: (i) {
         if (current()) _move(i);
       },
@@ -107,28 +110,29 @@ class _ZyraGuardianInfoPresentationState
           child: LayoutBuilder(
             builder: (context, constraints) => GestureDetector(
               behavior: HitTestBehavior.opaque,
-              onTapUp: ZyraTapFeedback.onChanged(
-                context,
-                (details) => _move(
-                  index +
-                      (details.localPosition.dx >= constraints.maxWidth / 2
-                          ? 1
-                          : -1),
-                ),
-              ),
+              onTapUp: ZyraTapFeedback.onChanged(context, (details) {
+                if (current()) {
+                  _move(
+                    index +
+                        (details.localPosition.dx >= constraints.maxWidth / 2
+                            ? 1
+                            : -1),
+                  );
+                }
+              }),
               child: ZyraProfilesDetailsContent(
-                borderRadius: BorderRadius.circular(ZyraCardMetrics.cardRadius),
+                borderRadius: BorderRadius.circular(
+                  ZyraCardMetrics.floatingRadius,
+                ),
                 scrollKey: ValueKey('guardian_info_scroll_$index'),
                 children: [
                   ExcludeSemantics(
                     child: Container(
-                      width: 56,
-                      height: 56,
+                      width: 84,
+                      height: 84,
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
-                        border: Border.all(
-                          color: ZyraColors.journeyGold.withValues(alpha: .65),
-                        ),
+                        border: Border.all(color: ZyraColors.edgeGold),
                         boxShadow: [
                           BoxShadow(
                             color: ZyraColors.journeyGold.withValues(
@@ -140,7 +144,7 @@ class _ZyraGuardianInfoPresentationState
                       ),
                       child: Icon(
                         card.icon,
-                        size: 29,
+                        size: 34,
                         color: ZyraColors.journeyGold,
                       ),
                     ),
@@ -150,14 +154,18 @@ class _ZyraGuardianInfoPresentationState
                     child: Text(
                       card.title,
                       textAlign: TextAlign.center,
-                      style: ZyraText.heading(size: 34),
+                      style: ZyraText.title(),
                     ),
                   ),
                   const SizedBox(height: 8),
                   Text(
                     card.subtitle,
                     textAlign: TextAlign.center,
-                    style: ZyraText.body(size: 14, color: ZyraColors.goldText),
+                    style: ZyraText.helper(
+                      color: index == 0
+                          ? ZyraColors.goldText
+                          : ZyraColors.secondaryText,
+                    ),
                   ),
                   const SizedBox(height: 24),
                   for (final row in card.rows)
@@ -166,10 +174,10 @@ class _ZyraGuardianInfoPresentationState
                       padding: const EdgeInsets.symmetric(vertical: 10),
                       decoration: BoxDecoration(
                         border: Border(
-                          top: BorderSide(color: ZyraColors.ink(.13)),
+                          top: BorderSide(color: ZyraColors.surfaceBorder),
                         ),
                       ),
-                      child: Text(row, style: ZyraText.body(size: 14)),
+                      child: Text(row, style: ZyraText.mainText()),
                     ),
                 ],
               ),
@@ -178,36 +186,13 @@ class _ZyraGuardianInfoPresentationState
         );
       },
     );
-    final actions = ZyraProfilesBottomRow(
-      previous: zyraProfilesPill(
-        key: const ValueKey('guardian_info_previous'),
-        label: 'Previous card',
-        icon: Icons.chevron_left,
-        onTap: _index == 0 || !current()
-            ? null
-            : () {
-                if (current()) _move(_index - 1);
-              },
-      ),
-      action: zyraProfilesPill(
-        key: const ValueKey('guardian_info_manage'),
-        label: 'Manage your Guardians',
-        primary: true,
-        onTap: () {
-          if (widget.canAct()) widget.onManage();
-        },
-      ),
-      next: zyraProfilesPill(
-        key: const ValueKey('guardian_info_next'),
-        label: 'Next card',
-        icon: Icons.chevron_right,
-        iconSize: 24,
-        onTap: _index == 3 || !current()
-            ? null
-            : () {
-                if (current()) _move(_index + 1);
-              },
-      ),
+    final actions = OutlinedButton(
+      key: const ValueKey('guardian_info_manage'),
+      style: ZyraButtonStyle.main(),
+      onPressed: ZyraTapFeedback.onTap(context, () {
+        if (current()) widget.onManage();
+      }),
+      child: const Text('Manage your Guardians', textAlign: TextAlign.center),
     );
     return SafeArea(
       child: LayoutBuilder(

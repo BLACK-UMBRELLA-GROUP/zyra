@@ -49,7 +49,7 @@ Widget _app(Widget child, {double scale = 1, bool reduce = false}) =>
       theme: ThemeData.dark(),
       builder: (context, content) => MediaQuery(
         data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           padding: const EdgeInsets.only(top: 59, bottom: 34),
           viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
           disableAnimations: reduce,
@@ -111,8 +111,8 @@ void _expectTitle(WidgetTester tester, String id, String title) {
   final text = tester.widget<Text>(_key(id));
   expect(text.data, title);
   expect(text.textAlign, TextAlign.left);
-  expect(text.style!.fontSize, 26);
-  expect(text.style!.fontFamily, ZyraText.heading(size: 26).fontFamily);
+  expect(text.style!.fontSize, 28);
+  expect(text.style!.fontFamily, ZyraText.pageTitle().fontFamily);
   final rect = tester.getRect(_key(id));
   expect(rect.left, closeTo(20, .01));
   expect(rect.top, closeTo(75, .01));
@@ -249,7 +249,7 @@ void main() {
       expect(name.maxLines, 1);
       expect(name.semanticsLabel, 'Sara Ahmed');
       expect(tester.widget<Text>(find.text('Ahmed')).maxLines, 2);
-      expect(name.style!.fontSize, 22);
+      expect(name.style!.fontSize, 20);
       expect(name.style!.fontWeight, FontWeight.w300);
       expect(find.text('CHOOSE THE REASON'), findsOneWidget);
       expect(find.text('Select the reason for your concern.'), findsNothing);

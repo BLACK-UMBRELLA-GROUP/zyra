@@ -45,15 +45,8 @@
 // both Connections heroes all moved together. Before DR-ZYRA-163 this
 // would have been four edits with four chances to leave one behind.
 //
-// ── PROPORTIONS, NOT SIZES.
-//
-// Callers pass ONE number, [nameSize]. The surname and the meta line are
-// derived from it, so a block at 20pt is the same design as a block at
-// 30pt rather than a second set of choices. The ratios are Browse's own
-// (30 / 18 / 16).
-//
-// The meta line has a floor of 12pt. Pure ratio would put it at 10.7 on
-// a card hero, which is below where this app lets secondary text go.
+// LOCK52: the profile name is a page title, the surname a small title,
+// and the age/location line a Helper. LOCK33 name fitting remains intact.
 
 import 'package:flutter/material.dart';
 
@@ -78,7 +71,7 @@ const List<Shadow> kZyraOnPhotoTextShadows = [
 class ZyraProfileNameBlock extends StatelessWidget {
   final SeekerProfile profile;
 
-  /// The first name's size. Everything else is derived — see the header.
+  /// The name job; the shared surname and metadata jobs remain fixed.
   final double nameSize;
 
   /// Applies [kZyraOnPhotoTextShadows]. True wherever the block sits on
@@ -93,13 +86,13 @@ class ZyraProfileNameBlock extends StatelessWidget {
   const ZyraProfileNameBlock({
     super.key,
     required this.profile,
-    this.nameSize = 30,
+    this.nameSize = 28,
     this.onPhoto = true,
     this.showSurname = true,
   });
 
-  double get _surnameSize => nameSize * 0.6;
-  double get _metaSize => nameSize * 0.533 < 12 ? 12 : nameSize * 0.533;
+  double get _surnameSize => 20;
+  double get _metaSize => 13;
 
   @override
   Widget build(BuildContext context) {

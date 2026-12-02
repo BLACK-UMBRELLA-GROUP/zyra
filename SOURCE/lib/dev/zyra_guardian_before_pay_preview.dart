@@ -42,7 +42,7 @@ class _ZyraGuardianBeforePayPreviewState
 
   Widget _card() {
     final name = widget.seekerFirstName;
-    final style = ZyraText.body(size: 15, color: ZyraColors.espresso);
+    final style = ZyraText.mainText();
     return Container(
       key: const ValueKey('guardian-before-pay-card'),
       padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
@@ -131,7 +131,7 @@ class _ZyraGuardianBeforePayPreviewState
           Expanded(
             child: Text(
               'I understand ${widget.seekerFirstName} decides.',
-              style: ZyraText.body(size: 15, color: ZyraColors.espresso),
+              style: ZyraText.mainText(),
             ),
           ),
         ],
@@ -160,13 +160,7 @@ class _ZyraGuardianBeforePayPreviewState
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      Text(
-                        'Before you pay',
-                        style: ZyraText.heading(
-                          size: 28,
-                          color: ZyraColors.espresso,
-                        ),
-                      ),
+                      Text('Before you pay', style: ZyraText.pageTitle()),
                       const SizedBox(height: 22),
                       _card(),
                       const SizedBox(height: 6),
@@ -181,7 +175,7 @@ class _ZyraGuardianBeforePayPreviewState
                                 }
                               }
                             : null,
-                        style: ZyraButtonStyle.defaultStyle(
+                        style: ZyraButtonStyle.main(
                           FilledButton.styleFrom(
                             backgroundColor: ZyraColors.ivoryTop,
                             foregroundColor: ZyraColors.espresso,

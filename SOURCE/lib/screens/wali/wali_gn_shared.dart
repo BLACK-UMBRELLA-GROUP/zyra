@@ -769,7 +769,11 @@ class GNFamilySeal extends StatelessWidget {
               ),
               Text(
                 family.initial,
-                style: ZyraText.heading(size: size * 0.4, color: Colors.white),
+                style: ZyraText.heading(
+                  size: size * 0.4,
+                  color: Colors.white,
+                  exempt: true,
+                ),
               ),
               Positioned(
                 bottom: 2,
@@ -796,7 +800,11 @@ class GNFamilySeal extends StatelessWidget {
       ),
       child: Text(
         family.initial,
-        style: ZyraText.heading(size: size * 0.4, color: ZyraColors.ink(0.70)),
+        style: ZyraText.heading(
+          size: size * 0.4,
+          color: ZyraColors.ink(0.70),
+          exempt: true,
+        ),
       ),
     );
   }

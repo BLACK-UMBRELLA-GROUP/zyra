@@ -1,3 +1,4 @@
+import '../support/lock52_card_navigation_driver.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_score_designs.dart';
@@ -19,7 +20,6 @@ const _aisha = 'draft-aisha';
 const _hassan = 'draft-guardian-hassan';
 const _otherGuardian = 'draft-guardian-yusuf';
 const _activeRow = 'draft_guardian_compatibility_$_sara';
-const _next = 'draft_compatibility_score_next';
 const _cta = 'draft_compatibility_area_action';
 const _captures = String.fromEnvironment(
   'ZYRA_LINE88_COMPATIBILITY_CAPTURE_DIR',
@@ -204,7 +204,7 @@ Future<void> _capture(
 }
 
 void _expectAreas(WidgetTester tester, {required bool locked}) {
-  expect(find.text('2 / 2'), findsOneWidget);
+  expect(compatibilityPageDots(tester).index, 1);
   expect(find.text('Every area'), findsOneWidget);
   final page = find.byKey(const ValueKey('draft_compatibility_areas'));
   final rows = find.descendant(
@@ -292,7 +292,7 @@ void main() {
       );
       await harness.tap(_activeRow);
       expect(_reader, findsOneWidget);
-      expect(find.text('1 / 2'), findsOneWidget);
+      expect(compatibilityPageDots(tester).index, 0);
       expect(harness.key('draft_compatibility_overall_score'), findsOneWidget);
       await _capture(
         harness,
@@ -311,9 +311,9 @@ void main() {
         'journey_basic_locked_$dimensions',
         'Guardian Basic Journey → Every area',
       );
-      await harness.tap(_next);
-      expect(find.text('1 / 2'), findsOneWidget);
-      await harness.tap(_next);
+      await tapCompatibilityOtherPage(tester);
+      expect(compatibilityPageDots(tester).index, 0);
+      await tapCompatibilityOtherPage(tester);
       final stale = tester.widget<FilledButton>(harness.key(_cta)).onPressed!;
       await harness.tap(_cta);
       expect(find.byType(ZyraOneUpgradePage), findsOneWidget);
@@ -353,13 +353,13 @@ void main() {
         expect(_reader, findsNothing);
         await harness.tap('concept_guardian_journey_$_sara');
         await harness.tap(_activeRow);
-        expect(find.text('1 / 2'), findsOneWidget);
+        expect(compatibilityPageDots(tester).index, 0);
         await _capture(
           harness,
           'journey_one_overall_$dimensions',
           'Guardian One Journey → Compatibility score',
         );
-        await harness.tap(_next);
+        await tapCompatibilityOtherPage(tester);
         _expectAreas(tester, locked: false);
         await _capture(
           harness,
@@ -483,7 +483,7 @@ void main() {
       await _openJourney(harness);
       final oldRow = _rowTap(harness);
       await harness.tap(_activeRow);
-      await harness.tap(_next);
+      await tapCompatibilityOtherPage(tester);
       final oldCta = tester.widget<FilledButton>(harness.key(_cta)).onPressed!;
       final fixture = harness.shellFixture;
       expect(fixture.setGuardianBasic(_hassan, false), isTrue);
@@ -601,7 +601,7 @@ void main() {
     expect(find.text('Adam & Sara'), findsOneWidget);
     await harness.tap(_activeRow);
     expect(_reader, findsOneWidget);
-    expect(find.text('1 / 2'), findsOneWidget);
+    expect(compatibilityPageDots(tester).index, 0);
   });
 
   for (final denied in [

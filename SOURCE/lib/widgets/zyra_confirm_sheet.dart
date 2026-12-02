@@ -19,6 +19,7 @@ Future<bool?> showZyraConfirm({
   IconData icon = Icons.info_outline,
   String? personName,
   bool goldPrimary = false,
+  bool destructive = true,
   Key? sheetKey,
   Key? primaryKey,
   Key? secondaryKey,
@@ -117,6 +118,7 @@ Future<bool?> showZyraConfirm({
             icon: icon,
             personName: personName,
             goldPrimary: goldPrimary,
+            destructive: destructive,
             primaryKey: primaryKey,
             secondaryKey: secondaryKey,
             onConfirm: status.busy ? null : () => unawaited(choose(true)),
@@ -157,6 +159,7 @@ class ZyraConfirmSheet extends StatelessWidget {
     this.surfaceKey,
     this.personName,
     this.goldPrimary = false,
+    this.destructive = true,
     this.primaryKey,
     this.secondaryKey,
   });
@@ -164,7 +167,7 @@ class ZyraConfirmSheet extends StatelessWidget {
   final String title, body, primaryLabel, secondaryLabel;
   final IconData icon;
   final String? personName, error;
-  final bool swipeToKeep, goldPrimary;
+  final bool swipeToKeep, goldPrimary, destructive;
   final Key? surfaceKey, primaryKey, secondaryKey;
   final VoidCallback? onConfirm, onKeep;
 
@@ -251,6 +254,7 @@ class ZyraConfirmSheet extends StatelessWidget {
                                             style: ZyraText.heading(
                                               size: 24,
                                               color: ZyraColors.journeyGold,
+                                              exempt: true,
                                             ),
                                           ),
                                   ),
@@ -264,7 +268,7 @@ class ZyraConfirmSheet extends StatelessWidget {
                                   title,
                                   textAlign: TextAlign.center,
                                   style: ZyraText.heading(
-                                    size: 21,
+                                    size: 20,
                                   ).copyWith(fontWeight: FontWeight.w300),
                                 ),
                               ),
@@ -278,7 +282,7 @@ class ZyraConfirmSheet extends StatelessWidget {
                                     body,
                                     textAlign: TextAlign.center,
                                     style: ZyraText.body(
-                                      size: 12.5,
+                                      size: 13,
                                       color: ZyraColors.secondaryText,
                                     ),
                                   ),
@@ -292,86 +296,21 @@ class ZyraConfirmSheet extends StatelessWidget {
                                     message,
                                     textAlign: TextAlign.center,
                                     style: ZyraText.body(
-                                      size: 12.5,
+                                      size: 13,
                                       color: ZyraColors.dangerText,
                                     ),
                                   ),
                                 ),
                               ],
                               const SizedBox(height: 16),
-                              const Divider(
-                                height: 1,
-                                thickness: 1,
-                                color: ZyraColors.divider,
-                              ),
-                              TextButton(
-                                key: primaryKey,
-                                style: ZyraButtonStyle.defaultStyle(
-                                  TextButton.styleFrom(
-                                    minimumSize: const Size.fromHeight(52),
-                                    tapTargetSize:
-                                        MaterialTapTargetSize.shrinkWrap,
-                                    padding: const EdgeInsets.symmetric(
-                                      horizontal: 12,
-                                      vertical: 8,
-                                    ),
-                                    foregroundColor: ZyraColors.dangerText,
-                                    backgroundColor: goldPrimary
-                                        ? ZyraColors.ivoryTop
-                                        : null,
-                                    shape: goldPrimary
-                                        ? const RoundedRectangleBorder()
-                                        : null,
-                                  ),
-                                  apply: goldPrimary,
-                                ),
-                                onPressed: onConfirm,
-                                child: Text(
-                                  primaryLabel,
-                                  textAlign: TextAlign.center,
-                                  style: ZyraText.body(
-                                    size: 15,
-                                    color: goldPrimary
-                                        ? ZyraColors.espresso
-                                        : ZyraColors.dangerText,
-                                  ),
-                                ),
-                              ),
-                              const SizedBox(height: 8),
-                              DecoratedBox(
-                                decoration: const BoxDecoration(
-                                  borderRadius: BorderRadius.all(
-                                    Radius.circular(999),
-                                  ),
-                                  boxShadow: ZyraColors.cardShadows,
-                                ),
-                                child: OutlinedButton(
-                                  key: secondaryKey,
-                                  style: OutlinedButton.styleFrom(
-                                    minimumSize: const Size.fromHeight(52),
-                                    tapTargetSize:
-                                        MaterialTapTargetSize.shrinkWrap,
-                                    padding: const EdgeInsets.symmetric(
-                                      horizontal: 12,
-                                      vertical: 8,
-                                    ),
-                                    side: BorderSide(
-                                      color: ZyraColors.surfaceBorder,
-                                    ),
-                                    shape: const StadiumBorder(),
-                                    backgroundColor: ZyraColors.cardSurface,
-                                    foregroundColor: ZyraColors.secondaryText,
-                                  ),
-                                  onPressed: onKeep,
-                                  child: Text(
-                                    secondaryLabel,
-                                    textAlign: TextAlign.center,
-                                    style: ZyraText.body(
-                                      size: 15,
-                                      color: ZyraColors.secondaryText,
-                                    ),
-                                  ),
-                                ),
+                              ZyraConfirmActions(
+                                primaryLabel: primaryLabel,
+                                secondaryLabel: secondaryLabel,
+                                onConfirm: onConfirm,
+                                onKeep: onKeep,
+                                primaryKey: primaryKey,
+                                secondaryKey: secondaryKey,
+                                destructive: destructive && !goldPrimary,
                               ),
                             ],
                           ),
@@ -446,5 +385,75 @@ class ZyraIvorySheetHandle extends StatelessWidget {
         ),
       ),
     ),
+  );
+}
+
+/// LOCK52 §8: one main action followed by the quiet dismissal link.
+/// Callers retain their own commit, freshness, busy and route guards.
+class ZyraConfirmActions extends StatelessWidget {
+  const ZyraConfirmActions({
+    super.key,
+    required this.primaryLabel,
+    required this.secondaryLabel,
+    required this.onConfirm,
+    required this.onKeep,
+    this.primaryKey,
+    this.secondaryKey,
+    this.destructive = false,
+  });
+  final String primaryLabel, secondaryLabel;
+  final VoidCallback? onConfirm, onKeep;
+  final Key? primaryKey, secondaryKey;
+  final bool destructive;
+  @override
+  Widget build(BuildContext context) => Column(
+    mainAxisSize: MainAxisSize.min,
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      OutlinedButton(
+        key: primaryKey,
+        style: destructive
+            ? OutlinedButton.styleFrom(
+                minimumSize: const Size.fromHeight(52),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 12,
+                ),
+                foregroundColor: ZyraColors.dangerText,
+                backgroundColor: ZyraColors.ivoryTop,
+                side: const BorderSide(color: ZyraColors.dangerText),
+                shape: const StadiumBorder(),
+                textStyle: ZyraText.button(size: 14),
+              )
+            : ZyraButtonStyle.main(),
+        onPressed: onConfirm,
+        child: Text(
+          primaryLabel,
+          textAlign: TextAlign.center,
+          style: ZyraText.button(
+            size: 14,
+            color: destructive ? ZyraColors.dangerText : ZyraColors.espresso,
+          ),
+        ),
+      ),
+      const SizedBox(height: 8),
+      TextButton(
+        key: secondaryKey,
+        onPressed: onKeep,
+        style: TextButton.styleFrom(
+          minimumSize: const Size.fromHeight(44),
+          foregroundColor: ZyraColors.secondaryText,
+          backgroundColor: Colors.transparent,
+          side: BorderSide.none,
+          shape: const StadiumBorder(),
+          textStyle: ZyraText.button(size: 13),
+        ),
+        child: Text(
+          secondaryLabel,
+          textAlign: TextAlign.center,
+          style: ZyraText.button(size: 13, color: ZyraColors.secondaryText),
+        ),
+      ),
+    ],
   );
 }

@@ -83,7 +83,7 @@ Future<void> _mount(
         data: MediaQuery.of(context).copyWith(
           padding: const EdgeInsets.only(top: 59, bottom: 34),
           viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           disableAnimations: true,
         ),
         child: child!,
@@ -276,7 +276,7 @@ void main() {
     final title = find.text('Your Journey places are full.');
     final titleRect = tester.getRect(title);
     final titleText = tester.widget<Text>(title);
-    expect(titleText.style!.fontSize, 26);
+    expect(titleText.style!.fontSize, 28);
     expect(titleRect.left, closeTo(viewport.left, .01));
     expect(titleRect.top, closeTo(viewport.top, .01));
     expect(
@@ -358,7 +358,7 @@ void main() {
       final title = tester.widget<Text>(
         find.text('Your Journey places are full.'),
       );
-      expect(title.style!.fontSize, 26);
+      expect(title.style!.fontSize, 28);
       expect(title.maxLines, isNull);
       expect(title.overflow, isNull);
       for (final item in _items) {

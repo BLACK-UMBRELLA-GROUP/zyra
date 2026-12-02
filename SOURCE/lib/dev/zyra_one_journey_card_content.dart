@@ -46,7 +46,7 @@ class ZyraOneJourneyCardContent extends StatelessWidget {
   final bool inlineOptionsFillHeight;
 
   Widget _portrait() => ClipRRect(
-    borderRadius: BorderRadius.circular(14),
+    borderRadius: BorderRadius.circular(22),
     child: SizedBox(width: 104, height: 104, child: photo),
   );
 
@@ -55,7 +55,7 @@ class ZyraOneJourneyCardContent extends StatelessWidget {
     children: [
       Text(
         '${profile.firstName} ${profile.surnameLine ?? ''}'.trim(),
-        style: ZyraText.heading(size: 19),
+        style: ZyraText.smallTitle(),
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
         semanticsLabel: '${profile.firstName} ${profile.surnameLine ?? ''}'
@@ -64,7 +64,7 @@ class ZyraOneJourneyCardContent extends StatelessWidget {
       const SizedBox(height: 4),
       Text(
         '${profile.age} · ${profile.city}',
-        style: ZyraText.subtext(size: 12.5, color: ZyraColors.ink(.78)),
+        style: ZyraText.helper(color: ZyraColors.ink(.78)),
       ),
       if ((profile.publicNationality ?? '').trim().isNotEmpty)
         Text(
@@ -109,7 +109,7 @@ class ZyraOneJourneyCardContent extends StatelessWidget {
   Widget _comparisonPortrait({required double referenceHeight}) => SizedBox(
     key: ValueKey('journey_card_photo_${design.name}'),
     height: referenceHeight,
-    child: ClipRRect(borderRadius: BorderRadius.circular(14), child: photo),
+    child: ClipRRect(borderRadius: BorderRadius.circular(22), child: photo),
   );
 
   Widget _comparisonIdentity({bool withOptions = false}) => Row(

@@ -1,3 +1,4 @@
+import '../theme/zyra_button_style.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -179,14 +180,14 @@ class _ZyraFullScreenErrorState extends State<ZyraFullScreenError>
                                 child: Text(
                                   content.title,
                                   textAlign: TextAlign.center,
-                                  style: ZyraText.heading(size: 26),
+                                  style: ZyraText.pageTitle(),
                                 ),
                               ),
                               const SizedBox(height: 9),
                               Text(
                                 content.message,
                                 textAlign: TextAlign.center,
-                                style: ZyraText.subtext(size: 14),
+                                style: ZyraText.subtext(size: 13),
                               ),
                             ],
                           ),
@@ -198,11 +199,11 @@ class _ZyraFullScreenErrorState extends State<ZyraFullScreenError>
                             'WHAT YOU CAN TRY',
                             style:
                                 ZyraText.chapterLabel(
-                                  color: ZyraColors.goldText,
+                                  color: ZyraColors.secondaryText,
                                 ).copyWith(
-                                  fontSize: 10,
+                                  fontSize: 11,
                                   fontWeight: FontWeight.w400,
-                                  letterSpacing: 1.2,
+                                  letterSpacing: 1,
                                 ),
                           ),
                         ),
@@ -233,34 +234,7 @@ class _ZyraFullScreenErrorState extends State<ZyraFullScreenError>
                                   ? null
                                   : _runPrimary,
                             ),
-                            style: OutlinedButton.styleFrom(
-                              foregroundColor: ZyraColors.goldText,
-                              backgroundColor: signIn
-                                  ? ZyraColors.lowerSurface
-                                  : Color.lerp(
-                                      ZyraColors.ivoryBottom,
-                                      ZyraColors.ivoryTop,
-                                      .25,
-                                    ),
-                              disabledForegroundColor: signIn
-                                  ? ZyraColors.secondaryText
-                                  : ZyraColors.goldText,
-                              disabledBackgroundColor: signIn
-                                  ? ZyraColors.lowerSurface
-                                  : Color.lerp(
-                                      ZyraColors.ivoryBottom,
-                                      ZyraColors.ivoryTop,
-                                      .25,
-                                    ),
-                              minimumSize: const Size(48, 48),
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 14,
-                                vertical: 10,
-                              ),
-                              side: const BorderSide(color: ZyraColors.divider),
-                              shape: const StadiumBorder(),
-                              textStyle: ZyraText.button(size: 13),
-                            ),
+                            style: ZyraButtonStyle.main(),
                             child: Text(
                               signIn
                                   ? 'Sign in again'
@@ -292,14 +266,9 @@ class _ZyraFullScreenErrorState extends State<ZyraFullScreenError>
                           prefix: 'REFERENCE:',
                           code: widget.referenceCode,
                           textAlign: TextAlign.center,
-                          style:
-                              ZyraText.chapterLabel(
-                                color: ZyraColors.foregroundMuted,
-                              ).copyWith(
-                                fontSize: 10,
-                                fontWeight: FontWeight.w400,
-                                letterSpacing: 1.2,
-                              ),
+                          style: ZyraText.helper(
+                            color: ZyraColors.secondaryText,
+                          ),
                         ),
                         const SizedBox(height: 3),
                       ],
@@ -323,14 +292,14 @@ class _ErrorHelpCard extends StatelessWidget {
 
   static const _retry = ZyraInfoRow(
     iconGap: 9,
-    copySize: 11.5,
+    copySize: 13,
     icon: Icons.refresh_rounded,
     title: 'We keep trying',
     copy: 'ZYRA tries again on its own while this page is open.',
   );
   static const _support = ZyraInfoRow(
     iconGap: 9,
-    copySize: 11.5,
+    copySize: 13,
     icon: Icons.help_outline_rounded,
     title: 'Still stuck?',
     copy: 'Contact support and quote the reference below.',
@@ -342,7 +311,7 @@ class _ErrorHelpCard extends StatelessWidget {
       ZyraErrorKind.offline => const [
         ZyraInfoRow(
           iconGap: 9,
-          copySize: 11.5,
+          copySize: 13,
           icon: Icons.wifi_rounded,
           title: 'Check Wi-Fi or mobile data',
           copy: 'Turn it off and on again, or move closer to your router.',
@@ -354,7 +323,7 @@ class _ErrorHelpCard extends StatelessWidget {
         _retry,
         ZyraInfoRow(
           iconGap: 9,
-          copySize: 12,
+          copySize: 13,
           icon: Icons.lock_outline_rounded,
           title: 'Nothing changes while we’re away',
           copy: 'Your profile, Journeys and messages stay as they were.',
@@ -364,7 +333,7 @@ class _ErrorHelpCard extends StatelessWidget {
       ZyraErrorKind.sessionExpired || ZyraErrorKind.previewAccess => const [
         ZyraInfoRow(
           iconGap: 9,
-          copySize: 11.5,
+          copySize: 13,
           icon: Icons.lock_outline_rounded,
           title: 'Why this happens',
           copy:
@@ -372,7 +341,7 @@ class _ErrorHelpCard extends StatelessWidget {
         ),
         ZyraInfoRow(
           iconGap: 9,
-          copySize: 11.5,
+          copySize: 13,
           icon: Icons.help_outline_rounded,
           title: 'Can’t sign in?',
           copy: 'Contact support and quote the reference below.',

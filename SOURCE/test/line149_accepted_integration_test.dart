@@ -1,3 +1,4 @@
+import 'support/lock52_card_navigation_driver.dart';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart'
@@ -77,7 +78,7 @@ void _expectInk(WidgetTester tester, Color ink) {
     ),
   );
   expect(paragraph.style?.color, ink);
-  expect(paragraph.style?.fontSize, 11.5);
+  expect(paragraph.style?.fontSize, 12);
   for (final label in [
     'Terms of use',
     'Privacy policy',
@@ -438,7 +439,7 @@ void main() {
     await harness.flush();
     await harness.tap('guardian_journey');
     await harness.tap('draft_guardian_compatibility_$subject');
-    await harness.tap('draft_compatibility_score_next');
+    await tapCompatibilityOtherPage(harness.tester);
     await harness.tap('draft_compatibility_area_action');
     harness.assertPage('guardian_compatibility_upgrade');
     expect(

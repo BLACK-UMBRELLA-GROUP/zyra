@@ -1,4 +1,5 @@
 import '../widgets/zyra_developer_title.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import '../widgets/zyra_floating_surface.dart';
 // Detached Settings click-through content for the protected comparison.
@@ -140,7 +141,7 @@ class _HiddenProfileCard extends StatelessWidget {
     final border = ZyraColors.surfaceBorder;
     final viewInk = onView == null ? secondary.withValues(alpha: .5) : ink;
     final photo = person.thumbnail;
-    final radius = BorderRadius.circular(24);
+    final radius = BorderRadius.circular(ZyraCardMetrics.floatingRadius);
     return DecoratedBox(
       decoration: BoxDecoration(
         borderRadius: radius,
@@ -208,7 +209,7 @@ class _HiddenProfileCard extends StatelessWidget {
                           children: [
                             Text(
                               person.name,
-                              style: ZyraText.body(size: 16, color: ink),
+                              style: ZyraText.smallTitle(color: ink),
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               semanticsLabel: person.name,
@@ -216,10 +217,7 @@ class _HiddenProfileCard extends StatelessWidget {
                             const SizedBox(height: 5),
                             Text(
                               person.detail,
-                              style: ZyraText.subtext(
-                                size: 12,
-                                color: secondary,
-                              ),
+                              style: ZyraText.helper(color: secondary),
                             ),
                           ],
                         ),
@@ -843,8 +841,7 @@ class _SettingsPage extends StatelessWidget {
                   if (lead case final text?) ...[
                     Text(
                       text,
-                      style: ZyraText.heading(
-                        size: 22,
+                      style: ZyraText.bigLine(
                         color: ZyraFounderLaunchPageStyle.inkOf(context),
                       ),
                     ),
@@ -862,8 +859,7 @@ class _SettingsPage extends StatelessWidget {
                       ),
                       child: Text(
                         note,
-                        style: ZyraText.subtext(
-                          size: 12.5,
+                        style: ZyraText.mainText(
                           color: ZyraFounderLaunchPageStyle.secondaryOf(
                             context,
                           ),
@@ -910,7 +906,7 @@ class _FounderLaunchNote extends StatelessWidget {
           header: true,
           child: Text(
             'Founder input needed before launch',
-            style: ZyraText.button(size: 14, color: ZyraColors.goldText),
+            style: ZyraText.smallTitle(color: ZyraColors.goldText),
           ),
         ),
         const SizedBox(height: 8),
@@ -918,10 +914,7 @@ class _FounderLaunchNote extends StatelessWidget {
           ZyraFounderLaunchPageStyle.noteFor(
             ZyraFounderLaunchPageStyle.pendingOf(context),
           ),
-          style: ZyraText.body(
-            size: 13,
-            color: ZyraFounderLaunchPageStyle.darkInk,
-          ),
+          style: ZyraText.mainText(color: ZyraFounderLaunchPageStyle.darkInk),
         ),
       ],
     ),
@@ -940,16 +933,14 @@ class _InformationBlock extends StatelessWidget {
       children: [
         Text(
           information.title,
-          style: ZyraText.heading(
-            size: 17,
+          style: ZyraText.subheading(
             color: ZyraFounderLaunchPageStyle.inkOf(context),
           ),
         ),
         const SizedBox(height: 7),
         Text(
           information.body,
-          style: ZyraText.body(
-            size: 13,
+          style: ZyraText.mainText(
             color: ZyraFounderLaunchPageStyle.bodyOf(context),
           ),
         ),
@@ -973,15 +964,15 @@ class _SettingsDestination extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ZyraFloatingSurface(
-    radius: 18,
+    radius: ZyraCardMetrics.tileRadius,
     child: Material(
       color: ZyraColors.cardSurface,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
         side: BorderSide(color: ZyraColors.surfaceBorder),
       ),
       child: InkWell(
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.tileRadius),
         onTap: ZyraTapFeedback.onTap(context, onTap),
         child: ConstrainedBox(
           constraints: const BoxConstraints(minHeight: 48),
@@ -1004,16 +995,14 @@ class _SettingsDestination extends StatelessWidget {
                     children: [
                       Text(
                         title,
-                        style: ZyraText.body(
-                          size: 14,
+                        style: ZyraText.mainText(
                           color: ZyraFounderLaunchPageStyle.bodyOf(context),
                         ),
                       ),
                       const SizedBox(height: 5),
                       Text(
                         body,
-                        style: ZyraText.subtext(
-                          size: 12,
+                        style: ZyraText.helper(
                           color: ZyraFounderLaunchPageStyle.secondaryOf(
                             context,
                           ),

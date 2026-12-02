@@ -121,8 +121,7 @@ class ZyraConceptJourneyThresholdBody extends StatelessWidget {
                 child: Text(
                   label,
                   textAlign: TextAlign.center,
-                  style: ZyraText.subtext(
-                    size: 10.5,
+                  style: ZyraText.label(
                     color: complete
                         ? ZyraColors.foreground.withValues(alpha: 0.8)
                         : ZyraColors.secondaryText,
@@ -169,7 +168,9 @@ class ZyraConceptJourneyThresholdBody extends StatelessWidget {
             child: Center(
               child: Text(
                 headline,
-                style: ZyraText.heading(size: salam ? 29 : 24),
+                style: salam && headline == 'Assalamu alaikum'
+                    ? ZyraText.heading(size: 29)
+                    : ZyraText.bigLine(),
                 textAlign: TextAlign.center,
               ),
             ),
@@ -180,10 +181,14 @@ class ZyraConceptJourneyThresholdBody extends StatelessWidget {
             child: Center(
               child: Text(
                 body,
-                style: ZyraText.subtext(
-                  size: salam ? 14.5 : 14,
-                  color: salam ? ZyraColors.secondaryStrong : null,
-                ),
+                style: salam && body == 'Wa alaikum assalam.'
+                    ? ZyraText.subtext(
+                        size: 14.5,
+                        color: ZyraColors.secondaryStrong,
+                      )
+                    : ZyraText.helper(
+                        color: salam ? ZyraColors.secondaryStrong : null,
+                      ),
                 textAlign: TextAlign.center,
               ),
             ),
@@ -229,12 +234,12 @@ class ZyraConceptJourneyFirstQuestion extends StatelessWidget {
               Expanded(
                 child: Text(
                   stage.label.toUpperCase(),
-                  style: ZyraText.chapterLabel(color: ZyraColors.ink(0.54)),
+                  style: ZyraText.label(color: ZyraColors.ink(0.54)),
                 ),
               ),
               Text(
                 'Question 1 of ${questions.length}',
-                style: ZyraText.subtext(size: 11, color: ZyraColors.ink(0.38)),
+                style: ZyraText.detail(color: ZyraColors.ink(0.38)),
               ),
             ],
           ),
@@ -252,16 +257,12 @@ class ZyraConceptJourneyFirstQuestion extends StatelessWidget {
                 children: [
                   TextSpan(
                     text: 'You are answering privately. ',
-                    style: ZyraText.subtext(
-                      size: 11.5,
-                      color: ZyraColors.goldText,
-                    ),
+                    style: ZyraText.mainText(color: ZyraColors.goldText),
                   ),
                   TextSpan(
                     text:
                         'After all ${questions.length}, you can review every answer before sealing. When you both seal, the answers open to both of you and your Guardians.',
-                    style: ZyraText.subtext(
-                      size: 11.5,
+                    style: ZyraText.mainText(
                       color: ZyraColors.foreground.withValues(alpha: 0.66),
                     ),
                   ),
@@ -270,14 +271,14 @@ class ZyraConceptJourneyFirstQuestion extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 18),
-          Text(questions.first.text, style: ZyraText.heading(size: 17)),
+          Text(questions.first.text, style: ZyraText.subheading()),
           const SizedBox(height: 14),
           TextField(
             key: ValueKey('concept_phase_display_${stage.value}'),
             readOnly: true,
             maxLines: 5,
             maxLength: JourneyQuestions.answerCharacterLimitForPhase(phase),
-            style: TextStyle(color: ZyraColors.foreground),
+            style: ZyraText.subheading(color: ZyraColors.foreground),
             decoration: InputDecoration(
               filled: true,
               fillColor: ZyraColors.ivoryTop,
@@ -286,11 +287,8 @@ class ZyraConceptJourneyFirstQuestion extends StatelessWidget {
                 borderSide: BorderSide.none,
               ),
               hintText: 'In your own words…',
-              hintStyle: const TextStyle(color: ZyraColors.secondaryText),
-              counterStyle: ZyraText.subtext(
-                size: 11,
-                color: ZyraColors.ink(0.38),
-              ),
+              hintStyle: ZyraText.subheading(color: ZyraColors.secondaryText),
+              counterStyle: ZyraText.detail(color: ZyraColors.ink(0.38)),
             ),
           ),
         ],
@@ -384,7 +382,7 @@ class _LocalRoundAction extends StatelessWidget {
               Text(
                 label,
                 style: ZyraText.button(
-                  size: 13.5,
+                  size: 14,
                   color: onTap == null ? ZyraColors.secondaryText : null,
                 ),
                 textAlign: TextAlign.center,
@@ -492,7 +490,7 @@ class _ZyraConceptJourneyPresentationState
                           child: ZyraDeveloperTitle(
                             child: Text(
                               'Journey with ${widget.firstName}',
-                              style: ZyraText.heading(size: 16),
+                              style: ZyraText.title(),
                               textAlign: TextAlign.center,
                             ),
                           ),
@@ -582,8 +580,7 @@ class ZyraConceptJourneyRibbon extends StatelessWidget {
                 ),
                 child: Text(
                   '${current.order} · ${reviewOpen ? ZyraJourneyStages.familyReviewOverride : current.label}',
-                  style: ZyraText.subtext(
-                    size: 11.5,
+                  style: ZyraText.detail(
                     color: ZyraColors.espresso,
                   ).copyWith(letterSpacing: 0),
                   textAlign: TextAlign.center,
@@ -862,13 +859,10 @@ class _StagePagesState extends State<_StagePages> {
         final stage = ZyraJourneyStages.all[index];
         return LayoutBuilder(
           builder: (context, constraints) {
-            double captionHeight(String label, double size, double inset) {
+            double captionHeight(String label, double inset) {
               final painter =
                   TextPainter(
-                    text: TextSpan(
-                      text: label,
-                      style: ZyraText.subtext(size: size),
-                    ),
+                    text: TextSpan(text: label, style: ZyraText.detail()),
                     textDirection: Directionality.of(context),
                     textScaler: MediaQuery.textScalerOf(context),
                   )..layout(
@@ -884,16 +878,12 @@ class _StagePagesState extends State<_StagePages> {
 
             final top = index == 0
                 ? 0.0
-                : 8 +
-                      10 +
-                      24 +
-                      captionHeight('Stage $index above', 10.5, 36) +
-                      8;
+                : 8 + 10 + 24 + captionHeight('Stage $index above', 36) + 8;
             final bottom =
                 34 +
                 24 +
                 30 +
-                captionHeight('Stage ${index + 2} below', 12, 60) +
+                captionHeight('Stage ${index + 2} below', 60) +
                 8;
             return Stack(
               fit: StackFit.expand,
@@ -1006,20 +996,19 @@ class ZyraConceptJourneyArrival extends StatelessWidget {
       children: [
         Text(
           'STAGE ${stage.order} OF ${ZyraJourneyStages.count}',
-          style: ZyraText.chapterLabel(color: ZyraColors.ink(0.54)),
+          style: ZyraText.label(color: ZyraColors.ink(0.54)),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 10),
         Text(
           stage.arrivalTitle ?? stage.label,
-          style: ZyraText.heading(size: 25),
+          style: ZyraText.bigLine(),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 16),
         Text(
           stage.introduction,
-          style: ZyraText.body(
-            size: 15,
+          style: ZyraText.helper(
             color: ZyraColors.foreground.withValues(alpha: 0.9),
           ),
           textAlign: TextAlign.center,
@@ -1028,7 +1017,7 @@ class ZyraConceptJourneyArrival extends StatelessWidget {
           const SizedBox(height: 10),
           Text(
             secondary,
-            style: ZyraText.subtext(size: 13),
+            style: ZyraText.helper(),
             textAlign: TextAlign.center,
           ),
         ],
@@ -1066,7 +1055,7 @@ class ZyraConceptJourneyArrival extends StatelessWidget {
                     24 +
                     textHeight(
                       upLabel,
-                      ZyraText.subtext(size: 10.5),
+                      ZyraText.detail(),
                       constraints.maxWidth - 36,
                     ) +
                     8;
@@ -1076,7 +1065,7 @@ class ZyraConceptJourneyArrival extends StatelessWidget {
               30 +
               textHeight(
                 downLabel,
-                ZyraText.subtext(size: 12),
+                ZyraText.detail(),
                 constraints.maxWidth - 60,
               ) +
               8;
@@ -1086,7 +1075,7 @@ class ZyraConceptJourneyArrival extends StatelessWidget {
               ? upperRequirement
               : lowerRequirement;
           final maxBodyHeight = (constraints.maxHeight - reserved)
-              .clamp(1.0, constraints.maxHeight)
+              .clamp(0.0, constraints.maxHeight.clamp(0.0, double.infinity))
               .toDouble();
 
           // Keep the complete scaled/wrapped heading, chapter label and at
@@ -1095,21 +1084,17 @@ class ZyraConceptJourneyArrival extends StatelessWidget {
           final minimumReadingHeight =
               (textHeight(
                         'STAGE ${stage.order} OF ${ZyraJourneyStages.count}',
-                        ZyraText.chapterLabel(color: ZyraColors.ink(0.54)),
+                        ZyraText.label(color: ZyraColors.ink(0.54)),
                         constraints.maxWidth,
                       ) +
                       10 +
                       textHeight(
                         stage.arrivalTitle ?? stage.label,
-                        ZyraText.heading(size: 25),
+                        ZyraText.bigLine(),
                         constraints.maxWidth,
                       ) +
                       16 +
-                      textHeight(
-                        'Ag',
-                        ZyraText.body(size: 15),
-                        constraints.maxWidth,
-                      ))
+                      textHeight('Ag', ZyraText.helper(), constraints.maxWidth))
                   .clamp(80.0, double.infinity)
                   .toDouble();
           // In smaller windows, the same content and controls scroll together.
@@ -1250,8 +1235,7 @@ class ZyraConceptJourneyDecisionPresentation extends StatelessWidget {
                             ),
                             Text(
                               'Stage ${stage.order} completion above',
-                              style: ZyraText.subtext(
-                                size: 10.5,
+                              style: ZyraText.detail(
                                 color: ZyraColors.foreground.withValues(
                                   alpha: 0.52,
                                 ),
@@ -1271,23 +1255,21 @@ class ZyraConceptJourneyDecisionPresentation extends StatelessWidget {
                           completionConfirmed
                               ? 'STAGE ${stage.order} COMPLETE'
                               : 'STAGE ${stage.order} CHECKPOINT',
-                          style: ZyraText.chapterLabel(
-                            color: ZyraColors.ink(0.54),
-                          ),
+                          style: ZyraText.label(color: ZyraColors.ink(0.54)),
                         ),
                         const SizedBox(height: 8),
                         Text(
                           completionConfirmed
                               ? stage.completionHeading
                               : 'Ready to move forward?',
-                          style: ZyraText.heading(size: 23),
+                          style: ZyraText.bigLine(),
                         ),
                         const SizedBox(height: 7),
                         Text(
                           completionConfirmed
                               ? stage.completionLine
                               : 'ZYRA will first confirm that both Main Guardians are present.',
-                          style: ZyraText.subtext(size: 13.5),
+                          style: ZyraText.helper(),
                         ),
                       ],
                     ),
@@ -1299,16 +1281,14 @@ class ZyraConceptJourneyDecisionPresentation extends StatelessWidget {
                       children: [
                         Text(
                           'STAGE ${stage.order + 1} AHEAD',
-                          style: ZyraText.chapterLabel(
-                            color: ZyraColors.ink(0.54),
-                          ),
+                          style: ZyraText.label(color: ZyraColors.ink(0.54)),
                         ),
                         const SizedBox(height: 8),
-                        Text(nextLabel, style: ZyraText.heading(size: 20)),
+                        Text(nextLabel, style: ZyraText.bigLine()),
                         const SizedBox(height: 6),
                         Text(
                           'The next chapter waits below.',
-                          style: ZyraText.subtext(size: 13),
+                          style: ZyraText.helper(),
                         ),
                       ],
                     ),
@@ -1321,19 +1301,17 @@ class ZyraConceptJourneyDecisionPresentation extends StatelessWidget {
                       children: [
                         Text(
                           'YOUR DECISION',
-                          style: ZyraText.chapterLabel(
-                            color: ZyraColors.ink(0.54),
-                          ),
+                          style: ZyraText.label(color: ZyraColors.ink(0.54)),
                         ),
                         const SizedBox(height: 8),
                         Text(
                           'How will you continue?',
-                          style: ZyraText.heading(size: 20),
+                          style: ZyraText.bigLine(),
                         ),
                         const SizedBox(height: 6),
                         Text(
                           'Continue, pause, or end your Journey.',
-                          style: ZyraText.subtext(size: 13),
+                          style: ZyraText.helper(),
                         ),
                         const SizedBox(height: 15),
                         _DecisionRail(
@@ -1407,10 +1385,7 @@ class _QuestionBriefing extends StatelessWidget {
                 child: Text(
                   '$questionCount questions · one at a time',
                   textAlign: TextAlign.center,
-                  style: ZyraText.subtext(
-                    size: 10.5,
-                    color: ZyraColors.secondaryStrong,
-                  ),
+                  style: ZyraText.detail(color: ZyraColors.secondaryStrong),
                 ),
               ),
             ],
@@ -1447,8 +1422,7 @@ class _BriefingStep extends StatelessWidget {
       const SizedBox(height: 6),
       Text(
         label,
-        style: ZyraText.subtext(
-          size: 9.5,
+        style: ZyraText.detail(
           color: ZyraColors.foreground.withValues(alpha: 0.78),
         ),
         textAlign: TextAlign.center,
@@ -1497,27 +1471,26 @@ class _CompletedStage extends StatelessWidget {
               const SizedBox(height: 11),
               Text(
                 'STAGE ${stage.order} · ${stage.label.toUpperCase()}',
-                style: ZyraText.chapterLabel(color: ZyraColors.ink(0.54)),
+                style: ZyraText.label(color: ZyraColors.ink(0.54)),
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 10),
               Text(
                 stage.completionHeading,
-                style: ZyraText.heading(size: 21),
+                style: ZyraText.bigLine(),
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 7),
               Text(
                 stage.completionLine,
-                style: ZyraText.subtext(size: 13.5),
+                style: ZyraText.helper(),
                 textAlign: TextAlign.center,
               ),
               if (stage.guidingQuestion != null) ...[
                 const SizedBox(height: 10),
                 Text(
                   stage.guidingQuestion!,
-                  style: ZyraText.body(
-                    size: 12.5,
+                  style: ZyraText.mainText(
                     color: ZyraColors.foreground.withValues(alpha: 0.62),
                   ),
                   textAlign: TextAlign.center,
@@ -1530,8 +1503,8 @@ class _CompletedStage extends StatelessWidget {
                   onPressed: ZyraTapFeedback.onTap(context, onTimeline),
                   child: Text(
                     'Read this stage in your Timeline',
-                    style: ZyraText.subtext(
-                      size: 11.5,
+                    style: ZyraText.button(
+                      size: 13,
                       color: ZyraColors.secondaryStrong,
                     ),
                   ),
@@ -1574,8 +1547,7 @@ class _UpCue extends StatelessWidget {
               Text(
                 label,
                 textAlign: TextAlign.center,
-                style: ZyraText.subtext(
-                  size: 10.5,
+                style: ZyraText.detail(
                   color: ZyraColors.foreground.withValues(alpha: 0.58),
                 ),
               ),
@@ -1629,10 +1601,7 @@ class _DownCue extends StatelessWidget {
                 ),
                 Text(
                   label,
-                  style: ZyraText.subtext(
-                    size: 12,
-                    color: ZyraColors.secondaryStrong,
-                  ),
+                  style: ZyraText.detail(color: ZyraColors.secondaryStrong),
                 ),
               ],
             ),
@@ -1803,8 +1772,7 @@ class _DecisionAction extends StatelessWidget {
               Expanded(
                 child: Text(
                   label,
-                  style: ZyraText.body(
-                    size: 13,
+                  style: ZyraText.mainText(
                     color: onTap == null
                         ? ZyraColors.secondaryText
                         : destructive

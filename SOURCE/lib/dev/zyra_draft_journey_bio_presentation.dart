@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../data/zyra_journey_life_snapshot.dart';
 import '../models/journey_bio.dart';
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_state_widgets.dart';
@@ -250,13 +251,13 @@ class _ProfileHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     final name = firstName.trim();
     final portraitSurface = ZyraFloatingSurface(
-      radius: 18,
+      radius: ZyraCardMetrics.floatingRadius,
       child: Container(
         key: ValueKey('draft_journey_bio_portrait_$subjectId'),
         clipBehavior: Clip.antiAlias,
         decoration: BoxDecoration(
           color: ZyraColors.surfaceFill,
-          borderRadius: BorderRadius.circular(18),
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
         ),
         child:
             portrait ??
@@ -288,7 +289,7 @@ class _ProfileHeader extends StatelessWidget {
               Text(
                 name.isEmpty ? 'Journey profile' : name,
                 key: const ValueKey('draft_journey_bio_name'),
-                style: ZyraText.heading(size: 25),
+                style: ZyraText.bigLine(),
               ),
               const SizedBox(height: 12),
               ExcludeSemantics(
@@ -330,14 +331,14 @@ class _BioSurface extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ZyraFloatingSurface(
-    radius: 18,
+    radius: ZyraCardMetrics.floatingRadius,
     circle: false,
     gold: false,
     child: Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
         color: ZyraColors.surfaceFill,
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
         border: Border.all(color: ZyraColors.surfaceBorder),
       ),
       child: child,
@@ -357,7 +358,7 @@ class _BioField extends StatelessWidget {
     children: [
       Text(field.label, style: ZyraText.subtext(size: 12)),
       const SizedBox(height: 5),
-      Text(field.value, style: ZyraText.body(size: 14.5).copyWith(height: 1.4)),
+      Text(field.value, style: ZyraText.mainText().copyWith(height: 1.4)),
     ],
   );
 }
@@ -392,7 +393,7 @@ class _BioStatus extends StatelessWidget {
                   'Journey Bio is unavailable.',
                   key: const ValueKey('draft_journey_bio_unavailable'),
                   textAlign: TextAlign.center,
-                  style: ZyraText.body(size: 15),
+                  style: ZyraText.mainText(),
                 ),
               ],
             ),

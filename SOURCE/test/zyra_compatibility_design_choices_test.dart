@@ -48,7 +48,9 @@ void _expectRequestHeading() {
       of: page,
       matching: find.text('You and ${presentation.personName}'),
     ),
-    find.text('2 / 2').evaluate().isEmpty ? findsOneWidget : findsNothing,
+    find.byKey(const ValueKey('draft_compatibility_areas')).evaluate().isEmpty
+        ? findsOneWidget
+        : findsNothing,
   );
 }
 

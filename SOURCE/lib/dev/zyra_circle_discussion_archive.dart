@@ -105,7 +105,7 @@ class _ZyraCircleDiscussionArchiveViewState
                               _archive.sharedSummaryLabel == null
                                   ? 'Journey with ${_archive.firstName}'
                                   : 'Past Journey',
-                              style: ZyraText.heading(size: 26),
+                              style: ZyraText.pageTitle(),
                             ),
                           ),
                           IconButton(
@@ -141,7 +141,7 @@ class _ZyraCircleDiscussionArchiveViewState
                                   Text(
                                     _archive.sharedSummaryLabel!,
                                     style: ZyraText.body(
-                                      size: 17,
+                                      size: 14,
                                       color: ZyraColors.goldText,
                                     ),
                                   )
@@ -149,7 +149,7 @@ class _ZyraCircleDiscussionArchiveViewState
                                   Text(
                                     'Past Journey',
                                     style: ZyraText.body(
-                                      size: 17,
+                                      size: 14,
                                       color: ZyraColors.goldText,
                                     ),
                                   ),

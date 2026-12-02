@@ -37,6 +37,7 @@ import 'zyra_floating_surface.dart';
 import 'zyra_tap_feedback.dart';
 import 'package:flutter/material.dart';
 
+import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 
@@ -64,14 +65,18 @@ class ZyraGlassCard extends StatelessWidget {
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 480),
               child: ZyraFloatingSurface(
-                radius: 24,
+                radius: ZyraCardMetrics.floatingRadius,
                 child: ClipRRect(
-                  borderRadius: BorderRadius.circular(24),
+                  borderRadius: BorderRadius.circular(
+                    ZyraCardMetrics.floatingRadius,
+                  ),
                   child: DecoratedBox(
                     key: const ValueKey('zyra_modal_surface'),
                     decoration: BoxDecoration(
                       color: ZyraColors.cardSurface,
-                      borderRadius: BorderRadius.circular(24),
+                      borderRadius: BorderRadius.circular(
+                        ZyraCardMetrics.floatingRadius,
+                      ),
                       border: Border.all(color: ZyraColors.surfaceBorder),
                     ),
                     child: Material(
@@ -124,11 +129,7 @@ Future<void> showZyraGlassNotice({
       children: [
         Icon(icon, color: ZyraColors.foreground, size: 30),
         const SizedBox(height: 14),
-        Text(
-          title,
-          style: ZyraText.heading(size: 18),
-          textAlign: TextAlign.center,
-        ),
+        Text(title, style: ZyraText.smallTitle(), textAlign: TextAlign.center),
         const SizedBox(height: 8),
         Text(body, style: ZyraText.subtext(), textAlign: bodyTextAlign),
         const SizedBox(height: 20),

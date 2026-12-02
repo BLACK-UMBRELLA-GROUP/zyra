@@ -279,7 +279,7 @@ Widget _app(Widget child, {double scale = 1, bool disableAnimations = true}) =>
         data: MediaQuery.of(context).copyWith(
           padding: const EdgeInsets.only(top: 59, bottom: 34),
           viewPadding: const EdgeInsets.only(top: 59, bottom: 34),
-          textScaler: TextScaler.linear(scale),
+          textScaler: ZyraText.limitScaler(TextScaler.linear(scale)),
           disableAnimations: disableAnimations,
         ),
         child: RepaintBoundary(key: _boundary, child: child!),
@@ -308,6 +308,11 @@ Future<void> _mount(
     _app(fixture.screen(), scale: scale, disableAnimations: disableAnimations),
   );
   await tester.pumpAndSettle();
+  expect(
+    MediaQuery.textScalerOf(tester.element(find.byKey(_boundary))).scale(17),
+    closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),
+    reason: 'The app fixture applies the locked 23/17 normal-text cap.',
+  );
   expect(tester.takeException(), isNull);
 }
 
@@ -1868,6 +1873,17 @@ void main() {
       final fixture = _Fixture(withArchiveResolver: true);
       await _mount(tester, fixture, size: const Size(320, 852), scale: 2);
       await _commit(tester, 'draft-circle-past-elif', past: true);
+      await tester.scrollUntilVisible(
+        _marker('draft-circle-past-elif'),
+        160,
+        scrollable: find
+            .descendant(
+              of: _key('circle_transcript_viewport'),
+              matching: find.byType(Scrollable),
+            )
+            .first,
+      );
+      await tester.pumpAndSettle();
       expect(find.text('Discussing'), findsOneWidget);
       expect(find.text('Past Journey · Ended 10 Oct 2026'), findsOneWidget);
       await _capture(tester, 'archive-small-large-text-marker');

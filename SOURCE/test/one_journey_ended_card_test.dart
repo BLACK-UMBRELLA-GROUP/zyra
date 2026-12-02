@@ -553,7 +553,7 @@ void main() {
       final before = current.latest.model;
       await _press(tester, _key('draft_journey_${_sara}_header'));
       await _press(tester, _key('draft_ended_restart_$_sara'));
-      expect(_key('draft_ended_restart_$_sara'), findsOneWidget);
+      expect(_key('draft_ended_restart_$_sara').hitTestable(), findsOneWidget);
       final send = _key('draft_restart_send_$_sara');
       expect(tester.widget<ButtonStyleButton>(send).onPressed, isNull);
       expect(find.textContaining('The request lasts 30 days.'), findsOneWidget);

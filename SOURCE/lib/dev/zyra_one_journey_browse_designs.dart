@@ -221,9 +221,7 @@ class ZyraBrowseBackUpgradeSheet extends StatelessWidget {
             Text(
               'Going back comes with Seeker One',
               textAlign: TextAlign.center,
-              style: ZyraText.heading(
-                size: 21,
-              ).copyWith(fontWeight: FontWeight.w300),
+              style: ZyraText.smallTitle(),
             ),
             const SizedBox(height: 8),
             Center(
@@ -233,13 +231,13 @@ class ZyraBrowseBackUpgradeSheet extends StatelessWidget {
                   'Seeker Basic shows each profile once. With Seeker One you '
                   'can swipe back and look again at up to 10 profiles you passed.',
                   textAlign: TextAlign.center,
-                  style: ZyraText.subtext(size: 13),
+                  style: ZyraText.helper(),
                 ),
               ),
             ),
             const SizedBox(height: 16),
             FilledButton(
-              style: ZyraButtonStyle.defaultStyle(
+              style: ZyraButtonStyle.main(
                 FilledButton.styleFrom(
                   minimumSize: const Size(0, 48),
                   backgroundColor: ZyraColors.ivoryTop,
@@ -255,10 +253,10 @@ class ZyraBrowseBackUpgradeSheet extends StatelessWidget {
             const SizedBox(height: 8),
             TextButton(
               style: TextButton.styleFrom(
-                minimumSize: const Size(0, 52),
-                backgroundColor: ZyraColors.ivoryTop,
+                minimumSize: const Size(0, 44),
+                backgroundColor: Colors.transparent,
                 foregroundColor: ZyraColors.secondaryText,
-                textStyle: ZyraText.button(size: 15),
+                textStyle: ZyraText.button(size: 13),
               ),
               onPressed: ZyraTapFeedback.onTap(context, onDismiss),
               child: const Text('Not now'),

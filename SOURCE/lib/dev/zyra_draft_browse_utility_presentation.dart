@@ -221,7 +221,7 @@ class _ZyraDraftReportPresentationState
                             child: Text(
                               'Choose a profile to report',
                               textAlign: TextAlign.center,
-                              style: ZyraText.heading(size: 26),
+                              style: ZyraText.smallTitle(),
                             ),
                           ),
                           const SizedBox(height: 10),
@@ -232,7 +232,7 @@ class _ZyraDraftReportPresentationState
                               'You can then pick the reason that fits best.',
                               textAlign: TextAlign.center,
                               style: ZyraText.subtext(
-                                size: 12.5,
+                                size: 13,
                               ).copyWith(height: 1.5),
                             ),
                           ),
@@ -296,7 +296,7 @@ class _ZyraDraftReportPresentationState
                           semanticsLabel: name,
                           textAlign: TextAlign.center,
                           style: ZyraText.heading(
-                            size: 22,
+                            size: 20,
                           ).copyWith(fontWeight: FontWeight.w300),
                         ),
                       ),
@@ -308,16 +308,14 @@ class _ZyraDraftReportPresentationState
                           semanticsLabel: '',
                           textAlign: TextAlign.center,
                           style: ZyraText.heading(
-                            size: 22,
+                            size: 20,
                           ).copyWith(fontWeight: FontWeight.w300),
                         ),
                       const SizedBox(height: 6),
                       Text(
                         'CHOOSE THE REASON',
                         textAlign: TextAlign.center,
-                        style: ZyraText.chapterLabel(
-                          color: ZyraColors.goldText,
-                        ).copyWith(fontSize: 11, letterSpacing: 1.2),
+                        style: ZyraText.label(),
                       ),
                     ],
                   ),
@@ -523,7 +521,7 @@ class _UtilityTitle extends StatelessWidget {
       title,
       key: ValueKey(id),
       textAlign: TextAlign.left,
-      style: ZyraText.heading(size: 26),
+      style: ZyraText.pageTitle(),
     ),
   );
 }

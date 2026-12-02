@@ -68,7 +68,8 @@ void main() {
       tester.widget<DecoratedBox>(within(DecoratedBox)).decoration
           as BoxDecoration;
   double alpha(WidgetTester tester) =>
-      (decoration(tester).border! as Border).top.color.a;
+      (decoration(tester).border! as Border).top.color.a /
+      ZyraColors.edgeGold.a;
   void expectFixedStroke(WidgetTester tester) {
     final border = decoration(tester).border! as Border;
     for (final side in [border.top, border.right, border.bottom, border.left]) {
@@ -79,7 +80,9 @@ void main() {
   }
 
   setUp(() {
-    WidgetsBinding.instance.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    WidgetsBinding.instance.handleAppLifecycleStateChanged(
+      AppLifecycleState.resumed,
+    );
     taps = 0;
     platformCalls.clear();
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
@@ -136,7 +139,7 @@ void main() {
     expect(tester.getRect(find.byKey(_outlineKey)), before);
     expect(
       (decoration(tester).border! as Border).top.color,
-      ZyraColors.journeyGold,
+      ZyraColors.edgeGold,
     );
     expect(taps, 0);
   });
@@ -274,61 +277,64 @@ void main() {
     }
   });
 
-  testWidgets('inner glow breathes over 3.2 seconds and stops off route or in background', (
-    tester,
-  ) async {
-    await tester.pumpWidget(subject(sent: true));
-    final glow = within(CustomPaint);
-    final edge = _radius.toRRect(Offset.zero & tester.getSize(glow));
-    void expectGlow(double opacity) {
-      expect(
-        glow,
-        paints
-          ..clipRRect(rrect: edge)
-          ..drrect(
-            inner: edge.deflate(3),
-            color: const Color(0xFFE8C98A).withValues(alpha: opacity),
-            hasMaskFilter: true,
-          ),
+  testWidgets(
+    'inner glow breathes over 3.2 seconds and stops off route or in background',
+    (tester) async {
+      await tester.pumpWidget(subject(sent: true));
+      final glow = within(CustomPaint);
+      final edge = _radius.toRRect(Offset.zero & tester.getSize(glow));
+      void expectGlow(double opacity) {
+        expect(
+          glow,
+          paints
+            ..clipRRect(rrect: edge)
+            ..drrect(
+              inner: edge.deflate(3),
+              color: const Color(0xFFE8C98A).withValues(alpha: opacity),
+              hasMaskFilter: true,
+            ),
+        );
+      }
+
+      expect(glow, paintsNothing);
+      await tester.pump(const Duration(milliseconds: 800));
+      expectGlow(.25);
+      await tester.pump(const Duration(milliseconds: 800));
+      expectGlow(.5);
+      await tester.pump(const Duration(milliseconds: 1600));
+      expect(glow, paintsNothing);
+      await tester.pump(const Duration(milliseconds: 1600));
+      expectGlow(.5);
+
+      navigatorKey.currentState!.push<void>(
+        PageRouteBuilder<void>(
+          opaque: false,
+          transitionDuration: Duration.zero,
+          reverseTransitionDuration: Duration.zero,
+          pageBuilder: (_, _, _) => const SizedBox.expand(),
+        ),
       );
-    }
-
-    expect(glow, paintsNothing);
-    await tester.pump(const Duration(milliseconds: 800));
-    expectGlow(.25);
-    await tester.pump(const Duration(milliseconds: 800));
-    expectGlow(.5);
-    await tester.pump(const Duration(milliseconds: 1600));
-    expect(glow, paintsNothing);
-    await tester.pump(const Duration(milliseconds: 1600));
-    expectGlow(.5);
-
-    navigatorKey.currentState!.push<void>(
-      PageRouteBuilder<void>(
-        opaque: false,
-        transitionDuration: Duration.zero,
-        reverseTransitionDuration: Duration.zero,
-        pageBuilder: (_, _, _) => const SizedBox.expand(),
-      ),
-    );
-    await tester.pumpAndSettle();
-    expect(glow, paintsNothing);
-    expect(tester.hasRunningAnimations, isFalse);
-    navigatorKey.currentState!.pop();
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 1600));
-    expectGlow(.5);
-
-    tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
-    try {
-      await tester.pump();
+      await tester.pumpAndSettle();
       expect(glow, paintsNothing);
       expect(tester.hasRunningAnimations, isFalse);
-      expect(alpha(tester), 1);
-    } finally {
-      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
-    }
-  });
+      navigatorKey.currentState!.pop();
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 1600));
+      expectGlow(.5);
+
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
+      try {
+        await tester.pump();
+        expect(glow, paintsNothing);
+        expect(tester.hasRunningAnimations, isFalse);
+        expect(alpha(tester), 1);
+      } finally {
+        tester.binding.handleAppLifecycleStateChanged(
+          AppLifecycleState.resumed,
+        );
+      }
+    },
+  );
 
   testWidgets('native Reduce Motion stops a running glow immediately', (
     tester,

@@ -4,6 +4,7 @@ import '../data/zyra_membership_catalog.dart';
 import '../dev/zyra_legal_preview_content.dart';
 import '../dev/zyra_legal_reader_preview.dart';
 import '../theme/zyra_text.dart';
+import '../theme/zyra_colors.dart';
 
 /// LOCK 38 purchase disclosure for the detached Founder preview.
 ///
@@ -132,12 +133,12 @@ class ZyraPurchaseFinePrint extends StatelessWidget {
         copyFor(offer, familyMonthlyPence: familyMonthlyPence),
         textAlign: TextAlign.center,
         style: ZyraText.body(
-          size: 11.5,
+          size: 12,
           color:
               disclosureColor ??
               (offer == ZyraPurchaseOffer.compatibilityUnlocks
-                  ? const Color(0xFF4F443A)
-                  : const Color(0xFF6E6257)),
+                  ? ZyraColors.espresso
+                  : ZyraColors.secondaryText),
         ),
       ),
       const SizedBox(height: 4),

@@ -10,6 +10,7 @@ import 'package:zyra/dev/zyra_privacy_security_preview.dart';
 import 'package:zyra/dev/zyra_signup_preview.dart';
 import 'package:zyra/dev/zyra_signup_preview_controller.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
+import 'package:zyra/theme/zyra_text.dart';
 
 import '../support/zyra_rendered_text_contrast.dart';
 import 'baseline_capture_support.dart';
@@ -160,7 +161,6 @@ void main() {
             .state<ScrollableState>(welcomeScroll)
             .position;
         final capTarget = width == 375 && scale == 2;
-        final overflowing = overflowStress;
         final tracked = <String, Finder>{
           'wordmark': find.text('ZYRA'),
           'tagline': find.text('Connecting Through Trust'),
@@ -174,6 +174,20 @@ void main() {
         };
         final atTop = rects();
         final safeBottom = height - 34;
+        final effectiveScale = scale > ZyraText.maximumTextScale
+            ? ZyraText.maximumTextScale
+            : scale;
+        final minimumWelcomeHeight =
+            atTop['wordmark']!.height +
+            8 +
+            atTop['tagline']!.height +
+            atTop['first']!.height +
+            12 +
+            atTop['second']!.height +
+            8 +
+            atTop['recovery']!.height +
+            14;
+        final overflowing = minimumWelcomeHeight > height - 62 - 34;
         expect(tester.takeException(), isNull);
         expect(welcomePosition.pixels, 0);
         expect(welcomePosition.minScrollExtent, 0);
@@ -196,13 +210,26 @@ void main() {
         );
         expect(
           MediaQuery.textScalerOf(tester.element(recovery)).scale(14),
-          closeTo(14 * scale, .001),
+          closeTo(14 * effectiveScale, .001),
+        );
+        expect(
+          MediaQuery.textScalerOf(tester.element(recovery)).scale(17),
+          closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .001),
         );
         for (final provider in [first, second]) {
           final bounds = tester.getRect(provider);
           expect(bounds.left, 20);
           expect(bounds.width, width - 40);
-          expect(bounds.height, closeTo(52 * scale, .001));
+          expect(bounds.height, closeTo(54 * effectiveScale, .001));
+          final providerLabel = find.descendant(
+            of: provider,
+            matching: find.byWidgetPredicate(
+              (widget) =>
+                  widget is Text &&
+                  (widget.data?.startsWith('Continue with ') ?? false),
+            ),
+          );
+          expect(tester.widget<Text>(providerLabel).style!.fontSize, 16);
         }
         expect(
           tester.getRect(first).bottom,
@@ -311,6 +338,42 @@ void main() {
               }),
             );
           });
+        }
+        if (overflowStress && !overflowing) {
+          // Retain the original 500-high/raw-200 case. Its approved cap now
+          // fits; a temporary viewport 36 below the independently measured
+          // content minimum still proves the real whole-content scroll path.
+          final probeHeight = minimumWelcomeHeight + 62 + 34 - 36;
+          final originalPhysicalSize = tester.view.physicalSize;
+          try {
+            tester.view.physicalSize =
+                Size(width, probeHeight) * h.devicePixelRatio;
+            await tester.pumpAndSettle();
+            expect(
+              welcomePosition.viewportDimension,
+              closeTo(probeHeight - 62 - 34, .001),
+            );
+            expect(welcomePosition.maxScrollExtent, closeTo(36, .001));
+            await tester.drag(welcomeScroll, const Offset(0, -156));
+            await tester.pumpAndSettle();
+            expect(welcomePosition.pixels, closeTo(36, .001));
+            expect(welcomePosition.extentAfter, closeTo(0, .001));
+            for (final control in [first, second, recovery]) {
+              final rect = tester.getRect(control);
+              expect(rect.top, greaterThanOrEqualTo(62));
+              expect(rect.bottom, lessThanOrEqualTo(probeHeight - 34));
+              expect(control.hitTestable(), findsOneWidget);
+            }
+            expect(tester.takeException(), isNull);
+          } finally {
+            tester.view.physicalSize = originalPhysicalSize;
+            await tester.pumpAndSettle();
+          }
+          expect(
+            welcomePosition.viewportDimension,
+            closeTo(height - 62 - 34, .001),
+          );
+          expect(welcomePosition.maxScrollExtent, 0);
         }
         await h.tap('signup_open_recovery');
         expect(controller.step, ZyraSignupStep.recovery);

@@ -1,3 +1,4 @@
+import '../support/lock52_card_navigation_driver.dart';
 // Actual local Profiles reveal and both directions of the pager loop.
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -30,22 +31,22 @@ void main() {
     h.assertPage('compatibility');
     await h.tap('draft_compatibility_reveal');
     expect(h.key('draft_compatibility_overall_score'), findsOneWidget);
-    await h.tap('draft_compatibility_score_previous');
-    expect(find.text('2 / 2'), findsOneWidget);
+    await tapCompatibilityOtherPage(h.tester);
+    expect(compatibilityPageDots(tester).index, 1);
     expect(find.text('Every area'), findsOneWidget);
     expect(find.textContaining('%'), findsNothing);
     await h.capture(
       'compatibility',
       'compatibility',
       'page_2',
-      'Previous arrow from Overall wraps to Every area',
+      'Every area dot from Overall opens the second page',
     );
     await tester.drag(
       h.key('draft_compatibility_score_pages'),
       const Offset(-300, 0),
     );
     await tester.pumpAndSettle();
-    expect(find.text('1 / 2'), findsOneWidget);
+    expect(compatibilityPageDots(tester).index, 0);
     expect(find.text('Overall'), findsOneWidget);
     await h.capture(
       'compatibility',
