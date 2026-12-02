@@ -69,7 +69,7 @@ class ZyraGuardianAddCard extends StatelessWidget {
           Text(
             'Add a Guardian',
             textAlign: TextAlign.center,
-            style: ZyraText.smallTitle(),
+            style: ZyraText.bigLine(),
           ),
           const SizedBox(height: 8),
           Text(

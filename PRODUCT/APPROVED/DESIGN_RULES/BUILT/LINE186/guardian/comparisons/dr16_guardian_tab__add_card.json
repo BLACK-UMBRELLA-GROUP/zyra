@@ -1,0 +1,97 @@
+{
+  "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr16_guardian_tab__add_card.png",
+  "master_sha256": "03f0456f82e91dc290c1b1d8ae0c36814c3e86684cd61251c6209fde5489558c",
+  "build": "build/line186/guardian/screens/dr16_guardian_tab__add_card.png",
+  "build_sha256": "9bf48401310e9d84536a71a80e5659fc20f263ec22ec98726caa75cd37e20335",
+  "comparison": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr16_guardian_tab__add_card__master_left_build_right.png",
+  "size": [
+    1290,
+    2796
+  ],
+  "pixel_result": "DIFFERENT",
+  "different_pixels": 3317232,
+  "pixel_count": 3606840,
+  "different_pixel_fraction": 0.9197058921382706,
+  "difference_bounds_px": [
+    0,
+    0,
+    1289,
+    2795
+  ],
+  "maximum_channel_difference": 210,
+  "mean_squared_channel_difference": 258.0673937574165,
+  "golden_refreshed": false,
+  "notes": [
+    "Shared line185 header, navigation, text jobs, surfaces, shadows and contrast fallback retained; pixel differences are reported, never marked MATCH.",
+    "Reference HTML rendering and actual Flutter glyph/anti-aliasing differ; actual text and geometry listed individually below.",
+    "Header unread is actual state0 in this fixture; prototype pictures2. Separate real-arrival test proves selected-Seeker2→0→Invite-disabled→2 and consumption.",
+    "All Guardian cards are flat with normal glass border; no Main gold edge or Add dashed/gold edge, as DR-ZYRA-440. Only plus/One monogram rings remain gold."
+  ],
+  "logical_geometry": {
+    "guardian-manager-title": [
+      20.0,
+      75.0,
+      304.0,
+      34.0
+    ],
+    "guardian-family-messages-top": [
+      324.0,
+      75.0,
+      38.0,
+      38.0
+    ],
+    "guardian-add-top": [
+      372.0,
+      75.0,
+      38.0,
+      38.0
+    ],
+    "guardian-card-add": [
+      20.0,
+      152.0,
+      390.0,
+      672.0
+    ]
+  },
+  "rendered_text": [
+    {
+      "text": "Guardian",
+      "font_size": 28.0,
+      "font_weight": 300,
+      "bounds": [
+        20.0,
+        75.0,
+        304.0,
+        34.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Add a Guardian",
+      "font_size": 24.0,
+      "font_weight": 300,
+      "bounds": [
+        118.58200073242188,
+        509.0,
+        192.83599853515625,
+        34.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Share your ZYRA Code, or scan theirs. You choose who joins.",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        54.0,
+        551.0,
+        322.0,
+        38.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    }
+  ]
+}

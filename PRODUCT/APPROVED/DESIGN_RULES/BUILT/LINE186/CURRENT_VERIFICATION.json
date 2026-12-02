@@ -1,0 +1,29 @@
+{
+  "files": 34,
+  "current_pass": 513,
+  "existing_skip": 9,
+  "remaining_fail": 0,
+  "basis": "512 passing+9 existing skipped cases in34-file scoped run, plus corrected muted-arrival case passing in20-case replay and final35-case capture suite. All current cases covered; counts deduplicated.",
+  "history": "FOCUSED_RESULTS.json records the initial new fixture checkpoint assertion failure; exact expected keys preserved, fixed through real selection, no skipped or weakened assertion.",
+  "final_captures": {
+    "files": 4,
+    "pass": 35,
+    "fail": 0,
+    "primary_pairs": 17,
+    "screens": 68,
+    "normal_size": "430x932@3x",
+    "compact": "375x667",
+    "text_cap": "23/17"
+  },
+  "analyzer": "clean",
+  "Q260_exact_Mac": {
+    "pass": 8,
+    "fail": 0,
+    "refreshed": [
+      "g11_seeker__adam_main",
+      "g12_seeker__yusuf_additional"
+    ],
+    "unchanged_retained_pixels": true
+  },
+  "hosted": "PENDING exact scoped-source push"
+}

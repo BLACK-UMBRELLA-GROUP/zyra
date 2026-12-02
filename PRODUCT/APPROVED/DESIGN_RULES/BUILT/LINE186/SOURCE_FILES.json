@@ -1,0 +1,254 @@
+[
+  {
+    "path": "README.md",
+    "before_sha256": "e5d615f15c074f91623e065e426cad426b884100a5cfba449f20dd4432f43f85",
+    "sha256": "abcde84babf8da2d32632e089a71285bf1b6254deb3747629b65718f1f9e935f",
+    "bytes": 25245
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart",
+    "before_sha256": "83da3215c65cce2e57cf5efd519eafd26279deda0a9236cfbed87edaaa26e61f",
+    "sha256": "1e1464001e9b1de03c3643139523e55bebcfab0e251d4bfd8e413977e7d1a62e",
+    "bytes": 46347
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+    "before_sha256": "bf36f0eaa42432e76914071b4f00a41620375b23d1f57711ca4217493cf7b4f2",
+    "sha256": "d39a7e170f538f658b4a6a783cc15838f544d032139c89c5c9a860fb85d5924e",
+    "bytes": 484138
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart",
+    "before_sha256": "79a1efd2be5dc740d89cac806befd29b500d9da1b7f0d9cf4227ae9b1dfb09d9",
+    "sha256": "2373f5f16cf619cd0937932db40eea3e4d4c3601811fbcb3d8770ab24515d9e8",
+    "bytes": 60488
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seeker.dart",
+    "before_sha256": "4087bd97e7ea42eef69d50e68d50ba43d587a6c02fa1224fe88289ce00dcbb42",
+    "sha256": "b7baa4fec2d03984c2f2765ef3ef0583e3224537735995e4d82565c77bbb226d",
+    "bytes": 9054
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+    "before_sha256": "7d61a6d36dc06b1905e3b6f89e0fb59726b86d8b264973ba42e305397c85c87b",
+    "sha256": "690e837f474f789b71be0ddc00417a6c87b30633a64687b7fe346509fa9369da",
+    "bytes": 22687
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+    "before_sha256": "e156068cd1f9e94b5dd876899d561f9aeded6cdd8a237d442bd18e8003dbd32d",
+    "sha256": "e31227d8ed402d30b7c6dd08504066436e9f2f7e469c47c54a5dbd1f9a9f8af2",
+    "bytes": 95900
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+    "before_sha256": "45ade99d6296bce949126f168f4b03deac47317ebb506847fcf47a24677cb2cf",
+    "sha256": "416446a19c3019b7f6b0bf36c429576d17f4f216c97c8ba93f00fd45b5cd8b11",
+    "bytes": 38745
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+    "before_sha256": "276a3bee5780e8cd971a9870d9c66d628611445bcba0a9f16ac6b6a7186ff065",
+    "sha256": "4a94d3fed1a5387c3ee29380538d0f4cb15e6f7738a19928d08932807e644aa6",
+    "bytes": 80153
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+    "before_sha256": "070eb88bf9f465a7c6ed4f840d714c25136c0aa1148f52df82bfda4f5bd4bcb4",
+    "sha256": "53262343b5d9f6a5d9d7b8743a20fcbd8abd80c5efe05e9922c1064bd6ccd4fa",
+    "bytes": 24445
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_request_account_session.dart",
+    "before_sha256": "4562167bd52d64d0359afe425a95a62ef512e56beb8cfe72953bdce187e47f4b",
+    "sha256": "077db94e0e5979729c77aaf116acc9f302283dcc70abb3cc7a44237cd885e147",
+    "bytes": 16478
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+    "before_sha256": "ac43a89d77240732b88df34b63d44e5745a116e1b4b22d1b3ec2b452dd9f795b",
+    "sha256": "480f61b7c70a8b10ffc877e82b9f89bb0acc2780676017e7df1620e05f764087",
+    "bytes": 63505
+  },
+  {
+    "path": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+    "before_sha256": "2b942c0a965812ba8d756d3e5211fed26fb859c6b85924529ad29afa68e4db9f",
+    "sha256": "50977fb58c18f4e8502b9e830cc0ef5e1d90fdb8d2ee2b93e6eab5f0114d8d53",
+    "bytes": 94861
+  },
+  {
+    "path": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+    "before_sha256": "4626079fd90ce8dc83ed0f75b24b45d1158cb305d80b5da3b7b0e680846009f9",
+    "sha256": "adfb500a1ab57413f95462b0924a934cf8099b94ce81daa320bce9012599a7e7",
+    "bytes": 9282
+  },
+  {
+    "path": "SOURCE/lib/widgets/zyra_focus_dashboard.dart",
+    "before_sha256": "a0b63fa064f107e1e2af94d4d292611d7b1e06b7ae85e71c67b4b3522131b01d",
+    "sha256": "c86116c4a6711bad9900b1ed6477a0ad653d223df4ef7881e7638a4e0168c828",
+    "bytes": 28807
+  },
+  {
+    "path": "SOURCE/lib/widgets/zyra_guardian_add_card.dart",
+    "before_sha256": "7a656687f3b153e760d805d46a5fca245437cc307c5d3ddd4916a49c3b818a46",
+    "sha256": "be932d6de774a9613fd6c88b7192471531adc47013ff05b04a72d67127c053ad",
+    "bytes": 7701
+  },
+  {
+    "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+    "before_sha256": "2c550afc5f0f6690f05cfb2053b3727bd011377c790141ec92fd6aca11170dff",
+    "sha256": "8dfb69376a96af168fcd41ce0ae8125993ef90c4131eb953dfe500fa4b70ae18",
+    "bytes": 25951
+  },
+  {
+    "path": "SOURCE/test/guardian_card_interaction_test.dart",
+    "before_sha256": "5ef54be4d74b0b4a1db14e3c3c721b34b99908be68bcb17ffa3dccbf025e8cb8",
+    "sha256": "b08dd3387796b24888cfa1fe0377dfbb3a1b4ee4de0b414d24b23561a24afa7e",
+    "bytes": 57896
+  },
+  {
+    "path": "SOURCE/test/guardian_card_shell_test.dart",
+    "before_sha256": "6fe74e3bc1f8994d020c08b498d6531a1d3ada66158ebb7910ab82d77c082fae",
+    "sha256": "341ac3d532ea34417aca74e8d31e4d0e725f088405e9f9c3b4c00dc39dd31517",
+    "bytes": 17767
+  },
+  {
+    "path": "SOURCE/test/line121_signup_preview_widget_test.dart",
+    "before_sha256": "0554c0f60bdeabf79e28ffcd87743cbe703931ac7915a67009bc257a787bb567",
+    "sha256": "081abb8411fb0a0d589fc86f1199c45288206a8fb00cd5bf5e4f30d4ae2bf00e",
+    "bytes": 19998
+  },
+  {
+    "path": "SOURCE/test/retained_account_routes_test.dart",
+    "before_sha256": "5bd3098b24c9e89c74bdc532333fc696459f5039f27448834fb86f2beb4b6588",
+    "sha256": "59041e30a9185e74df66c9c7e06308391550ae746593da7adab6b5c39d49a1dc",
+    "bytes": 24420
+  },
+  {
+    "path": "SOURCE/test/view_request_draft_widget_test.dart",
+    "before_sha256": "5e54df25bfd851c5714251e248a7644c0cb9d296b6baea8627f3c086227251e2",
+    "sha256": "a50fe199c67d0a1d1892d1393f6efb80ef668c2e4bf97cccf61a817bea164d0e",
+    "bytes": 207117
+  },
+  {
+    "path": "SOURCE/test/visual/approved/manifest.json",
+    "before_sha256": "69800d456d28345dc9de837f3811730138e2d7c9dbd76310b3938d268a434bfa",
+    "sha256": "7e6e11e19b6eb00dbe959c5139b2adeb35a58ca343b1a5fcba10acfc107b2237",
+    "bytes": 193921
+  },
+  {
+    "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+    "before_sha256": "6b3e368d3f5e1d4f698165271a945ec60cfe07e8c315a51a7025b01ed6b45172",
+    "sha256": "e6e46b1f79790ac519e2ff5f97534775e4569ca8fe14eebe820d75bf66c4b67c",
+    "bytes": 82816
+  },
+  {
+    "path": "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png",
+    "before_sha256": "be9f54b2e22f051a3baf051ddc83c23f956ce765ee2cd1c54870dc34fa697e9b",
+    "sha256": "09736ff40188505e42921b72584ad00bfc9d08f239daaefae08419805df30794",
+    "bytes": 81080
+  },
+  {
+    "path": "SOURCE/test/visual/basic_plans_capture_test.dart",
+    "before_sha256": "7a548a5c2fc908a1189d57949425f22259234d6ce32bd5c1cef3afff4fc5a165",
+    "sha256": "94de7231878de6fdcd421bdc51b5ca75e24db34b4ba619fe560517aa13c86901",
+    "bytes": 22902
+  },
+  {
+    "path": "SOURCE/test/visual/line101_guardian_card_visual_test.dart",
+    "before_sha256": "6474e6e468c218d69d809eb0019d7944f8eb64d353fe485a300bebd514a38fc0",
+    "sha256": "3e55e0332bc6e97927cb6613e569d3c93cd77497283523779e5ac9ba9d2f0691",
+    "bytes": 8744
+  },
+  {
+    "path": "SOURCE/test/visual/line103_circle_unread_and_mute_test.dart",
+    "before_sha256": "2503368cb2290d8596d7a3d6f0cdd789e7d1953e536fe1fc13d55e5d58782e33",
+    "sha256": "c3f6bf50b721af863bbdc0edc1e7db36c51f67ca0bb6e12c70be4e90ac7f5e09",
+    "bytes": 24806
+  },
+  {
+    "path": "SOURCE/test/visual/line156_guardian_cards_circle_test.dart",
+    "before_sha256": "8de797af878c1c26d2fe18edc10e88c596bb2d71c3f6f91c506940308a4543d1",
+    "sha256": "f8cc5a1ab2ce826069a0f43dc78c3759409cfcb6db7b67752c69a8c5ce7974bd",
+    "bytes": 10814
+  },
+  {
+    "path": "SOURCE/test/visual/line157_circle_test.dart",
+    "before_sha256": "77786e77b9deb052790aa71f3145b8de9dc7afedbbbe37d34e5b30c5f825b9ad",
+    "sha256": "77c61f83e474db01331b549ba1f3cd97f642b8dc6f480cdbab2dc963a138fbde",
+    "bytes": 15179
+  },
+  {
+    "path": "SOURCE/test/visual/line157_compact_cards_test.dart",
+    "before_sha256": "eadfcb0728e798a47432c9b54a1f31af14df795cd4debf1a5b14cf74f0010c06",
+    "sha256": "d60748044e3bf8fea2f4211a958748ddd61e3baf891ef0ebbb82c696939fb369",
+    "bytes": 8223
+  },
+  {
+    "path": "SOURCE/test/visual/line186_focus_journey_capture_test.dart",
+    "before_sha256": null,
+    "sha256": "77af85439d1610406de25340c0da40461ccf8c88077d62a5dfb3c93a46b53d77",
+    "bytes": 7538
+  },
+  {
+    "path": "SOURCE/test/visual/line186_guardian_pages_test.dart",
+    "before_sha256": null,
+    "sha256": "acc91e23a57b4fdcf3086a11606cf2a04564e5ca507936864a55ec24c4023b12",
+    "bytes": 16868
+  },
+  {
+    "path": "SOURCE/test/visual/line186_preferences_edit_test.dart",
+    "before_sha256": null,
+    "sha256": "7b799a3a6ec50eba8424a077848cddcc634455581f7adbbf98b963d5589a1235",
+    "bytes": 11156
+  },
+  {
+    "path": "SOURCE/test/visual/line186_signup_pages_test.dart",
+    "before_sha256": null,
+    "sha256": "e148bee02265d7a2c4d4699db9764d5e2e542e978ee73c88c50f6b2b942fa6e0",
+    "bytes": 11069
+  },
+  {
+    "path": "SOURCE/test/visual/line92_preference_quick_check_test.dart",
+    "before_sha256": "81ceb1010e7d4d7beaf4d434ddb8e1e0084129944ba2c7071f8926a18b49531c",
+    "sha256": "9b26fffaedbe96c86837f4b83cfc3f10a84ef2a9d50e4ef5b7052f7bab986227",
+    "bytes": 11221
+  },
+  {
+    "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+    "before_sha256": "756e520f0c3fbc313a6d08be21ab400e026d4d6827643d819a970943a9f1b684",
+    "sha256": "275fa28b780ad8a54b0ca2469da101058ac24d8226b30fa76fcb7501cc459f54",
+    "bytes": 17942
+  },
+  {
+    "path": "SOURCE/test/visual/lock24_tab_spacing_test.dart",
+    "before_sha256": "36f296083b4e8738def598448049da7995c516d801e84076eebb3d94efe3e2cc",
+    "sha256": "3ca6035dc8562e518b272e2f4e13762f64416249316af0313f1ad32b7f6bc286",
+    "bytes": 56961
+  },
+  {
+    "path": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+    "before_sha256": "a5668304de4bcf99cd542a1fbf6ceed5ac6c1580dd5a436ec33be8c90a1b6c02",
+    "sha256": "3924a57ef6179bdf160057c9b1c2c29bb42bec89551c1f4ed20901c4e6e12293",
+    "bytes": 11407
+  },
+  {
+    "path": "SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart",
+    "before_sha256": "24322002f02f56fc89937af7470ab255e99cff11b99b02598f7347110ec86980",
+    "sha256": "21a1fda1d62269a727e887487a831a98d7fade48fbd4f90b3ff00c7affe02ddc",
+    "bytes": 20461
+  },
+  {
+    "path": "SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart",
+    "before_sha256": "5fabf2cc42c24c5fabd6a6732dd63854078715e0ca3f8ec31c9bd4aef26eac6b",
+    "sha256": "e68963d18d8e9742b7fd51d4d082a4a8a1d0812b4fdda06e1e48a8bc906991d8",
+    "bytes": 10680
+  },
+  {
+    "path": "SYSTEM/tools/ui_gate/BASELINES/manifest.json",
+    "before_sha256": "692b80e780d1aee09bde2d0779f91a050f557d9fa57fa450001ec5a590c1d26c",
+    "sha256": "d74a14525b971f7654dea467709802c070d532b88b077deec90e6697a278bde2",
+    "bytes": 193950
+  }
+]

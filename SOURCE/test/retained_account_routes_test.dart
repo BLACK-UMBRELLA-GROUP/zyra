@@ -288,7 +288,7 @@ void main() {
           addTearDown(() => AppState.instance.removeListener(changed));
           final title = guardian ? 'Guardian One' : 'Seeker One';
           final otherTitle = guardian ? 'Seeker One' : 'Guardian One';
-          final accountName = guardian ? 'Hassan Rahman' : 'Adam Khan';
+          final accountName = guardian ? 'Hassan Khan' : 'Adam Khan';
           await HttpOverrides.runWithHttpOverrides(() async {
             await _mount(tester, guardian: guardian);
             await _tapTab(tester, 'Profile');

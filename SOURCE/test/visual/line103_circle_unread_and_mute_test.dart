@@ -344,9 +344,8 @@ void main() {
           previewClock: clock,
           receivedRequest: false,
         );
-        if (guardian) await h.tap('guardian_seeker_0');
         final entry = guardian
-            ? 'guardian_circle'
+            ? 'guardian_seekers_chat'
             : 'guardian-family-messages-top';
         expect(h.latest.circleReadMessageKeys, isEmpty);
         await h.tap(entry);

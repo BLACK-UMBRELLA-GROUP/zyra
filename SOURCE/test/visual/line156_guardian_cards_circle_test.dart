@@ -97,7 +97,7 @@ void main() {
             pages: const [],
           ),
         );
-        expect(_key('guardian_seekers_chat'), findsNothing);
+        expect(_key('guardian_seekers_chat'), findsOneWidget);
         expect(_key('guardian_invite'), findsOneWidget);
         expect(find.text('Adam Khan'), findsOneWidget);
         expect(find.text('YOU ARE HIS MAIN GUARDIAN'), findsOneWidget);
@@ -128,8 +128,8 @@ void main() {
           isNull,
         );
         await capture(h, 'g10b_seekers__additional');
-        await t.ensureVisible(_key('guardian_seekers_circle_1'));
-        await h.tap('guardian_seekers_circle_1');
+        await t.ensureVisible(_key('guardian_seekers_chat'));
+        await h.tap('guardian_seekers_chat');
         final circle = t.widget<ZyraGuardianCircleScreen>(
           find.byType(ZyraGuardianCircleScreen),
         );
@@ -202,8 +202,8 @@ void main() {
                   guardianTabs: const ZyraGuardianTabsSnapshot(seeker: 0),
                 ),
               );
-              await t.ensureVisible(_key('guardian_seekers_circle_0'));
-              await h.tap('guardian_seekers_circle_0');
+              await t.ensureVisible(_key('guardian_seekers_chat'));
+              await h.tap('guardian_seekers_chat');
               final presentation = t.widget<ZyraCircleTopicsPresentation>(
                 find.byType(ZyraCircleTopicsPresentation),
               );

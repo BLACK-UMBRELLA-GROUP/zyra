@@ -1,0 +1,187 @@
+{
+  "capture_source": "test/visual/line186_guardian_pages_test.dart",
+  "normal_size": "430x932@3x",
+  "larger_text": "23/17 cap; also375x667 default/cap",
+  "files": [
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr14_guardian_tab__main_one_journey.png",
+      "bytes": 425347,
+      "sha256": "0750279a14996a12d54bdb9cf55730e493ae994df8284437215b18f514d34ba0",
+      "size": [
+        1290,
+        2796
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr14_guardian_tab__main_one_journey_375_cap.png",
+      "bytes": 343615,
+      "sha256": "811d5fef12cc0c4b490976fcd73cbe46f97c28012d76e155c932033034cacdeb",
+      "size": [
+        1125,
+        2001
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr14_guardian_tab__main_one_journey_375_normal.png",
+      "bytes": 370527,
+      "sha256": "a8a66286ffe6d36cd43ac08f06f3c9edd28eba5a47864758968ebf1a542afd0a",
+      "size": [
+        1125,
+        2001
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr14_guardian_tab__main_one_journey_430_cap.png",
+      "bytes": 462631,
+      "sha256": "43e9483ad13b8cdaf3be04773600b6581e42f531dca956e85427270823fb834c",
+      "size": [
+        1290,
+        2796
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr15_guardian_tab__main_three_journeys.png",
+      "bytes": 458569,
+      "sha256": "c492aa0ea9dfca242be3152615c1480af24b44bc53aaad80abf29cb84b38efa3",
+      "size": [
+        1290,
+        2796
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr15_guardian_tab__main_three_journeys_375_cap.png",
+      "bytes": 343615,
+      "sha256": "811d5fef12cc0c4b490976fcd73cbe46f97c28012d76e155c932033034cacdeb",
+      "size": [
+        1125,
+        2001
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr15_guardian_tab__main_three_journeys_375_normal.png",
+      "bytes": 378131,
+      "sha256": "06ebb534f9ef0913480d16c52bcf6c6c2428875a741b9d305971e931b4050207",
+      "size": [
+        1125,
+        2001
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr15_guardian_tab__main_three_journeys_430_cap.png",
+      "bytes": 473286,
+      "sha256": "915214d6fe3170d340ed2637dafa5621d8c57318d45ff034cabac8f9bcef9406",
+      "size": [
+        1290,
+        2796
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr16_guardian_tab__add_card.png",
+      "bytes": 311183,
+      "sha256": "9bf48401310e9d84536a71a80e5659fc20f263ec22ec98726caa75cd37e20335",
+      "size": [
+        1290,
+        2796
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr16_guardian_tab__add_card_375_cap.png",
+      "bytes": 292018,
+      "sha256": "d47604981ac27ac3ac705e8e901fc4fa3e21d9fe4ed2078e335ef13e54591159",
+      "size": [
+        1125,
+        2001
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr16_guardian_tab__add_card_375_normal.png",
+      "bytes": 274608,
+      "sha256": "f1654cde4373017d7433878f4dd417e3c93e645888e9875ffc5d85d08d4b43c4",
+      "size": [
+        1125,
+        2001
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr16_guardian_tab__add_card_430_cap.png",
+      "bytes": 327761,
+      "sha256": "fa19e042b9a355a8862fd18e5988595e7cae210f8a413d36de4595d972d42ac4",
+      "size": [
+        1290,
+        2796
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr17_seekers_tab__guardian_one.png",
+      "bytes": 436318,
+      "sha256": "141b2fe8d11540cd4f01c5b0165557dc65c994e5cec1ddcc2d89321a7dd2c960",
+      "size": [
+        1290,
+        2796
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr17_seekers_tab__guardian_one_375_cap.png",
+      "bytes": 331295,
+      "sha256": "f1ed7d8f6dc5ba135dd117fca96231f8c48095f6e975cf8d62723d506ebd8110",
+      "size": [
+        1125,
+        2001
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr17_seekers_tab__guardian_one_375_normal.png",
+      "bytes": 380516,
+      "sha256": "f70d89b9bb659a8ff5ece7f57c203fdbc0a393d5ab8edf2f08b1c004f1f35956",
+      "size": [
+        1125,
+        2001
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr17_seekers_tab__guardian_one_430_cap.png",
+      "bytes": 468963,
+      "sha256": "3be4f78238f06fd0551f164fb9e8d029bf47a26494717a289affb4f546c8c7cf",
+      "size": [
+        1290,
+        2796
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr18_seekers_tab__guardian_basic.png",
+      "bytes": 434549,
+      "sha256": "1abdf9bd05f2de754ab4a87bb7471291497aba31b6ef5d6d69f9eca22db900d7",
+      "size": [
+        1290,
+        2796
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr18_seekers_tab__guardian_basic_375_cap.png",
+      "bytes": 331295,
+      "sha256": "f1ed7d8f6dc5ba135dd117fca96231f8c48095f6e975cf8d62723d506ebd8110",
+      "size": [
+        1125,
+        2001
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr18_seekers_tab__guardian_basic_375_normal.png",
+      "bytes": 379106,
+      "sha256": "160b33df6d0e267676f9df5e608a5c4654a66e9e50996267697c027cd9332779",
+      "size": [
+        1125,
+        2001
+      ]
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr18_seekers_tab__guardian_basic_430_cap.png",
+      "bytes": 467336,
+      "sha256": "a9cb211c721822c8946c2261e56644db98fc686c02ca71726cd6c64f03e05b6e",
+      "size": [
+        1290,
+        2796
+      ]
+    }
+  ]
+}

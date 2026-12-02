@@ -96,12 +96,16 @@ class _ZyraEditProfilePresentationState
     String? value,
     VoidCallback? onTap, {
     String? subtitle,
+    double? subtitleMaxWidth,
+    double subtitleSize = 12,
     bool locked = false,
   }) => ZyraSettingsRow(
     key: ValueKey(id),
     label: label,
     value: value,
     subtitle: subtitle,
+    subtitleMaxWidth: subtitleMaxWidth,
+    subtitleSize: subtitleSize,
     onTap: locked ? null : onTap,
     smooth: false,
     locked: locked,
@@ -150,6 +154,8 @@ class _ZyraEditProfilePresentationState
             '${widget.photoCount} of 6',
             widget.onPhotos,
             subtitle: 'Your first photo is the one families see first',
+            subtitleMaxWidth: 230,
+            subtitleSize: 13,
           ),
         ]),
         const Padding(

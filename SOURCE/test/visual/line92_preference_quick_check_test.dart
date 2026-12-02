@@ -11,6 +11,8 @@ import 'package:zyra/models/journey_bio.dart';
 import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import 'package:zyra/services/zyra_onboarding_answers_service.dart';
 import 'package:zyra/theme/zyra_colors.dart';
+import 'package:zyra/screens/onboarding/traffic_light_question_screen.dart';
+import 'package:zyra/widgets/zyra_edit_profile_presentation.dart';
 
 import '../support/zyra_hidden_dev_controls_driver.dart';
 import 'baseline_capture_support.dart';
@@ -29,7 +31,9 @@ void main() {
     (const Size(375, 667), const EdgeInsets.only(top: 20)),
   ]) {
     final dimensions = '${size.width.toInt()}x${size.height.toInt()}';
-    testWidgets('LOCK 30 quick check at $dimensions', (tester) async {
+    testWidgets('LOCK 30 V6 removes preview quick check at $dimensions', (
+      tester,
+    ) async {
       final harness = BaselineHarness(
         tester,
         group: 'line92_$dimensions',
@@ -82,33 +86,43 @@ void main() {
         }
       }
 
-      expect(find.byKey(const ValueKey(_myZyraAction)), findsOneWidget);
-      await capture('my_zyra_pending');
-      await harness.tap(_myZyraAction);
-      await tester.pumpAndSettle();
-      expect(find.text("Your partner's sect"), findsOneWidget);
-      expect(find.text(_legacyLine), findsOneWidget);
-      expect(find.text('Open to this'), findsNWidgets(3));
-      await capture('sect_before');
-      await swipeZyraBack(tester);
-
-      expect(find.text('5 answers to check'), findsOneWidget);
-      expect(find.text('5 to check', findRichText: true), findsNothing);
-      expect(
-        find.textContaining('5 to check', findRichText: true),
-        findsOneWidget,
+      expect(find.byKey(const ValueKey(_myZyraAction)), findsNothing);
+      expect(find.text('A few preferences need a quick check'), findsNothing);
+      await capture('my_zyra_without_legacy_check');
+      await harness.tap('floating-nav-item-4');
+      await harness.tap('concept_edit_profile');
+      final editScroll = find
+          .descendant(
+            of: harness.key('edit_profile_content_scroll'),
+            matching: find.byType(Scrollable),
+          )
+          .first;
+      await tester.scrollUntilVisible(
+        harness.key('compatibility-editor-trafficLights'),
+        180,
+        scrollable: editScroll,
       );
-      await capture('overview_pending');
+      await harness.tap('compatibility-editor-trafficLights');
+      expect(find.byKey(const ValueKey(_cardAction)), findsNothing);
+      expect(find.text('QUICK CHECK'), findsNothing);
+      expect(find.textContaining('to check', findRichText: true), findsNothing);
+      final editor = tester.widget<CompatibilityEditorScreen>(
+        find.byType(CompatibilityEditorScreen),
+      );
+      expect(editor.initialDraft.preferenceOptionCount, 320);
+      await capture('overview_without_legacy_check');
       await harness.tap('edit-preferences-deen_practice');
-      await capture('deen');
-      await swipeZyraBack(tester);
-      await harness.tap(_cardAction);
-      await tester.pumpAndSettle();
-      expect(find.text("Your partner's sect"), findsOneWidget);
-      await harness.tap('preference_Shia_yellow');
+      expect(find.text('FROM YOUR PROFILE SET-UP'), findsOneWidget);
+      expect(find.text('PARTNER PREFERENCES'), findsOneWidget);
+      expect(find.textContaining('to check'), findsNothing);
+      await harness.tap('edit-lights-ch2.sect.matrix');
       expect(find.text(_legacyLine), findsNothing);
-      expect(find.text('Saved. 4 left to check.'), findsOneWidget);
-      await capture('sect_after');
+      final setup = tester.widget<TrafficLightQuestionScreen>(
+        find.byType(TrafficLightQuestionScreen),
+      );
+      expect(setup.initialValues['Shia'], TrafficLight.yellow);
+      expect(setup.optionsToCheck, isEmpty);
+      await harness.tap('preference_Shia_green');
       await harness.tap('preference_Sunni_red');
       await harness.tap('preference_Sunni_yellow');
       final sunniAmber = find
@@ -118,60 +132,45 @@ void main() {
           )
           .first;
       expect(tester.widget<Semantics>(sunniAmber).properties.selected, isTrue);
-      expect(find.text(_legacyLine), findsNothing);
-      await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
       await swipeZyraBack(tester);
-
-      expect(find.text('4 answers to check'), findsOneWidget);
-      await harness.tap('edit-preferences-deen_practice');
-      expect(find.text('FROM YOUR PROFILE SET-UP'), findsOneWidget);
-      expect(find.text('PARTNER PREFERENCES'), findsOneWidget);
-      expect(find.text('1 to check'), findsNWidgets(2));
-      expect(find.text('2 to check'), findsOneWidget);
-
       await harness.tap('edit-lights-ch2.sect.matrix');
-      expect(tester.widget<Semantics>(sunniAmber).properties.selected, isTrue);
-      await swipeZyraBack(tester);
-      await harness.tap('edit-lights-ch2.sect.outside_flexibility');
-      expect(find.text(_legacyLine), findsOneWidget);
-      await capture('outside_before');
-      await harness.tap('preference_Outside my preferred sect_green');
-      expect(find.text('Saved. 3 left to check.'), findsOneWidget);
-      await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
-      await swipeZyraBack(tester);
-
-      await harness.tap('edit-lights-ch2.revert.flexibility');
-      expect(find.text(_legacyLine), findsOneWidget);
-      await capture('revert_before');
-      await harness.tap('preference_A partner who reverted to Islam_red');
-      expect(find.text('Saved. 2 left to check.'), findsOneWidget);
-      await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
-      await swipeZyraBack(tester);
-
-      await harness.tap('edit-lights-ch3_q33');
-      expect(find.text(_legacyLine), findsNWidgets(2));
-      await capture('partner_before');
-      await harness.tap('preference_Usually all five prayers_yellow');
-      expect(find.text(_legacyLine), findsOneWidget);
-      expect(find.text('All checked. Thank you.'), findsNothing);
-      await capture('partner_one_left');
-      await harness.tap('preference_Most days_green');
+      final retainedSetup = tester.widget<TrafficLightQuestionScreen>(
+        find.byType(TrafficLightQuestionScreen),
+      );
+      expect(retainedSetup.initialValues['Shia'], TrafficLight.green);
+      expect(retainedSetup.initialValues['Sunni'], TrafficLight.yellow);
       expect(find.text(_legacyLine), findsNothing);
-      expect(find.text('All checked. Thank you.'), findsOneWidget);
-      await capture('partner_complete');
-      await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
       await swipeZyraBack(tester);
+      await harness.tap('edit-lights-ch3_q33');
+      final chapter3 = tester.widget<TrafficLightQuestionScreen>(
+        find.byType(TrafficLightQuestionScreen),
+      );
+      expect(
+        chapter3.initialValues['Usually all five prayers'],
+        TrafficLight.yellow,
+      );
+      expect(chapter3.initialValues['Most days'], TrafficLight.yellow);
+      expect(chapter3.optionsToCheck, isEmpty);
+      expect(chapter3.onReconfirm, isNull);
+      for (final option in chapter3.options) {
+        final target = harness.key('preference_${option}_yellow');
+        await tester.ensureVisible(target);
+        await harness.flush();
+        await tester.tap(target);
+        await harness.flush();
+      }
+      expect(find.text(_legacyLine), findsNothing);
+      await capture('ordinary_partner_lights');
+      await harness.tap('question-save');
       await swipeZyraBack(tester);
-
+      await harness.tap('compatibility-save');
+      final profile = tester.widget<ZyraEditProfilePresentation>(
+        find.byType(ZyraEditProfilePresentation),
+      );
+      expect(profile.preferencesProgress, '${chapter3.options.length} of 320');
       expect(find.byKey(const ValueKey(_cardAction)), findsNothing);
-      await capture('overview_complete');
-      await swipeZyraBack(tester);
       expect(find.byKey(const ValueKey(_myZyraAction)), findsNothing);
-      await capture('my_zyra_complete');
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets(

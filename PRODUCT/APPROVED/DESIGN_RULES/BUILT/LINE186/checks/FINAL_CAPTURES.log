@@ -1,0 +1,48 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: LINE186 Focus and empty Journey 430.0 @1.0
+00:02 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: LINE186 Guardian history retains nav 430.0 @1.0
+00:03 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: LINE186 Focus and empty Journey 430.0 @1.3529411764705883
+00:04 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: LINE186 Guardian history retains nav 430.0 @1.3529411764705883
+00:05 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: LINE186 Focus and empty Journey 375.0 @1.0
+00:07 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: LINE186 Guardian history retains nav 375.0 @1.0
+00:08 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: LINE186 Focus and empty Journey 375.0 @1.3529411764705883
+00:09 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: LINE186 Guardian history retains nav 375.0 @1.3529411764705883
+00:09 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: LOCK52 normal text cap remains 23/17
+00:09 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_focus_journey_capture_test.dart: (tearDownAll)
+00:09 +9: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart
+00:11 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: (setUpAll)
+00:11 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 whole-Circle mute suppresses attention while header keeps unread count
+00:12 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 header unread follows selected Seeker and disables on Invite
+00:12 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add 
+00:21 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One 
+00:24 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic 
+00:27 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _430_cap
+00:30 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _430_cap
+00:31 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _430_cap
+00:33 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _375_normal
+00:35 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _375_normal
+00:36 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _375_normal
+00:37 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _375_cap
+00:39 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _375_cap
+00:40 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _375_cap
+00:41 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: (tearDownAll)
+00:41 +23: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart
+00:43 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: (setUpAll)
+00:43 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: line186 preferences/edit real routes 430.0 cap 1.0
+00:53 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: line186 preferences/edit real routes 430.0 cap 1.3529411764705883
+00:56 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: line186 preferences/edit real routes 375.0 cap 1.0
+00:58 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: line186 preferences/edit real routes 375.0 cap 1.3529411764705883
+01:01 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: line186 preview legacy flags do not reconfirm Chapter3 lights
+01:01 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: (tearDownAll)
+01:01 +28: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart
+01:02 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: (setUpAll)
+01:02 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 signup aligned frames, real quiet routes 430x932_text1.0000
+01:08 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 signup aligned frames, real quiet routes 375x667_text1.0000
+01:08 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 signup aligned frames, real quiet routes 430x932_text1.3529
+01:09 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 signup aligned frames, real quiet routes 375x667_text1.3529
+01:09 +32: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 all affected signup frames at text cap Size(430.0, 932.0)
+01:10 +33: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 all affected signup frames at text cap Size(375.0, 667.0)
+01:10 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 later actions follow main button for both real steps
+01:10 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: (tearDownAll)
+01:10 +35: All tests passed!

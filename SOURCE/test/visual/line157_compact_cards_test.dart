@@ -215,7 +215,7 @@ void main() {
         );
         header('seeker_0');
         await shot('seekers_adam');
-        await h.tap('guardian_seekers_circle_0');
+        await h.tap('guardian_seekers_chat');
         expect(find.text('Guardian Circle').hitTestable(), findsOneWidget);
       });
     }

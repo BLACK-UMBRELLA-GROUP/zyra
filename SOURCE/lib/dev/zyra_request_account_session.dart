@@ -281,7 +281,7 @@ class ZyraRequestAccountSession extends ChangeNotifier {
     return SeekerProfile(
       id: guardian ? 'draft-own-guardian' : 'draft-self',
       firstName: signup?.firstName ?? (guardian ? 'Hassan' : 'Adam'),
-      surnameLine: signup?.surnameLine ?? (guardian ? 'Rahman' : 'Khan'),
+      surnameLine: signup?.surnameLine ?? 'Khan',
       age: signup?.age ?? (guardian ? 54 : 30),
       city: edits?.city ?? signup?.city ?? 'London',
       gender: signup?.gender ?? 'male',

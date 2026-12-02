@@ -27,6 +27,7 @@ import 'zyra_one_journey_tab.dart'
     show ZyraJourneyTabCard, ZyraJourneyProfilesCard;
 import 'zyra_one_journey_guardian_seeker.dart';
 import 'zyra_one_journey_guardian_seekers.dart';
+import 'zyra_one_journey_guardian_cards.dart';
 import 'zyra_one_journey_guardian_action.dart';
 import 'zyra_guardian_family_preview.dart';
 import 'zyra_family_introduction_preview.dart';
@@ -732,6 +733,8 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     this.networkProfiles,
     this.networkPhotoBuilder,
     this.pastSummariesShared = false,
+    this.seekersJourneys = const [],
+    this.circleUnreadFor,
   });
   final ZyraGuardianTabsState state;
   final String page, seekerGender, adamMembership;
@@ -742,6 +745,8 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
   final Offset adamAvatarAlignment;
   final bool linked, paid, adamMain;
   final bool unverified, pastSummariesShared;
+  final List<ZyraGuardianCardJourney> seekersJourneys;
+  final int Function(int)? circleUnreadFor;
   final List<SeekerProfile>? networkProfiles;
   final ZyraBrowsePhotoBuilder? networkPhotoBuilder;
   final List<String> linkedSeekerNames;
@@ -2184,6 +2189,10 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
   );
   Widget _seekers(BuildContext context) => ZyraGuardianSeekersPager(
     linked: linked,
+    paid: paid,
+    journeys: seekersJourneys,
+    circleUnreadFor: circleUnreadFor,
+    pastSummariesShared: pastSummariesShared,
     selectedSeeker: state.seeker,
     adamMain: adamMain,
     adamMembership: adamMembership,
@@ -2203,7 +2212,9 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     main: state.main && adamMain,
     linkedDate: state.main ? '20 Sep 2026' : '02 Oct 2026',
     journeys: state.main && adamMain
-        ? 'View and Chat'
+        ? paid
+              ? 'View and Chat'
+              : 'View only (Guardian Basic)'
         : 'As ${state.seekerName} allows, Journey by Journey',
     requests: state.main && adamMain ? 'You see them' : 'Main Guardian only',
     currentJourney: currentSeekerJourney,

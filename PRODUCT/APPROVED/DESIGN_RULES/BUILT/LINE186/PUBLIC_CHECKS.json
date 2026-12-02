@@ -1,0 +1,21 @@
+{
+  "source_review": "PUBLIC_SOURCE_REVIEW.json",
+  "all_text_scan": "PUBLIC_ALL_SCAN.log",
+  "hit_types": {
+    "money": 75,
+    "email": 443,
+    "wording": 8
+  },
+  "review": {
+    "money": "Retained approved app/catalogue terms, code spacing/price identifiers, record positional selectors, capture/log/path metadata. No new commercial/private document or commercial terms.",
+    "email": "All443 matches are image asset density filenames ending @1x.png/@2x.png/@3x.png in hashed baseline path inventory; no address.",
+    "wording": "Captured text-metric values quote an unchanged locked question-bank label. User specifically requires existing bank/values retained. App text is design; refusal to reword it without authorization. Authored prose remains neutral. OA-ZYRA-422."
+  },
+  "pngs": "Known approved sample UI renders; two individually pixel-reviewed role goldens, not decoded as prose.",
+  "A": "Scoped changed working text secret scan0; outgoing history check after commit",
+  "B": "PASS after exact review",
+  "C": "none \u2014 no ROADMAP row closed",
+  "D": "none \u2014 version unchanged",
+  "E": "authored prose neutral; locked bank data/app wording retained",
+  "F": "README updated"
+}

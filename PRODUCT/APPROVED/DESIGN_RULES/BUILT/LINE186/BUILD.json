@@ -1,0 +1,58 @@
+{
+  "line": 186,
+  "status": "QUESTION \u2014 independent approved pages implemented; Q263 remains",
+  "authority": [
+    "DOC-ZYRA-0566",
+    "LOCK52 V4 \u00a7\u00a79\u201313",
+    "LOCK30 V6",
+    "LOCK45 V3",
+    "Q258 as amended DR-ZYRA-440",
+    "Q260",
+    "OA-ZYRA-422"
+  ],
+  "base_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "source_commit": null,
+  "flutter": "3.44.2",
+  "mode": "Protected offline Flutter widget preview/test renders; no native application build",
+  "timestamp": "2026-12-02T09:39:48.329844+00:00",
+  "current_state": "Approved independent page changes verified locally. Welcome back route not invented; empty name counters retain five-left threshold pendingQ263.",
+  "live": false,
+  "source_manifest": "SOURCE_FILES.json",
+  "verification": "CURRENT_VERIFICATION.json",
+  "captures": "CAPTURE_MANIFEST.json",
+  "architecture": {
+    "owner": "Existing Founder sample account/model/session owns grants, data and routes; presenters receive display facts and guarded callbacks",
+    "circle": "Selected authorized Seeker, existing actual unread getter; _open marks reads and preserves mute behavior. Guardian Basic read-only; disabled Chat lock",
+    "preferences": "Same bank/services/state and guarded ordinary saves. Only planned-preview Quick check UI/routes/reconfirm marks retired; setup lights retained",
+    "edit": "One Seeker hub, Guardian editor rejected; Photos Helper13 max230wrap, defaults unchanged elsewhere",
+    "history": "Existing Main/shared-only visibility; first names/dates/icon, no photo or new actions; MyZYRA navigation retained",
+    "sign_up": "Same controller/verification/recovery preview contracts; top-aligned shared frames; recovery button remains locked preview toast",
+    "empty_journey": "Existing content/scale/behavior in existing dashed free-place surface only"
+  },
+  "not_in_scope": [
+    "line187 grey labels",
+    "Q257(5) Basic sheet update",
+    "Connect and new Begin Journey states",
+    "dependency/infrastructure/server/native/signing/phone changes"
+  ],
+  "retirement": "No standalone app file is fully retired; non-preview legacy callers still import services/result reader. No app file moved or deleted.",
+  "open_question": {
+    "id": 263,
+    "owner": "ZYRA Claude",
+    "items": [
+      "Approved returning-member preview entry or explicit deferral",
+      "dr21 empty counters versus retained LOCK33 five-left threshold"
+    ]
+  },
+  "goldens_refreshed_only": [
+    "g11_seeker__adam_main",
+    "g12_seeker__yusuf_additional"
+  ],
+  "comparison": "All17 dr masters paired with builds; exact differences recorded, no dr MATCH claim/golden refresh. Q260 retained pixels exact, two role goldens refreshed.",
+  "independent_review": [
+    "INDEPENDENT_REVIEW.json",
+    "TEST_PRESERVATION_REVIEW.json"
+  ],
+  "source_owner_active": true,
+  "source_released": false
+}

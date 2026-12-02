@@ -568,6 +568,12 @@ Future<void> _press(WidgetTester tester, String id) async {
       id.startsWith('concept_request_') && id.endsWith('_header') ||
       id.startsWith('draft_recipient_');
   final bar = find.byType(FloatingNavBar);
+  final focusControl =
+      id.startsWith('concept-my-') || id == 'focus-notifications';
+  if (focusControl && bar.evaluate().length == 1) {
+    await Scrollable.ensureVisible(tester.element(target), alignment: 1);
+    await tester.pumpAndSettle();
+  }
   if (requestControl && bar.evaluate().length == 1) {
     await Scrollable.ensureVisible(tester.element(target), alignment: .12);
     await tester.pumpAndSettle();
@@ -586,7 +592,7 @@ Future<void> _press(WidgetTester tester, String id) async {
       .isNotEmpty) {
     visible = visible.intersect(tester.getRect(_key('draft_scroll')));
   }
-  if (requestControl && bar.evaluate().length == 1) {
+  if ((requestControl || focusControl) && bar.evaluate().length == 1) {
     final size = tester.view.physicalSize / tester.view.devicePixelRatio;
     visible = visible.intersect(
       Rect.fromLTRB(0, 0, size.width, tester.getRect(bar).top),
@@ -4018,7 +4024,7 @@ void main() {
       expect(find.byType(ZyraGuardianTabsPresentation), findsOneWidget);
       expect(find.textContaining('Family Review for'), findsOneWidget);
       await _nav(tester, 3);
-      expect(find.text('Hassan Rahman'), findsOneWidget);
+      expect(find.text('Hassan Khan'), findsOneWidget);
       // LOCK 21 p04: the relationship moves into Your Seekers.
       expect(find.text('Your Seekers'), findsOneWidget);
       expect(tester.takeException(), isNull);
@@ -4420,7 +4426,9 @@ void main() {
     expect(_guardianCards(tester).people, hasLength(invitationIndex));
     await _nav(tester, 0);
     await _nav(tester, 3);
-    expect(_key('guardian-card-dot-target-$invitationIndex'), findsNothing);
+    expect(_key('guardian-card-dot-target-$invitationIndex'), findsOneWidget);
+    await _press(tester, 'guardian-card-dot-target-$invitationIndex');
+    expect(_key('guardian-card-add'), findsOneWidget);
   });
 
   testWidgets('Founder Add a Guardian retains its code page through rotation', (
@@ -4532,13 +4540,10 @@ void main() {
         expect(find.text('Add a Seeker'), findsNothing);
         for (final route in const [
           (key: 'guardian_invite', title: 'Invite your Seeker'),
-          (key: 'guardian_circle', title: 'Guardian Circle'),
+          (key: 'guardian_seekers_chat', title: 'Guardian Circle'),
         ]) {
-          if (route.key == 'guardian_circle') {
-            await _press(tester, 'guardian_seeker_0');
-          }
           await _press(tester, route.key);
-          final circle = route.key == 'guardian_circle';
+          final circle = route.key == 'guardian_seekers_chat';
           final title = route.title;
           expect(
             _key('concept_held_action'),

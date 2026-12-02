@@ -1,0 +1,142 @@
+[
+  {
+    "name": "dr21_signup__name",
+    "status": "DIFFERENCES — no golden refreshed",
+    "logicalSize": [
+      430,
+      932
+    ],
+    "devicePixelRatio": 3,
+    "textScale": 1,
+    "masterSha256": "2dd495488819df2547a32b34e0838bfce154ea7f0849216ba1b017800394ed30",
+    "buildSha256": "984c9dc38e1a514388b3aae172410027a4aa9de7bbd2a893a6a76642f78193b6",
+    "dimensions": [
+      1290,
+      2796
+    ],
+    "changedPixels": 3192290,
+    "totalPixels": 3606840,
+    "changedPixelPercentage": 88.50655975868072,
+    "meanAbsoluteRgbChannelDifference": 6.029438973358027,
+    "titleInkBoundsLogical": {
+      "master": [
+        43.0,
+        152.66666666666666,
+        192.33333333333334,
+        172.0
+      ],
+      "build": [
+        41.666666666666664,
+        146.33333333333334,
+        193.33333333333334,
+        166.0
+      ]
+    },
+    "metricPurpose": "Exact comparison metrics only; no tolerance, pass threshold, skip or approval inferred."
+  },
+  {
+    "name": "dr22_signup__gender",
+    "status": "DIFFERENCES — no golden refreshed",
+    "logicalSize": [
+      430,
+      932
+    ],
+    "devicePixelRatio": 3,
+    "textScale": 1,
+    "masterSha256": "0676ba7671b2e215e3ed1e5c59d7b76d094c89bb7143f2a03eaeead0530fa7d8",
+    "buildSha256": "1bc021c3952f12513e119f961524483aa3dc517207eb7b5541275760c14cf976",
+    "dimensions": [
+      1290,
+      2796
+    ],
+    "changedPixels": 2928850,
+    "totalPixels": 3606840,
+    "changedPixelPercentage": 81.2026593916004,
+    "meanAbsoluteRgbChannelDifference": 6.664084350844506,
+    "titleInkBoundsLogical": {
+      "master": [
+        22.333333333333332,
+        150.33333333333334,
+        123.66666666666667,
+        171.0
+      ],
+      "build": [
+        21.333333333333332,
+        145.33333333333334,
+        124.0,
+        166.0
+      ]
+    },
+    "metricPurpose": "Exact comparison metrics only; no tolerance, pass threshold, skip or approval inferred."
+  },
+  {
+    "name": "dr23_signup__welcome",
+    "status": "DIFFERENCES — no golden refreshed",
+    "logicalSize": [
+      430,
+      932
+    ],
+    "devicePixelRatio": 3,
+    "textScale": 1,
+    "masterSha256": "1e245655b1c46db784612a5cf216277b1d0d21f38e1e9aa21bad2600a28c35ce",
+    "buildSha256": "ea9dc3243d24861e5fc73aa52d0fcefe2e0c62049825e0a08910d8093050c414",
+    "dimensions": [
+      1290,
+      2796
+    ],
+    "changedPixels": 2134382,
+    "totalPixels": 3606840,
+    "changedPixelPercentage": 59.17595457519602,
+    "meanAbsoluteRgbChannelDifference": 6.823168941973214,
+    "titleInkBoundsLogical": {
+      "master": [
+        113.0,
+        231.33333333333334,
+        317.0,
+        249.0
+      ],
+      "build": [
+        94.33333333333333,
+        232.33333333333334,
+        335.3333333333333,
+        253.0
+      ]
+    },
+    "metricPurpose": "Exact comparison metrics only; no tolerance, pass threshold, skip or approval inferred."
+  },
+  {
+    "name": "dr24_signup__cant_sign_in",
+    "status": "DIFFERENCES — no golden refreshed",
+    "logicalSize": [
+      430,
+      932
+    ],
+    "devicePixelRatio": 3,
+    "textScale": 1,
+    "masterSha256": "cb795d8a698236439f96e084727d708f44fd6eb45fa484028f7dda1c0ea8340a",
+    "buildSha256": "0f99fb379eb7f1e0860700a863efc0a913ed401b37feea27fd4821207221290d",
+    "dimensions": [
+      1290,
+      2796
+    ],
+    "changedPixels": 3085537,
+    "totalPixels": 3606840,
+    "changedPixelPercentage": 85.54682214902796,
+    "meanAbsoluteRgbChannelDifference": 9.154026978370725,
+    "titleInkBoundsLogical": {
+      "master": [
+        22.333333333333332,
+        128.0,
+        204.33333333333334,
+        156.33333333333334
+      ],
+      "build": [
+        42.333333333333336,
+        145.0,
+        227.33333333333334,
+        173.33333333333334
+      ]
+    },
+    "metricPurpose": "Exact comparison metrics only; no tolerance, pass threshold, skip or approval inferred."
+  }
+]

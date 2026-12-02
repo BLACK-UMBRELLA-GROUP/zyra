@@ -79,8 +79,8 @@ void main() {
             ),
           );
           if (guardian) {
-            await t.ensureVisible(_key('guardian_seekers_circle_0'));
-            await h.tap('guardian_seekers_circle_0');
+            await t.ensureVisible(_key('guardian_seekers_chat'));
+            await h.tap('guardian_seekers_chat');
           } else {
             await h.tap('guardian-family-messages-top');
           }

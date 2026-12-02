@@ -1,0 +1,13 @@
+{
+  "files_checked": 21,
+  "automated_hits": 5,
+  "review": "All5hits are existing presentation parameter identifiers or catalog-driven membership display in the signup presenter. No catalog values, member-facing commercial words or behavior changed; no private business document added.",
+  "hit_lines": [
+    707,
+    746,
+    748,
+    775,
+    827
+  ],
+  "disposition": "Reviewed false positives for private-material scan; root full A-F/secret checks still required."
+}

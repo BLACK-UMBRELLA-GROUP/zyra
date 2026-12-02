@@ -1,0 +1,55 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-430-default (variant: TargetPlatform.iOS)
+00:02 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-430-large (variant: TargetPlatform.iOS)
+00:04 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-375-default (variant: TargetPlatform.iOS)
+00:06 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-One-375-large (variant: TargetPlatform.iOS)
+00:07 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-Basic-430-default (variant: TargetPlatform.iOS)
+00:09 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-Basic-430-large (variant: TargetPlatform.iOS)
+00:10 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-Basic-375-default (variant: TargetPlatform.iOS)
+00:12 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Seeker-Basic-375-large (variant: TargetPlatform.iOS)
+00:13 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-default (variant: TargetPlatform.iOS)
+00:14 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-430-large (variant: TargetPlatform.iOS)
+00:16 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-375-default (variant: TargetPlatform.iOS)
+00:17 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-One-375-large (variant: TargetPlatform.iOS)
+00:18 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-default (variant: TargetPlatform.iOS)
+00:19 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-430-large (variant: TargetPlatform.iOS)
+00:20 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-375-default (variant: TargetPlatform.iOS)
+00:21 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: LOCK24 Guardian-Basic-375-large (variant: TargetPlatform.iOS)
+00:22 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock24_tab_spacing_test.dart: (tearDownAll)
+00:22 +16: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart
+00:23 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: (setUpAll)
+00:23 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:24 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Circle mute suppresses delivery attention through unmute (variant: TargetPlatform.iOS)
+00:25 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:25 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:26 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:26 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:27 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: (tearDownAll)
+00:27 +22: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart
+00:28 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: (setUpAll)
+00:28 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 header unread follows selected Seeker and disables on Invite
+00:29 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add 
+00:32 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One 
+00:33 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic 
+00:35 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _430_cap
+00:38 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _430_cap
+00:39 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _430_cap
+00:40 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _375_normal
+00:42 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _375_normal
+00:43 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _375_normal
+00:44 +32: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _375_cap
+00:47 +33: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _375_cap
+00:48 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _375_cap
+00:49 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: (tearDownAll)
+00:49 +35: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart
+00:49 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: (setUpAll)
+00:49 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 V6 Main card with two, three and zero active Journeys (variant: TargetPlatform.iOS)
+00:50 +36: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 V6 Additional Basic, invited sample and Add last (variant: TargetPlatform.iOS)
+00:50 +37: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 k09-k16 Family price preview, free-place invite and accepted projection (variant: TargetPlatform.iOS)
+00:51 +38: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 V7 Seeker Basic Guardian and Add card (variant: TargetPlatform.iOS)
+00:51 +39: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 Larger Text tiles and all sheet controls remain reachable (variant: TargetPlatform.iOS)
+00:51 +40: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 narrow320 and200percent tiles/sheet/actions reachable (variant: TargetPlatform.iOS)
+00:51 +41: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 actual shell samples are captured separately from named master data (variant: TargetPlatform.iOS)
+00:51 +42: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: (tearDownAll)
+00:51 +42: All tests passed!

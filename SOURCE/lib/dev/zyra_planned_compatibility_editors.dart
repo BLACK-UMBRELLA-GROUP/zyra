@@ -979,7 +979,11 @@ class _CompatibilityEditorScreenState extends State<CompatibilityEditorScreen> {
             : ZyraAppGoldDecoration(
                 gradient: ZyraColors.genderGradient(AppState.instance.gender),
               ),
-        child: SafeArea(top: _previewMode, child: content),
+        child: SafeArea(
+          top: _previewMode,
+          bottom: !_previewMode,
+          child: content,
+        ),
       ),
     );
     return _previewMode
@@ -1180,10 +1184,26 @@ class _PreferenceGroups extends StatefulWidget {
 }
 
 class _PreferenceGroupsState extends State<_PreferenceGroups> {
+  Future<void> _openCategory(OnboardingCategory category) async {
+    if (!_editorCurrent(context, widget.owner)) return;
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute(
+        builder: (_) => _PreferenceCategoryEditor(
+          category: category,
+          draft: widget.draft,
+          owner: widget.owner,
+          quickCheck: widget.quickCheck,
+          onPreferenceChanged: widget.onPreferenceChanged,
+        ),
+      ),
+    );
+    if (mounted && _editorCurrent(context, widget.owner)) widget.onChanged();
+  }
+
   @override
   void initState() {
     super.initState();
-    if (widget.openQuickCheck) {
+    if (widget.openQuickCheck && !widget.plannedSpacing) {
       WidgetsBinding.instance.addPostFrameCallback((_) => _checkNow());
     }
   }
@@ -1211,7 +1231,9 @@ class _PreferenceGroupsState extends State<_PreferenceGroups> {
   Widget build(BuildContext context) {
     final draft = widget.draft;
     final quickCheck = widget.quickCheck;
-    final count = quickCheck?.countForDraft(draft) ?? 0;
+    final count = widget.plannedSpacing
+        ? 0
+        : quickCheck?.countForDraft(draft) ?? 0;
     final categories = chapter3Categories
         .where((category) => draft.preferenceQuestions(category).isNotEmpty)
         .toList();
@@ -1232,38 +1254,55 @@ class _PreferenceGroupsState extends State<_PreferenceGroups> {
         _MeaningCard(),
         if (!widget.plannedSpacing || categories.isNotEmpty)
           SizedBox(height: gap),
-        for (final (index, category) in categories.indexed)
-          _CategoryDoor(
-            key: ValueKey('edit-preferences-${category.id}'),
-            bottomGap: widget.plannedSpacing && index < categories.length - 1
-                ? ZyraPreviewSpacing.cardToCard
-                : 11,
-            label: category.name,
-            status: _preferenceCategoryStatus(draft, category),
-            toCheck:
-                quickCheck?.countFor([
-                  ...quickCheck.setupQuestionsFor(category),
-                  ...draft.preferenceQuestions(category),
-                ]) ??
-                0,
-            onTap: () async {
-              if (!_editorCurrent(context, widget.owner)) return;
-              await Navigator.of(context).push<void>(
-                MaterialPageRoute(
-                  builder: (_) => _PreferenceCategoryEditor(
-                    category: category,
-                    draft: draft,
-                    owner: widget.owner,
-                    quickCheck: quickCheck,
-                    onPreferenceChanged: widget.onPreferenceChanged,
-                  ),
+        if (widget.plannedSpacing)
+          _PreferenceRowsCard(
+            key: const ValueKey('partner_preferences_areas_card'),
+            children: [
+              for (final category in categories)
+                _PreferenceRow(
+                  key: ValueKey('edit-preferences-${category.id}'),
+                  label: category.name,
+                  value: _preferenceCategoryStatus(
+                    draft,
+                    category,
+                  ).replaceFirst(' preferences set', ''),
+                  onTap: () => _openCategory(category),
                 ),
-              );
-              if (context.mounted && _editorCurrent(context, widget.owner)) {
-                widget.onChanged();
-              }
-            },
-          ),
+            ],
+          )
+        else
+          for (final (index, category) in categories.indexed)
+            _CategoryDoor(
+              key: ValueKey('edit-preferences-${category.id}'),
+              bottomGap: widget.plannedSpacing && index < categories.length - 1
+                  ? ZyraPreviewSpacing.cardToCard
+                  : 11,
+              label: category.name,
+              status: _preferenceCategoryStatus(draft, category),
+              toCheck:
+                  quickCheck?.countFor([
+                    ...quickCheck.setupQuestionsFor(category),
+                    ...draft.preferenceQuestions(category),
+                  ]) ??
+                  0,
+              onTap: () async {
+                if (!_editorCurrent(context, widget.owner)) return;
+                await Navigator.of(context).push<void>(
+                  MaterialPageRoute(
+                    builder: (_) => _PreferenceCategoryEditor(
+                      category: category,
+                      draft: draft,
+                      owner: widget.owner,
+                      quickCheck: quickCheck,
+                      onPreferenceChanged: widget.onPreferenceChanged,
+                    ),
+                  ),
+                );
+                if (context.mounted && _editorCurrent(context, widget.owner)) {
+                  widget.onChanged();
+                }
+              },
+            ),
       ],
     );
   }
@@ -1290,6 +1329,48 @@ class _PreferenceCategoryEditor extends StatefulWidget {
 }
 
 class _PreferenceCategoryEditorState extends State<_PreferenceCategoryEditor> {
+  Widget _plannedRows(List<OnboardingQuestion> questions, bool setup) =>
+      _PreferenceRowsCard(
+        key: ValueKey(
+          setup
+              ? 'partner_preferences_setup_card'
+              : 'partner_preferences_questions_card',
+        ),
+        children: [
+          for (final question in questions)
+            _PreferenceRow(
+              key: ValueKey('edit-lights-${question.responseKey}'),
+              label: question.prompt,
+              value: () {
+                final values = setup
+                    ? widget.quickCheck!.setup!.valuesFor(question)
+                    : widget.draft.valuesFor(question);
+                return values.isEmpty
+                    ? 'Not set'
+                    : '${values.length} of ${question.options.length}';
+              }(),
+              onTap: () async {
+                await _openPreferenceQuestion(
+                  context,
+                  widget.draft,
+                  question,
+                  widget.owner,
+                  widget.quickCheck,
+                  onPreferenceChanged: widget.onPreferenceChanged,
+                );
+                if (mounted && _editorCurrent(context, widget.owner)) {
+                  setState(() {});
+                }
+              },
+            ),
+        ],
+      );
+
+  Widget _plannedLabel(String text) => Padding(
+    padding: const EdgeInsets.fromLTRB(2, 2, 2, 8),
+    child: Text(text, style: ZyraText.label()),
+  );
+
   @override
   Widget build(BuildContext context) {
     final setupQuestions =
@@ -1301,6 +1382,41 @@ class _PreferenceCategoryEditorState extends State<_PreferenceCategoryEditor> {
     ];
     final scrollTitle =
         widget.onPreferenceChanged != null && _preferenceReadingLayout(context);
+    if (widget.owner?.preview == true) {
+      return _EditorScaffold(
+        title: widget.category.name,
+        owner: widget.owner,
+        scrollTitle: scrollTitle,
+        child: ListView(
+          physics: const ScrollPhysics(),
+          padding: const EdgeInsets.fromLTRB(20, 2, 20, 90),
+          children: [
+            if (scrollTitle) ...[
+              Semantics(
+                header: true,
+                child: ZyraDeveloperTitle(
+                  child: Text(
+                    widget.category.name,
+                    style: ZyraText.heading(size: 28),
+                  ),
+                ),
+              ),
+              const SizedBox(height: 16),
+            ],
+            if (setupQuestions.isNotEmpty) ...[
+              _plannedLabel('FROM YOUR PROFILE SET-UP'),
+              _plannedRows(setupQuestions, true),
+              const SizedBox(height: 14),
+              _plannedLabel('PARTNER PREFERENCES'),
+            ],
+            _plannedRows(
+              widget.draft.preferenceQuestions(widget.category),
+              false,
+            ),
+          ],
+        ),
+      );
+    }
     return _EditorScaffold(
       title: widget.category.name,
       owner: widget.owner,
@@ -1451,7 +1567,8 @@ class _PreferenceQuestionEditorState extends State<_PreferenceQuestionEditor> {
       widget.onPreferenceChanged != null && _preferenceReadingLayout(context);
 
   bool get _complete =>
-      (widget.quickCheck?.optionsFor(widget.question).isEmpty ?? true) &&
+      (widget.owner?.preview == true ||
+          (widget.quickCheck?.optionsFor(widget.question).isEmpty ?? true)) &&
       widget.question.options.every(_values.containsKey);
 
   void _publishPreferenceChange() {
@@ -1484,11 +1601,13 @@ class _PreferenceQuestionEditorState extends State<_PreferenceQuestionEditor> {
     try {
       await quickCheck.check(widget.question, option, light);
       if (widget.owner?.alive == false) return false;
-      if (!_setup) {
+      if (!_setup && widget.owner?.preview != true) {
         widget.draft.applyConfirmedPreference(widget.question, option, light);
       }
       if (!mounted || !_editorCurrent(context, widget.owner)) return false;
-      if (wasFlagged && quickCheck.optionsFor(widget.question).isEmpty) {
+      if (widget.owner?.preview != true &&
+          wasFlagged &&
+          quickCheck.optionsFor(widget.question).isEmpty) {
         final left = quickCheck.countForDraft(widget.draft);
         _message(
           left == 0 ? 'All checked. Thank you.' : 'Saved. $left left to check.',
@@ -1562,14 +1681,18 @@ class _PreferenceQuestionEditorState extends State<_PreferenceQuestionEditor> {
             hardRequirementSupported: widget.question.hardRequirementSupported,
             initialValues: _values,
             initialHardRequirement: _hard,
-            optionsToCheck:
-                widget.quickCheck?.optionsFor(widget.question) ?? const {},
-            missingOptions:
-                widget.quickCheck?.missingOptionsFor(widget.question) ??
-                const {},
+            optionsToCheck: widget.owner?.preview == true
+                ? const {}
+                : widget.quickCheck?.optionsFor(widget.question) ?? const {},
+            missingOptions: widget.owner?.preview == true
+                ? const {}
+                : widget.quickCheck?.missingOptionsFor(widget.question) ??
+                      const {},
             confirmEveryTap: _setup,
             confirming: _confirming,
-            onReconfirm: _reconfirm,
+            onReconfirm: widget.owner?.preview == true && !_setup
+                ? null
+                : _reconfirm,
             onChanged: (values) {
               if (mounted && _editorCurrent(context, widget.owner)) {
                 setState(() => _values = Map.from(values));
@@ -1746,6 +1869,109 @@ class _HardQuestionCard extends StatelessWidget {
               ),
             ),
         ],
+      ),
+    ),
+  );
+}
+
+/// LOCK30 V6: one Settings-style surface per list, with the count on the right.
+class _PreferenceRowsCard extends StatelessWidget {
+  const _PreferenceRowsCard({super.key, required this.children});
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) => ZyraFloatingSurface(
+    radius: ZyraCardMetrics.floatingRadius,
+    child: Container(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 2),
+      decoration: BoxDecoration(
+        color: ZyraColors.cardSurface,
+        borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
+        border: Border.all(color: ZyraColors.surfaceBorder),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (final (index, row) in children.indexed) ...[
+            if (index > 0)
+              Divider(height: 1, thickness: 1, color: ZyraColors.surfaceBorder),
+            row,
+          ],
+        ],
+      ),
+    ),
+  );
+}
+
+class _PreferenceRow extends StatelessWidget {
+  const _PreferenceRow({
+    super.key,
+    required this.label,
+    required this.value,
+    required this.onTap,
+  });
+  final String label, value;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) => Material(
+      color: Colors.transparent,
+      child: InkWell(
+        onTap: ZyraTapFeedback.onTap(context, onTap),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 13),
+          child:
+              box.maxWidth < 280 &&
+                  MediaQuery.textScalerOf(context).scale(14) > 20
+              ? Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Text(
+                      label,
+                      style: ZyraText.mainText().copyWith(height: 1.35),
+                    ),
+                    const SizedBox(height: 4),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.end,
+                      children: [
+                        Text(value, style: ZyraText.helper()),
+                        const SizedBox(width: 10),
+                        Icon(
+                          Icons.chevron_right,
+                          size: 18,
+                          color: ZyraColors.foreground.withValues(alpha: .3),
+                        ),
+                      ],
+                    ),
+                  ],
+                )
+              : Row(
+                  children: [
+                    Expanded(
+                      child: Text(
+                        label,
+                        style: ZyraText.mainText().copyWith(height: 1.35),
+                      ),
+                    ),
+                    const SizedBox(width: 10),
+                    ConstrainedBox(
+                      constraints: BoxConstraints(maxWidth: box.maxWidth * .4),
+                      child: Text(
+                        value,
+                        textAlign: TextAlign.right,
+                        style: ZyraText.helper(),
+                      ),
+                    ),
+                    const SizedBox(width: 10),
+                    Icon(
+                      Icons.chevron_right,
+                      size: 18,
+                      color: ZyraColors.foreground.withValues(alpha: .3),
+                    ),
+                  ],
+                ),
+        ),
       ),
     ),
   );
@@ -2111,6 +2337,7 @@ class _EditorScaffold extends StatelessWidget {
               ),
         child: SafeArea(
           top: preview,
+          bottom: !preview,
           child: preview
               ? Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,

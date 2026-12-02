@@ -1,0 +1,491 @@
+{
+  "text_files_scanned": 39,
+  "pngs": "Golden images separately hash/pixel reviewed, not decoded as prose",
+  "hits": [
+    {
+      "file": "README.md",
+      "line": 93,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "README.md",
+      "line": 98,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart",
+      "line": 1004,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3106,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11854,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11855,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "line": 248,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1631,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1655,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1656,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1660,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1661,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1664,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 2464,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 882,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 888,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 897,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 903,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1020,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1021,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1032,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1033,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1042,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1043,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 33,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1772,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1777,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1782,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1784,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1791,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "line": 318,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "line": 326,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "line": 613,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 707,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 746,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 748,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 775,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 827,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 952,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 1443,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 1911,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 2350,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 2456,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "line": 165,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "line": 203,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "line": 204,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "line": 205,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "line": 206,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 465,
+      "category": "money",
+      "unchanged_line_in_baseline": false,
+      "review": "Dart record positional selector ($1/$2), not a monetary amount; manually inspected"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 471,
+      "category": "money",
+      "unchanged_line_in_baseline": false,
+      "review": "Dart record positional selector ($1/$2), not a monetary amount; manually inspected"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 510,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 511,
+      "category": "money",
+      "unchanged_line_in_baseline": false,
+      "review": "Dart record positional selector ($1/$2), not a monetary amount; manually inspected"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 595,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 606,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 608,
+      "category": "money",
+      "unchanged_line_in_baseline": false,
+      "review": "Dart record positional selector ($1/$2), not a monetary amount; manually inspected"
+    },
+    {
+      "file": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 321,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 344,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 357,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/visual/line186_guardian_pages_test.dart",
+      "line": 77,
+      "category": "money",
+      "unchanged_line_in_baseline": false,
+      "review": "Dart record positional selector ($1/$2), not a monetary amount; manually inspected"
+    },
+    {
+      "file": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 275,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 282,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 284,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 319,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 321,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 368,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 435,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "line": 329,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "line": 333,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    },
+    {
+      "file": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "line": 344,
+      "category": "money",
+      "unchanged_line_in_baseline": true,
+      "review": "Retained baseline source/app display; no new private document or wording"
+    }
+  ],
+  "count": 69,
+  "reviewed_result": "PASS: baseline app/catalogue text retained; identifiers/record syntax only for added hits; no new private material, wording or secret"
+}

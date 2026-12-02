@@ -1,0 +1,876 @@
+{
+  "line": 186,
+  "generated_at": "2026-12-02T09:37:35.115756+00:00",
+  "primary_count": 17,
+  "primary_size": "430x932@3x",
+  "additional": "375x667 and23/17 text cap, all17pages",
+  "screens": [
+    {
+      "id": "dr14_guardian_tab__main_one_journey",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr14_guardian_tab__main_one_journey.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "de1936d3f03f212a9ab6f17fcbed8bdd73809299b26af40bb078527c5f6fba41"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr14_guardian_tab__main_one_journey.png",
+      "built_sha256": "0750279a14996a12d54bdb9cf55730e493ae994df8284437215b18f514d34ba0",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr14_guardian_tab__main_one_journey__master_left_build_right.png",
+      "pair_sha256": "bf895bd459232c50535e014b665435539f807becba8f043c64f865516116c2c7",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr14_guardian_tab__main_one_journey.png",
+          "sha256": "0750279a14996a12d54bdb9cf55730e493ae994df8284437215b18f514d34ba0",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr14_guardian_tab__main_one_journey_375_cap.png",
+          "sha256": "811d5fef12cc0c4b490976fcd73cbe46f97c28012d76e155c932033034cacdeb",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr14_guardian_tab__main_one_journey_375_normal.png",
+          "sha256": "a8a66286ffe6d36cd43ac08f06f3c9edd28eba5a47864758968ebf1a542afd0a",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr14_guardian_tab__main_one_journey_430_cap.png",
+          "sha256": "43e9483ad13b8cdaf3be04773600b6581e42f531dca956e85427270823fb834c",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "guardian/comparisons or guardian/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr15_guardian_tab__main_three_journeys",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr15_guardian_tab__main_three_journeys.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "6bac2dd6f826dfaafe5faeb3f07c1179f13ec3288bca3616958d2fa3f7a371aa"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr15_guardian_tab__main_three_journeys.png",
+      "built_sha256": "c492aa0ea9dfca242be3152615c1480af24b44bc53aaad80abf29cb84b38efa3",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr15_guardian_tab__main_three_journeys__master_left_build_right.png",
+      "pair_sha256": "d94403ddbd78ba334a9ff9f18a5f2f8e48ce1d3fc57beb8226dccebb070b156c",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr15_guardian_tab__main_three_journeys.png",
+          "sha256": "c492aa0ea9dfca242be3152615c1480af24b44bc53aaad80abf29cb84b38efa3",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr15_guardian_tab__main_three_journeys_375_cap.png",
+          "sha256": "811d5fef12cc0c4b490976fcd73cbe46f97c28012d76e155c932033034cacdeb",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr15_guardian_tab__main_three_journeys_375_normal.png",
+          "sha256": "06ebb534f9ef0913480d16c52bcf6c6c2428875a741b9d305971e931b4050207",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr15_guardian_tab__main_three_journeys_430_cap.png",
+          "sha256": "915214d6fe3170d340ed2637dafa5621d8c57318d45ff034cabac8f9bcef9406",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "guardian/comparisons or guardian/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr16_guardian_tab__add_card",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr16_guardian_tab__add_card.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "03f0456f82e91dc290c1b1d8ae0c36814c3e86684cd61251c6209fde5489558c"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr16_guardian_tab__add_card.png",
+      "built_sha256": "9bf48401310e9d84536a71a80e5659fc20f263ec22ec98726caa75cd37e20335",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr16_guardian_tab__add_card__master_left_build_right.png",
+      "pair_sha256": "4731a7a742b9a158f4b8a13e0ab0ebe75b7a276cb3245521183610e828e26c19",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr16_guardian_tab__add_card.png",
+          "sha256": "9bf48401310e9d84536a71a80e5659fc20f263ec22ec98726caa75cd37e20335",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr16_guardian_tab__add_card_375_cap.png",
+          "sha256": "d47604981ac27ac3ac705e8e901fc4fa3e21d9fe4ed2078e335ef13e54591159",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr16_guardian_tab__add_card_375_normal.png",
+          "sha256": "f1654cde4373017d7433878f4dd417e3c93e645888e9875ffc5d85d08d4b43c4",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr16_guardian_tab__add_card_430_cap.png",
+          "sha256": "fa19e042b9a355a8862fd18e5988595e7cae210f8a413d36de4595d972d42ac4",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "guardian/comparisons or guardian/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr17_seekers_tab__guardian_one",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr17_seekers_tab__guardian_one.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "8c1a2b985f07a80e69cbd3e581a36391a1ec392c13492973fcc31113084c8ee2"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr17_seekers_tab__guardian_one.png",
+      "built_sha256": "141b2fe8d11540cd4f01c5b0165557dc65c994e5cec1ddcc2d89321a7dd2c960",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr17_seekers_tab__guardian_one__master_left_build_right.png",
+      "pair_sha256": "fdd1979408ed897f9acdf17420c01cfe056cfa6e38264493f6c6b7a130bef0b2",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr17_seekers_tab__guardian_one.png",
+          "sha256": "141b2fe8d11540cd4f01c5b0165557dc65c994e5cec1ddcc2d89321a7dd2c960",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr17_seekers_tab__guardian_one_375_cap.png",
+          "sha256": "f1ed7d8f6dc5ba135dd117fca96231f8c48095f6e975cf8d62723d506ebd8110",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr17_seekers_tab__guardian_one_375_normal.png",
+          "sha256": "f70d89b9bb659a8ff5ece7f57c203fdbc0a393d5ab8edf2f08b1c004f1f35956",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr17_seekers_tab__guardian_one_430_cap.png",
+          "sha256": "3be4f78238f06fd0551f164fb9e8d029bf47a26494717a289affb4f546c8c7cf",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "guardian/comparisons or guardian/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr18_seekers_tab__guardian_basic",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr18_seekers_tab__guardian_basic.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "15daf357550237695f59c2983c98307d44ee28ae866c43315211f8a86cb632f8"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr18_seekers_tab__guardian_basic.png",
+      "built_sha256": "1abdf9bd05f2de754ab4a87bb7471291497aba31b6ef5d6d69f9eca22db900d7",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr18_seekers_tab__guardian_basic__master_left_build_right.png",
+      "pair_sha256": "ea9284b27c8bd8192341a37845eb3792ecf2b961cf854dcd02b921afe3cd91ed",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr18_seekers_tab__guardian_basic.png",
+          "sha256": "1abdf9bd05f2de754ab4a87bb7471291497aba31b6ef5d6d69f9eca22db900d7",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr18_seekers_tab__guardian_basic_375_cap.png",
+          "sha256": "f1ed7d8f6dc5ba135dd117fca96231f8c48095f6e975cf8d62723d506ebd8110",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr18_seekers_tab__guardian_basic_375_normal.png",
+          "sha256": "160b33df6d0e267676f9df5e608a5c4654a66e9e50996267697c027cd9332779",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/screens/dr18_seekers_tab__guardian_basic_430_cap.png",
+          "sha256": "a9cb211c721822c8946c2261e56644db98fc686c02ca71726cd6c64f03e05b6e",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "guardian/comparisons or guardian/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr19_my_zyra__seeker_one",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr19_my_zyra__seeker_one.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "298e6db88e7d2db99265f14943d867d3d7558a4d5f7367f83766243f3acbb22e"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr19_my_zyra__seeker_one.png",
+      "built_sha256": "d3187a35fce0b84a8925a34a267da56a1dbad29f63649006641567f2c264597a",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/comparisons/dr19_my_zyra__seeker_one.png",
+      "pair_sha256": "6ed0e0ba37b5fe8fbb7aeaeba19cfa45ebeba155e8bf7a96bb559284df0ff8f8",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr19_my_zyra__seeker_one.png",
+          "sha256": "d3187a35fce0b84a8925a34a267da56a1dbad29f63649006641567f2c264597a",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr19_my_zyra__seeker_one_375_cap.png",
+          "sha256": "6a8b06f5abdc00efc7d3f2f75fc0e0cfc4cee73499fa0f9756f0d96cd8fca692",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr19_my_zyra__seeker_one_375_normal.png",
+          "sha256": "31e93d9d468a6b9473f3aaa52c3afc60bf36b375927be67ded21daad439b6011",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr19_my_zyra__seeker_one_430_cap.png",
+          "sha256": "ddf8a69939278aba52384cd7282f4948a26756ffa84653b9ac54c88578108d93",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "root/comparisons or root/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr20_my_zyra__seeker_basic",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr20_my_zyra__seeker_basic.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "5eeeba156077fb54cf4361f9271f0da55b6f32acefbbb9de2330532a1803b5c6"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr20_my_zyra__seeker_basic.png",
+      "built_sha256": "db7712f11906f644b4b4c155bb9d338519a72bbf049e46b15c610073e14806f8",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/comparisons/dr20_my_zyra__seeker_basic.png",
+      "pair_sha256": "c204f7ba626c9f716277acf8e768b91512edbef14ad348259906454fc84f34a2",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr20_my_zyra__seeker_basic.png",
+          "sha256": "db7712f11906f644b4b4c155bb9d338519a72bbf049e46b15c610073e14806f8",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr20_my_zyra__seeker_basic_375_cap.png",
+          "sha256": "ec518827906780bb6e555c6a454d4105038a27d663a711cfa36e117d297af3dc",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr20_my_zyra__seeker_basic_375_normal.png",
+          "sha256": "b9e050d88fc9821f3219233a9b29fcb568a08341ad5bb9e6e5ca9c84be8b7569",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr20_my_zyra__seeker_basic_430_cap.png",
+          "sha256": "e86fa4eba47fb462ed580589513e5a6034cf2ac5c3f62ae8a50dbcfe8bbbcdc1",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "root/comparisons or root/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr21_signup__name",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr21_signup__name.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "2dd495488819df2547a32b34e0838bfce154ea7f0849216ba1b017800394ed30"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr21_signup__name.png",
+      "built_sha256": "984c9dc38e1a514388b3aae172410027a4aa9de7bbd2a893a6a76642f78193b6",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/comparisons/dr21_signup__name.png",
+      "pair_sha256": "5750397f5f2145a3bb6f70c24bd77734b8f4761cfa5e063f4ca1b99891ebb13f",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr21_375x667_text1.0000.png",
+          "sha256": "391c3f939d0b2daebf90b71e3485362e4233aefe0a4be52309c2a7b4717823b1",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr21_375x667_text1.3529.png",
+          "sha256": "02321ee06feafdaba00e58846fe79bca6183481d262b6932bed8dbd16dde0141",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr21_430x932_text1.3529.png",
+          "sha256": "13cab8c170a283e922737569b004ba481215501e0bf74334bfcf48120085c3e5",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr21_signup__name.png",
+          "sha256": "984c9dc38e1a514388b3aae172410027a4aa9de7bbd2a893a6a76642f78193b6",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "signup/comparisons or signup/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr22_signup__gender",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr22_signup__gender.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "0676ba7671b2e215e3ed1e5c59d7b76d094c89bb7143f2a03eaeead0530fa7d8"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr22_signup__gender.png",
+      "built_sha256": "1bc021c3952f12513e119f961524483aa3dc517207eb7b5541275760c14cf976",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/comparisons/dr22_signup__gender.png",
+      "pair_sha256": "adefb847b76630adf6af88cc5e2cf7fd23610de623d743d2eeabe723497ea525",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr22_375x667_text1.0000.png",
+          "sha256": "65b104f9b9b09f53fb27e78a2f4451e19046b065ff0d8f2af96230ae70fe96a6",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr22_375x667_text1.3529.png",
+          "sha256": "f3f995c5a8199ee4001afb3f21c00ebb67e9f25e194b2214775421329eaa56d8",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr22_430x932_text1.3529.png",
+          "sha256": "d1f585f85b595f9003467362f869ebb4a1368424ac96e77ba9aaef876eaba4b4",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr22_signup__gender.png",
+          "sha256": "1bc021c3952f12513e119f961524483aa3dc517207eb7b5541275760c14cf976",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "signup/comparisons or signup/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr23_signup__welcome",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr23_signup__welcome.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "1e245655b1c46db784612a5cf216277b1d0d21f38e1e9aa21bad2600a28c35ce"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr23_signup__welcome.png",
+      "built_sha256": "ea9dc3243d24861e5fc73aa52d0fcefe2e0c62049825e0a08910d8093050c414",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/comparisons/dr23_signup__welcome.png",
+      "pair_sha256": "9fadf77ae91af42e2323901e59789e39e71490f9fd7e94b1abe0f6699c9dc860",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr23_375x667_text1.0000.png",
+          "sha256": "a31be9c9066236abcce7da702a4efd93f58c072301842063a69b0bb0eae7e1bb",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr23_375x667_text1.3529.png",
+          "sha256": "99733ccdbf71a03bd718a1244b4d008c80f4ec03a185cee29df45f10da95be9c",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr23_430x932_text1.3529.png",
+          "sha256": "925e34a45cbe10fa63bbdf4aa8d0ef51bb7f2c9d432c6fed6bf68af768184294",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr23_signup__welcome.png",
+          "sha256": "ea9dc3243d24861e5fc73aa52d0fcefe2e0c62049825e0a08910d8093050c414",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "signup/comparisons or signup/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr24_signup__cant_sign_in",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr24_signup__cant_sign_in.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "cb795d8a698236439f96e084727d708f44fd6eb45fa484028f7dda1c0ea8340a"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr24_signup__cant_sign_in.png",
+      "built_sha256": "0f99fb379eb7f1e0860700a863efc0a913ed401b37feea27fd4821207221290d",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/comparisons/dr24_signup__cant_sign_in.png",
+      "pair_sha256": "98f17dc466b2c162dba5da3263be717830a811b945c1bbaa4ad5e37661f3e836",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr24_375x667_text1.0000.png",
+          "sha256": "09e075180b4ab75d80c3b0de9abcda75ecf5a89f3d90c64a37b59ff333c99102",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr24_375x667_text1.3529.png",
+          "sha256": "7e362d4f07690ba7f691b5d9c839d96ec2295936ad5d69a8448894e92a64bbba",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr24_430x932_text1.3529.png",
+          "sha256": "5481e2a8266f38de628f3fa079bc5ac2f609d7d079d7125acca49df193c39ebb",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr24_signup__cant_sign_in.png",
+          "sha256": "0f99fb379eb7f1e0860700a863efc0a913ed401b37feea27fd4821207221290d",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "signup/comparisons or signup/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr25_guardian__ended_journeys",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr25_guardian__ended_journeys.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "b99dea4c98dd704c630eb800c87630577b102587ed09133a1c973d82e8e7aaa8"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr25_guardian__ended_journeys.png",
+      "built_sha256": "197932fa378241fd70b18200514b7e383b92db27cb2815a9c58153feea9ef20d",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/comparisons/dr25_guardian__ended_journeys.png",
+      "pair_sha256": "5b8021e5246a428a02cab1f7df2e89ae06ab9386271a3b9d666c45f830ff0b97",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr25_guardian__ended_journeys.png",
+          "sha256": "197932fa378241fd70b18200514b7e383b92db27cb2815a9c58153feea9ef20d",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr25_guardian__ended_journeys_375_cap.png",
+          "sha256": "5b55bed4ac0ee76c70b57bb551fc1d574d0685ad6f5d01d75187292409ee45fa",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr25_guardian__ended_journeys_375_normal.png",
+          "sha256": "550f1e87bb1046c9ad0edaa0a134517b825613dca71a21e610768a9498edfc20",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr25_guardian__ended_journeys_430_cap.png",
+          "sha256": "3ac37beeb80bee547dbd653a83dcf2a36dec7343389d7b1b2a85f33794c376c4",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "root/comparisons or root/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr26_journey__no_journey",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr26_journey__no_journey.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "64b72bbffb0768aa23703a9f8ee515ff6b6ac922f6e78f4bf1ec818724500620"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr26_journey__no_journey.png",
+      "built_sha256": "a6605e29ff17574b7b4facbd3588ea7d31b17070a64157e01067e8a36b76d6c6",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/comparisons/dr26_journey__no_journey.png",
+      "pair_sha256": "81acf595f2e70cd7f1e2dd4e7b6f6f4d58320b8caf85c2ad34b5dd96954da9a1",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr26_journey__no_journey.png",
+          "sha256": "a6605e29ff17574b7b4facbd3588ea7d31b17070a64157e01067e8a36b76d6c6",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr26_journey__no_journey_375_cap.png",
+          "sha256": "9eebe12428d35565ca7f611740b740c783ed9fd97d8c5315ce20ac3935db9840",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr26_journey__no_journey_375_normal.png",
+          "sha256": "e024ee1a13fa077f3e6660884426453c65086cdace60295d78409a456bd96de3",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/root/screens/dr26_journey__no_journey_430_cap.png",
+          "sha256": "6a3f2512bd5698a75dc67de0523fbadae8a76cd97fe30ca124fedbc9b9354580",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "root/comparisons or root/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr27_partner_preferences__main",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr27_partner_preferences__main.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "8d16d5f7b2b2649c5572fca4b561cac45659140cd4bdaac7de44b89736dee2a8"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr27_partner_preferences__main.png",
+      "built_sha256": "cf4acf6bcb4ad68409ead1383e36a6ccd8b0214ffacf52f75f58dfa01d736046",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/comparisons/dr27_partner_preferences__main__master_left_build_right.png",
+      "pair_sha256": "895bc4d7724571deea7c6ce35d560755f112d5bf44d9f26b3f1add30ae4faccc",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr27_partner_preferences__main.png",
+          "sha256": "cf4acf6bcb4ad68409ead1383e36a6ccd8b0214ffacf52f75f58dfa01d736046",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr27_partner_preferences__main__375x667_1.0.png",
+          "sha256": "13196882a9cef6be1607ab38e81f29aa41b4d068026952e61e75d44024759de5",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr27_partner_preferences__main__375x667_1.3529411764705883.png",
+          "sha256": "262d539d63c01e2606ec030edc6904a1f706a0b11137b128e016aec80b96edb7",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr27_partner_preferences__main__430x932_1.3529411764705883.png",
+          "sha256": "6beaa79a83d1de721c13429e8ff52671f54754d2c2f80f93a460d9418ff9ef40",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "preferences_edit/comparisons or preferences_edit/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr28_partner_preferences__area",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr28_partner_preferences__area.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "041d23a6613dea2fd1649a87e8c5951494707328e91c82d63d20fb3c534c4886"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr28_partner_preferences__area.png",
+      "built_sha256": "6ceb67cd1263d81ed1dba30e7d37e5b1ec4c697b1a9663489100c4890f02dc18",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/comparisons/dr28_partner_preferences__area__master_left_build_right.png",
+      "pair_sha256": "d945aefbf94195eb6b647953b4370f3a73b3ec517873f552ae5374ea072ecf63",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr28_partner_preferences__area.png",
+          "sha256": "6ceb67cd1263d81ed1dba30e7d37e5b1ec4c697b1a9663489100c4890f02dc18",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr28_partner_preferences__area__375x667_1.0.png",
+          "sha256": "b117a2830cec19864796c2bf3301a9d1f0ee91f8fef365b0e360c459496418c4",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr28_partner_preferences__area__375x667_1.3529411764705883.png",
+          "sha256": "c03fa8004a04ce1b92724cf32d4d707d5499b2d6471196bff342fc0e0fcf60ab",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr28_partner_preferences__area__430x932_1.3529411764705883.png",
+          "sha256": "7fd6c16131bbf7c1a0f6ff3d35a3e478283bae6988ad8761ee268f6784b859d2",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "preferences_edit/comparisons or preferences_edit/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr29_edit_profile__top",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr29_edit_profile__top.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "c387ffc7a2fe1cd798ff499ee022b069504a497a1d320620354e3ecedc8d2888"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr29_edit_profile__top.png",
+      "built_sha256": "4fdad46b1c82d2af635ed37a954021d760dbc9b2e3362115261bb54ef827ccdb",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/comparisons/dr29_edit_profile__top__master_left_build_right.png",
+      "pair_sha256": "3ac448a49f811349915bebcbf15502026d0ba14bebcbce6127261b9b17b9be50",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr29_edit_profile__top.png",
+          "sha256": "4fdad46b1c82d2af635ed37a954021d760dbc9b2e3362115261bb54ef827ccdb",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr29_edit_profile__top__375x667_1.0.png",
+          "sha256": "66cecf0ed4b9e42acb1e06a1047ddbfbd78696512ca9b18b2caa28e17825f755",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr29_edit_profile__top__375x667_1.3529411764705883.png",
+          "sha256": "33827c6ac6bc95d1640277aec8da10d3c814b6bb15854e1ab2e9690d251fe804",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr29_edit_profile__top__430x932_1.3529411764705883.png",
+          "sha256": "13d295c986bec762ef8c928431db56239095107f5714682e90e5e8e530ed880d",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "preferences_edit/comparisons or preferences_edit/PIXEL_COMPARISONS.json"
+    },
+    {
+      "id": "dr30_edit_profile__bottom",
+      "master": {
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr30_edit_profile__bottom.png",
+        "size": [
+          1290,
+          2796
+        ],
+        "sha256": "667fb64c9f8ce2986b3bf2084cfe9774d9c8ae1dfc91416d7f1b7850ff9e6301"
+      },
+      "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr30_edit_profile__bottom.png",
+      "built_sha256": "69475f212d478c0491b9ba90036d8a32114020718ea521f78b48dbd247410412",
+      "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/comparisons/dr30_edit_profile__bottom__master_left_build_right.png",
+      "pair_sha256": "4da52a62dc93d9925bc1a3c34206aaa6411216ae4194658b8361bc93a76a5f0b",
+      "variants": [
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr30_edit_profile__bottom.png",
+          "sha256": "69475f212d478c0491b9ba90036d8a32114020718ea521f78b48dbd247410412",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr30_edit_profile__bottom__375x667_1.0.png",
+          "sha256": "d05a395cb5a70851db37fcdd5bff9553ee365834c7a489b9e663be0a798a6c83",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr30_edit_profile__bottom__375x667_1.3529411764705883.png",
+          "sha256": "f780c2ac283fe7a5d77cd255d3b24040b5a4a09c1c01a791dc4c5ade77194fdd",
+          "physical_size": [
+            1125,
+            2001
+          ]
+        },
+        {
+          "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/preferences_edit/screens/dr30_edit_profile__bottom__430x932_1.3529411764705883.png",
+          "sha256": "445c9622129c6a8175403f40f48977c303c3a50a25e23aae2082a297c362eb02",
+          "physical_size": [
+            1290,
+            2796
+          ]
+        }
+      ],
+      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "comparison_record": "preferences_edit/comparisons or preferences_edit/PIXEL_COMPARISONS.json"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart
+00:00 +0: narrow two-times text keeps setup actions and bank reachable
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _HitTestableWidgetFinder:<Found 0 widgets with key
+[<'edit-preferences-digital_boundaries'>] (considering only hit-testable widgets with a RenderBox):
+[]>
+   Which: means none were found but one was expected
+Last preference area must remain tappable after scrolling: Rect.fromLTRB(37.0, 0.0, 283.0, 1166.0);
+viewport=Size(320.0, 284.0)
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart:311:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart line 311
+The test description was:
+  narrow two-times text keeps setup actions and bank reachable
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: narrow two-times text keeps setup actions and bank reachable [E]
+  Test failed. See exception logs above.
+  The test description was: narrow two-times text keeps setup actions and bank reachable
+  
+00:01 +0 -1: Some tests failed.
+
+Failing tests:
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart: narrow two-times text keeps setup actions and bank reachable

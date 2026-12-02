@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-02T09:40:50.433729+00:00",
+  "head": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "source_manifest_matches": true,
+  "no_file_over50MB": true,
+  "independent_reviews": [
+    "INDEPENDENT_REVIEW.json",
+    "TEST_PRESERVATION_REVIEW.json"
+  ],
+  "new_skips": 0,
+  "current_local_verification": "CURRENT_VERIFICATION.json",
+  "pending": "Q263 only; no route or threshold invented; bank independent approved completed pages"
+}

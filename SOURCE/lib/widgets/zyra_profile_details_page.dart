@@ -426,10 +426,24 @@ class ZyraProfileDetailsAvatar extends StatelessWidget {
 }
 
 class ZyraProfileFactTile extends StatelessWidget {
-  const ZyraProfileFactTile(this.fact, {super.key, required this.tileWidth});
+  const ZyraProfileFactTile(
+    this.fact, {
+    super.key,
+    required this.tileWidth,
+    this.guardianLayout = false,
+  });
 
   final (String, String) fact;
   final double tileWidth;
+  // LOCK52 §9: shared fact tiles retain their defaults on all other pages.
+  final bool guardianLayout;
+  EdgeInsets get _tilePadding => guardianLayout
+      ? const EdgeInsets.symmetric(horizontal: 16, vertical: 10)
+      : _padding;
+  double get _tileGap => guardianLayout ? 3 : _gap;
+  TextStyle get _tileValueStyle => guardianLayout
+      ? ZyraText.mainText().copyWith(letterSpacing: 0, height: 1.45)
+      : _valueStyle;
   static const _padding = EdgeInsets.symmetric(horizontal: 14, vertical: 12);
   static const _gap = 6.0;
 
@@ -441,15 +455,31 @@ class ZyraProfileFactTile extends StatelessWidget {
   static double heightFor(
     BuildContext context,
     (String, String) fact,
-    double width,
-  ) =>
-      _padding.vertical +
-      _gap +
-      zyraCardTextHeight(context, fact.$1, _labelStyle, _textWidth(width)) +
-      zyraCardTextHeight(context, fact.$2, _valueStyle, _textWidth(width));
+    double width, {
+    bool guardianLayout = false,
+  }) =>
+      (guardianLayout ? 20 : _padding.vertical) +
+      (guardianLayout ? 3 : _gap) +
+      zyraCardTextHeight(
+        context,
+        fact.$1,
+        _labelStyle,
+        _textWidth(width, guardianLayout),
+      ) +
+      zyraCardTextHeight(
+        context,
+        fact.$2,
+        guardianLayout
+            ? ZyraText.mainText().copyWith(letterSpacing: 0, height: 1.45)
+            : _valueStyle,
+        _textWidth(width, guardianLayout),
+      );
 
-  static double _textWidth(double tileWidth) =>
-      math.max(1.0, tileWidth - _padding.horizontal - 2);
+  static double _textWidth(double tileWidth, [bool guardianLayout = false]) =>
+      math.max(
+        1.0,
+        tileWidth - (guardianLayout ? 32 : _padding.horizontal) - 2,
+      );
 
   static TextStyle _resolvedStyle(BuildContext context, TextStyle style) {
     final effective = DefaultTextStyle.of(context).style.merge(style);
@@ -471,13 +501,14 @@ class ZyraProfileFactTile extends StatelessWidget {
   static bool needsFullWidth(
     BuildContext context,
     (String, String) fact,
-    double tileWidth,
-  ) {
+    double tileWidth, {
+    bool guardianLayout = false,
+  }) {
     final painter = _painter(context);
     try {
       for (final (text, style) in [
         (fact.$1, _labelStyle),
-        (fact.$2, _valueStyle),
+        (fact.$2, guardianLayout ? ZyraText.mainText() : _valueStyle),
       ]) {
         for (final word in text.split(RegExp(r'\s+'))) {
           painter.text = TextSpan(
@@ -485,7 +516,9 @@ class ZyraProfileFactTile extends StatelessWidget {
             style: _resolvedStyle(context, style),
           );
           painter.layout();
-          if (painter.width > _textWidth(tileWidth)) return true;
+          if (painter.width > _textWidth(tileWidth, guardianLayout)) {
+            return true;
+          }
         }
       }
       return false;
@@ -500,9 +533,10 @@ class ZyraProfileFactTile extends StatelessWidget {
     BuildContext context,
     String text,
     TextStyle style,
-    double tileWidth,
-  ) {
-    final width = _textWidth(tileWidth);
+    double tileWidth, {
+    bool guardianLayout = false,
+  }) {
+    final width = _textWidth(tileWidth, guardianLayout);
     final effective = _resolvedStyle(context, style);
     final painter = _painter(context);
     try {
@@ -539,7 +573,13 @@ class ZyraProfileFactTile extends StatelessWidget {
   }
 
   Text _text(BuildContext context, String value, TextStyle style) {
-    final wrapped = _wholeWords(context, value, style, tileWidth);
+    final wrapped = _wholeWords(
+      context,
+      value,
+      style,
+      tileWidth,
+      guardianLayout: guardianLayout,
+    );
     return Text(
       wrapped.text,
       semanticsLabel: wrapped.explicitLines ? value : null,
@@ -553,7 +593,7 @@ class ZyraProfileFactTile extends StatelessWidget {
   Widget build(BuildContext context) => MergeSemantics(
     child: Container(
       key: ValueKey('profile-detail-tile-${fact.$1}'),
-      padding: _padding,
+      padding: _tilePadding,
       decoration: BoxDecoration(
         color: ZyraColors.cardSurface,
         borderRadius: BorderRadius.circular(16),
@@ -564,8 +604,8 @@ class ZyraProfileFactTile extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           _text(context, fact.$1, _labelStyle),
-          const SizedBox(height: _gap),
-          _text(context, fact.$2, _valueStyle),
+          SizedBox(height: _tileGap),
+          _text(context, fact.$2, _tileValueStyle),
         ],
       ),
     ),

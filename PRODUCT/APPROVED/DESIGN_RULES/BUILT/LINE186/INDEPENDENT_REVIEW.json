@@ -1,0 +1,88 @@
+{
+  "line": 186,
+  "oa": "OA-ZYRA-422",
+  "timestamp": "2026-12-02T09:30:03.309812+00:00",
+  "reviewer": "Independent signup_pages agent; reviewed other-owner source only",
+  "verdict": "No unresolved implementation defect found in the reviewed other-owner source. IR186-1 was fixed and its focused regression passed. Visual differences remain explicit; this is not Founder approval or a master MATCH.",
+  "independence": "Reviewer implemented signup presenter/tests; parent separately reviews that scope. This review covers Guardian, preferences, Edit profile, My ZYRA, empty Journey, sample family and associated tests.",
+  "reviewed_files": {
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "d39a7e170f538f658b4a6a783cc15838f544d032139c89c5c9a860fb85d5924e",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart": "2373f5f16cf619cd0937932db40eea3e4d4c3601811fbcb3d8770ab24515d9e8",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart": "690e837f474f789b71be0ddc00417a6c87b30633a64687b7fe346509fa9369da",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_seeker.dart": "b7baa4fec2d03984c2f2765ef3ef0583e3224537735995e4d82565c77bbb226d",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart": "e31227d8ed402d30b7c6dd08504066436e9f2f7e469c47c54a5dbd1f9a9f8af2",
+    "SOURCE/lib/widgets/zyra_guardian_add_card.dart": "be932d6de774a9613fd6c88b7192471531adc47013ff05b04a72d67127c053ad",
+    "SOURCE/lib/widgets/zyra_profile_details_page.dart": "8dfb69376a96af168fcd41ce0ae8125993ef90c4131eb953dfe500fa4b70ae18",
+    "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart": "4a94d3fed1a5387c3ee29380538d0f4cb15e6f7738a19928d08932807e644aa6",
+    "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart": "53262343b5d9f6a5d9d7b8743a20fcbd8abd80c5efe05e9922c1064bd6ccd4fa",
+    "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart": "adfb500a1ab57413f95462b0924a934cf8099b94ce81daa320bce9012599a7e7",
+    "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart": "1e1464001e9b1de03c3643139523e55bebcfab0e251d4bfd8e413977e7d1a62e",
+    "SOURCE/lib/widgets/zyra_focus_dashboard.dart": "c86116c4a6711bad9900b1ed6477a0ad653d223df4ef7881e7638a4e0168c828",
+    "SOURCE/lib/dev/zyra_one_journey_tab.dart": "416446a19c3019b7f6b0bf36c429576d17f4f216c97c8ba93f00fd45b5cd8b11",
+    "SOURCE/lib/dev/zyra_request_account_session.dart": "077db94e0e5979729c77aaf116acc9f302283dcc70abb3cc7a44237cd885e147",
+    "SOURCE/lib/dev/zyra_view_request_draft_model.dart": "50977fb58c18f4e8502b9e830cc0ef5e1d90fdb8d2ee2b93e6eab5f0114d8d53",
+    "SOURCE/test/visual/line186_guardian_pages_test.dart": "acc91e23a57b4fdcf3086a11606cf2a04564e5ca507936864a55ec24c4023b12",
+    "SOURCE/test/visual/line186_preferences_edit_test.dart": "7b799a3a6ec50eba8424a077848cddcc634455581f7adbbf98b963d5589a1235",
+    "SOURCE/test/visual/line186_focus_journey_capture_test.dart": "77af85439d1610406de25340c0da40461ccf8c88077d62a5dfb3c93a46b53d77",
+    "SOURCE/test/visual/line92_preference_quick_check_test.dart": "9b26fffaedbe96c86837f4b83cfc3f10a84ef2a9d50e4ef5b7052f7bab986227",
+    "SOURCE/test/visual/line92_result_quick_check_test.dart": "e7dff01b1ffb42473a7c4e694e462dc6c9b478f2bd0b223bb52eef604b1935a7",
+    "SOURCE/test/visual/lock35_guardian_seekers_test.dart": "3924a57ef6179bdf160057c9b1c2c29bb42bec89551c1f4ed20901c4e6e12293",
+    "SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart": "e68963d18d8e9742b7fd51d4d082a4a8a1d0812b4fdda06e1e48a8bc906991d8",
+    "SOURCE/test/guardian_card_interaction_test.dart": "b08dd3387796b24888cfa1fe0377dfbb3a1b4ee4de0b414d24b23561a24afa7e"
+  },
+  "findings": [
+    {
+      "id": "IR186-1",
+      "priority": 2,
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 9583,
+      "issue": "New Guardian header initially used _circleAttention(circle).length, dropping still-unread messages suppressed from attention while muted. Existing Circle-button unread semantics retain these messages.",
+      "resolution": "Root uses fresh(), verified selected-Seeker guard, and the existing _currentCircleUnreadCount getter. No new unread ledger or permission path.",
+      "status": "RESOLVED",
+      "source_verified": "circleUnreadFor at9583\u20139592 re-read after fix.",
+      "regression": "SOURCE/test/visual/line186_guardian_pages_test.dart:180 \u2014 LINE186 whole-Circle mute suppresses attention while header keeps unread count; two real arrivals remain unread with2suppressed attention keys, badge2\u2192Yusuf0\u2192Adam2.",
+      "test_evidence": "guardian/unread_final.log \u2014 existing line103_circle_unread_and_mute plus new Guardian suite:20PASS/0FAIL."
+    }
+  ],
+  "guardian_review": [
+    "Actual selected-Seeker header dispatch checks current owner/route, selected index, verification and Circle data; Invite disables its Circle button, and _revision/track guards reject stale card/header callbacks.",
+    "The Basic Journey Chat mark is display-only and dashed/locked; Guardian row taps route to a permitted Journey, never change a grant. Existing can-send checks remain on Circle reader.",
+    "Main summary is Always shared; Additional uses shared history only. Role page removes exactly the Circle row. Authorization and g11/g12 exact-Mac mechanisms remain in scope without threshold/skip changes.",
+    "Seeker before-verification Guardian presenter receives no people and retains verify-first Add routing; new Guardian unread callback returns0 for unverified views. No new service, server, signing or authentication integration."
+  ],
+  "preferences_review": [
+    "Visible counterpart bank/valuesFor/options and totals are unchanged:320male fixture, women variant q26, q39hidden for male. Hidden saved variant values remain untouched.",
+    "New list surfaces invoke the same guarded category/question routes. Preview only suppresses Quick check UI and Chapter3reconfirmation callback/marks; ordinary preference saves still save all options/hard choices.",
+    "Chapter2setup lights retain setup-key writes through existing local confirmPreferenceLight path; this path updates _setupLights and never adds canonicalAmberOptions. Existing non-preview services/state remain.",
+    "No result/scoring or payment source changes; legacy real-app result Quick check tests are byte-unchanged because those preserved routes remain used outside this preview scope."
+  ],
+  "edit_review": [
+    "One Seeker Edit profile page; existing action/restore guards reject Guardian Edit. No YOUR ANSWERS added. Identity rows remain locked Male/Female.",
+    "Photos help has no maxLines or ellipsis and wraps in Settings row; new subtitle parameters preserve defaults for other consumers.",
+    "Filters Partner preferences route is the retained trafficLights leaf; scoped sample father surname changed without changing other sample identities or IDs."
+  ],
+  "root_review": [
+    "Seeker greeting passed into shared dashboard for every state/plan; tileColumns2 applies row geometry while existing actions/whole-page swipes remain.",
+    "No Journey change wraps the existing empty content in the existing free-place dashed surface; no new Begin Journey or Connect state.",
+    "Guardian Ended history uses existing Main/shared guards and first names/dates-only rows. The generated full pair shows full nav; earlier multi-image view truncation was not an app finding. Root adds bounds/hit proof."
+  ],
+  "unchanged_contract_files": {
+    "count": 73,
+    "changed": [],
+    "scope": "All baseline SOURCE/lib/data and SOURCE/lib/services paths; line92_result Quick check test; scorer test."
+  },
+  "visual_review": {
+    "result": "DIFFERENCES recorded, no MATCH/no golden refreshed by this reviewer",
+    "root_comparisons": "root/PIXEL_COMPARISONS.json and4master-left/build-right PNGs",
+    "signup_comparisons": "signup/PIXEL_COMPARISONS.json and4pairs",
+    "master_hashes_changed_since_baseline": [],
+    "notes": [
+      "dr19/20different activity fixture yields1item/no dots vs master2items; Notifications-off chip absent and count1vs2. Existing shared Helper13 wraps tile names where master11.5fit on1line.",
+      "dr25single authorized Adam&Sara Dec1row vs masterZainab/Hana dated2rows; title ink x1ptleft,yunchanged. Full nav visible in pair.",
+      "dr26retained empty-state icon ring96 vs master64 and shared headline24 vs22; message wraps differently, wrapper top about2ptlower. Scope explicitly preserves existing scale and changes dashed placement only.",
+      "Shared line185 surfaces/shadows/glyphs differ from prototype pixels; whole-image exact differences are measured, not used as acceptance thresholds."
+    ]
+  },
+  "open_design_question": "Q263 remains the parent-owned batched question for missing returning-member entry and dr21counter threshold. This review does not approve an invented route or counter change.",
+  "additional_tests_run": "None for independent review; inspected named existing/focused final logs. Signup own56PASS/0FAIL is separate verification."
+}

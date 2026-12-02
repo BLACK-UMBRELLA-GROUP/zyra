@@ -1,0 +1,222 @@
+{
+  "line": 186,
+  "oa": "OA-ZYRA-422",
+  "completed_scope": "Guardian, Seekers, role page presentations and affected tests; root owns shell integrations and final review/publication",
+  "authority": [
+    "DOC-ZYRA-0566 current 2Dec",
+    "LOCK52 DESIGN_RULES V4 sections9\u201313",
+    "GUARDIAN_CARD V16",
+    "GUARDIAN_SEEKERS V4",
+    "GUARDIAN_TABS V11",
+    "Q258 current ANSWERED with DR-ZYRA-440 superseding old(1)",
+    "Q260 exact golden contract"
+  ],
+  "implemented": [
+    "Flat Main and Add cards, only plus/One monogram circles retain gold outlines; Add counted in dots.",
+    "112 badge/photo, full name, ONE, gold Main/grey Additional status, exact scoped14pt tiles via optional shared tile parameters; all other tile defaults retained.",
+    "Natural occupied Journey rows and aggregated free places; Guardian Basic dashed Chat lock and read-only marks, Main Past summaries always shared.",
+    "Header Circle uses selected real Seeker, unread badge, disabled/no badge on Invite, stale handlers denied; root integrates verified/linked/selected authority and real unread semantics.",
+    "Only Circle row/divider removed from role page; retained features exact by approved golden comparison.",
+    "Invited default compact card no-scroll repaired using measured header allocation and allowed60pt minimum; larger-text scrolling retained.",
+    "Existing state, mutation, menu/confirm, paid/Basic/privacy, Circle mute/read and compact assertions preserved through authorized UI entry migrations."
+  ],
+  "files": [
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart",
+      "sha256": "2373f5f16cf619cd0937932db40eea3e4d4c3601811fbcb3d8770ab24515d9e8",
+      "bytes": 60488
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seeker.dart",
+      "sha256": "b7baa4fec2d03984c2f2765ef3ef0583e3224537735995e4d82565c77bbb226d",
+      "bytes": 9054
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "sha256": "690e837f474f789b71be0ddc00417a6c87b30633a64687b7fe346509fa9369da",
+      "bytes": 22687
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "sha256": "e31227d8ed402d30b7c6dd08504066436e9f2f7e469c47c54a5dbd1f9a9f8af2",
+      "bytes": 95900
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_guardian_add_card.dart",
+      "sha256": "be932d6de774a9613fd6c88b7192471531adc47013ff05b04a72d67127c053ad",
+      "bytes": 7701
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "sha256": "8dfb69376a96af168fcd41ce0ae8125993ef90c4131eb953dfe500fa4b70ae18",
+      "bytes": 25951
+    },
+    {
+      "path": "SOURCE/test/guardian_card_interaction_test.dart",
+      "sha256": "b08dd3387796b24888cfa1fe0377dfbb3a1b4ee4de0b414d24b23561a24afa7e",
+      "bytes": 57896
+    },
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "sha256": "341ac3d532ea34417aca74e8d31e4d0e725f088405e9f9c3b4c00dc39dd31517",
+      "bytes": 17767
+    },
+    {
+      "path": "SOURCE/test/visual/basic_plans_capture_test.dart",
+      "sha256": "94de7231878de6fdcd421bdc51b5ca75e24db34b4ba619fe560517aa13c86901",
+      "bytes": 22902
+    },
+    {
+      "path": "SOURCE/test/visual/line101_guardian_card_visual_test.dart",
+      "sha256": "3e55e0332bc6e97927cb6613e569d3c93cd77497283523779e5ac9ba9d2f0691",
+      "bytes": 8744
+    },
+    {
+      "path": "SOURCE/test/visual/line103_circle_unread_and_mute_test.dart",
+      "sha256": "c3f6bf50b721af863bbdc0edc1e7db36c51f67ca0bb6e12c70be4e90ac7f5e09",
+      "bytes": 24806
+    },
+    {
+      "path": "SOURCE/test/visual/line156_guardian_cards_circle_test.dart",
+      "sha256": "f8cc5a1ab2ce826069a0f43dc78c3759409cfcb6db7b67752c69a8c5ce7974bd",
+      "bytes": 10814
+    },
+    {
+      "path": "SOURCE/test/visual/line157_circle_test.dart",
+      "sha256": "77c61f83e474db01331b549ba1f3cd97f642b8dc6f480cdbab2dc963a138fbde",
+      "bytes": 15179
+    },
+    {
+      "path": "SOURCE/test/visual/line157_compact_cards_test.dart",
+      "sha256": "d60748044e3bf8fea2f4211a958748ddd61e3baf891ef0ebbb82c696939fb369",
+      "bytes": 8223
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "sha256": "275fa28b780ad8a54b0ca2469da101058ac24d8226b30fa76fcb7501cc459f54",
+      "bytes": 17942
+    },
+    {
+      "path": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "sha256": "3924a57ef6179bdf160057c9b1c2c29bb42bec89551c1f4ed20901c4e6e12293",
+      "bytes": 11407
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart",
+      "sha256": "21a1fda1d62269a727e887487a831a98d7fade48fbd4f90b3ff00c7affe02ddc",
+      "bytes": 20461
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart",
+      "sha256": "e68963d18d8e9742b7fd51d4d082a4a8a1d0812b4fdda06e1e48a8bc906991d8",
+      "bytes": 10680
+    },
+    {
+      "path": "SOURCE/test/visual/line186_guardian_pages_test.dart",
+      "sha256": "acc91e23a57b4fdcf3086a11606cf2a04564e5ca507936864a55ec24c4023b12",
+      "bytes": 16868
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "sha256": "e6e46b1f79790ac519e2ff5f97534775e4569ca8fe14eebe820d75bf66c4b67c",
+      "bytes": 82816
+    },
+    {
+      "path": "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png",
+      "sha256": "09736ff40188505e42921b72584ad00bfc9d08f239daaefae08419805df30794",
+      "bytes": 81080
+    },
+    {
+      "path": "SOURCE/test/visual/approved/manifest.json",
+      "sha256": "7e6e11e19b6eb00dbe959c5139b2adeb35a58ca343b1a5fcba10acfc107b2237",
+      "bytes": 193921
+    },
+    {
+      "path": "SYSTEM/tools/ui_gate/BASELINES/manifest.json",
+      "sha256": "d74a14525b971f7654dea467709802c070d532b88b077deec90e6697a278bde2",
+      "bytes": 193950
+    }
+  ],
+  "checks": {
+    "focused_6_files": {
+      "pass": 136,
+      "fail": 0,
+      "log": "focused.log"
+    },
+    "relevant_full_4_files_after_invitation_and_Circle_fix": {
+      "pass": 42,
+      "fail": 0,
+      "log": "final_regression.log"
+    },
+    "latest_muted_header_and_line103": {
+      "pass": 20,
+      "fail": 0,
+      "log": "unread_final.log",
+      "coverage": "real arrival while whole Circle muted; visible count2 with exact suppressed-attention set; selected switch isolation and consumed reads; all430/375 default/cap layouts and strict text audits"
+    },
+    "existing_exact_Mac_g11_g12": {
+      "pass": 8,
+      "fail": 0,
+      "log": "golden_exact.log"
+    },
+    "extra_affected_lock19_lock8": {
+      "pass": 19,
+      "fail": 0,
+      "log": "affected_final.log"
+    },
+    "guardian_shell_line101": {
+      "pass": 26,
+      "fail": 0,
+      "log": "affected.log (2 later fixed lock19/lock8 old assumptions shown in earlier run; see final replay)"
+    },
+    "basicPlans": "five existing capture-gated skips unchanged; changed route key only",
+    "analyzer": "No issues found; final_analyze.log",
+    "diff_check": "pass for all delegated tracked source/test changes"
+  },
+  "captures": {
+    "count": 20,
+    "manifest": "CAPTURE_MANIFEST.json",
+    "normal": "all5 primary1290x2796 @3x",
+    "additional": "each5 at430 cap23/17;375x667 default/cap",
+    "comparisons": [
+      {
+        "master": "dr14_guardian_tab__main_one_journey",
+        "result": "DIFFERENT",
+        "different_pixel_fraction": 0.938367379756241,
+        "record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr14_guardian_tab__main_one_journey.json"
+      },
+      {
+        "master": "dr15_guardian_tab__main_three_journeys",
+        "result": "DIFFERENT",
+        "different_pixel_fraction": 0.937395892249171,
+        "record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr15_guardian_tab__main_three_journeys.json"
+      },
+      {
+        "master": "dr16_guardian_tab__add_card",
+        "result": "DIFFERENT",
+        "different_pixel_fraction": 0.9197058921382706,
+        "record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr16_guardian_tab__add_card.json"
+      },
+      {
+        "master": "dr17_seekers_tab__guardian_one",
+        "result": "DIFFERENT",
+        "different_pixel_fraction": 0.9172835501436161,
+        "record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr17_seekers_tab__guardian_one.json"
+      },
+      {
+        "master": "dr18_seekers_tab__guardian_basic",
+        "result": "DIFFERENT",
+        "different_pixel_fraction": 0.9172860454026239,
+        "record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr18_seekers_tab__guardian_basic.json"
+      }
+    ],
+    "golden_refreshed_only": [
+      "g11_seeker__adam_main",
+      "g12_seeker__yusuf_additional"
+    ],
+    "Q260_record": "golden_review/Q260_COMPARISON.json",
+    "independent_root_review": "Root viewed both before-left/after-right and verified zero changed pixels outside authorized removed Circle row/divider before refresh"
+  },
+  "limitations": "Primary dr PNGs differ from HTML master pixels, all differences recorded with exact metrics and actual text/geometry; no dr golden refresh. Stage/unread fixture differences are explicitly recorded. Root handles overall design review and task disposition. No server, native, dependency, live or production work.",
+  "timestamp": "2026-12-02T09:29:13.143235+00:00"
+}

@@ -1,0 +1,720 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: LINE186 Guardian cards and Add 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: 'invite'
+  Actual: 'guardian_invite'
+   Which: is different.
+          Expected: invite
+            Actual: guardian_i ...
+                    ^
+           Differ at offset 0
+Capture route must be genuinely open
+
+When the exception was thrown, this was the stack:
+#4      BaselineHarness.assertPage (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart:1068:35)
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart:105:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart line 1068
+The test description was:
+  LINE186 Guardian cards and Add
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -1: LINE186 Guardian cards and Add  [E]
+  Test failed. See exception logs above.
+  The test description was: LINE186 Guardian cards and Add 
+  
+00:03 +0 -1: LINE186 Seekers One 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: [
+            {
+              'text': 'View',
+              'font_size': 13.0,
+              'rendered_size': 13.0,
+              'weight': 400,
+              'source_ink': '#ff845f24',
+              'parent_opacity': 1.0,
+              'initials': false,
+              'contrast': 4.4539755434373305,
+              'required_contrast': 4.5,
+              'contrast_pass': false,
+              'weight_pass': true,
+              'opacity_pass': true,
+              'sample': {
+                'x': 283,
+                'y': 677,
+                'background': '#ffece1ce',
+                'nominal_ink': '#ff845f24',
+                'background_alpha': 255,
+                'original_alpha': 255,
+                'solid_alpha': 255,
+                'original_glyph_delta': 124,
+                'opaque_patch_transmission': 255
+              },
+              'widget_path': [
+                'Text',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox',
+                'Container',
+                'CustomPaint',
+                'Row',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox'
+              ]
+            },
+            {
+              'text': 'Chat',
+              'font_size': 13.0,
+              'rendered_size': 13.0,
+              'weight': 400,
+              'source_ink': '#ff845f24',
+              'parent_opacity': 1.0,
+              'initials': false,
+              'contrast': 4.4539755434373305,
+              'required_contrast': 4.5,
+              'contrast_pass': false,
+              'weight_pass': true,
+              'opacity_pass': true,
+              'sample': {
+                'x': 352,
+                'y': 677,
+                'background': '#ffece1ce',
+                'nominal_ink': '#ff845f24',
+                'background_alpha': 255,
+                'original_alpha': 255,
+                'solid_alpha': 255,
+                'original_glyph_delta': 1,
+                'opaque_patch_transmission': 255
+              },
+              'widget_path': [
+                'Text',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox',
+                'Container',
+                'CustomPaint',
+                'Row',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox'
+              ]
+            }
+          ]
+seekers_one: [{text: View, font_size: 13.0, rendered_size: 13.0, weight: 400, source_ink: #ff845f24,
+parent_opacity: 1.0, initials: false, contrast: 4.4539755434373305, required_contrast: 4.5,
+contrast_pass: false, weight_pass: true, opacity_pass: true, sample: {x: 283, y: 677, background:
+#ffece1ce, nominal_ink: #ff845f24, background_alpha: 255, original_alpha: 255, solid_alpha: 255,
+original_glyph_delta: 124, opaque_patch_transmission: 255}, widget_path: [Text, Row, Padding,
+DecoratedBox, ConstrainedBox, Container, CustomPaint, Row, Row, Padding, DecoratedBox,
+ConstrainedBox]}, {text: Chat, font_size: 13.0, rendered_size: 13.0, weight: 400, source_ink:
+#ff845f24, parent_opacity: 1.0, initials: false, contrast: 4.4539755434373305, required_contrast:
+4.5, contrast_pass: false, weight_pass: true, opacity_pass: true, sample: {x: 352, y: 677,
+background: #ffece1ce, nominal_ink: #ff845f24, background_alpha: 255, original_alpha: 255,
+solid_alpha: 255, original_glyph_delta: 1, opaque_patch_transmission: 255}, widget_path: [Text, Row,
+Padding, DecoratedBox, ConstrainedBox, Container, CustomPaint, Row, Row, Padding, DecoratedBox,
+ConstrainedBox]}]
+
+When the exception was thrown, this was the stack:
+#4      line156Audit (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart:79:5)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart:139:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart line 79
+The test description was:
+  LINE186 Seekers One
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -2: LINE186 Seekers One  [E]
+  Test failed. See exception logs above.
+  The test description was: LINE186 Seekers One 
+  
+00:05 +0 -2: LINE186 Seekers Basic 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: [
+            {
+              'text': 'View',
+              'font_size': 13.0,
+              'rendered_size': 13.0,
+              'weight': 400,
+              'source_ink': '#ff845f24',
+              'parent_opacity': 1.0,
+              'initials': false,
+              'contrast': 4.4539755434373305,
+              'required_contrast': 4.5,
+              'contrast_pass': false,
+              'weight_pass': true,
+              'opacity_pass': true,
+              'sample': {
+                'x': 285,
+                'y': 677,
+                'background': '#ffece1ce',
+                'nominal_ink': '#ff845f24',
+                'background_alpha': 255,
+                'original_alpha': 255,
+                'solid_alpha': 255,
+                'original_glyph_delta': 124,
+                'opaque_patch_transmission': 255
+              },
+              'widget_path': [
+                'Text',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox',
+                'Container',
+                'CustomPaint',
+                'Row',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox'
+              ]
+            }
+          ]
+seekers_basic: [{text: View, font_size: 13.0, rendered_size: 13.0, weight: 400, source_ink:
+#ff845f24, parent_opacity: 1.0, initials: false, contrast: 4.4539755434373305, required_contrast:
+4.5, contrast_pass: false, weight_pass: true, opacity_pass: true, sample: {x: 285, y: 677,
+background: #ffece1ce, nominal_ink: #ff845f24, background_alpha: 255, original_alpha: 255,
+solid_alpha: 255, original_glyph_delta: 124, opaque_patch_transmission: 255}, widget_path: [Text,
+Row, Padding, DecoratedBox, ConstrainedBox, Container, CustomPaint, Row, Row, Padding, DecoratedBox,
+ConstrainedBox]}]
+
+When the exception was thrown, this was the stack:
+#4      line156Audit (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart:79:5)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart:139:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart line 79
+The test description was:
+  LINE186 Seekers Basic
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -3: LINE186 Seekers Basic  [E]
+  Test failed. See exception logs above.
+  The test description was: LINE186 Seekers Basic 
+  
+00:06 +0 -3: LINE186 Guardian cards and Add _430_cap
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: 'invite'
+  Actual: 'guardian_invite'
+   Which: is different.
+          Expected: invite
+            Actual: guardian_i ...
+                    ^
+           Differ at offset 0
+Capture route must be genuinely open
+
+When the exception was thrown, this was the stack:
+#4      BaselineHarness.assertPage (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart:1068:35)
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart:105:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart line 1068
+The test description was:
+  LINE186 Guardian cards and Add _430_cap
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +0 -4: LINE186 Guardian cards and Add _430_cap [E]
+  Test failed. See exception logs above.
+  The test description was: LINE186 Guardian cards and Add _430_cap
+  
+00:09 +0 -4: LINE186 Seekers One _430_cap
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: [
+            {
+              'text': 'View',
+              'font_size': 13.0,
+              'rendered_size': 17.58823529411765,
+              'weight': 400,
+              'source_ink': '#ff845f24',
+              'parent_opacity': 1.0,
+              'initials': false,
+              'contrast': 4.4566522615504605,
+              'required_contrast': 4.5,
+              'contrast_pass': false,
+              'weight_pass': true,
+              'opacity_pass': true,
+              'sample': {
+                'x': 264,
+                'y': 578,
+                'background': '#ffece1cf',
+                'nominal_ink': '#ff845f24',
+                'background_alpha': 255,
+                'original_alpha': 255,
+                'solid_alpha': 255,
+                'original_glyph_delta': 20,
+                'opaque_patch_transmission': 255
+              },
+              'widget_path': [
+                'Text',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox',
+                'Container',
+                'CustomPaint',
+                'Row',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox'
+              ]
+            },
+            {
+              'text': 'Chat',
+              'font_size': 13.0,
+              'rendered_size': 17.58823529411765,
+              'weight': 400,
+              'source_ink': '#ff845f24',
+              'parent_opacity': 1.0,
+              'initials': false,
+              'contrast': 4.4566522615504605,
+              'required_contrast': 4.5,
+              'contrast_pass': false,
+              'weight_pass': true,
+              'opacity_pass': true,
+              'sample': {
+                'x': 352,
+                'y': 578,
+                'background': '#ffece1cf',
+                'nominal_ink': '#ff845f24',
+                'background_alpha': 255,
+                'original_alpha': 255,
+                'solid_alpha': 255,
+                'original_glyph_delta': 52,
+                'opaque_patch_transmission': 255
+              },
+              'widget_path': [
+                'Text',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox',
+                'Container',
+                'CustomPaint',
+                'Row',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox'
+              ]
+            }
+          ]
+seekers_one_430_cap: [{text: View, font_size: 13.0, rendered_size: 17.58823529411765, weight: 400,
+source_ink: #ff845f24, parent_opacity: 1.0, initials: false, contrast: 4.4566522615504605,
+required_contrast: 4.5, contrast_pass: false, weight_pass: true, opacity_pass: true, sample: {x:
+264, y: 578, background: #ffece1cf, nominal_ink: #ff845f24, background_alpha: 255, original_alpha:
+255, solid_alpha: 255, original_glyph_delta: 20, opaque_patch_transmission: 255}, widget_path:
+[Text, Row, Padding, DecoratedBox, ConstrainedBox, Container, CustomPaint, Row, Row, Padding,
+DecoratedBox, ConstrainedBox]}, {text: Chat, font_size: 13.0, rendered_size: 17.58823529411765,
+weight: 400, source_ink: #ff845f24, parent_opacity: 1.0, initials: false, contrast:
+4.4566522615504605, required_contrast: 4.5, contrast_pass: false, weight_pass: true, opacity_pass:
+true, sample: {x: 352, y: 578, background: #ffece1cf, nominal_ink: #ff845f24, background_alpha: 255,
+original_alpha: 255, solid_alpha: 255, original_glyph_delta: 52, opaque_patch_transmission: 255},
+widget_path: [Text, Row, Padding, DecoratedBox, ConstrainedBox, Container, CustomPaint, Row, Row,
+Padding, DecoratedBox, ConstrainedBox]}]
+
+When the exception was thrown, this was the stack:
+#4      line156Audit (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart:79:5)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart:139:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart line 79
+The test description was:
+  LINE186 Seekers One _430_cap
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +0 -5: LINE186 Seekers One _430_cap [E]
+  Test failed. See exception logs above.
+  The test description was: LINE186 Seekers One _430_cap
+  
+00:10 +0 -5: LINE186 Seekers Basic _430_cap
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: [
+            {
+              'text': 'View',
+              'font_size': 13.0,
+              'rendered_size': 17.58823529411765,
+              'weight': 400,
+              'source_ink': '#ff845f24',
+              'parent_opacity': 1.0,
+              'initials': false,
+              'contrast': 4.4566522615504605,
+              'required_contrast': 4.5,
+              'contrast_pass': false,
+              'weight_pass': true,
+              'opacity_pass': true,
+              'sample': {
+                'x': 266,
+                'y': 578,
+                'background': '#ffece1cf',
+                'nominal_ink': '#ff845f24',
+                'background_alpha': 255,
+                'original_alpha': 255,
+                'solid_alpha': 255,
+                'original_glyph_delta': 20,
+                'opaque_patch_transmission': 255
+              },
+              'widget_path': [
+                'Text',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox',
+                'Container',
+                'CustomPaint',
+                'Row',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox'
+              ]
+            }
+          ]
+seekers_basic_430_cap: [{text: View, font_size: 13.0, rendered_size: 17.58823529411765, weight: 400,
+source_ink: #ff845f24, parent_opacity: 1.0, initials: false, contrast: 4.4566522615504605,
+required_contrast: 4.5, contrast_pass: false, weight_pass: true, opacity_pass: true, sample: {x:
+266, y: 578, background: #ffece1cf, nominal_ink: #ff845f24, background_alpha: 255, original_alpha:
+255, solid_alpha: 255, original_glyph_delta: 20, opaque_patch_transmission: 255}, widget_path:
+[Text, Row, Padding, DecoratedBox, ConstrainedBox, Container, CustomPaint, Row, Row, Padding,
+DecoratedBox, ConstrainedBox]}]
+
+When the exception was thrown, this was the stack:
+#4      line156Audit (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart:79:5)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart:139:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart line 79
+The test description was:
+  LINE186 Seekers Basic _430_cap
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +0 -6: LINE186 Seekers Basic _430_cap [E]
+  Test failed. See exception logs above.
+  The test description was: LINE186 Seekers Basic _430_cap
+  
+00:12 +0 -6: LINE186 Guardian cards and Add _375_normal
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: 'invite'
+  Actual: 'guardian_invite'
+   Which: is different.
+          Expected: invite
+            Actual: guardian_i ...
+                    ^
+           Differ at offset 0
+Capture route must be genuinely open
+
+When the exception was thrown, this was the stack:
+#4      BaselineHarness.assertPage (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart:1068:35)
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart:105:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart line 1068
+The test description was:
+  LINE186 Guardian cards and Add _375_normal
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +0 -7: LINE186 Guardian cards and Add _375_normal [E]
+  Test failed. See exception logs above.
+  The test description was: LINE186 Guardian cards and Add _375_normal
+  
+00:14 +0 -7: LINE186 Seekers One _375_normal
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: [
+            {
+              'text': 'View',
+              'font_size': 13.0,
+              'rendered_size': 13.0,
+              'weight': 400,
+              'source_ink': '#ff845f24',
+              'parent_opacity': 1.0,
+              'initials': false,
+              'contrast': 4.4566522615504605,
+              'required_contrast': 4.5,
+              'contrast_pass': false,
+              'weight_pass': true,
+              'opacity_pass': true,
+              'sample': {
+                'x': 304,
+                'y': 408,
+                'background': '#ffece1cf',
+                'nominal_ink': '#ff845f24',
+                'background_alpha': 255,
+                'original_alpha': 255,
+                'solid_alpha': 255,
+                'original_glyph_delta': 124,
+                'opaque_patch_transmission': 255
+              },
+              'widget_path': [
+                'Text',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox',
+                'Container',
+                'CustomPaint',
+                'Column',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox'
+              ]
+            },
+            {
+              'text': 'Chat',
+              'font_size': 13.0,
+              'rendered_size': 13.0,
+              'weight': 400,
+              'source_ink': '#ff845f24',
+              'parent_opacity': 1.0,
+              'initials': false,
+              'contrast': 4.4539755434373305,
+              'required_contrast': 4.5,
+              'contrast_pass': false,
+              'weight_pass': true,
+              'opacity_pass': true,
+              'sample': {
+                'x': 298,
+                'y': 442,
+                'background': '#ffece1ce',
+                'nominal_ink': '#ff845f24',
+                'background_alpha': 255,
+                'original_alpha': 255,
+                'solid_alpha': 255,
+                'original_glyph_delta': 19,
+                'opaque_patch_transmission': 255
+              },
+              'widget_path': [
+                'Text',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox',
+                'Container',
+                'CustomPaint',
+                'Column',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox'
+              ]
+            }
+          ]
+seekers_one_375_normal: [{text: View, font_size: 13.0, rendered_size: 13.0, weight: 400, source_ink:
+#ff845f24, parent_opacity: 1.0, initials: false, contrast: 4.4566522615504605, required_contrast:
+4.5, contrast_pass: false, weight_pass: true, opacity_pass: true, sample: {x: 304, y: 408,
+background: #ffece1cf, nominal_ink: #ff845f24, background_alpha: 255, original_alpha: 255,
+solid_alpha: 255, original_glyph_delta: 124, opaque_patch_transmission: 255}, widget_path: [Text,
+Row, Padding, DecoratedBox, ConstrainedBox, Container, CustomPaint, Column, Row, Padding,
+DecoratedBox, ConstrainedBox]}, {text: Chat, font_size: 13.0, rendered_size: 13.0, weight: 400,
+source_ink: #ff845f24, parent_opacity: 1.0, initials: false, contrast: 4.4539755434373305,
+required_contrast: 4.5, contrast_pass: false, weight_pass: true, opacity_pass: true, sample: {x:
+298, y: 442, background: #ffece1ce, nominal_ink: #ff845f24, background_alpha: 255, original_alpha:
+255, solid_alpha: 255, original_glyph_delta: 19, opaque_patch_transmission: 255}, widget_path:
+[Text, Row, Padding, DecoratedBox, ConstrainedBox, Container, CustomPaint, Column, Row, Padding,
+DecoratedBox, ConstrainedBox]}]
+
+When the exception was thrown, this was the stack:
+#4      line156Audit (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart:79:5)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart:139:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart line 79
+The test description was:
+  LINE186 Seekers One _375_normal
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +0 -8: LINE186 Seekers One _375_normal [E]
+  Test failed. See exception logs above.
+  The test description was: LINE186 Seekers One _375_normal
+  
+00:15 +0 -8: LINE186 Seekers Basic _375_normal
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: [
+            {
+              'text': 'View',
+              'font_size': 13.0,
+              'rendered_size': 13.0,
+              'weight': 400,
+              'source_ink': '#ff845f24',
+              'parent_opacity': 1.0,
+              'initials': false,
+              'contrast': 4.4566522615504605,
+              'required_contrast': 4.5,
+              'contrast_pass': false,
+              'weight_pass': true,
+              'opacity_pass': true,
+              'sample': {
+                'x': 304,
+                'y': 408,
+                'background': '#ffece1cf',
+                'nominal_ink': '#ff845f24',
+                'background_alpha': 255,
+                'original_alpha': 255,
+                'solid_alpha': 255,
+                'original_glyph_delta': 124,
+                'opaque_patch_transmission': 255
+              },
+              'widget_path': [
+                'Text',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox',
+                'Container',
+                'CustomPaint',
+                'Column',
+                'Row',
+                'Padding',
+                'DecoratedBox',
+                'ConstrainedBox'
+              ]
+            }
+          ]
+seekers_basic_375_normal: [{text: View, font_size: 13.0, rendered_size: 13.0, weight: 400,
+source_ink: #ff845f24, parent_opacity: 1.0, initials: false, contrast: 4.4566522615504605,
+required_contrast: 4.5, contrast_pass: false, weight_pass: true, opacity_pass: true, sample: {x:
+304, y: 408, background: #ffece1cf, nominal_ink: #ff845f24, background_alpha: 255, original_alpha:
+255, solid_alpha: 255, original_glyph_delta: 124, opaque_patch_transmission: 255}, widget_path:
+[Text, Row, Padding, DecoratedBox, ConstrainedBox, Container, CustomPaint, Column, Row, Padding,
+DecoratedBox, ConstrainedBox]}]
+
+When the exception was thrown, this was the stack:
+#4      line156Audit (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart:79:5)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart:139:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_text_audit.dart line 79
+The test description was:
+  LINE186 Seekers Basic _375_normal
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +0 -9: LINE186 Seekers Basic _375_normal [E]
+  Test failed. See exception logs above.
+  The test description was: LINE186 Seekers Basic _375_normal
+  
+00:16 +0 -9: LINE186 Guardian cards and Add _375_cap
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: 'invite'
+  Actual: 'guardian_invite'
+   Which: is different.
+          Expected: invite
+            Actual: guardian_i ...
+                    ^
+           Differ at offset 0
+Capture route must be genuinely open
+
+When the exception was thrown, this was the stack:
+#4      BaselineHarness.assertPage (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart:1068:35)
+#5      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart:105:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/baseline_capture_support.dart line 1068
+The test description was:
+  LINE186 Guardian cards and Add _375_cap
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +0 -10: LINE186 Guardian cards and Add _375_cap [E]
+  Test failed. See exception logs above.
+  The test description was: LINE186 Guardian cards and Add _375_cap
+  
+00:19 +0 -10: LINE186 Seekers One _375_cap
+00:21 +1 -10: LINE186 Seekers Basic _375_cap
+00:22 +2 -10: (tearDownAll)
+00:22 +2 -10: Some tests failed.
+
+Failing tests:
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add 
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _375_cap
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _375_normal
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _430_cap
+  ... and 6 more

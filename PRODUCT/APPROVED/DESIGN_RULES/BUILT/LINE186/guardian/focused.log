@@ -1,0 +1,155 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Model starts Main Chat on and Additional Chat off
+00:00 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Model View off clears Chat and Basic cannot write a Chat grant
+00:00 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Main then linked-date order, invited Omar, Add last
+00:00 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian swipes stop at either end without arrows
+00:01 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Normal horizontal touch slop separates a tap from a swipe both ways
+00:01 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Physical swipe selects the next complete card
+00:01 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian follows a chip drag and springs back below the page threshold
+00:01 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian neighbour follows a chip swipe and stays inert
+00:01 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: A retained neighbour action stays inert after springback
+00:01 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian resists at the end and animates edge and dot taps
+00:01 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Reduce Motion changes Guardian immediately without dragging artwork
+00:01 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: 26 pt card edges select once and stop at the ends
+00:01 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian dots count 1 people plus Add
+00:01 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian dots count 2 people plus Add
+00:02 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian dots count 3 people plus Add
+00:02 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian dots count 4 people plus Add
+00:02 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Basic with no Guardian offers Add with its single dot
+00:02 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Add presses to 96 percent and cancels without opening
+00:02 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian card follows the selected roster entry after removal
+00:02 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: A parent page reset after removing the second Guardian opens the first card
+00:02 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: A drag begun before an authority revision cannot change cards
+00:02 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: A pointer down under the old owner cannot start a new drag
+00:02 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian groups 1 Journey places without empty bands at 430.0 pt
+00:02 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian groups 2 Journey places without empty bands at 430.0 pt
+00:02 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian groups 3 Journey places without empty bands at 430.0 pt
+00:02 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian groups 1 Journey places without empty bands at 375.0 pt
+00:02 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian groups 2 Journey places without empty bands at 375.0 pt
+00:02 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian groups 3 Journey places without empty bands at 375.0 pt
+00:02 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: All eight stage labels fit three occupied places at 375 pt
+00:03 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian frame stays fixed when content overflows at 375.0 pt
+00:03 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian frame stays fixed when content overflows at 320.0 pt
+00:03 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: History physical and semantic taps each change one bit on the same card
+00:03 +32: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: View and management actions keep the selected Guardian
+00:03 +33: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Main and Remove confirmations are cancellable and exact once
+00:03 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian menu dims the whole screen and has owned dismissal
+00:03 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Covering Guardian actions dismisses only its stale sheet
+00:03 +36: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Seeker Basic keeps linked Guardians and opens independent Add and upgrade actions
+00:04 +37: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained page and history handlers reject a new Guardian target
+00:04 +38: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained page/history handlers reject changed account generation
+00:04 +39: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained page/history handlers reject changed external epoch
+00:04 +40: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained page/history handlers reject changed render revision
+00:04 +41: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained page/history handlers reject changed context
+00:04 +42: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained View and manage Confirm reject moved Guardian
+00:04 +43: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained View/Confirm handlers reject changed account generation
+00:04 +44: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained View/Confirm handlers reject changed external epoch
+00:04 +45: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained View/Confirm handlers reject changed render revision
+00:04 +46: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Retained View/Confirm handlers reject changed context
+00:04 +47: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Actual semantic View activation denies changed epoch before haptic
+00:04 +48: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: External cover and recovery never revive old handlers
+00:04 +49: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Covered navigation route and return do not revive a page handle
+00:04 +50: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Local Family send reopens Invited and Cancel never enables Chat
+00:05 +51: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Context replacement clears a local invite and any owned sheet
+00:05 +52: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Same widget replacement never revives the original admission before feedback
+00:05 +53: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Observed denial permanently revokes that handle through authority return
+00:05 +54: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: LOCK19 uses reading gold and the enabled-chip fallback
+00:05 +55: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Invited card uses a dashed waiting panel without a resend pill
+00:05 +56: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: (tearDownAll)
+00:05 +56: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart
+00:06 +56: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: (setUpAll)
+00:06 +56: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seekers named cards and Circle route 375x812_s1.0
+00:10 +57: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Main card is always shared One 375x812_s1.0
+00:11 +58: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Main card is always shared Basic 375x812_s1.0
+00:12 +59: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main One sharing off 375x812_s1.0
+00:15 +60: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main Basic sharing off 375x812_s1.0
+00:16 +61: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional One sharing off 375x812_s1.0
+00:17 +62: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional Basic sharing off 375x812_s1.0
+00:17 +63: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 375x812_s1.0
+00:21 +64: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seekers named cards and Circle route 375x812_s1.3
+00:24 +65: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Main card is always shared One 375x812_s1.3
+00:25 +66: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Main card is always shared Basic 375x812_s1.3
+00:26 +67: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main One sharing off 375x812_s1.3
+00:28 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main Basic sharing off 375x812_s1.3
+00:28 +69: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional One sharing off 375x812_s1.3
+00:29 +70: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional Basic sharing off 375x812_s1.3
+00:29 +71: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 375x812_s1.3
+00:31 +72: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seekers named cards and Circle route 430x932_s1.0
+00:33 +73: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Main card is always shared One 430x932_s1.0
+00:34 +74: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Main card is always shared Basic 430x932_s1.0
+00:35 +75: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main One sharing off 430x932_s1.0
+00:37 +76: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main Basic sharing off 430x932_s1.0
+00:38 +77: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional One sharing off 430x932_s1.0
+00:38 +78: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional Basic sharing off 430x932_s1.0
+00:38 +79: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.0
+00:42 +80: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seekers named cards and Circle route 430x932_s1.3
+00:44 +81: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Main card is always shared One 430x932_s1.3
+00:45 +82: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Main card is always shared Basic 430x932_s1.3
+00:46 +83: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main One sharing off 430x932_s1.3
+00:48 +84: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Main Basic sharing off 430x932_s1.3
+00:49 +85: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional One sharing off 430x932_s1.3
+00:49 +86: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Circle Additional Basic sharing off 430x932_s1.3
+00:49 +87: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: LINE156 Seeker Past footer 430x932_s1.3
+00:53 +88: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line156_guardian_cards_circle_test.dart: (tearDownAll)
+00:53 +88: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart
+00:54 +88: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: (setUpAll)
+00:54 +88: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: LOCK35 real swipes settle identity and dots, then reach Invite
+00:55 +89: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: PF11 One header Circle uses its selected Seeker
+00:55 +90: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: PF11 Basic header Circle uses its selected Seeker
+00:56 +91: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: LOCK35 Journey selects the existing tab; no-Journey and details rows use existing details
+00:56 +92: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: LOCK35 swipe revokes retained card and route callbacks
+00:56 +93: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: LOCK35 card fits or scrolls above navigation Size(393.0, 852.0) scale 1.0
+00:56 +94: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: LOCK35 card fits or scrolls above navigation Size(393.0, 852.0) scale 2.0
+00:57 +95: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: LOCK35 card fits or scrolls above navigation Size(430.0, 932.0) scale 1.0
+00:57 +96: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: LOCK35 card fits or scrolls above navigation Size(430.0, 932.0) scale 2.0
+00:57 +97: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: LOCK35 Reduce Motion uses the shared instant selection
+00:57 +98: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: LOCK35 unchanged shared error gs91_error__offline
+00:57 +99: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: LOCK35 unchanged shared error gs92_error__server
+00:57 +100: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock35_guardian_seekers_test.dart: (tearDownAll)
+00:57 +100: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart
+00:58 +100: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: (setUpAll)
+00:58 +100: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: V6 Main facts and 84pt monogram; Current Journey opens projected Sara
+00:58 +101: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: V6 Additional Yusuf preserves facts, has no Adam Journey, opens Yusuf Circle
+00:59 +102: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: V6 actual default requests do not invent a current Journey
+00:59 +103: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: V6 demoted Adam View grant retains existing Chat=false and denied target stays closed
+00:59 +104: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: V6 demoted Adam View grant retains existing Chat=true and denied target stays closed
+00:59 +105: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: V6 retained page actions expire after Journey navigation
+00:59 +106: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: V6 selected permitted Journey label and target stay on Aisha
+00:59 +107: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: V6 Main wording uses supplied female gender
+00:59 +108: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: V6 Seeker 0 Larger Text scroll reaches all values with header-only Circle at 430 and 320pt
+00:59 +109: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: V6 Seeker 1 Larger Text scroll reaches all values with header-only Circle at 430 and 320pt
+01:00 +110: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart: (tearDownAll)
+01:00 +110: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart
+01:00 +110: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: (setUpAll)
+01:01 +110: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 unavailable Guardian projection redacts identity and actions
+01:01 +111: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.0
+01:05 +112: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 375x667_s1.3
+01:10 +113: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.0
+01:14 +114: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: LINE157 actual compact cards 430x932_s1.3
+01:20 +115: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_compact_cards_test.dart: (tearDownAll)
+01:21 +115: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart
+01:21 +115: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: (setUpAll)
+01:21 +115: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker 375x667_s1.0
+01:25 +116: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker_basic 375x667_s1.0
+01:27 +117: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian 375x667_s1.0
+01:29 +118: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian_basic 375x667_s1.0
+01:31 +119: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker 375x667_s1.3
+01:33 +120: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker_basic 375x667_s1.3
+01:35 +121: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian 375x667_s1.3
+01:37 +122: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian_basic 375x667_s1.3
+01:39 +123: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker 430x932_s1.0
+01:41 +124: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker_basic 430x932_s1.0
+01:43 +125: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian 430x932_s1.0
+01:44 +126: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian_basic 430x932_s1.0
+01:46 +127: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker 430x932_s1.3
+01:48 +128: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B seeker_basic 430x932_s1.3
+01:50 +129: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian 430x932_s1.3
+01:52 +130: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle B guardian_basic 430x932_s1.3
+01:54 +131: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture seeker
+01:55 +132: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture seeker_basic
+01:56 +133: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture guardian
+01:57 +134: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle named master fixture many
+02:01 +135: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: LINE157 Circle photo1 shared in header and own row
+02:01 +136: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line157_circle_test.dart: (tearDownAll)
+02:01 +136: All tests passed!

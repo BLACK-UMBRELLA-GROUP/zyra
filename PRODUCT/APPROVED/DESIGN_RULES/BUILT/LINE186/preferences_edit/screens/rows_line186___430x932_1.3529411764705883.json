@@ -1,0 +1,58 @@
+[
+  {
+    "role": "Seeker",
+    "area": "line186",
+    "page": "dr29_edit_profile__top",
+    "state": "__430x932_1.3529411764705883",
+    "reached": "real retained route",
+    "file": "dr29_edit_profile__top__430x932_1.3529411764705883.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "edit_profile"
+    ],
+    "tab": 4
+  },
+  {
+    "role": "Seeker",
+    "area": "line186",
+    "page": "dr30_edit_profile__bottom",
+    "state": "__430x932_1.3529411764705883",
+    "reached": "real retained route",
+    "file": "dr30_edit_profile__bottom__430x932_1.3529411764705883.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "edit_profile"
+    ],
+    "tab": 4
+  },
+  {
+    "role": "Seeker",
+    "area": "line186",
+    "page": "dr27_partner_preferences__main",
+    "state": "__430x932_1.3529411764705883",
+    "reached": "real retained route",
+    "file": "dr27_partner_preferences__main__430x932_1.3529411764705883.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "edit_profile"
+    ],
+    "tab": 4
+  },
+  {
+    "role": "Seeker",
+    "area": "line186",
+    "page": "dr28_partner_preferences__area",
+    "state": "__430x932_1.3529411764705883",
+    "reached": "real retained route",
+    "file": "dr28_partner_preferences__area__430x932_1.3529411764705883.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "edit_profile"
+    ],
+    "tab": 4
+  }
+]

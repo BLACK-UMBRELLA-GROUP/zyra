@@ -1,0 +1,65 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 signup aligned frames, real quiet routes 430x932_text1.0000
+00:08 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 signup aligned frames, real quiet routes 375x667_text1.0000
+00:09 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 signup aligned frames, real quiet routes 430x932_text1.3529
+00:09 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 signup aligned frames, real quiet routes 375x667_text1.3529
+00:10 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 all affected signup frames at text cap Size(430.0, 932.0)
+00:10 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 all affected signup frames at text cap Size(375.0, 667.0)
+00:11 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: LOCK52 later actions follow main button for both real steps
+00:11 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_signup_pages_test.dart: (tearDownAll)
+00:11 +7: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart
+00:12 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: (setUpAll)
+00:13 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_375_text100
+00:14 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_375_text100
+00:15 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Apple backup 375_text100
+00:15 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Google backup 375_text100
+00:16 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_375_text130
+00:17 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_375_text130
+00:17 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Apple backup 375_text130
+00:18 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Google backup 375_text130
+00:19 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_375_text200
+00:20 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_375_text200
+00:20 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Apple backup 375_text200
+00:21 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Google backup 375_text200
+00:21 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text100
+00:22 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_430_text100
+00:23 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Apple backup 430_text100
+00:23 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Google backup 430_text100
+00:24 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text130
+00:25 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_430_text130
+00:26 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Apple backup 430_text130
+00:26 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Google backup 430_text130
+00:27 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_430_text200
+00:28 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_430_text200
+00:29 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Apple backup 430_text200
+00:29 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Google backup 430_text200
+00:30 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery iOS_375_text200_height500
+00:31 +32: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 Welcome and recovery android_375_text200_height500
+00:32 +33: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: LOCK50 backup stays with its role across LOCK46 Switch profile
+00:33 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line148_lock50_rebase_proof_test.dart: (tearDownAll)
+00:33 +34: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart
+00:37 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Welcome orders providers by platform and contains no email entry
+00:38 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Recovery stays in the sample and rejects retired actions
+00:38 +36: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: A retired role swipe cannot change a later step
+00:39 +37: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Name counters and numeric DOB red state follow the controller
+00:39 +38: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Guardian code display keeps locked groups and gold share action
+00:39 +39: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Gender chosen state and search chips match the locked choices
+00:40 +40: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Membership preview shows Apple notice and only Skip advances
+00:40 +41: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Verify later reveals the explanation before Continue
+00:40 +42: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Account ready has a quiet secondary link and aligned status
+00:40 +43: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: About you begins with an empty setup progress bar for both roles
+00:40 +44: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Every supplied step renders without overflow at phone size
+00:41 +45: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Compact enlarged text keeps long steps and actions scrollable
+00:42 +46: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_widget_test.dart: Pause preserves setup; stale controls cannot edit or enter
+00:42 +47: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart
+00:43 +47: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart: Seeker follows all signup and setup steps without activating a plan
+00:43 +48: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart: Guardian uses only the existing local Seeker fixture and has no plan step
+00:44 +49: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart: Verify later skips plans; later verification keeps completed setup usable
+00:44 +50: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart: Deferring verification waits for Continue and resets on return
+00:44 +51: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart: Finish later resumes each exact setup step for either role
+00:44 +52: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart: DOB validates the exact eighteenth birthday and calendar dates
+00:44 +53: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart: existing names survive setup loading until that field is edited
+00:44 +54: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart: Name and biography limits count displayed characters
+00:44 +55: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_signup_preview_controller_test.dart: Screen positioning alone cannot complete setup; restart clears drafts
+00:44 +56: All tests passed!

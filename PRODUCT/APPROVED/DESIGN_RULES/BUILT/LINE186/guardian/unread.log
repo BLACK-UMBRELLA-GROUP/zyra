@@ -1,0 +1,53 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:02 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Circle mute suppresses delivery attention through unmute (variant: TargetPlatform.iOS)
+00:02 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:03 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:04 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart:361:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart line 361
+The test description was:
+  Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +4 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS) [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+  
+00:04 +4 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:05 +5 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: (tearDownAll)
+00:05 +5 -1: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart
+00:08 +5 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: (setUpAll)
+00:08 +5 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 header unread follows selected Seeker and disables on Invite
+00:09 +6 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add 
+00:11 +7 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One 
+00:12 +8 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic 
+00:13 +9 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _430_cap
+00:16 +10 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _430_cap
+00:17 +11 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _430_cap
+00:18 +12 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _375_normal
+00:20 +13 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _375_normal
+00:21 +14 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _375_normal
+00:22 +15 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _375_cap
+00:24 +16 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _375_cap
+00:25 +17 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _375_cap
+00:26 +18 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: (tearDownAll)
+00:26 +18 -1: Some tests failed.
+
+Failing tests:
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)

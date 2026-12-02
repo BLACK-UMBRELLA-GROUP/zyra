@@ -166,7 +166,7 @@ void main() {
       expect(t.getSize(photo), const Size.square(42));
       expect(t.getTopLeft(name).dx - t.getTopRight(photo).dx, closeTo(14, .01));
 
-      final free = h.key('guardian-card-free-place-1');
+      final free = h.key('guardian-card-free-place-2');
       final circle = within(
         free,
         find.byWidgetPredicate(
@@ -175,8 +175,8 @@ void main() {
               widget.foregroundPainter is ZyraGuardianDashedBorder,
         ),
       );
-      final freeText = within(free, find.text('Free Journey place'));
-      expect(t.getSize(circle), const Size.square(40));
+      final freeText = within(free, find.text('2 free Journey places'));
+      expect(t.getSize(circle), const Size.square(30));
       expect(
         t.getTopLeft(freeText).dx - t.getTopRight(circle).dx,
         closeTo(14, .01),

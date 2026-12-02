@@ -1,0 +1,88 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: Model starts Main Chat on and Additional Chat off
+00:00 +1: Model View off clears Chat and Basic cannot write a Chat grant
+00:00 +2: Main then linked-date order, invited Omar, Add last
+00:00 +3: Guardian swipes stop at either end without arrows
+00:00 +4: Normal horizontal touch slop separates a tap from a swipe both ways
+00:00 +5: Physical swipe selects the next complete card
+00:00 +6: Guardian follows a chip drag and springs back below the page threshold
+00:00 +7: Guardian neighbour follows a chip swipe and stays inert
+00:00 +8: A retained neighbour action stays inert after springback
+00:00 +9: Guardian resists at the end and animates edge and dot taps
+00:01 +10: Reduce Motion changes Guardian immediately without dragging artwork
+00:01 +11: 26 pt card edges select once and stop at the ends
+00:01 +12: Guardian dots count 1 people plus Add
+00:01 +13: Guardian dots count 2 people plus Add
+00:01 +14: Guardian dots count 3 people plus Add
+00:01 +15: Guardian dots count 4 people plus Add
+00:01 +16: Basic with no Guardian offers Add with its single dot
+00:01 +17: Add presses to 96 percent and cancels without opening
+00:01 +18: Guardian card follows the selected roster entry after removal
+00:01 +19: A parent page reset after removing the second Guardian opens the first card
+00:01 +20: A drag begun before an authority revision cannot change cards
+00:01 +21: A pointer down under the old owner cannot start a new drag
+00:01 +22: Guardian groups 1 Journey places without empty bands at 430.0 pt
+00:01 +23: Guardian groups 2 Journey places without empty bands at 430.0 pt
+00:01 +24: Guardian groups 3 Journey places without empty bands at 430.0 pt
+00:01 +25: Guardian groups 1 Journey places without empty bands at 375.0 pt
+00:01 +26: Guardian groups 2 Journey places without empty bands at 375.0 pt
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <0.01>
+  Actual: <14.0>
+   Which: is not a value less than or equal to <0.01>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:1031:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 1031
+The test description was:
+  Guardian groups 2 Journey places without empty bands at 375.0 pt
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +26 -1: Guardian groups 2 Journey places without empty bands at 375.0 pt [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian groups 2 Journey places without empty bands at 375.0 pt
+  
+00:01 +26 -1: Guardian groups 3 Journey places without empty bands at 375.0 pt
+00:02 +27 -1: All eight stage labels fit three occupied places at 375 pt
+00:02 +28 -1: Guardian frame stays fixed when content overflows at 375.0 pt
+00:02 +29 -1: Guardian frame stays fixed when content overflows at 320.0 pt
+00:02 +30 -1: History physical and semantic taps each change one bit on the same card
+00:02 +31 -1: View and management actions keep the selected Guardian
+00:02 +32 -1: Main and Remove confirmations are cancellable and exact once
+00:02 +33 -1: Guardian menu dims the whole screen and has owned dismissal
+00:02 +34 -1: Covering Guardian actions dismisses only its stale sheet
+00:02 +35 -1: Seeker Basic keeps linked Guardians and opens independent Add and upgrade actions
+00:02 +36 -1: Retained page and history handlers reject a new Guardian target
+00:02 +37 -1: Retained page/history handlers reject changed account generation
+00:02 +38 -1: Retained page/history handlers reject changed external epoch
+00:02 +39 -1: Retained page/history handlers reject changed render revision
+00:03 +40 -1: Retained page/history handlers reject changed context
+00:03 +41 -1: Retained View and manage Confirm reject moved Guardian
+00:03 +42 -1: Retained View/Confirm handlers reject changed account generation
+00:03 +43 -1: Retained View/Confirm handlers reject changed external epoch
+00:03 +44 -1: Retained View/Confirm handlers reject changed render revision
+00:03 +45 -1: Retained View/Confirm handlers reject changed context
+00:03 +46 -1: Actual semantic View activation denies changed epoch before haptic
+00:03 +47 -1: External cover and recovery never revive old handlers
+00:03 +48 -1: Covered navigation route and return do not revive a page handle
+00:03 +49 -1: Local Family send reopens Invited and Cancel never enables Chat
+00:03 +50 -1: Context replacement clears a local invite and any owned sheet
+00:03 +51 -1: Same widget replacement never revives the original admission before feedback
+00:03 +52 -1: Observed denial permanently revokes that handle through authority return
+00:03 +53 -1: LOCK19 uses reading gold and the enabled-chip fallback
+00:03 +54 -1: Invited card uses a dashed waiting panel without a resend pill
+00:03 +55 -1: (tearDownAll)
+00:03 +55 -1: Some tests failed.
+
+Failing tests:
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian groups 2 Journey places without empty bands at 375.0 pt

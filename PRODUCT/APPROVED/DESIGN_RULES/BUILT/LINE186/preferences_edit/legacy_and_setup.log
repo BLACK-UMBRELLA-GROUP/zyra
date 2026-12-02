@@ -1,0 +1,17 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_preference_quick_check_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_preference_quick_check_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_preference_quick_check_test.dart: LOCK 30 V6 removes preview quick check at 430x932
+00:01 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_preference_quick_check_test.dart: Q116 ordinary check sets a missing sect light at 430x932
+00:01 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_preference_quick_check_test.dart: LOCK 30 V6 removes preview quick check at 375x667
+00:02 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_preference_quick_check_test.dart: Q116 ordinary check sets a missing sect light at 375x667
+00:02 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_preference_quick_check_test.dart: counterpart variants count only matching options and preserve legacy keys
+00:02 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_preference_quick_check_test.dart: (tearDownAll)
+00:02 +5: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart
+00:03 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart: partial setup light and hard choices emit detached drafts
+00:04 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart: temporary outer coverage preserves partial draft and denies edits
+00:05 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart: revoked setup callbacks cannot emit after the caller returns
+00:05 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart: ordinary preview keeps explicit save without setup emissions
+00:05 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart: changed setup setup mode permanently retires its editor
+00:05 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart: changed setup change callback permanently retires its editor
+00:05 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line121_preference_setup_test.dart: narrow two-times text keeps setup actions and bank reachable
+00:05 +12: All tests passed!

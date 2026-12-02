@@ -2313,8 +2313,8 @@
       "approved_by": "ZYRA chat, current LOCK BUILT checks",
       "governing_reference": "LOCK 8 V6 GUARDIAN_TABS/MASTERS/g11_seeker__adam_main.png",
       "version": "ZYRA-QUEUE75-R2",
-      "sha256": "6b3e368d3f5e1d4f698165271a945ec60cfe07e8c315a51a7025b01ed6b45172",
-      "bytes": 87170,
+      "sha256": "e6e46b1f79790ac519e2ff5f97534775e4569ca8fe14eebe820d75bf66c4b67c",
+      "bytes": 82816,
       "questions_rows": [
         49
       ],
@@ -2339,6 +2339,14 @@
         "scope": "Named surfaces/inks/edges/shadow; side20 and padding16; Helper13 and Label11. Recorded position moves each\u22643px; words/rows/icons/avatar/name/two cards retained.",
         "previous_sha256": "e1a59daed7da48adb6b08c250f6bf656f736a9196a44b19aaf3e7456bedd4118",
         "comparison_record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/Q260_INDEPENDENT_REVIEW.json"
+      },
+      "line186_update": {
+        "line": 186,
+        "date": "2026-12-02",
+        "authority": "DR-ZYRA-438; Q258(7); Q260; OA-ZYRA-422",
+        "scope": "Only Guardian Circle row and its divider removed. All retained pixels exact, including both card bounds and paid/Basic/privacy features.",
+        "previous_sha256": "6b3e368d3f5e1d4f698165271a945ec60cfe07e8c315a51a7025b01ed6b45172",
+        "comparison_record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/golden_review/Q260_COMPARISON.json"
       }
     },
     {
@@ -2353,8 +2361,8 @@
       "approved_by": "ZYRA chat, current LOCK BUILT checks",
       "governing_reference": "LOCK 8 V6 GUARDIAN_TABS/MASTERS/g12_seeker__yusuf_additional.png",
       "version": "ZYRA-QUEUE75-R2",
-      "sha256": "be9f54b2e22f051a3baf051ddc83c23f956ce765ee2cd1c54870dc34fa697e9b",
-      "bytes": 85579,
+      "sha256": "09736ff40188505e42921b72584ad00bfc9d08f239daaefae08419805df30794",
+      "bytes": 81080,
       "questions_rows": [
         48,
         49
@@ -2380,6 +2388,14 @@
         "scope": "Named surfaces/inks/edges/shadow; side20 and padding16; Helper13 and Label11. Recorded position moves each\u22643px; words/rows/icons/avatar/name/two cards retained.",
         "previous_sha256": "3e7428f7f5e9e10fb7cc5e8d10239fb82e9a152a348ce743b888bdd125e7c5b8",
         "comparison_record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/Q260_INDEPENDENT_REVIEW.json"
+      },
+      "line186_update": {
+        "line": 186,
+        "date": "2026-12-02",
+        "authority": "DR-ZYRA-438; Q258(7); Q260; OA-ZYRA-422",
+        "scope": "Only Guardian Circle row and its divider removed. All retained pixels exact, including both card bounds and paid/Basic/privacy features.",
+        "previous_sha256": "be9f54b2e22f051a3baf051ddc83c23f956ce765ee2cd1c54870dc34fa697e9b",
+        "comparison_record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/golden_review/Q260_COMPARISON.json"
       }
     },
     {

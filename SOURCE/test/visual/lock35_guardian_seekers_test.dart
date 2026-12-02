@@ -128,7 +128,7 @@ void main() {
       expect(find.text('Adam Khan'), findsOneWidget);
       expect(find.text('ONE'), findsOneWidget);
       expect(find.text('YOU ARE HIS MAIN GUARDIAN'), findsOneWidget);
-      expect(find.text('Current Journey · With Sara'), findsOneWidget);
+      expect(_key('guardian_seekers_journey_0_draft-sara'), findsOneWidget);
       await _cap(h, 'gs01_guardian_one__adam_main_current_journey');
       final gesture = await t.startGesture(
         t.getCenter(_key('guardian_seekers_track')),
@@ -145,8 +145,8 @@ void main() {
       await h.flush();
       expect(h.latest.guardianTabs.seeker, 1);
       expect(find.text('YOU ARE AN ADDITIONAL GUARDIAN'), findsOneWidget);
-      expect(find.text('Current Journey · With Sara'), findsNothing);
-      expect(find.text('No current Journey'), findsOneWidget);
+      expect(_key('guardian_seekers_journey_0_draft-sara'), findsNothing);
+      expect(find.text('1 free Journey place'), findsOneWidget);
       await _cap(h, 'gs02_guardian_one__yusuf_additional_no_journey');
       await _swipe(h, -320);
       expect(
@@ -176,15 +176,15 @@ void main() {
 
   for (final basic in [false, true]) {
     testWidgets(
-      'PF11 ${basic ? 'Basic' : 'One'} each named Circle row uses its Seeker',
+      'PF11 ${basic ? 'Basic' : 'One'} header Circle uses its selected Seeker',
       (t) async {
         final h = _h(t);
         await _mount(h, basic: basic);
         if (basic) {
           await _cap(h, 'gs04_guardian_basic__adam_main_current_journey');
         }
-        expect(_key('guardian_seekers_chat'), findsNothing);
-        await h.tap('guardian_seekers_circle_0');
+        expect(_key('guardian_seekers_chat'), findsOneWidget);
+        await h.tap('guardian_seekers_chat');
         var circle = t.widget<ZyraGuardianCircleScreen>(
           find.byType(ZyraGuardianCircleScreen),
         );
@@ -201,7 +201,7 @@ void main() {
         await h.tap('guardian_seekers_dot_target_1');
         await t.pump(const Duration(milliseconds: 500));
         await h.flush();
-        await h.tap('guardian_seekers_circle_1');
+        await h.tap('guardian_seekers_chat');
         circle = t.widget<ZyraGuardianCircleScreen>(
           find.byType(ZyraGuardianCircleScreen),
         );
@@ -221,13 +221,13 @@ void main() {
     (t) async {
       final h = _h(t);
       await _mount(h);
-      await h.tap('guardian_seekers_journey_0');
+      await h.tap('guardian_seekers_journey_0_draft-sara');
       expect(h.latest.tab, 1);
       expect(h.latest.pages, isEmpty);
       expect(find.text('Adam & Sara'), findsOneWidget);
       await _cap(h, 'gs08_current_journey_row_opens_journey');
       await _mount(h, seeker: 1);
-      await h.tap('guardian_seekers_journey_1');
+      await h.tap('guardian_seekers_menu_1');
       h.assertPage('guardian_seeker');
       expect(find.text('Main Guardian only'), findsOneWidget);
       for (final label in ['RELATIONSHIP', 'MEMBERSHIP', 'LINKED']) {
@@ -248,7 +248,9 @@ void main() {
           find.byType(ZyraGuardianTabsPresentation),
         )
         .onAction;
-    final oldRow = t.widget<InkWell>(_key('guardian_seekers_circle_0')).onTap!;
+    final oldRow = t
+        .widget<IconButton>(_key('guardian_seekers_chat'))
+        .onPressed!;
     await _swipe(h, -320);
     oldRow();
     oldAction('seeker_0');
@@ -302,9 +304,9 @@ void main() {
             card.bottom,
             lessThanOrEqualTo(t.getTopLeft(_key('compact-nav-surface')).dy),
           );
-          await t.ensureVisible(_key('guardian_seekers_circle_0'));
+          await t.ensureVisible(_key('guardian_seekers_chat'));
           await h.flush();
-          await h.tap('guardian_seekers_circle_0');
+          await h.tap('guardian_seekers_chat');
           h.assertPage('guardian_circle');
         },
       );

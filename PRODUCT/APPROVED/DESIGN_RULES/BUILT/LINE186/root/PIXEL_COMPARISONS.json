@@ -1,0 +1,142 @@
+[
+  {
+    "name": "dr19_my_zyra__seeker_one",
+    "status": "DIFFERENCES — no golden refreshed",
+    "logicalSize": [
+      430,
+      932
+    ],
+    "devicePixelRatio": 3,
+    "textScale": 1,
+    "masterSha256": "298e6db88e7d2db99265f14943d867d3d7558a4d5f7367f83766243f3acbb22e",
+    "buildSha256": "d3187a35fce0b84a8925a34a267da56a1dbad29f63649006641567f2c264597a",
+    "dimensions": [
+      1290,
+      2796
+    ],
+    "changedPixels": 2902441,
+    "totalPixels": 3606840,
+    "changedPixelPercentage": 80.47046722338668,
+    "meanAbsoluteRgbChannelDifference": 7.771100741923679,
+    "titleInkBoundsLogical": {
+      "master": [
+        23.333333333333332,
+        82.66666666666667,
+        133.0,
+        109.0
+      ],
+      "build": [
+        22.333333333333332,
+        82.33333333333333,
+        132.0,
+        109.0
+      ]
+    },
+    "metricPurpose": "Exact comparison metrics only; no tolerance, pass threshold, skip or approval inferred."
+  },
+  {
+    "name": "dr20_my_zyra__seeker_basic",
+    "status": "DIFFERENCES — no golden refreshed",
+    "logicalSize": [
+      430,
+      932
+    ],
+    "devicePixelRatio": 3,
+    "textScale": 1,
+    "masterSha256": "5eeeba156077fb54cf4361f9271f0da55b6f32acefbbb9de2330532a1803b5c6",
+    "buildSha256": "db7712f11906f644b4b4c155bb9d338519a72bbf049e46b15c610073e14806f8",
+    "dimensions": [
+      1290,
+      2796
+    ],
+    "changedPixels": 2900378,
+    "totalPixels": 3606840,
+    "changedPixelPercentage": 80.41327034190593,
+    "meanAbsoluteRgbChannelDifference": 7.737470842436408,
+    "titleInkBoundsLogical": {
+      "master": [
+        23.333333333333332,
+        82.66666666666667,
+        133.0,
+        109.0
+      ],
+      "build": [
+        22.333333333333332,
+        82.33333333333333,
+        132.0,
+        109.0
+      ]
+    },
+    "metricPurpose": "Exact comparison metrics only; no tolerance, pass threshold, skip or approval inferred."
+  },
+  {
+    "name": "dr25_guardian__ended_journeys",
+    "status": "DIFFERENCES — no golden refreshed",
+    "logicalSize": [
+      430,
+      932
+    ],
+    "devicePixelRatio": 3,
+    "textScale": 1,
+    "masterSha256": "b99dea4c98dd704c630eb800c87630577b102587ed09133a1c973d82e8e7aaa8",
+    "buildSha256": "197932fa378241fd70b18200514b7e383b92db27cb2815a9c58153feea9ef20d",
+    "dimensions": [
+      1290,
+      2796
+    ],
+    "changedPixels": 2737411,
+    "totalPixels": 3606840,
+    "changedPixelPercentage": 75.89499395592819,
+    "meanAbsoluteRgbChannelDifference": 4.154704117731865,
+    "titleInkBoundsLogical": {
+      "master": [
+        23.333333333333332,
+        81.33333333333333,
+        241.33333333333334,
+        109.0
+      ],
+      "build": [
+        22.333333333333332,
+        81.33333333333333,
+        240.33333333333334,
+        109.0
+      ]
+    },
+    "metricPurpose": "Exact comparison metrics only; no tolerance, pass threshold, skip or approval inferred."
+  },
+  {
+    "name": "dr26_journey__no_journey",
+    "status": "DIFFERENCES — no golden refreshed",
+    "logicalSize": [
+      430,
+      932
+    ],
+    "devicePixelRatio": 3,
+    "textScale": 1,
+    "masterSha256": "64b72bbffb0768aa23703a9f8ee515ff6b6ac922f6e78f4bf1ec818724500620",
+    "buildSha256": "a6605e29ff17574b7b4facbd3588ea7d31b17070a64157e01067e8a36b76d6c6",
+    "dimensions": [
+      1290,
+      2796
+    ],
+    "changedPixels": 2737600,
+    "totalPixels": 3606840,
+    "changedPixelPercentage": 75.90023399984473,
+    "meanAbsoluteRgbChannelDifference": 4.181982566457065,
+    "titleInkBoundsLogical": {
+      "master": [
+        22.333333333333332,
+        82.66666666666667,
+        131.66666666666666,
+        109.0
+      ],
+      "build": [
+        21.0,
+        82.33333333333333,
+        131.0,
+        109.0
+      ]
+    },
+    "metricPurpose": "Exact comparison metrics only; no tolerance, pass threshold, skip or approval inferred."
+  }
+]

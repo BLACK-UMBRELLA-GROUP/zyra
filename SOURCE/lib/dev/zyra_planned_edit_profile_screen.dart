@@ -296,7 +296,8 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
   void initState() {
     super.initState();
     _explicitPreview = widget._preview;
-    _openQuickCheckOnLoad = widget.openPreferenceQuickCheck;
+    _openQuickCheckOnLoad =
+        !_explicitPreview && widget.openPreferenceQuickCheck;
     _embeddedPreview = widget.embedded;
     _previewOwner = widget._previewCanAct;
     _previewRetention = widget._previewCanRetain;
@@ -506,9 +507,14 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
         userId != null) {
       final checkRepository = repository as ZyraPreferenceQuickCheckRepository;
       try {
-        final checks = await checkRepository
-            .visiblePreferenceChecks(userId)
-            .timeout(const Duration(seconds: 10));
+        final checks = _explicitPreview
+            ? (
+                legacyAmber: const <ZyraPreferenceOption>{},
+                missing: const <ZyraPreferenceOption>{},
+              )
+            : await checkRepository
+                  .visiblePreferenceChecks(userId)
+                  .timeout(const Duration(seconds: 10));
         final setup = await checkRepository
             .loadSetupPreferenceLights(userId)
             .timeout(const Duration(seconds: 10));

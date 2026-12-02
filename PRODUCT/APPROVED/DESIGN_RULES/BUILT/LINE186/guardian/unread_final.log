@@ -1,0 +1,27 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:04 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Circle mute suppresses delivery attention through unmute (variant: TargetPlatform.iOS)
+00:05 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:06 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:09 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:10 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:12 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: (tearDownAll)
+00:12 +6: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart
+00:15 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: (setUpAll)
+00:15 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 whole-Circle mute suppresses attention while header keeps unread count
+00:18 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 header unread follows selected Seeker and disables on Invite
+00:19 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add 
+00:27 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One 
+00:30 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic 
+00:33 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _430_cap
+00:42 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _430_cap
+00:45 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _430_cap
+00:49 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _375_normal
+00:55 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _375_normal
+00:58 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _375_normal
+01:00 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Guardian cards and Add _375_cap
+01:07 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers One _375_cap
+01:10 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: LINE186 Seekers Basic _375_cap
+01:13 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_guardian_pages_test.dart: (tearDownAll)
+01:13 +20: All tests passed!

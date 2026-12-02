@@ -117,7 +117,7 @@ void main() {
       await _tab(h, 3);
       // LOCK 35 reflects permitted Journeys, matching the existing detail page.
       // This unseeded model has only requests, even after the local review pause.
-      expect(find.text('No current Journey'), findsOneWidget);
+      expect(find.text('3 free Journey places'), findsOneWidget);
       expect(find.textContaining('Sara'), findsNothing);
       await h.tap('guardian_seeker_0');
       // V6 uses permitted active Journeys; this unseeded model has only requests.
@@ -159,7 +159,10 @@ void main() {
       await h.tap('guardian_requests_tab_1');
       await _cap(h, 'g03_journey_requests', 'sent_all');
       expect(find.text('Adam'), findsOneWidget);
-      expect(t.widget<GestureDetector>(_key('guardian_request_seeker')).onTap, isNull);
+      expect(
+        t.widget<GestureDetector>(_key('guardian_request_seeker')).onTap,
+        isNull,
+      );
       expect(_key('guardian_seeker_chevron'), findsNothing);
       expect(find.textContaining('All Seekers'), findsNothing);
       expect(find.text('Yusuf'), findsNothing);
@@ -387,7 +390,10 @@ void main() {
       await t.drag(_key('guardian_seekers_track'), const Offset(-320, 0));
       await t.pump(const Duration(milliseconds: 450));
       await h.tap('guardian_seeker_1');
-      await h.tap('guardian_circle');
+      expect(_key('guardian_circle'), findsNothing);
+      await returnZyraPreviewPage(t);
+      await h.flush();
+      await h.tap('guardian_seekers_chat');
       final circle = t.widget<ZyraGuardianCircleScreen>(
         find.byType(ZyraGuardianCircleScreen),
       );
@@ -517,12 +523,18 @@ void main() {
       expect(_key('guardian_previous'), findsNothing);
       expect(_key('guardian_next'), findsNothing);
       final stale = _view(t).onAction;
-      await t.drag(_key('guardian_network_family_swipe'), const Offset(-330, 0));
+      await t.drag(
+        _key('guardian_network_family_swipe'),
+        const Offset(-330, 0),
+      );
       await h.flush();
       expect(_view(t).state.networkIndex, 1);
       expect(find.text('Noor Patel'), findsOneWidget);
       stale('network_select_draft-aisha');
-      await t.drag(_key('guardian_network_family_swipe'), const Offset(-330, 0));
+      await t.drag(
+        _key('guardian_network_family_swipe'),
+        const Offset(-330, 0),
+      );
       await h.flush();
       expect(_view(t).state.networkIndex, 1);
       expect(find.text('Noor Patel'), findsOneWidget);

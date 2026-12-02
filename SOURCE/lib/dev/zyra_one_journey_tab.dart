@@ -262,42 +262,46 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
       );
 
   Widget _empty(bool Function() current) => LayoutBuilder(
-    builder: (context, constraints) => ZyraShadowScrollView(
-      key: const ValueKey('journey_tab_empty_scroll'),
-      physics: _fixedCardPhysics(context),
-      child: ConstrainedBox(
-        constraints: BoxConstraints(minHeight: constraints.maxHeight),
-        child: Padding(
-          // Symmetric padding has no visible effect while the group is
-          // centered. When Larger Text really overflows, the last item
-          // must reach the viewport end without another trailing gap.
-          padding: MediaQuery.textScalerOf(context).scale(14) > 14
-              ? EdgeInsets.zero
-              : const EdgeInsets.symmetric(vertical: 16),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              ZyraEmptyState(
-                icon: Icons.route_outlined,
-                iconWidget: const ZyraJourneyIcon(
-                  size: 34,
-                  color: ZyraColors.journeyGold,
+    builder: (context, constraints) => _DashedJourneySurface(
+      key: const ValueKey('journey_tab_empty_surface'),
+      freePlace: true,
+      child: ZyraShadowScrollView(
+        key: const ValueKey('journey_tab_empty_scroll'),
+        physics: _fixedCardPhysics(context),
+        child: ConstrainedBox(
+          constraints: BoxConstraints(minHeight: constraints.maxHeight),
+          child: Padding(
+            // Symmetric padding has no visible effect while the group is
+            // centered. When Larger Text really overflows, the last item
+            // must reach the viewport end without another trailing gap.
+            padding: MediaQuery.textScalerOf(context).scale(14) > 14
+                ? EdgeInsets.zero
+                : const EdgeInsets.symmetric(vertical: 16),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                ZyraEmptyState(
+                  icon: Icons.route_outlined,
+                  iconWidget: const ZyraJourneyIcon(
+                    size: 34,
+                    color: ZyraColors.journeyGold,
+                  ),
+                  title: 'No Journey yet',
+                  titleKey: const ValueKey('journey_tab_empty_title'),
+                  message:
+                      'You have ${widget.capacity} ${widget.capacity == 1 ? 'place' : 'places'}. '
+                      'Send a Journey request from Profiles to begin.',
+                  ctaLabel: 'Browse profiles',
+                  ctaKey: const ValueKey('journey_tab_browse'),
+                  onCta: widget.onBrowse,
+                  canAct: current,
                 ),
-                title: 'No Journey yet',
-                titleKey: const ValueKey('journey_tab_empty_title'),
-                message:
-                    'You have ${widget.capacity} ${widget.capacity == 1 ? 'place' : 'places'}. '
-                    'Send a Journey request from Profiles to begin.',
-                ctaLabel: 'Browse profiles',
-                ctaKey: const ValueKey('journey_tab_browse'),
-                onCta: widget.onBrowse,
-                canAct: current,
-              ),
-              if (widget.capacity == 1) ...[
-                const SizedBox(height: ZyraPreviewSpacing.cardToCard),
-                _upsell(context, current),
+                if (widget.capacity == 1) ...[
+                  const SizedBox(height: ZyraPreviewSpacing.cardToCard),
+                  _upsell(context, current),
+                ],
               ],
-            ],
+            ),
           ),
         ),
       ),
@@ -461,6 +465,7 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
                       child: ZyraTabTitle('Journey'),
                     ),
                   ),
+                  const SizedBox(height: ZyraPreviewSpacing.cardToCard),
                   Expanded(child: _empty(current)),
                 ] else ...[
                   Stack(

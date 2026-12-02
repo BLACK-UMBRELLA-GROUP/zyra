@@ -554,7 +554,7 @@ void main() {
         chat: false,
       ));
       await _mount(h, guardian: true, tab: 3, model: basic);
-      await h.tap('guardian_seekers_journey_0');
+      await h.tap('guardian_seekers_journey_0_draft-sara');
       expect(h.latest.tab, 1);
       expect(h.latest.pages, isEmpty);
       await h.tap('guardian_journey');

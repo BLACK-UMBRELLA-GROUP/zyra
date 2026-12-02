@@ -1,0 +1,47 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line186/guardian/review_goldens_test.dart
+00:00 +0: Q260 exact removed Circle row pixels only
+[
+  {
+    "id": "g11_seeker__adam_main",
+    "size": [
+      430,
+      932
+    ],
+    "before_sha256": "6b3e368d3f5e1d4f698165271a945ec60cfe07e8c315a51a7025b01ed6b45172",
+    "after_sha256": "e6e46b1f79790ac519e2ff5f97534775e4569ca8fe14eebe820d75bf66c4b67c",
+    "changed_pixels": 1835,
+    "difference_bounds": [
+      37,
+      796,
+      392,
+      827
+    ],
+    "pixels_changed_outside_authorized_removed_circle_row": 0,
+    "retained_features_exact": true,
+    "authority": "Q258(7), Q260, DR-ZYRA-438; remove Circle row only; keep first card, Main Always shared, Additional disclosure, Current Journey and empty-state, both card bounds, avatar, title and all other pixels",
+    "thresholds_skips_assertions": "unchanged",
+    "golden_refreshed": false
+  },
+  {
+    "id": "g12_seeker__yusuf_additional",
+    "size": [
+      430,
+      932
+    ],
+    "before_sha256": "be9f54b2e22f051a3baf051ddc83c23f956ce765ee2cd1c54870dc34fa697e9b",
+    "after_sha256": "09736ff40188505e42921b72584ad00bfc9d08f239daaefae08419805df30794",
+    "changed_pixels": 1801,
+    "difference_bounds": [
+      37,
+      784,
+      392,
+      815
+    ],
+    "pixels_changed_outside_authorized_removed_circle_row": 0,
+    "retained_features_exact": true,
+    "authority": "Q258(7), Q260, DR-ZYRA-438; remove Circle row only; keep first card, Main Always shared, Additional disclosure, Current Journey and empty-state, both card bounds, avatar, title and all other pixels",
+    "thresholds_skips_assertions": "unchanged",
+    "golden_refreshed": false
+  }
+]
+00:00 +1: All tests passed!

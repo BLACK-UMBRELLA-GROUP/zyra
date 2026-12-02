@@ -387,52 +387,50 @@ void main() {
     }
   });
 
-  testWidgets(
-    'Account ready has an outlined secondary action and aligned status',
-    (tester) async {
-      final c = ZyraSignupPreviewController();
-      addTearDown(c.dispose);
-      c.seedSetup(guardian: false, verified: true);
-      c.addPhoto(_samplePhoto);
-      await _mount(tester, c);
-      final lookAround = tester.widget<OutlinedButton>(
-        _key('signup_look_around'),
-      );
-      expect(
-        lookAround.style!.backgroundColor!.resolve({}),
-        Colors.transparent,
-      );
-      expect(lookAround.style!.side!.resolve({})!.color.a, greaterThan(.2));
-      final statusRight = tester.getBottomRight(find.text('Done').first).dx;
-      for (final status in [
-        find.text('Done').last,
-        find.text('Set any time in Profile'),
-        find.text('Optional · add any time'),
-      ]) {
-        expect(tester.getBottomRight(status).dx, closeTo(statusRight, .01));
-      }
-      final circles = tester
-          .widgetList<Container>(find.byType(Container))
-          .where(
-            (widget) =>
-                widget.constraints?.maxWidth == 22 &&
-                widget.decoration is BoxDecoration &&
-                (widget.decoration! as BoxDecoration).shape == BoxShape.circle,
-          );
-      final emptyCircles = circles.where(
-        (widget) =>
-            (widget.decoration! as BoxDecoration).color == null &&
-            (widget.decoration! as BoxDecoration).border != null,
-      );
-      expect(emptyCircles.length, 2);
-      for (final circle in emptyCircles) {
-        expect(
-          ((circle.decoration! as BoxDecoration).border! as Border).top.color.a,
-          greaterThan(.25),
+  testWidgets('Account ready has a quiet secondary link and aligned status', (
+    tester,
+  ) async {
+    final c = ZyraSignupPreviewController();
+    addTearDown(c.dispose);
+    c.seedSetup(guardian: false, verified: true);
+    c.addPhoto(_samplePhoto);
+    await _mount(tester, c);
+    final lookAround = tester.widget<TextButton>(_key('signup_look_around'));
+    expect(lookAround.style!.side, isNull);
+    expect(lookAround.style!.foregroundColor!.resolve({}), ZyraColors.espresso);
+    expect(
+      tester.getTopLeft(_key('signup_look_around')).dy,
+      greaterThan(tester.getBottomRight(_key('signup_finish_setup')).dy),
+    );
+    final statusRight = tester.getBottomRight(find.text('Done').first).dx;
+    for (final status in [
+      find.text('Done').last,
+      find.text('Set any time in Profile'),
+      find.text('Optional · add any time'),
+    ]) {
+      expect(tester.getBottomRight(status).dx, closeTo(statusRight, .01));
+    }
+    final circles = tester
+        .widgetList<Container>(find.byType(Container))
+        .where(
+          (widget) =>
+              widget.constraints?.maxWidth == 22 &&
+              widget.decoration is BoxDecoration &&
+              (widget.decoration! as BoxDecoration).shape == BoxShape.circle,
         );
-      }
-    },
-  );
+    final emptyCircles = circles.where(
+      (widget) =>
+          (widget.decoration! as BoxDecoration).color == null &&
+          (widget.decoration! as BoxDecoration).border != null,
+    );
+    expect(emptyCircles.length, 2);
+    for (final circle in emptyCircles) {
+      expect(
+        ((circle.decoration! as BoxDecoration).border! as Border).top.color.a,
+        greaterThan(.25),
+      );
+    }
+  });
 
   testWidgets(
     'About you begins with an empty setup progress bar for both roles',

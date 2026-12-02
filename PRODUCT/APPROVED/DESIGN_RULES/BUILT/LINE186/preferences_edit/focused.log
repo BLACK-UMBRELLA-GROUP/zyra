@@ -1,0 +1,42 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: line186 preferences/edit real routes 430.0 cap 1.0
+00:01 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: line186 preferences/edit real routes 430.0 cap 1.3529411764705883
+00:01 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: line186 preferences/edit real routes 375.0 cap 1.0
+00:01 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: line186 preferences/edit real routes 375.0 cap 1.3529411764705883
+00:02 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: line186 preview legacy flags do not reconfirm Chapter3 lights
+00:02 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line186_preferences_edit_test.dart: (tearDownAll)
+00:02 +5: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line139_profile_edit_session_test.dart
+00:03 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line139_profile_edit_session_test.dart: About edits reach signup and Journey Bio without replacing preferences
+00:03 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line139_profile_edit_session_test.dart: Clear restores public profile facts and the previous canonical About
+00:03 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line139_profile_edit_session_test.dart: a fresh signup replaces earlier profile edits with its own public facts
+00:03 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line139_profile_edit_session_test.dart: female signup and later edits retain her actual partner applicability
+00:03 +9: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart
+00:03 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: (setUpAll)
+00:03 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: preference copy withdraws on account replacement
+00:04 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: preference copy withdraws on account ABA
+00:05 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: SDK-only ABA withdraws an open preference without account-generation change
+00:05 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: preview nested preference retains its lease across a root Developer sheet
+00:05 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: covered preference callbacks cannot edit or pop and work after return
+00:06 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: disposing the Profile hub withdraws an independently retained child
+00:06 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: same-key mode rebinding cannot adopt a copied ordinary draft
+00:06 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: same-key kind rebinding cannot adopt a copied ordinary draft
+00:06 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: same-key draft rebinding cannot adopt a copied ordinary draft
+00:06 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: same-key persist rebinding cannot adopt a copied ordinary draft
+00:06 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: same-key guard rebinding cannot adopt a copied ordinary draft
+00:06 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: same-key changes rebinding cannot adopt a copied ordinary draft
+00:06 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: caller notification withdraws its private ordinary child terminally
+00:06 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: healthy token refresh preserves edit/save and detached original draft
+00:07 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: covered ordinary save settles false without duplicate write or pop
+00:07 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: covered ordinary save settles true without duplicate write or pop
+00:07 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: late successful save cannot restore an account-replaced editor
+00:07 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_editor_opening_owner_test.dart: (tearDownAll)
+00:07 +26: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_result_quick_check_test.dart
+00:08 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_result_quick_check_test.dart: (setUpAll)
+00:08 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_result_quick_check_test.dart: V201 male viewer has 320 Chapter 3 choices
+00:08 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_result_quick_check_test.dart: V201 compatibility result and combined check at 430x932
+00:09 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_result_quick_check_test.dart: Q116 combined check shows missing and Amber at 430x932
+00:09 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_result_quick_check_test.dart: V201 compatibility result and combined check at 375x667
+00:09 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_result_quick_check_test.dart: Q116 combined check shows missing and Amber at 375x667
+00:09 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line92_result_quick_check_test.dart: (tearDownAll)
+00:09 +31: All tests passed!

@@ -227,7 +227,12 @@ void main() {
         expect(find.text('JOURNEY ACCESS'), findsOneWidget);
         expect(find.text('Past Journey summaries'), findsOneWidget);
         expect(find.text('View'), findsNWidgets(count));
-        expect(find.text('Free Journey place'), findsNWidgets(3 - count));
+        expect(
+          find.text(
+            '${3 - count} free Journey place${3 - count == 1 ? '' : 's'}',
+          ),
+          count == 3 ? findsNothing : findsOneWidget,
+        );
         await _cap(h, 'main_card_${count}_active_journeys');
       }
     },
@@ -326,7 +331,7 @@ void main() {
     (t) async {
       final h = _h(t);
       await _fixture(h, count: 1, basic: true);
-      expect(find.text('MAIN GUARDIAN'), findsOneWidget);
+      expect(find.text('YOUR MAIN GUARDIAN'), findsOneWidget);
       expect(find.text('View'), findsOneWidget);
       await _cap(h, 'seeker_basic_guardian_card');
       await swipeGuardianCard(t);
@@ -375,7 +380,9 @@ void main() {
       await h.flush();
       _oneLine(t, _key('guardian-manager-title'));
       final name = find.text('Ibrahim');
-      final paragraph = t.renderObject<RenderParagraph>(name);
+      final paragraph = t.renderObject<RenderParagraph>(
+        find.descendant(of: name, matching: find.byType(RichText)),
+      );
       expect(
         paragraph.getBoxesForSelection(
           const TextSelection(baseOffset: 6, extentOffset: 7),

@@ -349,12 +349,11 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     key: const ValueKey('signup_recovery'),
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      SizedBox(height: 36, child: Row(children: [_backButton()])),
+      _header(),
+      const SizedBox(height: 20),
       Expanded(
-        child: ZyraShadowScrollView(
-          key: const ValueKey('signup_recovery_scroll'),
-          padding: const EdgeInsets.only(top: 8, bottom: 20),
-          child: Column(
+        child: _card(
+          Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               _title(
@@ -362,45 +361,32 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                 'If you can still use your Apple or Google account, sign in '
                     'with it on any phone — your ZYRA account comes with you.',
               ),
-              const SizedBox(height: 16),
-              ZyraFloatingSurface(
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    color: ZyraColors.cardSurface,
-                    borderRadius: BorderRadius.circular(22),
-                  ),
-                  child: Padding(
-                    padding: const EdgeInsets.all(16),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          'LOST YOUR APPLE OR GOOGLE ACCOUNT?',
-                          style: ZyraText.label(),
-                        ),
-                        const Divider(height: 12),
-                        _recoveryStep(
-                          1,
-                          'Contact support',
-                          'Tell us your name and the email on your old Apple '
-                              'or Google account.',
-                        ),
-                        const Divider(height: 16),
-                        _recoveryStep(
-                          2,
-                          'We check it’s you',
-                          'A member of the ZYRA team checks your details by '
-                              'email. This can take a few days.',
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
+              const SizedBox(height: 22),
+              Text(
+                'LOST YOUR APPLE OR GOOGLE ACCOUNT?',
+                style: ZyraText.label(),
+              ),
+              const Divider(height: 12),
+              _recoveryStep(
+                1,
+                'Contact support',
+                'Tell us your name and the email on your old Apple '
+                    'or Google account.',
+              ),
+              const Divider(height: 16),
+              _recoveryStep(
+                2,
+                'We check it’s you',
+                'A member of the ZYRA team checks your details by '
+                    'email. This can take a few days.',
               ),
             ],
           ),
+          center: false,
+          scrollKey: const ValueKey('signup_recovery_scroll'),
         ),
       ),
+      const SizedBox(height: 12),
       _button(
         id: 'signup_recovery_contact',
         label: 'Contact support',
@@ -448,55 +434,57 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
 
   Widget _header() => SizedBox(
     height: 36,
-    child: Row(
-      children: [
-        if (c.canGoBack) _backButton() else const SizedBox(width: 34),
-        Expanded(
-          child: ZyraDeveloperTitle(
-            longPress: true,
-            child: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 12),
-              child: Semantics(
-                label: 'Sign up progress',
-                value: '${(c.progress * 100).round()}%',
-                child: LinearProgressIndicator(
-                  key: const ValueKey('signup_progress'),
-                  value: c.progress,
-                  minHeight: 2,
-                  borderRadius: BorderRadius.circular(2),
-                  color: ZyraColors.journeyGold,
-                  backgroundColor: ZyraColors.divider,
+    child: c.step == ZyraSignupStep.recovery
+        ? Row(children: [_backButton()])
+        : Row(
+            children: [
+              if (c.canGoBack) _backButton() else const SizedBox(width: 34),
+              Expanded(
+                child: ZyraDeveloperTitle(
+                  longPress: true,
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(vertical: 12),
+                    child: Semantics(
+                      label: 'Sign up progress',
+                      value: '${(c.progress * 100).round()}%',
+                      child: LinearProgressIndicator(
+                        key: const ValueKey('signup_progress'),
+                        value: c.progress,
+                        minHeight: 2,
+                        borderRadius: BorderRadius.circular(2),
+                        color: ZyraColors.journeyGold,
+                        backgroundColor: ZyraColors.divider,
+                      ),
+                    ),
+                  ),
                 ),
               ),
-            ),
+              if (c.step != ZyraSignupStep.accountReady) ...[
+                const SizedBox(width: 12),
+                TextButton(
+                  key: const ValueKey('signup_skip'),
+                  onPressed: _action(() {
+                    if (c.step == ZyraSignupStep.allSet) {
+                      if (c.enterZyra()) {
+                        widget.onEnter();
+                      }
+                    } else {
+                      c.skip();
+                    }
+                  }),
+                  style: TextButton.styleFrom(
+                    minimumSize: const Size(46, 32),
+                    padding: const EdgeInsets.symmetric(horizontal: 10),
+                    foregroundColor: ZyraColors.secondaryText,
+                    side: BorderSide(color: ZyraColors.surfaceBorder),
+                    shape: const StadiumBorder(),
+                    textStyle: ZyraText.body(size: 11),
+                  ),
+                  child: const Text('Skip'),
+                ),
+              ],
+            ],
           ),
-        ),
-        if (c.step != ZyraSignupStep.accountReady) ...[
-          const SizedBox(width: 12),
-          TextButton(
-            key: const ValueKey('signup_skip'),
-            onPressed: _action(() {
-              if (c.step == ZyraSignupStep.allSet) {
-                if (c.enterZyra()) {
-                  widget.onEnter();
-                }
-              } else {
-                c.skip();
-              }
-            }),
-            style: TextButton.styleFrom(
-              minimumSize: const Size(46, 32),
-              padding: const EdgeInsets.symmetric(horizontal: 10),
-              foregroundColor: ZyraColors.secondaryText,
-              side: BorderSide(color: ZyraColors.surfaceBorder),
-              shape: const StadiumBorder(),
-              textStyle: ZyraText.body(size: 11),
-            ),
-            child: const Text('Skip'),
-          ),
-        ],
-      ],
-    ),
   );
 
   Widget _title(String title, [String? detail]) => Column(
@@ -510,28 +498,30 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     ],
   );
 
-  Widget _card(Widget child, {bool center = true}) => ZyraFloatingSurface(
-    child: Container(
-      width: double.infinity,
-      decoration: BoxDecoration(
-        color: ZyraColors.cardSurface,
-        borderRadius: BorderRadius.circular(22),
-        border: Border.all(color: ZyraColors.surfaceBorder),
-      ),
-      child: LayoutBuilder(
-        builder: (context, box) => SingleChildScrollView(
-          physics: ZyraMotion.fixedCardScrollPhysics,
-          padding: const EdgeInsets.all(20),
-          child: ConstrainedBox(
-            constraints: BoxConstraints(
-              minHeight: math.max(0, box.maxHeight - 40),
+  Widget _card(Widget child, {bool center = true, Key? scrollKey}) =>
+      ZyraFloatingSurface(
+        child: Container(
+          width: double.infinity,
+          decoration: BoxDecoration(
+            color: ZyraColors.cardSurface,
+            borderRadius: BorderRadius.circular(22),
+            border: Border.all(color: ZyraColors.surfaceBorder),
+          ),
+          child: LayoutBuilder(
+            builder: (context, box) => SingleChildScrollView(
+              key: scrollKey,
+              physics: ZyraMotion.fixedCardScrollPhysics,
+              padding: const EdgeInsets.all(20),
+              child: ConstrainedBox(
+                constraints: BoxConstraints(
+                  minHeight: math.max(0, box.maxHeight - 40),
+                ),
+                child: center ? Center(child: child) : child,
+              ),
             ),
-            child: center ? Center(child: child) : child,
           ),
         ),
-      ),
-    ),
-  );
+      );
 
   Widget _button({
     required String id,
@@ -613,6 +603,23 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         : ZyraFloatingSurface(radius: 999, child: button);
   }
 
+  Widget _quietAction({
+    required String id,
+    required String label,
+    required VoidCallback onPressed,
+    Color color = ZyraColors.goldText,
+  }) => TextButton(
+    key: ValueKey(id),
+    onPressed: _action(onPressed),
+    style: TextButton.styleFrom(
+      foregroundColor: color,
+      minimumSize: const Size.fromHeight(44),
+      padding: const EdgeInsets.symmetric(vertical: 6),
+      textStyle: ZyraText.helper(),
+    ),
+    child: Text(label),
+  );
+
   Widget _later() => Padding(
     padding: const EdgeInsets.only(top: 7),
     child: TextButton(
@@ -652,7 +659,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
       _header(),
-      const SizedBox(height: 20),
+      const SizedBox(height: 41),
       _title(
         'How will you use ZYRA?',
         'Swipe to the one that fits you. You can add the other role later.',
@@ -798,7 +805,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
       _header(),
-      const SizedBox(height: 20),
+      const SizedBox(height: 41),
       _title(
         'Choose your membership',
         'Swipe to the one you want. Change any time in Membership.',
@@ -867,7 +874,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
       _header(),
-      const SizedBox(height: 20),
+      const SizedBox(height: 41),
       _title('Gender', 'This decides which profiles you see.'),
       const SizedBox(height: 20),
       for (final (index, label) in ['Male', 'Female'].indexed) ...[
@@ -910,12 +917,27 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  ZyraGoldRingMonogram(name: label, size: 84, fontSize: 36),
+                  ZyraGoldRingMonogram(
+                    name: label,
+                    size: 84,
+                    fontSize: 36,
+                    gradient: selected
+                        ? LinearGradient(
+                            colors: [
+                              ZyraColors.journeyGold.withValues(alpha: .12),
+                              ZyraColors.journeyGold.withValues(alpha: .12),
+                            ],
+                          )
+                        : null,
+                  ),
                   const SizedBox(height: 16),
-                  Text(label, style: ZyraText.smallTitle()),
+                  Text(label, style: ZyraText.bigLine()),
                   if (selected) ...[
                     const SizedBox(height: 8),
-                    Text('✓ CHOSEN', style: ZyraText.label()),
+                    Text(
+                      '✓ CHOSEN',
+                      style: ZyraText.label(color: ZyraColors.goldText),
+                    ),
                   ],
                 ],
               ),
@@ -935,7 +957,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       children: [
         if (widget.onEditDone == null) _header(),
         const SizedBox(height: 20),
-        Expanded(child: _card(_stepContent(), center: !verify)),
+        Expanded(child: _card(_stepContent(), center: allSet)),
         const SizedBox(height: 12),
         _button(
           id: allSet
@@ -961,6 +983,18 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                           }
                         : c.advance),
         ),
+        if (widget.onEditDone == null && c.step == ZyraSignupStep.addSeeker)
+          _quietAction(
+            id: 'signup_seeker_later',
+            label: 'Do this later',
+            onPressed: c.skip,
+          ),
+        if (widget.onEditDone == null && verify && !c.verificationDeferred)
+          _quietAction(
+            id: 'signup_verify_later',
+            label: 'Do this later',
+            onPressed: c.verifyLater,
+          ),
         if (c.isSetup && !allSet && widget.onEditDone == null) _later(),
       ],
     );
@@ -1467,15 +1501,6 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
           style: ZyraText.subtext(size: 12, color: ZyraColors.dangerText),
         ),
       ],
-      const SizedBox(height: 8),
-      TextButton(
-        key: const ValueKey('signup_seeker_later'),
-        onPressed: _action(c.skip),
-        child: Text(
-          'Do this later',
-          style: ZyraText.body(size: 14, color: ZyraColors.goldText),
-        ),
-      ),
     ],
   );
 
@@ -1526,15 +1551,6 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       ),
       Column(
         children: [
-          if (!c.verificationDeferred)
-            TextButton(
-              key: const ValueKey('signup_verify_later'),
-              onPressed: _action(c.verifyLater),
-              child: Text(
-                'Do this later',
-                style: ZyraText.body(size: 14, color: ZyraColors.goldText),
-              ),
-            ),
           if (c.verificationDeferred)
             Text(
               key: const ValueKey('signup_verify_deferred_message'),
@@ -1560,14 +1576,14 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
           const SizedBox(height: 26),
           Center(
             child: ZyraGoldRingMonogram(
-              name: c.firstName,
+              name: c.firstName.isEmpty ? 'Z' : c.firstName,
               size: 84,
               fontSize: 36,
             ),
           ),
           const SizedBox(height: 18),
           Text(
-            'Welcome, ${c.firstName}',
+            c.firstName.isEmpty ? 'Welcome to ZYRA' : 'Welcome, ${c.firstName}',
             textAlign: TextAlign.center,
             style: ZyraText.pageTitle(),
           ),
@@ -1602,7 +1618,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                   else ...[
                     _checklist(
                       'Photos',
-                      c.photos.isNotEmpty ? 'Done' : 'Add your photos',
+                      c.photos.isNotEmpty ? 'Done' : 'Add a photo',
                       done: c.photos.isNotEmpty,
                     ),
                     _checklist(
@@ -1631,11 +1647,11 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             onPressed: c.resumeSetup,
           ),
           const SizedBox(height: 10),
-          _button(
+          _quietAction(
             id: 'signup_look_around',
             label: 'Look around first',
-            outlined: true,
             onPressed: _pause,
+            color: ZyraColors.espresso,
           ),
           const SizedBox(height: 12),
           Text(
@@ -1661,41 +1677,67 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
           : Border(bottom: BorderSide(color: ZyraColors.divider)),
     ),
     padding: const EdgeInsets.symmetric(vertical: 13),
-    child: Row(
-      children: [
-        Container(
-          width: 22,
-          height: 22,
-          alignment: Alignment.center,
-          decoration: BoxDecoration(
-            shape: BoxShape.circle,
-            color: done ? ZyraColors.positiveGreen : null,
-            border: done
-                ? null
-                : Border.all(
-                    color: ZyraColors.warmOverlay.withValues(alpha: .3),
+    child: LayoutBuilder(
+      builder: (context, box) {
+        final titleStyle = DefaultTextStyle.of(
+          context,
+        ).style.merge(ZyraText.mainText());
+        final titleMeasure = TextPainter(
+          text: TextSpan(text: title, style: titleStyle),
+          textDirection: Directionality.of(context),
+          textScaler: MediaQuery.textScalerOf(context),
+        )..layout();
+        final titleWidth = math.min(
+          titleMeasure.width,
+          (box.maxWidth - 42) / 2,
+        );
+        titleMeasure.dispose();
+        return Row(
+          children: [
+            Container(
+              width: 22,
+              height: 22,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: done ? ZyraColors.positiveGreen : null,
+                border: done
+                    ? null
+                    : Border.all(
+                        color: ZyraColors.warmOverlay.withValues(alpha: .3),
+                      ),
+              ),
+              child: done
+                  ? const Icon(
+                      Icons.check,
+                      color: ZyraColors.ivoryTop,
+                      size: 13,
+                    )
+                  : null,
+            ),
+            const SizedBox(width: 12),
+            SizedBox(
+              width: titleWidth,
+              child: Text(title, style: titleStyle),
+            ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Align(
+                alignment: Alignment.centerRight,
+                child: Text(
+                  detail,
+                  textAlign: TextAlign.end,
+                  style: ZyraText.helper(
+                    color: done
+                        ? ZyraColors.secondaryText
+                        : ZyraColors.goldText,
                   ),
-          ),
-          child: done
-              ? const Icon(Icons.check, color: ZyraColors.ivoryTop, size: 13)
-              : null,
-        ),
-        const SizedBox(width: 12),
-        Expanded(child: Text(title, style: ZyraText.body(size: 14))),
-        const SizedBox(width: 8),
-        Flexible(
-          child: Align(
-            alignment: Alignment.centerRight,
-            child: Text(
-              detail,
-              textAlign: TextAlign.end,
-              style: ZyraText.helper(
-                color: done ? ZyraColors.secondaryText : ZyraColors.goldText,
+                ),
               ),
             ),
-          ),
-        ),
-      ],
+          ],
+        );
+      },
     ),
   );
 

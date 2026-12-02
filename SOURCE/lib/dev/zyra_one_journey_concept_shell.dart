@@ -3245,7 +3245,6 @@ class _ZyraOneJourneyConceptShellState
         [
           'filters',
           'filter_preferences',
-          'preference_quick_check',
           'settings',
           'phone_access',
           'edit_profile',
@@ -3660,7 +3659,6 @@ class _ZyraOneJourneyConceptShellState
     'phone_access' => _phoneAccess(),
     'edit_profile' ||
     'manage_photos' ||
-    'preference_quick_check' ||
     'filter_preferences' => _retainedAccountLeaf(),
     'membership' => _membershipView(),
     'one_upgrade' => ZyraOneUpgradePage(
@@ -7504,6 +7502,9 @@ class _ZyraOneJourneyConceptShellState
           final set = preferences.preferenceAnswerCount,
               total = preferences.preferenceOptionCount;
           return ZyraFocusDashboard(
+            greeting:
+                'Assalamu alaikum, ${_accountSession.ownProfile(false).firstName}.',
+            tileColumns: 2,
             canInteract: current,
             initialIndex: _myZyraFocusIndex,
             onIndexChanged: (index) => action(() {
@@ -7517,19 +7518,6 @@ class _ZyraOneJourneyConceptShellState
                   action(() {
                     unawaited(_resumeSignup());
                   }),
-                ),
-              if (!_guardianRole &&
-                  _accountSession.compatibility.hasPreferencesToCheck &&
-                  developerPreset == null)
-                ZyraFocusItem(
-                  id: 'preference-quick-check',
-                  icon: Icons.check,
-                  title: 'A few preferences need a quick check',
-                  detail:
-                      'The amber light now means “Open to this”. Tap each one again so it counts.',
-                  actionLabel: 'Check now',
-                  actionKey: 'focus-open-preference-quick-check',
-                  onAction: action(() => _open('preference_quick_check')),
                 ),
               for (final event in events)
                 ZyraFocusItem(
@@ -8778,6 +8766,14 @@ class _ZyraOneJourneyConceptShellState
       people: [
         for (final p in people)
           ZyraGuardianCardPerson(
+            fullName:
+                draftGuardians
+                    .where((guardian) => guardian.id == p.id)
+                    .map(
+                      (guardian) => '${guardian.firstName} ${guardian.surname}',
+                    )
+                    .firstOrNull ??
+                p.firstName,
             person: p,
             membership: _model.canUseSampleGuardianChat(p.id)
                 ? 'Guardian One'
@@ -9549,7 +9545,9 @@ class _ZyraOneJourneyConceptShellState
     final current = people.isEmpty ? null : people[selected < 0 ? 0 : selected];
     final fresh = _accountFreshGuard();
     final owner = (_tab, _page, _uiRevision, _routeStamp);
-    final circle = page == 'my_zyra' ? _currentCircleData() : null;
+    final circle = page == 'my_zyra' || page == 'seekers'
+        ? _currentCircleData()
+        : null;
     final arrivals = circle == null
         ? const <ZyraFamilyMessage>[]
         : (_circleAttention(circle).toList()
@@ -9582,6 +9580,29 @@ class _ZyraOneJourneyConceptShellState
       state: _guardianTabs,
       page: page,
       pastSummariesShared: _guardianSelectedHistoryAccess,
+      circleUnreadFor: (index) =>
+          fresh() &&
+              !_signupUnverified &&
+              index == _guardianTabs.seeker &&
+              index < 2 &&
+              circle != null
+          ? _currentCircleUnreadCount
+          : 0,
+      seekersJourneys: [
+        for (final person in people)
+          ZyraGuardianCardJourney(
+            id: person.id,
+            attempt: _model.attemptRevisionFor(person.id),
+            name: person.firstName,
+            stageNumber: _model.stageFor(person.id)?.order ?? 1,
+            stageName: _model.stageFor(person.id)?.label ?? 'Salam Exchange',
+            photo: _photos?.forIndex(draftProfiles.indexOf(person)).firstOrNull,
+            view: _conceptAccessFor('draft-guardian-hassan', person.id).view,
+            chat: _conceptAccessFor('draft-guardian-hassan', person.id).chat,
+            canChange: false,
+            chatCanChange: false,
+          ),
+      ],
       unverified: _signupUnverified,
       familyIntroductions: _canPreviewFamilyIntroductions
           ? _developerSamples.familyIntroductions.toList()
@@ -9791,6 +9812,25 @@ class _ZyraOneJourneyConceptShellState
       if (paid) _guardianFamilyIntroductionAction(action);
       return;
     }
+    if (action.startsWith('seekers_journey:')) {
+      if (_signupUnverified ||
+          _page != null ||
+          _tab != 3 ||
+          !_conceptHassanLinked) {
+        return;
+      }
+      final parts = action.split(':');
+      if (parts.length != 3 ||
+          int.tryParse(parts[1]) != state.seeker ||
+          state.seeker != 0) {
+        return;
+      }
+      final id = parts[2];
+      if (!_permittedGuardianJourneys.any((person) => person.id == id)) return;
+      _selectGuardianJourney(id);
+      _tabTo(1);
+      return;
+    }
     if (action.startsWith('seekers_')) {
       if (_page != null || _tab != 3 || !_conceptHassanLinked) return;
       final index = int.tryParse(action.split('_').last);
@@ -9805,10 +9845,13 @@ class _ZyraOneJourneyConceptShellState
         }
       } else {
         if (action.startsWith('seekers_circle_')) {
-          _move(() {
-            state.seeker = index;
-            _pages.add('guardian_circle');
-          });
+          if (_signupUnverified ||
+              index > 1 ||
+              index != state.seeker ||
+              _currentCircleData() == null) {
+            return;
+          }
+          _open('guardian_circle');
         } else if (action == 'seekers_journey_0' &&
             _guardianTabJourneyPeople.isNotEmpty) {
           final people = _guardianTabJourneyPeople;
@@ -10578,7 +10621,7 @@ class _ZyraOneJourneyConceptShellState
     guardian: _guardianRole,
     guardianInfoSeen: _guardianInfoSeen,
     phoneAccessSeen: _phoneAccessSeen,
-    name: _guardianRole ? 'Hassan Rahman' : 'Adam Khan',
+    name: _guardianRole ? 'Hassan Khan' : 'Adam Khan',
     age: _guardianRole ? '54' : '30',
     gender: 'Male',
     location: 'London',
@@ -11597,7 +11640,6 @@ class _ZyraOneJourneyConceptShellState
   bool get _isRetainedAccountPage => const [
     'edit_profile',
     'filter_preferences',
-    'preference_quick_check',
     'manage_photos',
   ].contains(_page);
 
@@ -11663,9 +11705,7 @@ class _ZyraOneJourneyConceptShellState
       );
     }
 
-    final preferences =
-        !guardian &&
-            (page == 'filter_preferences' || page == 'preference_quick_check')
+    final preferences = !guardian && page == 'filter_preferences'
         ? loadPreferences()
         : null;
     void back() {
@@ -11800,8 +11840,7 @@ class _ZyraOneJourneyConceptShellState
             child: ListenableBuilder(
               listenable: _accountSession,
               builder: (_, _) => switch (page) {
-                'filter_preferences' ||
-                'preference_quick_check' => FutureBuilder(
+                'filter_preferences' => FutureBuilder(
                   future: preferences,
                   builder: (_, snapshot) {
                     if (guardian || !current()) return const SizedBox.shrink();
@@ -11814,7 +11853,6 @@ class _ZyraOneJourneyConceptShellState
                       kind: CompatibilityEditorKind.trafficLights,
                       initialDraft: data.$1,
                       quickCheck: data.$2,
-                      openQuickCheck: page == 'preference_quick_check',
                       onPreviewReturn: (_) => back(),
                       canAct: current,
                       canRetain: retainedOwner,

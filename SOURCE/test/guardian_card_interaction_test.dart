@@ -756,13 +756,13 @@ void main() {
     }
     final invited = _card('preview-invited-omar');
     expect(invited, findsOneWidget);
-    expect(_edge('right'), findsNothing);
+    expect(_edge('right'), findsOneWidget);
     await tester.tapAt(
       tester.getRect(invited).centerRight - const Offset(12, 0),
     );
     await tester.pump();
-    expect(state().pages, [1, 0, 1, 2]);
-    expect(haptics() - before, 4);
+    expect(state().pages, [1, 0, 1, 2, 3]);
+    expect(haptics() - before, 5);
     await next(tester);
     expect(_card('add'), findsOneWidget);
     expect(_edge('left'), findsNothing);
@@ -771,9 +771,7 @@ void main() {
   });
 
   for (final count in [1, 2, 3, 4]) {
-    testWidgets('Guardian dots count $count people and never count Add', (
-      tester,
-    ) async {
+    testWidgets('Guardian dots count $count people plus Add', (tester) async {
       final linked = count == 1 ? 1 : count - 1;
       await mount(
         tester,
@@ -789,9 +787,9 @@ void main() {
         ],
       );
       final dots = tester.widget<ZyraProfilesDots>(_dots);
-      expect(dots.count, count);
+      expect(dots.count, count + 1);
       expect(dots.index, 0);
-      expect(_dotTarget(count), findsNothing);
+      expect(_dotTarget(count + 1), findsNothing);
       final firstDot = tester
           .widget<Semantics>(
             find.ancestor(
@@ -807,7 +805,7 @@ void main() {
           .properties;
       expect(firstDot.label, 'Hassan');
       expect(firstDot.selected, isTrue);
-      expect(tester.widget<ZyraProfilesDots>(_dots).count, count);
+      expect(tester.widget<ZyraProfilesDots>(_dots).count, count + 1);
       expect(tester.widget<ZyraProfilesDots>(_dots).index, 0);
       final physicalHaptics = haptics();
       await tester.tap(_dotTarget(0));
@@ -839,19 +837,20 @@ void main() {
       }
       await next(tester);
       expect(_card('add'), findsOneWidget);
-      expect(tester.widget<ZyraProfilesDots>(_dots).index, -1);
-      expect(tester.widget<ZyraProfilesDots>(_dots).count, count);
+      expect(tester.widget<ZyraProfilesDots>(_dots).index, count);
+      expect(tester.widget<ZyraProfilesDots>(_dots).count, count + 1);
       await tester.tap(_dotTarget(0));
       await tester.pump();
       expect(_card(_hassanId), findsOneWidget);
     });
   }
 
-  testWidgets('Basic with no Guardian offers Add without page dots', (
+  testWidgets('Basic with no Guardian offers Add with its single dot', (
     tester,
   ) async {
     await mount(tester, basic: true, people: []);
-    expect(_dots, findsNothing);
+    expect(tester.widget<ZyraProfilesDots>(_dots).count, 1);
+    expect(tester.widget<ZyraProfilesDots>(_dots).index, 0);
     expect(_card('add'), findsOneWidget);
     expect(find.text('View Seeker One'), findsNothing);
     final before = haptics();
@@ -945,7 +944,7 @@ void main() {
   for (final size in [const Size(430, 932), const Size(375, 667)]) {
     for (final places in [1, 2, 3]) {
       testWidgets(
-        'Guardian allocates $places equal Journey rows at ${size.width} pt',
+        'Guardian groups $places Journey places without empty bands at ${size.width} pt',
         (tester) async {
           ZyraText.testReadingFontFamily = _geometryFont;
           addTearDown(() => ZyraText.testReadingFontFamily = null);
@@ -986,7 +985,7 @@ void main() {
           );
           expect(tester.widget<LinearProgressIndicator>(progress).value, 1 / 8);
           expect(tester.getSize(progress).height, 3);
-          expect(first.top - label.bottom, closeTo(8, 0.1));
+          expect(first.top - label.bottom, closeTo(6, 0.1));
           for (final item in [
             stage,
             progress,
@@ -1000,11 +999,19 @@ void main() {
             expect(rect.bottom, lessThanOrEqualTo(first.bottom));
           }
           var last = first;
-          for (var i = 1; i < places; i++) {
-            final row = tester.getRect(_free(i));
-            expect(row.height, closeTo(first.height, 0.1));
-            expect(row.top - last.bottom, closeTo(0, 0.1));
+          if (places > 1) {
+            final row = tester.getRect(_free(places - 1));
+            expect(row.height, greaterThanOrEqualTo(56));
+            expect(row.top - first.bottom, closeTo(0, 0.1));
+            expect(
+              find.text(
+                '${places - 1} free Journey place${places == 2 ? '' : 's'}',
+              ),
+              findsOneWidget,
+            );
             last = row;
+          } else {
+            expect(find.textContaining('free Journey place'), findsNothing);
           }
           final summary = tester.getRect(_key('guardian-card-summary-row'));
           expect(summary.top - last.bottom, closeTo(0, 0.1));
@@ -1014,7 +1021,7 @@ void main() {
             matching: find.byType(Scrollable),
           );
           // Shared text and reader padding determine the natural reading
-          // extent; the fixed card and equal Journey rows remain unchanged.
+          // extent; the fixed card retains natural occupied rows and one grouped free row.
           final position = reader.evaluate().isEmpty
               ? null
               : tester.state<ScrollableState>(reader).position;
@@ -1682,7 +1689,7 @@ void main() {
     tester,
   ) async {
     await mount(tester);
-    final role = tester.widget<Text>(find.text('MAIN GUARDIAN'));
+    final role = tester.widget<Text>(find.text('YOUR MAIN GUARDIAN'));
     final heading = tester.widget<Text>(find.text('JOURNEY ACCESS'));
     final view = tester.widget<Text>(find.text('View'));
     expect(role.style!.fontSize, 11);

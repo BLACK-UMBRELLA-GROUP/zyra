@@ -1,0 +1,41 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line139_edit_profile_capture_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line139_edit_profile_capture_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line139_edit_profile_capture_test.dart: LOCK45 every editable row routes, saves and returns
+00:02 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line139_edit_profile_capture_test.dart: LOCK45 identity rows are locked and inline support opens Contact support
+00:02 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line139_edit_profile_capture_test.dart: LOCK45 bounded four-master rendered replay 430.0 scale 1.0
+00:02 +2 ~1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line139_edit_profile_capture_test.dart: LOCK45 bounded four-master rendered replay 430.0 scale 1.3
+00:02 +2 ~2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line139_edit_profile_capture_test.dart: LOCK45 bounded four-master rendered replay 375.0 scale 1.0
+00:02 +2 ~3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line139_edit_profile_capture_test.dart: LOCK45 bounded four-master rendered replay 375.0 scale 1.3
+00:02 +2 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line139_edit_profile_capture_test.dart: (tearDownAll)
+00:02 +2 ~4: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart
+00:03 +2 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart: (setUpAll)
+00:03 +2 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart: LOCK22 V4 actual Settings and Edit profile routes at 1.0
+00:04 +3 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart: LOCK22 V4 actual Settings and Edit profile routes at 2.0
+00:05 +4 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart: Settings retains every row action guardian=false smooth=false
+00:05 +5 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart: Settings retains every row action guardian=false smooth=true
+00:05 +6 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart: Settings retains every row action guardian=true smooth=false
+00:05 +7 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart: Settings retains every row action guardian=true smooth=true
+00:05 +8 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock22_v4_settings_edit_profile_test.dart: (tearDownAll)
+00:06 +8 ~4: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart
+00:06 +8 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: (setUpAll)
+00:06 +8 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Seeker One keeps locked row order and caller actions
+00:07 +9 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Seeker One Larger Text keeps targets and action labels
+00:07 +10 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Seeker One retains membership, places and settings destinations
+00:08 +11 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Seeker Basic keeps locked row order and caller actions
+00:08 +12 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Seeker Basic Larger Text keeps targets and action labels
+00:08 +13 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Seeker Basic retains membership, places and settings destinations
+00:08 +14 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Guardian One keeps locked row order and caller actions
+00:08 +15 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Guardian One Larger Text keeps targets and action labels
+00:09 +16 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Guardian One retains membership, places and settings destinations
+00:09 +17 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Guardian Basic keeps locked row order and caller actions
+00:09 +18 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Guardian Basic Larger Text keeps targets and action labels
+00:09 +19 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Guardian Basic retains membership, places and settings destinations
+00:10 +20 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Profile wraps long Seeker names
+00:10 +21 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Profile wraps long Guardian names
+00:10 +22 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Profile controls obey Off and revoke disabled taps
+00:10 +23 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: Profile controls obey Subtle and revoke disabled taps
+00:10 +24 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: retained Profile actions reject changed revoked admission owner
+00:10 +25 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: retained Profile actions reject changed account generation owner
+00:10 +26 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: retained Profile actions reject changed route owner
+00:10 +27 ~4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/profile_tab_monogram_contract_test.dart: (tearDownAll)
+00:10 +27 ~4: All tests passed!

@@ -15,6 +15,9 @@ import '../widgets/zyra_guardian_add_card.dart';
 import '../widgets/zyra_menu_sheet.dart';
 import 'zyra_one_journey_monogram_presentation.dart';
 import '../widgets/zyra_profile_image.dart';
+import '../widgets/zyra_profile_details_page.dart';
+import '../widgets/zyra_photo_card_header.dart';
+import '../widgets/zyra_one_pill.dart';
 import '../widgets/zyra_profiles_components.dart';
 import '../widgets/zyra_tab_title.dart';
 import '../widgets/zyra_tap_feedback.dart';
@@ -30,10 +33,12 @@ class ZyraGuardianCardPerson {
     required this.membership,
     required this.history,
     this.familyPlace = false,
+    this.fullName,
   });
   final WaliLinkedPerson person;
   final String membership;
   final bool history, familyPlace;
+  final String? fullName;
   bool get basic => membership == 'Guardian Basic';
 }
 
@@ -887,15 +892,18 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                 );
               },
             ),
-            if (_guardianCount > 0) ...[
+            if (_length > 0) ...[
               const SizedBox(height: ZyraPreviewSpacing.titleToDots),
               ZyraProfilesDots(
-                count: _guardianCount,
-                index: _index < _guardianCount ? _index : -1,
+                count: _length,
+                index: _index,
                 dotKey: (i) => ValueKey('guardian-card-dot-$i'),
                 targetKey: (i) => ValueKey('guardian-card-dot-target-$i'),
-                itemLabel: (i) =>
-                    i < people.length ? people[i].person.firstName : 'Omar',
+                itemLabel: (i) => i < people.length
+                    ? people[i].person.firstName
+                    : i == _length - 1
+                    ? 'Add a Guardian'
+                    : 'Omar',
                 canAct: faceLease,
                 canSelect: () => !_swipe.isMoving,
                 onSelected: _swipe.animateTo,
@@ -948,7 +956,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                             expectedTarget: target,
                           ),
                         ),
-                      if (index + 1 < _guardianCount)
+                      if (index + 1 < _length)
                         _edge(
                           left: false,
                           onTap: _action(
@@ -990,11 +998,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
           decoration: BoxDecoration(
             color: ZyraColors.cardSurface,
             borderRadius: BorderRadius.circular(22),
-            border: Border.all(
-              color: person?.person.isMain == true
-                  ? ZyraColors.journeyGold
-                  : ZyraColors.surfaceBorder,
-            ),
+            border: Border.all(color: ZyraColors.surfaceBorder),
           ),
           child: LayoutBuilder(
             builder: (context, box) {
@@ -1004,18 +1008,23 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
               // At compact widths the wider photo gap still leaves enough
               // room for the full stage labels without scrolling the card.
               final compact = box.maxWidth < 360;
-              final horizontalInset = person != null && compact ? 25.0 : 29.0;
+              final horizontalInset = compact ? 16.0 : 30.0;
               final content = Padding(
                 padding: EdgeInsets.symmetric(
                   horizontal: horizontalInset,
-                  vertical: 12,
+                  vertical: compact ? 12 : 16,
                 ),
                 child: person == null
-                    ? _invited(expandDetails: !useNaturalHeight)
+                    ? _invited(
+                        expandDetails: !useNaturalHeight,
+                        width: box.maxWidth - 2 * horizontalInset,
+                        height: box.maxHeight - (compact ? 24 : 32),
+                      )
                     : _linked(
                         person,
                         box.maxWidth - 2 * horizontalInset,
                         compact: compact,
+                        height: box.maxHeight - (compact ? 24 : 32),
                       ),
               );
               return SingleChildScrollView(
@@ -1062,88 +1071,157 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
     bool invited = false,
     required bool guardianOne,
     String? guardianId,
-  }) => Stack(
-    key: const ValueKey('tour_guardian_name'),
-    children: [
-      Padding(
-        padding: EdgeInsets.only(right: invited ? 0 : 44),
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.center,
-          children: [
-            ZyraGoldRingMonogram(
+    required double width,
+    required double availableHeight,
+  }) {
+    final nameStyle = ZyraText.title().copyWith(height: 1.15);
+    final roleStyle = ZyraText.label(
+      color: main ? ZyraColors.goldText : ZyraColors.secondaryText,
+    );
+    final textHeight =
+        zyraCardTextHeight(context, name, nameStyle, width) +
+        (guardianOne ? 7 + zyraCardOneHeight(context) : 0) +
+        6 +
+        zyraCardTextHeight(context, role, roleStyle, width);
+    return Stack(
+      key: const ValueKey('tour_guardian_name'),
+      children: [
+        Center(
+          child: ZyraPhotoCardHeader(
+            identity: guardianId ?? 'invited',
+            availableHeight: availableHeight,
+            width: width,
+            portraitSize: 112,
+            largeTextHeight: textHeight,
+            portraitBuilder: (size) => ZyraGoldRingMonogram(
               name: name,
               guardianOne: guardianOne,
-              size: 60,
-              fontSize: 28,
+              size: invited && size < 100 ? 60 : size,
+              fontSize: size < 100 ? 28 : 44,
+              ringWidth: 1.5,
               textScaler: TextScaler.noScaling,
               artworkOpacity: invited ? .55 : 1,
             ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    name,
-                    style: ZyraText.heading(
-                      size: 28,
-                    ).copyWith(fontWeight: FontWeight.w300),
-                  ),
-                  const SizedBox(height: 2),
-                  Text(
-                    role,
-                    style: ZyraText.label(
-                      color: main ? ZyraColors.goldText : ZyraColors.ink(.55),
-                    ),
-                  ),
+            textBuilder: (textWidth, compact) => Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: compact
+                  ? CrossAxisAlignment.start
+                  : CrossAxisAlignment.center,
+              children: [
+                zyraCardWords(
+                  context,
+                  name,
+                  nameStyle,
+                  textWidth,
+                  align: compact ? TextAlign.start : TextAlign.center,
+                ),
+                if (guardianOne) ...[
+                  const SizedBox(height: 7),
+                  const ZyraOnePill(),
                 ],
-              ),
-            ),
-          ],
-        ),
-      ),
-      if (!invited)
-        Positioned(
-          right: 0,
-          top: 0,
-          child: IconButton(
-            key: const ValueKey('guardian-card-menu'),
-            tooltip: 'Guardian actions',
-            icon: const Icon(Icons.more_horiz, size: 22),
-            onPressed: _action(_openMenu, expectedTarget: guardianId),
-            constraints: const BoxConstraints.tightFor(width: 44, height: 44),
-          ),
-        ),
-    ],
-  );
-
-  Widget _detail(String label, String value) => Container(
-    padding: const EdgeInsets.symmetric(vertical: 6),
-    decoration: BoxDecoration(
-      border: Border(top: BorderSide(color: ZyraColors.ink(.10))),
-    ),
-    child: Row(
-      children: [
-        Expanded(
-          child: Text(
-            label,
-            style: ZyraText.mainText(color: ZyraColors.ink(.55)),
-          ),
-        ),
-        const SizedBox(width: 8),
-        Flexible(
-          child: Align(
-            alignment: Alignment.centerRight,
-            child: Text(
-              value,
-              textAlign: TextAlign.right,
-              style: ZyraText.helper(color: ZyraColors.espresso),
+                const SizedBox(height: 6),
+                zyraCardWords(
+                  context,
+                  role,
+                  roleStyle,
+                  textWidth,
+                  align: compact ? TextAlign.start : TextAlign.center,
+                ),
+              ],
             ),
           ),
         ),
+        if (!invited)
+          Positioned(
+            right: -10,
+            top: -4,
+            child: IconButton(
+              key: const ValueKey('guardian-card-menu'),
+              tooltip: 'Guardian actions',
+              icon: const Icon(Icons.more_horiz, size: 22),
+              onPressed: _action(_openMenu, expectedTarget: guardianId),
+              constraints: const BoxConstraints.tightFor(width: 44, height: 44),
+            ),
+          ),
       ],
-    ),
-  );
+    );
+  }
+
+  Widget _facts(
+    (String, String) first,
+    (String, String) second,
+    String membership,
+    double width,
+  ) {
+    final half = (width - 10) / 2;
+    final stack =
+        ZyraProfileFactTile.needsFullWidth(
+          context,
+          first,
+          half,
+          guardianLayout: true,
+        ) ||
+        ZyraProfileFactTile.needsFullWidth(
+          context,
+          second,
+          half,
+          guardianLayout: true,
+        );
+    Widget tile((String, String) fact, double w) =>
+        ZyraProfileFactTile(fact, tileWidth: w, guardianLayout: true);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        if (stack) ...[
+          tile(first, width),
+          const SizedBox(height: 10),
+          tile(second, width),
+        ] else
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(child: tile(first, half)),
+              const SizedBox(width: 10),
+              Expanded(child: tile(second, half)),
+            ],
+          ),
+        const SizedBox(height: 10),
+        tile(('MEMBERSHIP', membership), width),
+      ],
+    );
+  }
+
+  double _factsHeight(
+    (String, String) first,
+    (String, String) second,
+    String membership,
+    double width,
+  ) {
+    final half = (width - 10) / 2;
+    final stack =
+        ZyraProfileFactTile.needsFullWidth(
+          context,
+          first,
+          half,
+          guardianLayout: true,
+        ) ||
+        ZyraProfileFactTile.needsFullWidth(
+          context,
+          second,
+          half,
+          guardianLayout: true,
+        );
+    double height((String, String) fact, double w) =>
+        ZyraProfileFactTile.heightFor(context, fact, w, guardianLayout: true);
+    return (stack
+            ? height(first, width) + 10 + height(second, width)
+            : (height(first, half) > height(second, half)
+                  ? height(first, half)
+                  : height(second, half))) +
+        10 +
+        height(('MEMBERSHIP', membership), width);
+  }
 
   String _date(DateTime? date, {bool short = false}) {
     if (date == null) return '';
@@ -1170,51 +1248,72 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
     ZyraGuardianCardPerson person,
     double width, {
     required bool compact,
+    required double height,
   }) {
     final guardian = person.person;
     final rows = widget.journeysFor(guardian.id).take(widget.capacity).toList();
     final textScaler = MediaQuery.textScalerOf(context);
     final stackChips = MediaQuery.sizeOf(context).width < 400;
     final stackIdentity = width < 245 || textScaler.scale(12) > 16;
+    final relationship = (
+      'RELATIONSHIP',
+      guardian.relationshipLabel ?? 'Guardian',
+    );
+    final linked = (
+      'LINKED',
+      guardian.linkedAt == null ? 'Not recorded' : _date(guardian.linkedAt),
+    );
+    final membership = person.familyPlace
+        ? 'Guardian One · Family place'
+        : person.membership;
+    final free = widget.capacity - rows.length;
+    final bodyHeight =
+        12 +
+        _factsHeight(relationship, linked, membership, width) +
+        14 +
+        zyraCardTextHeight(context, 'JOURNEY ACCESS', ZyraText.label(), width) +
+        6 +
+        rows.length *
+            (stackIdentity
+                ? 105
+                : stackChips
+                ? 82
+                : 74) +
+        (free > 0 ? 56 : 0) +
+        (textScaler.scale(14) > 18.21 ? 70 : 48);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _top(
-          guardian.firstName,
-          guardian.isMain ? 'MAIN GUARDIAN' : 'ADDITIONAL GUARDIAN',
-          main: guardian.isMain,
-          guardianId: guardian.id,
-          guardianOne:
-              person.familyPlace || person.membership == 'Guardian One',
+        Expanded(
+          child: _top(
+            person.fullName ?? guardian.firstName,
+            guardian.isMain ? 'YOUR MAIN GUARDIAN' : 'YOUR ADDITIONAL GUARDIAN',
+            main: guardian.isMain,
+            guardianId: guardian.id,
+            guardianOne:
+                person.familyPlace || person.membership == 'Guardian One',
+            width: width,
+            availableHeight: height - bodyHeight,
+          ),
         ),
-        const SizedBox(height: 12),
-        _detail('Relationship', guardian.relationshipLabel ?? 'Guardian'),
-        _detail(
-          'Membership',
-          person.familyPlace
-              ? 'Guardian One · Family place'
-              : person.membership,
-        ),
-        _detail('Linked', _date(guardian.linkedAt)),
-        const SizedBox(height: 8),
+        SizedBox(height: compact ? 8 : 12),
+        _facts(relationship, linked, membership, width),
+        SizedBox(height: compact ? 12 : 14),
         Text(
           'JOURNEY ACCESS',
           key: const ValueKey('guardian-card-journey-label'),
           style: ZyraText.label(),
         ),
-        const SizedBox(height: ZyraPreviewSpacing.labelToCard),
-        for (var i = 0; i < widget.capacity; i++)
-          Expanded(
-            child: i < rows.length
-                ? _journey(
-                    person,
-                    rows[i],
-                    stackChips: stackChips,
-                    stackIdentity: stackIdentity,
-                    compact: compact,
-                  )
-                : _freePlace(guardian.firstName, i),
+        const SizedBox(height: 6),
+        for (final row in rows)
+          _journey(
+            person,
+            row,
+            stackChips: stackChips,
+            stackIdentity: stackIdentity,
+            compact: compact,
           ),
+        if (free > 0) _freePlace(guardian.firstName, free),
         _history(
           person,
           stackMain: guardian.isMain && textScaler.scale(14) > 18.21,
@@ -1387,17 +1486,17 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
     );
   }
 
-  Widget _freePlace(String name, int index) => _accessRow(
-    key: ValueKey('guardian-card-free-place-$index'),
+  Widget _freePlace(String name, int count) => _accessRow(
+    key: ValueKey('guardian-card-free-place-$count'),
     child: Row(
       children: [
         CustomPaint(
           foregroundPainter: ZyraGuardianDashedBorder(
-            20,
+            15,
             ZyraColors.journeyGold,
           ),
           child: SizedBox.square(
-            dimension: 40,
+            dimension: 30,
             child: Icon(Icons.add, size: 18, color: ZyraColors.journeyGold),
           ),
         ),
@@ -1407,7 +1506,10 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('Free Journey place', style: ZyraText.mainText()),
+              Text(
+                '$count free Journey place${count == 1 ? '' : 's'}',
+                style: ZyraText.mainText(),
+              ),
               Text(
                 "$name's access is set when a Journey begins",
                 style: ZyraText.helper(color: ZyraColors.ink(.55)),
@@ -1422,7 +1524,8 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
   Widget _accessRow({required Key key, required Widget child}) => Container(
     key: key,
     alignment: Alignment.center,
-    padding: const EdgeInsets.symmetric(vertical: 3),
+    padding: const EdgeInsets.symmetric(vertical: 6),
+    constraints: const BoxConstraints(minHeight: 56),
     decoration: BoxDecoration(
       border: Border(top: BorderSide(color: ZyraColors.ink(.10))),
     ),
@@ -1477,8 +1580,8 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                 ? ZyraGuardianDashedBorder(20, ZyraColors.ink(.12))
                 : null,
             child: Container(
-              constraints: const BoxConstraints(minHeight: 28),
-              padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 3),
+              constraints: const BoxConstraints(minHeight: 30),
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
               decoration: BoxDecoration(
                 color: enabled
                     ? ZyraColors.journeyGold.withValues(alpha: .12)
@@ -1523,7 +1626,11 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
     );
   }
 
-  Widget _invited({required bool expandDetails}) {
+  Widget _invited({
+    required bool expandDetails,
+    required double width,
+    required double height,
+  }) {
     final sent = ZyraOneJourneyGuardianCards.previewInvitationSent;
     final expiry = ZyraOneJourneyGuardianCards.previewInvitationExpiry;
     final expired = !(widget.previewInvitationNow ?? sent).isBefore(expiry);
@@ -1612,21 +1719,60 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
         ),
       ),
     );
+    final factsHeight = _factsHeight(
+      ('RELATIONSHIP', 'Brother'),
+      ('STATUS', expired ? 'Expired $expiresOn' : 'Waiting for Omar'),
+      'Not joined yet',
+      width,
+    );
+    final detailsWidth = (width - 32).clamp(1.0, 270.0);
+    final sentence = expired
+        ? "Omar didn't accept within 14 days (ended $expiresOn)."
+        : 'Invitation sent $sentOn. Omar has until $expiresOn '
+              'to accept in their app. Access starts once they accept.';
+    final detailsHeight =
+        32 +
+        (expired ? 24 : 34) +
+        9 +
+        zyraCardTextHeight(
+          context,
+          expired ? 'The invitation has expired' : 'Waiting for Omar to accept',
+          ZyraText.mainText().copyWith(
+            height: 1.45,
+            fontWeight: FontWeight.w600,
+          ),
+          detailsWidth,
+        ) +
+        6 +
+        zyraCardTextHeight(
+          context,
+          sentence,
+          ZyraText.helper().copyWith(height: 1.45),
+          detailsWidth,
+        ) +
+        (!expired && cancel != null ? 62 : 0);
+    final gap = width < 330 ? 8.0 : 12.0;
+    final top = _top(
+      'Omar',
+      expired ? 'INVITATION EXPIRED' : 'INVITATION SENT',
+      invited: true,
+      guardianOne: false,
+      width: width,
+      availableHeight: height - factsHeight - 2 * gap - detailsHeight,
+    );
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _top(
-          'Omar',
-          expired ? 'INVITATION EXPIRED' : 'INVITATION SENT',
-          invited: true,
-          guardianOne: false,
+        if (expandDetails) Expanded(child: top) else top,
+        SizedBox(height: gap),
+        _facts(
+          ('RELATIONSHIP', 'Brother'),
+          ('STATUS', expired ? 'Expired $expiresOn' : 'Waiting for Omar'),
+          'Not joined yet',
+          width,
         ),
-        const SizedBox(height: 12),
-        _detail('Relationship', 'Brother'),
-        _detail('Membership', 'Not joined yet'),
-        _detail('Status', expired ? 'Expired $expiresOn' : 'Waiting for Omar'),
-        const SizedBox(height: 12),
-        if (expandDetails) Expanded(child: details) else details,
+        SizedBox(height: gap),
+        details,
       ],
     );
   }

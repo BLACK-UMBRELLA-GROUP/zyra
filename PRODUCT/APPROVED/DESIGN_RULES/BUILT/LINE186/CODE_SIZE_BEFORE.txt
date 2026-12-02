@@ -1,0 +1,9 @@
+| What | Size |
+|---|---|
+| All app code | 198,807 lines in 398 files |
+| Developer and preview code inside it | 81,138 lines in 116 files |
+| The Founder preview (planned app) | 45,963 lines in 51 files |
+| Test code | 278,964 lines in 691 files |
+| Test screenshots (goldens) | 3,061 images, 335 MB |
+| Old-app files that still mention Pause | 40 |
+| Old-app files that still mention Restart | 1 |

@@ -1,0 +1,194 @@
+{
+  "review": "PASS",
+  "reviewer": "preferences_edit independent test-preservation pass; own earlier preference changes disclosed",
+  "baseline": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "timestamp_utc": "2026-12-02T09:26:07.692492+00:00",
+  "scope": "Read-only review of all test diffs/new cases, manifest and exact two refreshed goldens. No SOURCE mutations or tests run in this review.",
+  "modified_dart_test_files": [
+    [
+      "guardian_card_interaction_test.dart",
+      41,
+      41
+    ],
+    [
+      "guardian_card_shell_test.dart",
+      12,
+      12
+    ],
+    [
+      "line121_signup_preview_widget_test.dart",
+      13,
+      13
+    ],
+    [
+      "retained_account_routes_test.dart",
+      8,
+      8
+    ],
+    [
+      "view_request_draft_widget_test.dart",
+      76,
+      76
+    ],
+    [
+      "visual/basic_plans_capture_test.dart",
+      5,
+      5
+    ],
+    [
+      "visual/line101_guardian_card_visual_test.dart",
+      4,
+      4
+    ],
+    [
+      "visual/line103_circle_unread_and_mute_test.dart",
+      4,
+      4
+    ],
+    [
+      "visual/line156_guardian_cards_circle_test.dart",
+      4,
+      4
+    ],
+    [
+      "visual/line157_circle_test.dart",
+      3,
+      3
+    ],
+    [
+      "visual/line157_compact_cards_test.dart",
+      2,
+      2
+    ],
+    [
+      "visual/line92_preference_quick_check_test.dart",
+      3,
+      3
+    ],
+    [
+      "visual/lock19_guardian_card_capture_test.dart",
+      7,
+      7
+    ],
+    [
+      "visual/lock24_tab_spacing_test.dart",
+      1,
+      1
+    ],
+    [
+      "visual/lock35_guardian_seekers_test.dart",
+      7,
+      7
+    ],
+    [
+      "visual/lock8_guardian_tabs_capture_test.dart",
+      12,
+      12
+    ],
+    [
+      "visual/lock8_v6_guardian_seeker_test.dart",
+      8,
+      8
+    ]
+  ],
+  "static_declaration_totals": [
+    210,
+    210
+  ],
+  "new_test_files": [
+    {
+      "path": "visual/line186_focus_journey_capture_test.dart",
+      "sha256": "77af85439d1610406de25340c0da40461ccf8c88077d62a5dfb3c93a46b53d77",
+      "skips": []
+    },
+    {
+      "path": "visual/line186_guardian_pages_test.dart",
+      "sha256": "1339a57c99482fe2dc2b61cdb4205986cd5c3ed15626cead8c9b184a40f06371",
+      "skips": []
+    },
+    {
+      "path": "visual/line186_preferences_edit_test.dart",
+      "sha256": "7b799a3a6ec50eba8424a077848cddcc634455581f7adbbf98b963d5589a1235",
+      "skips": []
+    },
+    {
+      "path": "visual/line186_signup_pages_test.dart",
+      "sha256": "e148bee02265d7a2c4d4699db9764d5e2e542e978ee73c88c50f6b2b942fa6e0",
+      "skips": []
+    }
+  ],
+  "approved_assertion_changes": {
+    "guardian": "Header Circle replaces removed card/role row, selected-Seeker and stale-action checks retained. Add included in dots; free rows grouped; status YOUR MAIN GUARDIAN. V476 lines1777/2073: label gap6; free circle30; grouped free count. Tolerances .1/.01 unchanged.",
+    "focus": "Two rows of two tiles,8pt gaps and Seeker greeting per LOCK52\u00a710; press helper scrolls actual tile into unclipped visible area.",
+    "signup": "Outlined secondary action replaced by quiet TextButton; alignment/status/identity checks retained.",
+    "preferences": "Only retired planned-preview Quick check case migrated to absent UI plus ordinary light save/setup persistence; ordinary Q116 and counterpart q26/q39 body byte-identical.",
+    "sample": "Scoped father surname Hassan Khan only."
+  },
+  "line92_ordinary_q116_and_counterpart_tail_byte_identical": true,
+  "protected_suites": [
+    "visual/zyra_visual_regression_test.dart",
+    "visual/line92_result_quick_check_test.dart",
+    "zyra_preference_reconfirmation_service_test.dart",
+    "compatibility_stage1_scorer_test.dart",
+    "zyra_unlock_recovery_test.dart",
+    "profile_unlock_breakdown_test.dart",
+    "zyra_unlock_score_disclosure_test.dart",
+    "zyra_unlock_ownership_read_test.dart",
+    "profile_unlock_preview_test.dart",
+    "zyra_draft_compatibility_score_designs_test.dart",
+    "line139_profile_edit_session_test.dart",
+    "line121_preference_setup_test.dart"
+  ],
+  "service_model_state_data_diff_paths": [],
+  "sample_session_model_changes": "Only Hassan surname literal in two existing preview files; no IDs/state machinery changed.",
+  "manifest_changed_json_paths": [
+    "/baselines/2/sha256",
+    "/baselines/2/bytes",
+    "/baselines/2/line186_update",
+    "/baselines/3/sha256",
+    "/baselines/3/bytes",
+    "/baselines/3/line186_update"
+  ],
+  "goldens": [
+    {
+      "id": "g11_seeker__adam_main",
+      "changed_pixels": 1835,
+      "difference_bounds_inclusive": [
+        37,
+        796,
+        392,
+        827
+      ],
+      "outside_removed_circle_row": 0,
+      "baseline_bytes_exact": true,
+      "manifest_hash_and_bytes_match": true
+    },
+    {
+      "id": "g12_seeker__yusuf_additional",
+      "changed_pixels": 1801,
+      "difference_bounds_inclusive": [
+        37,
+        784,
+        392,
+        815
+      ],
+      "outside_removed_circle_row": 0,
+      "baseline_bytes_exact": true,
+      "manifest_hash_and_bytes_match": true
+    }
+  ],
+  "exact_checker_thresholds_skips_assertions": "zyra_visual_regression_test.dart byte-identical; all17 modified test skip expressions unchanged; no broader comparator/config change. Manifest hash/bytes and line186 provenance added for2entries only.",
+  "coverage_qualification": "ACCOUNT_RECOVERY V2 \u00a71 expressly authorizes the current Founder-preview toast \u201cOpens the support form \u2014 no sign-in needed\u201d; new signup tests preserve that locked preview behavior. No real support-form navigation is claimed or required in186.",
+  "actionable_issues": [],
+  "oa": "OA-ZYRA-422",
+  "recovery_contract": "Current ACCOUNT_RECOVERY_SPEC_CURRENT_VERSION_V2.md \u00a71 read directly; no blocker.",
+  "reviewed_tracked_test_binary_diff_sha256": "44f60366729747bec6210bc1e43dc861199d9f110db2947368ee2169717c8794",
+  "case_table_columns": [
+    "SOURCE/test-relative file",
+    "before declarations",
+    "after declarations"
+  ],
+  "all_modified_skips_and_score_charge_unlock_lines_equal": true,
+  "protected_suites_all_byte_identical": true,
+  "golden_independent_evidence": "TEST_PRESERVATION_GOLDEN_PIXELS.json; before-left/after-right images viewed; RGBA decoded independently with Python stdlib."
+}

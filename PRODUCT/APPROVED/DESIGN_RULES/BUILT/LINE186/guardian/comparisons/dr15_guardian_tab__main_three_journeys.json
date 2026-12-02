@@ -1,0 +1,415 @@
+{
+  "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr15_guardian_tab__main_three_journeys.png",
+  "master_sha256": "6bac2dd6f826dfaafe5faeb3f07c1179f13ec3288bca3616958d2fa3f7a371aa",
+  "build": "build/line186/guardian/screens/dr15_guardian_tab__main_three_journeys.png",
+  "build_sha256": "c492aa0ea9dfca242be3152615c1480af24b44bc53aaad80abf29cb84b38efa3",
+  "comparison": "../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/comparisons/dr15_guardian_tab__main_three_journeys__master_left_build_right.png",
+  "size": [
+    1290,
+    2796
+  ],
+  "pixel_result": "DIFFERENT",
+  "different_pixels": 3381037,
+  "pixel_count": 3606840,
+  "different_pixel_fraction": 0.937395892249171,
+  "difference_bounds_px": [
+    0,
+    0,
+    1289,
+    2795
+  ],
+  "maximum_channel_difference": 210,
+  "mean_squared_channel_difference": 818.1128583469186,
+  "golden_refreshed": false,
+  "notes": [
+    "Shared line185 header, navigation, text jobs, surfaces, shadows and contrast fallback retained; pixel differences are reported, never marked MATCH.",
+    "Reference HTML rendering and actual Flutter glyph/anti-aliasing differ; actual text and geometry listed individually below.",
+    "Actual existing model stage fixtures differ from prototype: actual Sara Stage1 Salam Exchange; prototype dr14 Stage4 Faith & Values, dr17/dr18 Stage4 Family Review. Three-Journey capture retains each model person/stage.",
+    "Header unread is actual state0 in this fixture; prototype pictures2. Separate real-arrival test proves selected-Seeker2→0→Invite-disabled→2 and consumption.",
+    "All Guardian cards are flat with normal glass border; no Main gold edge or Add dashed/gold edge, as DR-ZYRA-440. Only plus/One monogram rings remain gold."
+  ],
+  "logical_geometry": {
+    "guardian-manager-title": [
+      20.0,
+      75.0,
+      304.0,
+      34.0
+    ],
+    "guardian-family-messages-top": [
+      324.0,
+      75.0,
+      38.0,
+      38.0
+    ],
+    "guardian-add-top": [
+      372.0,
+      75.0,
+      38.0,
+      38.0
+    ],
+    "guardian-card-draft-guardian-hassan": [
+      20.0,
+      152.0,
+      390.0,
+      672.0
+    ],
+    "guardian-card-journey-label": [
+      51.0,
+      530.0,
+      328.0,
+      16.0
+    ],
+    "guardian-card-tile-draft-sara": [
+      51.0,
+      552.0,
+      328.0,
+      71.0
+    ],
+    "guardian-card-summary-row": [
+      51.0,
+      765.0,
+      328.0,
+      42.0
+    ]
+  },
+  "rendered_text": [
+    {
+      "text": "Guardian",
+      "font_size": 28.0,
+      "font_weight": 300,
+      "bounds": [
+        20.0,
+        75.0,
+        304.0,
+        34.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "H",
+      "font_size": 28.0,
+      "font_weight": 200,
+      "bounds": [
+        73.56500244140625,
+        252.5,
+        18.8699951171875,
+        40.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Hassan Khan",
+      "font_size": 28.0,
+      "font_weight": 300,
+      "bounds": [
+        129.0,
+        232.5,
+        183.219970703125,
+        32.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "ONE",
+      "font_size": 11.0,
+      "font_weight": 400,
+      "bounds": [
+        138.0,
+        275.5,
+        25.022003173828125,
+        11.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "YOUR MAIN GUARDIAN",
+      "font_size": 11.0,
+      "font_weight": 400,
+      "bounds": [
+        129.0,
+        296.5,
+        136.09597778320312,
+        16.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "RELATIONSHIP",
+      "font_size": 11.0,
+      "font_weight": 400,
+      "bounds": [
+        67.0,
+        398.0,
+        84.677001953125,
+        16.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Father",
+      "font_size": 14.0,
+      "font_weight": 400,
+      "bounds": [
+        67.0,
+        417.0,
+        44.47801208496094,
+        20.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "LINKED",
+      "font_size": 11.0,
+      "font_weight": 400,
+      "bounds": [
+        236.0,
+        398.0,
+        41.19999694824219,
+        16.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "20 Sep 2026",
+      "font_size": 14.0,
+      "font_weight": 400,
+      "bounds": [
+        236.0,
+        417.0,
+        84.46205139160156,
+        20.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "MEMBERSHIP",
+      "font_size": 11.0,
+      "font_weight": 400,
+      "bounds": [
+        67.0,
+        467.0,
+        76.80299377441406,
+        16.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Guardian One",
+      "font_size": 14.0,
+      "font_weight": 400,
+      "bounds": [
+        67.0,
+        486.0,
+        98.25204467773438,
+        20.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "JOURNEY ACCESS",
+      "font_size": 11.0,
+      "font_weight": 400,
+      "bounds": [
+        51.0,
+        530.0,
+        328.0,
+        16.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Sara",
+      "font_size": 14.0,
+      "font_weight": 400,
+      "bounds": [
+        107.0,
+        559.0,
+        33.368011474609375,
+        20.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Stage 1 of 8\nSalam Exchange",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        107.0,
+        579.0,
+        108.32899475097656,
+        32.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "View",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        263.4180145263672,
+        578.5,
+        31.70599365234375,
+        19.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Chat",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        335.12400817871094,
+        578.5,
+        32.87599182128906,
+        19.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Aisha",
+      "font_size": 14.0,
+      "font_weight": 400,
+      "bounds": [
+        107.0,
+        630.0,
+        39.86201477050781,
+        20.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Stage 1 of 8\nSalam Exchange",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        107.0,
+        650.0,
+        108.32899475097656,
+        32.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "View",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        263.4180145263672,
+        649.5,
+        31.70599365234375,
+        19.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Chat",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        335.12400817871094,
+        649.5,
+        32.87599182128906,
+        19.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Maryam",
+      "font_size": 14.0,
+      "font_weight": 400,
+      "bounds": [
+        107.0,
+        701.0,
+        60.006011962890625,
+        20.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Stage 1 of 8\nSalam Exchange",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        107.0,
+        721.0,
+        108.32899475097656,
+        32.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "View",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        263.4180145263672,
+        720.5,
+        31.70599365234375,
+        19.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Chat",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        335.12400817871094,
+        720.5,
+        32.87599182128906,
+        19.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Past Journey summaries",
+      "font_size": 14.0,
+      "font_weight": 400,
+      "bounds": [
+        51.0,
+        779.5,
+        224.17503356933594,
+        20.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    },
+    {
+      "text": "Always shared",
+      "font_size": 13.0,
+      "font_weight": 400,
+      "bounds": [
+        281.17503356933594,
+        780.0,
+        97.82496643066406,
+        19.0
+      ],
+      "max_lines": null,
+      "overflow": null
+    }
+  ]
+}

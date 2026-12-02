@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-12-02T09:13:05.373807+00:00",
+  "line": 186,
+  "scope": "Sign-up and recovery page changes only",
+  "source_files": [
+    "SOURCE/lib/dev/zyra_signup_preview.dart",
+    "SOURCE/test/line121_signup_preview_widget_test.dart",
+    "SOURCE/test/visual/line186_signup_pages_test.dart"
+  ],
+  "implementation": [
+    "Typing step content starts at the top of its tall card; role/gender/membership question tops align with the typing question at y139 logical.",
+    "Recovery uses the same header component, tall card y118\u2013834 and main button y846\u2013898 at430x932 normal. Recovery keeps its pinned action and internal scroll on small screens.",
+    "Verify and Add your Seeker later actions follow the main button and retain existing guarded controller methods.",
+    "Account ready quiet Look around first TextButton retains pause route, status data and real setup action; empty first name displays Welcome to ZYRA and Z artwork.",
+    "Gender remains mutually exclusive; selected marker is gold, selected artwork has the locked pale-gold fill, and the choice name uses Big line24.",
+    "Checklist uses measured title width so normal430 trailing values fit without unnecessary line breaks; larger text still wraps."
+  ],
+  "preserved": [
+    "No controller, provider, service, dependency, infrastructure, native, identity or permission changes.",
+    "No verification, purchase or setup completion granted by new UI.",
+    "LOCK33 name limits and counter-from-five-left behavior retained pending Q263.",
+    "No returning-member state invented; absent route recorded under Q263."
+  ],
+  "verification": {
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=1 --dart-define=ZYRA_LINE186_CAPTURE=true test/visual/line186_signup_pages_test.dart test/visual/line148_lock50_rebase_proof_test.dart test/line121_signup_preview_widget_test.dart test/line121_signup_preview_controller_test.dart",
+    "passed": 56,
+    "failed": 0,
+    "new_skips": 0,
+    "duration_seconds": 44,
+    "test_scope": {
+      "line186": 7,
+      "existing_LOCK50_recovery_and_backup": 27,
+      "existing_signup_widget": 13,
+      "existing_signup_controller": 9
+    },
+    "analyzer": "Protected flutter analyze: No issues found (11.4s). Root final integrated rerun remains authoritative."
+  },
+  "captures": {
+    "primary": [
+      "dr21_signup__name",
+      "dr22_signup__gender",
+      "dr23_signup__welcome",
+      "dr24_signup__cant_sign_in"
+    ],
+    "settings": [
+      "430x932@3x text1",
+      "375x667@3x text1",
+      "430x932@3x text23/17",
+      "375x667@3x text23/17"
+    ],
+    "total_screens": 16,
+    "additional_proof": "All16 affected signup frames tested at both430 and375 at cap for layout exceptions and reachable main controls; genuine support/later/gender callbacks tested."
+  },
+  "goldens_refreshed": [],
+  "open_issue": "Q263: no current returning-member route; dr21 counters from0 vs currentLOCK33 threshold. Owner root filed question.",
+  "intermediate_log_disposition": [
+    "/Users/shakeelahmad/_to_delete/ZYRA_LINE186_2026-12-01/signup_final_tests.log",
+    "/Users/shakeelahmad/_to_delete/ZYRA_LINE186_2026-12-01/signup_final_scoped.log",
+    "/Users/shakeelahmad/_to_delete/ZYRA_LINE186_2026-12-01/signup_initial_tests.log",
+    "/Users/shakeelahmad/_to_delete/ZYRA_LINE186_2026-12-01/signup_recovery_existing.log",
+    "/Users/shakeelahmad/_to_delete/ZYRA_LINE186_2026-12-01/signup_existing_tests.log",
+    "/Users/shakeelahmad/_to_delete/ZYRA_LINE186_2026-12-01/signup_capture_tests.log"
+  ],
+  "run_history": "Earlier focused failures were obsolete OutlinedButton expectation, one offscreen test tap, and a transient compile during parallel preferences edits; final56PASS. None were a full-gate run.",
+  "support_limitation": "ACCOUNT_RECOVERY V2 \u00a71: Founder preview Contact support is the existing toast only; no support form, authentication, account creation or live transport is added."
+}

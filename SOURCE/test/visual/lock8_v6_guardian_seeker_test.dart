@@ -8,6 +8,7 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/dev/zyra_planned_family_messaging_screens.dart';
+import '../support/zyra_hidden_dev_controls_driver.dart';
 import 'baseline_capture_support.dart';
 import 'line145_capture_output.dart';
 
@@ -140,7 +141,10 @@ void main() {
       view(t).onAction('seeker_journey_draft-sara');
       await h.flush();
       expect(h.latest.pages.last, 'guardian_seeker');
-      await h.tap('guardian_circle');
+      expect(key('guardian_circle'), findsNothing);
+      await returnZyraPreviewPage(t);
+      await h.flush();
+      await h.tap('guardian_seekers_chat');
       final circle = t.widget<ZyraGuardianCircleScreen>(
         find.byType(ZyraGuardianCircleScreen),
       );
@@ -206,17 +210,17 @@ void main() {
     );
   }
 
-  testWidgets('V6 retained page actions expire after Circle navigation', (
+  testWidgets('V6 retained page actions expire after Journey navigation', (
     t,
   ) async {
     final h = await mount(t);
     final action = view(t).onAction;
-    await h.tap('guardian_circle');
-    expect(h.latest.pages.last, 'guardian_circle');
+    await h.tap('guardian_journey');
+    expect(h.latest.pages.last, 'guardian');
     action('seeker_journey_draft-sara');
     action('back');
     await h.flush();
-    expect(h.latest.pages.last, 'guardian_circle');
+    expect(h.latest.pages.last, 'guardian');
   });
 
   testWidgets('V6 selected permitted Journey label and target stay on Aisha', (
@@ -254,7 +258,7 @@ void main() {
 
   for (final seeker in [0, 1]) {
     testWidgets(
-      'V6 Seeker $seeker Larger Text scroll reaches all values and Circle at 430 and 320pt',
+      'V6 Seeker $seeker Larger Text scroll reaches all values with header-only Circle at 430 and 320pt',
       (t) async {
         final h = await mount(t, seeker: seeker, scale: 2);
         expect(t.takeException(), isNull);
@@ -268,26 +272,30 @@ void main() {
           const Offset(0, -900),
         );
         await h.flush();
-        await t.ensureVisible(key('guardian_circle'));
+        await t.ensureVisible(key('guardian_seeker_targets'));
         await h.flush();
-        expect(key('guardian_circle').hitTestable(), findsOneWidget);
+        expect(key('guardian_circle'), findsNothing);
+        expect(key('guardian_seeker_targets').hitTestable(), findsOneWidget);
         await cap(
           h,
           'g${seeker == 0 ? '11' : '12'}_larger_text_bottom.png',
-          'Actual 200% text, scrolled to reachable Circle action',
+          'Actual 200% text, scrolled to all role-page values',
         );
         t.view.physicalSize = const Size(960, 2016);
         await h.flush();
-        await t.ensureVisible(key('guardian_circle'));
+        await t.ensureVisible(key('guardian_seeker_targets'));
         await h.flush();
         expect(t.takeException(), isNull);
-        expect(key('guardian_circle').hitTestable(), findsOneWidget);
+        expect(key('guardian_circle'), findsNothing);
+        expect(key('guardian_seeker_targets').hitTestable(), findsOneWidget);
         await cap(
           h,
           'g${seeker == 0 ? '11' : '12'}_320pt_larger_text_bottom.png',
-          'Actual 320pt shell, 200% text, reachable Circle action',
+          'Actual 320pt shell, 200% text, reachable role-page values',
         );
-        await h.tap('guardian_circle');
+        await returnZyraPreviewPage(t);
+        await h.flush();
+        await h.tap('guardian_seekers_chat');
         expect(h.latest.pages.last, 'guardian_circle');
       },
     );

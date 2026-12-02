@@ -67,6 +67,7 @@ class ZyraFocusDashboard extends StatefulWidget {
     super.key,
     this.title = 'My ZYRA',
     this.greeting,
+    this.tileColumns,
     required this.items,
     required this.chips,
     required this.tiles,
@@ -77,6 +78,7 @@ class ZyraFocusDashboard extends StatefulWidget {
   });
   final String title;
   final String? greeting;
+  final int? tileColumns;
   final List<ZyraFocusItem> items;
   final List<ZyraFocusChip> chips;
   final List<ZyraFocusTile> tiles;
@@ -635,6 +637,39 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
   }
 
   Widget _tiles(BuildContext context, BoxConstraints bounds, double bottom) {
+    if (widget.tileColumns == 2) {
+      final width =
+          (bounds.maxWidth - 2 * ZyraPreviewSpacing.pageMargin - 8) / 2;
+      final height = tileHeight(context, width, 5);
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (var start = 0; start < widget.tiles.length; start += 2) ...[
+            if (start > 0) const SizedBox(height: 8),
+            SizedBox(
+              height: height,
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  for (var column = 0; column < 2; column++) ...[
+                    if (column > 0) const SizedBox(width: 8),
+                    Expanded(
+                      child: start + column < widget.tiles.length
+                          ? tile(
+                              widget.tiles[start + column],
+                              horizontalPadding: 5,
+                              verticalPadding: 14,
+                            )
+                          : const SizedBox.shrink(),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+          ],
+        ],
+      );
+    }
     // PF-15: Guardian quick access has three tiles, then two, with 8 pt gaps.
     if (widget.tiles.length == 5) {
       final width =

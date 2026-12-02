@@ -1,0 +1,103 @@
+{
+  "authority": "DOC-ZYRA-0566, LOCK52 V4 \u00a7\u00a79\u201313; LOCK30 V6; LOCK45 V3; Q258 answers(5),(6)",
+  "oa": "OA-ZYRA-422",
+  "source_files": [
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "sha256": "4a94d3fed1a5387c3ee29380538d0f4cb15e6f7738a19928d08932807e644aa6"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "sha256": "53262343b5d9f6a5d9d7b8743a20fcbd8abd80c5efe05e9922c1064bd6ccd4fa"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart",
+      "sha256": "1e1464001e9b1de03c3643139523e55bebcfab0e251d4bfd8e413977e7d1a62e"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "sha256": "adfb500a1ab57413f95462b0924a934cf8099b94ce81daa320bce9012599a7e7"
+    },
+    {
+      "path": "SOURCE/test/visual/line186_preferences_edit_test.dart",
+      "sha256": "7b799a3a6ec50eba8424a077848cddcc634455581f7adbbf98b963d5589a1235"
+    },
+    {
+      "path": "SOURCE/test/visual/line92_preference_quick_check_test.dart",
+      "sha256": "9b26fffaedbe96c86837f4b83cfc3f10a84ef2a9d50e4ef5b7052f7bab986227"
+    }
+  ],
+  "built": "Preview preference area/question rows grouped in cards with right counts. Legacy Quick check UI/routes supplied to preview are inert; Chapter3 lights use ordinary draft save, no canonical reconfirmation mark. Setup choices retain guarded existing local writes. Existing edit hub already one V3 page with Male/Female and no YOUR ANSWERS.",
+  "preserved": "Ordinary member editor, legacy result reader, service/state interfaces, counterpart projection, visible totals, scoring and paid behavior untouched. Existing test320/q26/q39/hidden keys and Q116 ordinary missing-sect assertions unchanged.",
+  "tests": {
+    "final_focused": {
+      "files": 9,
+      "pass": 70,
+      "fail": 0,
+      "existing_skip": 4,
+      "log": "final_focused.log"
+    },
+    "captures": {
+      "cases": 5,
+      "pass": 5,
+      "fail": 0,
+      "pngs": 16,
+      "side_by_side": 4,
+      "rendered_text_audit_failures": 0,
+      "sizes": [
+        "430x932",
+        "375x667"
+      ],
+      "scales": [
+        1,
+        1.3529411764705883
+      ],
+      "log": "captures.log"
+    },
+    "analyzer": "clean six scoped files; analyze.log",
+    "diff_check": "pass"
+  },
+  "comparisons": [
+    {
+      "name": "dr29_edit_profile__top",
+      "different_pixels": 3329541,
+      "different_pixel_fraction": 0.9231185747080547,
+      "maximum_channel_difference": 210.0,
+      "pixel_result": "DIFFERENT"
+    },
+    {
+      "name": "dr28_partner_preferences__area",
+      "different_pixels": 3420759,
+      "different_pixel_fraction": 0.948408856505972,
+      "maximum_channel_difference": 210.0,
+      "pixel_result": "DIFFERENT"
+    },
+    {
+      "name": "dr30_edit_profile__bottom",
+      "different_pixels": 3247327,
+      "different_pixel_fraction": 0.9003246609220259,
+      "maximum_channel_difference": 210.0,
+      "pixel_result": "DIFFERENT"
+    },
+    {
+      "name": "dr27_partner_preferences__main",
+      "different_pixels": 3201955,
+      "different_pixel_fraction": 0.8877452285102749,
+      "maximum_channel_difference": 211.0,
+      "pixel_result": "DIFFERENT"
+    }
+  ],
+  "refreshed_goldens": [],
+  "golden_refusal": "No pixel MATCH established; no golden refreshed.",
+  "retired_files_moved": [],
+  "retirement_reason": "No fully retired standalone file in scoped source: compatibility_result_quick_check remains used by non-scoped member screens, retained under brief.",
+  "pending": "Root independent review of exact visual differences; no golden refresh authorized by these non-MATCH pixel comparisons.",
+  "photos_help": {
+    "maximum_width": 230,
+    "style": "Helper13",
+    "full_text": true,
+    "ellipsis": false,
+    "basis": "V476 HS.editprofile R() has max-width230; Q258(6) removes truncation; root authorized Helper13 only this subtitle. Other shared row defaults remain12/unbounded."
+  },
+  "updated_at_utc": "2026-12-02T09:19:58.303357+00:00"
+}

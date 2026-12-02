@@ -1112,6 +1112,8 @@ class ZyraSettingsRow extends StatelessWidget {
     this.verticalPadding,
     this.horizontalPadding,
     this.subtitle,
+    this.subtitleMaxWidth,
+    this.subtitleSize = 12,
     this.locked = false,
     this.minHeight,
   });
@@ -1125,6 +1127,8 @@ class ZyraSettingsRow extends StatelessWidget {
   final String? value;
   final VoidCallback? onTap;
   final String? subtitle;
+  final double? subtitleMaxWidth;
+  final double subtitleSize;
   final bool locked;
   final double? minHeight;
   final bool smooth;
@@ -1175,12 +1179,17 @@ class ZyraSettingsRow extends StatelessWidget {
                   Text(label, style: ZyraText.mainText()),
                   if (subtitle != null) ...[
                     const SizedBox(height: 2),
-                    Text(
-                      subtitle!,
-                      style: ZyraText.body(
-                        size: 12,
-                        color: ZyraColors.secondaryText,
-                      ).copyWith(height: 1.35),
+                    ConstrainedBox(
+                      constraints: BoxConstraints(
+                        maxWidth: subtitleMaxWidth ?? double.infinity,
+                      ),
+                      child: Text(
+                        subtitle!,
+                        style: ZyraText.body(
+                          size: subtitleSize,
+                          color: ZyraColors.secondaryText,
+                        ).copyWith(height: 1.35),
+                      ),
                     ),
                   ],
                 ],

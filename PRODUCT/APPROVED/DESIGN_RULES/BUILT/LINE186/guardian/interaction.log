@@ -1,0 +1,391 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: Model starts Main Chat on and Additional Chat off
+00:00 +1: Model View off clears Chat and Basic cannot write a Chat grant
+00:00 +2: Main then linked-date order, invited Omar, Add last
+00:00 +3: Guardian swipes stop at either end without arrows
+00:00 +4: Normal horizontal touch slop separates a tap from a swipe both ways
+00:00 +5: Physical swipe selects the next complete card
+00:00 +6: Guardian follows a chip drag and springs back below the page threshold
+00:00 +7: Guardian neighbour follows a chip swipe and stays inert
+00:00 +8: A retained neighbour action stays inert after springback
+00:00 +9: Guardian resists at the end and animates edge and dot taps
+00:01 +10: Reduce Motion changes Guardian immediately without dragging artwork
+00:01 +11: 26 pt card edges select once and stop at the ends
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _KeyWidgetFinder:<Found 1 widget with key [<'guardian-card-edge-right'>]: [
+            GestureDetector-[<'guardian-card-edge-right'>](startBehavior: start, dependencies:
+[MediaQuery, ScrollConfiguration]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:759:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 759
+The test description was:
+  26 pt card edges select once and stop at the ends
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +11 -1: 26 pt card edges select once and stop at the ends [E]
+  Test failed. See exception logs above.
+  The test description was: 26 pt card edges select once and stop at the ends
+  
+00:01 +11 -1: Guardian dots count 1 people and never count Add
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:792:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 792
+The test description was:
+  Guardian dots count 1 people and never count Add
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +11 -2: Guardian dots count 1 people and never count Add [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian dots count 1 people and never count Add
+  
+00:01 +11 -2: Guardian dots count 2 people and never count Add
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <2>
+  Actual: <3>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:792:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 792
+The test description was:
+  Guardian dots count 2 people and never count Add
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +11 -3: Guardian dots count 2 people and never count Add [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian dots count 2 people and never count Add
+  
+00:01 +11 -3: Guardian dots count 3 people and never count Add
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <3>
+  Actual: <4>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:792:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 792
+The test description was:
+  Guardian dots count 3 people and never count Add
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +11 -4: Guardian dots count 3 people and never count Add [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian dots count 3 people and never count Add
+  
+00:01 +11 -4: Guardian dots count 4 people and never count Add
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <4>
+  Actual: <5>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:792:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 792
+The test description was:
+  Guardian dots count 4 people and never count Add
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +11 -5: Guardian dots count 4 people and never count Add [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian dots count 4 people and never count Add
+  
+00:01 +11 -5: Basic with no Guardian offers Add without page dots
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TypeWidgetFinder:<Found 1 widget with type "ZyraProfilesDots": [
+            ZyraProfilesDots(dependencies: [MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:854:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 854
+The test description was:
+  Basic with no Guardian offers Add without page dots
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +11 -6: Basic with no Guardian offers Add without page dots [E]
+  Test failed. See exception logs above.
+  The test description was: Basic with no Guardian offers Add without page dots
+  
+00:01 +11 -6: Add presses to 96 percent and cancels without opening
+00:01 +12 -6: Guardian card follows the selected roster entry after removal
+00:01 +13 -6: A parent page reset after removing the second Guardian opens the first card
+00:01 +14 -6: A drag begun before an authority revision cannot change cards
+00:01 +15 -6: A pointer down under the old owner cannot start a new drag
+00:01 +16 -6: Guardian allocates 1 equal Journey rows at 430.0 pt
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a numeric value within <0.1> of <8>
+  Actual: <6.0>
+   Which:  differs by <2.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:989:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 989
+The test description was:
+  Guardian allocates 1 equal Journey rows at 430.0 pt
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +16 -7: Guardian allocates 1 equal Journey rows at 430.0 pt [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian allocates 1 equal Journey rows at 430.0 pt
+  
+00:01 +16 -7: Guardian allocates 2 equal Journey rows at 430.0 pt
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a numeric value within <0.1> of <8>
+  Actual: <6.0>
+   Which:  differs by <2.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:989:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 989
+The test description was:
+  Guardian allocates 2 equal Journey rows at 430.0 pt
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +16 -8: Guardian allocates 2 equal Journey rows at 430.0 pt [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian allocates 2 equal Journey rows at 430.0 pt
+  
+00:01 +16 -8: Guardian allocates 3 equal Journey rows at 430.0 pt
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a numeric value within <0.1> of <8>
+  Actual: <6.0>
+   Which:  differs by <2.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:989:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 989
+The test description was:
+  Guardian allocates 3 equal Journey rows at 430.0 pt
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +16 -9: Guardian allocates 3 equal Journey rows at 430.0 pt [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian allocates 3 equal Journey rows at 430.0 pt
+  
+00:01 +16 -9: Guardian allocates 1 equal Journey rows at 375.0 pt
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a numeric value within <0.1> of <8>
+  Actual: <6.0>
+   Which:  differs by <2.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:989:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 989
+The test description was:
+  Guardian allocates 1 equal Journey rows at 375.0 pt
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +16 -10: Guardian allocates 1 equal Journey rows at 375.0 pt [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian allocates 1 equal Journey rows at 375.0 pt
+  
+00:02 +16 -10: Guardian allocates 2 equal Journey rows at 375.0 pt
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a numeric value within <0.1> of <8>
+  Actual: <6.0>
+   Which:  differs by <2.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:989:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 989
+The test description was:
+  Guardian allocates 2 equal Journey rows at 375.0 pt
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +16 -11: Guardian allocates 2 equal Journey rows at 375.0 pt [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian allocates 2 equal Journey rows at 375.0 pt
+  
+00:02 +16 -11: Guardian allocates 3 equal Journey rows at 375.0 pt
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a numeric value within <0.1> of <8>
+  Actual: <6.0>
+   Which:  differs by <2.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:989:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart line 989
+The test description was:
+  Guardian allocates 3 equal Journey rows at 375.0 pt
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +16 -12: Guardian allocates 3 equal Journey rows at 375.0 pt [E]
+  Test failed. See exception logs above.
+  The test description was: Guardian allocates 3 equal Journey rows at 375.0 pt
+  
+00:02 +16 -12: All eight stage labels fit three occupied places at 375 pt
+00:02 +17 -12: Guardian frame stays fixed when content overflows at 375.0 pt
+00:02 +18 -12: Guardian frame stays fixed when content overflows at 320.0 pt
+00:02 +19 -12: History physical and semantic taps each change one bit on the same card
+00:02 +20 -12: View and management actions keep the selected Guardian
+00:02 +21 -12: Main and Remove confirmations are cancellable and exact once
+00:02 +22 -12: Guardian menu dims the whole screen and has owned dismissal
+00:02 +23 -12: Covering Guardian actions dismisses only its stale sheet
+00:02 +24 -12: Seeker Basic keeps linked Guardians and opens independent Add and upgrade actions
+00:02 +25 -12: Retained page and history handlers reject a new Guardian target
+00:02 +26 -12: Retained page/history handlers reject changed account generation
+00:02 +27 -12: Retained page/history handlers reject changed external epoch
+00:03 +28 -12: Retained page/history handlers reject changed render revision
+00:03 +29 -12: Retained page/history handlers reject changed context
+00:03 +30 -12: Retained View and manage Confirm reject moved Guardian
+00:03 +31 -12: Retained View/Confirm handlers reject changed account generation
+00:03 +32 -12: Retained View/Confirm handlers reject changed external epoch
+00:03 +33 -12: Retained View/Confirm handlers reject changed render revision
+00:03 +34 -12: Retained View/Confirm handlers reject changed context
+00:03 +35 -12: Actual semantic View activation denies changed epoch before haptic
+00:03 +36 -12: External cover and recovery never revive old handlers
+00:03 +37 -12: Covered navigation route and return do not revive a page handle
+00:03 +38 -12: Local Family send reopens Invited and Cancel never enables Chat
+00:03 +39 -12: Context replacement clears a local invite and any owned sheet
+00:03 +40 -12: Same widget replacement never revives the original admission before feedback
+00:03 +41 -12: Observed denial permanently revokes that handle through authority return
+00:03 +42 -12: LOCK19 uses reading gold and the enabled-chip fallback
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:828:30)
+#2      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart:1685:25)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LOCK19 uses reading gold and the enabled-chip fallback
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +42 -13: LOCK19 uses reading gold and the enabled-chip fallback [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK19 uses reading gold and the enabled-chip fallback
+  
+00:03 +42 -13: Invited card uses a dashed waiting panel without a resend pill
+00:03 +43 -13: (tearDownAll)
+00:03 +43 -13: Some tests failed.
+
+Failing tests:
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: 26 pt card edges select once and stop at the ends
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Basic with no Guardian offers Add without page dots
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian allocates 1 equal Journey rows at 375.0 pt
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_interaction_test.dart: Guardian allocates 1 equal Journey rows at 430.0 pt
+  ... and 9 more

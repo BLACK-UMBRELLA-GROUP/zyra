@@ -629,12 +629,8 @@ Map<String, double> _verifySpacing(
               ['guardian_ended', 'guardian_notifications'],
             ]
           : [
-              [
-                'concept-my-requests',
-                'concept-my-introductions',
-                'concept-my-ended',
-                'focus-notifications',
-              ],
+              ['concept-my-requests', 'concept-my-introductions'],
+              ['concept-my-ended', 'focus-notifications'],
             ];
       final width = MediaQuery.sizeOf(
         t.element(find.byType(ZyraOneJourneyConceptShell)),
@@ -651,7 +647,7 @@ Map<String, double> _verifySpacing(
           check(
             'row $rowIndex tile gap $i',
             box(tiles[i]).left - box(tiles[i - 1]).right,
-            guardian ? 8 : 12,
+            8,
           );
           check(
             'row $rowIndex equal tile width $i',
@@ -660,9 +656,9 @@ Map<String, double> _verifySpacing(
           );
         }
       }
-      if (guardian) {
+      {
         gap(
-          'PF15 quick-access row gap',
+          'LOCK52 quick-access row gap',
           _key(rows.first.first),
           _key(rows.last.first),
           8,
@@ -677,7 +673,7 @@ Map<String, double> _verifySpacing(
               ? find.text(
                   'Assalamu alaikum, Hassan. You support Adam and Yusuf.',
                 )
-              : null,
+              : find.text('Assalamu alaikum, Adam.'),
         );
       } else {
         expect(_key('focus-dot-target-0'), findsNothing);
@@ -710,9 +706,9 @@ Map<String, double> _verifySpacing(
           'Journey access label to row',
           _key('guardian-card-journey-label'),
           screen == 'Guardian'
-              ? _key('guardian-card-free-place-0')
+              ? _key('guardian-card-free-place-${basic ? 1 : 3}')
               : _key('guardian-card-tile-draft-sara'),
-          8,
+          6,
         );
       }
   }

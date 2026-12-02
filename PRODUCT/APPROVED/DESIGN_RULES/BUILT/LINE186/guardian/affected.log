@@ -1,0 +1,118 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: model defaults and view revocation retain entitlement boundary
+00:00 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: actual shell saves a Past summary bit and confirms cancellation without opening Add
+00:01 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: the expired Omar invitation has no resend or Add route
+00:01 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: a restored invitation preserves its original preview clock start
+00:01 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: an invitation that expires during confirmation stays on the expired card
+00:01 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: LOCK19 V11 free-place fixture route at 430x932
+00:02 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: LOCK19 V11 free-place fixture route at 375x667
+00:02 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: actual shell View/Chat target and retained mutation deny after page change
+00:02 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: Family price preview leaves Chat and the invite unchanged
+00:02 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: actual Main/Remove confirm flows preserve other Guardian and Journey facts
+00:03 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: actual Basic keeps its roster and routes Add and upgrade separately
+00:03 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: actual tab switch invalidates retained confirm and permission delegates
+00:03 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: actual Make Main confirms without removing links or Journeys
+00:03 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_card_shell_test.dart: (tearDownAll)
+00:03 +13: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart
+00:04 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: (setUpAll)
+00:04 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 V6 Main card with two, three and zero active Journeys (variant: TargetPlatform.iOS)
+00:05 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 V6 Additional Basic, invited sample and Add last (variant: TargetPlatform.iOS)
+00:05 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 k09-k16 Family price preview, free-place invite and accepted projection (variant: TargetPlatform.iOS)
+00:06 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 V7 Seeker Basic Guardian and Add card (variant: TargetPlatform.iOS)
+00:06 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 Larger Text tiles and all sheet controls remain reachable (variant: TargetPlatform.iOS)
+00:06 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 narrow320 and200percent tiles/sheet/actions reachable (variant: TargetPlatform.iOS)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _TypeError was thrown running a test:
+type 'RenderSemanticsAnnotations' is not a subtype of type 'RenderParagraph' in type cast
+
+When the exception was thrown, this was the stack:
+#0      WidgetController.renderObject (package:flutter_test/src/controller.dart:990:51)
+#1      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart:383:27)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LOCK19 narrow320 and200percent tiles/sheet/actions reachable (variant: TargetPlatform.iOS)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +18 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 narrow320 and200percent tiles/sheet/actions reachable (variant: TargetPlatform.iOS) [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK19 narrow320 and200percent tiles/sheet/actions reachable (variant: TargetPlatform.iOS)
+  
+00:06 +18 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 actual shell samples are captured separately from named master data (variant: TargetPlatform.iOS)
+00:07 +19 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: (tearDownAll)
+00:07 +19 -1: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart
+00:08 +19 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: (setUpAll)
+00:08 +19 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Guardians follows Profiles and Journeys in shared Help
+00:08 +20 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Seeker One Add (empty=false) at 430x932
+00:09 +21 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Seeker One Add (empty=true) at 430x932
+00:09 +22 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Seeker Basic Add (empty=false) at 430x932
+00:09 +23 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Seeker Basic Add (empty=true) at 430x932
+00:09 +24 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Journey access geometry and switch at 430x932
+00:09 +25 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Help finds Guardians by summaries at 430x932
+00:09 +26 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Seeker One Add (empty=false) at 375x667
+00:10 +27 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Seeker One Add (empty=true) at 375x667
+00:10 +28 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Seeker Basic Add (empty=false) at 375x667
+00:10 +29 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Seeker Basic Add (empty=true) at 375x667
+00:10 +30 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Journey access geometry and switch at 375x667
+00:10 +31 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: Line 101 Help finds Guardians by summaries at 375x667
+00:10 +32 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line101_guardian_card_visual_test.dart: (tearDownAll)
+00:10 +32 -1: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart
+00:12 +32 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: (setUpAll)
+00:12 +32 -1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 opens My ZYRA and has five ordered tabs; real transitions and attention (variant: TargetPlatform.iOS)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "No current Journey": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart:120:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart line 120
+The test description was:
+  LOCK8 opens My ZYRA and has five ordered tabs; real transitions and attention (variant:
+  TargetPlatform.iOS)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +32 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 opens My ZYRA and has five ordered tabs; real transitions and attention (variant: TargetPlatform.iOS) [E]
+  Test failed. See exception logs above.
+  The test description was: LOCK8 opens My ZYRA and has five ordered tabs; real transitions and attention (variant: TargetPlatform.iOS)
+  
+00:12 +32 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 read-only Journey requests, switchers, confirmations and Network filter (variant: TargetPlatform.iOS)
+00:13 +33 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 Connect accepted, private composer, not now and all empty states (variant: TargetPlatform.iOS)
+00:14 +34 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 Journeys Seekers Profile and all-caught-up masters; Additional has no decisions (variant: TargetPlatform.iOS)
+00:14 +35 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 fresh role launch defaults to My ZYRA (variant: TargetPlatform.iOS)
+00:14 +36 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 Additional authority and revoked connection fail closed (variant: TargetPlatform.iOS)
+00:14 +37 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 long return retains local decisions while returning My ZYRA (variant: TargetPlatform.iOS)
+00:14 +38 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 Yusuf Circle isolates the local seeker identity and topics (variant: TargetPlatform.iOS)
+00:15 +39 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 local private chat report and block end only this connection (variant: TargetPlatform.iOS)
+00:15 +40 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 Network actions remain clear of nav and keep master label colours (variant: TargetPlatform.iOS)
+00:15 +41 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 all five tabs remain readable on compact phone at 200 percent text (variant: TargetPlatform.iOS)
+00:15 +42 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 PF8 family swipe stops at boundaries and rejects stale selection (variant: TargetPlatform.iOS)
+00:15 +43 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: (tearDownAll)
+00:15 +43 -2: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/basic_plans_capture_test.dart
+00:16 +43 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/basic_plans_capture_test.dart: (setUpAll)
+00:16 +43 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/basic_plans_capture_test.dart: capture Seeker Basic five tab roots and its full-place surfaces (variant: TargetPlatform.iOS)
+00:16 +43 ~1 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/basic_plans_capture_test.dart: capture Seeker Basic Membership, zero Unlocks and one-linked Guardian invite (variant: TargetPlatform.iOS)
+00:16 +43 ~2 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/basic_plans_capture_test.dart: capture Seeker Basic three pending requests, full place and Ended archive (variant: TargetPlatform.iOS)
+00:16 +43 ~3 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/basic_plans_capture_test.dart: capture Guardian Basic five current roots, upgrade and locked Network (variant: TargetPlatform.iOS)
+00:16 +43 ~4 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/basic_plans_capture_test.dart: capture Guardian Basic linked view-only Journey and no-current-Journey states (variant: TargetPlatform.iOS)
+00:16 +43 ~5 -2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/basic_plans_capture_test.dart: (tearDownAll)
+00:16 +43 ~5 -2: Some tests failed.
+
+Failing tests:
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock19_guardian_card_capture_test.dart: LOCK19 narrow320 and200percent tiles/sheet/actions reachable (variant: TargetPlatform.iOS)
+  /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_guardian_tabs_capture_test.dart: LOCK8 opens My ZYRA and has five ordered tabs; real transitions and attention (variant: TargetPlatform.iOS)

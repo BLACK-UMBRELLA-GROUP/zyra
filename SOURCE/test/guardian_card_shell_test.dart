@@ -97,7 +97,7 @@ void main() {
         findsNothing,
       );
       expect(find.text('Always shared'), findsOneWidget);
-      expect(find.text('MAIN GUARDIAN'), findsOneWidget);
+      expect(find.text('YOUR MAIN GUARDIAN'), findsOneWidget);
       expect(find.text('JOURNEY ACCESS'), findsOneWidget);
       await swipeGuardianCard(t);
       await h.flush();
