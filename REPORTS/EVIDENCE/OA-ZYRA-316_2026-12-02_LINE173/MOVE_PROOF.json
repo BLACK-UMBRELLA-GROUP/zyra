@@ -1,0 +1,97 @@
+[
+  {
+    "file": "SOURCE/test/membership_required_screen_test.dart",
+    "sibling": "SOURCE/test/membership_required_screen_old_app_test.dart",
+    "before_sha256": "0cf95d9248ad8af37b6fd7e1d525312ee45a9315aacf63c9f9877795bb1b227a",
+    "after_sha256": "83f241985a404723a401b1929ede77d67467eb7ccbf4f910c71d0b30c92cc5f6",
+    "sibling_sha256": "207231512d7dbdeee187623b091adb05a21c5bc179d5500e69789f0f9c64a438",
+    "declarations_unchanged": true,
+    "moved_exclusive_support": [
+      {
+        "name": "font hooks",
+        "sha256": "5c23df97051178e89767094d0e91ebc8e559e66039ea7b2b19d1b8feefbb40fc",
+        "one_copy": true
+      },
+      {
+        "name": "Guardian/Seeker loop",
+        "sha256": "4a5efe0f1e4b97715ad022c1bb8c019414725c1fa91b8d8aa8cc005268a3b852",
+        "one_copy": true
+      }
+    ]
+  },
+  {
+    "file": "SOURCE/test/my_zyra_attention_dot_test.dart",
+    "sibling": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+    "before_sha256": "53f8c47de71ce2d467f7cf4ea001e9796f1b07246d6326c004fb078a6dc89761",
+    "after_sha256": "107d6abe681dcf1e8c7266ea2111acd209586de242ff5f4ffd4b75dc08cf5744",
+    "sibling_sha256": "da5f03fc4069b8a16b3d31fdcfcb44ee596a4373dac5a7efb8b5bd495f3af002",
+    "declarations_unchanged": true,
+    "moved_exclusive_support": [
+      {
+        "name": "widget helpers",
+        "sha256": "5a9ea2a9b33ce9cf748025593166b8407dbae624ed3bdee612c49799c91e7ab5",
+        "one_copy": true
+      },
+      {
+        "name": "widget hooks",
+        "sha256": "d489929613dfa92754bd8b1436ffa64f40cc937865c94b1ee9c37a943e606ab4",
+        "one_copy": true
+      },
+      {
+        "name": "parameterized widget loops",
+        "sha256": "ec4c59633798cc6ae16e4480ac35245847f596b521b199ebe13bcb3d9a919a00",
+        "one_copy": true
+      }
+    ]
+  },
+  {
+    "file": "SOURCE/test/my_zyra_retirement_test.dart",
+    "sibling": "SOURCE/test/my_zyra_retirement_old_app_test.dart",
+    "before_sha256": "0a710ac6071a75da2649e187c00fc3f443b3edc8bcbddf84a716bc6c3d0492f2",
+    "after_sha256": "d09bff8b0ae3279c46fc2b6a421f746037a069a2637170d04e8f996d1104a416",
+    "sibling_sha256": "52755e94f01f239326ed2e7aeade7c87103af1166cd0449a7a7cf32dbb40502c",
+    "declarations_unchanged": true,
+    "moved_exclusive_support": [
+      {
+        "name": "widget resolution",
+        "sha256": "0a65498dc06ad542f996799ced6a8bc4d00a18357d604d8053c3592466281987",
+        "one_copy": true
+      },
+      {
+        "name": "widget hooks",
+        "sha256": "58ced8d401c04e202bfb66908f00f4bd2725ba9d666d4f54993e0ff6032469a3",
+        "one_copy": true
+      },
+      {
+        "name": "widget cases",
+        "sha256": "c842d30d6105c32313215152f49c92114fe345c8655c5756cb30a6eae3b6f1a7",
+        "one_copy": true
+      }
+    ]
+  },
+  {
+    "file": "SOURCE/test/notification_settings_parity_test.dart",
+    "sibling": "SOURCE/test/notification_settings_parity_old_app_test.dart",
+    "before_sha256": "46053c7dfb47d67faeebaa31b3dea51d96c80553af15115c1a978ba0fee7dc67",
+    "after_sha256": "60e2ae539cf3fc31d979453d91fcf0d7d97716dd6616e5290f44bc4a5229fcfb",
+    "sibling_sha256": "2ee3ea63830c2d67a67578e5c5ff652ba2b541ed7d0642aaac37e303aea50709",
+    "declarations_unchanged": true,
+    "moved_exclusive_support": [
+      {
+        "name": "widget font hooks",
+        "sha256": "197fa2c5741c1c485cb5410c169f7a7ac2ed3b7e966d9a5537fb5a5a781097d2",
+        "one_copy": true
+      },
+      {
+        "name": "widget values",
+        "sha256": "ebf931148d8b8f85f2a3bc2a86d51ec1dc626332e54afc0291999184441d41b9",
+        "one_copy": true
+      },
+      {
+        "name": "widget cases",
+        "sha256": "477e3a4fe3608678b48f7148118a7bcaed5cf92b141e42a7680c48bdcb1a35a6",
+        "one_copy": true
+      }
+    ]
+  }
+]

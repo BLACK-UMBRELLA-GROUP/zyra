@@ -1,0 +1,123 @@
+{
+  "review": "Independent read-only T07 final release-packet review",
+  "reviewed_utc": "2026-12-02T13:46:59.669569+00:00",
+  "source_commit": "17e5fee7a1fec3c2e74baccc33545fda99230b14",
+  "decision": "PASS - evidence packet consistent; source release permissible after parent completes evidence push and final preservation/index verification",
+  "findings": [],
+  "checks": {
+    "packet_count": {
+      "pass": true,
+      "detail": 17
+    },
+    "task_note_below4KB": {
+      "pass": true,
+      "detail": 3581
+    },
+    "source_identity_consistent": {
+      "pass": true,
+      "detail": null
+    },
+    "required_jobs_complete_success": {
+      "pass": true,
+      "detail": [
+        "Select Flutter tests",
+        "Flutter checks (shard 0)"
+      ]
+    },
+    "hosted_selected36": {
+      "pass": true,
+      "detail": null
+    },
+    "hosted_selection_matches_discovery": {
+      "pass": true,
+      "detail": null
+    },
+    "comparable_baseline_scope_disclosed": {
+      "pass": true,
+      "detail": null
+    },
+    "no_manual_full_trigger": {
+      "pass": true,
+      "detail": null
+    },
+    "exact96_runtime_scope": {
+      "pass": true,
+      "detail": null
+    },
+    "declaration_and_body_parity": {
+      "pass": true,
+      "detail": null
+    },
+    "classification_totals": {
+      "pass": true,
+      "detail": null
+    },
+    "per_file_totals": {
+      "pass": true,
+      "detail": null
+    },
+    "current_move_hash_membership_required_screen_test": {
+      "pass": true,
+      "detail": null
+    },
+    "current_move_hash_my_zyra_attention_dot_test": {
+      "pass": true,
+      "detail": null
+    },
+    "current_move_hash_my_zyra_retirement_test": {
+      "pass": true,
+      "detail": null
+    },
+    "current_move_hash_notification_settings_parity_test": {
+      "pass": true,
+      "detail": null
+    },
+    "queue_receipt_matches_current_bytes": {
+      "pass": true,
+      "detail": null
+    },
+    "core_evidence_review_pass": {
+      "pass": true,
+      "detail": null
+    },
+    "protected_analyzer": {
+      "pass": true,
+      "detail": null
+    },
+    "public_check_results": {
+      "pass": true,
+      "detail": null
+    },
+    "preservation_current_report": {
+      "pass": true,
+      "detail": null
+    }
+  },
+  "retained_exceptions": "Nine inseparable MIXED cases and24 OLD ONLY cases remain under live rules3/11; identity negative PrivacyAndDataScreen revocation preserved; membership/menu shared-private fixtures not copied/exposed. KEEP notification services retained.",
+  "privacy_review": "No private business document, credential or actual secret observed in the scoped evidence packet. Synthetic fixture values occur inside exact test-case metadata; public/content scan receipts report clear. No independent secret scanner was run by this reviewer.",
+  "limitations": [
+    "Required Select Flutter tests and Flutter checks jobs are completed/success; the workflow metadata snapshot can remain in_progress while separate continue-on-error report-only audits finish. This review does not require those audits or an evidence-only CI run for release.",
+    "Hosted progress logs enumerate only31of36 current and13of36 comparable-baseline names. Local JSONL parity supplies the complete96-case name/outcome proof. The8627-case prior full total is disclosed as a different selection, not claimed for this scoped push.",
+    "Parent owns final preservation refresh, scoped evidence public/outgoing scan, evidence commit/push, final foreign-index equality verification and dated daily-note release receipt.",
+    "No repository file edits, test/analyzer execution or Git calls were performed by this reviewer."
+  ],
+  "reviewed_packet_sha256": {
+    "BUILD.json": "60ebbd376be5f9b92a537c0fccf266f28d1c18dbd0a81fc303fa53f5d6c8823f",
+    "CASE_PROOF.json": "ac058b7cfff3632c2dac5b35a101274631db2e69fb7b8a5ee01ee90b0f553c3d",
+    "CHECKS.json": "f341966239c60769d54cda6241d601a6aea2996ccca5f24bbc1bb53aaac15a29",
+    "CLASSIFICATION.json": "13935ee3e1647696af6306786f49a943df2a75ab85ff955ef6491f12dd9cfd75",
+    "DISCOVERY.json": "a41aeb891ba2d419dc499adb4319bb50705b78c1c8561d8ac044760b9c70b91c",
+    "EVIDENCE_REVIEW.json": "d2027852ae19b6be447de6a513230083b517f81fd410fe0ad1155cf76b8cd603",
+    "HOSTED_BASELINE.json": "3b34344908262c7c7a5d95418aa76a2985850e4010ec41cef455f738d001fc9e",
+    "HOSTED_REQUIRED.json": "29bb0f51ba2feef85711fc435863ef2452d2b694f37a258741dcd4c7043d45ef",
+    "INDEPENDENT_CASE_REVIEW.json": "93430a419bd48c7c4e92b16135026cc15376e69c06ffdedf71a0fbfda8083878",
+    "INDEPENDENT_REVIEW.json": "d648cb1b690d7f06af449a9b3317071bb649612d5fe11829557c0d6fa8cae6bd",
+    "MOVE_PROOF.json": "a0a12edf92e1ca1cc75c6b265b4bb4cfe2b46811201fb4b3244bb1def31d385a",
+    "PRESERVATION.json": "db47d977f5186de1769935eeffef2ac2990e14fb09ef80011c34b23be208a351",
+    "PUBLIC_CHECKS.json": "e15161da09cc3983d2483b03f4dfda9a4d3366cce1092a799754c8d9edadc2cc",
+    "QUEUE_RECEIPT.json": "a7fcfc0f6cf085401584609f913a4408b6f7f7db15d63412764fd47f2ab47997",
+    "STARTUP_READS.json": "0fbb628315d6f0edc046ea7e6aab6053d7e42ee30783de3a9e44ba6efecd48ce",
+    "TASK_NOTE_2026-12-02.md": "f58c43b9e154d4a10a855beed6bfc59cbc9bf1e535519027fed1d3d776a9682e",
+    "USAGE_CHECKPOINT.json": "d0c3b96933c17422fbfa0c60dec78e3fe91217d3ec14e0768b1402b100b39145"
+  }
+}

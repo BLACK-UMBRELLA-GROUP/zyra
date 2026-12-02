@@ -1,0 +1,522 @@
+{
+  "review": "Independent read-only pre-publication source review T07",
+  "baseline": "767915e90a1f28f46ad9b10eb1c41c8f100c9a78",
+  "findings": [],
+  "checks": {
+    "exact_declarations": "69 before,69 after; all original complete call bytes appear once",
+    "runtime_source_expansion": "CORRECTED:96cases before and after (identity10,membership_management25,membership_required3,menu7,attention19,retirement7,exact_ack18,notification_settings7); independently verified protected baseline.jsonl/final.jsonl exact normalized file+name+result+skip metadata parity. Hidden events20before/24after excluded only by testDone.hidden flag.",
+    "moved_cases": 28,
+    "new_siblings": 4,
+    "untouched_originals_byte_identical": [
+      "SOURCE/test/line123_identity_panel_preview_test.dart",
+      "SOURCE/test/membership_management_screen_test.dart",
+      "SOURCE/test/menu_sheet_sizing_test.dart",
+      "SOURCE/test/notification_exact_ack_test.dart"
+    ],
+    "protected_snapshot_paths": 4191,
+    "unexpected_protected_changes": [],
+    "lib_workflow_scope_support_changes": [],
+    "fixtures": "Exclusive helper/hook blocks moved exactly once; retained plain cases do not read those widget-only font/preview/render helpers. No private name became public; no shared helper was copied; loop blocks retain original ordering and iteration domain.",
+    "imports": "Four split originals retain only dependencies of kept cases; new siblings remain same-folder with exact old dependencies and no newly invented test helper interface. KEEP notification services remain retained dependencies.",
+    "identity": "Original file byte-identical; planned E5 identity import and negative PrivacyAndDataScreen assertion stay in revocation case.",
+    "notification_exact": "16 kept service cases (13 declarations including4-case rows loop) +2 MIXED WaliHomeShell/service cases =18cases. Both widget cases directly call retained ZyraNotificationService.acknowledgeIds and assert confirmed ACK alongside old-shell effects, so rule3 whole cases stay; shared private/main-local fixture additionally prevents separate movement.",
+    "retirement": "Three retained MIXED contracts: live consumers source-contract loop across old and planned libraries; LOCK15/ordinary renderer presence and old design-kit existence; route/auth assertions over both founder planned entry and old member homes. All exact bytes retained, so no declaration split. Two legacy-widget cases move with exclusive _resolution/font/preview reset support.",
+    "membership_management": "22 declarations emit25cases through3two-value loops; 3 MIXED planned-store assertions+22OLD ONLY. Entire file byte-identical per rule11 shared fixtures.",
+    "menu": "3 declarations emit7cases (5planned,2old); byte-identical due shared main-local baseline/font hooks.",
+    "skip_golden_capture": "No skip metadata, golden matcher, capture flag or image path changed in any exact declaration. No capture generation enabled.",
+    "runtime_count_correction": "Prior independent source review mistakenly used declaration totals for two unchanged files: identity8 declarations actually10 cases, exact_ack15 declarations actually18 cases. Net+5 resolves91to96; exact declaration-body/source review remains valid.",
+    "runtime_case_evidence": "work/independent_runtime_case_review.json;96PASS/0FAIL/0SKIP before/after;68retained+28moved. Actual real case beginning loading and saving is preserved."
+  },
+  "files": [
+    {
+      "file": "SOURCE/test/line123_identity_panel_preview_test.dart",
+      "unchanged": true,
+      "before_declarations": 8,
+      "after_declarations": 8,
+      "all_exact_declarations_once": true,
+      "declarations": [
+        {
+          "original_line": 216,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 233,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 261,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 275,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 303,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 344,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 368,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 380,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/membership_management_screen_test.dart",
+      "unchanged": true,
+      "before_declarations": 22,
+      "after_declarations": 22,
+      "all_exact_declarations_once": true,
+      "declarations": [
+        {
+          "original_line": 136,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 182,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 219,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 259,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 281,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 315,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 342,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 375,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 405,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 427,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 447,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 467,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 514,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 553,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 580,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 602,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 635,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 667,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 696,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 743,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 852,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 873,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/membership_required_screen_test.dart",
+      "unchanged": false,
+      "before_declarations": 2,
+      "after_declarations": 2,
+      "all_exact_declarations_once": true,
+      "declarations": [
+        {
+          "original_line": 11,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 16,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        }
+      ],
+      "support": [
+        {
+          "name": "font hooks",
+          "exact_block_sha256": "b73cd8a85ebe66f4792494b3d39403742f0e59b0768138b0a5c6e61cc5f72bdf",
+          "copies_across_final": 1
+        },
+        {
+          "name": "Guardian/Seeker loop",
+          "exact_block_sha256": "4a5efe0f1e4b97715ad022c1bb8c019414725c1fa91b8d8aa8cc005268a3b852",
+          "copies_across_final": 1
+        }
+      ],
+      "all_nonimport_lines_preserved_once": true,
+      "sibling": "SOURCE/test/membership_required_screen_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/menu_sheet_sizing_test.dart",
+      "unchanged": true,
+      "before_declarations": 3,
+      "after_declarations": 3,
+      "all_exact_declarations_once": true,
+      "declarations": [
+        {
+          "original_line": 22,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 174,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 212,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_test.dart",
+      "unchanged": false,
+      "before_declarations": 5,
+      "after_declarations": 5,
+      "all_exact_declarations_once": true,
+      "declarations": [
+        {
+          "original_line": 129,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 159,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 187,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 219,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 281,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        }
+      ],
+      "support": [
+        {
+          "name": "widget helpers",
+          "exact_block_sha256": "65031557e422a6090bc3a9be23f19943c5e08f779615c298679be8c667b75144",
+          "copies_across_final": 1
+        },
+        {
+          "name": "widget hooks",
+          "exact_block_sha256": "81e4112641e92fa4d289c047e2ee8c77c518d623710683b49238890cd35beebd",
+          "copies_across_final": 1
+        },
+        {
+          "name": "parameterized widget loops",
+          "exact_block_sha256": "ec4c59633798cc6ae16e4480ac35245847f596b521b199ebe13bcb3d9a919a00",
+          "copies_across_final": 1
+        }
+      ],
+      "all_nonimport_lines_preserved_once": true,
+      "sibling": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/my_zyra_retirement_test.dart",
+      "unchanged": false,
+      "before_declarations": 7,
+      "after_declarations": 7,
+      "all_exact_declarations_once": true,
+      "declarations": [
+        {
+          "original_line": 71,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 85,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 110,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 136,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 167,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 184,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 211,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        }
+      ],
+      "support": [
+        {
+          "name": "widget resolution",
+          "exact_block_sha256": "5d9fbb88a85a9d73397cc0d488f62fc34f4d4e05fc49dd4cc4467c713f5b3868",
+          "copies_across_final": 1
+        },
+        {
+          "name": "widget hooks",
+          "exact_block_sha256": "328619d3430fa2c4300ca973ea58d40f1cf69995e330c17092dce7f2ed537c2a",
+          "copies_across_final": 1
+        },
+        {
+          "name": "widget cases",
+          "exact_block_sha256": "c842d30d6105c32313215152f49c92114fe345c8655c5756cb30a6eae3b6f1a7",
+          "copies_across_final": 1
+        }
+      ],
+      "all_nonimport_lines_preserved_once": true,
+      "sibling": "SOURCE/test/my_zyra_retirement_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/notification_exact_ack_test.dart",
+      "unchanged": true,
+      "before_declarations": 15,
+      "after_declarations": 15,
+      "all_exact_declarations_once": true,
+      "declarations": [
+        {
+          "original_line": 164,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 202,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 217,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 228,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 247,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 271,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 288,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 305,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 315,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 336,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 366,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 387,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 425,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 490,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 525,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/notification_settings_parity_test.dart",
+      "unchanged": false,
+      "before_declarations": 7,
+      "after_declarations": 7,
+      "all_exact_declarations_once": true,
+      "declarations": [
+        {
+          "original_line": 20,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 43,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 76,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 104,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 125,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 158,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        },
+        {
+          "original_line": 179,
+          "sha256_matches_snapshot": true,
+          "copies_across_final": 1
+        }
+      ],
+      "support": [
+        {
+          "name": "widget font hooks",
+          "exact_block_sha256": "189638fd8a39b78a63158643506cc2455dcbec59877958d60e3a0660abdd4457",
+          "copies_across_final": 1
+        },
+        {
+          "name": "widget values",
+          "exact_block_sha256": "ee7a96ce84033b7a6fcacf019c8e4c4b4ada545571d5ba45398036de2c309f54",
+          "copies_across_final": 1
+        },
+        {
+          "name": "widget cases",
+          "exact_block_sha256": "477e3a4fe3608678b48f7148118a7bcaed5cf92b141e42a7680c48bdcb1a35a6",
+          "copies_across_final": 1
+        }
+      ],
+      "all_nonimport_lines_preserved_once": true,
+      "sibling": "SOURCE/test/notification_settings_parity_old_app_test.dart"
+    }
+  ],
+  "decision": "PASS - no actionable source issues found",
+  "limitations": "Read-only source review plus independent protected baseline/final JSONL outcome audit; no tests or analyzer run by reviewer. Parent must validate hosted exact-source CI and outgoing public/secret checks."
+}

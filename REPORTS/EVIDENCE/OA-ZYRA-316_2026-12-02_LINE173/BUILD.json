@@ -1,0 +1,28 @@
+{
+  "line": 173,
+  "slice": "T07",
+  "authority": "OA-ZYRA-316 / DOC-ZYRA-0550",
+  "accepted_baseline": {
+    "commit": "767915e90a1f28f46ad9b10eb1c41c8f100c9a78",
+    "accepted_utc": "2026-12-02T13:34:31.689045+00:00",
+    "conversation": "new; started13:32 UK",
+    "previous_release": "line172 SOURCE/owned index released2026-12-02T13:26:43.952302+00:00",
+    "priority_review": "185/186/187 BUILT; dr01-dr30 present; no later queued row",
+    "disk": "30 GiB free at intake, above15GB minimum"
+  },
+  "source_commit": "17e5fee7a1fec3c2e74baccc33545fda99230b14",
+  "source_paths": [
+    "SOURCE/test/membership_required_screen_old_app_test.dart",
+    "SOURCE/test/membership_required_screen_test.dart",
+    "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+    "SOURCE/test/my_zyra_attention_dot_test.dart",
+    "SOURCE/test/my_zyra_retirement_old_app_test.dart",
+    "SOURCE/test/my_zyra_retirement_test.dart",
+    "SOURCE/test/notification_settings_parity_old_app_test.dart",
+    "SOURCE/test/notification_settings_parity_test.dart"
+  ],
+  "flutter_version": "3.44.2",
+  "build_mode": "test separation only; no app build",
+  "timestamp_utc": "2026-12-02T13:45:46.692629+00:00",
+  "live": false
+}

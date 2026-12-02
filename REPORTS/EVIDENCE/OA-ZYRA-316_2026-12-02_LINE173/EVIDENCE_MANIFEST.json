@@ -1,0 +1,26 @@
+{
+  "source_commit": "17e5fee7a1fec3c2e74baccc33545fda99230b14",
+  "authority": "OA-ZYRA-316 / DOC-ZYRA-0550",
+  "timestamp_utc": "2026-12-02T13:47:32.013701+00:00",
+  "files": {
+    "BUILD.json": "60ebbd376be5f9b92a537c0fccf266f28d1c18dbd0a81fc303fa53f5d6c8823f",
+    "CASE_PROOF.json": "ac058b7cfff3632c2dac5b35a101274631db2e69fb7b8a5ee01ee90b0f553c3d",
+    "CHECKS.json": "f341966239c60769d54cda6241d601a6aea2996ccca5f24bbc1bb53aaac15a29",
+    "CLASSIFICATION.json": "13935ee3e1647696af6306786f49a943df2a75ab85ff955ef6491f12dd9cfd75",
+    "DISCOVERY.json": "a41aeb891ba2d419dc499adb4319bb50705b78c1c8561d8ac044760b9c70b91c",
+    "EVIDENCE_REVIEW.json": "d2027852ae19b6be447de6a513230083b517f81fd410fe0ad1155cf76b8cd603",
+    "HOSTED_BASELINE.json": "3b34344908262c7c7a5d95418aa76a2985850e4010ec41cef455f738d001fc9e",
+    "HOSTED_REQUIRED.json": "29bb0f51ba2feef85711fc435863ef2452d2b694f37a258741dcd4c7043d45ef",
+    "INDEPENDENT_CASE_REVIEW.json": "93430a419bd48c7c4e92b16135026cc15376e69c06ffdedf71a0fbfda8083878",
+    "INDEPENDENT_REVIEW.json": "d648cb1b690d7f06af449a9b3317071bb649612d5fe11829557c0d6fa8cae6bd",
+    "MOVE_PROOF.json": "a0a12edf92e1ca1cc75c6b265b4bb4cfe2b46811201fb4b3244bb1def31d385a",
+    "PRESERVATION.json": "db47d977f5186de1769935eeffef2ac2990e14fb09ef80011c34b23be208a351",
+    "PUBLIC_CHECKS.json": "e15161da09cc3983d2483b03f4dfda9a4d3366cce1092a799754c8d9edadc2cc",
+    "QUEUE_RECEIPT.json": "a7fcfc0f6cf085401584609f913a4408b6f7f7db15d63412764fd47f2ab47997",
+    "RELEASE_REVIEW.json": "723c0a25bdc49c783ed8b8d4d1436b75c09b9f45e279db52bd5bd592ed3fd679",
+    "STARTUP_READS.json": "0fbb628315d6f0edc046ea7e6aab6053d7e42ee30783de3a9e44ba6efecd48ce",
+    "TASK_NOTE_2026-12-02.md": "f58c43b9e154d4a10a855beed6bfc59cbc9bf1e535519027fed1d3d776a9682e",
+    "USAGE_CHECKPOINT.json": "d0c3b96933c17422fbfa0c60dec78e3fe91217d3ec14e0768b1402b100b39145"
+  },
+  "note": "Manifest excludes itself. No app, source tree, compiled artifact or foreign document copy is stored here."
+}

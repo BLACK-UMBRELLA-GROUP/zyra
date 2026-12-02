@@ -1,0 +1,97 @@
+{
+  "protected_runs": {
+    "baseline": {
+      "command": [
+        "node",
+        "tooling/no_git_driver.mjs",
+        "flutter",
+        "test",
+        "--no-pub",
+        "--reporter",
+        "json",
+        "test/line123_identity_panel_preview_test.dart",
+        "test/membership_management_screen_test.dart",
+        "test/membership_required_screen_test.dart",
+        "test/menu_sheet_sizing_test.dart",
+        "test/my_zyra_attention_dot_test.dart",
+        "test/my_zyra_retirement_test.dart",
+        "test/notification_exact_ack_test.dart",
+        "test/notification_settings_parity_test.dart"
+      ],
+      "started_utc": "2026-12-02T13:35:18.692799+00:00",
+      "ended_utc": "2026-12-02T13:35:30.529728+00:00",
+      "exit": 0
+    },
+    "final": {
+      "command": [
+        "node",
+        "tooling/no_git_driver.mjs",
+        "flutter",
+        "test",
+        "--no-pub",
+        "--reporter",
+        "json",
+        "test/line123_identity_panel_preview_test.dart",
+        "test/membership_management_screen_test.dart",
+        "test/membership_required_screen_test.dart",
+        "test/menu_sheet_sizing_test.dart",
+        "test/my_zyra_attention_dot_test.dart",
+        "test/my_zyra_retirement_test.dart",
+        "test/notification_exact_ack_test.dart",
+        "test/notification_settings_parity_test.dart",
+        "test/membership_required_screen_old_app_test.dart",
+        "test/my_zyra_attention_dot_old_app_test.dart",
+        "test/my_zyra_retirement_old_app_test.dart",
+        "test/notification_settings_parity_old_app_test.dart"
+      ],
+      "started_utc": "2026-12-02T13:36:29.672006+00:00",
+      "ended_utc": "2026-12-02T13:36:38.606083+00:00",
+      "exit": 0
+    },
+    "analyzer": {
+      "command": [
+        "node",
+        "tooling/no_git_driver.mjs",
+        "flutter",
+        "analyze",
+        "--no-pub"
+      ],
+      "started_utc": "2026-12-02T13:36:38.608416+00:00",
+      "ended_utc": "2026-12-02T13:36:50.019443+00:00",
+      "exit": 0
+    }
+  },
+  "analyzer_output": "Analyzing SOURCE...                                             \nNo issues found! (ran in 10.1s)\n",
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,529 lines in 700 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,544 lines in 704 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "declarations_before_after": [
+    69,
+    69
+  ],
+  "cases_before_after": [
+    96,
+    96
+  ],
+  "pass_fail_skip": [
+    96,
+    0,
+    0
+  ],
+  "failed_full_runs": 0,
+  "failed_connectivity_attempts": 0,
+  "no_capture_generation": true,
+  "source_outgoing_secret_scan": {
+    "command": [
+      "gitleaks",
+      "detect",
+      "--source",
+      ".",
+      "--log-opts=origin/main..HEAD",
+      "--redact",
+      "--no-banner"
+    ],
+    "exit": 0,
+    "head": "17e5fee7a1fec3c2e74baccc33545fda99230b14",
+    "timestamp_utc": "2026-12-02T13:39:40.713200+00:00"
+  }
+}

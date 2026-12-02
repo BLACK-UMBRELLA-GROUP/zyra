@@ -1,0 +1,55 @@
+{
+  "protected": {
+    "checked": 4191,
+    "changed": [],
+    "manifest_sha256": "2a06526f66fe3fbb9ba86f96e9786eadc250f083de4052e0300f8b1fd6fb134b"
+  },
+  "prior_evidence": {
+    "checked": 26630,
+    "changed": [],
+    "manifest_sha256": "0e724e2562de776129e633540136147a113f6f75ee0472299806abd18743245f"
+  },
+  "source_build_evidence": {
+    "checked": 17662,
+    "changed": [],
+    "manifest_sha256": "626214409a3aa69fa16ec05631bc7b65909c3284e50895b05ba4dfe42d507580"
+  },
+  "golden_capture": {
+    "checked": 9533,
+    "changed": [],
+    "manifest_sha256": "148dd73f405ba32cc5cd94a8f195095fc71d3296387d576fe561774c087a3ab6"
+  },
+  "foreign_dirty": {
+    "checked": 825,
+    "changed": [],
+    "manifest_sha256": "b991945b7aedeced97764fe21844add1b7c792c056ddce897bc36656239a0de9"
+  },
+  "queue173_receipt": {
+    "before_sha256": "15534ac14f00903fbaa89f5744403f6d0a9a80f40d5cbce0c7246947ad760c0a",
+    "after_sha256": "f3373875b327e396316a9d2a65717acbbf6bb6dd484f482bd07b34bddc0c56a9",
+    "old_row_sha256": "d2cefbf3c6f232fd99679a3f4c8593c64d8802f8d65f81ad76ee5abfdcf7da57",
+    "new_row_sha256": "5cf2cd768b1998e59d7458c32c8390948d7869940a28bdf9516bfff9acaae4f0",
+    "only_row173_status_receipt_live_tag_changed": true,
+    "all_other_bytes_exact": true,
+    "preexisting_staged_queue_excluded_from_publication": true,
+    "timestamp_utc": "2026-12-02T13:45:22.383496+00:00"
+  },
+  "preexisting_index_preserved": true,
+  "checked_utc": "2026-12-02T13:45:44.320912+00:00",
+  "preexisting_index_sha256": "c81d6b2264fc5aabf13ef975bb9e6b13e7912abc5000e1400d9d65623b5f7ce2",
+  "all_lib_bytes_unchanged": {
+    "files": 400,
+    "dart_files": 398,
+    "new_files": 0
+  },
+  "test_pngs": {
+    "count": 3061,
+    "new_files": 0,
+    "bytes_changed": 0
+  },
+  "ignored_prior_evidence": {
+    "checked": 21355,
+    "manifest_sha256": "b41f655ce675c3ae2250a7031eb20338f793abea59e8a26ac33c12308b2ef64f",
+    "coverage": "Subset of pre-test prior_evidence snapshot; every path covered by the same hash preservation check."
+  }
+}

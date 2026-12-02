@@ -1,0 +1,36 @@
+{
+  "actual_selector": ".github/scripts/zyra_test_scope.py",
+  "predicted_source_push": {
+    "mode": "selected",
+    "tests": [
+      "test/membership_required_screen_old_app_test.dart",
+      "test/membership_required_screen_test.dart",
+      "test/my_zyra_attention_dot_old_app_test.dart",
+      "test/my_zyra_attention_dot_test.dart",
+      "test/my_zyra_retirement_old_app_test.dart",
+      "test/my_zyra_retirement_test.dart",
+      "test/notification_settings_parity_old_app_test.dart",
+      "test/notification_settings_parity_test.dart"
+    ]
+  },
+  "list_references": [],
+  "lists_support_workflow_changed": [],
+  "provenance_only_reference": "line185 capture hashes selected test bytes before/after its own run; no discovery list dependency",
+  "manual_full_required": false,
+  "reason": "No rule7 path changed; line173 is not checkpoint172/178/184. S44 preserved.",
+  "old_import_exceptions": {
+    "line123_identity_panel_preview_test": "rule3 inseparable negative legacy PrivacyAndDataScreen assertion; current identity already uses E5 planned library",
+    "membership_management_screen_test": "rule11 shared private/main-local fixture;3mixed/22old",
+    "menu_sheet_sizing_test": "rule11 shared baseline/font hooks;2old cases",
+    "my_zyra_retirement_test": "rule3 three inseparable old/planned source contracts including text reads",
+    "notification_exact_ack_test": "rule3 two retained-service/old-shell mixed ACK cases;rule11 fixtures also shared",
+    "notification_settings_parity_test": "notification prefs service explicitly KEEP in map; original tests retained service only"
+  },
+  "whole_file_old_only": [],
+  "questions": [],
+  "ignored_prior_evidence": {
+    "checked": 21355,
+    "manifest_sha256": "b41f655ce675c3ae2250a7031eb20338f793abea59e8a26ac33c12308b2ef64f",
+    "coverage": "Subset of pre-test prior_evidence snapshot; every path covered by the same hash preservation check."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "A_content_scan_exit": 0,
+  "B_fable_public_check": {
+    "files": 8,
+    "hits": 0
+  },
+  "C": "none",
+  "D": "none",
+  "E": "authored text neutral; existing assertions unchanged",
+  "F": "none; app behavior/run instructions unchanged",
+  "B_evidence_files": 17,
+  "B_evidence_hits": 0,
+  "B_inherited_queue_hit": {
+    "row": 142,
+    "unchanged": true,
+    "publication": "excluded; foreign staging preserved",
+    "disposition": "Outside authorized T07 source/evidence scope; existing queue content retained exactly."
+  },
+  "source_post_push_scan_exit": 0
+}

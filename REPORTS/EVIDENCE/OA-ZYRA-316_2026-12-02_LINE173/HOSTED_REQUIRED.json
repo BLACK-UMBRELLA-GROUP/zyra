@@ -1,0 +1,506 @@
+{
+  "run_id": 46893881926,
+  "commit": "17e5fee7a1fec3c2e74baccc33545fda99230b14",
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46893881926",
+  "event": "push",
+  "required_jobs": [
+    {
+      "id": 143505734130,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Select affected tests or full suite shards",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": 143506038060,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    }
+  ],
+  "mode": "selected",
+  "pass": 36,
+  "fail": 0,
+  "skip": 0,
+  "manual_full_required": false,
+  "report_only_audits": "Existing continue-on-error jobs are not the required source gate.",
+  "selection": {
+    "mode": "selected",
+    "tests": [
+      "test/membership_required_screen_old_app_test.dart",
+      "test/membership_required_screen_test.dart",
+      "test/my_zyra_attention_dot_old_app_test.dart",
+      "test/my_zyra_attention_dot_test.dart",
+      "test/my_zyra_retirement_old_app_test.dart",
+      "test/my_zyra_retirement_test.dart",
+      "test/notification_settings_parity_old_app_test.dart",
+      "test/notification_settings_parity_test.dart"
+    ]
+  },
+  "matching_local_expected_cases": [
+    {
+      "file": "SOURCE/test/membership_required_screen_test.dart",
+      "name": "paid-only boundary remains held until receipt authority deploys",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_test.dart",
+      "name": "activity defaults false independently of notification unread state",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_retirement_test.dart",
+      "name": "retired renderers and design-only fixtures are outside active source",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_retirement_test.dart",
+      "name": "live dashboard consumers have no retired selector or import",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_retirement_test.dart",
+      "name": "LOCK15 Focus and ordinary member dashboards retain their current renderers",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_retirement_test.dart",
+      "name": "retirement does not delete ordinary auth or role-owned home routes",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_retirement_test.dart",
+      "name": "retained scenario admission still denies release and unauthorized use",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/notification_settings_parity_test.dart",
+      "name": "local preview has safe defaults and mutable isolated preferences",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/membership_required_screen_old_app_test.dart",
+      "name": "locked Seeker keeps essentials",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/membership_required_screen_old_app_test.dart",
+      "name": "locked Guardian keeps essentials",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "prominent keeps activity semantics without a dot",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_retirement_old_app_test.dart",
+      "name": "current single-page renderer keeps the source owner action",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "prominent false preserves the unwrapped title branch",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "prominent activity wraps fully at 320px and 2x",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "compact keeps activity semantics without a dot",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "compact false preserves the unwrapped title branch",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "compact activity wraps fully at 320px and 2x",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "regular keeps activity semantics without a dot",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "regular false preserves the unwrapped title branch",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_retirement_old_app_test.dart",
+      "name": "revocation retracts the retained local fixture and its callback",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "regular activity wraps fully at 320px and 2x",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "summary keeps activity semantics without a dot",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/notification_settings_parity_old_app_test.dart",
+      "name": "Seeker renders and saves the persisted category order",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "summary false preserves the unwrapped title branch",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "summary activity wraps fully at 320px and 2x",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "expanded keeps activity semantics without a dot",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "expanded false preserves the unwrapped title branch",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "expanded activity wraps fully at 320px and 2x",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "activity does not change explicit unread value null",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "activity does not change explicit unread value false",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+      "name": "activity does not change explicit unread value true",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/notification_settings_parity_old_app_test.dart",
+      "name": "an unacknowledged persisted write requires an authoritative reload",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/notification_settings_parity_old_app_test.dart",
+      "name": "incomplete consent data fails closed instead of crashing",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/notification_settings_parity_old_app_test.dart",
+      "name": "loading and saving exceptions leave a retryable honest state",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/notification_settings_parity_old_app_test.dart",
+      "name": "stale account preference read never publishes old switches",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/notification_settings_parity_old_app_test.dart",
+      "name": "stale account save discards the old consent UI outcome",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    }
+  ],
+  "console_matching_cases": 31,
+  "console_missing_names": [
+    "retired renderers and design-only fixtures are outside active source",
+    "live dashboard consumers have no retired selector or import",
+    "retirement does not delete ordinary auth or role-owned home routes",
+    "retained scenario admission still denies release and unauthorized use",
+    "local preview has safe defaults and mutable isolated preferences"
+  ],
+  "run_metadata_at_verification": {
+    "conclusion": "",
+    "event": "push",
+    "headSha": "17e5fee7a1fec3c2e74baccc33545fda99230b14",
+    "status": "in_progress",
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46893881926"
+  },
+  "case_scope_delta_from_comparable_baseline": 0,
+  "full_scope_difference_disclosed": true
+}

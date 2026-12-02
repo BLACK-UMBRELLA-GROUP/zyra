@@ -1,0 +1,216 @@
+{
+  "review": "Independent read-only T07 draft evidence review",
+  "reviewed_utc": "2026-12-02T13:43:59.551260+00:00",
+  "source_commit": "17e5fee7a1fec3c2e74baccc33545fda99230b14",
+  "findings": [],
+  "checks": {
+    "runtime_exact_parity": {
+      "pass": true,
+      "detail": {
+        "before": 96,
+        "after": 96,
+        "pass": 96,
+        "skip": 0
+      }
+    },
+    "evidence_runtime_matches_raw_logs": {
+      "pass": true,
+      "detail": null
+    },
+    "raw_log_hashes": {
+      "pass": true,
+      "detail": null
+    },
+    "per_file_counts": {
+      "pass": true,
+      "detail": [
+        {
+          "file": "SOURCE/test/line123_identity_panel_preview_test.dart",
+          "before": 10,
+          "original": 10,
+          "sibling": 0
+        },
+        {
+          "file": "SOURCE/test/membership_management_screen_test.dart",
+          "before": 25,
+          "original": 25,
+          "sibling": 0
+        },
+        {
+          "file": "SOURCE/test/membership_required_screen_test.dart",
+          "before": 3,
+          "original": 1,
+          "sibling": 2
+        },
+        {
+          "file": "SOURCE/test/menu_sheet_sizing_test.dart",
+          "before": 7,
+          "original": 7,
+          "sibling": 0
+        },
+        {
+          "file": "SOURCE/test/my_zyra_attention_dot_test.dart",
+          "before": 19,
+          "original": 1,
+          "sibling": 18
+        },
+        {
+          "file": "SOURCE/test/my_zyra_retirement_test.dart",
+          "before": 7,
+          "original": 5,
+          "sibling": 2
+        },
+        {
+          "file": "SOURCE/test/notification_exact_ack_test.dart",
+          "before": 18,
+          "original": 18,
+          "sibling": 0
+        },
+        {
+          "file": "SOURCE/test/notification_settings_parity_test.dart",
+          "before": 7,
+          "original": 1,
+          "sibling": 6
+        }
+      ]
+    },
+    "moved_cases": {
+      "pass": true,
+      "detail": 28
+    },
+    "classification_totals": {
+      "pass": true,
+      "detail": {
+        "MIXED": 9,
+        "OLD ONLY": 52,
+        "PLANNED": 35
+      }
+    },
+    "classification_exact_case_scope": {
+      "pass": true,
+      "detail": null
+    },
+    "source_commit_scope": {
+      "pass": true,
+      "detail": [
+        "SOURCE/test/membership_required_screen_old_app_test.dart",
+        "SOURCE/test/membership_required_screen_test.dart",
+        "SOURCE/test/my_zyra_attention_dot_old_app_test.dart",
+        "SOURCE/test/my_zyra_attention_dot_test.dart",
+        "SOURCE/test/my_zyra_retirement_old_app_test.dart",
+        "SOURCE/test/my_zyra_retirement_test.dart",
+        "SOURCE/test/notification_settings_parity_old_app_test.dart",
+        "SOURCE/test/notification_settings_parity_test.dart"
+      ]
+    },
+    "no_rule7_path_change": {
+      "pass": true,
+      "detail": "line173 not172/178/184; no manual full trigger"
+    },
+    "all_lib_bytes": {
+      "pass": true,
+      "detail": {
+        "all_files": 400,
+        "dart_files": 398,
+        "new_files": 0
+      }
+    },
+    "exact_declaration_bytes": {
+      "pass": true,
+      "detail": {
+        "before": 69,
+        "after": 69
+      }
+    },
+    "whole_original_bytes_preserved": {
+      "pass": true,
+      "detail": [
+        "SOURCE/test/line123_identity_panel_preview_test.dart",
+        "SOURCE/test/membership_management_screen_test.dart",
+        "SOURCE/test/menu_sheet_sizing_test.dart",
+        "SOURCE/test/notification_exact_ack_test.dart"
+      ]
+    },
+    "snapshot_manifest_hashes": {
+      "pass": true,
+      "detail": {
+        "protected": {
+          "paths": 4191,
+          "changes": 4,
+          "manifest_matches": true
+        },
+        "prior_evidence": {
+          "paths": 26630,
+          "changes": 0,
+          "manifest_matches": true
+        },
+        "source_build_evidence": {
+          "paths": 17662,
+          "changes": 0,
+          "manifest_matches": true
+        },
+        "golden_capture": {
+          "paths": 9533,
+          "changes": 0,
+          "manifest_matches": true
+        },
+        "foreign_dirty": {
+          "paths": 825,
+          "changes": 0,
+          "manifest_matches": true
+        }
+      }
+    },
+    "protected_evidence_and_capture_preservation": {
+      "pass": true,
+      "detail": {
+        "authorized_original_changes": [
+          "SOURCE/test/membership_required_screen_test.dart",
+          "SOURCE/test/my_zyra_attention_dot_test.dart",
+          "SOURCE/test/my_zyra_retirement_test.dart",
+          "SOURCE/test/notification_settings_parity_test.dart"
+        ],
+        "unexpected_changes": {},
+        "explanation": "The protected intake manifest includes scoped originals; exactly the four committed originals changed as authorized. Other protected paths, prior evidence, built receipts and golden/capture bytes match."
+      }
+    },
+    "foreign_index_preserved": {
+      "pass": true,
+      "detail": null
+    },
+    "hosted_selection_same_case_scope": {
+      "pass": true,
+      "detail": {
+        "baseline_selected_cases": 36,
+        "final_selected_cases": 36,
+        "selected_files": 8
+      }
+    },
+    "hosted_scope_limit_disclosed": {
+      "pass": true,
+      "detail": {
+        "prior_full_total": 8627,
+        "current_selected_expected": 36,
+        "prior_console_observed": 13,
+        "unobserved": 23
+      }
+    },
+    "protected_commands": {
+      "pass": true,
+      "detail": null
+    },
+    "evidence_json_only_no_source_copies": {
+      "pass": true,
+      "detail": {
+        "files": 13,
+        "no_source_files": true
+      }
+    }
+  },
+  "limitations": [
+    "Draft evidence review; exact-source hosted CI receipt, final task note/queue proof and evidence public/outgoing secret checks remain parent-owned and pending.",
+    "Snapshot manifests are private work inputs; evidence publishes hashes/counts rather than foreign path inventories.",
+    "No tests, analyzer, Git mutation or repository writes were performed by this reviewer."
+  ],
+  "decision": "PASS - draft evidence internally consistent; final hosted/source gate and publication receipts still required"
+}
