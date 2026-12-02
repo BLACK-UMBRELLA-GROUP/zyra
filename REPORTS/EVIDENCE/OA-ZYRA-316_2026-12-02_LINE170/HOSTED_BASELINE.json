@@ -1,0 +1,58 @@
+{
+  "last_green_full": {
+    "run_id": 46863744747,
+    "head": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
+    "jobs": [
+      {
+        "shard": 0,
+        "pass": 2829,
+        "skip": 41,
+        "terminal": "Flutter checks (shard 0)\tRun the assigned Flutter tests\t2026-12-02T11:01:25.7375731Z 10:15 +2829 ~41: All tests passed!",
+        "log_sha256": "b1e564b9a67545dc3eb85362c692c5a3c2e36009c522b635f79b1582375b6132"
+      },
+      {
+        "shard": 1,
+        "pass": 2781,
+        "skip": 71,
+        "terminal": "Flutter checks (shard 1)\tRun the assigned Flutter tests\t2026-12-02T11:00:17.8446499Z 08:26 +2781 ~71: All tests passed!",
+        "log_sha256": "9e17f4617ddc9755e52d08d03037caecb49a4aa40b1f6a6bd19dd4a4f4c1f8e0"
+      },
+      {
+        "shard": 2,
+        "pass": 2766,
+        "skip": 139,
+        "terminal": "Flutter checks (shard 2)\tRun the assigned Flutter tests\t2026-12-02T10:53:11.5217018Z 08:29 +2766 ~139: All tests passed!",
+        "log_sha256": "d1f498c91c7ec899cdce64b1cd748eb466fcafc23ea73e561c2d8de9e455b125"
+      }
+    ],
+    "same_original_global_suite_bytes": true,
+    "pass_total": 8376,
+    "skip_total": 251
+  },
+  "latest_green_selection": {
+    "run_id": 46869252411,
+    "head": "cb4b2c2b98bdfc483f9810c5899cbaca7c507090",
+    "jobs": [
+      {
+        "pass": 2564,
+        "skip": 139,
+        "terminal": "Flutter checks (shard 2)\tRun the assigned Flutter tests\t2026-12-02T11:30:27.1613236Z 10:57 +2564 ~139: All tests passed!"
+      },
+      {
+        "pass": 2277,
+        "skip": 71,
+        "terminal": "Flutter checks (shard 1)\tRun the assigned Flutter tests\t2026-12-02T11:36:18.2968267Z 09:43 +2277 ~71: All tests passed!"
+      },
+      {
+        "pass": 2420,
+        "skip": 41,
+        "terminal": "Flutter checks (shard 0)\tRun the assigned Flutter tests\t2026-12-02T11:34:36.2907278Z 08:57 +2420 ~41: All tests passed!"
+      }
+    ],
+    "same_original_global_suite_bytes": true,
+    "pass_total": 7261,
+    "skip_total": 251
+  },
+  "affected_baseline_runtime": 7,
+  "comparison_limit": "No prior run has the newly-created sibling selection. Prior full green ran the byte-identical original suite; its affected seven cases derive from identical declarations and protected baseline runtime enumeration. Concurrent hosted console shows one global case name, not a machine per-suite outcome artifact. Current scoped push should expose exact seven terminal cases. Full aggregate8376pass251skip and latest selected aggregate7261pass251skip are different scopes, not parity targets."
+}

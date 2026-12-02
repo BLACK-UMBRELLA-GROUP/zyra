@@ -1,0 +1,289 @@
+{
+  "line": 170,
+  "slice": "T04",
+  "document": "DOC-ZYRA-0547",
+  "oa": "OA-ZYRA-316",
+  "baseline_head": "1e7f46e7b0cb1e31757943abcb1fb6411dcb8f47",
+  "source_commit": "32666063dd1f40fdb4926a9120937fdce37e54c2",
+  "acceptance": "2026-12-02T12:07:00.604757+00:00",
+  "startup": {
+    "conversation": "new; started12:05 UK 2 Dec2026",
+    "start_pack_bytes": 25334,
+    "lessons_bytes_required_by_user": 27198,
+    "named_inputs": [
+      "current T04 brief including rule11",
+      "line160 named T slice section",
+      "Q254/Q261/Q262",
+      "queue170,185-187 and higher-priority readiness",
+      "prior169 release receipt",
+      "current eight test files and actual mounted/asserted source dependencies",
+      "protected driver and existing CI selector/shard/workflow",
+      "code_size.py"
+    ],
+    "root_count_only_checkpoint": {
+      "timestamp": "2026-12-02T12:21:06.634Z",
+      "info": {
+        "total_token_usage": {
+          "input_tokens": 9522721,
+          "cached_input_tokens": 9376768,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 38936,
+          "reasoning_output_tokens": 12275,
+          "total_tokens": 9561657
+        },
+        "last_token_usage": {
+          "input_tokens": 166809,
+          "cached_input_tokens": 166528,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 558,
+          "reasoning_output_tokens": 516,
+          "total_tokens": 167367
+        },
+        "last_usage_includes_reasoning": true,
+        "model_context_window": 475000
+      }
+    }
+  },
+  "preflight": {
+    "prior_release_verified": true,
+    "accepted_head_matches_dispatch": true,
+    "source_and_workflows_clean_at_intake": true,
+    "disk_free_at_start": "16Gi (above15GB)",
+    "higher_priority": "185/186/187 BUILT; no later queued phone/design row ready at acceptance. Later arrivals do not interrupt active170.",
+    "ownership": "one SOURCE owner; helpers read-only; no parallel shared repo writers"
+  },
+  "local": {
+    "baseline_command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json <8 originals>",
+    "final_command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json <8 originals + new sibling>",
+    "analyzer_command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "baseline": [
+      226,
+      0,
+      0
+    ],
+    "final": [
+      226,
+      0,
+      0
+    ],
+    "analyzer": "No issues found",
+    "exact_declarations": 152,
+    "exact_case_body_name_outcome_skip_parity": true,
+    "no_new_whole_app_gate": true,
+    "capture_generation": false,
+    "new_skips": 0,
+    "golden_change": false
+  },
+  "classification": {
+    "planned": 81,
+    "mixed_retained_whole": 93,
+    "old_only_total": 52,
+    "old_only_moved": 1,
+    "old_only_left_whole_private_fixture": 51,
+    "whole_file_old_only": 0,
+    "mixed_splits": 0,
+    "question": "none; answered rule11 used"
+  },
+  "selection": {
+    "mode": "selected",
+    "tests": [
+      "test/global_app_surface_old_app_test.dart",
+      "test/global_app_surface_test.dart"
+    ]
+  },
+  "manual_full_required": false,
+  "manual_full_reason": "Only two root test files change; no workflow/manifest/shard/scope/test-support file.170 is not172/178/184.",
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,507 lines in 695 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,512 lines in 696 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "public_checks": {
+    "A": "working source, outgoing/published source, scoped final evidence and outgoing receipt scans0findings; no secrets printed",
+    "B": "owned technical tests and receipts only; no private business material",
+    "C": "none - no roadmap completion",
+    "D": "none - no version change",
+    "E": "neutral wording; app text unchanged",
+    "F": "none - app behavior/run instructions unchanged"
+  },
+  "foreign_index": {
+    "sha": "32666063dd1f40fdb4926a9120937fdce37e54c2",
+    "foreign_index_preserved": true,
+    "foreign_staged_paths": 506
+  },
+  "raw_evidence": {
+    "public_source.log": {
+      "sha256": "9980bb2a131062b7fdcd7f74e716c29aad9f57994429eb4c9c2c481e336bc41a",
+      "bytes": 39,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/public_source.log"
+    },
+    "supplemental_intake.json": {
+      "sha256": "917741af4d7c9a0034b82df8a5d79ece67d19952e487213ac6a0dc98d8f3a10a",
+      "bytes": 3127473,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/supplemental_intake.json"
+    },
+    "source_secret_scan.log": {
+      "sha256": "39a8cb2fecb2ad2431a5ee303dcaa98b67d36e98a41092ca2fff3f3a12ed1f30",
+      "bytes": 79,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/source_secret_scan.log"
+    },
+    "start_pack.txt": {
+      "sha256": "ca8e3b4e2b55931f495b96ccb483ef4fdc4a769dd3b951ae1aec1a12067d7bf0",
+      "bytes": 25334,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/start_pack.txt"
+    },
+    "baseline.jsonl": {
+      "sha256": "1669c439b0716f41ea7916ddfff7ca198f8798a4e990b12c4ee339715e51a780",
+      "bytes": 127222,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/baseline.jsonl"
+    },
+    "final.jsonl": {
+      "sha256": "b1f14b99436e1af5f8c35a541a79478a20845fd5d5ee5c33f90407d706e934a2",
+      "bytes": 127949,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/final.jsonl"
+    },
+    "source_secret_scan.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/source_secret_scan.json"
+    },
+    "intake_index.bin": {
+      "sha256": "dee24555e6f4e9d8cad6802c32af38b006c189d60dcc18d59cb6b1fb2ca74522",
+      "bytes": 1283275,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/intake_index.bin"
+    },
+    "final.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/final.stderr"
+    },
+    "intake.json": {
+      "sha256": "f589c3ef7b163fbe900f0b59e3424d8061e75ad253601254f22c4a05a992a8cb",
+      "bytes": 7571696,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/intake.json"
+    },
+    "baseline.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/baseline.stderr"
+    },
+    "intake_status.bin": {
+      "sha256": "f28122774533006fbe2219d1cf5652d126157a0bca8d5c0b82e954f98d303c96",
+      "bytes": 56444,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/intake_status.bin"
+    },
+    "outgoing_source_scan.log": {
+      "sha256": "2c06e851f6cd24d0059bf67c29b1419e6b6ce3c0ed4ea9496b22dc3cf59bd114",
+      "bytes": 110,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/outgoing_source_scan.log"
+    },
+    "outgoing_source_scan.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/outgoing_source_scan.json"
+    },
+    "analyze.log": {
+      "sha256": "f6c20c8d5980181fa6f02a3a5641d584034503c4463996d8f264d7f2c9564c65",
+      "bytes": 97,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/analyze.log"
+    },
+    "published_source_scan.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/published_source_scan.json"
+    },
+    "published_source_scan.log": {
+      "sha256": "078eacb3fdaf3b6ee7c7bb2ce3139e7bcce7969b5408d224fb481c1bd4b4bd87",
+      "bytes": 108,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/published_source_scan.log"
+    },
+    "public_evidence_final.log": {
+      "sha256": "c7a7fa93528edfc494a70f02c2280833882d99f70b8581b6271768dd28df89ee",
+      "bytes": 88,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/public_evidence_final.log"
+    },
+    "final_token_checkpoint.json": {
+      "sha256": "de391c1ec6e4b670242506785e65405b7412f22a750d82a6d9cdd8a053e55bb4",
+      "bytes": 613,
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/final_token_checkpoint.json"
+    }
+  },
+  "independent_review": "PASS before source commit; report independent_review.json",
+  "hosted": {
+    "source": "32666063dd1f40fdb4926a9120937fdce37e54c2",
+    "run_id": 46879042237,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46879042237",
+    "required_jobs": [
+      {
+        "id": 143453629879,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143453990989,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "selected_tests": [
+      "test/global_app_surface_old_app_test.dart",
+      "test/global_app_surface_test.dart"
+    ],
+    "pass": 7,
+    "skip": 0,
+    "fail": 0,
+    "terminal": "2026-12-02T12:18:19.9408210Z 00:06 +7: All tests passed!",
+    "analyzer": "No issues found",
+    "console_names_visible": [
+      "Moment CTA uses dark halo and keeps its action at 1.0",
+      "Moment CTA uses dark halo and keeps its action at 2.0",
+      "centred dialogs use the shared card surface without blur",
+      "every retired stored surface resolves to locked Glass Signals",
+      "legacy Journey action and current-position chip use shared halo tokens",
+      "main user-facing surfaces consume the shared app-surface boundary",
+      "retired dark selections resolve to Ivory quiet fill and gold edge"
+    ],
+    "local_exact_expected_names": [
+      "Moment CTA uses dark halo and keeps its action at 1.0",
+      "Moment CTA uses dark halo and keeps its action at 2.0",
+      "centred dialogs use the shared card surface without blur",
+      "every retired stored surface resolves to locked Glass Signals",
+      "legacy Journey action and current-position chip use shared halo tokens",
+      "main user-facing surfaces consume the shared app-surface boundary",
+      "retired dark selections resolve to Ivory quiet fill and gold edge"
+    ],
+    "console_names_complete": true,
+    "comparison": "Same seven affected cases as matching protected baseline original. Last full green46863744747 full8376PASS251SKIP; later green46869252411 selected7261PASS251SKIP. Different overall selections disclosed; no aggregate whole-app parity claim.",
+    "logs": {
+      "hosted_source_scope.log": {
+        "sha256": "b9a4fc55e4a3b79b43441ef602df00029215ccd190f36abac18de6556647499e",
+        "bytes": 23778
+      },
+      "hosted_source_flutter.log": {
+        "sha256": "5e7ede9cfee89d9276264bf29e48a120913004f6b3072c08b07c0547a8daccc6",
+        "bytes": 31935
+      }
+    },
+    "report_only_audits": "Not required gate; no evidence-only push occurred before required source checks passed."
+  },
+  "visual_preservation": "Exact pre-task byte proof3057/3061testPNGs;4historic ignored failure diffPNGs timestamp-only09:13Zmtime+ctime before12:07T04intake. All1962priorcaptures exact. No evidence T04visualchange. See VISUAL_GAP_AUDIT.json and original intake coverage disclosed.",
+  "full_failed_runs": 0,
+  "connectivity_failures": 0,
+  "status": "BUILT",
+  "live": false,
+  "evidence_review": "PASS; EVIDENCE_REVIEW.json. Owner appended hosted7PASS/everyname and precise3057byte+4timestamp-onlyvisual audit; no unresolved source/evidence finding.",
+  "working_queue170_reverse_proof": {
+    "before_sha256": "f21bbd429c68a90ebbe3835d501e68d344baf4572e4d93843f68a915adcace93",
+    "after_sha256": "5777d2a1b018dbc0223899265d2ed62f5c3577565d306b9b0ce838c64c395897",
+    "changed_fields": [
+      "row170 status",
+      "row170 built_on"
+    ],
+    "reverse_proof": true,
+    "staged_queue_excluded": true
+  },
+  "public_receipt_review": {
+    "owned_receipt_files": "11files0hits",
+    "working_queue": "one inherited money-word hit at fileline169 (not edited row170); reverse proof confirms all non170bytes unchanged; excluded from publication with preexisting staged version preserved",
+    "action": "Written refusal to alter inherited unrelated queue text under this task scope; no private data newly authored."
+  }
+}

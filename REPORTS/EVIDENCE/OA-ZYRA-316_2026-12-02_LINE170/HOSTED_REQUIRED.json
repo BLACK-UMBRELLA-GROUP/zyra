@@ -1,0 +1,59 @@
+{
+  "source": "32666063dd1f40fdb4926a9120937fdce37e54c2",
+  "run_id": 46879042237,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46879042237",
+  "required_jobs": [
+    {
+      "id": 143453629879,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143453990989,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "selected_tests": [
+    "test/global_app_surface_old_app_test.dart",
+    "test/global_app_surface_test.dart"
+  ],
+  "pass": 7,
+  "skip": 0,
+  "fail": 0,
+  "terminal": "2026-12-02T12:18:19.9408210Z 00:06 +7: All tests passed!",
+  "analyzer": "No issues found",
+  "console_names_visible": [
+    "Moment CTA uses dark halo and keeps its action at 1.0",
+    "Moment CTA uses dark halo and keeps its action at 2.0",
+    "centred dialogs use the shared card surface without blur",
+    "every retired stored surface resolves to locked Glass Signals",
+    "legacy Journey action and current-position chip use shared halo tokens",
+    "main user-facing surfaces consume the shared app-surface boundary",
+    "retired dark selections resolve to Ivory quiet fill and gold edge"
+  ],
+  "local_exact_expected_names": [
+    "Moment CTA uses dark halo and keeps its action at 1.0",
+    "Moment CTA uses dark halo and keeps its action at 2.0",
+    "centred dialogs use the shared card surface without blur",
+    "every retired stored surface resolves to locked Glass Signals",
+    "legacy Journey action and current-position chip use shared halo tokens",
+    "main user-facing surfaces consume the shared app-surface boundary",
+    "retired dark selections resolve to Ivory quiet fill and gold edge"
+  ],
+  "console_names_complete": true,
+  "comparison": "Same seven affected cases as matching protected baseline original. Last full green46863744747 full8376PASS251SKIP; later green46869252411 selected7261PASS251SKIP. Different overall selections disclosed; no aggregate whole-app parity claim.",
+  "logs": {
+    "hosted_source_scope.log": {
+      "sha256": "b9a4fc55e4a3b79b43441ef602df00029215ccd190f36abac18de6556647499e",
+      "bytes": 23778
+    },
+    "hosted_source_flutter.log": {
+      "sha256": "5e7ede9cfee89d9276264bf29e48a120913004f6b3072c08b07c0547a8daccc6",
+      "bytes": 31935
+    }
+  },
+  "report_only_audits": "Not required gate; no evidence-only push occurred before required source checks passed."
+}

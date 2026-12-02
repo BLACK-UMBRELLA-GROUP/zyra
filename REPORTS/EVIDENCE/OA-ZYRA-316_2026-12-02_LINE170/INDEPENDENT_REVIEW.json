@@ -1,0 +1,105 @@
+{
+  "objective": "T04 line170 independent pre-publication review",
+  "observed_at_utc": "2026-12-02T12:13:27.767752+00:00",
+  "baseline_commit": "1e7f46e7b0cb1e31757943abcb1fb6411dcb8f47",
+  "reviewed_head": "1e7f46e7b0cb1e31757943abcb1fb6411dcb8f47",
+  "verdict": "PASS",
+  "actionable_findings": [],
+  "candidate_scope": [
+    "SOURCE/test/global_app_surface_test.dart",
+    "SOURCE/test/global_app_surface_old_app_test.dart"
+  ],
+  "implementation": {
+    "exact_original_minus_one_declaration": true,
+    "exact_moved_name_body_assertions": true,
+    "moved_declaration_sha256": "37c7407febb18ab08da42127adca74e1085f09ec98bbf0d681385f9a3ed85c95",
+    "same_folder_relative_paths_preserved": true,
+    "new_imports": [
+      "dart:io",
+      "package:flutter_test/flutter_test.dart"
+    ],
+    "original_imports_and_tearDown_unchanged": true,
+    "moved_case_setup_dependency": "None: two File reads and string/RegExp assertions; ZyraColors references are literal source-token strings, no retained live theme API or mutable state. No hooks copied.",
+    "seven_other_originals_byte_identical_to_baseline": true
+  },
+  "classifications": {
+    "reviewed_inputs": [
+      "classification_large.json",
+      "classification_guardian.json",
+      "classification_small.json"
+    ],
+    "runtime_totals": {
+      "PLANNED": 81,
+      "MIXED": 93,
+      "OLD ONLY": 52,
+      "old_moved": 1,
+      "old_left_in_place": 51
+    },
+    "declaration_total": 152,
+    "runtime_case_total": 226,
+    "mixed_split_count": 0,
+    "existing_skips": 0,
+    "Moment_CTA": "Two runtime cases remain inseparable MIXED: actual old Material/circle output compared to retained live ZyraColors.surfaceFill and surfaceEmphasisBorder, plus same CTA action. Original loop and hook remain.",
+    "invitation_contract": "Original LinkGuardianScreen import is current dev/zyra_planned_link_guardian_panel.dart and forwards planned ZyraCodeScreen. The static owner-boundary case still reads old lib/screens/wali/link_guardian_panel.dart: it asserts the retained old LinkGuardianPanel caller forwarding through ZyraCodeScreen, along with old dashboards and retained manager. Redirecting that read to E6 would change coverage.",
+    "large_files": "Both original Founder files match accepted bytes. Inventory totals37/100 agree with protected baseline/final runtime events; dynamic loops and same-result member/Founder boundary negatives remain whole under rule3. No old-positive-only independent declaration requires move.",
+    "guardian_files": "Rule11 shared main-local/private fixtures justify exact whole-file retention; the old dependencies remain real, current-library declarations. No new fixture arrangement is needed."
+  },
+  "validation_observed": {
+    "baseline_complete": true,
+    "final_complete": true,
+    "baseline_cases": 226,
+    "final_cases": 226,
+    "exact_normalized_named_outcome_skip_multiset_parity": true,
+    "baseline_per_file": {
+      "founder_launch_review_test.dart": 37,
+      "founder_launch_style_test.dart": 100,
+      "global_app_surface_test.dart": 7,
+      "guardian_dashboard_greeting_test.dart": 35,
+      "guardian_design_control_test.dart": 2,
+      "guardian_invitation_dashboard_test.dart": 12,
+      "guardian_network_preview_test.dart": 29,
+      "guardian_onboarding_dev_skip_test.dart": 4
+    },
+    "final_per_file": {
+      "founder_launch_review_test.dart": 37,
+      "founder_launch_style_test.dart": 100,
+      "global_app_surface_old_app_test.dart": 1,
+      "global_app_surface_test.dart": 6,
+      "guardian_dashboard_greeting_test.dart": 35,
+      "guardian_design_control_test.dart": 2,
+      "guardian_invitation_dashboard_test.dart": 12,
+      "guardian_network_preview_test.dart": 29,
+      "guardian_onboarding_dev_skip_test.dart": 4
+    },
+    "baseline_failures": 0,
+    "final_failures": 0,
+    "baseline_skips": 0,
+    "final_skips": 0,
+    "analyzer": "No issues found! (ran in 10.3s)"
+  },
+  "protected_comparison": {
+    "current_lib_workflows_scripts_test_support_hashes_checked": 436,
+    "mismatches": [],
+    "git_diff_for_lib_workflows_support_empty": true,
+    "source_png_hashes_checked": 747,
+    "source_png_mismatches": []
+  },
+  "CI": {
+    "existing_selector_discovers_sibling_once_tracked": true,
+    "expected_required_selection": [
+      "test/global_app_surface_old_app_test.dart",
+      "test/global_app_surface_test.dart"
+    ],
+    "expected_selection_runtime_cases": 7,
+    "manual_full_required": false,
+    "manual_full_reason": "Line170 is not172/178/184; neither manifest/shard/scope list, support nor workflow changes. Existing tracked-file scope selector and recursive shard discovery already include sibling; no scope list edit needed.",
+    "required_exact_source_push_checks": "PENDING owner publication and hosted result at review time",
+    "hosted_last_comparable_case_total": "Owner must record current selection versus prior comparable green; not certified by this read-only review."
+  },
+  "pending_owner_gates": [
+    "Outgoing secret/public scans and narrow publication preserving foreign staged records",
+    "Exact-source required hosted green jobs and comparable-selection disclosure",
+    "Final whole evidence/ignored-capture/index preservation proof and under4KB handover/queue receipt"
+  ],
+  "limits": "No tests or git writes executed by reviewer; baseline/final/analyzer observations are independently parsed owner-produced logs. This review certifies current candidate bytes/scope and observed local parity, not future commit/check state."
+}

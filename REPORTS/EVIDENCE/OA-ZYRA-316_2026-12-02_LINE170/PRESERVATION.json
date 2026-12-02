@@ -1,0 +1,38 @@
+{
+  "protected": {
+    "checked": 2421,
+    "changed": [],
+    "baseline_manifest_sha256": "08af7ba157bbc05d97b173f8cfcc282dd0b81cf16d0db7b805e51916df7cfaf1"
+  },
+  "prior_evidence": {
+    "checked": 22036,
+    "changed": [],
+    "baseline_manifest_sha256": "f5601e7284fa1f77e211c479130361f8611d9d18195458f0c9b162132d335169"
+  },
+  "ignored_evidence": {
+    "checked": 21239,
+    "changed": [],
+    "baseline_manifest_sha256": "f88e878fc0aa546b9cbb4b2f879d7cb1bef524e976d31c41edad234bdf5e10d3"
+  },
+  "unrelated_dirty_bytes": {
+    "checked": 656,
+    "changed": [],
+    "baseline_manifest_sha256": "71efeaabd9b9773503543040a9c2e1e49d5b24236a5e6299d6f5dde0d122aa79"
+  },
+  "ignored_source_evidence": {
+    "checked": 14112,
+    "changed": [],
+    "baseline_manifest_sha256": "74a8979235f7450d6b1f94866cca979827c7b3268b6b9a5ee0dc2265cce27966"
+  },
+  "working_queue170_reverse_proof": true,
+  "all_existing_lib_bytes": {
+    "checked": 398,
+    "changed": [],
+    "baseline_manifest_sha256": "dc575431fd53c1d7af2496cec38ce8e100f03dbbe49c26411d07c366c5bdbf92"
+  },
+  "index_foreign_preserved": true,
+  "index_entire_preserved_before_staging": false,
+  "foreign_staged_paths": 506,
+  "checked_at": "2026-12-02T12:22:16.611659+00:00",
+  "scoped_changes": []
+}

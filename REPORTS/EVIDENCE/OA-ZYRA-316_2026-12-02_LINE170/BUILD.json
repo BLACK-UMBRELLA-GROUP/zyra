@@ -1,0 +1,18 @@
+{
+  "line": 170,
+  "slice": "T04",
+  "status": "BUILT",
+  "source_commit": "32666063dd1f40fdb4926a9120937fdce37e54c2",
+  "flutter": "3.44.2 protected pinned driver",
+  "mode": "test-only preparation; no native build",
+  "timestamp_utc": "2026-12-02T12:21:35.884149+00:00",
+  "required_source_run": 46879042237,
+  "local_cases": 226,
+  "hosted_selected_cases": 7,
+  "fail": 0,
+  "skip": 0,
+  "production_lib_changed": false,
+  "live": false,
+  "question": null,
+  "publication": "Evidence commit follows verified source gate; release exact hash/time in working queue/daily report and final handover."
+}

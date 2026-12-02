@@ -1,0 +1,155 @@
+{
+  "scope": "Read-only evidence-gap audit for T04; no repo edits, tests, capture generation or git writes.",
+  "audited_at_utc": "2026-12-02T12:19:39.264363+00:00",
+  "T04_acceptance": "2026-12-02T12:07:00.604757+00:00",
+  "original_intake_limitation": "Tracked SOURCE and evidence PNGs were freshly hashed; ignored SOURCE/test candidate/failure PNGs and held captures were omitted. Supplemental comparison uses the authenticated earlier T03 snapshot, not an invented T04 intake.",
+  "earlier_T03_snapshot": {
+    "path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-169-t03/work/baseline_snapshot.json",
+    "sha256": "9196537475da22912ccb9890fa925f4eae5d0c4168707e47d33605d03ffe5caa",
+    "matches_authenticated_reference": true
+  },
+  "test_png_coverage": {
+    "total": 3061,
+    "equal_authenticated_pre_task_T03_snapshot": 3051,
+    "changed_approved_g11_g12_exact_in_T04_intake": 2,
+    "failure_pngs_equal_independent_pre_T04_line186_recorded_content": 4,
+    "remaining_failure_diffs_with_pre_T04_timestamp_provenance_only": 4,
+    "exact_pre_task_content_hash_proof_total": 3057
+  },
+  "prior_captures": {
+    "count": 1962,
+    "changes_against_authenticated_T03_snapshot": 0,
+    "source": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/supplemental_visual_comparison.json"
+  },
+  "line186_references": [
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/BASELINE.json",
+      "sha256": "b16378173c15f499a2330bdba25036fc71b79c3357a34650101b51c081f0d03f",
+      "exact_in_T04_intake": true
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/GUARDIAN_HANDOVER.json",
+      "sha256": "a78cdf1e4b9cb2981310fec935976f14e0e9cce0080dd617fbeeff9434e9b5bc",
+      "exact_in_T04_intake": true
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/TEST_PRESERVATION_GOLDEN_PIXELS.json",
+      "sha256": "132e737b9ed0bc0fd35378b7eea27da2998f3aae87cae4eb8d55742fe7652b62",
+      "exact_in_T04_intake": true
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/CI_REPAIR_INDEPENDENT_REVIEW.json",
+      "sha256": "cf75f08ea21d5c3fc3a29b082d77c0a54c53a3526ebc39253f2bc14afef41f93",
+      "exact_in_T04_intake": true
+    }
+  ],
+  "eight_ignored_failure_pngs": [
+    {
+      "path": "SOURCE/test/visual/failures/g11_seeker__adam_main_isolatedDiff.png",
+      "sha256_now": "1dbd16f5d0346ddde3ebdd6a6200a7ae1d92900cfdd2e1b79fcee790a98b6c30",
+      "mtime_utc": "2026-12-02T09:13:36.517111+00:00",
+      "ctime_utc": "2026-12-02T09:13:36.517111+00:00",
+      "both_metadata_times_before_T04_acceptance": true,
+      "earlier_exact_byte_proof": null,
+      "limitation": "No earlier exact hash located in named line186/187 records or local owner directories. Pre-task mtime/ctime corroborate that failure output predates T04, but cannot be described as a freshly hashed T04-intake baseline."
+    },
+    {
+      "path": "SOURCE/test/visual/failures/g11_seeker__adam_main_maskedDiff.png",
+      "sha256_now": "fe0169c0f25a0b48f283f3d87b69117d6cf5aade21c85bcb297bdcdf022eab4a",
+      "mtime_utc": "2026-12-02T09:13:36.503778+00:00",
+      "ctime_utc": "2026-12-02T09:13:36.503778+00:00",
+      "both_metadata_times_before_T04_acceptance": true,
+      "earlier_exact_byte_proof": null,
+      "limitation": "No earlier exact hash located in named line186/187 records or local owner directories. Pre-task mtime/ctime corroborate that failure output predates T04, but cannot be described as a freshly hashed T04-intake baseline."
+    },
+    {
+      "path": "SOURCE/test/visual/failures/g11_seeker__adam_main_masterImage.png",
+      "sha256_now": "6b3e368d3f5e1d4f698165271a945ec60cfe07e8c315a51a7025b01ed6b45172",
+      "mtime_utc": "2026-12-02T09:13:36.454712+00:00",
+      "ctime_utc": "2026-12-02T09:13:36.454712+00:00",
+      "both_metadata_times_before_T04_acceptance": true,
+      "earlier_exact_byte_proof": {
+        "source_record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/BASELINE.json",
+        "record_timestamp": "2026-12-02T08:57:23.141592+00:00",
+        "identity": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+        "sha256": "6b3e368d3f5e1d4f698165271a945ec60cfe07e8c315a51a7025b01ed6b45172",
+        "match": true,
+        "meaning": "Failure masterImage content equals an independently recorded pre-line186 approved golden; this is cross-path content identity, not a prior failure-path hash."
+      }
+    },
+    {
+      "path": "SOURCE/test/visual/failures/g11_seeker__adam_main_testImage.png",
+      "sha256_now": "e6e46b1f79790ac519e2ff5f97534775e4569ca8fe14eebe820d75bf66c4b67c",
+      "mtime_utc": "2026-12-02T09:13:36.478807+00:00",
+      "ctime_utc": "2026-12-02T09:13:36.478807+00:00",
+      "both_metadata_times_before_T04_acceptance": true,
+      "earlier_exact_byte_proof": {
+        "source_record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/GUARDIAN_HANDOVER.json",
+        "record_timestamp": "2026-12-02T09:29:13.143235+00:00",
+        "identity": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+        "sha256": "e6e46b1f79790ac519e2ff5f97534775e4569ca8fe14eebe820d75bf66c4b67c",
+        "match": true,
+        "meaning": "Failure testImage content equals independently recorded accepted line186 golden; cross-path content identity, not a prior failure-path hash."
+      }
+    },
+    {
+      "path": "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_isolatedDiff.png",
+      "sha256_now": "00ff8d20c01bcbe8fe2e72d48c3292b5eb96da6f8fcb701e1125bea3418e7b31",
+      "mtime_utc": "2026-12-02T09:13:38.100264+00:00",
+      "ctime_utc": "2026-12-02T09:13:38.100264+00:00",
+      "both_metadata_times_before_T04_acceptance": true,
+      "earlier_exact_byte_proof": null,
+      "limitation": "No earlier exact hash located in named line186/187 records or local owner directories. Pre-task mtime/ctime corroborate that failure output predates T04, but cannot be described as a freshly hashed T04-intake baseline."
+    },
+    {
+      "path": "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_maskedDiff.png",
+      "sha256_now": "7fb9ea63da35d2148ad06c805d2193511c5204c341312c320c158c1177d07848",
+      "mtime_utc": "2026-12-02T09:13:38.088374+00:00",
+      "ctime_utc": "2026-12-02T09:13:38.088374+00:00",
+      "both_metadata_times_before_T04_acceptance": true,
+      "earlier_exact_byte_proof": null,
+      "limitation": "No earlier exact hash located in named line186/187 records or local owner directories. Pre-task mtime/ctime corroborate that failure output predates T04, but cannot be described as a freshly hashed T04-intake baseline."
+    },
+    {
+      "path": "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_masterImage.png",
+      "sha256_now": "be9f54b2e22f051a3baf051ddc83c23f956ce765ee2cd1c54870dc34fa697e9b",
+      "mtime_utc": "2026-12-02T09:13:37.972100+00:00",
+      "ctime_utc": "2026-12-02T09:13:37.972100+00:00",
+      "both_metadata_times_before_T04_acceptance": true,
+      "earlier_exact_byte_proof": {
+        "source_record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/BASELINE.json",
+        "record_timestamp": "2026-12-02T08:57:23.141592+00:00",
+        "identity": "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png",
+        "sha256": "be9f54b2e22f051a3baf051ddc83c23f956ce765ee2cd1c54870dc34fa697e9b",
+        "match": true,
+        "meaning": "Failure masterImage content equals an independently recorded pre-line186 approved golden; this is cross-path content identity, not a prior failure-path hash."
+      }
+    },
+    {
+      "path": "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_testImage.png",
+      "sha256_now": "09736ff40188505e42921b72584ad00bfc9d08f239daaefae08419805df30794",
+      "mtime_utc": "2026-12-02T09:13:38.059159+00:00",
+      "ctime_utc": "2026-12-02T09:13:38.059159+00:00",
+      "both_metadata_times_before_T04_acceptance": true,
+      "earlier_exact_byte_proof": {
+        "source_record": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/guardian/GUARDIAN_HANDOVER.json",
+        "record_timestamp": "2026-12-02T09:29:13.143235+00:00",
+        "identity": "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png",
+        "sha256": "09736ff40188505e42921b72584ad00bfc9d08f239daaefae08419805df30794",
+        "match": true,
+        "meaning": "Failure testImage content equals independently recorded accepted line186 golden; cross-path content identity, not a prior failure-path hash."
+      }
+    }
+  ],
+  "later_direct_failure_path_snapshot_found": false,
+  "search_boundaries": [
+    "Documents/Codex/2026-12-02/zyra-line-186-batch4-pages",
+    "Documents/Codex/2026-12-02/zyra-line-187-grey-labels",
+    "ZYRA/SOURCE/build/line186",
+    "ZYRA/SOURCE/build/line187",
+    "ZYRA/PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186",
+    "ZYRA/PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE187"
+  ],
+  "conclusion": "No evidence of a T04 visual change. All 1962 prior captures match. Exact pre-task byte proof covers3057/3061 test PNGs; four ignored prior failure diff PNGs have pre-task filesystem timestamp provenance only. Keep this precision in the handover; do not claim all3061 received fresh T04-intake hashes.",
+  "run_scope": "T04 baseline/final selected eight originals and one nonvisual text-read sibling; no capture-generation flag enabled (root run evidence)."
+}

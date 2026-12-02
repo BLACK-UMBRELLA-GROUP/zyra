@@ -1,0 +1,39 @@
+{
+  "timing": "Supplemental post-check comparison for all goldens/captures. Original T04 intake directly included tracked PNGs and evidence folders but omitted ignored SOURCE/test candidate/failure PNGs and held captures. Those omitted files are checked against authenticated prior T03 pre-task snapshot below; no claim they were freshly hashed at T04 intake.",
+  "prior_snapshot": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-169-t03/work/baseline_snapshot.json",
+  "prior_snapshot_sha256": "9196537475da22912ccb9890fa925f4eae5d0c4168707e47d33605d03ffe5caa",
+  "groups": {
+    "goldens": {
+      "prior_count": 3061,
+      "changed_since_prior": [
+        "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+        "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png",
+        "SOURCE/test/visual/failures/g11_seeker__adam_main_isolatedDiff.png",
+        "SOURCE/test/visual/failures/g11_seeker__adam_main_maskedDiff.png",
+        "SOURCE/test/visual/failures/g11_seeker__adam_main_masterImage.png",
+        "SOURCE/test/visual/failures/g11_seeker__adam_main_testImage.png",
+        "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_isolatedDiff.png",
+        "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_maskedDiff.png",
+        "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_masterImage.png",
+        "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_testImage.png"
+      ],
+      "not_already_exact_in_T04_intake": [
+        "SOURCE/test/visual/failures/g11_seeker__adam_main_isolatedDiff.png",
+        "SOURCE/test/visual/failures/g11_seeker__adam_main_maskedDiff.png",
+        "SOURCE/test/visual/failures/g11_seeker__adam_main_masterImage.png",
+        "SOURCE/test/visual/failures/g11_seeker__adam_main_testImage.png",
+        "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_isolatedDiff.png",
+        "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_maskedDiff.png",
+        "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_masterImage.png",
+        "SOURCE/test/visual/failures/g12_seeker__yusuf_additional_testImage.png"
+      ],
+      "current_hashes_sha256": "0b35c11cd8eec8d8ec26dc544d478b691b4e232d532a8bfb057cab85d49ef3b3"
+    },
+    "captures": {
+      "prior_count": 1962,
+      "changed_since_prior": [],
+      "not_already_exact_in_T04_intake": [],
+      "current_hashes_sha256": "fd2162971d3e89d4533a574ccf1d246b6007c6ba643f63f6288637b78532f4b8"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "objective": "T04 line170 final evidence review",
+  "observed_at_utc": "2026-12-02T12:20:45.147521+00:00",
+  "reviewer": "classify_large read-only helper",
+  "source_commit": "32666063dd1f40fdb4926a9120937fdce37e54c2",
+  "verdict": "PASS for reviewed local proof; final hosted receipt/provenance and note update remain owner completion gates",
+  "actionable_findings": [],
+  "corrected_finding": {
+    "issue": "Initial large name_template fields truncated at nested interpolation quotes.",
+    "status": "CORRECTED",
+    "verification": "All152 declaration name expressions independently re-extracted from exact accepted source and matched to corrected evidence fields. Full evaluated runtime names independently match raw baseline/final JSON."
+  },
+  "case_proof": {
+    "declarations_before_after": [
+      152,
+      152
+    ],
+    "runtime_before_after": [
+      226,
+      226
+    ],
+    "per_file_runtime_before": {
+      "SOURCE/test/founder_launch_review_test.dart": 37,
+      "SOURCE/test/founder_launch_style_test.dart": 100,
+      "SOURCE/test/global_app_surface_test.dart": 7,
+      "SOURCE/test/guardian_dashboard_greeting_test.dart": 35,
+      "SOURCE/test/guardian_design_control_test.dart": 2,
+      "SOURCE/test/guardian_invitation_dashboard_test.dart": 12,
+      "SOURCE/test/guardian_network_preview_test.dart": 29,
+      "SOURCE/test/guardian_onboarding_dev_skip_test.dart": 4
+    },
+    "per_file_runtime_after": {
+      "SOURCE/test/founder_launch_review_test.dart": 37,
+      "SOURCE/test/founder_launch_style_test.dart": 100,
+      "SOURCE/test/global_app_surface_old_app_test.dart": 1,
+      "SOURCE/test/global_app_surface_test.dart": 6,
+      "SOURCE/test/guardian_dashboard_greeting_test.dart": 35,
+      "SOURCE/test/guardian_design_control_test.dart": 2,
+      "SOURCE/test/guardian_invitation_dashboard_test.dart": 12,
+      "SOURCE/test/guardian_network_preview_test.dart": 29,
+      "SOURCE/test/guardian_onboarding_dev_skip_test.dart": 4
+    },
+    "raw_log_runtime_entries_exactly_match_evidence": true,
+    "all_baseline_root_lines_and_multiplicities_match_declarations": true,
+    "declaration_body_hash_multiset_exact": true,
+    "evaluated_name_outcome_skip_multiset_exact_with_only_sibling_file_normalization": true,
+    "classification_runtime_totals": {
+      "PLANNED": 81,
+      "MIXED": 93,
+      "OLD ONLY": 52
+    },
+    "old_moved": 1,
+    "rule11_old_retained": 51,
+    "mixed_split_count": 0,
+    "failures": 0,
+    "skips": 0
+  },
+  "source_byte_proof": {
+    "seven_originals_byte_identical": true,
+    "only_original_change": "Exactly one contiguous complete declaration deletion plus its blank separator.",
+    "new_sibling": "Exactly original deleted declaration plus two required imports and main wrapper; byte-exact assertion/body sequence. No fixture/hook copied.",
+    "committed_paths_exactly_two_scoped_tests": true
+  },
+  "classification_review": {
+    "large37_100_counts_verified_against_runtime": true,
+    "rule3_ordinary_legal_and_routing_same_result_boundaries_preserved": true,
+    "remaining_classifications": "Reviewed independent guardian/small inventories reconcile exactly with152 declarations and226 runtime cases. Shared fixtures are named in evidence; moved text read has no mutable setup dependency."
+  },
+  "hosted_baseline": {
+    "full_run": 46863744747,
+    "full_totals": [
+      8376,
+      251
+    ],
+    "full_logs_hashes_and_terminal_counts_verified": true,
+    "latest_selected_run": 46869252411,
+    "latest_selected_totals": [
+      7261,
+      251
+    ],
+    "accepted_original_suite_blob_identical_to_both_prior_green_commits": true,
+    "affected_runtime": 7,
+    "scope_limit": "No historic identical new-sibling selection exists. Full/selected aggregates have different scopes and are expressly not parity targets. Protected runtime enumeration independently proves original7 -> retained6+sibling1."
+  },
+  "preservation_review": {
+    "manifest_count_hash_references_consistent": true,
+    "lib_files": 398,
+    "scope_limit": "Initial T04 intake did not include all ignored test/capture PNGs. Supplemental prior T03 comparison is explicitly historic, not a fresh T04 intake proof. Current SUPPLEMENTAL_VISUAL_COMPARISON still records10 prior-snapshot PNG deltas for subsequent provenance explanation.",
+    "visual_precise_limit": "Owner reports complete visual_gap_audit:3057/3061 test PNGs have exact pre-task byte provenance;4 ignored isolated/masked failure diffs have only pre-task09:13Z mtime+ctime provenance. All1962captures exact. These4 files cannot be called freshly hash-proven at T04 intake. This is an explicit evidence limit, not a source/golden assertion regression."
+  },
+  "public_content": "Reviewed receipts contain technical paths, case names, hashes and dependency reasons; no private business snippets or secret values observed. Required scanner remains owner gate.",
+  "task_note": {
+    "draft_bytes": 3545,
+    "under4KB": true,
+    "pending": "Draft correctly labels CI pending; owner must replace placeholders with exact required green results, actual usage and publication/release data before handover, then recheck4KB."
+  },
+  "remaining_owner_gates": [
+    "Append independently obtained exact-source required jobs/log totals and source SHA. Parent reports required scope+Flutter0 green run46879042237; logs not yet available in reviewed evidence.",
+    "Append visual_gap_audit with precise3057byte/4timestamp limitation and update stale pending provenance wording.",
+    "Final public/secret checks, working-only queue receipt and release evidence/note."
+  ],
+  "limits": "No repo edits, tests, git writes, capture generation, hosted mutations or fresh publication executed by this reviewer. Raw runtime JSON and historical logs are independently parsed owner evidence. No claimed full-CI case parity."
+}
