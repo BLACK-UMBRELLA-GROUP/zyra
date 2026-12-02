@@ -1,0 +1,14 @@
+{
+  "A": {
+    "content_secret_scan": "gitleaks dir own evidence, redacted,0findings; final outgoing range scan required before push",
+    "B": "fable_public_check:0own evidence hits;9inherited register hits reviewed as preexisting technical/fixture/reference wording, no authored private material",
+    "C": "none",
+    "D": "none",
+    "E": "neutral authored community wording",
+    "F": "none; no change in app behavior or run commands"
+  },
+  "authored_register_changes": "Q264 appended, queue182 status/built-on cells only; both inherited mixed indexes excluded from publication",
+  "inherited_public_flags": "Only old register rows, excluded from publication; own Q264 and queue182 cells contain no flagged words.",
+  "status": "Final outgoing scan remains before push",
+  "B": "fable_public_check:0own evidence hits;9inherited register hits outside authored cells/row. Both registers and inherited index entries excluded from scoped publication. No authored private material."
+}

@@ -1,0 +1,53 @@
+{
+  "cases_before": 211,
+  "cases_after": 211,
+  "exact_file_name_outcome_line_parity": true,
+  "per_file": {
+    "test/zyra_code_caller_lifetime_test.dart": {
+      "PASS": 51
+    },
+    "test/zyra_dashboard_page_options_test.dart": {
+      "PASS": 14
+    },
+    "test/zyra_developer_access_test.dart": {
+      "PASS": 21
+    },
+    "test/zyra_developer_panel_entry_test.dart": {
+      "PASS": 66
+    },
+    "test/zyra_developer_samples_test.dart": {
+      "PASS": 24
+    },
+    "test/zyra_feedback_account_lifetime_test.dart": {
+      "PASS": 9
+    },
+    "test/zyra_guardian_page_options_test.dart": {
+      "PASS": 14
+    },
+    "test/zyra_internal_preview_client_test.dart": {
+      "PASS": 12
+    }
+  },
+  "totals": {
+    "PASS": 211
+  },
+  "declarations_before": 151,
+  "declarations_after": 151,
+  "declaration_counts_by_file": {
+    "SOURCE/test/zyra_code_caller_lifetime_test.dart": 27,
+    "SOURCE/test/zyra_dashboard_page_options_test.dart": 14,
+    "SOURCE/test/zyra_feedback_account_lifetime_test.dart": 9,
+    "SOURCE/test/zyra_developer_access_test.dart": 8,
+    "SOURCE/test/zyra_developer_panel_entry_test.dart": 48,
+    "SOURCE/test/zyra_developer_samples_test.dart": 23,
+    "SOURCE/test/zyra_guardian_page_options_test.dart": 10,
+    "SOURCE/test/zyra_internal_preview_client_test.dart": 12
+  },
+  "count_method": "Actual protected JSON runtime registration/outcomes excluding hidden loader/hooks; independent full source and loop/helper audit matched every runtime name",
+  "bodies_assertions_grouping_hooks_imports_golden_paths": "All eight whole-file hashes unchanged",
+  "moved": 0,
+  "split": 0,
+  "siblings": [],
+  "new_skips": 0,
+  "capture_generation_enabled": false
+}

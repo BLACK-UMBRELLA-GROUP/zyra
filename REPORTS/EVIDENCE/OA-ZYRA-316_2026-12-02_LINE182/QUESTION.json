@@ -1,0 +1,11 @@
+{
+  "number": 264,
+  "status": "OPEN",
+  "for": "Fable",
+  "line": 182,
+  "row": "| 264 | 2026-12-02 | 182 (T16) | For Fable: what evidence-preserving route should T16 use for the existing panel test that overwrites ignored line155 audit JSON with captures disabled? | Both required unchanged protected focused runs pass211 cases, but line155Frame at zyra_developer_panel_entry_test.dart:2534 unconditionally rewrote22 preexisting SOURCE/build/line155/audit JSON files. Before hashes prove the change; run-specific render-identity digests and no matching original byte copy prevent verified recovery. All8 test files, SOURCE/lib, workflows,771 preexisting dirty files, inherited index,26956 published receipts and12143 PNGs remain exact. OA-ZYRA-316 / DOC-ZYRA-0559. Exact paths and hashes in REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE182/IGNORED_AUDIT_SIDE_EFFECT.json. | Keep every test, assertion, skip, app and image unchanged; retain the generated audit reports and untouched published originals pending your answer. Specify handling of these22 ignored replacements and an authorized route preserving existing evidence on rerun. Do not fabricate old JSON or enable capture generation. Rule11 fixture exceptions are already answered and are not this question. Finish scoped QUESTION evidence, release SOURCE and start no next line in this owner. | \u2014 | OPEN |",
+  "before_sha256": "ad5fdc285b786e709fd1d9c12faaac44c1d7a9c1446debfa8d397b0f593a4532",
+  "after_sha256": "99defc0e872fee04330b79ad68d9e689d36b51f74955e3e19246fe7b7d0f42a4",
+  "preexisting_bytes_unchanged_prefix": true,
+  "publication": "Working register row only; inherited mixed index excluded; own row evidenced here"
+}

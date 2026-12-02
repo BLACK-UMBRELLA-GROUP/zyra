@@ -1,0 +1,11 @@
+{
+  "line": 182,
+  "slice": "T16",
+  "status": "QUESTION",
+  "commit_sha": "76992840172cdeb67eccb917283ef47311f710b1",
+  "checked_source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "flutter_version": "3.44.2",
+  "build_mode": "Existing protected focused tests only; no app build",
+  "timestamp": "2026-12-02T16:38:28.975664+00:00",
+  "live": false
+}

@@ -1,0 +1,122 @@
+{
+  "finding": "Existing protected focused test rewrites ignored line155 JSON audit evidence with capture flag false",
+  "cause": "SOURCE/test/zyra_developer_panel_entry_test.dart:2534 unconditional report.writeAsString; PNG write alone is capture-gated",
+  "before_snapshot_recorded": "SHA256 only, not recoverable bytes",
+  "run_specific_digest": "line155StableRaster includes identityHashCode of render object, parent and image; cannot infer original digest from geometry",
+  "files": [
+    {
+      "path": "SOURCE/build/line155/audit/j02_sara_375_10.json",
+      "sha256_before": "b49cd6746ef7b834e425ffccde00b83325501d52e9ef525275e4c23ab5eb1e0b",
+      "sha256_after": "8f346e2203e4fa665bb3bd07be7a049f25365ffa39716caa36957065238d2bca"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j02_sara_375_13.json",
+      "sha256_before": "ee6f2550f31f572a5d7e7e9e547ff9bf5b51cfd96944111399df6c715359a993",
+      "sha256_after": "9f5caa81e949e340999e864af4ca28bdfdc3cc597f141e38d32410fbe129e416"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j02_sara_430_10.json",
+      "sha256_before": "c7756adb3e97080422bdc1402a727958eee6be1971d0c30c72c93482385e61e6",
+      "sha256_after": "34eff9608d4b13f23eaddaf94cb63c62effd17fca4a539120398b83b4ac8e3cb"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j02_sara_430_13.json",
+      "sha256_before": "10743668b3f23ae4f7f1d293c8e599a1c57040aaea1acdb1c69fe3824ad46a72",
+      "sha256_after": "efa28cdb9a70b3689dff27105eaad202cc0dc5e24f4a53fa2b201d566edeea39"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j03_aisha_375_10.json",
+      "sha256_before": "02d95de26b7f7b2f775ae146677b93a41e4de0c4dd78e4a1b1811759229536ff",
+      "sha256_after": "2e7e560b6d0727648a8d46e7ebda4e7306ba8b7f24c78acac16ef303e30dd76a"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j03_aisha_375_13.json",
+      "sha256_before": "126d2fa76ce9ca6782e41066b99561ca395e333896e32e93682481c4f655d744",
+      "sha256_after": "ea2dbd1d3be72b8c622dd5b5f7de77de1ddc2d82f102380d157ffa68de178066"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j03_aisha_430_10.json",
+      "sha256_before": "677d1fb6670383b19fd3ed36542db72daef9daba42724f3a681227aae19217e7",
+      "sha256_after": "76d1c7817fde02f28de904514a9d59002a024c06997d99b8a2fd45b767f46fb9"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j03_aisha_430_13.json",
+      "sha256_before": "86800cceadc3ce5df7b1a7a6f49fb63eebb2a8312c2b8a1d2ba079c63b2c5faf",
+      "sha256_after": "1dc09e3ad363240d4c70d21e923a7cf9065d3ff262adaab4acc8ec357cc2ac60"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j04_free_375_10.json",
+      "sha256_before": "05460609d58e45ab23f3ceff0f2a5111de1397f365affc733639554939232393",
+      "sha256_after": "ddf3293519cb1433c28281d6b2b76cae0ad17befacd797e5f5706f450e2b6164"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j04_free_375_13.json",
+      "sha256_before": "0be2445e61b2bcece52acdae4ffb4d7aeff6c118ed5d2f2b144a118fc04a15e7",
+      "sha256_after": "8e4795dad81ac24b53024355063fe8fdbf9ab96f734748d225fa4883fa2f714f"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j04_free_430_10.json",
+      "sha256_before": "7ab604f8be94814453cbc57c3289399a5ea402898f49e89514a7d99f6853432a",
+      "sha256_after": "3325fc2419524e8d4a133bcb5d5457f5ce3dbc68d29f9f56d5bb2ad02ded526d"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j04_free_430_13.json",
+      "sha256_before": "dab530f506f65fb1de16941ea78991f842756530ae2cadc7b8731d386f1bb071",
+      "sha256_after": "b57d4555979f02222710684ea98fddfa1ab5274d59e2ab1f7bab055d1244adf1"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j05_maryam_375_10.json",
+      "sha256_before": "77e29bff789d4019dd64a1b907b385fa93fbaa9abddfeb320dfad80b6f73882b",
+      "sha256_after": "496a3470170aebe427535d66db9fb93ea0d2d4b746fe174e400f776612939d0c"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j05_maryam_375_13.json",
+      "sha256_before": "e6c6fa6b89311bf69a0b9d99d406bf586250e6510fb7cb81f29fcf07d78893dd",
+      "sha256_after": "aaa98ba9cf727793275979f2cbe05525ca8abb618feacd203d4e8c81b4cc12af"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j05_maryam_430_10.json",
+      "sha256_before": "be0780581f5451c8c6fdb3109f0b3fe3bb455cfa93b1dffd877a7ea25cefab92",
+      "sha256_after": "e62a06dc86ea77a938c3eddc82c15f3b9714266458ea24e3a5585a01b18a5967"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j05_maryam_430_13.json",
+      "sha256_before": "f0d5845115af93c8a09f2b284ee7d8af8e979da827e9b122d953c9a2fffcc616",
+      "sha256_after": "754001dbf82928b20dc3660be95918344dffe3eff808f149796e2050d908b4dc"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_375_10.json",
+      "sha256_before": "1548cd4c118809597e054cc3ea43a1bee665cc9a68bb55bec0fc4964be9e52c3",
+      "sha256_after": "ed68473c00d38bc0a0ea8f1fbbcc3c54af539bc0ca282c400ea94ccacc651862"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_375_13.json",
+      "sha256_before": "c6ddeddcfc5bde64573e978b8a774352372a7c56edb7630556abc5700662e5ea",
+      "sha256_after": "cefc57376a2da1455d9a036b4d8cccabd7f2886141cd77517034679509ddb806"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_375_13_actions.json",
+      "sha256_before": "95bee8ed2b7c01154d45c64fec3ed0a30dbfec065a6dbfd48d3e92aa8bba52a6",
+      "sha256_after": "20325ac2e1f997595dc69d1e54b105fda2ee3ba2181d7551803804b851c3dcf6"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_375_13_plans.json",
+      "sha256_before": "b11de01d9d4bdd7d5e96f3657ec38620b7f0ed7e342fa0054b9c93e80fa7f044",
+      "sha256_after": "dcf7b7ec0f1585bbc5a483e4edfca09712b3d83760a7c99b911e66ead0d3c9fa"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_430_10.json",
+      "sha256_before": "316f735e66d76d969fae2cba2db45d5dde132bd05e40cc968467d3f63989cb23",
+      "sha256_after": "4418941b52b6a064eb25673a7fa28c0994c18563e50f2707eb925c52ce56e4fb"
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_430_13.json",
+      "sha256_before": "b2dc7e22400ad335c8d471c0b5595fee12cb28bc94c49871da38a2cf84586ff8",
+      "sha256_after": "0370753ab6236eb08c1dfe2833462a4a9158c9f4734f3ab79be51fd0f78f89bb"
+    }
+  ],
+  "exact_recovery_verified": false,
+  "published_receipts_and_all_images_unchanged": true,
+  "action": "Q264 For Fable; retain current generated reports and untouched published originals pending answer; no fabricated rollback, test edits or capture generation",
+  "responsibility": "Owner did not inspect unconditional evidence writes before baseline; hash-only snapshot proves change but cannot restore original content"
+}

@@ -1,0 +1,82 @@
+{
+  "groups": {
+    "source_workflows": {
+      "files": 2441,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "d49093a97d1781bcdfeb095fcf7dc3de30677931ae14f2d24e70bcc74f9dba0a"
+    },
+    "production_lib": {
+      "files": 400,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5"
+    },
+    "scoped": {
+      "files": 8,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "57507fdc1453c4ba000045c6420f181c7a7f1871eb1169d41de22f6e81cdf457"
+    },
+    "prior_receipts": {
+      "files": 26956,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "b2bdf0037dc4c32d7c7e51855d184c22d4e9ec425e8828fe3d3f0624cf2d35c5"
+    },
+    "ignored_build_evidence": {
+      "files": 17639,
+      "changed_existing_paths": [
+        "SOURCE/build/line155/audit/j02_sara_375_10.json",
+        "SOURCE/build/line155/audit/j02_sara_375_13.json",
+        "SOURCE/build/line155/audit/j02_sara_430_10.json",
+        "SOURCE/build/line155/audit/j02_sara_430_13.json",
+        "SOURCE/build/line155/audit/j03_aisha_375_10.json",
+        "SOURCE/build/line155/audit/j03_aisha_375_13.json",
+        "SOURCE/build/line155/audit/j03_aisha_430_10.json",
+        "SOURCE/build/line155/audit/j03_aisha_430_13.json",
+        "SOURCE/build/line155/audit/j04_free_375_10.json",
+        "SOURCE/build/line155/audit/j04_free_375_13.json",
+        "SOURCE/build/line155/audit/j04_free_430_10.json",
+        "SOURCE/build/line155/audit/j04_free_430_13.json",
+        "SOURCE/build/line155/audit/j05_maryam_375_10.json",
+        "SOURCE/build/line155/audit/j05_maryam_375_13.json",
+        "SOURCE/build/line155/audit/j05_maryam_430_10.json",
+        "SOURCE/build/line155/audit/j05_maryam_430_13.json",
+        "SOURCE/build/line155/audit/j07_basic_375_10.json",
+        "SOURCE/build/line155/audit/j07_basic_375_13.json",
+        "SOURCE/build/line155/audit/j07_basic_375_13_actions.json",
+        "SOURCE/build/line155/audit/j07_basic_375_13_plans.json",
+        "SOURCE/build/line155/audit/j07_basic_430_10.json",
+        "SOURCE/build/line155/audit/j07_basic_430_13.json"
+      ],
+      "added_paths": [],
+      "exact_existing_bytes_equal": false,
+      "manifest_sha256": "e23211a25a4b9c495a204838782ab92e7fffc19c7c0bca5b5c794d47b147788f"
+    },
+    "golden_capture_images": {
+      "files": 12143,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "e04c9e78a82ebbcae7e60dff390b25271a35540e72d7b5c9272d8988c6b57601"
+    }
+  },
+  "foreign_index_entries": 10026,
+  "foreign_index_sha256": "3d46b2a8708fda308dea7e0d10b3060238b2a5b9c4eacac374f7a09588e8244d",
+  "foreign_index_exact_equal": true,
+  "preexisting_dirty_files": 771,
+  "changed_preexisting_dirty_paths": [],
+  "all_eight_files_byte_identical": true,
+  "preservation_status": "QUESTION:22 existing ignored audit JSON files overwritten by unconditional existing test writer; no verified exact-byte recovery",
+  "goldens_and_all_pngs_unchanged": true,
+  "test_support_identity": "Exact source_workflows hashes cover existing support/harness/helper code",
+  "supplemental_ignored_goldens": "All SOURCE/test PNGs hashed during protected baseline; capture generation disabled, no dart-defines/update-goldens; final comparison covers these bytes.",
+  "queue_question_exception": "Authorized working row182 status/built-on and appended Q264 only, after this snapshot; preserve inherited mixed index and exclude both registers from scoped publication",
+  "snapshots": "Hash manifests only; no copied source or build products",
+  "ownership_release": "After verified scoped QUESTION evidence publication; no SOURCE code candidate to park; no next line authorized"
+}

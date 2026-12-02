@@ -1,0 +1,222 @@
+{
+  "task": "Independent read-only audit-receipt recovery search",
+  "status": "EXACT RECOVERY NOT VERIFIED; STOPPED AS DIRECTED",
+  "changed_ignored_audit_jsons": 22,
+  "changed_files": [
+    {
+      "path": "SOURCE/build/line155/audit/j02_sara_375_10.json",
+      "before_sha256": "b49cd6746ef7b834e425ffccde00b83325501d52e9ef525275e4c23ab5eb1e0b",
+      "after_sha256": "8f346e2203e4fa665bb3bd07be7a049f25365ffa39716caa36957065238d2bca",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j02_sara_375_10.json",
+      "published_sha256": "5ab686439ee1f7c4053611b504676ad1196664f35642db72ad0f0f93f6ebb5fc",
+      "published_compact_sha256": "5ab686439ee1f7c4053611b504676ad1196664f35642db72ad0f0f93f6ebb5fc",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j02_sara_375_13.json",
+      "before_sha256": "ee6f2550f31f572a5d7e7e9e547ff9bf5b51cfd96944111399df6c715359a993",
+      "after_sha256": "9f5caa81e949e340999e864af4ca28bdfdc3cc597f141e38d32410fbe129e416",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j02_sara_375_13.json",
+      "published_sha256": "bac19b698654df4d2b029936595effe14706a35e7130f0e3fcf795d8a084c56f",
+      "published_compact_sha256": "bac19b698654df4d2b029936595effe14706a35e7130f0e3fcf795d8a084c56f",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j02_sara_430_10.json",
+      "before_sha256": "c7756adb3e97080422bdc1402a727958eee6be1971d0c30c72c93482385e61e6",
+      "after_sha256": "34eff9608d4b13f23eaddaf94cb63c62effd17fca4a539120398b83b4ac8e3cb",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j02_sara_430_10.json",
+      "published_sha256": "fe297d115742de50f57d59b6c159ff69b5d13a95c89dc9913e7f44014158ef50",
+      "published_compact_sha256": "fe297d115742de50f57d59b6c159ff69b5d13a95c89dc9913e7f44014158ef50",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j02_sara_430_13.json",
+      "before_sha256": "10743668b3f23ae4f7f1d293c8e599a1c57040aaea1acdb1c69fe3824ad46a72",
+      "after_sha256": "efa28cdb9a70b3689dff27105eaad202cc0dc5e24f4a53fa2b201d566edeea39",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j02_sara_430_13.json",
+      "published_sha256": "19ab25f03e0e50a921f3313bc85d40a588cf9da10709af8f168c44cc5bf1357e",
+      "published_compact_sha256": "19ab25f03e0e50a921f3313bc85d40a588cf9da10709af8f168c44cc5bf1357e",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j03_aisha_375_10.json",
+      "before_sha256": "02d95de26b7f7b2f775ae146677b93a41e4de0c4dd78e4a1b1811759229536ff",
+      "after_sha256": "2e7e560b6d0727648a8d46e7ebda4e7306ba8b7f24c78acac16ef303e30dd76a",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j03_aisha_375_10.json",
+      "published_sha256": "964b9caea036d5d164e365b92ccf3c9af65fb15642e0bc746c358bc342737614",
+      "published_compact_sha256": "964b9caea036d5d164e365b92ccf3c9af65fb15642e0bc746c358bc342737614",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j03_aisha_375_13.json",
+      "before_sha256": "126d2fa76ce9ca6782e41066b99561ca395e333896e32e93682481c4f655d744",
+      "after_sha256": "ea2dbd1d3be72b8c622dd5b5f7de77de1ddc2d82f102380d157ffa68de178066",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j03_aisha_375_13.json",
+      "published_sha256": "8fda99c4c2abe05709003f60c874ad227bb0fcb07aa456732886f952d3bb624f",
+      "published_compact_sha256": "8fda99c4c2abe05709003f60c874ad227bb0fcb07aa456732886f952d3bb624f",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j03_aisha_430_10.json",
+      "before_sha256": "677d1fb6670383b19fd3ed36542db72daef9daba42724f3a681227aae19217e7",
+      "after_sha256": "76d1c7817fde02f28de904514a9d59002a024c06997d99b8a2fd45b767f46fb9",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j03_aisha_430_10.json",
+      "published_sha256": "d1b64647ee41f724af7748d59ad82e945515e0166da60e91891beb4627020f15",
+      "published_compact_sha256": "d1b64647ee41f724af7748d59ad82e945515e0166da60e91891beb4627020f15",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j03_aisha_430_13.json",
+      "before_sha256": "86800cceadc3ce5df7b1a7a6f49fb63eebb2a8312c2b8a1d2ba079c63b2c5faf",
+      "after_sha256": "1dc09e3ad363240d4c70d21e923a7cf9065d3ff262adaab4acc8ec357cc2ac60",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j03_aisha_430_13.json",
+      "published_sha256": "71c61f2488f35cd9227742abc21a5d4ac1abb6e68b2ce9219fddefa35093c45c",
+      "published_compact_sha256": "71c61f2488f35cd9227742abc21a5d4ac1abb6e68b2ce9219fddefa35093c45c",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j04_free_375_10.json",
+      "before_sha256": "05460609d58e45ab23f3ceff0f2a5111de1397f365affc733639554939232393",
+      "after_sha256": "ddf3293519cb1433c28281d6b2b76cae0ad17befacd797e5f5706f450e2b6164",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j04_free_375_10.json",
+      "published_sha256": "4eea6d691e1669dd77c1887bd24e09f4395f8b111947fefca2e970784a36749d",
+      "published_compact_sha256": "4eea6d691e1669dd77c1887bd24e09f4395f8b111947fefca2e970784a36749d",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j04_free_375_13.json",
+      "before_sha256": "0be2445e61b2bcece52acdae4ffb4d7aeff6c118ed5d2f2b144a118fc04a15e7",
+      "after_sha256": "8e4795dad81ac24b53024355063fe8fdbf9ab96f734748d225fa4883fa2f714f",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j04_free_375_13.json",
+      "published_sha256": "a39b6e9082f5f88e82b672c6eef6c69752b06226642eaf97bf2646090c4a6b0e",
+      "published_compact_sha256": "a39b6e9082f5f88e82b672c6eef6c69752b06226642eaf97bf2646090c4a6b0e",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j04_free_430_10.json",
+      "before_sha256": "7ab604f8be94814453cbc57c3289399a5ea402898f49e89514a7d99f6853432a",
+      "after_sha256": "3325fc2419524e8d4a133bcb5d5457f5ce3dbc68d29f9f56d5bb2ad02ded526d",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j04_free_430_10.json",
+      "published_sha256": "82c9ef0a7c9f55a7d18736f02823cff08c9c79ae091b83fb6b348e75c0b44a2d",
+      "published_compact_sha256": "82c9ef0a7c9f55a7d18736f02823cff08c9c79ae091b83fb6b348e75c0b44a2d",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j04_free_430_13.json",
+      "before_sha256": "dab530f506f65fb1de16941ea78991f842756530ae2cadc7b8731d386f1bb071",
+      "after_sha256": "b57d4555979f02222710684ea98fddfa1ab5274d59e2ab1f7bab055d1244adf1",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j04_free_430_13.json",
+      "published_sha256": "f1ff55d642973c3f2855233be12195a4f335d1024f6eecf53d14c5f1d6ca4b55",
+      "published_compact_sha256": "f1ff55d642973c3f2855233be12195a4f335d1024f6eecf53d14c5f1d6ca4b55",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j05_maryam_375_10.json",
+      "before_sha256": "77e29bff789d4019dd64a1b907b385fa93fbaa9abddfeb320dfad80b6f73882b",
+      "after_sha256": "496a3470170aebe427535d66db9fb93ea0d2d4b746fe174e400f776612939d0c",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j05_maryam_375_10.json",
+      "published_sha256": "828026742bdc512bd2206121f1b78ed4bdeea983355899568b08ebc6840a35c4",
+      "published_compact_sha256": "828026742bdc512bd2206121f1b78ed4bdeea983355899568b08ebc6840a35c4",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j05_maryam_375_13.json",
+      "before_sha256": "e6c6fa6b89311bf69a0b9d99d406bf586250e6510fb7cb81f29fcf07d78893dd",
+      "after_sha256": "aaa98ba9cf727793275979f2cbe05525ca8abb618feacd203d4e8c81b4cc12af",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j05_maryam_375_13.json",
+      "published_sha256": "6c8c0fb5e3e1c3f7d6fe7d9502a4a0f8b246415b11a7442e8cb6d4593b9ae7f0",
+      "published_compact_sha256": "6c8c0fb5e3e1c3f7d6fe7d9502a4a0f8b246415b11a7442e8cb6d4593b9ae7f0",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j05_maryam_430_10.json",
+      "before_sha256": "be0780581f5451c8c6fdb3109f0b3fe3bb455cfa93b1dffd877a7ea25cefab92",
+      "after_sha256": "e62a06dc86ea77a938c3eddc82c15f3b9714266458ea24e3a5585a01b18a5967",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j05_maryam_430_10.json",
+      "published_sha256": "cbc22faeb28011a1592fb4577a91174e46aeed2e4a18af0f3d84a88442600af4",
+      "published_compact_sha256": "cbc22faeb28011a1592fb4577a91174e46aeed2e4a18af0f3d84a88442600af4",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j05_maryam_430_13.json",
+      "before_sha256": "f0d5845115af93c8a09f2b284ee7d8af8e979da827e9b122d953c9a2fffcc616",
+      "after_sha256": "754001dbf82928b20dc3660be95918344dffe3eff808f149796e2050d908b4dc",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j05_maryam_430_13.json",
+      "published_sha256": "77fd5ae5e1f9b9b9921eed56253fd32130c47c3b97b29b3ac3d0fe1a6aa185f1",
+      "published_compact_sha256": "77fd5ae5e1f9b9b9921eed56253fd32130c47c3b97b29b3ac3d0fe1a6aa185f1",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_375_10.json",
+      "before_sha256": "1548cd4c118809597e054cc3ea43a1bee665cc9a68bb55bec0fc4964be9e52c3",
+      "after_sha256": "ed68473c00d38bc0a0ea8f1fbbcc3c54af539bc0ca282c400ea94ccacc651862",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j07_basic_375_10.json",
+      "published_sha256": "772b0f2418b0aeff02c26527c21884b01c6b316fbedc43d6c38bf1c82818664f",
+      "published_compact_sha256": "772b0f2418b0aeff02c26527c21884b01c6b316fbedc43d6c38bf1c82818664f",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_375_13.json",
+      "before_sha256": "c6ddeddcfc5bde64573e978b8a774352372a7c56edb7630556abc5700662e5ea",
+      "after_sha256": "cefc57376a2da1455d9a036b4d8cccabd7f2886141cd77517034679509ddb806",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j07_basic_375_13.json",
+      "published_sha256": "f13c283a576b8c2b01f3c0beecd1624898f3c05f7916a13a43f774373a707f4b",
+      "published_compact_sha256": "f13c283a576b8c2b01f3c0beecd1624898f3c05f7916a13a43f774373a707f4b",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_375_13_actions.json",
+      "before_sha256": "95bee8ed2b7c01154d45c64fec3ed0a30dbfec065a6dbfd48d3e92aa8bba52a6",
+      "after_sha256": "20325ac2e1f997595dc69d1e54b105fda2ee3ba2181d7551803804b851c3dcf6",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j07_basic_375_13_actions.json",
+      "published_sha256": "ebad96b5b46a1879d016beb9065b13d77f1f68ae1ffef5362a342b7156e12d29",
+      "published_compact_sha256": "ebad96b5b46a1879d016beb9065b13d77f1f68ae1ffef5362a342b7156e12d29",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_375_13_plans.json",
+      "before_sha256": "b11de01d9d4bdd7d5e96f3657ec38620b7f0ed7e342fa0054b9c93e80fa7f044",
+      "after_sha256": "dcf7b7ec0f1585bbc5a483e4edfca09712b3d83760a7c99b911e66ead0d3c9fa",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j07_basic_375_13_plans.json",
+      "published_sha256": "f483561c8478e47af4f760afd479001f80585258521f74031b08c547eb2c1bf8",
+      "published_compact_sha256": "f483561c8478e47af4f760afd479001f80585258521f74031b08c547eb2c1bf8",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_430_10.json",
+      "before_sha256": "316f735e66d76d969fae2cba2db45d5dde132bd05e40cc968467d3f63989cb23",
+      "after_sha256": "4418941b52b6a064eb25673a7fa28c0994c18563e50f2707eb925c52ce56e4fb",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j07_basic_430_10.json",
+      "published_sha256": "0585110c63f42a561f0610a508d0d3d2b2c24d6696a3f43c50f4c279b587def4",
+      "published_compact_sha256": "0585110c63f42a561f0610a508d0d3d2b2c24d6696a3f43c50f4c279b587def4",
+      "matches_original": false
+    },
+    {
+      "path": "SOURCE/build/line155/audit/j07_basic_430_13.json",
+      "before_sha256": "b2dc7e22400ad335c8d471c0b5595fee12cb28bc94c49871da38a2cf84586ff8",
+      "after_sha256": "0370753ab6236eb08c1dfe2833462a4a9158c9f4734f3ab79be51fd0f78f89bb",
+      "published_receipt": "PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/audit/j07_basic_430_13.json",
+      "published_sha256": "0c35cbe49e0cf471a9e495728a217bb63e2c4285f29f46f9f6452dddcc150b5a",
+      "published_compact_sha256": "0c35cbe49e0cf471a9e495728a217bb63e2c4285f29f46f9f6452dddcc150b5a",
+      "matches_original": false
+    }
+  ],
+  "searched": [
+    "Current before/after snapshot JSONs",
+    "Published PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155 audit reports and BUILD/SOURCE_RELEASE receipts",
+    "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185 and LINE186 receipts references",
+    "Relevant Codex work/outputs in 2026-12-01/zyra-155-journey-profiles-card, zyra-185-phone-batch4-shared-rules and 2026-12-02/zyra-line-185-q260-resume, zyra-line-186-batch4-pages"
+  ],
+  "findings": [
+    "Existing test SOURCE/test/zyra_developer_panel_entry_test.dart line2534 unconditionally writes audit JSON outside _line155Capture. The capture condition covers PNG emission only.",
+    "Canonical published LINE155 JSON reports are intact, but raw and compact serializations differ from each of22 requested before hashes. No canonical report can be claimed to restore original ignored bytes.",
+    "Related Codex work JSONs inspected contain no j02_sara_375_10 report payload. LINE186 BASELINE contains published hash references only.",
+    "line155StableRaster signature includes identityHashCode(object), identityHashCode(object.parent), identityHashCode(object.image). The retained raster digest varies by runtime object identities, preventing exact regeneration or inference from geometric data.",
+    "Parent independently exhausted whole-byte duplicates and existing field/PNG/cache combinations with0/22 exact matches. Further speculative variants stopped."
+  ],
+  "conclusion": "No verifiable exact-hash recovery available from inspected existing evidence. Do not manufacture replacement raw evidence, rerun tests, alter source or claim preservation of overwritten ignored audits. Parent will record new QUESTION for evidence handling, distinct from answered rule11 fixture patterns.",
+  "repo_mutations_by_this_agent": 0,
+  "tests_run_by_this_agent": 0,
+  "original_payload_copied": false
+}

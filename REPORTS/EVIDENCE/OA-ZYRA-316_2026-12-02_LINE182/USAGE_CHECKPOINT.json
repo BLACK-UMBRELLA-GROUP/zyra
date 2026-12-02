@@ -1,0 +1,53 @@
+{
+  "root": {
+    "thread_id": "01a23797-21a7-7ca3-b8ec-a1c93d5a1ad9",
+    "timestamp": "2026-12-02T16:39:52.040Z",
+    "usage": {
+      "input_tokens": 6655072,
+      "cached_input_tokens": 6523136,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 28253,
+      "reasoning_output_tokens": 8907,
+      "total_tokens": 6683325
+    }
+  },
+  "helpers": [
+    {
+      "thread_id": "01a23797-d755-79d1-8e67-2a337ac4be61",
+      "timestamp": "2026-12-02T16:40:04.008Z",
+      "usage": {
+        "input_tokens": 6805073,
+        "cached_input_tokens": 6686336,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14585,
+        "reasoning_output_tokens": 3883,
+        "total_tokens": 6819658
+      }
+    },
+    {
+      "thread_id": "01a23797-e8de-7fd3-9a0d-fabe7dc5559b",
+      "timestamp": "2026-12-02T16:32:24.079Z",
+      "usage": {
+        "input_tokens": 1412297,
+        "cached_input_tokens": 1350400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5742,
+        "reasoning_output_tokens": 1255,
+        "total_tokens": 1418039
+      }
+    },
+    {
+      "thread_id": "01a23797-fae4-7d93-9e07-4d49ec9a6c37",
+      "timestamp": "2026-12-02T16:37:43.864Z",
+      "usage": {
+        "input_tokens": 2620190,
+        "cached_input_tokens": 2559104,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8426,
+        "reasoning_output_tokens": 1798,
+        "total_tokens": 2628616
+      }
+    }
+  ],
+  "scope": "Actual count-only checkpoints; no transcript retained; root includes cached input. Final turn may add usage after checkpoint."
+}

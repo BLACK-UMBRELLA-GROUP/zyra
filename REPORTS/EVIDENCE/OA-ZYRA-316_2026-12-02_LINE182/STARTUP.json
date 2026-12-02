@@ -1,0 +1,19 @@
+{
+  "line": 182,
+  "slice": "T16",
+  "accepted_commit": "76992840172cdeb67eccb917283ef47311f710b1",
+  "accepted_utc": "2026-12-02T16:31:24.914181+00:00",
+  "prior181_released": "Explicit delegation and published T15 task-note SOURCE/owned-index release verified",
+  "185_187": "BUILT",
+  "masters_dr01_dr30_present": true,
+  "ready_design_followups": [],
+  "available_start_bytes": 29952233472,
+  "owner": "this line182 chat; reviewers read-only",
+  "brief": "DOC-ZYRA-0559",
+  "authority": "Shakeel GO delegated fresh T16 owner",
+  "start_pack_bytes": 23766,
+  "start_pack_command": "python3 /Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py ZYRA ZYRA/PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T16_BRIEF_2026-12-01.md",
+  "conversation_created_utc": "2026-12-02T16:29:41Z",
+  "named_reads": "Live brief whole; named T16 map section; Q254/Q261/Q262; all eight current cases/dependencies; discovery/protected tooling; prior181 receipts",
+  "startup_deviation": "User-required whole short lessons read. Initial running-summary arguments rejected then corrected. Early broad queue reads produced truncated output; later reads were scoped."
+}

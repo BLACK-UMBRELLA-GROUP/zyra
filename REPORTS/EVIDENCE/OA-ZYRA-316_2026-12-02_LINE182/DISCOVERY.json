@@ -1,0 +1,11 @@
+{
+  "siblings": [],
+  "selector_manifest_shard_support_workflow_edits": [],
+  "same_scope": true,
+  "references": "SOURCE/README.md:104,185,428 run/documentation; visual/line185_design_rules_capture_test.dart:226 hash reference only; all untouched",
+  "exact_reference_count": 4,
+  "proof": "No original renamed or changed; no siblings created, so no discovery entry can omit cases",
+  "capture_generation": false,
+  "s44": "Only existing focused eight-file local gate, no new whole-app gate",
+  "full_dispatch_trigger": false
+}

@@ -1,0 +1,7 @@
+{
+  "finding": "Existing SDK/Realtime contract indexOf searched guard text returns -1, which satisfies lessThan positive channel position without proving text presence",
+  "file": "SOURCE/test/zyra_internal_preview_client_test.dart:334",
+  "current_guard_context": "Current chat screen has earlier active-preview throw guards; this finding concerns the textual test assertion, not a demonstrated runtime leak",
+  "refusal": "T16 explicitly forbids test-meaning or app changes; preserve the one MIXED SDK initialization/unique old chat path/guard-order case byte-identically. Refer the existing assertion limitation to R10/C0 contract review under OA-ZYRA-316, no invented replacement assertion",
+  "action": "Written out-of-scope refusal; no new question needed for unchanged assertion limitation"
+}

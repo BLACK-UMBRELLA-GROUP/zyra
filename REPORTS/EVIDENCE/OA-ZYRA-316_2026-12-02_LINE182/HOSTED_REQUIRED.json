@@ -1,0 +1,133 @@
+{
+  "checked_source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "push_run": 46913429463,
+  "manual_comparison_run": 46914832353,
+  "required_push_jobs": [
+    {
+      "id": 143576328837,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143576726651,
+      "name": "Flutter checks (shard 1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143576726733,
+      "name": "Flutter checks (shard 2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143576726959,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "manual_jobs": [
+    {
+      "id": 143579845602,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143581391212,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143581391259,
+      "name": "Flutter checks (shard 2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143581391285,
+      "name": "Flutter checks (shard 1)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "logs": [
+    {
+      "job_id": 143576726651,
+      "bytes": 601902,
+      "summary": [
+        "2026-12-02T15:31:02.9064302Z \u001b[36;1mflutter test --no-pub --flavor offline-ci --reporter expanded \"${tests[@]}\"\u001b[0m",
+        "2026-12-02T15:31:02.9098599Z   ZYRA_TEST_MODE: full",
+        "2026-12-02T15:40:25.6749690Z 09:07 +2860 ~41: All tests passed!"
+      ]
+    },
+    {
+      "job_id": 143576726733,
+      "bytes": 585903,
+      "summary": [
+        "2026-12-02T15:32:08.9516330Z \u001b[36;1mflutter test --no-pub --flavor offline-ci --reporter expanded \"${tests[@]}\"\u001b[0m",
+        "2026-12-02T15:32:08.9560799Z   ZYRA_TEST_MODE: full",
+        "2026-12-02T15:44:01.1709175Z 11:28 +2704 ~71: All tests passed!"
+      ]
+    },
+    {
+      "job_id": 143576726959,
+      "bytes": 642204,
+      "summary": [
+        "2026-12-02T15:25:25.6869345Z \u001b[36;1mflutter test --no-pub --flavor offline-ci --reporter expanded \"${tests[@]}\"\u001b[0m",
+        "2026-12-02T15:25:25.6893053Z   ZYRA_TEST_MODE: full",
+        "2026-12-02T15:34:12.9417368Z 08:30 +2812 ~139: All tests passed!"
+      ]
+    },
+    {
+      "job_id": 143581391212,
+      "bytes": 641954,
+      "summary": [
+        "2026-12-02T15:32:02.2394892Z \u001b[36;1mflutter test --no-pub --flavor offline-ci --reporter expanded \"${tests[@]}\"\u001b[0m",
+        "2026-12-02T15:32:02.2441297Z   ZYRA_TEST_MODE: full",
+        "2026-12-02T15:40:37.9773904Z 08:18 +2812 ~139: All tests passed!"
+      ]
+    },
+    {
+      "job_id": 143581391259,
+      "bytes": 589939,
+      "summary": [
+        "2026-12-02T15:32:16.2841343Z \u001b[36;1mflutter test --no-pub --flavor offline-ci --reporter expanded \"${tests[@]}\"\u001b[0m",
+        "2026-12-02T15:32:16.2876111Z   ZYRA_TEST_MODE: full",
+        "2026-12-02T15:41:11.8997222Z 08:39 +2704 ~71: All tests passed!"
+      ]
+    },
+    {
+      "job_id": 143581391285,
+      "bytes": 600757,
+      "summary": [
+        "2026-12-02T15:33:08.1454362Z \u001b[36;1mflutter test --no-pub --flavor offline-ci --reporter expanded \"${tests[@]}\"\u001b[0m",
+        "2026-12-02T15:33:08.1498253Z   ZYRA_TEST_MODE: full",
+        "2026-12-02T15:44:59.6225703Z 11:29 +2860 ~41: All tests passed!"
+      ]
+    }
+  ],
+  "totals": {
+    "passed": 8376,
+    "skipped": 251,
+    "failed": 0,
+    "total": 8627
+  },
+  "full_delta": 0,
+  "accepted_commit": "76992840172cdeb67eccb917283ef47311f710b1",
+  "source_tree": "e66b08dbc423031e3f459a4be1669f54f235f918",
+  "workflow_tree": "593cc8ae0e28426530bd8838bb45343f1a3f7403",
+  "diff_SOURCE_github_from_checked_commit_empty": true,
+  "fresh_connector_verified": true,
+  "manual_full_required_for_T16": false,
+  "manual_full_trigger": "None: no manifest/shard/scope/test-support/workflow change and not172/178/184",
+  "selection": "Both compared hosted runs use full ordinary668suites, three shards223/223/222; four existing opt-in raster drivers excluded. Focused local T16 is211cases, a different disclosed scope. Existing platform skips remain unchanged.",
+  "evidence_push_gate": "No separate evidence-only CI wait; checked source/workflow trees remain exactly hosted-verified",
+  "urls": {
+    "push": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46913429463",
+    "manual_comparison": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46914832353"
+  }
+}
