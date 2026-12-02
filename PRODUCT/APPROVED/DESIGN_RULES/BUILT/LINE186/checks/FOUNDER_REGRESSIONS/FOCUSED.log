@@ -1,0 +1,8 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/founder_launch_style_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: protected Founder Guardian management changes only its confirmed target
+00:02 +1: Photos stays at the same location after inactive-only fresh proof
+00:03 +2: pending local photo selection survives fresh proof when selection arrives before authorization
+00:04 +3: pending local photo selection survives fresh proof when selection arrives after authorization
+00:05 +4: (tearDownAll)
+00:05 +4: All tests passed!

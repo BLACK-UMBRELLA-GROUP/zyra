@@ -146,5 +146,58 @@
     "CIRCLE_TOPIC_ROUTE_MIGRATION/FOCUSED.log": "64PASS/0FAIL"
   },
   "publish_status": "Root awaits remaining hosted shard/failure triage. This read-only PASS does not assert final hosted success or authorize a push.",
-  "actionable_issues": []
+  "actionable_issues": [],
+  "final_two_file_followup": {
+    "review": "PASS",
+    "baseline": "9db95757df0484e46b333146c959ac876a3b6af9",
+    "timestamp_utc": "2026-12-02T10:36:11.552421+00:00",
+    "files": [
+      {
+        "path": "SOURCE/test/founder_launch_style_test.dart",
+        "before_sha256": "4a3c9f4a9c9921565edee64d5834115415f9e8b38390d0a819f60ec3e52e7c9f",
+        "after_sha256": "584e1970a103fb05e4259e81c0acb86e06c674da5608c55928254afe415f84c5",
+        "static_case_declarations": [
+          57,
+          57
+        ],
+        "skip_timeout_variant_tolerance_lines_equal": true
+      },
+      {
+        "path": "SOURCE/test/visual/lock17_unread_badge_capture_test.dart",
+        "before_sha256": "cc866938c724e13cbcce4eb00f557c1480bf70c8194b497931a53c642af36e66",
+        "after_sha256": "d5cea8adabde23a18354ac480ae7eafcce1385ab454f13089aaf1117870344fe",
+        "static_case_declarations": [
+          5,
+          5
+        ],
+        "skip_timeout_variant_tolerance_lines_equal": true
+      }
+    ],
+    "founder": {
+      "exactly_three_full_name_expectation_replacements": true,
+      "changes": "Hassan\u2192Hassan Khan present/removal; Yusuf\u2192Yusuf Ali retained. Modal first-name wording and every other byte unchanged.",
+      "all_Photos_and_following_code_byte_identical": true,
+      "photos_and_following_sha256": "c638a411e4b71f0f8930823ff29b801f8913d1bc918d028475c5dbb6f36c4da2",
+      "protected_behaviors": "Original inactive-only proof, native picker before/after auth, stale callbacks, crop sanitization, privacy, preference/member state and zero-backend assertions untouched.",
+      "observed_ordered_run": "Guardian predecessor then all3Photos:4PASS/0FAIL; checks/FOUNDER_REGRESSIONS/FOCUSED.log; not rerun by reviewer.",
+      "cause_assessment": "Old Guardian name assertion aborted before explicit _dispose that drains FakeAsync preference tails. Unchanged Photos tests pass independently and in original order after corrected predecessor; consistent with cleanup cascade, exact blocked preference future not proven. Manage photos opens directly from Profile and bypasses230pt Edit Photos helper, so that helper is not on this path."
+    },
+    "unread_u04": {
+      "every_byte_outside_u04_unchanged": true,
+      "approved_change": "Current Guardian header has one zero-unread wrapper. Explicit no ZyraConversationUnreadCount assertions retained for initialAdam and after switchingYusuf; unsupported counts still denied.",
+      "routing_preserved": "Actual header opens validFor selectedAdam then selectedYusuf as Guardian. CapturedAdam header invoked after selectedYusuf remains stale: pages stayempty. Existing arrival/read acknowledgment, no-linkedGuardian,1.3scale and0/1/9/10boundaries cases unchanged.",
+      "observed_run": "5PASS/0FAIL after one serial native-assets hook retry; guardian/HOSTED_SHARD1_UNREAD_REPAIR/FOCUSED.log. No skip/timeout change, output deletion or production repair."
+    },
+    "protected_exact_checker_manifest_PNGs_byte_identical_to9db": [
+      "SOURCE/test/visual/zyra_visual_regression_test.dart",
+      "SOURCE/test/visual/approved/manifest.json",
+      "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png"
+    ],
+    "extra_SOURCE_files": [],
+    "SOURCE_writes_by_reviewer": 0,
+    "tests_run_by_reviewer": 0,
+    "actionable_issues": []
+  },
+  "latest_reviewed_source_head": "9db95757df0484e46b333146c959ac876a3b6af9"
 }

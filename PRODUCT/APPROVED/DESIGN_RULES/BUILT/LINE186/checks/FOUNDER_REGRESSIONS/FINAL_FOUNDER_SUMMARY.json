@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-12-02T10:40:41.410951+00:00",
+  "success": true,
+  "passed": 100,
+  "skipped": 0,
+  "errors": 0,
+  "duration_ms": 49831,
+  "scope": "Whole existing founder_launch_style_test.dart unchanged test count, photo/auth bodies unchanged; three full-name expectations corrected."
+}

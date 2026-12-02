@@ -1,0 +1,27 @@
+{
+  "time": "2026-12-02T10:33:08.002833+00:00",
+  "inventory": {
+    "sha256": "d5cea8adabde23a18354ac480ae7eafcce1385ab454f13089aaf1117870344fe",
+    "testWidgets_declarations": 5,
+    "skip_lines": [],
+    "tolerance_lines": []
+  },
+  "every_byte_outside_u04_unchanged": true,
+  "test_cases_before_after": [
+    5,
+    5
+  ],
+  "all_skips_and_tolerances_preserved": true,
+  "golden_refresh": false,
+  "production_changes": false,
+  "diff_check": "PASS",
+  "test_run": {
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=1 test/visual/lock17_unread_badge_capture_test.dart",
+    "files": 1,
+    "pass": 5,
+    "fail": 0,
+    "skip": 0,
+    "log": "FOCUSED.log",
+    "initial_tool_contention": "native_assets lipo objective_c.dylib errno17 before tests; one serial retry after allotherlocalFlutter settled passed; TOOL_COLLISION.log; no output deletion, guard bypass or production change"
+  }
+}

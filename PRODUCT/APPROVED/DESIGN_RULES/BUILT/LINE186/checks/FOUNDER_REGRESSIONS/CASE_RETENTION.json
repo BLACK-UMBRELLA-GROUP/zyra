@@ -1,0 +1,81 @@
+{
+  "baseline_commit": "359c330e",
+  "file": "SOURCE/test/founder_launch_style_test.dart",
+  "before_sha256": "4a3c9f4a9c9921565edee64d5834115415f9e8b38390d0a819f60ec3e52e7c9f",
+  "after_sha256": "584e1970a103fb05e4259e81c0acb86e06c674da5608c55928254afe415f84c5",
+  "exactly_three_literal_display_expectation_replacements": true,
+  "changes": [
+    {
+      "before": "expect(find.text('Hassan'), findsOneWidget);",
+      "after": "expect(find.text('Hassan Khan'), findsOneWidget);"
+    },
+    {
+      "before": "expect(find.text('Hassan'), findsNothing);",
+      "after": "expect(find.text('Hassan Khan'), findsNothing);"
+    },
+    {
+      "before": "expect(find.text('Yusuf'), findsOneWidget);",
+      "after": "expect(find.text('Yusuf Ali'), findsOneWidget);"
+    }
+  ],
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -2818,7 +2818,7 @@",
+    "       await press('guardian-remove');",
+    "       expect(find.text('Remove Hassan?'), findsOneWidget);",
+    "       await press('guardian-remove-confirmation-keep');",
+    "-      expect(find.text('Hassan'), findsOneWidget);",
+    "+      expect(find.text('Hassan Khan'), findsOneWidget);",
+    "       await press('guardian-card-menu');",
+    "       await press('guardian-clear-main');",
+    "       expect(find.text('Remove Hassan as Main Guardian?'), findsOneWidget);",
+    "@@ -2831,8 +2831,8 @@",
+    "       await press('guardian-card-menu');",
+    "       await press('guardian-remove');",
+    "       await press('guardian-remove-confirmation-approve');",
+    "-      expect(find.text('Hassan'), findsNothing);",
+    "-      expect(find.text('Yusuf'), findsOneWidget);",
+    "+      expect(find.text('Hassan Khan'), findsNothing);",
+    "+      expect(find.text('Yusuf Ali'), findsOneWidget);",
+    "       expect(forwarded, 0);",
+    "       await _dispose(tester);",
+    "     },"
+  ],
+  "all_Photos_and_following_code_byte_identical": true,
+  "photos_and_following_code_sha256": "c638a411e4b71f0f8930823ff29b801f8913d1bc918d028475c5dbb6f36c4da2",
+  "all_other_code_byte_identical": true,
+  "new_skips": 0,
+  "timeout_changes": false,
+  "tolerance_changes": false,
+  "production_changes": false,
+  "photos_case_body_hashes": [
+    {
+      "test": "Photos stays at the same location after inactive-only fresh proof",
+      "before_body_sha256": "b26b5a41d5bbb6fa2981e524929cdb0f5858df56e8868c97f52bcaa116b9a253",
+      "after_body_sha256": "b26b5a41d5bbb6fa2981e524929cdb0f5858df56e8868c97f52bcaa116b9a253",
+      "body_byte_identical": true,
+      "current_body_start_line": 2843,
+      "current_body_end_line": 2881,
+      "shared_parameterized_body": false
+    },
+    {
+      "test": "pending local photo selection survives fresh proof when selection arrives before authorization",
+      "before_body_sha256": "5853bc6070e322e0d5ac6b957a5af35ae804c5ab5b07b6ae16a1dfb3ac31b8c9",
+      "after_body_sha256": "5853bc6070e322e0d5ac6b957a5af35ae804c5ab5b07b6ae16a1dfb3ac31b8c9",
+      "body_byte_identical": true,
+      "current_body_start_line": 2888,
+      "current_body_end_line": 3062,
+      "shared_parameterized_body": true
+    },
+    {
+      "test": "pending local photo selection survives fresh proof when selection arrives after authorization",
+      "before_body_sha256": "5853bc6070e322e0d5ac6b957a5af35ae804c5ab5b07b6ae16a1dfb3ac31b8c9",
+      "after_body_sha256": "5853bc6070e322e0d5ac6b957a5af35ae804c5ab5b07b6ae16a1dfb3ac31b8c9",
+      "body_byte_identical": true,
+      "current_body_start_line": 2888,
+      "current_body_end_line": 3062,
+      "shared_parameterized_body": true
+    }
+  ]
+}

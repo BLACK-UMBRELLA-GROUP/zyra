@@ -102,6 +102,12 @@
     "bytes": 25951
   },
   {
+    "path": "SOURCE/test/founder_launch_style_test.dart",
+    "before_sha256": "4a3c9f4a9c9921565edee64d5834115415f9e8b38390d0a819f60ec3e52e7c9f",
+    "sha256": "584e1970a103fb05e4259e81c0acb86e06c674da5608c55928254afe415f84c5",
+    "bytes": 189360
+  },
+  {
     "path": "SOURCE/test/guardian_card_interaction_test.dart",
     "before_sha256": "5ef54be4d74b0b4a1db14e3c3c721b34b99908be68bcb17ffa3dccbf025e8cb8",
     "sha256": "b08dd3387796b24888cfa1fe0377dfbb3a1b4ee4de0b414d24b23561a24afa7e",
@@ -268,6 +274,12 @@
     "before_sha256": "81ceb1010e7d4d7beaf4d434ddb8e1e0084129944ba2c7071f8926a18b49531c",
     "sha256": "9b26fffaedbe96c86837f4b83cfc3f10a84ef2a9d50e4ef5b7052f7bab986227",
     "bytes": 11221
+  },
+  {
+    "path": "SOURCE/test/visual/lock17_unread_badge_capture_test.dart",
+    "before_sha256": "cc866938c724e13cbcce4eb00f557c1480bf70c8194b497931a53c642af36e66",
+    "sha256": "d5cea8adabde23a18354ac480ae7eafcce1385ab454f13089aaf1117870344fe",
+    "bytes": 9488
   },
   {
     "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",

@@ -158,8 +158,53 @@ void main() {
     (tester) async {
       final h = _harness(tester);
       await h.mount(guardian: true, tab: 3);
-      expect(find.byType(ZyraConversationUnreadBadge), findsNothing);
+      final header = find.byKey(const ValueKey('guardian_seekers_chat'));
+      expect(header, findsOneWidget);
+      expect(find.byType(ZyraConversationUnreadBadge), findsOneWidget);
+      expect(
+        find.ancestor(
+          of: header,
+          matching: find.byType(ZyraConversationUnreadBadge),
+        ),
+        findsOneWidget,
+      );
+      _expectUnread(tester, 0);
+      // The actual Circle header owns the only badge wrapper; this fixture
+      // grants no unread bubble to Circle or Journey requests.
+      expect(find.byType(ZyraConversationUnreadCount), findsNothing);
+      final previousHeader = tester.widget<IconButton>(header).onPressed!;
       await _cap(h, 'u04_guardian');
+      await h.tap('guardian_seekers_chat');
+      h.assertPage('guardian_circle');
+      var circle = tester.widget<ZyraGuardianCircleScreen>(
+        find.byType(ZyraGuardianCircleScreen),
+      );
+      expect(
+        circle.previewData!.validFor('draft-self', viewerIsSeeker: false),
+        isTrue,
+      );
+      expect(circle.seekerId, 'draft-self');
+      await returnZyraPreviewPage(tester);
+      await h.flush();
+      await h.tap('guardian_seekers_dot_target_1');
+      previousHeader();
+      await h.flush();
+      expect(h.latest.pages, isEmpty);
+      _expectUnread(tester, 0);
+      expect(find.byType(ZyraConversationUnreadCount), findsNothing);
+      await h.tap('guardian_seekers_chat');
+      h.assertPage('guardian_circle');
+      circle = tester.widget<ZyraGuardianCircleScreen>(
+        find.byType(ZyraGuardianCircleScreen),
+      );
+      expect(circle.seekerId, 'draft-linked-yusuf');
+      expect(
+        circle.previewData!.validFor(
+          'draft-linked-yusuf',
+          viewerIsSeeker: false,
+        ),
+        isTrue,
+      );
     },
     variant: TargetPlatformVariant.only(TargetPlatform.iOS),
   );

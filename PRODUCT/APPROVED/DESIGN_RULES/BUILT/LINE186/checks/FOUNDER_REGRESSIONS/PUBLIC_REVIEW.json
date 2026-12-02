@@ -1,0 +1,11 @@
+{
+  "scope": "FOUNDER_REGRESSIONS public check",
+  "existing_hit": {
+    "file": "SOURCE/test/founder_launch_style_test.dart",
+    "line": 128,
+    "rule": "email",
+    "review": "Unchanged synthetic .invalid-domain display metadata used to prove spoofed user metadata cannot confer Founder authority. Not a credential or real member identifier."
+  },
+  "new_hits": 0,
+  "reviewed": true
+}

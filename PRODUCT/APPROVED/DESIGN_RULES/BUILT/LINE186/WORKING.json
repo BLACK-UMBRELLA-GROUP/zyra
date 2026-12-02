@@ -263,11 +263,13 @@
     }
   ],
   "start_pack_bytes": 23577,
-  "phase": "Ready to publish corrected source after Q263 and scoped hosted-test repairs",
-  "updated_at": "2026-12-02T10:24:32.281153+00:00",
+  "phase": "Final reviewed test repairs pass locally; third hosted candidate pending push",
+  "updated_at": "2026-12-02T10:40:41.410951+00:00",
   "task_note": "TASK_NOTE_2026-12-02.md",
-  "source_commit": "359c330e4677fb2ff2ba377c8b9e62018345a58b",
+  "source_commit": "9db95757df0484e46b333146c959ac876a3b6af9",
   "questions": {
     "263": "ANSWERED9:36UK"
-  }
+  },
+  "superseded_known_incorrect_candidates": 1,
+  "remaining_full_candidate_attempts": 1
 }

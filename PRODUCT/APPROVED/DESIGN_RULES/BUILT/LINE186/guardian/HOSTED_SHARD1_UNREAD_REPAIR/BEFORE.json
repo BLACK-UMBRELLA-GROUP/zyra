@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-02T10:31:28.057819+00:00",
+  "path": "SOURCE/test/visual/lock17_unread_badge_capture_test.dart",
+  "inventory": {
+    "sha256": "cc866938c724e13cbcce4eb00f557c1480bf70c8194b497931a53c642af36e66",
+    "testWidgets_declarations": 5,
+    "skip_lines": [],
+    "tolerance_lines": []
+  }
+}

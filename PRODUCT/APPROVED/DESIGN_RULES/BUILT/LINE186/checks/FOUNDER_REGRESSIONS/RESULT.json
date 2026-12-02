@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-12-02T10:32:53.979122+00:00",
+  "status": "PASS",
+  "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=1 test/founder_launch_style_test.dart --name 'protected Founder Guardian management changes only its confirmed target|Photos stays at the same location after inactive-only fresh proof|pending local photo selection survives fresh proof when selection arrives'",
+  "passed": 4,
+  "failed": 0,
+  "duration_seconds": 5,
+  "tests_in_execution_order": [
+    "protected Founder Guardian management changes only its confirmed target",
+    "Photos stays at the same location after inactive-only fresh proof",
+    "pending local photo selection survives fresh proof when selection arrives before authorization",
+    "pending local photo selection survives fresh proof when selection arrives after authorization"
+  ],
+  "independent_unchanged_reproductions": {
+    "inactive_only_Photos": {
+      "passed": 1,
+      "failed": 0,
+      "duration_seconds": 2,
+      "log": "REPRO_PHOTOS.log"
+    },
+    "pending_picker_before_and_after": {
+      "passed": 2,
+      "failed": 0,
+      "duration_seconds": 3,
+      "log": "REPRO_PICKER.log"
+    }
+  },
+  "confirmed_failure": "The Guardian card now shows approved full names Hassan Khan and Yusuf Ali. The previous test asserted first names for card presence/removal; modal first-name wording is unchanged.",
+  "timeout_assessment": "The three Photos cases passed unchanged independently and in their original order after the corrected Guardian case. The failed Guardian assertion bypasses its final _dispose, whose documented cleanup drains FakeAsync preference tails. The hosted setUp timeouts are consistent with that cleanup/queue cascade; the raw timeout stack does not prove the exact blocked preference future. No Photos behavior fault reproduced and no production fix made.",
+  "preserved": "Every line outside the three literal display expectations is byte-identical. All Photos lifecycle, same-owner fresh proof, native picker before/after authorization, stale callbacks, local sanitization/crop, preview privacy, preference/member-state and backend assertions remain unchanged.",
+  "new_skips": 0,
+  "timeout_changes": false,
+  "tolerance_changes": false,
+  "production_changes": false,
+  "git_writes": false,
+  "photos_case_body_hashes": [
+    {
+      "test": "Photos stays at the same location after inactive-only fresh proof",
+      "before_body_sha256": "b26b5a41d5bbb6fa2981e524929cdb0f5858df56e8868c97f52bcaa116b9a253",
+      "after_body_sha256": "b26b5a41d5bbb6fa2981e524929cdb0f5858df56e8868c97f52bcaa116b9a253",
+      "body_byte_identical": true,
+      "current_body_start_line": 2843,
+      "current_body_end_line": 2881,
+      "shared_parameterized_body": false
+    },
+    {
+      "test": "pending local photo selection survives fresh proof when selection arrives before authorization",
+      "before_body_sha256": "5853bc6070e322e0d5ac6b957a5af35ae804c5ab5b07b6ae16a1dfb3ac31b8c9",
+      "after_body_sha256": "5853bc6070e322e0d5ac6b957a5af35ae804c5ab5b07b6ae16a1dfb3ac31b8c9",
+      "body_byte_identical": true,
+      "current_body_start_line": 2888,
+      "current_body_end_line": 3062,
+      "shared_parameterized_body": true
+    },
+    {
+      "test": "pending local photo selection survives fresh proof when selection arrives after authorization",
+      "before_body_sha256": "5853bc6070e322e0d5ac6b957a5af35ae804c5ab5b07b6ae16a1dfb3ac31b8c9",
+      "after_body_sha256": "5853bc6070e322e0d5ac6b957a5af35ae804c5ab5b07b6ae16a1dfb3ac31b8c9",
+      "body_byte_identical": true,
+      "current_body_start_line": 2888,
+      "current_body_end_line": 3062,
+      "shared_parameterized_body": true
+    }
+  ],
+  "hosted_timeout_evidence": "Parent reports raw cancelled shard1 log: first full-name assertion fails at line 2821, then the next Photos setUp waits ten minutes twice. Timeout output has no Photos behavior stack beyond TimeoutException/RawReceivePort.",
+  "scope_complete": true
+}

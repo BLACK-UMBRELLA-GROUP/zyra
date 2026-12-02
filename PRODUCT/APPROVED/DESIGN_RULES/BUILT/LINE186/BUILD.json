@@ -1,6 +1,6 @@
 {
   "line": 186,
-  "status": "Local complete \u2014 final hosted gate pending",
+  "status": "Code complete \u2014 exact hosted gate pending",
   "authority": [
     "DOC-ZYRA-0566",
     "LOCK52 V4 \u00a7\u00a79\u201313",
@@ -11,7 +11,7 @@
     "OA-ZYRA-422"
   ],
   "base_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
-  "source_commit": "359c330e4677fb2ff2ba377c8b9e62018345a58b",
+  "source_commit": "9db95757df0484e46b333146c959ac876a3b6af9",
   "flutter": "3.44.2",
   "mode": "Protected offline Flutter widget preview/test renders; no native application build",
   "timestamp": "2026-12-02T09:47:12.647260+00:00",
@@ -56,9 +56,18 @@
   "CI_repair": {
     "initial_run": 46854218046,
     "known_failed_cases": 21,
-    "repair_files": 11,
-    "focused_pass": 263,
+    "repair_files": 13,
+    "focused_pass": 272,
     "production_changes": "none except independently approvedQ263 counter",
-    "review": "CI_REPAIR_INDEPENDENT_REVIEW.json"
-  }
+    "review": "CI_REPAIR_INDEPENDENT_REVIEW.json",
+    "whole_founder_file_pass": 100,
+    "final_analyzer": "clean",
+    "third_candidate": "pending commit"
+  },
+  "updated_at": "2026-12-02T10:40:41.410951+00:00",
+  "source_commits": [
+    "359c330e4677fb2ff2ba377c8b9e62018345a58b",
+    "9db95757df0484e46b333146c959ac876a3b6af9"
+  ],
+  "phase": "Final reviewed test repairs pass locally; third hosted candidate pending push"
 }

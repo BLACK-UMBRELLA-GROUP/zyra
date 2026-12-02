@@ -2818,7 +2818,7 @@ void main() {
       await press('guardian-remove');
       expect(find.text('Remove Hassan?'), findsOneWidget);
       await press('guardian-remove-confirmation-keep');
-      expect(find.text('Hassan'), findsOneWidget);
+      expect(find.text('Hassan Khan'), findsOneWidget);
       await press('guardian-card-menu');
       await press('guardian-clear-main');
       expect(find.text('Remove Hassan as Main Guardian?'), findsOneWidget);
@@ -2831,8 +2831,8 @@ void main() {
       await press('guardian-card-menu');
       await press('guardian-remove');
       await press('guardian-remove-confirmation-approve');
-      expect(find.text('Hassan'), findsNothing);
-      expect(find.text('Yusuf'), findsOneWidget);
+      expect(find.text('Hassan Khan'), findsNothing);
+      expect(find.text('Yusuf Ali'), findsOneWidget);
       expect(forwarded, 0);
       await _dispose(tester);
     },

@@ -1,0 +1,3 @@
+Failed to create universal binary:
+lipo: open() failed, errno=17 (File exists) for '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/native_assets/macos/objective_c.dylib'
+
