@@ -173,16 +173,13 @@ Future<void> _nav(WidgetTester tester, int index) async {
 }
 
 Future<void> _openCircle(WidgetTester tester, {bool guardian = false}) async {
-  if (!guardian || _key('guardian_circle').evaluate().isEmpty) {
+  final entry = guardian
+      ? 'guardian_seekers_chat'
+      : 'guardian-family-messages-top';
+  if (!guardian || _key(entry).evaluate().isEmpty) {
     await _nav(tester, 3);
-    if (guardian) {
-      await _press(tester, _key('guardian_seeker_0'));
-    }
   }
-  await _press(
-    tester,
-    _key(guardian ? 'guardian_circle' : 'guardian-family-messages-top'),
-  );
+  await _press(tester, _key(entry));
   expect(_circle, findsOneWidget);
   final circle = tester.widget<ZyraGuardianCircleScreen>(_circle);
   expect(
@@ -227,7 +224,7 @@ void _expectReturn(WidgetTester tester) {
 void _expectCircleParent({required bool guardian}) {
   expect(_circle, findsNothing);
   expect(
-    _key(guardian ? 'guardian_circle' : 'guardian-family-messages-top'),
+    _key(guardian ? 'guardian_seekers_chat' : 'guardian-family-messages-top'),
     findsOneWidget,
   );
 }

@@ -493,10 +493,9 @@ Future<ZyraGuardianCircleScreen> _openShellTopics(
   required bool guardian,
 }) async {
   await _nav(tester, 3);
-  if (guardian) await _press(tester, _key('guardian_seeker_0'));
   await _press(
     tester,
-    _key(guardian ? 'guardian_circle' : 'guardian-family-messages-top'),
+    _key(guardian ? 'guardian_seekers_chat' : 'guardian-family-messages-top'),
   );
   return tester.widget(find.byType(ZyraGuardianCircleScreen));
 }
@@ -2072,7 +2071,7 @@ void main() {
       expect(matching.single.message.senderId, 'draft-guardian-hassan');
       await _closeShellCircle(tester);
       expect(find.byType(ZyraGuardianCircleScreen), findsNothing);
-      expect(_key('guardian_circle'), findsOneWidget);
+      expect(_key('guardian_seekers_chat'), findsOneWidget);
     },
   );
 
@@ -2081,7 +2080,7 @@ void main() {
     // LOCK8 V9 g10 (Guardian) and LOCK19 k01 (Seeker) both use slot 3.
     const parentTab = 3;
     final circleEntry = guardian
-        ? 'seeker-family-chat-draft-self'
+        ? 'guardian_seekers_chat'
         : 'guardian-family-messages-top';
     final dropdown = find.byType(
       DropdownButtonFormField<ZyraCircleBubbleDesign>,
@@ -2104,10 +2103,7 @@ void main() {
         expect(_key('circle_discuss_floatingButton'), findsNothing);
         expect(dropdown, findsNothing);
         await _closeShellCircle(tester);
-        expect(
-          _key(guardian ? 'guardian_circle' : circleEntry),
-          findsOneWidget,
-        );
+        expect(_key(circleEntry), findsOneWidget);
       },
     );
 
@@ -2173,9 +2169,8 @@ void main() {
           final staleSend = _shellTopicAction(tester, 'circle_topics_send');
           await _closeShellCircle(tester);
           if (guardian) {
-            // Circle Back returns to the selected Seeker. Back again returns
-            // to the five-tab Guardian root for the actual tab/role change.
-            await returnZyraPreviewPage(tester);
+            // Circle Back returns directly to the Seekers root before
+            // the actual tab/role change.
             expect(find.byType(FloatingNavBar), findsOneWidget);
           }
           if (withdrawal == 'tab ABA') {

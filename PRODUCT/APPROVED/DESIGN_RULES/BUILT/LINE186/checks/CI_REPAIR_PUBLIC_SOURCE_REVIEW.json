@@ -1,0 +1,490 @@
+{
+  "text_files": 51,
+  "hits": [
+    {
+      "path": "README.md",
+      "line": 93,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "README.md",
+      "line": 98,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart",
+      "line": 1004,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3106,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11854,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11855,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "line": 248,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1631,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1655,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1656,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1660,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1661,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1664,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 2464,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 882,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 888,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 897,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 903,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1020,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1021,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1032,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1033,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1042,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1043,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 33,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1772,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1777,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1782,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1784,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1791,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "line": 318,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "line": 326,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "line": 613,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 707,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 746,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 748,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 775,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "line": 827,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 952,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 1443,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 1911,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 2350,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 2456,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "line": 165,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "line": 203,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "line": 204,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "line": 205,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "line": 206,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 465,
+      "category": "money",
+      "baseline_line_unchanged": false,
+      "review": "Code identifier or Dart positional record selector"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 471,
+      "category": "money",
+      "baseline_line_unchanged": false,
+      "review": "Code identifier or Dart positional record selector"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 510,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 511,
+      "category": "money",
+      "baseline_line_unchanged": false,
+      "review": "Code identifier or Dart positional record selector"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 595,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 606,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "line": 608,
+      "category": "money",
+      "baseline_line_unchanged": false,
+      "review": "Code identifier or Dart positional record selector"
+    },
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 321,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 344,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/guardian_card_shell_test.dart",
+      "line": 357,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/visual/line186_guardian_pages_test.dart",
+      "line": 77,
+      "category": "money",
+      "baseline_line_unchanged": false,
+      "review": "Code identifier or Dart positional record selector"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 275,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 282,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 284,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 319,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 321,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 368,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "line": 435,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "line": 329,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "line": 333,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    },
+    {
+      "path": "SOURCE/test/visual/lock35_guardian_seekers_test.dart",
+      "line": 344,
+      "category": "money",
+      "baseline_line_unchanged": true,
+      "review": "Retained approved baseline app/test text"
+    }
+  ],
+  "actual_private_material": 0,
+  "authored_wording_neutral": true
+}

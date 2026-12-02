@@ -108,8 +108,9 @@ class _OwnerSurfaces {
     String? capture,
   }) async {
     await tab(3);
-    if (guardian) await h.tap('guardian_seeker_0');
-    await h.tap(guardian ? 'guardian_circle' : 'guardian-family-messages-top');
+    await h.tap(
+      guardian ? 'guardian_seekers_chat' : 'guardian-family-messages-top',
+    );
     h.assertPage('guardian_circle');
     await h.tap('circle_topics_menu');
     final seeker = h.key(_seekerRow);
@@ -132,7 +133,6 @@ class _OwnerSurfaces {
     if (capture != null) await save(capture, 'Guardian Circle menu');
     await h.tap('circle_topics_done');
     await back();
-    if (guardian) await back();
   }
 
   Future<void> journey(String? photo) async {
@@ -187,7 +187,7 @@ class _OwnerSurfaces {
     await t.drag(h.key('guardian_seekers_track'), const Offset(320, 0));
     await t.pump(const Duration(milliseconds: 450));
     await h.flush();
-    await h.tap('guardian_seeker_0');
+    await h.tap('guardian_seekers_menu_0');
     h.assertPage('guardian_seeker');
     expectAvatar(find.byType(ZyraSeekerAvatar), photo);
     await back();

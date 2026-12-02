@@ -1,0 +1,72 @@
+{
+  "status": "COMPLETE \u2014 Q263 answered",
+  "timestamp": "2026-12-02T09:57:14.421063+00:00",
+  "base": "359c330e",
+  "files": {
+    "SOURCE/lib/dev/zyra_signup_preview.dart": "9fd37a93ee142497ec86ddd6fac7a82956729084ea88ee2e8d037ad213e2bd59",
+    "SOURCE/test/line121_signup_preview_widget_test.dart": "d59f1565aa21e2d60e62acb6978d516078116dc01bbf3411c2071522f59aeeec",
+    "SOURCE/test/visual/line186_signup_pages_test.dart": "967ff68ad3aaedbcb3c6f3aa7e42418ea2d9ca0133aa3f628d7dbd5804c1bb0a"
+  },
+  "source_changes": [
+    "_input countFromZero defaultfalse; _name enablesitonlyfornewsignup context (onEditDone==null), bothfirst/surname.",
+    "No controller,othernamefield,identity,role,Developercontrol,sign-in,thresholdotherthanansweredstep,orroutechanges."
+  ],
+  "checks": {
+    "focused": {
+      "passed": 30,
+      "failed": 0,
+      "new_skips": 0,
+      "log": "FOCUSED.log",
+      "seconds": 7
+    },
+    "analyzer": {
+      "result": "No issues found",
+      "seconds": 10.8,
+      "log": "ANALYZE.log"
+    },
+    "comparison_composition": "COMPARISON.log \u20141PASS; onlydr21 metadataentrychanged, other3primaryPNG hashes verified unchanged.",
+    "public": "8textfiles scanned;5same existing membership-display parameter/catalog hits reviewed under signup/PUBLIC_REVIEW.json, no new private material."
+  },
+  "counter_contract": "MATCH: empty0/30and0/40; Adam4/30; gold at30/30and40/40; same30/40grapheme truncation and bothroles.",
+  "visual_status": "WholepageDIFFERENCES; dr21counterdifference removed. Other measured Applehelper/rendering differences retained, no wholepageMATCHclaim.",
+  "dr21": {
+    "name": "dr21_signup__name",
+    "status": "DIFFERENCES \u2014 counter contract MATCH under Q263; no golden refreshed",
+    "logicalSize": [
+      430,
+      932
+    ],
+    "devicePixelRatio": 3,
+    "textScale": 1,
+    "masterSha256": "2dd495488819df2547a32b34e0838bfce154ea7f0849216ba1b017800394ed30",
+    "buildSha256": "08f56fed1d3e25378019988a82bbccbad608de2e2804a72fc9d42b97cba43f2a",
+    "dimensions": [
+      1290,
+      2796
+    ],
+    "changedPixels": 3192286,
+    "totalPixels": 3606840,
+    "changedPixelPercentage": 88.50644885828038,
+    "meanAbsoluteRgbChannelDifference": 6.094599797421935,
+    "titleInkBoundsLogical": {
+      "master": [
+        43.0,
+        152.66666666666666,
+        192.33333333333334,
+        172.0
+      ],
+      "build": [
+        41.666666666666664,
+        146.33333333333334,
+        193.33333333333334,
+        166.0
+      ]
+    },
+    "counterContract": "Q263 ANSWERED: empty0/30and0/40, Adam4/30, gold at30/30and40/40, same30/40limits; both roles. Counter difference removed; other measured helper/rendering differences retained.",
+    "metricPurpose": "Exact comparison metrics only; no tolerance, pass threshold, skip or approval inferred."
+  },
+  "master_unchanged": true,
+  "goldens_refreshed": [],
+  "welcome_back": "Outside line186; waitsforreal-accountC0 perQ263, no newstep/route/control/auth.",
+  "ownership": "Root retains SOURCE/index ownership and final review/commit; child made no gitwrites."
+}

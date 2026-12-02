@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T09:13:05.373807+00:00",
+  "timestamp": "2026-12-02T09:54:54.387510+00:00",
   "line": 186,
   "scope": "Sign-up and recovery page changes only",
   "source_files": [
@@ -13,13 +13,14 @@
     "Verify and Add your Seeker later actions follow the main button and retain existing guarded controller methods.",
     "Account ready quiet Look around first TextButton retains pause route, status data and real setup action; empty first name displays Welcome to ZYRA and Z artwork.",
     "Gender remains mutually exclusive; selected marker is gold, selected artwork has the locked pale-gold fill, and the choice name uses Big line24.",
-    "Checklist uses measured title width so normal430 trailing values fit without unnecessary line breaks; larger text still wraps."
+    "Checklist uses measured title width so normal430 trailing values fit without unnecessary line breaks; larger text still wraps.",
+    "Q263: signup Your name helper opts into countersfrom0 only; blank0/30and0/40, Adam4/30, gold at30/30and40/40. Defaulthelperfive-left behavior and allothernamefields unchanged."
   ],
   "preserved": [
     "No controller, provider, service, dependency, infrastructure, native, identity or permission changes.",
     "No verification, purchase or setup completion granted by new UI.",
-    "LOCK33 name limits and counter-from-five-left behavior retained pending Q263.",
-    "No returning-member state invented; absent route recorded under Q263."
+    "Q263 answered: Your name signupstep bothroles countsfrom0; any other name field retains five-left counter. Limits30/40unchanged.",
+    "Welcome back is expressly outside line186 and waits for real-account routecutoverC0 (Q263ANSWERED); no step,route,Developercontrol or sign-in change."
   ],
   "verification": {
     "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=1 --dart-define=ZYRA_LINE186_CAPTURE=true test/visual/line186_signup_pages_test.dart test/visual/line148_lock50_rebase_proof_test.dart test/line121_signup_preview_widget_test.dart test/line121_signup_preview_controller_test.dart",
@@ -52,7 +53,7 @@
     "additional_proof": "All16 affected signup frames tested at both430 and375 at cap for layout exceptions and reachable main controls; genuine support/later/gender callbacks tested."
   },
   "goldens_refreshed": [],
-  "open_issue": "Q263: no current returning-member route; dr21 counters from0 vs currentLOCK33 threshold. Owner root filed question.",
+  "open_issue": null,
   "intermediate_log_disposition": [
     "/Users/shakeelahmad/_to_delete/ZYRA_LINE186_2026-12-01/signup_final_tests.log",
     "/Users/shakeelahmad/_to_delete/ZYRA_LINE186_2026-12-01/signup_final_scoped.log",
@@ -62,5 +63,32 @@
     "/Users/shakeelahmad/_to_delete/ZYRA_LINE186_2026-12-01/signup_capture_tests.log"
   ],
   "run_history": "Earlier focused failures were obsolete OutlinedButton expectation, one offscreen test tap, and a transient compile during parallel preferences edits; final56PASS. None were a full-gate run.",
-  "support_limitation": "ACCOUNT_RECOVERY V2 \u00a71: Founder preview Contact support is the existing toast only; no support form, authentication, account creation or live transport is added."
+  "support_limitation": "ACCOUNT_RECOVERY V2 \u00a71: Founder preview Contact support is the existing toast only; no support form, authentication, account creation or live transport is added.",
+  "question_263": {
+    "status": "ANSWERED",
+    "returning_member": "Outside line186; waits for C0 underQ253/Q263, no newroute/control/auth.",
+    "signup_counter": "Implemented from0 bothroles underSIGN_UPV4\u00a73.4/NAME_DISPLAYcorrection1, same30/40limits.",
+    "capture": "Only4dr21normal/cap430/375screens anddr21pair/metadata refreshed; other12signupcaptures and3pairs unchanged.",
+    "goldens_refreshed": []
+  },
+  "q263_verification": {
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=1 --dart-define=ZYRA_LINE186_CAPTURE=true --dart-define=ZYRA_LINE186_NAME_CAPTURE_ONLY=true test/line121_signup_preview_widget_test.dart test/line121_signup_preview_controller_test.dart test/visual/line186_signup_pages_test.dart",
+    "passed": 30,
+    "failed": 0,
+    "new_skips": 0,
+    "duration_seconds": 7,
+    "scope": {
+      "signup_widget": 14,
+      "signup_controller": 9,
+      "signup_normal_cap_375_430": 7
+    },
+    "source_files": {
+      "SOURCE/lib/dev/zyra_signup_preview.dart": "9fd37a93ee142497ec86ddd6fac7a82956729084ea88ee2e8d037ad213e2bd59",
+      "SOURCE/test/line121_signup_preview_widget_test.dart": "d59f1565aa21e2d60e62acb6978d516078116dc01bbf3411c2071522f59aeeec",
+      "SOURCE/test/visual/line186_signup_pages_test.dart": "967ff68ad3aaedbcb3c6f3aa7e42418ea2d9ca0133aa3f628d7dbd5804c1bb0a"
+    },
+    "notes": "Initial29PASS/1fixturefailure: GuardianprefilledHassan, so newemptycase now explicitly clearsname usingexistingcontroller setters. No controller/source behavior changed forprefill; final30PASS.",
+    "analyzer": "No issues found (10.8s); Q263/ANALYZE.log",
+    "evidence": "Q263/FINAL.json"
+  }
 }

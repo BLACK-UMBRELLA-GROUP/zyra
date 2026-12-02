@@ -145,12 +145,12 @@ void main() {
         final initial = find.descendant(of: monogram, matching: find.text('O'));
         expect(initial, findsOneWidget);
         final text = tester.widget<Text>(initial);
-        expect(text.style!.fontSize, 28);
+        expect(text.style!.fontSize, 44);
         expect(text.style!.fontWeight, FontWeight.w200);
         expect(text.style!.color, ZyraColors.secondaryText);
         expect(text.textScaler, TextScaler.noScaling);
         _expectOpaque(tester, initial);
-        expect(tester.getSize(monogram), const Size(60, 60));
+        expect(tester.getSize(monogram), const Size(112, 112));
         final fade = find.descendant(
           of: monogram,
           matching: find.byType(Opacity),

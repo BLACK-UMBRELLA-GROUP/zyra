@@ -1,0 +1,134 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: Seeker starts with locked Topics and Back; reset restores the Circle
+00:01 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: Seeker Topics retain the conversation and draft across controls, then edge returns once
+00:01 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: Seeker retained Topics action cannot survive authorization ABA
+00:01 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: Guardian starts with locked Topics and Back; reset restores the Circle
+00:01 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: Guardian Topics retain the conversation and draft across controls, then edge returns once
+00:02 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: Guardian retained Topics action cannot survive authorization ABA
+00:02 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: standalone Circle owns exactly one accessible Dismiss return
+00:02 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: standalone Circle owns exactly one interactive edge return
+00:02 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: a parent return scope prevents nested Circle recognizers and double return
+00:02 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: empty Circle Journey topics retain canonical Couple navigation after return
+00:02 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: Seeker Guardian access heading is text-only without changing navigation
+00:02 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: current purple Circle edge has no legacy hint and closes only once after genuine release
+00:02 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: narrow purple 200 percent Circle edge has no legacy hint and closes only once after genuine release
+00:03 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_close_integration_test.dart: (tearDownAll)
+00:03 +13: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart
+00:04 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: (setUpAll)
+00:04 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: LOCK 8 g10 Seekers role isolation small text scale 1.0 (variant: TargetPlatform.iOS)
+00:04 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: LOCK 8 g10 Seekers role isolation standard text scale 1.0 (variant: TargetPlatform.iOS)
+00:05 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: LOCK 8 g10 Seekers role isolation standard text scale 1.3 (variant: TargetPlatform.iOS)
+00:05 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: LOCK 8 g10 Seekers role isolation large text scale 1.0 (variant: TargetPlatform.iOS)
+00:05 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Guardian Network Larger Text keeps words whole at 390 pt (variant: TargetPlatform.iOS)
+00:05 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master all active comparisons have an exact current master
+00:05 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master gm01_family_review layout small text scale 1.0 (variant: TargetPlatform.iOS)
+00:05 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master gm01_family_review layout standard text scale 1.0 (variant: TargetPlatform.iOS)
+00:05 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master gm01_family_review layout standard text scale 1.3 (variant: TargetPlatform.iOS)
+00:05 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master gm01_family_review (variant: TargetPlatform.iOS)
+00:06 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master gm04_all_caught_up layout small text scale 1.0 (variant: TargetPlatform.iOS)
+00:06 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master gm04_all_caught_up layout standard text scale 1.0 (variant: TargetPlatform.iOS)
+00:06 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master gm04_all_caught_up layout standard text scale 1.3 (variant: TargetPlatform.iOS)
+00:06 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master gm04_all_caught_up (variant: TargetPlatform.iOS)
+00:06 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master g11_seeker__adam_main layout small text scale 1.0 (variant: TargetPlatform.iOS)
+00:06 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master g11_seeker__adam_main layout standard text scale 1.0 (variant: TargetPlatform.iOS)
+00:06 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master g11_seeker__adam_main layout standard text scale 1.3 (variant: TargetPlatform.iOS)
+00:06 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master g11_seeker__adam_main (variant: TargetPlatform.iOS)
+00:06 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master g12_seeker__yusuf_additional layout small text scale 1.0 (variant: TargetPlatform.iOS)
+00:07 +32: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master g12_seeker__yusuf_additional layout standard text scale 1.0 (variant: TargetPlatform.iOS)
+00:07 +33: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master g12_seeker__yusuf_additional layout standard text scale 1.3 (variant: TargetPlatform.iOS)
+00:07 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master g12_seeker__yusuf_additional (variant: TargetPlatform.iOS)
+00:07 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k08_card__add_a_guardian layout small text scale 1.0 (variant: TargetPlatform.iOS)
+00:07 +36: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k08_card__add_a_guardian layout standard text scale 1.0 (variant: TargetPlatform.iOS)
+00:07 +37: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k08_card__add_a_guardian layout standard text scale 1.3 (variant: TargetPlatform.iOS)
+00:07 +38: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k08_card__add_a_guardian (variant: TargetPlatform.iOS)
+00:07 +39: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k17_basic__card_front_hassan layout small text scale 1.0 (variant: TargetPlatform.iOS)
+00:08 +40: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k17_basic__card_front_hassan layout standard text scale 1.0 (variant: TargetPlatform.iOS)
+00:08 +41: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k17_basic__card_front_hassan layout standard text scale 1.3 (variant: TargetPlatform.iOS)
+00:08 +42: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k17_basic__card_front_hassan (variant: TargetPlatform.iOS)
+00:08 +43: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k07_card__omar_invited layout small text scale 1.0 (variant: TargetPlatform.iOS)
+00:08 +44: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k07_card__omar_invited layout standard text scale 1.0 (variant: TargetPlatform.iOS)
+00:08 +45: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k07_card__omar_invited layout standard text scale 1.3 (variant: TargetPlatform.iOS)
+00:08 +46: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master k07_card__omar_invited (variant: TargetPlatform.iOS)
+00:09 +47: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master m05_new_member layout small text scale 1.0 (variant: TargetPlatform.iOS)
+00:09 +48: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master m05_new_member layout standard text scale 1.0 (variant: TargetPlatform.iOS)
+00:09 +49: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master m05_new_member layout standard text scale 1.3 (variant: TargetPlatform.iOS)
+00:09 +50: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master m05_new_member (variant: TargetPlatform.iOS)
+00:09 +51: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master m06_seeker_basic layout small text scale 1.0 (variant: TargetPlatform.iOS)
+00:09 +52: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master m06_seeker_basic layout standard text scale 1.0 (variant: TargetPlatform.iOS)
+00:09 +53: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master m06_seeker_basic layout standard text scale 1.3 (variant: TargetPlatform.iOS)
+00:09 +54: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Round 2 LOCK master m06_seeker_basic (variant: TargetPlatform.iOS)
+00:10 +55: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: active approved manifests are identical and fully byte-audited
+00:10 +56: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Tier 1 retired screens have no active fixtures or baselines
+00:10 +57: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: superseded pixels are archived without byte deletion
+00:10 +58: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: all OA-ZYRA-282 candidate manifests record governed promotion
+00:10 +59: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: Phase 1 v2 successors are promoted and supersessions finalized
+00:10 +60: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: auth-normal__small renders without overflow or exceptions
+00:10 +61: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: auth-normal__standard renders without overflow or exceptions
+00:10 +62: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: auth-normal__large renders without overflow or exceptions
+00:10 +63: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: auth-normal__standard__text-130 renders without overflow or exceptions
+00:10 +64: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: onboarding-intro__small renders without overflow or exceptions
+00:10 +65: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: onboarding-intro__standard renders without overflow or exceptions
+00:10 +66: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: onboarding-intro__large renders without overflow or exceptions
+00:10 +67: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: onboarding-intro__standard__text-130 renders without overflow or exceptions
+00:10 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-manager-empty__small renders without overflow or exceptions
+00:10 +69: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-manager-empty__standard renders without overflow or exceptions
+00:10 +70: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-manager-empty__large renders without overflow or exceptions
+00:10 +71: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-manager-empty__standard__text-130 renders without overflow or exceptions
+00:10 +72: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: subscription-upgrade__small renders without overflow or exceptions
+00:10 +73: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: subscription-upgrade__standard renders without overflow or exceptions
+00:10 +74: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: subscription-upgrade__large renders without overflow or exceptions
+00:10 +75: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: subscription-upgrade__standard__text-130 renders without overflow or exceptions
+00:10 +76: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-network-locked__small renders without overflow or exceptions
+00:10 +77: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-network-locked__standard renders without overflow or exceptions
+00:11 +78: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-network-locked__large renders without overflow or exceptions
+00:11 +79: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-network-locked__standard__text-130 renders without overflow or exceptions
+00:11 +80: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-network-unlinked__small renders without overflow or exceptions
+00:11 +81: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-network-unlinked__standard renders without overflow or exceptions
+00:11 +82: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-network-unlinked__large renders without overflow or exceptions
+00:11 +83: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-network-unavailable__small renders without overflow or exceptions
+00:11 +84: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-network-unavailable__standard renders without overflow or exceptions
+00:11 +85: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-network-unavailable__large renders without overflow or exceptions
+00:11 +86: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-loading__small renders without overflow or exceptions
+00:11 +87: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-loading__standard renders without overflow or exceptions
+00:11 +88: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-loading__large renders without overflow or exceptions
+00:11 +89: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-error__small renders without overflow or exceptions
+00:11 +90: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-error__standard renders without overflow or exceptions
+00:11 +91: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-error__large renders without overflow or exceptions
+00:11 +92: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-error__standard__text-130 renders without overflow or exceptions
+00:11 +93: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-empty-long-copy__small renders without overflow or exceptions
+00:11 +94: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-empty-long-copy__standard renders without overflow or exceptions
+00:11 +95: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-empty-long-copy__large renders without overflow or exceptions
+00:11 +96: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: shared-empty-long-copy__standard__text-130 renders without overflow or exceptions
+00:11 +97: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-slider-six-seekers__small renders without overflow or exceptions
+00:11 +98: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-slider-six-seekers__standard renders without overflow or exceptions
+00:11 +99: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-slider-six-seekers__large renders without overflow or exceptions
+00:11 +100: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: guardian-slider-six-seekers__standard__text-130 renders without overflow or exceptions
+00:11 +101: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-floatingGlass__small renders without overflow or exceptions
+00:11 +102: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-floatingGlass__standard renders without overflow or exceptions
+00:11 +103: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-floatingGlass__large renders without overflow or exceptions
+00:11 +104: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-labelledDock__small renders without overflow or exceptions
+00:11 +105: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-labelledDock__standard renders without overflow or exceptions
+00:11 +106: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-labelledDock__large renders without overflow or exceptions
+00:11 +107: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-accentRing__small renders without overflow or exceptions
+00:11 +108: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-accentRing__standard renders without overflow or exceptions
+00:11 +109: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-accentRing__large renders without overflow or exceptions
+00:11 +110: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-softTiles__small renders without overflow or exceptions
+00:11 +111: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-softTiles__standard renders without overflow or exceptions
+00:11 +112: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-softTiles__large renders without overflow or exceptions
+00:11 +113: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-goldUnderline__small renders without overflow or exceptions
+00:11 +114: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-goldUnderline__standard renders without overflow or exceptions
+00:11 +115: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-goldUnderline__large renders without overflow or exceptions
+00:11 +116: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-raisedCapsule__small renders without overflow or exceptions
+00:11 +117: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-raisedCapsule__standard renders without overflow or exceptions
+00:11 +118: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-raisedCapsule__large renders without overflow or exceptions
+00:11 +119: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-quietDot__small renders without overflow or exceptions
+00:11 +120: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-quietDot__standard renders without overflow or exceptions
+00:11 +121: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: style-quietDot__large renders without overflow or exceptions
+00:11 +122: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/zyra_visual_regression_test.dart: (tearDownAll)
+00:11 +122: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_monogram_opacity_test.dart
+00:12 +122: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_monogram_opacity_test.dart: Sent Guardian invitation keeps its initial opaque
+00:13 +123: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_monogram_opacity_test.dart: Expired Guardian invitation keeps its initial opaque
+00:13 +124: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_monogram_opacity_test.dart: Default monogram retains its unfaded reading and artwork path
+00:13 +125: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_clearer_text_monogram_opacity_test.dart: Artwork fade retains exact fill ring shadow and custom pixels
+00:13 +126: All tests passed!

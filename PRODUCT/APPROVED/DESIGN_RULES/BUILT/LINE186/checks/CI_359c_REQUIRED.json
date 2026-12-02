@@ -1,0 +1,33 @@
+{
+  "source": "359c330e4677fb2ff2ba377c8b9e62018345a58b",
+  "run": 46854218046,
+  "required_jobs": [
+    {
+      "id": 143366439153,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143366826645,
+      "name": "Flutter checks (shard 1)",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 143366826649,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 143366826653,
+      "name": "Flutter checks (shard 2)",
+      "status": "completed",
+      "conclusion": "failure"
+    }
+  ],
+  "required_failed": true,
+  "failed_full_run_count": 1,
+  "qualification": "Known21 failures in completed shards0/2, all retired scoped entry/layout assumptions. Shard1 was in progress when corrected source became ready; its job log not yet available. Corrected source next push supersedes this run."
+}

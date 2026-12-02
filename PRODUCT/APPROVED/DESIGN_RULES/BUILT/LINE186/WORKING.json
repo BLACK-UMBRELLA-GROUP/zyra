@@ -7,7 +7,7 @@
   "source_owner_since": "2026-12-02T08:57:23.141592+00:00",
   "head": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
   "max_hours": 6,
-  "full_gate_failures": 0,
+  "full_gate_failures": 1,
   "connectivity_failures": 0,
   "owned_paths": [
     "SOURCE scoped page implementation/tests",
@@ -263,7 +263,11 @@
     }
   ],
   "start_pack_bytes": 23577,
-  "phase": "Publishing verified independent pages; Q263 unresolved, line186 will remain QUESTION",
-  "updated_at": "2026-12-02T09:43:29.102058+00:00",
-  "task_note": "TASK_NOTE_2026-12-02.md"
+  "phase": "Ready to publish corrected source after Q263 and scoped hosted-test repairs",
+  "updated_at": "2026-12-02T10:24:32.281153+00:00",
+  "task_note": "TASK_NOTE_2026-12-02.md",
+  "source_commit": "359c330e4677fb2ff2ba377c8b9e62018345a58b",
+  "questions": {
+    "263": "ANSWERED9:36UK"
+  }
 }

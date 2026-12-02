@@ -83,6 +83,8 @@
       "Shared line185 surfaces/shadows/glyphs differ from prototype pixels; whole-image exact differences are measured, not used as acceptance thresholds."
     ]
   },
-  "open_design_question": "Q263 remains the parent-owned batched question for missing returning-member entry and dr21counter threshold. This review does not approve an invented route or counter change.",
-  "additional_tests_run": "None for independent review; inspected named existing/focused final logs. Signup own56PASS/0FAIL is separate verification."
+  "open_design_question": "None. Q263ANSWERED: Welcome back waitsC0; signupYourNamecountsfrom0 underLOCK34, otherthresholds unchanged.",
+  "additional_tests_run": "None for independent review; inspected named existing/focused final logs. Signup own56PASS/0FAIL is separate verification.",
+  "q263_followup": "Counter implementation independently reviewed by preferences_edit owner; root final review remains separate from the earlier Guardian/preferences functional review.",
+  "Q263_followup_review": "Q263_COUNTER_REVIEW.json andTEST_PRESERVATION_REVIEW.json; minimal3filepatch independentlychecked,30PASS."
 }

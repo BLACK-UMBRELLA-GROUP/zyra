@@ -196,10 +196,9 @@ Future<ZyraGuardianCircleScreen> _openCircle(
   bool seekerBasic = false,
 }) async {
   await _nav(tester, 3);
-  if (guardian) await _press(tester, _key('guardian_seeker_0'));
   await _press(
     tester,
-    _key(guardian ? 'guardian_circle' : 'guardian-family-messages-top'),
+    _key(guardian ? 'guardian_seekers_chat' : 'guardian-family-messages-top'),
   );
   final owner = find.byType(ZyraGuardianCircleScreen);
   expect(owner, findsOneWidget);
@@ -232,7 +231,7 @@ Future<void> _closeCircle(WidgetTester tester, {bool guardian = false}) async {
   await returnZyraPreviewPage(tester);
   expect(find.byType(ZyraGuardianCircleScreen), findsNothing);
   if (guardian) {
-    expect(_key('guardian_circle'), findsOneWidget);
+    expect(_key('guardian_seekers_chat'), findsOneWidget);
   } else {
     _expectTitle(tester, 'guardian-manager-title', 'Guardian');
     expect(_key('guardian-family-messages-top'), findsOneWidget);

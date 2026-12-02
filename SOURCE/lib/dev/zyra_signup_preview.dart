@@ -1026,6 +1026,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     TextInputType? keyboardType,
     int lines = 1,
     bool numeric = false,
+    bool countFromZero = false,
   }) => TextField(
     key: ValueKey('signup_$id'),
     controller: _text(id, value),
@@ -1053,7 +1054,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
           limit != null &&
               !numeric &&
               lines == 1 &&
-              limit - value.characters.length <= 5
+              (countFromZero || limit - value.characters.length <= 5)
           ? Padding(
               padding: const EdgeInsets.only(right: 14),
               child: Text(
@@ -1114,6 +1115,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         hint: 'First name',
         limit: 30,
         keyboardType: TextInputType.name,
+        countFromZero: widget.onEditDone == null,
         onChanged: c.setFirstName,
       ),
       const SizedBox(height: 12),
@@ -1123,6 +1125,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         hint: 'Surname',
         limit: 40,
         keyboardType: TextInputType.name,
+        countFromZero: widget.onEditDone == null,
         onChanged: c.setSurname,
       ),
     ],

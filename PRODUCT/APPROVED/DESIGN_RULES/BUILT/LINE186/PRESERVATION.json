@@ -1,27 +1,22 @@
 {
   ".github": {
     "count": 6,
-    "changed": [],
-    "unchanged": true
+    "changed": []
   },
   "line185_evidence": {
     "count": 199,
-    "changed": [],
-    "unchanged": true
-  },
-  "unrelated_records": {
-    "count": 571,
-    "changed": [],
-    "unchanged": true
-  },
-  "queue": {
-    "count": 1,
-    "changed": [],
-    "unchanged": true
+    "changed": []
   },
   "dependencies_native": {
     "count": 571,
-    "changed": [],
-    "unchanged": true
+    "changed": []
+  },
+  "design_records_masters": {
+    "count": 571,
+    "changed": [
+      "PRODUCT/APPROVED/SIGN_UP/RECORD/SIGN_UP_SPEC_CURRENT_VERSION_V4.md",
+      "PRODUCT/APPROVED/NAME_DISPLAY/RECORD/NAME_DISPLAY_SPEC_CURRENT_VERSION_V1.md"
+    ],
+    "authorized_external_updates": "Only named SIGN_UP V4 and NAME_DISPLAY V1 records updated by question check underQ263; root did not write them."
   }
 }

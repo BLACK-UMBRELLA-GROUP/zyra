@@ -1,0 +1,18 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_back_button_preview_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: Default and Reset keep swipe-only return without Back chrome or alternative controls
+00:01 +1: hidden hold opens once at three seconds and X only returns
+00:01 +2: Seeker default supports left-edge return without Back chrome or opting in
+00:01 +3: Guardian default supports left-edge return without Back chrome or opting in
+00:01 +4: Circle edge returns from Journey through the same Topics draft
+00:01 +5: holding unsupported Settings preserves the actual scroll state
+00:02 +6: an unavailable preview cannot acquire controls by holding
+00:02 +7: Seeker own photo and retained editors use the same button; role changes preserve mode
+00:02 +8: Circle preserves unsent composer text through controls and Back closes options first
+00:02 +9: Past discussion returns to its mounted Circle Topics list
+00:03 +10: Default Back preserves Manage Photos center paging to its virtual Add page and edge returns only the editor
+00:03 +11: Guardian cards swipe both ways and Circle returns to the same roster
+00:03 +12: Journey peer Guardian pager keeps center swipes and edge returns only to the selected Journey without changing its read-only roster
+00:03 +13: Compact 2x Circle and Settings retain edge return without Back chrome or clipped controls
+00:03 +14: (tearDownAll)
+00:03 +14: All tests passed!

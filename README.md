@@ -4,7 +4,7 @@ ZYRA is a matrimonial app for a faith community where the family is part of find
 
 The app is intended for adult members of that community and their guardians. It is being developed before launch; the current Founder preview uses made-up sample profiles while the server rules and real member journeys are completed.
 
-Phone batch 4 page updates align the Guardian and Seekers cards, keep Circle access in the header, and show Seeker My ZYRA shortcuts two per row. Sign-up questions share one top position. The preview uses one Seeker Edit profile page and grouped Partner preferences rows without Quick check prompts; existing preference data and services are retained. The no-Journey state uses the dashed place card. These changes remain in the local Founder preview.
+Phone batch 4 page updates align the Guardian and Seekers cards, keep Circle access in the header, and show Seeker My ZYRA shortcuts two per row. Sign-up questions share one top position, with live name counts from zero. The preview uses one Seeker Edit profile page and grouped Partner preferences rows without Quick check prompts; existing preference data and services are retained. The no-Journey state uses the dashed place card. These changes remain in the local Founder preview.
 
 Welcome offers Apple and Google sign-in, with Apple first on iPhone and Google first on Android. Recovery email entry and setup have been removed from the app.
 

@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-02T10:11:00.823113+00:00",
+  "files": {
+    "SOURCE/test/visual/line114_card_surface_visual_test.dart": {
+      "sha256": "c76834c6a9525e88587e44c17aa4d742d663aec52ecbaa85e94389eefdfed985",
+      "testWidgets_declarations": 2,
+      "test_declarations": 1,
+      "skip_lines": [],
+      "tolerance_lines": []
+    },
+    "SOURCE/test/visual/line88_guardian_compatibility_test.dart": {
+      "sha256": "0e636f6000730b1dc2e001b994ac3081d789d2970dadedffcc81695c4dc1b3a9",
+      "testWidgets_declarations": 11,
+      "test_declarations": 0,
+      "skip_lines": [],
+      "tolerance_lines": []
+    }
+  }
+}

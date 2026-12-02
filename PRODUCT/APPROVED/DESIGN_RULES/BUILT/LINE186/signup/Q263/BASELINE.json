@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-12-02T09:50:09.721302+00:00",
+  "source": "359c330e",
+  "sha256": {
+    "SOURCE/lib/dev/zyra_signup_preview.dart": "480f61b7c70a8b10ffc877e82b9f89bb0acc2780676017e7df1620e05f764087",
+    "SOURCE/test/line121_signup_preview_widget_test.dart": "081abb8411fb0a0d589fc86f1199c45288206a8fb00cd5bf5e4f30d4ae2bf00e",
+    "SOURCE/test/visual/line186_signup_pages_test.dart": "e148bee02265d7a2c4d4699db9764d5e2e542e978ee73c88c50f6b2b942fa6e0",
+    "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr21_signup__name.png": "2dd495488819df2547a32b34e0838bfce154ea7f0849216ba1b017800394ed30"
+  }
+}

@@ -175,6 +175,42 @@ void main() {
     expect(c.guardian, isFalse);
   });
 
+  testWidgets('Q263 both signup roles show name counts from zero', (
+    tester,
+  ) async {
+    for (final guardian in [false, true]) {
+      final c = ZyraSignupPreviewController()..setGuardian(guardian);
+      c.setFirstName('');
+      c.setSurname('');
+      c.setStep(ZyraSignupStep.name);
+      await _mount(tester, c);
+      expect(find.text('0/30'), findsOneWidget);
+      expect(find.text('0/40'), findsOneWidget);
+      expect(
+        tester.widget<Text>(find.text('0/30')).style!.color,
+        ZyraColors.secondaryText,
+      );
+      await tester.enterText(_key('signup_first_name'), 'Adam');
+      await tester.pump();
+      expect(find.text('4/30'), findsOneWidget);
+      await tester.enterText(_key('signup_first_name'), 'A' * 31);
+      await tester.enterText(_key('signup_surname'), 'B' * 41);
+      await tester.pump();
+      expect(c.firstName, 'A' * 30);
+      expect(c.surname, 'B' * 40);
+      expect(
+        tester.widget<Text>(find.text('30/30')).style!.color,
+        ZyraColors.goldText,
+      );
+      expect(
+        tester.widget<Text>(find.text('40/40')).style!.color,
+        ZyraColors.goldText,
+      );
+      await tester.pumpWidget(const SizedBox.shrink());
+      c.dispose();
+    }
+  });
+
   testWidgets('Name counters and numeric DOB red state follow the controller', (
     tester,
   ) async {
@@ -182,8 +218,8 @@ void main() {
     addTearDown(c.dispose);
     c.setStep(ZyraSignupStep.name);
     await _mount(tester, c);
-    expect(find.text('0/30'), findsNothing);
-    expect(find.text('0/40'), findsNothing);
+    expect(find.text('0/30'), findsOneWidget);
+    expect(find.text('0/40'), findsOneWidget);
     expect(
       tester.widget<FilledButton>(_key('signup_continue')).onPressed,
       isNull,
@@ -191,12 +227,12 @@ void main() {
     await tester.enterText(_key('signup_first_name'), 'Adam');
     await tester.enterText(_key('signup_surname'), 'Hussain');
     await tester.pump();
-    expect(find.text('4/30'), findsNothing);
+    expect(find.text('4/30'), findsOneWidget);
     await tester.enterText(_key('signup_first_name'), 'A' * 24);
     await tester.enterText(_key('signup_surname'), 'B' * 34);
     await tester.pump();
-    expect(find.text('24/30'), findsNothing);
-    expect(find.text('34/40'), findsNothing);
+    expect(find.text('24/30'), findsOneWidget);
+    expect(find.text('34/40'), findsOneWidget);
     await tester.enterText(_key('signup_first_name'), 'A' * 25);
     await tester.enterText(_key('signup_surname'), 'B' * 35);
     await tester.pump();
@@ -209,6 +245,14 @@ void main() {
     expect(c.surname, 'B' * 40);
     expect(find.text('30/30'), findsOneWidget);
     expect(find.text('40/40'), findsOneWidget);
+    expect(
+      tester.widget<Text>(find.text('30/30')).style!.color,
+      ZyraColors.goldText,
+    );
+    expect(
+      tester.widget<Text>(find.text('40/40')).style!.color,
+      ZyraColors.goldText,
+    );
     await tester.tap(_key('signup_continue'));
     await tester.pumpAndSettle();
     await tester.enterText(_key('signup_day'), '14');

@@ -1,0 +1,27 @@
+{
+  "source": "359c330e4677fb2ff2ba377c8b9e62018345a58b",
+  "run": 46854218046,
+  "failed_full_runs": 1,
+  "shard2": {
+    "pass": 2747,
+    "existing_skip": 139,
+    "failed": 19,
+    "causes": [
+      "retiredGuardianCircle roleentry",
+      "retiredQuickcheckpreviewentry",
+      "rightcounts replacingoldstatusline",
+      "Adddotcounts",
+      "new112badge44initialopacityexpectation"
+    ],
+    "app_bug_found": false
+  },
+  "shard0": {
+    "failed": 2,
+    "causes": [
+      "DR440softflatborder",
+      "retiredGuardianCircle roleentry"
+    ]
+  },
+  "shard1": "pending",
+  "policy": "No case/skip/tolerance removed or relaxed; migrate only named locked UI expectations and actual entry points. No further production change except answeredQ263 counter."
+}

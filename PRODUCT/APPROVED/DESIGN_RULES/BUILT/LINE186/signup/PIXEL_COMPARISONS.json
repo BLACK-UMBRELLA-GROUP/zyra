@@ -1,7 +1,7 @@
 [
   {
     "name": "dr21_signup__name",
-    "status": "DIFFERENCES — no golden refreshed",
+    "status": "DIFFERENCES — counter contract MATCH under Q263; no golden refreshed",
     "logicalSize": [
       430,
       932
@@ -9,15 +9,15 @@
     "devicePixelRatio": 3,
     "textScale": 1,
     "masterSha256": "2dd495488819df2547a32b34e0838bfce154ea7f0849216ba1b017800394ed30",
-    "buildSha256": "984c9dc38e1a514388b3aae172410027a4aa9de7bbd2a893a6a76642f78193b6",
+    "buildSha256": "08f56fed1d3e25378019988a82bbccbad608de2e2804a72fc9d42b97cba43f2a",
     "dimensions": [
       1290,
       2796
     ],
-    "changedPixels": 3192290,
+    "changedPixels": 3192286,
     "totalPixels": 3606840,
-    "changedPixelPercentage": 88.50655975868072,
-    "meanAbsoluteRgbChannelDifference": 6.029438973358027,
+    "changedPixelPercentage": 88.50644885828038,
+    "meanAbsoluteRgbChannelDifference": 6.094599797421935,
     "titleInkBoundsLogical": {
       "master": [
         43.0,
@@ -32,6 +32,7 @@
         166.0
       ]
     },
+    "counterContract": "Q263 ANSWERED: empty0/30and0/40, Adam4/30, gold at30/30and40/40, same30/40limits; both roles. Counter difference removed; other measured helper/rendering differences retained.",
     "metricPurpose": "Exact comparison metrics only; no tolerance, pass threshold, skip or approval inferred."
   },
   {

@@ -1,0 +1,15 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock15_quick_access_and_swipe_test.dart
+00:00 +0: Seeker One quick tiles keep the full current tab and original access gates
+00:01 +1: Seeker Basic quick tiles keep the full current tab and original access gates
+00:01 +2: Guardian One quick tiles keep the full current tab and original access gates
+00:01 +3: Guardian Basic quick tiles keep the full current tab and original access gates
+00:01 +4: every Guardian tab keeps the approved Guardian nav artwork
+00:02 +5: empty Introductions keeps shared ivory selection on Received and Past
+00:02 +6: Guardian One Notifications opens read-only Guardian requests
+00:02 +7: Guardian Basic Notifications opens read-only Guardian requests
+00:02 +8: My ZYRA Preferences and Edit Profile open the same Partner preferences hub
+00:03 +9: quick access survives deep Back and an owned restore, but not entry from elsewhere
+00:03 +10: Seeker can swipe across a tile without opening it
+00:03 +11: Guardian can swipe across a tile without opening it
+00:03 +12: Larger Text My ZYRA still scrolls vertically
+00:04 +13: All tests passed!

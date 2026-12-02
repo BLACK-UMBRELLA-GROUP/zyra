@@ -203,11 +203,13 @@ Future<void> _nav(WidgetTester tester, String label) async {
 }
 
 Future<void> _openGuardianCircle(WidgetTester tester) async {
-  if (_key('guardian_circle').evaluate().isEmpty) {
+  if (_key('guardian_seekers_chat').evaluate().isEmpty) {
+    if (find.byType(ZyraShellNavigation).evaluate().isEmpty) {
+      await _back(tester);
+    }
     await _nav(tester, 'Seekers');
-    await _tap(tester, 'guardian_seeker_0');
   }
-  await _tap(tester, 'guardian_circle');
+  await _tap(tester, 'guardian_seekers_chat');
   expect(find.byType(ZyraCircleTopicsPresentation), findsOneWidget);
 }
 
@@ -527,7 +529,7 @@ void main() {
   }
 
   // QUESTIONS Q24: the current LOCK 20 Journey child returns to the live
-  // Topics view, whose own Back returns to the selected Seeker page.
+  // Topics view, whose own Back returns to the selected Seeker on Seekers.
   testWidgets('Circle edge returns from Journey through the same Topics draft', (
     tester,
   ) async {
@@ -567,7 +569,7 @@ void main() {
     expect(circle, findsNothing);
     stale();
     await tester.pumpAndSettle();
-    expect(_key('guardian_circle'), findsOneWidget);
+    expect(_key('guardian_seekers_chat'), findsOneWidget);
     expect(
       (returned, returnedController, returnedText),
       (state, controller, 'Keep this unsent while viewing the Journey'),
@@ -1017,8 +1019,8 @@ void main() {
       tester.view.resetViewInsets();
       await tester.pumpAndSettle();
       await _back(tester);
-      expect(_key('guardian_circle'), findsOneWidget);
-      await _back(tester);
+      expect(_key('guardian_seekers_chat'), findsOneWidget);
+      expect(find.byType(ZyraShellNavigation), findsOneWidget);
       await _nav(tester, 'Profile');
       await _tap(tester, 'concept_settings');
       expect(find.byKey(_backKey), findsNothing);

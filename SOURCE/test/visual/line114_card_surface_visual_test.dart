@@ -135,7 +135,7 @@ void main() {
       _expectCardSurface(
         tester,
         harness.key('guardian-card-content-draft-guardian-hassan'),
-        border: const BorderSide(color: ZyraColors.journeyGold),
+        border: _border,
       );
       await _capture(harness, 'guardian_card');
 
@@ -145,6 +145,16 @@ void main() {
       }
       expect(harness.key('guardian-card-add'), findsOneWidget);
       _expectCardSurface(tester, find.text('Add a Guardian'));
+      final add = tester.widget<TextButton>(
+        harness.key('guardian-card-add-button'),
+      );
+      expect(
+        add.style!.side!.resolve({}),
+        BorderSide(
+          color: ZyraColors.journeyGold.withValues(alpha: .55),
+          width: 1.5,
+        ),
+      );
       await _capture(harness, 'guardian_add');
     },
     variant: TargetPlatformVariant.only(TargetPlatform.iOS),

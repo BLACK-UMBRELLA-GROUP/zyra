@@ -1,0 +1,19 @@
+{
+  "question": 263,
+  "reviewer": "root \u2014 independent of implementation helper",
+  "result": "PASS scoped implementation",
+  "reviewed_at": "2026-12-02T09:53:57.973500+00:00",
+  "contract": [
+    "No Welcome back route/control/step/auth change; explicitly waitsC0",
+    "countFromZero local helper defaultfalse; enabled only_name signup fields when onEditDone isnull",
+    "Other field thresholds and all30/40unicode formatters unchanged",
+    "Bothroles empty0/30/0/40 andAdam4/30, over-limit cutoff andgold atlimits tested; Guardianprefill remainsunchanged andtestexplicitlyclearsfixture",
+    "Only3named source/testfiles changed since359c330e; no golden/manifest update required for counters"
+  ],
+  "hashes": {
+    "SOURCE/lib/dev/zyra_signup_preview.dart": "9fd37a93ee142497ec86ddd6fac7a82956729084ea88ee2e8d037ad213e2bd59",
+    "SOURCE/test/line121_signup_preview_widget_test.dart": "d59f1565aa21e2d60e62acb6978d516078116dc01bbf3411c2071522f59aeeec",
+    "SOURCE/test/visual/line186_signup_pages_test.dart": "967ff68ad3aaedbcb3c6f3aa7e42418ea2d9ca0133aa3f628d7dbd5804c1bb0a"
+  },
+  "tests": "Implementation owner final focused/capture run pending; inspect logs before commit"
+}

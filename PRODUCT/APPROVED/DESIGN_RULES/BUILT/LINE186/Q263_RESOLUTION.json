@@ -1,0 +1,23 @@
+{
+  "question": 263,
+  "answer_status": "ANSWERED",
+  "answer": "ZYRA question check 2 Dec 09:36 UK: **ANSWERED - (1) Welcome back is not built in line 186: no page, preview entry, route or sign-in change; it comes with the connection to real accounts (route cutover C0). (2) The sign-up name count shows from 0: dr21 MATCH, no allowed difference.** (1) Welcome back (SIGN_UP V4 \u00a73.8e) is for \"an existing member signs in again\" with Apple or Google. That first happens when the planned app is connected to real accounts: the Founder's 1 Dec answer in QUESTIONS 253 leaves every member sign-in route unchanged until then (C0, after DESIGN COMPLETE, OA-ZYRA-317). No approved preview entry exists: the Developer panel's SIGN UP row has only Start sign-up (a new member, no account created), Unverified and Setup unfinished (DEVELOPER PANEL V2 \u00a77.2, LOCK 31), and a new control there would be a LOCK 31 change; the prototype reaches the page only from its page index (Returning member), never from an app page. So line 186 adds no step, route, Developer control or sign-in change, and lists \"Welcome back (SIGN_UP V4 \u00a73.8e) - waits for C0, QUESTIONS 263\" in its task note. The page keeps its LOCKed layout for the C0 brief (the You're all set layout: green tick in a pale-green circle, \"Welcome back\" 24 light, \"You're signed in.\", Enter ZYRA). The My ZYRA \"Welcome back, Adam\" inactivity notice (LOCK 32) is a different item and stays as it is. (2) The sign-up **Your name** step (both roles) shows the live count from 0: \"0/30\" and \"0/40\" when empty, \"4/30\" for Adam, gold at 30/30 and 40/40; the 30/40 limits and cut-off are unchanged. This is the page's own LOCK and the later one: SIGN_UP \u00a73.4 \"a live count inside each box (\"0/30\", gold at limit)\" (LOCK 34, 18 Nov; restated in V4 on 1 Dec) with masters s06, s07 and dr21, over NAME_DISPLAY V1 \u00a72's 5-left counter (LOCK 33, 12 Nov). Line 121 built it so (SIGN_UP/BUILT/LINE121 s06 and s07 show 4/30 and 0/30); line 99, built later that day from the 12 Nov LOCK 33 brief, moved this step to 5 left. The line 121 widget test's 5-left expectations for this step change to the count from 0; no other threshold changes. NAME_DISPLAY V1 \u00a72 now says this (correction 1, no design change); its 5-left counter stays for any other name field. dr21 counters MATCH. Brief 186 lists both answers; SIGN_UP V4 \u00a73.8e now notes C0 (no design change). Kept as you said: the inactivity notice, sign-in admission and every other threshold. Line 186 stays WAITING.",
+  "documents": [
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_PAGES.md",
+      "baseline_sha256": "8c229ba5fcdf600837783cb736d9f8824588e1f56936af4029a11c79cd60fab8",
+      "current_sha256": "65161d762bba9fc614f4682ac46eab1615c11bd452322ce8447a0a61f4ee9e71"
+    },
+    {
+      "path": "PRODUCT/APPROVED/SIGN_UP/RECORD/SIGN_UP_SPEC_CURRENT_VERSION_V4.md",
+      "baseline_sha256": "f751b46f548887d8548f7520147541ad8e6e728a5cc9703c429f71e4e8e85a9c",
+      "current_sha256": "674aebff6c00f0a7d15cdd15aaa8628337a60db4495ea38f6a444f67cf1bcf9a"
+    },
+    {
+      "path": "PRODUCT/APPROVED/NAME_DISPLAY/RECORD/NAME_DISPLAY_SPEC_CURRENT_VERSION_V1.md",
+      "baseline_sha256": "06b3b6547e1b07bc36be5624572c6b4cc2deff17a0a878b3732f28e2a7d5107b",
+      "current_sha256": "27538446710403a8d78d28723a47073289e1cb317af44f738e782f1f03ffc635"
+    }
+  ],
+  "scope": "No new Welcome back entry; C0 explicitly excluded. SignupYourName countersfrom0bothroles; same30/40limits; allothernamefieldsfive-left."
+}

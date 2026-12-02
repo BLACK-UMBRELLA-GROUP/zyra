@@ -2,7 +2,7 @@
   "review": "PASS",
   "reviewer": "preferences_edit independent test-preservation pass; own earlier preference changes disclosed",
   "baseline": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
-  "timestamp_utc": "2026-12-02T09:26:07.692492+00:00",
+  "timestamp_utc": "2026-12-02T09:54:13.251783+00:00",
   "scope": "Read-only review of all test diffs/new cases, manifest and exact two refreshed goldens. No SOURCE mutations or tests run in this review.",
   "modified_dart_test_files": [
     [
@@ -18,7 +18,7 @@
     [
       "line121_signup_preview_widget_test.dart",
       13,
-      13
+      14
     ],
     [
       "retained_account_routes_test.dart",
@@ -93,7 +93,7 @@
   ],
   "static_declaration_totals": [
     210,
-    210
+    211
   ],
   "new_test_files": [
     {
@@ -103,7 +103,7 @@
     },
     {
       "path": "visual/line186_guardian_pages_test.dart",
-      "sha256": "1339a57c99482fe2dc2b61cdb4205986cd5c3ed15626cead8c9b184a40f06371",
+      "sha256": "acc91e23a57b4fdcf3086a11606cf2a04564e5ca507936864a55ec24c4023b12",
       "skips": []
     },
     {
@@ -113,14 +113,14 @@
     },
     {
       "path": "visual/line186_signup_pages_test.dart",
-      "sha256": "e148bee02265d7a2c4d4699db9764d5e2e542e978ee73c88c50f6b2b942fa6e0",
+      "sha256": "967ff68ad3aaedbcb3c6f3aa7e42418ea2d9ca0133aa3f628d7dbd5804c1bb0a",
       "skips": []
     }
   ],
   "approved_assertion_changes": {
     "guardian": "Header Circle replaces removed card/role row, selected-Seeker and stale-action checks retained. Add included in dots; free rows grouped; status YOUR MAIN GUARDIAN. V476 lines1777/2073: label gap6; free circle30; grouped free count. Tolerances .1/.01 unchanged.",
     "focus": "Two rows of two tiles,8pt gaps and Seeker greeting per LOCK52\u00a710; press helper scrolls actual tile into unclipped visible area.",
-    "signup": "Outlined secondary action replaced by quiet TextButton; alignment/status/identity checks retained.",
+    "signup": "Outlined secondary action replaced by quiet TextButton; alignment/status/identity checks retained. Q263 now authorizes live counts from0 only on Your name for both roles; one explicit both-role boundary case added (13\u219214 declarations in line121 widget file); limits and other field thresholds retained.",
     "preferences": "Only retired planned-preview Quick check case migrated to absent UI plus ordinary light save/setup persistence; ordinary Q116 and counterpart q26/q39 body byte-identical.",
     "sample": "Scoped father surname Hassan Khan only."
   },
@@ -182,7 +182,7 @@
   "actionable_issues": [],
   "oa": "OA-ZYRA-422",
   "recovery_contract": "Current ACCOUNT_RECOVERY_SPEC_CURRENT_VERSION_V2.md \u00a71 read directly; no blocker.",
-  "reviewed_tracked_test_binary_diff_sha256": "44f60366729747bec6210bc1e43dc861199d9f110db2947368ee2169717c8794",
+  "reviewed_tracked_test_binary_diff_sha256": "f5307f4c34c538f0d72cdd5fe3c2cbe0d0c9c9e29bd62c294aacae23b6d6d47c",
   "case_table_columns": [
     "SOURCE/test-relative file",
     "before declarations",
@@ -190,5 +190,36 @@
   ],
   "all_modified_skips_and_score_charge_unlock_lines_equal": true,
   "protected_suites_all_byte_identical": true,
-  "golden_independent_evidence": "TEST_PRESERVATION_GOLDEN_PIXELS.json; before-left/after-right images viewed; RGBA decoded independently with Python stdlib."
+  "golden_independent_evidence": "TEST_PRESERVATION_GOLDEN_PIXELS.json; before-left/after-right images viewed; RGBA decoded independently with Python stdlib.",
+  "Q263_resolution": {
+    "review": "PASS",
+    "authority": "Q263 ANSWERED 2Dec09:36 UK; live DOC-ZYRA-0566 Masters/What to build item3; SIGN_UP V4 \u00a73.4,LOCK34 over LOCK33; NAME_DISPLAY V1 correction1.",
+    "compared_to": "359c330e initial source commit",
+    "changed_SOURCE_paths": [
+      "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "SOURCE/test/line121_signup_preview_widget_test.dart",
+      "SOURCE/test/visual/line186_signup_pages_test.dart"
+    ],
+    "only_source_change": "_input countFromZero defaultsfalse; only _name first/surname optin for signup (onEditDone==null). Ordinary edit fallback remains five-left; TextInputFormatter30/40, grapheme counting and at-limit gold color unchanged.",
+    "case_changes": "Existing name/DOB case updates five-left\u2192from0 expectations only; retains disabled-Continue,30/40 cutoff and numericDOB assertions; new explicit case checks both roles,0/30,0/40,Adam4/30,truncation,gold atlimit. New guardian fixture explicitly clears prefilledname; controller/prefill unchanged.",
+    "DOB_tail_byte_identical": true,
+    "protected_files_byte_identical_to359c330e": [
+      "SOURCE/lib/widgets/zyra_onboarding_name_field.dart",
+      "SOURCE/test/onboarding_name_field_test.dart",
+      "SOURCE/lib/dev/zyra_signup_preview_controller.dart",
+      "SOURCE/lib/services/zyra_auth.dart",
+      "SOURCE/lib/services/zyra_developer_access.dart",
+      "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart"
+    ],
+    "capture_change": "line186 signup capture-write filter can refresh onlydr21; assertions still execute and no skip added. Empty0/30+0/40 assertions added at430/375normal/cap.",
+    "Welcome_back": "Explicitly deferredC0; no new step, route, Developer control, admission or inactivity-notice changes. Controller/auth/developer/shell byte-identical359c330e.",
+    "validation_observed": "signup/Q263/FOCUSED.log:30PASS/0FAIL; threefiles; tests run by signupagent, this review did not rerun.",
+    "reviewed_file_sha256": {
+      "SOURCE/lib/dev/zyra_signup_preview.dart": "9fd37a93ee142497ec86ddd6fac7a82956729084ea88ee2e8d037ad213e2bd59",
+      "SOURCE/test/line121_signup_preview_widget_test.dart": "d59f1565aa21e2d60e62acb6978d516078116dc01bbf3411c2071522f59aeeec",
+      "SOURCE/test/visual/line186_signup_pages_test.dart": "967ff68ad3aaedbcb3c6f3aa7e42418ea2d9ca0133aa3f628d7dbd5804c1bb0a"
+    },
+    "other_SOURCE_changes": [],
+    "actionable_issues": []
+  }
 }

@@ -1,0 +1,67 @@
+{
+  "time": "2026-12-02T10:09:28.562004+00:00",
+  "files": {
+    "SOURCE/test/guardian_circle_close_integration_test.dart": {
+      "sha256": "836a48803f24b7dbff06997844a452c055957c3398222773a723b0feb68faaaf",
+      "testWidgets_declarations": 8,
+      "test_declarations": 0,
+      "skip_lines": [],
+      "tolerance_lines": [
+        "closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),",
+        "expect(labelRect.left, closeTo(tester.getRect(heading).left, .01));",
+        "greaterThan(0),"
+      ]
+    },
+    "SOURCE/test/visual/zyra_visual_regression_test.dart": {
+      "sha256": "c72847e0edd26a8e4f632a232e6cc14a659f939cee78215806bb8607674fd142",
+      "testWidgets_declarations": 5,
+      "test_declarations": 6,
+      "skip_lines": [
+        "markTestSkipped('exact PNG reference is macOS-rendered, Q159');"
+      ],
+      "tolerance_lines": [
+        "closeTo(16, 1),",
+        "expect(capture['bytes'], greaterThan(0));"
+      ]
+    },
+    "SOURCE/test/zyra_clearer_text_monogram_opacity_test.dart": {
+      "sha256": "712ced25e93331b5789c9c0e7d6d5776d644dd7c44d06e9badc6121e42f90d58",
+      "testWidgets_declarations": 3,
+      "test_declarations": 0,
+      "skip_lines": [],
+      "tolerance_lines": [
+        "orderedEquals(expected),"
+      ]
+    }
+  },
+  "preserved": [
+    "All test/testWidgets declarations",
+    "All existing skips and markTestSkipped paths",
+    "Every numeric tolerance/ordered-pixel assertion line",
+    "Entire Round2 master-test function containing g11/g12 facts/layout/exactMac assertions",
+    "Both approved g11/g12 PNG bytes",
+    "All topic/draft/ABA checks in close integration",
+    "Initial opacity,fade containment,weight,colour,noScaling and exact custom artwork pixel assertions"
+  ],
+  "exact_g11_g12_test_function_sha256": "8c39eacc94871003b59c4cda492f4f0bbceeff103e08de1b9d253c498df617e2",
+  "golden_hashes": {
+    "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png": "e6e46b1f79790ac519e2ff5f97534775e4569ca8fe14eebe820d75bf66c4b67c",
+    "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png": "09736ff40188505e42921b72584ad00bfc9d08f239daaefae08419805df30794"
+  },
+  "no_golden_refresh": true,
+  "production_changes": false,
+  "focused_result": {
+    "files": 3,
+    "pass": 126,
+    "fail": 0,
+    "skip": 0,
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=1 test/guardian_circle_close_integration_test.dart test/visual/zyra_visual_regression_test.dart test/zyra_clearer_text_monogram_opacity_test.dart",
+    "log": "FOCUSED.log"
+  },
+  "authorized_expected_changes": [
+    "Guardian Circle entry+return now header guardian_seekers_chat, preserving actual role/identity assertions",
+    "k08 oneAdddot selected0;k17 threeDots;k07 fourDots",
+    "Invited full badge112, initial44 per GUARDIAN_CARD V16; standalone60/28 retained"
+  ],
+  "diff_check": "PASS"
+}

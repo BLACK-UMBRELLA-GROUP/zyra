@@ -1,0 +1,150 @@
+{
+  "review": "PASS",
+  "oa": "OA-ZYRA-422",
+  "baseline": "359c330e4677fb2ff2ba377c8b9e62018345a58b",
+  "timestamp_utc": "2026-12-02T10:17:18.585044+00:00",
+  "reviewer": "preferences_edit read-only independent review of nine other-owner CI migrations; own two preference repairs referenced separately.",
+  "review_only": {
+    "SOURCE_writes": 0,
+    "tests_executed": 0,
+    "method": "Read every diff; inspect affected helpers/guarded entry stacks; compare case/config declarations and protected exact-raster routine/PNG bytes to359c330e."
+  },
+  "reviewed_files": [
+    {
+      "path": "SOURCE/test/guardian_circle_close_integration_test.dart",
+      "static_case_declarations": [
+        8,
+        8
+      ],
+      "skip_variant_tolerance_lines_equal": true,
+      "reviewed_sha256": "836a48803f24b7dbff06997844a452c055957c3398222773a723b0feb68faaaf"
+    },
+    {
+      "path": "SOURCE/test/guardian_circle_topic_options_test.dart",
+      "static_case_declarations": [
+        40,
+        40
+      ],
+      "skip_variant_tolerance_lines_equal": true,
+      "reviewed_sha256": "557ae8276e5445ed6ede512bb902c698be1c4493cd14a0a34e5125f354a12a6a"
+    },
+    {
+      "path": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "static_case_declarations": [
+        13,
+        13
+      ],
+      "skip_variant_tolerance_lines_equal": true,
+      "reviewed_sha256": "10880f101cb95c02bc417a2a79a8395364c0fb4bcb12cfb9bd348b2925792e58"
+    },
+    {
+      "path": "SOURCE/test/request_shell_titles_circle_test.dart",
+      "static_case_declarations": [
+        13,
+        13
+      ],
+      "skip_variant_tolerance_lines_equal": true,
+      "reviewed_sha256": "5d3099d25c4e035a5c819cb5e98784258f1d5121d110b7f3c787154ac6d4ca47"
+    },
+    {
+      "path": "SOURCE/test/visual/line104_own_photo_test.dart",
+      "static_case_declarations": [
+        3,
+        3
+      ],
+      "skip_variant_tolerance_lines_equal": true,
+      "reviewed_sha256": "c2296aab4cbed22716b30f46142b01702d39ac646ae3d82bb2bb78623e43d00d"
+    },
+    {
+      "path": "SOURCE/test/visual/line114_card_surface_visual_test.dart",
+      "static_case_declarations": [
+        3,
+        3
+      ],
+      "skip_variant_tolerance_lines_equal": true,
+      "reviewed_sha256": "d5799a8f295f2db93dcd82b99c600c53a7378781dde7f4f3659c5b5776bd4bee"
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "static_case_declarations": [
+        11,
+        11
+      ],
+      "skip_variant_tolerance_lines_equal": true,
+      "reviewed_sha256": "02ca4ca371b841fdbe26ebc5da42b4d9196fab4e1529aa12f2caf8f6c6f8c8a0"
+    },
+    {
+      "path": "SOURCE/test/visual/zyra_visual_regression_test.dart",
+      "static_case_declarations": [
+        11,
+        11
+      ],
+      "skip_variant_tolerance_lines_equal": true,
+      "reviewed_sha256": "c72847e0edd26a8e4f632a232e6cc14a659f939cee78215806bb8607674fd142"
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_monogram_opacity_test.dart",
+      "static_case_declarations": [
+        3,
+        3
+      ],
+      "skip_variant_tolerance_lines_equal": true,
+      "reviewed_sha256": "712ced25e93331b5789c9c0e7d6d5776d644dd7c44d06e9badc6121e42f90d58"
+    }
+  ],
+  "static_case_declarations": [
+    105,
+    105
+  ],
+  "scope_findings": {
+    "circle_entries": "Role-page/card Circle entry changed to admitted Seekers header only. Removed one extra role-page Back where header Circle now returns directly to Seekers root; selected Seeker, viewer, sender, Past-sharing, current/draft ownership assertions remain.",
+    "stale_ABA_drafts": "Topic options parent authorization/tab/role ABA tests keep the same matrices, staleMenu/staleSend invocation, exact transcript equality and stale-draft absence. Journey-child return retains same Circle State/controller/unsent text and stale Back assertions.",
+    "photos_privacy": "line104 avatar/image checks and same-session photo promotion cases retained; only real Circle/header or Seeker-menu entry changes and redundant Back removed. Privacy/title/read-only assertions not removed.",
+    "line88": "Expected Journey stack removes only guardian_seeker parent: [guardian_circle,guardian]. Selected Journey ID, Adam/Sara title, compatibility reader, saved score and read-only behavior remain.",
+    "line114": "Main-card expected gold edge replaced by shared flat glass border underDR440. Added exact1.5pt gold outline assertion for plus circle; other card metrics retained.",
+    "visual_regression": "Only legacy k-card dot metadata0\u21921(selected0),2\u21923,3\u21924 changes to include Add; no checker change.",
+    "monogram": "Only invited badge expectations60\u2192112 and initial28\u219244 underGUARDIAN_CARD V16\u00a73. Existingw200,unscaledmutedink,55%artworkopacity and opaqueinitial assertions retained."
+  },
+  "exact_g11_g12": {
+    "Round_2_LOCK_master_subroutine_byte_identical": true,
+    "subroutine_sha256": "91707cf7d676a1b8fd7902bed006b7cf7a432ca8177f5def018bb0f4eed31630",
+    "suffix_from_g11_fixture_byte_identical": true,
+    "protected_bytes": [
+      {
+        "path": "SOURCE/test/visual/approved/manifest.json",
+        "byte_identical_to359c330e": true,
+        "sha256": "7e6e11e19b6eb00dbe959c5139b2adeb35a58ca343b1a5fcba10acfc107b2237"
+      },
+      {
+        "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+        "byte_identical_to359c330e": true,
+        "sha256": "e6e46b1f79790ac519e2ff5f97534775e4569ca8fe14eebe820d75bf66c4b67c"
+      },
+      {
+        "path": "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png",
+        "byte_identical_to359c330e": true,
+        "sha256": "09736ff40188505e42921b72584ad00bfc9d08f239daaefae08419805df30794"
+      }
+    ],
+    "same_device_scale_matrix": true,
+    "thresholds_platform_skips_assertions_unchanged": true,
+    "new_golden_refresh": false
+  },
+  "case_skip_preservation": "Nine files105\u2192105 static test declarations; all skip/variant/tolerance lines unchanged; no case removed or disabled.",
+  "other_current_test_diff_coverage": {
+    "all13changed_test_paths_accounted_for": true,
+    "own_two_preferences_files": [
+      "SOURCE/test/lock15_quick_access_and_swipe_test.dart",
+      "SOURCE/test/visual/line126_remaining_routes_test.dart"
+    ],
+    "own_repair_reference": "checks/CI_359c_PREFS_TEST_PRESERVATION.json (self-check; root owns independent acceptance)",
+    "Q263_reference": "TEST_PRESERVATION_REVIEW.json/Q263_resolution; only approved Your name threshold,oneexplicitboth-rolecase13\u219214; no other threshold change.",
+    "extra_unreviewed_test_files": []
+  },
+  "observed_existing_logs_not_run_by_reviewer": {
+    "CIRCLE_ROUTE_MIGRATION/FOCUSED.log": "19PASS/0FAIL",
+    "CIRCLE_TOPIC_ROUTE_MIGRATION/FOCUSED.log": "64PASS/0FAIL"
+  },
+  "publish_status": "Root awaits remaining hosted shard/failure triage. This read-only PASS does not assert final hosted success or authorize a push.",
+  "actionable_issues": []
+}

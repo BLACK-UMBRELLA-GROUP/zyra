@@ -296,16 +296,9 @@ void main() {
           _key('edit-preferences-marriage_intentions').hitTestable(),
           findsOneWidget,
         );
-        expect(
-          find.textContaining(RegExp(r'^0 of \d+ preferences set$')),
-          findsWidgets,
-        );
-        Rect card(String id) => tester.getRect(
-          find.descendant(
-            of: _key('edit-preferences-$id'),
-            matching: find.byType(ZyraFloatingSurface),
-          ),
-        );
+        expect(find.textContaining(RegExp(r'^0 of \d+$')), findsWidgets);
+        expect(_key('partner_preferences_areas_card'), findsOneWidget);
+        Rect row(String id) => tester.getRect(_key('edit-preferences-$id'));
         final legend = tester.getRect(
           find
               .ancestor(
@@ -314,10 +307,23 @@ void main() {
               )
               .first,
         );
-        final first = card('deen_practice');
-        final second = card('marriage_intentions');
-        expect(first.top - legend.bottom, closeTo(12, .01));
-        expect(second.top - first.bottom, closeTo(12, .01));
+        final card = tester.getRect(_key('partner_preferences_areas_card'));
+        final first = row('deen_practice');
+        final second = row('marriage_intentions');
+        expect(card.top - legend.bottom, closeTo(12, .01));
+        expect(second.top - first.bottom, closeTo(1, .01));
+        expect(first.left, closeTo(second.left, .01));
+        Rect count(String id) => tester.getRect(
+          find.descendant(
+            of: _key('edit-preferences-$id'),
+            matching: find.textContaining(RegExp(r'^0 of \d+$')),
+          ),
+        );
+        final firstCount = count('deen_practice');
+        final secondCount = count('marriage_intentions');
+        expect(firstCount.right, closeTo(secondCount.right, .01));
+        expect(firstCount.left, greaterThan(first.center.dx));
+        expect(secondCount.left, greaterThan(second.center.dx));
         expect(_key('compatibility-save').hitTestable(), findsOneWidget);
         expect(editorText('Save changes'), findsOneWidget);
       }

@@ -1,0 +1,57 @@
+{
+  "result": "PASS",
+  "review": "Scoped repair self-check; root independent review still owns final gate.",
+  "authority": "DOC-ZYRA-0566 item6; LOCK30 V6; Q258(5); OA-ZYRA-422. Q263 counter update untouched.",
+  "timestamp_utc": "2026-12-02T10:13:10.778393+00:00",
+  "base": "359c330e",
+  "files": [
+    {
+      "path": "SOURCE/test/lock15_quick_access_and_swipe_test.dart",
+      "before_sha256": "ba561c2f37e201234342703aee4b79753e38f28326c46d65d33e2151ed0d2628",
+      "after_sha256": "ef9b67137769b398ae9c1f476fd0fe5a36cbe19d34669653b3e41cf7cf7eb6e3",
+      "test_declarations": [
+        8,
+        8
+      ],
+      "case_registrations": [
+        0,
+        0
+      ],
+      "skip_lines_equal": true
+    },
+    {
+      "path": "SOURCE/test/visual/line126_remaining_routes_test.dart",
+      "before_sha256": "e537b752310751df32f01b824372031dba1f8aa6d7483e828e74c15d9c1414b4",
+      "after_sha256": "17b5e057aab0dbd0e332eb96c4774ec60a4b73eb3ead43d36d7b8de307f439d7",
+      "test_declarations": [
+        1,
+        1
+      ],
+      "case_registrations": [
+        12,
+        12
+      ],
+      "skip_lines_equal": true
+    }
+  ],
+  "unrelated_line126_body_byte_identical_after_added_imports": true,
+  "unrelated_lock15_cases_byte_identical": true,
+  "changes": {
+    "lock15": "Replace old second-line preferences-set copy and per-area cards with right-side 0 of N counts in one card. Preserve12pt legend gap and .01 tolerances;1pt divider replaces12pt separate-card gap. Retain shared-hub equality and stale save/route guards.",
+    "line126": "Preserve both One and Basic runtime cases; replace intentionally retired Quick check opener with absence plus actual MyZYRA focus-preferences entry. Verify setup yellow\u2192green persisted, legacy Chapter3 values retained, ordinary lights saved after real taps, no reconfirm callback/canonical mark,320 count, unchanged answers/hardrequirements/other preferences."
+  },
+  "checks": {
+    "lock15": "13PASS/0FAIL; CI_359c_PREFS_lock15.log",
+    "line126_two_cases": "2PASS/0FAIL; CI_359c_PREFS_line126.log",
+    "analyzer": "2files clean; CI_359c_PREFS_analyze.log",
+    "diff_check": "PASS"
+  },
+  "production_changes": [],
+  "services_models_state_changes": [],
+  "new_skips": 0,
+  "new_test_declarations": 0,
+  "removed_cases": 0,
+  "new_full_gate": false,
+  "review_notes": "A first focused attempt used a fixture-bound Back wrapper with this custom shell; switched to existing real swipeZyraBack driver. No app issue or guard changed.",
+  "actionable_remaining": []
+}

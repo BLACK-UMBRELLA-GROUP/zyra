@@ -1,0 +1,32 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line114_card_surface_visual_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line114_card_surface_visual_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line114_card_surface_visual_test.dart: Line 114 cards inherit LOCK52 surface jobs
+00:00 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line114_card_surface_visual_test.dart: Line 114 seeker My ZYRA and Profile share a card style (variant: TargetPlatform.iOS)
+00:00 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line114_card_surface_visual_test.dart: Line 114 guardian My ZYRA and Profile share a card style (variant: TargetPlatform.iOS)
+00:01 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line114_card_surface_visual_test.dart: Line 114 Guardian card and Add share the same card style (variant: TargetPlatform.iOS)
+00:01 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line114_card_surface_visual_test.dart: (tearDownAll)
+00:01 +4: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart
+00:02 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: (setUpAll)
+00:02 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian Basic locked areas through Journey at 430x932
+00:02 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian One reads both pages for the selected Journey at 430x932
+00:03 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian basic read-only Past summary at 430x932
+00:03 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian one read-only Past summary at 430x932
+00:03 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian Basic locked areas through Journey at 375x667
+00:03 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian One reads both pages for the selected Journey at 375x667
+00:03 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian basic read-only Past summary at 375x667
+00:03 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian one read-only Past summary at 375x667
+00:03 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Additional Guardian View must be current and attempt scoped
+00:04 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Reader CTA expires on plan, role, account and linked Seeker changes
+00:04 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Unrecognized Guardian plans do not admit a result
+00:04 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Restoration cannot revive a reader or substitute a newer attempt
+00:04 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: A linked Seeker Circle opens its exact current Journey
+00:05 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Past summary never admits rich compatibility when missing share
+00:05 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Past summary never admits rich compatibility when missing archive View
+00:05 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Past summary never admits rich compatibility when missing mutual reveal
+00:05 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Past summary never admits rich compatibility when missing safety
+00:05 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Past summary never admits rich compatibility when missing link
+00:05 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Past summaries preserve each archived attempt without granting rich compatibility
+00:05 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Past summary row stays read-only beyond the previous deadline
+00:05 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Past tapped summary stays read-only beyond the previous deadline
+00:05 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: (tearDownAll)
+00:05 +25: All tests passed!

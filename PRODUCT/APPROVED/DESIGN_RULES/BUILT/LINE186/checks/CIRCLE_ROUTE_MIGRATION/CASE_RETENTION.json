@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-02T10:08:47.866221+00:00",
+  "scope": "Tests only; migrate retired role-page Circle row entry to actual Seekers header",
+  "files": {
+    "test/request_shell_titles_circle_test.dart": {
+      "before_sha256": "d6eff2f09a51ff8d34df5024b0d7e8f593f540005bf29b38bb31881c788c0a8a",
+      "after_sha256": "5d3099d25c4e035a5c819cb5e98784258f1d5121d110b7f3c787154ac6d4ca47",
+      "test_main_body_identical": true,
+      "test_main_sha256": "2c02cd25adf4711d95ba2bbb7490957abefef04308966296b64c330a98f25639"
+    },
+    "test/visual/line104_own_photo_test.dart": {
+      "before_sha256": "02e554f6b993fdc60f96b42413c1ef61abab312b7430e7f1b6f29c23ce07e881",
+      "after_sha256": "c2296aab4cbed22716b30f46142b01702d39ac646ae3d82bb2bb78623e43d00d",
+      "test_main_body_identical": true,
+      "test_main_sha256": "4a59f3116a62113b66d4d0653b462fc25231c29a3f81489d4af9238ba48faf89"
+    }
+  },
+  "cases_retained": {
+    "request_shell_titles_circle_test.dart": [
+      "all five actual tabs in each role at430and375",
+      "1/2/3occupiedJourneys same title",
+      "workingSeekerCircle send/local return",
+      "emptyCircle contexts/no newJourneys",
+      "sharedinteractiveedge return",
+      "LOCK20writing followsSeeker/GuardianOne/GuardianBasic",
+      "capturedSeeker send refused afterrole switch",
+      "authorization revoke/restore retainedsend refused",
+      "accountA\u2192B\u2192A withdrawsretainedsend",
+      "canonical navigation controls/retiredchoice absence",
+      "developerrevocation closes shell",
+      "Circleowner guard replacement denies",
+      "legacysuppliedcanSendfalse readonly"
+    ],
+    "line104_own_photo_test.dart": [
+      "emptyphoto sharedplaceholder onSeeker/Guardianroutes,Guardian roster/role/Circle",
+      "promotingphoto2 updatesfirstphoto throughoutsameFoundersession",
+      "capture-onlysamefourstates remainsunderexistingcompileflagunchanged"
+    ]
+  },
+  "assertion_preservation": "Every test body is byte-identical. All canSend/canCompose, participant ownership, send/ABA, placeholder/squareavatar, Guardianmonogram, firstphoto promotion, and capture flags remain. No thresholds or skips changed. In helper only, oldroleCirclebutton expectation follows newheader; Guardian Circle needsoneback instead offormer two. Roster still opensrolepage viaactualellipsis menuforits existing photo assertion."
+}

@@ -588,15 +588,10 @@ void main() {
     final model = _model(count: 2);
     _reveal(model, _sara);
     await _mount(harness, _checkpoint(model, tab: 3));
-    await harness.tap('guardian_seeker_0');
-    await harness.tap('guardian_circle');
+    await harness.tap('guardian_seekers_chat');
     await harness.tap('circle_topics_topic_$_sara');
     await harness.tap('circle_topics_view_journey');
-    expect(harness.latest.pages, [
-      'guardian_seeker',
-      'guardian_circle',
-      'guardian',
-    ]);
+    expect(harness.latest.pages, ['guardian_circle', 'guardian']);
     expect(harness.latest.guardianJourneyId, _sara);
     expect(find.text('Adam & Sara'), findsOneWidget);
     await harness.tap(_activeRow);

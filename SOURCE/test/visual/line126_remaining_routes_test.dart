@@ -29,11 +29,14 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import 'package:zyra/dev/zyra_planned_edit_photos_screen.dart';
 import 'package:zyra/dev/zyra_planned_my_profile_preview_screen.dart';
+import 'package:zyra/models/onboarding_question.dart';
+import 'package:zyra/screens/onboarding/traffic_light_question_screen.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/widgets/zyra_guardian_dashboard_profile_card.dart';
 import 'package:zyra/widgets/zyra_membership_choices.dart';
 
 import 'baseline_capture_support.dart';
+import '../support/zyra_hidden_dev_controls_driver.dart';
 
 // Optional direct fixture matrix. The shared raster callback normally measures
 // all four V9 combinations itself and restores geometry, so this stays false.
@@ -709,7 +712,9 @@ void _registerAdditionalCases(_Frame frame, {required bool basic}) {
     await _readAll(h, 'network');
     _record(h, 'guardian_network_profile', kind: 'rejected_restore');
   });
-  _case('$prefix Seeker $plan preference quick check', (tester) async {
+  _case('$prefix Seeker $plan retired quick check uses Partner preferences', (
+    tester,
+  ) async {
     final h = frame.harness(tester, 'seeker_${plan.toLowerCase()}_quick_check');
     final checkpoint = ZyraPreviewNavigationCheckpoint(
       guardian: false,
@@ -732,14 +737,14 @@ void _registerAdditionalCases(_Frame frame, {required bool basic}) {
           ready.isCompleted,
           isTrue,
           reason:
-              'Quick-check shell photos must prepare before the initial audit',
+              'Preferences shell photos must prepare before the initial audit',
         );
         await tester.pump();
       },
       child: ZyraOneJourneyConceptShell(
         key: UniqueKey(),
         canAct: () => true,
-        onExit: () => fail('Quick check stays in the local preview'),
+        onExit: () => fail('Preferences stay in the local preview'),
         initialSeekerBasic: basic,
         initialCheckpoint: checkpoint,
         onCheckpoint: h.checkpoints.add,
@@ -749,23 +754,115 @@ void _registerAdditionalCases(_Frame frame, {required bool basic}) {
         fixture: const ZyraOneJourneyShellFixture(legacyAmberQuickCheck: true),
       ),
     );
-    expect(_key('focus-open-preference-quick-check'), findsOneWidget);
-    await h.tap('focus-open-preference-quick-check');
+    expect(_key('focus-open-preference-quick-check'), findsNothing);
+    expect(find.text('A few preferences need a quick check'), findsNothing);
+    await h.tap('focus-preferences');
     await tester.pumpAndSettle();
-    h.assertPage('preference_quick_check');
+    h.assertPage('filter_preferences');
     final owner = tester.widget<CompatibilityEditorScreen>(
       find.byType(CompatibilityEditorScreen, skipOffstage: false),
     );
     expect(owner.kind, CompatibilityEditorKind.trafficLights);
-    expect(owner.openQuickCheck, isTrue);
+    expect(owner.openQuickCheck, isFalse);
     expect(owner.quickCheck, isNotNull);
-    expect(find.text("Your partner's sect"), findsOneWidget);
+    expect(owner.initialDraft.preferenceOptionCount, 320);
+    expect(_key('partner_preferences_areas_card'), findsOneWidget);
+    expect(_key('partner-preferences-check-now'), findsNothing);
+    expect(find.text('QUICK CHECK'), findsNothing);
+    expect(find.textContaining(RegExp(r'\d+ to check')), findsNothing);
+    final initialDraft = owner.initialDraft.copy();
+    final question = initialDraft.preferenceQuestionBank.singleWhere(
+      (q) => q.id == 'ch3_q33',
+    );
+    final outside = owner.quickCheck!.setup!.questions.singleWhere(
+      (q) => q.id == 'ch2.sect.outside_flexibility',
+    );
+    expect(owner.quickCheck!.setup!.valuesFor(outside), {
+      'Outside my preferred sect': TrafficLight.yellow,
+    });
+    await _readAll(h, 'partner_preferences_without_quick_check');
+    await h.tap('edit-preferences-deen_practice');
+    expect(find.text('FROM YOUR PROFILE SET-UP'), findsOneWidget);
+    expect(find.text('PARTNER PREFERENCES'), findsOneWidget);
+    await h.tap('edit-lights-ch2.sect.outside_flexibility');
+    final setup = tester.widget<TrafficLightQuestionScreen>(
+      find.byType(TrafficLightQuestionScreen),
+    );
+    expect(
+      setup.initialValues['Outside my preferred sect'],
+      TrafficLight.yellow,
+    );
+    expect(setup.optionsToCheck, isEmpty);
     expect(
       find.text('Saved before as “No preference”. Tap a light to confirm.'),
-      findsOneWidget,
+      findsNothing,
     );
-    await _readAll(h, 'quick_check');
-    _record(h, 'quick_check');
+    await h.tap('preference_Outside my preferred sect_green');
+    await swipeZyraBack(tester);
+    await h.flush();
+    await h.tap('edit-lights-ch2.sect.outside_flexibility');
+    expect(
+      tester
+          .widget<TrafficLightQuestionScreen>(
+            find.byType(TrafficLightQuestionScreen),
+          )
+          .initialValues['Outside my preferred sect'],
+      TrafficLight.green,
+    );
+    await swipeZyraBack(tester);
+    await h.flush();
+    await tester.ensureVisible(_key('edit-lights-${question.responseKey}'));
+    await h.flush();
+    await h.tap('edit-lights-${question.responseKey}');
+    final lights = tester.widget<TrafficLightQuestionScreen>(
+      find.byType(TrafficLightQuestionScreen),
+    );
+    expect(lights.initialValues, initialDraft.valuesFor(question));
+    expect(
+      lights.initialValues['Usually all five prayers'],
+      TrafficLight.yellow,
+    );
+    expect(lights.initialValues['Most days'], TrafficLight.yellow);
+    expect(lights.optionsToCheck, isEmpty);
+    expect(lights.missingOptions, isEmpty);
+    expect(lights.onReconfirm, isNull);
+    for (final option in question.options) {
+      final target = _key('preference_${option}_yellow');
+      await tester.ensureVisible(target);
+      await h.flush();
+      await tester.tap(target);
+      await h.flush();
+    }
+    await h.tap('question-save');
+    await swipeZyraBack(tester);
+    await h.flush();
+    await h.tap('compatibility-save');
+    expect(h.latest.pages, isEmpty);
+    expect(h.latest.tab, 2);
+    await h.tap('focus-preferences');
+    h.assertPage('filter_preferences');
+    final saved = tester.widget<CompatibilityEditorScreen>(
+      find.byType(CompatibilityEditorScreen),
+    );
+    final expected = initialDraft.copy()
+      ..savePreferenceQuestion(question, {
+        for (final option in question.options) option: TrafficLight.yellow,
+      }, {});
+    expect(saved.initialDraft.preferences, expected.preferences);
+    expect(saved.initialDraft.answers, initialDraft.answers);
+    expect(saved.initialDraft.hardRequirements, initialDraft.hardRequirements);
+    expect(
+      saved.initialDraft.canonicalAmberOptions,
+      initialDraft.canonicalAmberOptions,
+    );
+    expect(saved.initialDraft.preferenceOptionCount, 320);
+    expect(saved.quickCheck!.setup!.valuesFor(outside), {
+      'Outside my preferred sect': TrafficLight.green,
+    });
+    expect(_key('partner-preferences-check-now'), findsNothing);
+    expect(_key('focus-open-preference-quick-check'), findsNothing);
+    await _readAll(h, 'ordinary_partner_preferences_saved');
+    _record(h, 'ordinary_partner_preferences_saved');
   });
   _case('$prefix Seeker $plan five email presenters', (tester) async {
     const subjects = [

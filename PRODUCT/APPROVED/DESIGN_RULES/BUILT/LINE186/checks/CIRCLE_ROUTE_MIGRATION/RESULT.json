@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-12-02T10:10:08.461878+00:00",
+  "status": "PASS",
+  "source_scope": "Two test files only; no production changes",
+  "files": {
+    "SOURCE/test/request_shell_titles_circle_test.dart": "5d3099d25c4e035a5c819cb5e98784258f1d5121d110b7f3c787154ac6d4ca47",
+    "SOURCE/test/visual/line104_own_photo_test.dart": "c2296aab4cbed22716b30f46142b01702d39ac646ae3d82bb2bb78623e43d00d"
+  },
+  "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=1 test/request_shell_titles_circle_test.dart test/visual/line104_own_photo_test.dart",
+  "passed": 19,
+  "failed": 0,
+  "new_skips": 0,
+  "duration_seconds": 8,
+  "cases": {
+    "request_shell_titles_circle": 17,
+    "line104_own_photo": 2,
+    "capture_only_case": "Existingconditionalcaseandflagunchanged; not enabled in ordinaryfocusedrun."
+  },
+  "preservation": "CASE_RETENTION.json: fullvoidmainsectionsbyte-identicalbefore/afterformat. AllBasic/Onewriting,roleownership,localmessage,retainedsend/authrevoke/ABA,placeholder,Guardianmonogram,firstphotopromotionassertionsretained. No threshold/skip/scoring/blur/source changes.",
+  "routing": "GuardianCircle usesSeekersheaderguardian_seekers_chat; onedismissalreturnstoSeekersroot. Rosterrolephotoassertionopensactualellipsisguardian_seekers_menu_0. SeekerCircleentryunchanged.",
+  "git_writes": false
+}

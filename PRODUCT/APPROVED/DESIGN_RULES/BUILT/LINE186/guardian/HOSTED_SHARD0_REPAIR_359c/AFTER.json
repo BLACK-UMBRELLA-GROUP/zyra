@@ -1,0 +1,41 @@
+{
+  "time": "2026-12-02T10:11:47.001873+00:00",
+  "files": {
+    "SOURCE/test/visual/line114_card_surface_visual_test.dart": {
+      "sha256": "d5799a8f295f2db93dcd82b99c600c53a7378781dde7f4f3659c5b5776bd4bee",
+      "testWidgets_declarations": 2,
+      "test_declarations": 1,
+      "skip_lines": [],
+      "tolerance_lines": []
+    },
+    "SOURCE/test/visual/line88_guardian_compatibility_test.dart": {
+      "sha256": "02ca4ca371b841fdbe26ebc5da42b4d9196fab4e1529aa12f2caf8f6c6f8c8a0",
+      "testWidgets_declarations": 11,
+      "test_declarations": 0,
+      "skip_lines": [],
+      "tolerance_lines": []
+    }
+  },
+  "case_skip_tolerance_inventory_unchanged": true,
+  "result": {
+    "files": 2,
+    "pass": 25,
+    "fail": 0,
+    "skip": 0,
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=1 test/visual/line114_card_surface_visual_test.dart test/visual/line88_guardian_compatibility_test.dart",
+    "log": "FOCUSED.log"
+  },
+  "expected_migrations": [
+    "DR-ZYRA-440 Main card soft border matches retained Add card style",
+    "Plus circle retains existing gold border1.5pt; explicit assertion added",
+    "Guardian Circle enters through Seekers header; expected stack no longer contains retired role page"
+  ],
+  "preserved": [
+    "Card fill/shadow/width/other style comparisons",
+    "Specific authorized current Journey and read-only Compatibility assertions",
+    "All existing case declarations, skip flags and numerical tolerances",
+    "No production or golden changes"
+  ],
+  "remaining_header_references": "Only legitimate guardian_seeker_0 in separate _openJourney helper; header entry guardian_seekers_chat and guardian_circle page ID remain; no old Circle entry tap remains in eitherfile.",
+  "diff_check": "PASS"
+}

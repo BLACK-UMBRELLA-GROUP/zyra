@@ -1,6 +1,6 @@
 {
   "line": 186,
-  "generated_at": "2026-12-02T09:37:35.115756+00:00",
+  "generated_at": "2026-12-02T10:19:40.833236+00:00",
   "primary_count": 17,
   "primary_size": "430x932@3x",
   "additional": "375x667 and23/17 text cap, all17pages",
@@ -373,13 +373,13 @@
         "sha256": "2dd495488819df2547a32b34e0838bfce154ea7f0849216ba1b017800394ed30"
       },
       "built": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr21_signup__name.png",
-      "built_sha256": "984c9dc38e1a514388b3aae172410027a4aa9de7bbd2a893a6a76642f78193b6",
+      "built_sha256": "08f56fed1d3e25378019988a82bbccbad608de2e2804a72fc9d42b97cba43f2a",
       "pair": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/comparisons/dr21_signup__name.png",
-      "pair_sha256": "5750397f5f2145a3bb6f70c24bd77734b8f4761cfa5e063f4ca1b99891ebb13f",
+      "pair_sha256": "4ffaa3aed75333cce3e53a92c3ced36b2c717f18e7dff1c54071ca7c817f6450",
       "variants": [
         {
           "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr21_375x667_text1.0000.png",
-          "sha256": "391c3f939d0b2daebf90b71e3485362e4233aefe0a4be52309c2a7b4717823b1",
+          "sha256": "370e1f3d7d096a189cb06a2ee1e6fe516e05ed6bd97af651183b849b4d167628",
           "physical_size": [
             1125,
             2001
@@ -387,7 +387,7 @@
         },
         {
           "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr21_375x667_text1.3529.png",
-          "sha256": "02321ee06feafdaba00e58846fe79bca6183481d262b6932bed8dbd16dde0141",
+          "sha256": "7f24a154134c93ec45d2558b3bbed9c6a991e3916437a233b48213e4eaa63561",
           "physical_size": [
             1125,
             2001
@@ -395,7 +395,7 @@
         },
         {
           "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr21_430x932_text1.3529.png",
-          "sha256": "13cab8c170a283e922737569b004ba481215501e0bf74334bfcf48120085c3e5",
+          "sha256": "770a8ee05eda881fed15de321387733a5425c882d79eb4a176e6ffd64207958b",
           "physical_size": [
             1290,
             2796
@@ -403,14 +403,14 @@
         },
         {
           "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup/screens/dr21_signup__name.png",
-          "sha256": "984c9dc38e1a514388b3aae172410027a4aa9de7bbd2a893a6a76642f78193b6",
+          "sha256": "08f56fed1d3e25378019988a82bbccbad608de2e2804a72fc9d42b97cba43f2a",
           "physical_size": [
             1290,
             2796
           ]
         }
       ],
-      "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
+      "result": "Wholepage DIFFERENT; Q263 counter contract MATCH: empty0/30and0/40, goldatlimits, unchangedlimits; other exact differences recorded.",
       "comparison_record": "signup/comparisons or signup/PIXEL_COMPARISONS.json"
     },
     {
@@ -872,5 +872,8 @@
       "result": "DIFFERENT: exact pixel/layout/data differences recorded in this group; no dr golden refreshed",
       "comparison_record": "preferences_edit/comparisons or preferences_edit/PIXEL_COMPARISONS.json"
     }
+  ],
+  "Q263_updated_primaries": [
+    "dr21_signup__name"
   ]
 }

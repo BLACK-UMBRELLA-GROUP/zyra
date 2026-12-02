@@ -1,0 +1,8 @@
+{
+  "other_primary_screens_unchanged": {
+    "dr22_signup__gender": true,
+    "dr23_signup__welcome": true,
+    "dr24_signup__cant_sign_in": true
+  },
+  "goldens_refreshed": []
+}

@@ -1,0 +1,41 @@
+{
+  "time": "2026-12-02T10:08:11.741122+00:00",
+  "files": {
+    "SOURCE/test/guardian_circle_close_integration_test.dart": {
+      "sha256": "b99e7922da102dbdfa159f29519c5268c2920b3ebdd3fdad4fb5eb0052d329f4",
+      "testWidgets_declarations": 8,
+      "test_declarations": 0,
+      "skip_lines": [],
+      "tolerance_lines": [
+        "closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),",
+        "expect(labelRect.left, closeTo(tester.getRect(heading).left, .01));",
+        "greaterThan(0),"
+      ]
+    },
+    "SOURCE/test/visual/zyra_visual_regression_test.dart": {
+      "sha256": "a95b7925eb2f8ab6e8c3c895bbbc7bfee1fd012cb67d2556c60536cdfab8fb74",
+      "testWidgets_declarations": 5,
+      "test_declarations": 6,
+      "skip_lines": [
+        "markTestSkipped('exact PNG reference is macOS-rendered, Q159');"
+      ],
+      "tolerance_lines": [
+        "closeTo(16, 1),",
+        "expect(capture['bytes'], greaterThan(0));"
+      ]
+    },
+    "SOURCE/test/zyra_clearer_text_monogram_opacity_test.dart": {
+      "sha256": "14a37f0f2bcd5a1e50734839e53886666d5307067203f9381ed7925e6b6eff1e",
+      "testWidgets_declarations": 3,
+      "test_declarations": 0,
+      "skip_lines": [],
+      "tolerance_lines": [
+        "orderedEquals(expected),"
+      ]
+    }
+  },
+  "goldens": {
+    "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png": "e6e46b1f79790ac519e2ff5f97534775e4569ca8fe14eebe820d75bf66c4b67c",
+    "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png": "09736ff40188505e42921b72584ad00bfc9d08f239daaefae08419805df30794"
+  }
+}

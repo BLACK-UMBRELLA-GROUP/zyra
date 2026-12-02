@@ -557,15 +557,15 @@ const _lockedMasterReplacements = <String, _LockedMasterReplacement>{
     bottom: 'guardian-card-add',
     lock: 'LOCK 19 V13',
     guardian: false,
-    guardianDots: 0,
-    selectedDot: null,
+    guardianDots: 1,
+    selectedDot: 0,
   ),
   'k17_basic__card_front_hassan': (
     tab: 3,
     bottom: 'guardian-card-draft-guardian-hassan',
     lock: 'LOCK 19 V7',
     guardian: false,
-    guardianDots: 2,
+    guardianDots: 3,
     selectedDot: 0,
   ),
   'k07_card__omar_invited': (
@@ -573,7 +573,7 @@ const _lockedMasterReplacements = <String, _LockedMasterReplacement>{
     bottom: 'guardian-card-preview-invited-omar',
     lock: 'LOCK 19 V6',
     guardian: false,
-    guardianDots: 3,
+    guardianDots: 4,
     selectedDot: 2,
   ),
   'm05_new_member': (

@@ -1,0 +1,26 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: all five actual tabs in each role share title style and position at both phone sizes
+00:01 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: 1 occupied Journeys keep the same title as the empty tab
+00:01 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: 2 occupied Journeys keep the same title as the empty tab
+00:01 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: 3 occupied Journeys keep the same title as the empty tab
+00:01 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: Guardian Circle reuses its working preview, sends locally and returns by edge swipe
+00:02 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: empty request Circle has fictional Current names, not new Journeys
+00:02 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: Guardian Circle returns to its Guardian owner with the shared interactive left-edge gesture
+00:02 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: LOCK 20 Circle writing follows seeker
+00:02 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: LOCK 20 Circle writing follows guardian_one
+00:02 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: LOCK 20 Circle writing follows guardian_basic
+00:03 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: LOCK 20 refuses a send captured before the role switched
+00:03 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: revocation followed by restored authorization cannot publish a delayed Circle send
+00:03 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: account A to B to A withdraws the Circle and retained local send
+00:03 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: all Seeker page controls omit icon comparisons and retain canonical Couple navigation
+00:03 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: developer revocation closes the shell rather than restoring old icon choices
+00:04 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: replacing the Circle owner guard denies instead of adopting it
+00:04 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: legacy supplied Circle canSend false remains read-only
+00:04 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/request_shell_titles_circle_test.dart: (tearDownAll)
+00:04 +17: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line104_own_photo_test.dart
+00:05 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line104_own_photo_test.dart: (setUpAll)
+00:05 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line104_own_photo_test.dart: empty photo one uses the shared placeholder on Seeker and Guardian routes
+00:06 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line104_own_photo_test.dart: promoting photo two updates photo one across the same Founder session
+00:08 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line104_own_photo_test.dart: (tearDownAll)
+00:08 +19: All tests passed!

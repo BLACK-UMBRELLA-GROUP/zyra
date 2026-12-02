@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T10:13:53.802583+00:00",
+  "status": "PASS",
+  "source_scope": "One existing test file; no production changes",
+  "file": "SOURCE/test/guardian_circle_topic_options_test.dart",
+  "sha256": "557ae8276e5445ed6ede512bb902c698be1c4493cd14a0a34e5125f354a12a6a",
+  "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=1 test/guardian_circle_topic_options_test.dart",
+  "passed": 64,
+  "failed": 0,
+  "new_skips": 0,
+  "duration_seconds": 6,
+  "test_templates_retained": 40,
+  "retention": "CASE_RETENTION.json proves all changes equal six declared route-only replacements and contains separate helper/test-body diffs. All main code before the actual Guardian shell case is byte-identical. Inner Circle, topic, draft, privacy, Basic, owner/caller/developer/account ABA, pending-send, compact keyboard and geometry assertions remain unchanged.",
+  "route": "Guardian Circle now opens from guardian_seekers_chat on the Seekers root; one Back returns to that root. Seeker entry is unchanged.",
+  "production_changes": false,
+  "threshold_changes": false,
+  "git_writes": false
+}

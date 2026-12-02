@@ -1,0 +1,72 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: interior comparisons preserve the actual scrolled transcript and editable selection
+00:00 +1: discuss control current for Seeker preserves the same chat
+00:00 +2: discuss control current for Guardian preserves the same chat
+00:01 +3: floating transcript fills the viewport and clears the final receipt for Seeker with keyboard closed
+Circle floating end pixels/max/after: [2051.2363636363634/2259.6000000000013/208.36363636363785, 2259.6000000000013/2259.6000000000013/0.0]
+00:01 +4: floating transcript fills the viewport and clears the final receipt for Seeker with keyboard open
+Circle floating end pixels/max/after: [2215.7999999999997/2559.6000000000013/343.80000000000155, 2559.6000000000013/2559.6000000000013/0.0]
+00:01 +5: empty Circle keeps its full viewport with an overlaid launcher for Seeker
+00:01 +6: floating transcript fills the viewport and clears the final receipt for Guardian with keyboard closed
+Circle floating end pixels/max/after: [2051.2363636363634/2259.6000000000013/208.36363636363785, 2259.6000000000013/2259.6000000000013/0.0]
+00:01 +7: floating transcript fills the viewport and clears the final receipt for Guardian with keyboard open
+Circle floating end pixels/max/after: [2215.7999999999997/2559.6000000000013/343.80000000000155, 2559.6000000000013/2559.6000000000013/0.0]
+00:01 +8: empty Circle keeps its full viewport with an overlaid launcher for Guardian
+00:01 +9: Circle keeps unverified Guardian initials and uses the Seeker silhouette
+00:01 +10: busy discuss control current and retained chooser keep the pending message
+00:01 +11: embedded discuss control current supports compact keyboard and long draft
+00:02 +12: discuss control current is absent for read-only access
+00:02 +13: discuss control current fits compact double text and keyboard
+00:02 +14: current selects a Current topic and uses the one shared local chat
+00:02 +15: current Basic remains read-only despite topics and paid-looking participants
+00:02 +16: the no-options Circle preserves its admitted legacy context contract
+00:02 +17: legacy pending person initials use the shared quiet halo without changing their context
+00:02 +18: Past picker searches names and dates without opening old Journey routes
+00:02 +19: pending Journey stays in the composer through cancellation and empty Send and can be removed without posting
+00:03 +20: a pending send does not publish after a brief visibility cover and return
+00:03 +21: a captured pending Journey sends with the original body while busy removal is denied and a newer draft survives
+00:03 +22: closing the Journey-only picker retains the pending chip until Remove Journey and leaves ordinary chat untagged
+00:03 +23: reselecting the current interior preserves draft, local history and selected topic in the same Circle
+00:03 +24: Guardian sender uses the same locally selected topic without acquiring Seeker authority
+00:03 +25: live-looking namespace disables comparison without granting history or revoking valid chat
+00:03 +26: missing end date disables comparison without granting history or revoking valid chat
+00:03 +27: current kind disables comparison without granting history or revoking valid chat
+00:03 +28: duplicate detached ID disables comparison without granting history or revoking valid chat
+00:03 +29: foreground cover temporarily denies retained callbacks without destroying owned draft or history
+00:03 +30: a covered open picker cannot select through a retained row callback
+00:03 +31: caller withdrawal is terminal across ABA for retained topic and send callbacks
+00:03 +32: developer withdrawal is terminal across ABA for retained topic and send callbacks
+00:04 +33: account withdrawal is terminal across ABA for retained topic and send callbacks
+00:04 +34: pending tagged send is denied after owner withdrawal even if restored before publication
+00:04 +35: replacing captured data withdraws the Circle rather than retargeting its authority
+00:04 +36: replacing captured guard withdraws the Circle rather than retargeting its authority
+00:04 +37: replacing captured design withdraws the Circle rather than retargeting its authority
+00:04 +38: replacing captured past withdraws the Circle rather than retargeting its authority
+00:04 +39: replacing captured foreground withdraws the Circle rather than retargeting its authority
+00:04 +40: replacing captured visibility withdraws the Circle rather than retargeting its authority
+00:04 +41: replacing captured role withdraws the Circle rather than retargeting its authority
+00:04 +42: replacing captured seeker withdraws the Circle rather than retargeting its authority
+00:04 +43: disposed owner callbacks cannot resurrect the removed Circle
+00:04 +44: raw preview props cannot create developer admission or a topic-enabled composer
+00:04 +45: topic options without supplied data preserve the unadmitted Circle boundary
+00:04 +46: topic options without supplied data preserve the admitted legacy Circle boundary
+00:04 +47: a live-mode flag with supplied synthetic data and topics denies rather than starting member messaging
+00:04 +48: adding a new presentation owner cannot retarget a retained legacy context or send
+00:04 +49: busy Topic bar and retained choose callback cannot interrupt or drop the tagged message
+00:04 +50: a fixed popup covers chat callbacks until dismissed
+00:04 +51: current remains reachable at 320 wide and 200 percent text
+00:04 +52: actual protected shell offers the Current Circle interior and preserves the mounted shared chat
+00:04 +53: actual Main Guardian shell admits one linked Circle and Past without consent
+00:05 +54: Seeker parent owns the admitted Topics view and its Back destination
+00:05 +55: Seeker unrelated parent tabs do not expose Journey discussion options
+00:05 +56: Seeker parent authorization ABA refuses the retained topic-design callback
+00:05 +57: Seeker parent tab ABA refuses the retained Topics actions
+00:05 +58: Seeker parent role ABA refuses the retained Topics actions
+00:06 +59: Guardian parent owns the admitted Topics view and its Back destination
+00:06 +60: Guardian unrelated parent tabs do not expose Journey discussion options
+00:06 +61: Guardian parent authorization ABA refuses the retained topic-design callback
+00:06 +62: Guardian parent tab ABA refuses the retained Topics actions
+00:06 +63: Guardian parent role ABA refuses the retained Topics actions
+00:06 +64: (tearDownAll)
+00:06 +64: All tests passed!

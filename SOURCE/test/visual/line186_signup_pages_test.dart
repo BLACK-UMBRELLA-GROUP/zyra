@@ -16,6 +16,7 @@ import 'package:zyra/theme/zyra_text.dart';
 import 'baseline_capture_support.dart';
 
 const _capture = bool.fromEnvironment('ZYRA_LINE186_CAPTURE');
+const _nameCaptureOnly = bool.fromEnvironment('ZYRA_LINE186_NAME_CAPTURE_ONLY');
 const _evidence = '../PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/signup';
 Finder _key(String key) => find.byKey(ValueKey(key));
 
@@ -70,7 +71,7 @@ void main() {
     String name,
     Map<String, Object?> measurements,
   ) async {
-    if (!_capture) return;
+    if (!_capture || (_nameCaptureOnly && !name.startsWith('dr21'))) return;
     final boundary = tester.renderObject<RenderRepaintBoundary>(
       _key('zyra-founder-baseline-boundary'),
     );
@@ -132,6 +133,8 @@ void main() {
         addTearDown(c.dispose);
         c.setStep(ZyraSignupStep.name);
         final h = await mount(tester, c, size: size, scale: scale);
+        expect(find.text('0/30'), findsOneWidget);
+        expect(find.text('0/40'), findsOneWidget);
         final nameTop = tester.getTopLeft(find.text('Your name')).dy;
         final card = find
             .ancestor(

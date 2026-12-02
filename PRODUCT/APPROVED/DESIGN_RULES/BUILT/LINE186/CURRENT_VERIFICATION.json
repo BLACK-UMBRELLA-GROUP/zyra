@@ -1,9 +1,9 @@
 {
   "files": 34,
-  "current_pass": 513,
+  "current_pass": 514,
   "existing_skip": 9,
   "remaining_fail": 0,
-  "basis": "512 passing+9 existing skipped cases in34-file scoped run, plus corrected muted-arrival case passing in20-case replay and final35-case capture suite. All current cases covered; counts deduplicated.",
+  "basis": "Latest per-case focused coverage: prior513PASS+9existingSKIP across34files, plus oneQ263both-role counter case. Q263three-file run30PASS; originalDOBtail and otherfive-left fields retained. Finalcountercaptures verified separately. No current failed case.",
   "history": "FOCUSED_RESULTS.json records the initial new fixture checkpoint assertion failure; exact expected keys preserved, fixed through real selection, no skipped or weakened assertion.",
   "final_captures": {
     "files": 4,
@@ -25,5 +25,12 @@
     ],
     "unchanged_retained_pixels": true
   },
-  "hosted": "PENDING exact scoped-source push"
+  "hosted": "PENDING exact scoped-source push",
+  "Q263": {
+    "status": "ANSWERED",
+    "followup_pass": 30,
+    "followup_fail": 0,
+    "Welcome_back": "waitsC0; no route/step/control/admission change",
+    "threshold": "onlysignupYourNamefrom0; limits30/40 andotherfive-left fields unchanged"
+  }
 }

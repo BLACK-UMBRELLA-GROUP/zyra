@@ -2,8 +2,8 @@
   {
     "path": "README.md",
     "before_sha256": "e5d615f15c074f91623e065e426cad426b884100a5cfba449f20dd4432f43f85",
-    "sha256": "abcde84babf8da2d32632e089a71285bf1b6254deb3747629b65718f1f9e935f",
-    "bytes": 25245
+    "sha256": "77df1a598378c2429e17f6be7d012ee2c9df6e098b43e91da924a54712866187",
+    "bytes": 25278
   },
   {
     "path": "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart",
@@ -68,8 +68,8 @@
   {
     "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
     "before_sha256": "ac43a89d77240732b88df34b63d44e5745a116e1b4b22d1b3ec2b452dd9f795b",
-    "sha256": "480f61b7c70a8b10ffc877e82b9f89bb0acc2780676017e7df1620e05f764087",
-    "bytes": 63505
+    "sha256": "9fd37a93ee142497ec86ddd6fac7a82956729084ea88ee2e8d037ad213e2bd59",
+    "bytes": 63656
   },
   {
     "path": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
@@ -114,10 +114,40 @@
     "bytes": 17767
   },
   {
+    "path": "SOURCE/test/guardian_circle_close_integration_test.dart",
+    "before_sha256": "b99e7922da102dbdfa159f29519c5268c2920b3ebdd3fdad4fb5eb0052d329f4",
+    "sha256": "836a48803f24b7dbff06997844a452c055957c3398222773a723b0feb68faaaf",
+    "bytes": 27708
+  },
+  {
+    "path": "SOURCE/test/guardian_circle_topic_options_test.dart",
+    "before_sha256": "9c62e273d86eea3a617cd74c1c0770dabd0990191f9bad5b0ca2df8d8896104e",
+    "sha256": "557ae8276e5445ed6ede512bb902c698be1c4493cd14a0a34e5125f354a12a6a",
+    "bytes": 84674
+  },
+  {
     "path": "SOURCE/test/line121_signup_preview_widget_test.dart",
     "before_sha256": "0554c0f60bdeabf79e28ffcd87743cbe703931ac7915a67009bc257a787bb567",
-    "sha256": "081abb8411fb0a0d589fc86f1199c45288206a8fb00cd5bf5e4f30d4ae2bf00e",
-    "bytes": 19998
+    "sha256": "d59f1565aa21e2d60e62acb6978d516078116dc01bbf3411c2071522f59aeeec",
+    "bytes": 21449
+  },
+  {
+    "path": "SOURCE/test/lock15_quick_access_and_swipe_test.dart",
+    "before_sha256": "ba561c2f37e201234342703aee4b79753e38f28326c46d65d33e2151ed0d2628",
+    "sha256": "ef9b67137769b398ae9c1f476fd0fe5a36cbe19d34669653b3e41cf7cf7eb6e3",
+    "bytes": 19865
+  },
+  {
+    "path": "SOURCE/test/one_journey_back_button_preview_test.dart",
+    "before_sha256": "b5402103eb2c326c6f35f3ec0265d1834057f66cca9b1c1cfcc91670fde8f4c5",
+    "sha256": "10880f101cb95c02bc417a2a79a8395364c0fb4bcb12cfb9bd348b2925792e58",
+    "bytes": 39651
+  },
+  {
+    "path": "SOURCE/test/request_shell_titles_circle_test.dart",
+    "before_sha256": "d6eff2f09a51ff8d34df5024b0d7e8f593f540005bf29b38bb31881c788c0a8a",
+    "sha256": "5d3099d25c4e035a5c819cb5e98784258f1d5121d110b7f3c787154ac6d4ca47",
+    "bytes": 24433
   },
   {
     "path": "SOURCE/test/retained_account_routes_test.dart",
@@ -168,6 +198,24 @@
     "bytes": 24806
   },
   {
+    "path": "SOURCE/test/visual/line104_own_photo_test.dart",
+    "before_sha256": "02e554f6b993fdc60f96b42413c1ef61abab312b7430e7f1b6f29c23ce07e881",
+    "sha256": "c2296aab4cbed22716b30f46142b01702d39ac646ae3d82bb2bb78623e43d00d",
+    "bytes": 10135
+  },
+  {
+    "path": "SOURCE/test/visual/line114_card_surface_visual_test.dart",
+    "before_sha256": "c76834c6a9525e88587e44c17aa4d742d663aec52ecbaa85e94389eefdfed985",
+    "sha256": "d5799a8f295f2db93dcd82b99c600c53a7378781dde7f4f3659c5b5776bd4bee",
+    "bytes": 5005
+  },
+  {
+    "path": "SOURCE/test/visual/line126_remaining_routes_test.dart",
+    "before_sha256": "e537b752310751df32f01b824372031dba1f8aa6d7483e828e74c15d9c1414b4",
+    "sha256": "17b5e057aab0dbd0e332eb96c4774ec60a4b73eb3ead43d36d7b8de307f439d7",
+    "bytes": 34077
+  },
+  {
     "path": "SOURCE/test/visual/line156_guardian_cards_circle_test.dart",
     "before_sha256": "8de797af878c1c26d2fe18edc10e88c596bb2d71c3f6f91c506940308a4543d1",
     "sha256": "f8cc5a1ab2ce826069a0f43dc78c3759409cfcb6db7b67752c69a8c5ce7974bd",
@@ -206,8 +254,14 @@
   {
     "path": "SOURCE/test/visual/line186_signup_pages_test.dart",
     "before_sha256": null,
-    "sha256": "e148bee02265d7a2c4d4699db9764d5e2e542e978ee73c88c50f6b2b942fa6e0",
-    "bytes": 11069
+    "sha256": "967ff68ad3aaedbcb3c6f3aa7e42418ea2d9ca0133aa3f628d7dbd5804c1bb0a",
+    "bytes": 11302
+  },
+  {
+    "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+    "before_sha256": "0e636f6000730b1dc2e001b994ac3081d789d2970dadedffcc81695c4dc1b3a9",
+    "sha256": "02ca4ca371b841fdbe26ebc5da42b4d9196fab4e1529aa12f2caf8f6c6f8c8a0",
+    "bytes": 28192
   },
   {
     "path": "SOURCE/test/visual/line92_preference_quick_check_test.dart",
@@ -244,6 +298,18 @@
     "before_sha256": "5fabf2cc42c24c5fabd6a6732dd63854078715e0ca3f8ec31c9bd4aef26eac6b",
     "sha256": "e68963d18d8e9742b7fd51d4d082a4a8a1d0812b4fdda06e1e48a8bc906991d8",
     "bytes": 10680
+  },
+  {
+    "path": "SOURCE/test/visual/zyra_visual_regression_test.dart",
+    "before_sha256": "a95b7925eb2f8ab6e8c3c895bbbc7bfee1fd012cb67d2556c60536cdfab8fb74",
+    "sha256": "c72847e0edd26a8e4f632a232e6cc14a659f939cee78215806bb8607674fd142",
+    "bytes": 58869
+  },
+  {
+    "path": "SOURCE/test/zyra_clearer_text_monogram_opacity_test.dart",
+    "before_sha256": "14a37f0f2bcd5a1e50734839e53886666d5307067203f9381ed7925e6b6eff1e",
+    "sha256": "712ced25e93331b5789c9c0e7d6d5776d644dd7c44d06e9badc6121e42f90d58",
+    "bytes": 7838
   },
   {
     "path": "SYSTEM/tools/ui_gate/BASELINES/manifest.json",
