@@ -1,0 +1,691 @@
+{
+  "line": 168,
+  "slice": "T02",
+  "brief": "DOC-ZYRA-0545",
+  "oa": "OA-ZYRA-316",
+  "status": "BUILT",
+  "live": false,
+  "timestamp_utc": "2026-12-02T11:52:36.511281+00:00",
+  "authority": "GO; Q254/Q261 answered by Fable 2026-12-02 08:40 UTC; current brief rule11",
+  "base": "c14f1bda8dd81c6cad4faa92e14eb7ba3819707b",
+  "published_source": "920028f94e1325b548c4aae42a6cbfaff5083f5e",
+  "published_historic_receipt": "dfee63217106f926e6f99cb70adbf6bd892e6fc0",
+  "ancestry_verified": {
+    "bedbe9c6": "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
+    "920028f9": "920028f94e1325b548c4aae42a6cbfaff5083f5e",
+    "dfee6321": "dfee63217106f926e6f99cb70adbf6bd892e6fc0",
+    "6345374f": "6345374ff004989041a2fc6b19ce5de791c41edb",
+    "275a7a04": "275a7a041905e4b4e4b9003c86a91036e2075156",
+    "6f7eded5": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a"
+  },
+  "historic_proof": {
+    "cases": 99,
+    "passed": 99,
+    "skipped": 0,
+    "failed": 0,
+    "declarations": 68,
+    "planned": 13,
+    "old_only_moved": 29,
+    "mixed_retained_whole": 41,
+    "old_only_fixture_exempt": 16,
+    "mixed_split": 0,
+    "basis": "Immutable original local baseline/final exact names, outcomes, declarations, body and setup proof; not a current-base replay"
+  },
+  "per_file": [
+    {
+      "file": "SOURCE/test/browse_more_actions_haptics_test.dart",
+      "sibling": "SOURCE/test/browse_more_actions_haptics_old_app_test.dart",
+      "declarations_before": 5,
+      "declarations_after": 5,
+      "runtime_before": 5,
+      "runtime_after": 5,
+      "planned": 2,
+      "old_moved": 3,
+      "mixed_retained": 0,
+      "fixture_left": 0,
+      "exact_runtime_parity": true,
+      "paths": {
+        "SOURCE/test/browse_more_actions_haptics_test.dart": {
+          "source_blob": "b90abe5090df859bbca639bdfcc504f288ecd540",
+          "current_blob": "b90abe5090df859bbca639bdfcc504f288ecd540",
+          "source_sha256": "175e5217f401f7800baaf2a475865553ce506a1c448ad7648e53960f9e6380a4",
+          "current_sha256": "175e5217f401f7800baaf2a475865553ce506a1c448ad7648e53960f9e6380a4"
+        },
+        "SOURCE/test/browse_more_actions_haptics_old_app_test.dart": {
+          "source_blob": "88b85b720324ae273f98db5fa8b1f6b1b80572ec",
+          "current_blob": "88b85b720324ae273f98db5fa8b1f6b1b80572ec",
+          "source_sha256": "62134d428cda59e5f8fd7a332dcdca8be201ccb8b3e0a3379be63692c81f4d7e",
+          "current_sha256": "62134d428cda59e5f8fd7a332dcdca8be201ccb8b3e0a3379be63692c81f4d7e"
+        }
+      }
+    },
+    {
+      "file": "SOURCE/test/browse_truth_test.dart",
+      "sibling": null,
+      "declarations_before": 4,
+      "declarations_after": 4,
+      "runtime_before": 11,
+      "runtime_after": 11,
+      "planned": 3,
+      "old_moved": 0,
+      "mixed_retained": 2,
+      "fixture_left": 6,
+      "exact_runtime_parity": true,
+      "paths": {
+        "SOURCE/test/browse_truth_test.dart": {
+          "source_blob": "3dc5930ba5b32166f886e0c248649af150a07854",
+          "current_blob": "3dc5930ba5b32166f886e0c248649af150a07854",
+          "source_sha256": "ca0430b717ccc3dec4c6cc1027f8d44409230405e73ce23ed19863f91a5208e4",
+          "current_sha256": "ca0430b717ccc3dec4c6cc1027f8d44409230405e73ce23ed19863f91a5208e4"
+        }
+      }
+    },
+    {
+      "file": "SOURCE/test/chapter2_photo_opening_owner_test.dart",
+      "sibling": null,
+      "declarations_before": 1,
+      "declarations_after": 1,
+      "runtime_before": 19,
+      "runtime_after": 19,
+      "planned": 0,
+      "old_moved": 0,
+      "mixed_retained": 9,
+      "fixture_left": 10,
+      "exact_runtime_parity": true,
+      "paths": {
+        "SOURCE/test/chapter2_photo_opening_owner_test.dart": {
+          "source_blob": "708e9ba46f4aca4c692056981c4b071ce599fe32",
+          "current_blob": "708e9ba46f4aca4c692056981c4b071ce599fe32",
+          "source_sha256": "102d34305c6997daff5261d2cd24d4c52b8a1afe417f65e4ef372689c153b394",
+          "current_sha256": "102d34305c6997daff5261d2cd24d4c52b8a1afe417f65e4ef372689c153b394"
+        }
+      }
+    },
+    {
+      "file": "SOURCE/test/compatibility_product_consolidation_test.dart",
+      "sibling": "SOURCE/test/compatibility_product_consolidation_old_app_test.dart",
+      "declarations_before": 5,
+      "declarations_after": 5,
+      "runtime_before": 5,
+      "runtime_after": 5,
+      "planned": 3,
+      "old_moved": 2,
+      "mixed_retained": 0,
+      "fixture_left": 0,
+      "exact_runtime_parity": true,
+      "paths": {
+        "SOURCE/test/compatibility_product_consolidation_test.dart": {
+          "source_blob": "aa4b9581e72a7bfb846fec77e50637126be68b38",
+          "current_blob": "aa4b9581e72a7bfb846fec77e50637126be68b38",
+          "source_sha256": "84503c913fd98ac8eb2ae79ff3f080ab115758aa0426a2b22346fc8dd2daae9b",
+          "current_sha256": "84503c913fd98ac8eb2ae79ff3f080ab115758aa0426a2b22346fc8dd2daae9b"
+        },
+        "SOURCE/test/compatibility_product_consolidation_old_app_test.dart": {
+          "source_blob": "243c2db09701368ddface191a8bcc36c9b2e5078",
+          "current_blob": "243c2db09701368ddface191a8bcc36c9b2e5078",
+          "source_sha256": "083b3cd81e31f673ca39d1a34ee306c04c655d676a4987e943a3359b10180616",
+          "current_sha256": "083b3cd81e31f673ca39d1a34ee306c04c655d676a4987e943a3359b10180616"
+        }
+      }
+    },
+    {
+      "file": "SOURCE/test/compatibility_route_toggle_test.dart",
+      "sibling": null,
+      "declarations_before": 18,
+      "declarations_after": 18,
+      "runtime_before": 20,
+      "runtime_after": 20,
+      "planned": 0,
+      "old_moved": 0,
+      "mixed_retained": 20,
+      "fixture_left": 0,
+      "exact_runtime_parity": true,
+      "paths": {
+        "SOURCE/test/compatibility_route_toggle_test.dart": {
+          "source_blob": "e6b688c067db255589c45041ebeaac734348d63c",
+          "current_blob": "7d1de8a4962c892b7e9c272ee4b87620c00d64d3",
+          "source_sha256": "884d77649727e08172bccb1ecac15ba5f011306d44fb4be762a7ab2cb9a82652",
+          "current_sha256": "af2a2ce630a2c2264e8c4c37efe135c471ee90c771269da08e1e9f05c6d82b4c"
+        }
+      }
+    },
+    {
+      "file": "SOURCE/test/connections_design_defaults_test.dart",
+      "sibling": "SOURCE/test/connections_design_defaults_old_app_test.dart",
+      "declarations_before": 23,
+      "declarations_after": 23,
+      "runtime_before": 23,
+      "runtime_after": 23,
+      "planned": 1,
+      "old_moved": 20,
+      "mixed_retained": 2,
+      "fixture_left": 0,
+      "exact_runtime_parity": true,
+      "paths": {
+        "SOURCE/test/connections_design_defaults_test.dart": {
+          "source_blob": "065b1d1810b012a4a7626ccf86fb50178d3db4c3",
+          "current_blob": "065b1d1810b012a4a7626ccf86fb50178d3db4c3",
+          "source_sha256": "ae2a85ec4e4dce5ebf4e310790e94c1fb5a3ade3cefc92b1954db9d5de7c9a0b",
+          "current_sha256": "ae2a85ec4e4dce5ebf4e310790e94c1fb5a3ade3cefc92b1954db9d5de7c9a0b"
+        },
+        "SOURCE/test/connections_design_defaults_old_app_test.dart": {
+          "source_blob": "0c0b0b009c1f05ed3344aa76156d22b7e8058ab2",
+          "current_blob": "0c0b0b009c1f05ed3344aa76156d22b7e8058ab2",
+          "source_sha256": "f51f5b6d0ce727919c2b70354d679b42d02dc0e2c4442787e43b68cb3c359ecd",
+          "current_sha256": "f51f5b6d0ce727919c2b70354d679b42d02dc0e2c4442787e43b68cb3c359ecd"
+        }
+      }
+    },
+    {
+      "file": "SOURCE/test/dashboard_landing_and_surface_persistence_test.dart",
+      "sibling": null,
+      "declarations_before": 5,
+      "declarations_after": 5,
+      "runtime_before": 5,
+      "runtime_after": 5,
+      "planned": 4,
+      "old_moved": 0,
+      "mixed_retained": 1,
+      "fixture_left": 0,
+      "exact_runtime_parity": true,
+      "paths": {
+        "SOURCE/test/dashboard_landing_and_surface_persistence_test.dart": {
+          "source_blob": "31938ff5ba004b4e48312f8a80bb1e09d439ba13",
+          "current_blob": "31938ff5ba004b4e48312f8a80bb1e09d439ba13",
+          "source_sha256": "2838baf4b08223c90d6e68120dd467d33bf115a9eea818dea6f454cf8d492ad7",
+          "current_sha256": "2838baf4b08223c90d6e68120dd467d33bf115a9eea818dea6f454cf8d492ad7"
+        }
+      }
+    },
+    {
+      "file": "SOURCE/test/deferred_onboarding_preview_safety_test.dart",
+      "sibling": "SOURCE/test/deferred_onboarding_preview_safety_old_app_test.dart",
+      "declarations_before": 7,
+      "declarations_after": 7,
+      "runtime_before": 11,
+      "runtime_after": 11,
+      "planned": 0,
+      "old_moved": 4,
+      "mixed_retained": 7,
+      "fixture_left": 0,
+      "exact_runtime_parity": true,
+      "paths": {
+        "SOURCE/test/deferred_onboarding_preview_safety_test.dart": {
+          "source_blob": "2b2c8a07a2734793a1aba3a32be3a6dd443a2ce4",
+          "current_blob": "2b2c8a07a2734793a1aba3a32be3a6dd443a2ce4",
+          "source_sha256": "584e1cc2b184aedb059313ab0c058e052d3d55d0e0956fc8f6888c40392c003a",
+          "current_sha256": "584e1cc2b184aedb059313ab0c058e052d3d55d0e0956fc8f6888c40392c003a"
+        },
+        "SOURCE/test/deferred_onboarding_preview_safety_old_app_test.dart": {
+          "source_blob": "ef7fb44bc10f3cc2552e456e4684db66222699ab",
+          "current_blob": "ef7fb44bc10f3cc2552e456e4684db66222699ab",
+          "source_sha256": "208349972e436fb04a752f7a3220561fa75b764ab6b26b81ec4abaa3d1d77cd5",
+          "current_sha256": "208349972e436fb04a752f7a3220561fa75b764ab6b26b81ec4abaa3d1d77cd5"
+        }
+      }
+    }
+  ],
+  "exemptions": [
+    {
+      "file": "SOURCE/test/browse_truth_test.dart",
+      "status": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "old_only_cases": [
+        "failed Browse read shows retry, not all caught up; empty retry is truthful",
+        "a throwing Browse source also leaves a visible retry",
+        "an older in-flight deck cannot overwrite a newer refresh",
+        "account replacement discards pending candidates",
+        "personal-hide unknown state controls real deck",
+        "personal-hide confirmed state controls real deck"
+      ],
+      "shared_names": [
+        "mode",
+        "previousDatabaseFactory",
+        "messenger",
+        "pathProvider",
+        "cacheDatabase",
+        "setUpAll/tearDownAll",
+        "setUp/tearDown",
+        "session",
+        "flush",
+        "browseTest",
+        "viewport loop",
+        "unavailable loop"
+      ],
+      "legitimate_old_imports": [
+        "package:zyra/screens/browse/browse_screen.dart"
+      ],
+      "current_sha256": "ca0430b717ccc3dec4c6cc1027f8d44409230405e73ce23ed19863f91a5208e4"
+    },
+    {
+      "file": "SOURCE/test/chapter2_photo_opening_owner_test.dart",
+      "status": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "old_only_cases": [
+        "picker cannot open crop or upload after replacement",
+        "picker cannot open crop or upload after account ABA",
+        "picker cannot open crop or upload after SDK ABA",
+        "picker completion under a cover never pushes crop and releases owned busy state",
+        "covered and disposed Add callbacks cannot invoke the picker",
+        "same-key mode ABA cannot release an older picker",
+        "same-key gender ABA cannot release an older picker",
+        "protected authority ABA never converts pending photo selection to live mode",
+        "protected preview session ABA never converts pending photo selection to live mode",
+        "existing six-photo Chapter2 ceiling is unchanged"
+      ],
+      "shared_names": [
+        "_a",
+        "_b",
+        "_host",
+        "_flow",
+        "_cover",
+        "_deadline",
+        "_pixels",
+        "_sessionJson",
+        "_session",
+        "_MemoryPicker",
+        "_NoImageNetwork",
+        "_Backend",
+        "_flush",
+        "_until",
+        "_operation",
+        "_add",
+        "originalPicker",
+        "previousHttp",
+        "imageNetwork",
+        "pickers",
+        "backend",
+        "navigation",
+        "app",
+        "picker",
+        "mount",
+        "crop",
+        "change",
+        "photoTest",
+        "setUpAll/tearDownAll",
+        "setUp/tearDown",
+        "kind loop"
+      ],
+      "legitimate_old_imports": [
+        "package:zyra/screens/onboarding/chapter2_flow.dart"
+      ],
+      "current_sha256": "102d34305c6997daff5261d2cd24d4c52b8a1afe417f65e4ef372689c153b394"
+    }
+  ],
+  "exemption_disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE; retain legitimate old imports for R after cutover. No fixture extraction or renewed question.",
+  "four_intact_suite_hashes": [
+    {
+      "path": "SOURCE/test/browse_truth_test.dart",
+      "sha256": "ca0430b717ccc3dec4c6cc1027f8d44409230405e73ce23ed19863f91a5208e4",
+      "verified_revisions": [
+        "bedbe9c6",
+        "920028f9",
+        "6345374f",
+        "6f7eded5",
+        "c14f1bda8dd81c6cad4faa92e14eb7ba3819707b"
+      ]
+    },
+    {
+      "path": "SOURCE/test/chapter2_photo_opening_owner_test.dart",
+      "sha256": "102d34305c6997daff5261d2cd24d4c52b8a1afe417f65e4ef372689c153b394",
+      "verified_revisions": [
+        "bedbe9c6",
+        "920028f9",
+        "6345374f",
+        "6f7eded5",
+        "c14f1bda8dd81c6cad4faa92e14eb7ba3819707b"
+      ]
+    },
+    {
+      "path": "SOURCE/test/dev_onboarding_home_integration_test.dart",
+      "sha256": "2502d3205e3d4d0099dbf941484e03c9d2cd4a1c845298bf8c4ee74c42119dbd",
+      "verified_revisions": [
+        "bedbe9c6",
+        "920028f9",
+        "6345374f",
+        "6f7eded5",
+        "c14f1bda8dd81c6cad4faa92e14eb7ba3819707b"
+      ]
+    },
+    {
+      "path": "SOURCE/test/dev_signup_toggle_options_test.dart",
+      "sha256": "fe69367761aabda4954ef3805a20df0979f9931ec74ef2134b64bee1f0b2576a",
+      "verified_revisions": [
+        "bedbe9c6",
+        "920028f9",
+        "6345374f",
+        "6f7eded5",
+        "c14f1bda8dd81c6cad4faa92e14eb7ba3819707b"
+      ]
+    }
+  ],
+  "immutable_receipts": [
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE168/CHECKS.json",
+      "sha256": "fa640224c0d4d86d7a4115a60b7b4967dac69f9ae8207f4aa12de7ee4146ef51"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE168/CASE_PROOF.json",
+      "sha256": "d3b0ec7d592f5fc3d3b772bf2a2b623514680495890cb8537d43ae67e53bfa3f"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE168/BUILD.json",
+      "sha256": "01bd7e611b715bc2379fef6d37257c66646cb602338d245008462f220e16c3da"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE169/CHECKS.json",
+      "sha256": "f03f942064aa318ecda776a399a4fb24f5eecce22a5ccaef554781bceca82ba3"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE169/CASE_PROOF.json",
+      "sha256": "3773ed36531554023fdbab6ddbf91b0810526c0e9433db2344e2e640f232aa60"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE169/BUILD.json",
+      "sha256": "e51f6461de713c1cd4234ce2d2eb610397c40c1609b98f6e5866507652e164a0"
+    }
+  ],
+  "subsequent_drift": {
+    "only_T02_changed_path": "SOURCE/test/compatibility_route_toggle_test.dart",
+    "accepted_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "change": "Guardian-detail viewport reveal and ancestor hit correction; preserved without alteration",
+    "T03_nine_paths_unchanged": true
+  },
+  "historic_required_ci": {
+    "run_id": 46786199500,
+    "head_sha": "920028f94e1325b548c4aae42a6cbfaff5083f5e",
+    "event": "push",
+    "required_jobs": [
+      {
+        "id": 143137236063,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143137613034,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "all_required_green": true,
+    "report_audits": "Existing report-only full-text jobs are separate and may still run. No whole-workflow-complete claim.",
+    "scope_mode": "selected",
+    "expected_total": 44,
+    "passed": 44,
+    "skipped": 0,
+    "failed": 0,
+    "actual_selection": [
+      "test/browse_more_actions_haptics_old_app_test.dart",
+      "test/browse_more_actions_haptics_test.dart",
+      "test/compatibility_product_consolidation_old_app_test.dart",
+      "test/compatibility_product_consolidation_test.dart",
+      "test/connections_design_defaults_old_app_test.dart",
+      "test/connections_design_defaults_test.dart",
+      "test/deferred_onboarding_preview_safety_old_app_test.dart",
+      "test/deferred_onboarding_preview_safety_test.dart"
+    ],
+    "suite_count": 8,
+    "shard_count": 1,
+    "log_sha256": "09157cd5c26f393b9b18a67cef5fe97d36c1d3bf05caf8166ca4e17eec8248f1",
+    "analyzer_issues": 0,
+    "historical_comparison": "Prior E6 broader565-suite selection is corroboration only; exact44 affected names/outcomes from local baseline/final JSON. Hosted expanded reporter may omit names."
+  },
+  "historic_live_recheck": {
+    "run_id": 46786199500,
+    "head_sha": "920028f94e1325b548c4aae42a6cbfaff5083f5e",
+    "workflow_conclusion": "cancelled",
+    "jobs": [
+      {
+        "id": 143137235774,
+        "name": "Full text audit (normal-375-4)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137235842,
+        "name": "Full text audit (large-430-3)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137235870,
+        "name": "Full text audit (large-375-2)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137235880,
+        "name": "Full text audit (normal-375-1)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137235900,
+        "name": "Full text audit (normal-430-2)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137235906,
+        "name": "Full text audit (normal-375-3)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137235920,
+        "name": "Full text audit (normal-430-1)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137235956,
+        "name": "Full text audit (normal-430-5)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137236039,
+        "name": "Full text audit (large-375-1)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137236063,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143137236092,
+        "name": "Full text audit (normal-375-2)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137236135,
+        "name": "Full text audit (normal-430-4)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137236147,
+        "name": "Full text audit (large-430-1)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137236191,
+        "name": "Full text audit (normal-430-3)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137236217,
+        "name": "Full text audit (normal-375-5)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137236309,
+        "name": "Full text audit (large-375-3)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137236417,
+        "name": "Full text audit (large-430-5)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137236422,
+        "name": "Full text audit (large-375-4)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137236549,
+        "name": "Full text audit (large-430-4)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137237798,
+        "name": "Full text audit (large-430-2)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 143137613034,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143139811076,
+        "name": "Full text audit (strict union proof)",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ]
+  },
+  "ci_scope_limit": "Required selection/Flutter jobs green. Historic workflow overall cancelled; report-only audit jobs cancelled and strict union proof failed. continue-on-error at workflow lines128/292; no whole-workflow-green claim. Historic expanded logs show18/44 names; exact parity comes from original local JSON.",
+  "manual_full_trigger": {
+    "applies": false,
+    "reason": "Original source changed no manifest, shard, scope, support or workflow; line168 is not172/178/184. Closure adds receipts only."
+  },
+  "current_base_integration": {
+    "base": "c14f1bda8dd81c6cad4faa92e14eb7ba3819707b",
+    "classification": "current-base integration spot check; distinct from immutable historic parity",
+    "exit_code": 0,
+    "suite_count": 12,
+    "cases": 99,
+    "passed": 99,
+    "failed": 0,
+    "skipped": 0,
+    "exact_case_file_name_outcome_skip_parity_with_historic_final": true,
+    "hooks_excluded": 4,
+    "per_file": {
+      "browse_more_actions_haptics_old_app_test.dart": 3,
+      "browse_truth_test.dart": 11,
+      "browse_more_actions_haptics_test.dart": 2,
+      "compatibility_product_consolidation_old_app_test.dart": 2,
+      "chapter2_photo_opening_owner_test.dart": 19,
+      "compatibility_product_consolidation_test.dart": 3,
+      "compatibility_route_toggle_test.dart": 20,
+      "connections_design_defaults_test.dart": 3,
+      "connections_design_defaults_old_app_test.dart": 20,
+      "deferred_onboarding_preview_safety_test.dart": 7,
+      "dashboard_landing_and_surface_persistence_test.dart": 5,
+      "deferred_onboarding_preview_safety_old_app_test.dart": 4
+    },
+    "raw_files": [
+      {
+        "path": "current-base-tests.jsonl",
+        "sha256": "0b43e1420572fa9fc06baaaeaa80993a7cc23a878e1108b3dbe00dd79a8c4f3a"
+      },
+      {
+        "path": "current-base-tests.stderr",
+        "sha256": "e79d957dc156378e662f738d5731d4aea7ee13f9d634b349525a57c30a3c9b39"
+      },
+      {
+        "path": "current-base-analyzer.log",
+        "sha256": "79103a29e75cded7e85d3ce9b7bedf1e194b7099bf1f98dd9351b8179c39a513"
+      }
+    ]
+  },
+  "current_base_analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "exit_code": 0,
+    "issues": 0
+  },
+  "protected_driver_check": {
+    "version": "3.44.2",
+    "pins": 5,
+    "execDenial": "PASS",
+    "nestedExecDenial": "PASS"
+  },
+  "historic_code_size_before": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,597 lines in 683 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "historic_code_size_after": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,659 lines in 687 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "current_base_code_size": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,507 lines in 695 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "size_scope": "Historic T02 app lines unchanged; later accepted design work explains current totals. Closure changes no app/test/golden lines.",
+  "preservation": {
+    "foreign_staged_changes": 506,
+    "foreign_staged_path_records": 521,
+    "rename_pairs": 15,
+    "index_entries_exact_before_receipt": true,
+    "foreign_worktree_files_hashed_exact": 771,
+    "SOURCE_clean": true,
+    "historic_T02_T03_receipts_immutable": true
+  },
+  "scope": {
+    "source_changes": 0,
+    "test_changes": 0,
+    "manifest_changes": 0,
+    "golden_changes": 0,
+    "new_whole_app_checks": 0,
+    "line169_started": false
+  },
+  "public_checks": {
+    "A": {
+      "status": "PASS",
+      "owned_stdin_findings": 0,
+      "precommit_outgoing_findings": 0,
+      "range": "origin/main..HEAD",
+      "review": "Both complete reports inspected as empty arrays; exact closure commit range scanned before push and after push in daily receipt."
+    },
+    "B": {
+      "status": "PASS",
+      "authored_receipt_hits": 0,
+      "inherited_queue_hits": [
+        {
+          "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+          "line": 169,
+          "kind": "money",
+          "sha256": "2ed72c4d09429e75f88da743b4398c2d4af8d3f24bf9f0d886d6904488a23cd1",
+          "review": "Unchanged inherited roadmap wording; exact match to original T02 CHECKS review. Excluded from scoped commit."
+        }
+      ]
+    },
+    "C": "none",
+    "D": "none",
+    "E": "neutral authored wording",
+    "F": "none"
+  },
+  "startup": {
+    "conversation": "new, started11:48 UK",
+    "start_pack_bytes": 25900,
+    "named_reads": "T02 brief/map slice, exact original receipts/tests/current declarations, protected driver, CI selector/workflow, code_size tool",
+    "required_lessons_bytes": 27198
+  },
+  "usage_checkpoint_root_only": {
+    "input_tokens": 1169024,
+    "cached_input_tokens": 1067008,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 9774,
+    "reasoning_output_tokens": 2786,
+    "total_tokens": 1178798
+  },
+  "release": "SOURCE was clean and remained unedited. Owned index released after scoped receipt publication and preservation verification; actual published SHA/time in daily task note. No next line.",
+  "independent_final_review": "PASS before commit: exemptions, immutable hashes, exact historic proof, distinct current-base99 outcomes, analyzer0, CI scope/status limits, size table and3983-byte note independently rechecked"
+}
