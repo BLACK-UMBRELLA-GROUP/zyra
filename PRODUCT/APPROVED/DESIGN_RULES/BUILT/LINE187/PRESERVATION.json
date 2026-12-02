@@ -1,0 +1,17 @@
+{
+  "foreign_staged_changes": 506,
+  "foreign_staged_path_records": 521,
+  "renames": 15,
+  "all_foreign_index_entries_exact": true,
+  "foreign_index_sha256": "d64e3c790358c34abc21c1ecf7ac69bcff6b0c6a942289093b0e38a189aad6c6",
+  "scope": "All index entries excluding the six owned source paths; unchanged against acceptance, including rename pairs. No broad staging, reset/restore/checkout/stash/clean or unrelated mutation.",
+  "source_clean": true,
+  "prior_evidence": "Line185/186 evidence and existing goldens left in place; new captures use separate build/line187.",
+  "prior_evidence_and_pngs_checked": 5301,
+  "inherited_line186_goldens_exact_at_c250": [
+    "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+    "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png"
+  ],
+  "unexpected_drift": [],
+  "comparison_scope": "Previous line186 baseline for older BUILT, REPORTS/EVIDENCE and test PNGs; the two permitted line186 golden updates compared with c250 source."
+}

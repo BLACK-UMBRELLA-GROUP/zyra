@@ -1,0 +1,190 @@
+Waiting for another flutter command to release the startup lock...
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_accessibility_test.dart: (setUpAll)
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_accessibility_test.dart: LOCK10 accessible controls wrap at 320 and scale 1.0; haptic ownership
+00:01 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7FIX 200% footer fits all four cards at width 430.0
+00:02 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_accessibility_test.dart: LOCK10 accessible controls wrap at 320 and scale 2.0; haptic ownership
+00:03 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_accessibility_test.dart: LOCK10 accessible controls wrap at 320 and scale 2.0; haptic ownership
+00:03 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: Overall and band-only areas use the locked presentation
+00:03 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: Overall and band-only areas use the locked presentation
+00:03 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: Overall and band-only areas use the locked presentation
+00:03 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Age choice follows range, slider, any age and Clear live
+00:03 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: absent bands use a neutral state without a sample fallback
+00:03 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Location choice follows country, radius, worldwide and Clear
+00:03 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Location choice follows country, radius, worldwide and Clear
+00:03 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Location choice follows country, radius, worldwide and Clear
+00:03 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: shared Overall has no fictional Guardian or band fallback
+00:03 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Nationality choice counts live selections through add/remove/Clear
+00:05 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: current caller bands use the universal Overall layout without sample identities
+00:05 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Ethnicity choice counts live selections through add/remove/Clear
+00:05 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Ethnicity choice counts live selections through add/remove/Clear
+00:05 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Ethnicity choice counts live selections through add/remove/Clear
+00:05 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Ethnicity choice counts live selections through add/remove/Clear
+00:05 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: locked 0-credit page has no mounted score reader
+00:05 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: locked 0-credit page has no mounted score reader
+00:05 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: locked 0-credit page has no mounted score reader
+00:06 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: locked 0-credit page has no mounted score reader
+00:06 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Age/Location center and heritage starts at top at scale 2.0
+00:06 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Age/Location center and heritage starts at top at scale 2.0
+00:06 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Age/Location center and heritage starts at top at scale 2.0
+00:06 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 Age/Location center and heritage starts at top at scale 2.0
+00:06 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: dot selections animate one adjacent page in either direction
+00:06 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: dot selections animate one adjacent page in either direction
+00:06 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 narrow Larger Text wraps current choice and scrolls full controls
+00:06 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 narrow Larger Text wraps current choice and scrolls full controls
+00:06 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: accessible navigation wraps immediately and a new person resets
+00:06 +32: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: locked Halo long name and 200% text stay reachable Size(320.0, 568.0)
+00:06 +33: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/filters_lock10_v7_test.dart: V7 short Larger Text viewport keeps nonnegative scroll constraints
+00:06 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: dot keyboard Enter and Space navigate with one haptic
+00:06 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: dot keyboard Enter and Space navigate with one haptic
+00:06 +36: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: revealed page has only the fixed Halo reader and score preview semantics
+00:06 +37: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: revealed page has only the fixed Halo reader and score preview semantics
+00:06 +38: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: dot buttons emit one selected haptic; swipes and Off stay silent
+00:06 +39: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: one grant swaps locked content for reader without replay or spend
+00:06 +40: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: one grant swaps locked content for reader without replay or spend
+00:06 +41: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: a different person or overall value resets to Overall
+00:07 +42: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: reader navigates between Overall and Every area by touch and swipe
+00:07 +43: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_score_designs_test.dart: a fresh reveal mount starts Overall under the same route
+00:07 +44: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: quiet navigation jumps without a reveal animation: false
+00:07 +45: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: quiet navigation jumps without a reveal animation: true
+00:07 +46: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: changing the addressed person revokes the old result page
+00:07 +47: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: locked and Halo states stay within phone width Size(375.0, 812.0)
+00:07 +48: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: locked and Halo states stay within phone width Size(393.0, 852.0)
+00:07 +49: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_presentation_test.dart: locked and Halo states stay within phone width Size(430.0, 932.0)
+00:07 +50: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +51: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +52: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +53: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +54: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +55: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +56: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +57: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +58: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +59: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +60: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +61: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +62: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +63: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +64: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:07 +65: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: Browse selected peer survives actual Back return
+00:09 +66: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:10 +67: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:10 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:11 +69: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:11 +70: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: actual Profiles unlock survives request, mutual preparation and Journey menu without buying consent
+00:11 +71: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: store and fresh routes preserve used access until explicit Reset preview
+00:11 +72: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:11 +73: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:12 +74: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:12 +75: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:12 +76: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:12 +77: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:12 +78: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:12 +79: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:13 +80: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:13 +81: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:13 +82: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 430x932
+00:13 +83: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian Basic locked areas through Journey at 430x932
+00:13 +84: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian Basic locked areas through Journey at 430x932
+00:13 +85: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian Basic locked areas through Journey at 430x932
+00:14 +86: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Profiles reuses the saved preview result at 430x932
+00:14 +87: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Profiles reuses the saved preview result at 430x932
+00:14 +88: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Profiles reuses the saved preview result at 430x932
+00:14 +89: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian One reads both pages for the selected Journey at 430x932
+00:14 +90: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: normal phone Size(375.0, 812.0) fits scores and the full Halo focus catalogue without scrolling
+00:14 +91: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: normal phone Size(375.0, 812.0) fits scores and the full Halo focus catalogue without scrolling
+00:14 +92: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: only explicit Reset preview clears a used local grant
+00:15 +93: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_prior_compatibility_access_test.dart: only explicit Reset preview clears a used local grant
+00:15 +94: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker ended reader stays read-only at 430x932
+00:15 +95: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker ended reader stays read-only at 430x932
+00:15 +96: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker ended reader stays read-only at 430x932
+00:15 +97: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian Basic locked areas through Journey at 375x667
+00:15 +98: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian Basic locked areas through Journey at 375x667
+00:15 +99: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian Basic locked areas through Journey at 375x667
+00:15 +100: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: compact 200% route remains reachable reduce=false
+00:16 +101: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: compact 200% route remains reachable reduce=false
+00:16 +102: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker Basic Journey areas and Unlock at 375x667
+00:16 +103: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Guardian basic read-only Past summary at 375x667
+00:16 +104: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: large-text fallback left-edge Back returns the same peer reduce=false
+00:16 +105: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Profiles reuses the saved preview result at 375x667
+00:16 +106: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Profiles reuses the saved preview result at 375x667
+00:16 +107: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: compact 200% route remains reachable reduce=true
+00:16 +108: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Additional Guardian View must be current and attempt scoped
+00:16 +109: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker One Journey keeps the saved result at 375x667
+00:17 +110: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker One Journey keeps the saved result at 375x667
+00:17 +111: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Reader CTA expires on plan, role, account and linked Seeker changes
+00:17 +112: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line88_guardian_compatibility_test.dart: Reader CTA expires on plan, role, account and linked Seeker changes
+00:17 +113: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line81_compatibility_topics_test.dart: Seeker past_journeys reader stays read-only at 375x667
+00:17 +114: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: badge entry preserves the actual Circle composer and local send (variant: TargetPlatform.iOS)
+00:18 +115: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: badge entry preserves the actual Circle composer and local send (variant: TargetPlatform.iOS)
+00:18 +116: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: badge entry preserves the actual Circle composer and local send (variant: TargetPlatform.iOS)
+00:18 +117: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: badge entry preserves the actual Circle composer and local send (variant: TargetPlatform.iOS)
+00:18 +118: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: badge entry preserves the actual Circle composer and local send (variant: TargetPlatform.iOS)
+00:18 +119: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: badge entry preserves the actual Circle composer and local send (variant: TargetPlatform.iOS)
+00:18 +120: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: badge entry preserves the actual Circle composer and local send (variant: TargetPlatform.iOS)
+00:19 +121: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: badge entry preserves the actual Circle composer and local send (variant: TargetPlatform.iOS)
+00:19 +122: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: badge entry preserves the actual Circle composer and local send (variant: TargetPlatform.iOS)
+00:19 +123: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: badge entry preserves the actual Circle composer and local send (variant: TargetPlatform.iOS)
+00:19 +124: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:19 +125: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +126: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +127: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +128: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +128: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: unknown ownership never requests a numeric score
+ZYRA: existing profile access could not be confirmed.
+00:20 +129: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +130: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +131: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +132: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +133: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +134: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +135: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +136: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +137: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +138: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +139: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +140: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +141: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +142: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +143: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +144: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +145: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +146: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +147: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +148: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +149: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +150: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +151: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:20 +152: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:21 +153: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:21 +154: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:21 +155: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:21 +156: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: an ended attempt keeps its chat and a restart gets a new chat (variant: TargetPlatform.iOS)
+00:21 +157: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: no current Guardian link means zero, regardless of Focus fixture (variant: TargetPlatform.iOS)
+00:21 +158: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: paid result checks both owner lists and rereads its saved score
+00:21 +159: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: paid result checks both owner lists and rereads its saved score
+00:21 +160: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: paid result checks both owner lists and rereads its saved score
+00:21 +161: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: paid result checks both owner lists and rereads its saved score
+00:21 +162: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: paid result checks both owner lists and rereads its saved score
+00:21 +163: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: retained Circle callback expires after role changes (variant: TargetPlatform.iOS)
+00:22 +164: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: retained Circle callback expires after role changes (variant: TargetPlatform.iOS)
+00:22 +165: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:22 +166: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:22 +167: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: Q245 actual member Compatibility masks Guardian for retry_required identity
+00:22 +168: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/lock17_circle_unread_integration_test.dart: retained Circle callback expires after link changes (variant: TargetPlatform.iOS)
+00:22 +169: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:22 +170: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:22 +171: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:23 +172: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:23 +173: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:23 +174: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:23 +175: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Seeker sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:23 +176: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: Q116 paid result check saves an unset sect light only after a tap and Done
+00:23 +177: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:23 +178: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:23 +178: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_unlock_score_disclosure_test.dart: unknown grant can be checked using existing read-only recovery
+ZYRA: existing profile access could not be confirmed.
+00:23 +179: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian Main entry keeps its first unread divider until reopening (variant: TargetPlatform.iOS)
+00:24 +180: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: Guardian sees topic counts, Past order, read clearing and mute scope (variant: TargetPlatform.iOS)
+00:24 +181: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line103_circle_unread_and_mute_test.dart: (tearDownAll)
+00:24 +181: All tests passed!

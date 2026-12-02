@@ -1,0 +1,343 @@
+{
+  "source_sha": "cb4b2c2b98bdfc483f9810c5899cbaca7c507090",
+  "run_id": 46869252411,
+  "run_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46869252411",
+  "status": "completed",
+  "conclusion": "success",
+  "run_attempt": 1,
+  "required": [
+    {
+      "id": 143419437020,
+      "name": "Select Flutter tests",
+      "head_sha": "cb4b2c2b98bdfc483f9810c5899cbaca7c507090",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Select affected tests or full suite shards",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 143419945037,
+      "name": "Flutter checks (shard 2)",
+      "head_sha": "cb4b2c2b98bdfc483f9810c5899cbaca7c507090",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 143419945218,
+      "name": "Flutter checks (shard 1)",
+      "head_sha": "cb4b2c2b98bdfc483f9810c5899cbaca7c507090",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 143419945221,
+      "name": "Flutter checks (shard 0)",
+      "head_sha": "cb4b2c2b98bdfc483f9810c5899cbaca7c507090",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "report_only_jobs": [
+    {
+      "name": "Full text audit (large-430-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-430-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-430-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-430-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-430-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-430-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-375-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-375-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-375-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-375-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-430-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-430-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-430-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-430-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-375-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-375-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-375-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (large-375-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (normal-375-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Full text audit (strict union proof)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "counts": [
+    {
+      "shard": 0,
+      "passed": 2420,
+      "existing_skips": 41,
+      "failed": 0,
+      "proof_lines": [
+        "2026-12-02T11:25:20.6595520Z No issues found! (ran in 27.0s)",
+        "2026-12-02T11:34:36.2907324Z 08:57 +2420 ~41: All tests passed!"
+      ]
+    },
+    {
+      "shard": 1,
+      "passed": 2277,
+      "existing_skips": 71,
+      "failed": 0,
+      "proof_lines": [
+        "2026-12-02T11:26:11.8475011Z No issues found! (ran in 32.6s)",
+        "2026-12-02T11:36:18.2968306Z 09:43 +2277 ~71: All tests passed!"
+      ]
+    },
+    {
+      "shard": 2,
+      "passed": 2564,
+      "existing_skips": 139,
+      "failed": 0,
+      "proof_lines": [
+        "2026-12-02T11:19:10.8394573Z No issues found! (ran in 30.8s)",
+        "2026-12-02T11:30:27.1613292Z 10:57 +2564 ~139: All tests passed!"
+      ]
+    }
+  ],
+  "total_passed": 7261,
+  "total_existing_skips": 251,
+  "total_failed": 0
+}

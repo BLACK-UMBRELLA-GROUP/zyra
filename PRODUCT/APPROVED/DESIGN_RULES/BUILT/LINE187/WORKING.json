@@ -1,0 +1,20 @@
+{
+  "line": 187,
+  "status": "BUILT",
+  "accepted_utc": "2026-12-02T11:10:30.458929+00:00",
+  "deadline_utc": "2026-12-02T13:10:30.458929+00:00",
+  "source_commit": "cb4b2c2b98bdfc483f9810c5899cbaca7c507090",
+  "source_ci_run": 46869252411,
+  "source_owner": "01a23671-b15b-7f50-925e-a0ddab86e693",
+  "source_and_owned_index": "released",
+  "foreign_staged_at_acceptance": 506,
+  "foreign_staged_index_drift": 0,
+  "network_failures": 0,
+  "failed_full_gates": 0,
+  "subsequent_line_started": false,
+  "live": false,
+  "release_timestamp": "2026-12-02T11:38:04.958551+00:00",
+  "foreign_staged_changes": 506,
+  "foreign_staged_path_records": 521,
+  "foreign_staged_renames": 15
+}

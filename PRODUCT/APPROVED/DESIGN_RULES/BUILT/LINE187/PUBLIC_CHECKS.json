@@ -1,0 +1,18 @@
+{
+  "A": "PASS: exact scoped source working/outgoing/post-push scans zero leaks; evidence working scan zero after lossless explicit hash records. Final outgoing evidence scan required before push.",
+  "B": "Six exact source files checked. Three inherited flags reviewed: README existing public preview plan descriptions at95/100; score-test fixed approved area label at22. No new private material.",
+  "C": "none; no ROADMAP row finished",
+  "D": "none; app version unchanged",
+  "E": "New prose neutral; fixed approved area label retained",
+  "F": "README updated in source commit",
+  "reviewed_source_flags": 3,
+  "evidence_scan": "All owned text files checked; final closeout scan below.",
+  "hash_record_proof": "HASH_RECORD_REVIEW.json plus independent review; all 205 before/after mappings preserved.",
+  "evidence_scope": {
+    "public_text_files": 42,
+    "public_hits": 0,
+    "working_secret_findings": 0,
+    "screenshots": "Nine known offline sample UI renders/pairs, independently reviewed",
+    "publication_gate": "Required source CI passed; scan exact outgoing receipt after commit and review it before push."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-02T11:38:04.958551+00:00",
+  "line": 187,
+  "before": "| 187 | 2026-12-02 | `PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-02_LABELS_GREY.md` | WAITING | | **LOCKed build - labels grey, follow-up to line 185 (LOCK 52 design rules V4 \u00a75; DR-ZYRA-441, DR-ZYRA-445; Fable brief DOC-ZYRA-0584).** Founder 2 Dec (ZYRA Claude chat): \"Unread gold, other two grey (Recommended)\". \"OVERALL COMPATIBILITY\" and the Filters current-choice captions (ANY AGE (18+) and its siblings) use the grey label style; the UNREAD MESSAGES marker stays gold. `Needs: none`. `NEEDS line 185 BUILT - it changes labels line 185 built`. Before or after line 186 (order only). |",
+  "after": "| 187 | 2026-12-02 | `PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-02_LABELS_GREY.md` | BUILT | Built \u00b7 2026-12-02 \u00b7 `DESIGN_RULES/BUILT/LINE187/TASK_NOTE_2026-12-02.md` \u00b7 `cb4b2c2b` | **LOCKed build - labels grey, follow-up to line 185 (LOCK 52 design rules V4 \u00a75; DR-ZYRA-441, DR-ZYRA-445; Fable brief DOC-ZYRA-0584).** Founder 2 Dec (ZYRA Claude chat): \"Unread gold, other two grey (Recommended)\". \"OVERALL COMPATIBILITY\" and the Filters current-choice captions (ANY AGE (18+) and its siblings) use the grey label style; the UNREAD MESSAGES marker stays gold. `Needs: none`. `NEEDS line 185 BUILT - it changes labels line 185 built`. Before or after line 186 (order only). Required exact-source CI46869252411 passed. Live: no. |",
+  "outside_owned_row_sha256": "c14e6dba8bf58f15fbcb949f46987f29073dc18464f8188e23a6ea89eac702be",
+  "all_other_queue_bytes": "unchanged by this mutation",
+  "working_only": true,
+  "reason": "Preserve shared unrelated staged queue changes; only owned row changed in working tree.",
+  "source_and_owned_index": "released",
+  "other_line_started": false
+}

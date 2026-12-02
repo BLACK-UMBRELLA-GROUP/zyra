@@ -1,0 +1,29 @@
+{
+  "commit": "cb4b2c2b98bdfc483f9810c5899cbaca7c507090",
+  "paths": {
+    "README.md": {
+      "sha256": "f15be419bd18bb451d8c8fb81ac016119fa2dca5907ab33e3e76a27a610246b6",
+      "bytes": 25462
+    },
+    "SOURCE/lib/dev/zyra_draft_compatibility_score_designs.dart": {
+      "sha256": "1847f5848969ba8f0265572161ee4d92014c8dc53e322e374425fa6de7a1f467",
+      "bytes": 23749
+    },
+    "SOURCE/lib/dev/zyra_one_journey_filters_presentation.dart": {
+      "sha256": "1f5f6d6dcc751251521dc470ed44d257b656130e2091a5738bd2692f1e0619a5",
+      "bytes": 34859
+    },
+    "SOURCE/test/filters_lock10_v7_test.dart": {
+      "sha256": "e96015e118c68244467e7418bac556e3ccc409f75207bb2c5342c3c7297b99ef",
+      "bytes": 12537
+    },
+    "SOURCE/test/zyra_draft_compatibility_score_designs_test.dart": {
+      "sha256": "3027b146a33b0f1565ffa2bcc49eede1d8d9d2eeec1f05bb09a95d080b775231",
+      "bytes": 25595
+    },
+    "SOURCE/test/visual/line185_design_rules_capture_test.dart": {
+      "sha256": "8cb0e18580d39301f7868f09e65b58d8cb1690a04108ddd18cc68b40899ea502",
+      "bytes": 35670
+    }
+  }
+}

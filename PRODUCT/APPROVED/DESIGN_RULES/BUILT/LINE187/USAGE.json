@@ -1,0 +1,14 @@
+{
+  "thread_id": "01a23671-b15b-7f50-925e-a0ddab86e693",
+  "conversation_started": "2026-12-02T11:09:10.542Z",
+  "captured_at": "2026-12-02T11:38:04.958551+00:00",
+  "scope": "Actual own-chat cumulative count-only checkpoint; helper usage separate/not included",
+  "usage": {
+    "input_tokens": 11832279,
+    "cached_input_tokens": 11685504,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 49225,
+    "reasoning_output_tokens": 25722,
+    "total_tokens": 11881504
+  }
+}

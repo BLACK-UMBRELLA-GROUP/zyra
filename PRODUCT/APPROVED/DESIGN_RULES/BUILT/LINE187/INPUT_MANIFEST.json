@@ -1,0 +1,36 @@
+{
+  "files": {
+    "PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-02_LABELS_GREY.md": {
+      "sha256": "0233c717a559dcf61108edb0b06b9dcf8eada9a455a69e4f58b0a3d97c34f506",
+      "bytes": 3268
+    },
+    "PRODUCT/APPROVED/DESIGN_RULES/RECORD/DESIGN_RULES_SPEC_CURRENT_VERSION_V4.md": {
+      "sha256": "898c922c6a1ee961d11307ac2d1574756fe39e6ea48d48ff8b0dbbb9c20acbfa",
+      "bytes": 17171
+    },
+    "PRODUCT/APPROVED/DESIGN_RULES/RECORD/LOCK_RECORD.md": {
+      "sha256": "e1a3a59d44b47aacd8811862836ba89a2dcefbd6f72fa22c37886ae4a63dc9cd",
+      "bytes": 2999
+    },
+    "PRODUCT/APPROVED/COMPATIBILITY_TOPICS/RECORD/COMPATIBILITY_TOPICS_SPEC_CURRENT_VERSION_V6.md": {
+      "sha256": "bf68f43172cc047760675c94309a0ab5b1615f85b1c253d6d547d6daa961d352",
+      "bytes": 9543
+    },
+    "PRODUCT/APPROVED/FILTERS/RECORD/FILTERS_SPEC_CURRENT_VERSION_V10.md": {
+      "sha256": "4e6ff88e530d92497b26a468f3f87cf740d5960165c921f100b1ffc4b0e85483",
+      "bytes": 9915
+    },
+    "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr06_text__compatibility_page1.png": {
+      "sha256": "a2934fa72cca35ad16e6ec5edf874cc08929b91fd7e3ec274c0a50c36cad7111",
+      "bytes": 692612
+    },
+    "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr09_tabs__guardian_circle.png": {
+      "sha256": "bec01781a767c25e283fae1eafe42d3e5050fd372b1f949e79ae35e568c4f153",
+      "bytes": 1354731
+    },
+    "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr10_filters__show_profiles.png": {
+      "sha256": "d0a1481d140f333dfc2fd47c14cfb57c1f0aee3c38352409813ef5a6eee459f6",
+      "bytes": 687173
+    }
+  }
+}

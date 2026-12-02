@@ -1,0 +1,10 @@
+{
+  "runtime_receipt_sha256": "f140ffc1c73a544c178fcd80aa30367215b6a5d4385e33c24c288c3670a40b05",
+  "published_receipt_sha256": "5e234d6ca8d581cac28ed9bc529460c4943b9327ca4f0f151c2abf3148e091d8",
+  "lossless_source_mapping": true,
+  "record_counts": {
+    "source_before": 205,
+    "source_after": 205
+  },
+  "flag_review": "Four generic-api-key flags were two repeated source hash mappings. Both equal SHA256 of their named Dart files; not credentials. Published records use explicit path and sha256 fields, preserving every value."
+}
