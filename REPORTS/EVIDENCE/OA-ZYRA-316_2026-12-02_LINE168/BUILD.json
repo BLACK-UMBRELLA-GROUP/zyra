@@ -1,0 +1,21 @@
+{
+  "commit_sha": "920028f94e1325b548c4aae42a6cbfaff5083f5e",
+  "flutter_version": "3.44.2",
+  "build_mode": "protected focused test separation; no app build",
+  "timestamp_utc": "2026-12-02T01:25:04.003130+00:00",
+  "queue_line": 168,
+  "brief": "DOC-ZYRA-0545",
+  "oa": "OA-ZYRA-316",
+  "status": "QUESTION Q261; partial source published",
+  "live": false,
+  "case_total": 99,
+  "declarations": 68,
+  "old_only_moved_cases": 29,
+  "retained_cases": 70,
+  "source_lib_byte_changes": 0,
+  "golden_changes": 0,
+  "source_index_ownership": "retained until required exact-source CI and handover verified",
+  "hosted_ci": 46786199500,
+  "required_source_ci": "PASS scope + Flutter checks;44PASS/0SKIP; analyzer0",
+  "release": "Ready for scoped evidence publication. Final SOURCE/index release and exact evidence commit recorded in working queue/daily task note after push; no evidence-only CI gate."
+}

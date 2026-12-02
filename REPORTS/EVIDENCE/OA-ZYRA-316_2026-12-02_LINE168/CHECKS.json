@@ -1,0 +1,844 @@
+{
+  "source_commit": "920028f94e1325b548c4aae42a6cbfaff5083f5e",
+  "baseline_head": "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
+  "brief": "DOC-ZYRA-0545",
+  "oa": "OA-ZYRA-316",
+  "queue_line": 168,
+  "status": "QUESTION; six files completed, two fixture-bound files intact",
+  "live": false,
+  "focused_command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json <8 originals before;12 originals/siblings after>",
+  "local_counts": {
+    "before": 99,
+    "after": 99,
+    "passed": 99,
+    "existing_skipped": 0,
+    "failed": 0,
+    "declarations_before_after": 68,
+    "hooks_excluded": "Two setUpAll/two tearDownAll reporter events;99 case outcomes,103 non-loading reporter events."
+  },
+  "analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "issues": 0,
+    "unused_imports_removed": 8
+  },
+  "protected_driver": {
+    "flutter": "3.44.2",
+    "pinned_hashes": 5,
+    "exec_denial": "PASS",
+    "nested_exec_denial": "PASS"
+  },
+  "independent_reviews": [
+    "PASS before source commit: deferred exact4moved/fullmixedloop+Continue/setup order; chapter unchanged.",
+    "PASS before source commit: haptics5 and connections23 full registration block multisets identical;3 helper bodies and ordered callbacks exact; unused imports cleaned.",
+    "PASS before edits: product2old/3retained; route20same-route telemetry safety mixed; dashboard1mixed/4planned.",
+    "Evidence review PASS:99/99 raw suiteID outcomes,68 declarations,29moved70retained; source8paths; historical scope caveats. R1-R9 definition omission fixed before publication."
+  ],
+  "question": {
+    "id": 261,
+    "related": 254,
+    "files": [
+      "SOURCE/test/chapter2_photo_opening_owner_test.dart",
+      "SOURCE/test/browse_truth_test.dart"
+    ],
+    "old_only_left": 16,
+    "reason": "Whole-file private/shared-local fixture arrangement; distinct from approved rule3 mixed exceptions. Both files byte-identical.",
+    "row": "| 261 | 2026-12-02 | 168 (T02) | For Fable: how should two T02 suites share their existing fixtures without rewriting case bodies or exposing private names? | chapter2_photo_opening_owner_test.dart: the ordinary-mode case covered and disposed Add callbacks cannot invoke the picker and the legacy-preview case existing six-photo Chapter2 ceiling is unchanged share private _Backend, _MemoryPicker and _pixels plus main-local photoTest/mount/crop state with retained Chapter2/PhotoCrop integration cases. Browse_truth_test.dart: old-only failed Browse read and throwing-source cases share main-local mutable mode, lifecycle, session/flush and helper-defined browseTest registration with retained service/model and mixed photo-rendering cases. Current devPreview is ordinary Chapter2 screen preview mode, not a planned-library move. OA-ZYRA-316 / DOC-ZYRA-0545; related Q254. | Please specify an authorized fixture arrangement that keeps exact bodies, helper registrations, runtime names/counts, setup order and private boundaries. Both files remain byte-identical; these whole-file fixture blockers are distinct from rule3 inseparable mixed exceptions. Continue the other six files; no app, golden, SDK, route or CI-rule change. | Pending Fable decision. | OPEN |"
+  },
+  "manifests": {
+    "edited": false,
+    "proof": "Existing recursive *_test.dart shard discovery and git/import scope discover all4 siblings. Current selector chooses8 suites/44 cases. No changed manifest/support/scope/CI; line168 is not a six-group final line, so current brief does not require manual full workflow.",
+    "selection": {
+      "mode": "selected",
+      "tests": [
+        "test/browse_more_actions_haptics_old_app_test.dart",
+        "test/browse_more_actions_haptics_test.dart",
+        "test/compatibility_product_consolidation_old_app_test.dart",
+        "test/compatibility_product_consolidation_test.dart",
+        "test/connections_design_defaults_old_app_test.dart",
+        "test/connections_design_defaults_test.dart",
+        "test/deferred_onboarding_preview_safety_old_app_test.dart",
+        "test/deferred_onboarding_preview_safety_test.dart"
+      ]
+    }
+  },
+  "preservation": {
+    "lib": {
+      "initial_files": 399,
+      "changed": 0
+    },
+    "workflow": {
+      "initial_files": 6,
+      "changed": 0
+    },
+    "built": {
+      "initial_files": 102,
+      "changed": 0
+    },
+    "evidence": {
+      "initial_files": 3,
+      "changed": 0
+    },
+    "held185": {
+      "initial_files": 7,
+      "changed": 0
+    },
+    "goldens": {
+      "initial_files": 3061,
+      "changed": 0
+    },
+    "captures": {
+      "initial_files": 1962,
+      "changed": 0
+    },
+    "supplemental_ignored_evidence": {
+      "files": 33497,
+      "changed": 0,
+      "timing": "Hash intake after read-only baseline and before final run; selected suites have no file capture/evidence writers."
+    },
+    "preexisting_index_exact": true
+  },
+  "snapshot_limits": "Initial production lib/workflow/built/T01 evidence/held185/all test PNG/build PNG hashes precede baseline. Ignored paths initially listed; their text/image hashes supplemented after baseline and after initial edits, before final run. No earlier full ignored-text hash claim. Tests contain no file capture/evidence writer; no capture flag or update-goldens used.",
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,597 lines in 683 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,659 lines in 687 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "startup": {
+    "start_pack_bytes": 24455,
+    "brief_bytes": 9573,
+    "named_inputs": [
+      "T02 section of line160 map",
+      "current8testfiles",
+      "current referenced declarations",
+      "protected driver",
+      "code_size.py",
+      "existing CI selector/workflow/shard"
+    ],
+    "extra_initial_lessons_read": {
+      "reason": "User explicitly required active lessons read before any work",
+      "bytes": 25833
+    }
+  },
+  "source_scope": "Exactly8 source test files:4 original/4 sibling. Other4 originals untouched. No test/support change.",
+  "refusal": "No app/spec/master/route/live/server/device/download/SDK/guard/retirement/next-line changes; no staged unrelated document publication.",
+  "public_checks": {
+    "A": "PASS owned working stdin, outgoing committed range, and post-source-push exact source range; protected names excluded before traversal. Evidence working/committed/post-push checks recorded in final daily release receipt.",
+    "B": "PASS authored material; one unchanged inherited source catalogue assertion reviewed;11 inherited receipt lines reviewed against reversed pre-task content, receipts excluded from publication; evidence draft0hits. Final evidence scan repeated before publication.",
+    "C": "none; no roadmap row finished",
+    "D": "none; no version change",
+    "E": "authored text neutral; preserved case/app wording unchanged",
+    "F": "none; app behavior and run commands unchanged"
+  },
+  "full_failed_runs": 0,
+  "connectivity_failures": 0,
+  "hosted_baseline": {
+    "runId": 46658770172,
+    "head": "264fede09eb5dccc000bb4f2049663395dc8074c",
+    "workflow": "ZYRA CI",
+    "sourceOriginalsIdenticalThrough": "bedbe9c6",
+    "comparisonScope": "Four affected original suites; local baseline parsed using suiteID and excluding loading/setUpAll/tearDownAll pseudo-cases",
+    "localAffectedCaseTotal": 44,
+    "historicalSelectedFileCount": 565,
+    "historicalAggregate": {
+      "passed": 7206,
+      "skipped": 251
+    },
+    "aggregateParityClaim": false,
+    "selectionDifference": "E6 selected 565 suites. T02 current selection is expected to include four originals plus four new siblings (8 files). T01 scoped push (49 cases) is different again. These totals are not comparable.",
+    "caseEvidenceLimitation": "Expanded console logs do not preserve every case name. Exact local baseline names were searched across all three full job logs; only18 of44 affected names are visible. Green aggregate implies suite success but is not an independently observable exact historical per-case count/outcome receipt. No machine case artifact is present. gh raw log fallback matches plugin shard1 exactly (528454 chars).",
+    "jobs": [
+      {
+        "job_id": 142683317426,
+        "selectedFileCount": 565,
+        "selectedAffectedFiles": [
+          "test/browse_more_actions_haptics_test.dart",
+          "test/compatibility_product_consolidation_test.dart",
+          "test/connections_design_defaults_test.dart",
+          "test/deferred_onboarding_preview_safety_test.dart"
+        ],
+        "terminalResult": "06:26 +2203 ~78: All tests passed!"
+      },
+      {
+        "job_id": 142683317447,
+        "selectedFileCount": 565,
+        "selectedAffectedFiles": [
+          "test/browse_more_actions_haptics_test.dart",
+          "test/compatibility_product_consolidation_test.dart",
+          "test/connections_design_defaults_test.dart",
+          "test/deferred_onboarding_preview_safety_test.dart"
+        ],
+        "terminalResult": "07:20 +2344 ~76: All tests passed!"
+      },
+      {
+        "job_id": 142683317507,
+        "selectedFileCount": 565,
+        "selectedAffectedFiles": [
+          "test/browse_more_actions_haptics_test.dart",
+          "test/compatibility_product_consolidation_test.dart",
+          "test/connections_design_defaults_test.dart",
+          "test/deferred_onboarding_preview_safety_test.dart"
+        ],
+        "terminalResult": "09:23 +2659 ~97: All tests passed!"
+      }
+    ],
+    "files": {
+      "deferred_onboarding_preview_safety_test.dart": {
+        "localCount": 11,
+        "historicalVisibleCount": 4,
+        "localCases": [
+          {
+            "name": "deferred Seeker routes default to ordinary member mode",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "chapter2_preview_denied closes on developer authorization revocation",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "bio_preview_denied closes on developer authorization revocation",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "values_preview_denied closes on developer authorization revocation",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "profile_ready_preview_denied closes on developer authorization revocation",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "article9_preview_denied closes on developer authorization revocation",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "stale Chapter2 Continue cannot advance after revocation",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Article9 preview decisions never require a persistence client",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Values non-question Continue rejects a stale revoked callback",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "code-selected real Continue callbacks traverse deferred Seeker pages to the safe end",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "deferred member content remains usable on compact large text without Skip",
+            "result": "success",
+            "skipped": false
+          }
+        ],
+        "historicalVisibleCases": [
+          {
+            "name": "deferred Seeker routes default to ordinary member mode",
+            "job_id": 142683317426,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "chapter2_preview_denied closes on developer authorization revocation",
+            "job_id": 142683317426,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "bio_preview_denied closes on developer authorization revocation",
+            "job_id": 142683317426,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "code-selected real Continue callbacks traverse deferred Seeker pages to the safe end",
+            "job_id": 142683317426,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          }
+        ],
+        "historicalMissingNames": [
+          "values_preview_denied closes on developer authorization revocation",
+          "profile_ready_preview_denied closes on developer authorization revocation",
+          "article9_preview_denied closes on developer authorization revocation",
+          "stale Chapter2 Continue cannot advance after revocation",
+          "Article9 preview decisions never require a persistence client",
+          "Values non-question Continue rejects a stale revoked callback",
+          "deferred member content remains usable on compact large text without Skip"
+        ]
+      },
+      "connections_design_defaults_test.dart": {
+        "localCount": 23,
+        "historicalVisibleCount": 13,
+        "localCases": [
+          {
+            "name": "Potential Paused and Ended hide Report until their card is expanded",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Journey cards use one centred header arrow only while collapsed",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Considered Saved and Passed copy Potential arrow position",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Activity cards show identity, exact actions, and expanded report flag",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Activity compact expansion survives narrow large text",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Activity main and Pass actions use one neutral glass colour",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Journey and Activity allow only one expanded card",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "moved Introduction keeps its Guardian attribution",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Compact Chips fill the card with three equal actions",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "approved Accent Marker heading omits numeric counts",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Potential keeps Report top-right and gives two actions width",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Paused groups Journey references and leaves two card actions",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Ended keeps Timeline and Compatibility in Journey section",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Founder TestFlight hold removes every Request New Journey control",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Founder TestFlight hold short-circuits Journey request RPC wrappers",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "end and ended surfaces do not promise the held 60-day request path",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "all Journey cards avoid overflow at compact large-text width",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Introduction fixtures preserve real rows and add unique extras",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "local Introduction Preview bypasses only the development load gate",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Activity previews preserve truth and remain unique by group",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "moved local fixtures appear in exactly one Activity section",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Introduction fixture surface renders exact 0, 1 and 5 rows",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "local Introduction fixture exposes safe local test actions",
+            "result": "success",
+            "skipped": false
+          }
+        ],
+        "historicalVisibleCases": [
+          {
+            "name": "Journey cards use one centred header arrow only while collapsed",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "Journey and Activity allow only one expanded card",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "Paused groups Journey references and leaves two card actions",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "Ended keeps Timeline and Compatibility in Journey section",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "Founder TestFlight hold removes every Request New Journey control",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "end and ended surfaces do not promise the held 60-day request path",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "all Journey cards avoid overflow at compact large-text width",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "Introduction fixtures preserve real rows and add unique extras",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "local Introduction Preview bypasses only the development load gate",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "Activity previews preserve truth and remain unique by group",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "moved local fixtures appear in exactly one Activity section",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "Introduction fixture surface renders exact 0, 1 and 5 rows",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          },
+          {
+            "name": "local Introduction fixture exposes safe local test actions",
+            "job_id": 142683317507,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          }
+        ],
+        "historicalMissingNames": [
+          "Potential Paused and Ended hide Report until their card is expanded",
+          "Considered Saved and Passed copy Potential arrow position",
+          "Activity cards show identity, exact actions, and expanded report flag",
+          "Activity compact expansion survives narrow large text",
+          "Activity main and Pass actions use one neutral glass colour",
+          "moved Introduction keeps its Guardian attribution",
+          "Compact Chips fill the card with three equal actions",
+          "approved Accent Marker heading omits numeric counts",
+          "Potential keeps Report top-right and gives two actions width",
+          "Founder TestFlight hold short-circuits Journey request RPC wrappers"
+        ]
+      },
+      "compatibility_product_consolidation_test.dart": {
+        "localCount": 5,
+        "historicalVisibleCount": 0,
+        "localCases": [
+          {
+            "name": "one current product uses full-detail authority, not earlier overall",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "merging the product does not activate the full-detail spending fuse",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "single, three and five-packs share one approved current catalogue",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "ordinary uncertain full-reveal recovery cannot accept an old overall row",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "ordinary new reveal never falls back to an earlier overall credit",
+            "result": "success",
+            "skipped": false
+          }
+        ],
+        "historicalVisibleCases": [],
+        "historicalMissingNames": [
+          "one current product uses full-detail authority, not earlier overall",
+          "merging the product does not activate the full-detail spending fuse",
+          "single, three and five-packs share one approved current catalogue",
+          "ordinary uncertain full-reveal recovery cannot accept an old overall row",
+          "ordinary new reveal never falls back to an earlier overall credit"
+        ]
+      },
+      "browse_more_actions_haptics_test.dart": {
+        "localCount": 5,
+        "historicalVisibleCount": 1,
+        "localCases": [
+          {
+            "name": "Browse three-dot action emits haptic and opens once",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Browse three-dot emits haptic on open and overlay close",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Browse three-dot still opens when member haptics are off",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "Hide confirmation fills the nav with Cancel then red Hide profile",
+            "result": "success",
+            "skipped": false
+          },
+          {
+            "name": "hide confirmation has no popup and page tap restores nav",
+            "result": "success",
+            "skipped": false
+          }
+        ],
+        "historicalVisibleCases": [
+          {
+            "name": "Browse three-dot action emits haptic and opens once",
+            "job_id": 142683317426,
+            "outcomeEvidence": "Shard-wide All tests passed, not a machine per-case outcome"
+          }
+        ],
+        "historicalMissingNames": [
+          "Browse three-dot emits haptic on open and overlay close",
+          "Browse three-dot still opens when member haptics are off",
+          "Hide confirmation fills the nav with Cancel then red Hide profile",
+          "hide confirmation has no popup and page tap restores nav"
+        ]
+      }
+    },
+    "selection_caveat": "Per-job selectedFileCount/selectedAffectedFiles fields describe shared selector input before sharding, not per-job executed file counts."
+  },
+  "hosted_ci": {
+    "run_id": 46786199500,
+    "head_sha": "920028f94e1325b548c4aae42a6cbfaff5083f5e",
+    "event": "push",
+    "required_jobs": [
+      {
+        "id": 143137236063,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143137613034,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "all_required_green": true,
+    "report_audits": "Existing report-only full-text jobs are separate and may still run. No whole-workflow-complete claim.",
+    "scope_mode": "selected",
+    "expected_total": 44,
+    "passed": 44,
+    "skipped": 0,
+    "failed": 0,
+    "actual_selection": [
+      "test/browse_more_actions_haptics_old_app_test.dart",
+      "test/browse_more_actions_haptics_test.dart",
+      "test/compatibility_product_consolidation_old_app_test.dart",
+      "test/compatibility_product_consolidation_test.dart",
+      "test/connections_design_defaults_old_app_test.dart",
+      "test/connections_design_defaults_test.dart",
+      "test/deferred_onboarding_preview_safety_old_app_test.dart",
+      "test/deferred_onboarding_preview_safety_test.dart"
+    ],
+    "suite_count": 8,
+    "shard_count": 1,
+    "log_sha256": "09157cd5c26f393b9b18a67cef5fe97d36c1d3bf05caf8166ca4e17eec8248f1",
+    "analyzer_issues": 0,
+    "historical_comparison": "Prior E6 broader565-suite selection is corroboration only; exact44 affected names/outcomes from local baseline/final JSON. Hosted expanded reporter may omit names."
+  },
+  "raw_local_evidence": [
+    {
+      "name": "baseline.jsonl",
+      "sha256": "eff1c1ef4ded75829ce7590e8e3222fa840fdd841ee21ad1bd987db147c33489"
+    },
+    {
+      "name": "baseline.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "final.jsonl",
+      "sha256": "5b47706f4a73a772cf01800ffc7afe9359809448ccb176cde6a9192bc22b09c7"
+    },
+    {
+      "name": "final.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "analyze_final.log",
+      "sha256": "be1b18b11711e7ca3c40f3b9b68e190bb7c8a43f3831f1fa19751a0bb0a5856a"
+    },
+    {
+      "name": "case_proof.json",
+      "sha256": "d68cd36e7bb70ce460b459e5217187baaf6846985d3b3beca8bfe06e4b4219b3"
+    },
+    {
+      "name": "baseline_snapshot.json",
+      "sha256": "f288c40a8e809fb6b4e1478bfb6c16d460e81afb9f01713e837075615e032723"
+    },
+    {
+      "name": "ignored_evidence_hashes.json",
+      "sha256": "67f7428adf3033feb4c19b02f9cc1cab64dd36eae0d8146eb66dd196678a6b6d"
+    },
+    {
+      "name": "gitleaks_working.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "name": "gitleaks_committed.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "name": "public_source.log",
+      "sha256": "6ffcd04171b1aa4b968c4b1527750608f07f4f549105ab5ab24331fc22cb0bc2"
+    },
+    {
+      "name": "public_source_review.json",
+      "sha256": "5f131a8eb1fea9f38cb5f42726a6101e76f4845bb436b10193063ececed3844e"
+    },
+    {
+      "name": "expected_selection.json",
+      "sha256": "a2ea799fd8270e6573349937ae7d7ca3382e33ef55dfe5b689624d5409de91ef"
+    },
+    {
+      "name": "prior_hosted_comparison.json",
+      "sha256": "194b7dd5faff48e4977b0e6da3b80f26943a0300a89b3e437e0b0a57efc9c78b"
+    },
+    {
+      "name": "gitleaks_post_push.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "name": "public_receipts_review.json",
+      "sha256": "7e2c63d282c17f0f0465ed059f9c3fbf3d5d92c8eb9974e6a55c0f3d1c72f00d"
+    },
+    {
+      "name": "receipt_proof.json",
+      "sha256": "2b95254af3dcec07a82486125540d424e8e1194103febc27c0868fff46e20b27"
+    },
+    {
+      "name": "preservation_final.json",
+      "sha256": "b89629a976274c8fb571f346a87e1aa6a6503213ff7317e88f9ba6da839ffabf"
+    },
+    {
+      "name": "hosted_required.log",
+      "sha256": "09157cd5c26f393b9b18a67cef5fe97d36c1d3bf05caf8166ca4e17eec8248f1"
+    },
+    {
+      "name": "hosted_final.json",
+      "sha256": "1a6a3fbbc56121779d93c3803ed35c0237e02038e567bf608430619da0ea3b0d"
+    },
+    {
+      "name": "startup_bytes.json",
+      "sha256": "84b8ce815f019ffaca502b075eb5b7814684785a88adc0fb284afd03a3511b67"
+    }
+  ],
+  "preservation_final": {
+    "lib": {
+      "files": 399,
+      "changed": 0,
+      "additions": 0,
+      "missing": 0
+    },
+    "workflow": {
+      "files": 6,
+      "changed": 0,
+      "additions": 0,
+      "missing": 0
+    },
+    "built": {
+      "files": 102,
+      "changed": 0,
+      "additions": 0,
+      "missing": 0
+    },
+    "evidence": {
+      "files": 3,
+      "changed": 0,
+      "additions": 0,
+      "missing": 0
+    },
+    "held185": {
+      "files": 7,
+      "changed": 0,
+      "additions": 0,
+      "missing": 0
+    },
+    "goldens": {
+      "files": 3061,
+      "changed": 0,
+      "additions": 0,
+      "missing": 0
+    },
+    "captures": {
+      "files": 1962,
+      "changed": 0,
+      "additions": 0,
+      "missing": 0
+    },
+    "supplemental_ignored_evidence": {
+      "files": 33497,
+      "changed": 0,
+      "timing": "Supplemental intake after baseline/initial edits; before final run. No before-baseline full ignored-text hash claim."
+    },
+    "unrelated_index_exact": true
+  },
+  "working_receipts": {
+    "reverse_proof": [
+      {
+        "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+        "reverse_own_edit_sha256_exact": true
+      },
+      {
+        "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+        "reverse_own_edit_sha256_exact": true
+      },
+      {
+        "path": "PRODUCT/APPROVED/QUESTIONS.md",
+        "reverse_own_edit_sha256_exact": true
+      }
+    ],
+    "publication": "queue/size/Q261 unstaged own receipts; preexisting staged document versions preserved and excluded"
+  },
+  "public_receipt_hit_review": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "line": 169,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": true,
+      "line_sha256": "2ed72c4d09429e75f88da743b4398c2d4af8d3f24bf9f0d886d6904488a23cd1"
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 488,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": true,
+      "line_sha256": "8a76e208024d0eb0cf036a77b00943fd52f0195ccb882105619e84390555e3bd"
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 632,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": true,
+      "line_sha256": "3cec020c941fa22655931fe30857b868f4d559a0b68fc32b24cb75dd95f4b835"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 60,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": true,
+      "line_sha256": "08e2b44f3cfad7293c3359ee8e416e182097e88e24059df1e4a906f188f825f4"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 88,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": true,
+      "line_sha256": "091f666e1b3800e877ad71fe6cd267b7c412494d94829ad4063a6547a28af744"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 91,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": true,
+      "line_sha256": "0c32622506e4ae659b323984ccabb2676e1072212f0976794750f2be0c857d29"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 105,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": true,
+      "line_sha256": "c437192ee261a564bff521b2b48e394eac89cadef1ec4edea3a6a5ba6d0b47ad"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 141,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": true,
+      "line_sha256": "1f8997113ae2cb15b32a0c3e8b9cddb1ab4a5a33665e343ce0624c5559d112d8"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 238,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": false,
+      "line_sha256": "90634bd0bbfd557458923952d85793e24befe7f76d31b5d58933665d6c26d0d1"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 240,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": false,
+      "line_sha256": "f45060326987b65043e66a8740f367b3ce3a6ccff057a7f2faee2d94ccae7459"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 244,
+      "kind": "money",
+      "inherited_exact_pre_task_working_line": true,
+      "also_in_staged_version": false,
+      "line_sha256": "d6e3ff7969b598bfe588ebc6195cb41288c659adc8eea30e47213cd108566efe"
+    }
+  ]
+}

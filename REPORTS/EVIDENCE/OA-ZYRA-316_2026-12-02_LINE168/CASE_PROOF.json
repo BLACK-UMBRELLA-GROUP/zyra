@@ -1,0 +1,2424 @@
+{
+  "baseline_head": "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
+  "cases": [
+    {
+      "original": "SOURCE/test/browse_more_actions_haptics_test.dart",
+      "sibling": "SOURCE/test/browse_more_actions_haptics_old_app_test.dart",
+      "declarations_before": 5,
+      "declarations_after": 5,
+      "declarations_byte_exact": true,
+      "helper_invocations": 0,
+      "helper_invocations_byte_exact": true,
+      "original_unchanged": false,
+      "declarations": [
+        {
+          "name": "Browse three-dot action emits haptic and opens once",
+          "kind": "testWidgets",
+          "sha256": "564c1f2e6a3e4c2606a9dca728a7e8f032cd385a3ffd9d83647f7d468661443c"
+        },
+        {
+          "name": "Browse three-dot emits haptic on open and overlay close",
+          "kind": "testWidgets",
+          "sha256": "0b08dd47d003b5679e9b116de14e696d94102d21f757f7d3a136c6d647c42b1b"
+        },
+        {
+          "name": "Browse three-dot still opens when member haptics are off",
+          "kind": "testWidgets",
+          "sha256": "6e5bc2fc9e0777d294b660e1736c302b3606b540575441495c4dece6c1910ca8"
+        },
+        {
+          "name": "Hide confirmation fills the nav with Cancel then red Hide profile",
+          "kind": "testWidgets",
+          "sha256": "f8fe022b98e168d647b32b23f08d95b07dbeb35af08a8ef4c7f9ad1fe8d3d06c"
+        },
+        {
+          "name": "hide confirmation has no popup and page tap restores nav",
+          "kind": "testWidgets",
+          "sha256": "87e199a9b5710b262c9da8ffe7b8b0c0c693b86850b636a46d6b6bd593f56b25"
+        }
+      ],
+      "runtime_before": [
+        {
+          "file": "browse_more_actions_haptics_test.dart",
+          "name": "Browse three-dot action emits haptic and opens once",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_more_actions_haptics_test.dart",
+          "name": "Browse three-dot emits haptic on open and overlay close",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_more_actions_haptics_test.dart",
+          "name": "Browse three-dot still opens when member haptics are off",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_more_actions_haptics_test.dart",
+          "name": "Hide confirmation fills the nav with Cancel then red Hide profile",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_more_actions_haptics_test.dart",
+          "name": "hide confirmation has no popup and page tap restores nav",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "browse_more_actions_haptics_old_app_test.dart",
+          "name": "Browse three-dot action emits haptic and opens once",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_more_actions_haptics_test.dart",
+          "name": "Hide confirmation fills the nav with Cancel then red Hide profile",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_more_actions_haptics_old_app_test.dart",
+          "name": "Browse three-dot emits haptic on open and overlay close",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_more_actions_haptics_old_app_test.dart",
+          "name": "Browse three-dot still opens when member haptics are off",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_more_actions_haptics_test.dart",
+          "name": "hide confirmation has no popup and page tap restores nav",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true,
+      "planned_runtime": 2,
+      "old_only_moved_runtime": 3,
+      "mixed_left_whole_runtime": 0,
+      "old_only_unmoved_fixture_question_runtime": 0,
+      "mixed_split_runtime": 0,
+      "whole_file_old_only": false,
+      "classification": [
+        {
+          "name": "Browse three-dot action emits haptic and opens once",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "ZyraBrowseMoreActionsButton"
+          ],
+          "reason": "R1"
+        },
+        {
+          "name": "Browse three-dot emits haptic on open and overlay close",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "ZyraBrowseMoreActionsButton",
+            "ZyraBrowseActionModeDismissLayer"
+          ],
+          "reason": "R1"
+        },
+        {
+          "name": "Browse three-dot still opens when member haptics are off",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "ZyraBrowseMoreActionsButton"
+          ],
+          "reason": "R1"
+        },
+        {
+          "name": "Hide confirmation fills the nav with Cancel then red Hide profile",
+          "classification": "PLANNED",
+          "disposition": "retained",
+          "targets": [
+            "ConfirmSheetTestEntry",
+            "showZyraConfirm"
+          ],
+          "reason": "R2"
+        },
+        {
+          "name": "hide confirmation has no popup and page tap restores nav",
+          "classification": "PLANNED",
+          "disposition": "retained",
+          "targets": [
+            "ConfirmSheetTestEntry",
+            "showZyraConfirm"
+          ],
+          "reason": "R2"
+        }
+      ]
+    },
+    {
+      "original": "SOURCE/test/browse_truth_test.dart",
+      "sibling": null,
+      "declarations_before": 4,
+      "declarations_after": 4,
+      "declarations_byte_exact": true,
+      "helper_invocations": 6,
+      "helper_invocations_byte_exact": true,
+      "original_unchanged": true,
+      "declarations": [
+        {
+          "name": "a signed-out discovery read is unavailable, not an empty success",
+          "kind": "test",
+          "sha256": "09268279a3a2593501dd1ce01e5ab016fe4772c6ab6077ad5bbf7491e4c8e0a3"
+        },
+        {
+          "name": "missing profile photo is a valid neutral placeholder",
+          "kind": "test",
+          "sha256": "231aea36a83ad81666bc80093bdc5b01c91ba79952f04a544b0de89bd2bf76c6"
+        },
+        {
+          "name": "(helper parameter)",
+          "kind": "testWidgets",
+          "sha256": "218a4bd14de45964628aa1ef337c61851ef23bc832c51afc7d61e05a14ef8812"
+        },
+        {
+          "name": "HTTP query failure and failed Hard Requirement check never become candidate success",
+          "kind": "test",
+          "sha256": "f5b18a5a6ad7fc4e447d6e73fb3063c2efaf5229cf27de07930b3f46e26f6b0a"
+        }
+      ],
+      "runtime_before": [
+        {
+          "file": "browse_truth_test.dart",
+          "name": "a signed-out discovery read is unavailable, not an empty success",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "missing profile photo is a valid neutral placeholder",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "HTTP query failure and failed Hard Requirement check never become candidate success",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "failed Browse read shows retry, not all caught up; empty retry is truthful",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "a throwing Browse source also leaves a visible retry",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "legacy 3:4 fills ordinary Profiles at Size(430.0, 932.0)",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "legacy 3:4 fills ordinary Profiles at Size(375.0, 667.0)",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "an older in-flight deck cannot overwrite a newer refresh",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "account replacement discards pending candidates",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "personal-hide unknown state controls real deck",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "personal-hide confirmed state controls real deck",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "browse_truth_test.dart",
+          "name": "a signed-out discovery read is unavailable, not an empty success",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "missing profile photo is a valid neutral placeholder",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "HTTP query failure and failed Hard Requirement check never become candidate success",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "failed Browse read shows retry, not all caught up; empty retry is truthful",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "a throwing Browse source also leaves a visible retry",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "legacy 3:4 fills ordinary Profiles at Size(430.0, 932.0)",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "legacy 3:4 fills ordinary Profiles at Size(375.0, 667.0)",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "an older in-flight deck cannot overwrite a newer refresh",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "account replacement discards pending candidates",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "personal-hide unknown state controls real deck",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "browse_truth_test.dart",
+          "name": "personal-hide confirmed state controls real deck",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true,
+      "planned_runtime": 3,
+      "old_only_moved_runtime": 0,
+      "mixed_left_whole_runtime": 2,
+      "old_only_unmoved_fixture_question_runtime": 6,
+      "mixed_split_runtime": 0,
+      "whole_file_old_only": false,
+      "classification": [
+        {
+          "name": "a signed-out discovery read is unavailable, not an empty success",
+          "classification": "PLANNED",
+          "disposition": "retained unchanged",
+          "targets": [
+            "ZyraDiscoveryService.fetchCandidatesResult"
+          ],
+          "reason": "R7"
+        },
+        {
+          "name": "missing profile photo is a valid neutral placeholder",
+          "classification": "PLANNED",
+          "disposition": "retained unchanged",
+          "targets": [
+            "SeekerProfile.photoUrl"
+          ],
+          "reason": "R7"
+        },
+        {
+          "name": "HTTP query failure and failed Hard Requirement check never become candidate success",
+          "classification": "PLANNED",
+          "disposition": "retained unchanged",
+          "targets": [
+            "ZyraDiscoveryService.fetchCandidatesResult"
+          ],
+          "reason": "R7"
+        },
+        {
+          "name": "failed Browse read shows retry, not all caught up; empty retry is truthful",
+          "classification": "OLD ONLY",
+          "disposition": "blocked; file retained unchanged",
+          "targets": [
+            "BrowseScreen"
+          ],
+          "reason": "R8"
+        },
+        {
+          "name": "a throwing Browse source also leaves a visible retry",
+          "classification": "OLD ONLY",
+          "disposition": "blocked; file retained unchanged",
+          "targets": [
+            "BrowseScreen"
+          ],
+          "reason": "R8"
+        },
+        {
+          "name": "legacy 3:4 fills ordinary Profiles at Size(430.0, 932.0)",
+          "classification": "MIXED",
+          "disposition": "retained whole under brief rule 3",
+          "targets": [
+            "BrowseScreen",
+            "ZyraProfileImage"
+          ],
+          "reason": "R9"
+        },
+        {
+          "name": "legacy 3:4 fills ordinary Profiles at Size(375.0, 667.0)",
+          "classification": "MIXED",
+          "disposition": "retained whole under brief rule 3",
+          "targets": [
+            "BrowseScreen",
+            "ZyraProfileImage"
+          ],
+          "reason": "R9"
+        },
+        {
+          "name": "an older in-flight deck cannot overwrite a newer refresh",
+          "classification": "OLD ONLY",
+          "disposition": "blocked; file retained unchanged",
+          "targets": [
+            "BrowseScreen"
+          ],
+          "reason": "R8"
+        },
+        {
+          "name": "account replacement discards pending candidates",
+          "classification": "OLD ONLY",
+          "disposition": "blocked; file retained unchanged",
+          "targets": [
+            "BrowseScreen"
+          ],
+          "reason": "R8"
+        },
+        {
+          "name": "personal-hide unknown state controls real deck",
+          "classification": "OLD ONLY",
+          "disposition": "blocked; file retained unchanged",
+          "targets": [
+            "BrowseScreen"
+          ],
+          "reason": "R8"
+        },
+        {
+          "name": "personal-hide confirmed state controls real deck",
+          "classification": "OLD ONLY",
+          "disposition": "blocked; file retained unchanged",
+          "targets": [
+            "BrowseScreen"
+          ],
+          "reason": "R8"
+        }
+      ]
+    },
+    {
+      "original": "SOURCE/test/chapter2_photo_opening_owner_test.dart",
+      "sibling": null,
+      "declarations_before": 1,
+      "declarations_after": 1,
+      "declarations_byte_exact": true,
+      "helper_invocations": 11,
+      "helper_invocations_byte_exact": true,
+      "original_unchanged": true,
+      "declarations": [
+        {
+          "name": "(helper parameter)",
+          "kind": "testWidgets",
+          "sha256": "a27b485e166751710816ee39e5f5d1564119c526c650486438208aec0ad67315"
+        }
+      ],
+      "runtime_before": [
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "picker cannot open crop or upload after replacement",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "private crop and retained approval withdraw after replacement",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "already dispatched A upload cannot sign or continue as B after replacement",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "picker cannot open crop or upload after account ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "private crop and retained approval withdraw after account ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "already dispatched A upload cannot sign or continue as B after account ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "picker cannot open crop or upload after SDK ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "private crop and retained approval withdraw after SDK ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "already dispatched A upload cannot sign or continue as B after SDK ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "picker completion under a cover never pushes crop and releases owned busy state",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "covered and disposed Add callbacks cannot invoke the picker",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "same-key mode ABA cannot release an older picker",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "same-key gender ABA cannot release an older picker",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "protected authority ABA never converts pending photo selection to live mode",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "protected preview session ABA never converts pending photo selection to live mode",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "healthy token refresh still allows an owned ordinary upload dispatch",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "current-owner crop cancellation returns to a usable unchanged photo page",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "owned local photo batch publishes three photos and keeps the existing minimum",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "existing six-photo Chapter2 ceiling is unchanged",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "picker cannot open crop or upload after replacement",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "private crop and retained approval withdraw after replacement",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "already dispatched A upload cannot sign or continue as B after replacement",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "picker cannot open crop or upload after account ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "private crop and retained approval withdraw after account ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "already dispatched A upload cannot sign or continue as B after account ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "picker cannot open crop or upload after SDK ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "private crop and retained approval withdraw after SDK ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "already dispatched A upload cannot sign or continue as B after SDK ABA",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "picker completion under a cover never pushes crop and releases owned busy state",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "covered and disposed Add callbacks cannot invoke the picker",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "same-key mode ABA cannot release an older picker",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "same-key gender ABA cannot release an older picker",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "protected authority ABA never converts pending photo selection to live mode",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "protected preview session ABA never converts pending photo selection to live mode",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "healthy token refresh still allows an owned ordinary upload dispatch",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "current-owner crop cancellation returns to a usable unchanged photo page",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "owned local photo batch publishes three photos and keeps the existing minimum",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "chapter2_photo_opening_owner_test.dart",
+          "name": "existing six-photo Chapter2 ceiling is unchanged",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true,
+      "planned_runtime": 0,
+      "old_only_moved_runtime": 0,
+      "mixed_left_whole_runtime": 9,
+      "old_only_unmoved_fixture_question_runtime": 10,
+      "mixed_split_runtime": 0,
+      "whole_file_old_only": false,
+      "classification": [
+        {
+          "name": "picker cannot open crop or upload after replacement",
+          "classification": "OLD ONLY",
+          "reason": "Old Chapter2 caller dispatch/lifetime/preview binding/count; shared services are fixture inputs; absent crop never mounts retained renderer"
+        },
+        {
+          "name": "private crop and retained approval withdraw after replacement",
+          "classification": "MIXED",
+          "reason": "Mounted retained PhotoCropReviewScreen preview/approval/cancel/save integrated with old Chapter2 caller"
+        },
+        {
+          "name": "already dispatched A upload cannot sign or continue as B after replacement",
+          "classification": "MIXED",
+          "reason": "Mounted retained PhotoCropReviewScreen preview/approval/cancel/save integrated with old Chapter2 caller"
+        },
+        {
+          "name": "picker cannot open crop or upload after account ABA",
+          "classification": "OLD ONLY",
+          "reason": "Old Chapter2 caller dispatch/lifetime/preview binding/count; shared services are fixture inputs; absent crop never mounts retained renderer"
+        },
+        {
+          "name": "private crop and retained approval withdraw after account ABA",
+          "classification": "MIXED",
+          "reason": "Mounted retained PhotoCropReviewScreen preview/approval/cancel/save integrated with old Chapter2 caller"
+        },
+        {
+          "name": "already dispatched A upload cannot sign or continue as B after account ABA",
+          "classification": "MIXED",
+          "reason": "Mounted retained PhotoCropReviewScreen preview/approval/cancel/save integrated with old Chapter2 caller"
+        },
+        {
+          "name": "picker cannot open crop or upload after SDK ABA",
+          "classification": "OLD ONLY",
+          "reason": "Old Chapter2 caller dispatch/lifetime/preview binding/count; shared services are fixture inputs; absent crop never mounts retained renderer"
+        },
+        {
+          "name": "private crop and retained approval withdraw after SDK ABA",
+          "classification": "MIXED",
+          "reason": "Mounted retained PhotoCropReviewScreen preview/approval/cancel/save integrated with old Chapter2 caller"
+        },
+        {
+          "name": "already dispatched A upload cannot sign or continue as B after SDK ABA",
+          "classification": "MIXED",
+          "reason": "Mounted retained PhotoCropReviewScreen preview/approval/cancel/save integrated with old Chapter2 caller"
+        },
+        {
+          "name": "picker completion under a cover never pushes crop and releases owned busy state",
+          "classification": "OLD ONLY",
+          "reason": "Old Chapter2 caller dispatch/lifetime/preview binding/count; shared services are fixture inputs; absent crop never mounts retained renderer"
+        },
+        {
+          "name": "covered and disposed Add callbacks cannot invoke the picker",
+          "classification": "OLD ONLY",
+          "reason": "Old Chapter2 caller dispatch/lifetime/preview binding/count; shared services are fixture inputs; absent crop never mounts retained renderer"
+        },
+        {
+          "name": "same-key mode ABA cannot release an older picker",
+          "classification": "OLD ONLY",
+          "reason": "Old Chapter2 caller dispatch/lifetime/preview binding/count; shared services are fixture inputs; absent crop never mounts retained renderer"
+        },
+        {
+          "name": "same-key gender ABA cannot release an older picker",
+          "classification": "OLD ONLY",
+          "reason": "Old Chapter2 caller dispatch/lifetime/preview binding/count; shared services are fixture inputs; absent crop never mounts retained renderer"
+        },
+        {
+          "name": "protected authority ABA never converts pending photo selection to live mode",
+          "classification": "OLD ONLY",
+          "reason": "Old Chapter2 caller dispatch/lifetime/preview binding/count; shared services are fixture inputs; absent crop never mounts retained renderer"
+        },
+        {
+          "name": "protected preview session ABA never converts pending photo selection to live mode",
+          "classification": "OLD ONLY",
+          "reason": "Old Chapter2 caller dispatch/lifetime/preview binding/count; shared services are fixture inputs; absent crop never mounts retained renderer"
+        },
+        {
+          "name": "healthy token refresh still allows an owned ordinary upload dispatch",
+          "classification": "MIXED",
+          "reason": "Mounted retained PhotoCropReviewScreen preview/approval/cancel/save integrated with old Chapter2 caller"
+        },
+        {
+          "name": "current-owner crop cancellation returns to a usable unchanged photo page",
+          "classification": "MIXED",
+          "reason": "Mounted retained PhotoCropReviewScreen preview/approval/cancel/save integrated with old Chapter2 caller"
+        },
+        {
+          "name": "owned local photo batch publishes three photos and keeps the existing minimum",
+          "classification": "MIXED",
+          "reason": "Mounted retained PhotoCropReviewScreen preview/approval/cancel/save integrated with old Chapter2 caller"
+        },
+        {
+          "name": "existing six-photo Chapter2 ceiling is unchanged",
+          "classification": "OLD ONLY",
+          "reason": "Old Chapter2 caller dispatch/lifetime/preview binding/count; shared services are fixture inputs; absent crop never mounts retained renderer"
+        }
+      ]
+    },
+    {
+      "original": "SOURCE/test/compatibility_product_consolidation_test.dart",
+      "sibling": "SOURCE/test/compatibility_product_consolidation_old_app_test.dart",
+      "declarations_before": 5,
+      "declarations_after": 5,
+      "declarations_byte_exact": true,
+      "helper_invocations": 0,
+      "helper_invocations_byte_exact": true,
+      "original_unchanged": false,
+      "declarations": [
+        {
+          "name": "one current product uses full-detail authority, not earlier overall",
+          "kind": "test",
+          "sha256": "dc772a151a791b2d7434980bf04f6d1b964c220c85d594423c14fd6fbbf136d7"
+        },
+        {
+          "name": "merging the product does not activate the full-detail spending fuse",
+          "kind": "test",
+          "sha256": "f8ee9d93e2a33bdab3c18adc5ab8978be0306630ef97ffa683cb1fb5053ffb2c"
+        },
+        {
+          "name": "single, three and five-packs share one approved current catalogue",
+          "kind": "test",
+          "sha256": "47bf97fc88d891f0cca916e7cde35a6085aecea527aea38ac38e0f0c4203576c"
+        },
+        {
+          "name": "ordinary uncertain full-reveal recovery cannot accept an old overall row",
+          "kind": "test",
+          "sha256": "89eef703a7f1c05d16f6b1e9bd18a480d2ba9a1c7ab852022989a7bbb3588029"
+        },
+        {
+          "name": "ordinary new reveal never falls back to an earlier overall credit",
+          "kind": "test",
+          "sha256": "742ddca1014a3421dd6e2e2df33c31a2ad7bd64b0b1ccba3c12da292707e7af0"
+        }
+      ],
+      "runtime_before": [
+        {
+          "file": "compatibility_product_consolidation_test.dart",
+          "name": "one current product uses full-detail authority, not earlier overall",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_product_consolidation_test.dart",
+          "name": "merging the product does not activate the full-detail spending fuse",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_product_consolidation_test.dart",
+          "name": "single, three and five-packs share one approved current catalogue",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_product_consolidation_test.dart",
+          "name": "ordinary uncertain full-reveal recovery cannot accept an old overall row",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_product_consolidation_test.dart",
+          "name": "ordinary new reveal never falls back to an earlier overall credit",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "compatibility_product_consolidation_old_app_test.dart",
+          "name": "ordinary uncertain full-reveal recovery cannot accept an old overall row",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_product_consolidation_test.dart",
+          "name": "one current product uses full-detail authority, not earlier overall",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_product_consolidation_test.dart",
+          "name": "merging the product does not activate the full-detail spending fuse",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_product_consolidation_test.dart",
+          "name": "single, three and five-packs share one approved current catalogue",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_product_consolidation_old_app_test.dart",
+          "name": "ordinary new reveal never falls back to an earlier overall credit",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true,
+      "planned_runtime": 3,
+      "old_only_moved_runtime": 2,
+      "mixed_left_whole_runtime": 0,
+      "old_only_unmoved_fixture_question_runtime": 0,
+      "mixed_split_runtime": 0,
+      "whole_file_old_only": false,
+      "classification": [
+        {
+          "name": "one current product uses full-detail authority, not earlier overall",
+          "classification": "PLANNED",
+          "reason": "Retained unlock service/catalogue contract"
+        },
+        {
+          "name": "merging the product does not activate the full-detail spending fuse",
+          "classification": "PLANNED",
+          "reason": "Retained unlock service/catalogue contract"
+        },
+        {
+          "name": "single, three and five-packs share one approved current catalogue",
+          "classification": "PLANNED",
+          "reason": "Retained unlock service/catalogue contract"
+        },
+        {
+          "name": "ordinary uncertain full-reveal recovery cannot accept an old overall row",
+          "classification": "OLD ONLY",
+          "reason": "Static old profile_unlock_screen recovery/spend contract"
+        },
+        {
+          "name": "ordinary new reveal never falls back to an earlier overall credit",
+          "classification": "OLD ONLY",
+          "reason": "Static old profile_unlock_screen recovery/spend contract"
+        }
+      ]
+    },
+    {
+      "original": "SOURCE/test/compatibility_route_toggle_test.dart",
+      "sibling": null,
+      "declarations_before": 18,
+      "declarations_after": 18,
+      "declarations_byte_exact": true,
+      "helper_invocations": 0,
+      "helper_invocations_byte_exact": true,
+      "original_unchanged": true,
+      "declarations": [
+        {
+          "name": "code-only sample balances render without developer selectors at ${viewport.size.width}/${viewport.scale}",
+          "kind": "testWidgets",
+          "sha256": "0bf94ad26039fb96a998df6efa6938c799fd93d3a2ed0e1a62cdc48058c7af27"
+        },
+        {
+          "name": "five unified credits are exact and idempotent without a legacy balance",
+          "kind": "testWidgets",
+          "sha256": "b89dfdd128ca08ceea1dd038c68be0d267d5f4e7bb87b058a557cbc9bd19c4b8"
+        },
+        {
+          "name": "zero, one, and five assign only the unified route balance",
+          "kind": "testWidgets",
+          "sha256": "d272f9c016feb897e702940e69de445d30b8b2d5637cd32692f3d5415b9e16c2"
+        },
+        {
+          "name": "one successful sample unlock reveals every section only once",
+          "kind": "testWidgets",
+          "sha256": "4c07298f3922cb6eded312790e7ca7b7458c8878529059d80efc395c0b0fddf4"
+        },
+        {
+          "name": "unified demo stock does not open the live category-spend fuse",
+          "kind": "testWidgets",
+          "sha256": "d415e689d935813a95b55544c7859fe6cf01d7d4a6f9793d90a65cdc9dfa053f"
+        },
+        {
+          "name": "local unlock reveals each area at ${viewport.width} \u00d7 ${viewport.height}",
+          "kind": "testWidgets",
+          "sha256": "59910ea0c9735b9b33963bd90b3666af1283c80a5d36972e1fe752889195d337"
+        },
+        {
+          "name": "five-credit demo double tap and saved callback spend one unified credit",
+          "kind": "testWidgets",
+          "sha256": "fbdf5fa6ec880d3e2c72c997595798ecf537691abb023765bec037004988b879"
+        },
+        {
+          "name": "zero unified credits disables demo and rejects its enabled callback",
+          "kind": "testWidgets",
+          "sha256": "dc884079ef5631ac76bbc438cab8245d4118d8c941d7fe06e3297adc31646a2c"
+        },
+        {
+          "name": "reopening a unified demo route resets its result and local balance",
+          "kind": "testWidgets",
+          "sha256": "8f6876a9866da21dd92848081396e068d9bef45f70d0bc20a713762b9dfa189b"
+        },
+        {
+          "name": "authority revocation clears an already revealed full demo",
+          "kind": "testWidgets",
+          "sha256": "51a508cb3384ca0265326968bdd7321f71064faf90525ad0202bd9bbf992cea7"
+        },
+        {
+          "name": "covered route rejects its old option and direct setter",
+          "kind": "testWidgets",
+          "sha256": "1c3bf2131b3369f0291003e7ec0f3d5b07b012a1edc973815a13c13f5fcd9164"
+        },
+        {
+          "name": "another sample starts independently and rejects the old owner",
+          "kind": "testWidgets",
+          "sha256": "4913948c74e629655418fa80cc8fd0b2cae808d6c9f48ac8db6fa1fcdab0db92"
+        },
+        {
+          "name": "closing returns Browse and rejects disposed callbacks",
+          "kind": "testWidgets",
+          "sha256": "ee185f2406d77fb99a868f745a115776dd40370854c2c860a14345c7851c64e4"
+        },
+        {
+          "name": "reopening the same sample resets route-only balance overrides",
+          "kind": "testWidgets",
+          "sha256": "0008ba5fced5787a2f4581e70823da5570e5ee96e6a07c202fc39b4608881204"
+        },
+        {
+          "name": "revoked raw sample denies without a live balance fallback",
+          "kind": "testWidgets",
+          "sha256": "0b4d213e44dd385422ad8893b5ea3f296fb910ea1d376f6ccf4d6b64399995bf"
+        },
+        {
+          "name": "unauthorized sample cannot gain preview mode after construction",
+          "kind": "testWidgets",
+          "sha256": "6e9ea9b8c1ce043d6afb54c9b4c9989b31153f4d7e2e4d043f1a2b6978ec9eb1"
+        },
+        {
+          "name": "real UUID route never attaches local sample credit controls",
+          "kind": "testWidgets",
+          "sha256": "7cc0003690a9710afa73ca88c6a9918f63a017d65b515c58f5f1d8adcb303810"
+        },
+        {
+          "name": "route balance choices never purchase or change catalogue selection",
+          "kind": "testWidgets",
+          "sha256": "f9dcddc92e243bd0ca4736e1a40f15dc85b9b8b0235724a7a306108d956d880c"
+        }
+      ],
+      "runtime_before": [
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "code-only sample balances render without developer selectors at 390.0/1.0",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "code-only sample balances render without developer selectors at 320.0/1.3",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "five unified credits are exact and idempotent without a legacy balance",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "zero, one, and five assign only the unified route balance",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "one successful sample unlock reveals every section only once",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "unified demo stock does not open the live category-spend fuse",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "local unlock reveals each area at 430.0 \u00d7 932.0",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "local unlock reveals each area at 375.0 \u00d7 667.0",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "five-credit demo double tap and saved callback spend one unified credit",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "zero unified credits disables demo and rejects its enabled callback",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "reopening a unified demo route resets its result and local balance",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "authority revocation clears an already revealed full demo",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "covered route rejects its old option and direct setter",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "another sample starts independently and rejects the old owner",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "closing returns Browse and rejects disposed callbacks",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "reopening the same sample resets route-only balance overrides",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "revoked raw sample denies without a live balance fallback",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "unauthorized sample cannot gain preview mode after construction",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "real UUID route never attaches local sample credit controls",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "route balance choices never purchase or change catalogue selection",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "code-only sample balances render without developer selectors at 390.0/1.0",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "code-only sample balances render without developer selectors at 320.0/1.3",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "five unified credits are exact and idempotent without a legacy balance",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "zero, one, and five assign only the unified route balance",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "one successful sample unlock reveals every section only once",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "unified demo stock does not open the live category-spend fuse",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "local unlock reveals each area at 430.0 \u00d7 932.0",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "local unlock reveals each area at 375.0 \u00d7 667.0",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "five-credit demo double tap and saved callback spend one unified credit",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "zero unified credits disables demo and rejects its enabled callback",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "reopening a unified demo route resets its result and local balance",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "authority revocation clears an already revealed full demo",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "covered route rejects its old option and direct setter",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "another sample starts independently and rejects the old owner",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "closing returns Browse and rejects disposed callbacks",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "reopening the same sample resets route-only balance overrides",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "revoked raw sample denies without a live balance fallback",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "unauthorized sample cannot gain preview mode after construction",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "real UUID route never attaches local sample credit controls",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "compatibility_route_toggle_test.dart",
+          "name": "route balance choices never purchase or change catalogue selection",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true,
+      "planned_runtime": 0,
+      "old_only_moved_runtime": 0,
+      "mixed_left_whole_runtime": 20,
+      "old_only_unmoved_fixture_question_runtime": 0,
+      "mixed_split_runtime": 0,
+      "whole_file_old_only": false,
+      "classification": [
+        {
+          "name": "code-only sample balances render without developer selectors at 390.0/1.0",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "code-only sample balances render without developer selectors at 320.0/1.3",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "five unified credits are exact and idempotent without a legacy balance",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "zero, one, and five assign only the unified route balance",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "one successful sample unlock reveals every section only once",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "unified demo stock does not open the live category-spend fuse",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "local unlock reveals each area at 430.0 \u00d7 932.0",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "local unlock reveals each area at 375.0 \u00d7 667.0",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "five-credit demo double tap and saved callback spend one unified credit",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "zero unified credits disables demo and rejects its enabled callback",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "reopening a unified demo route resets its result and local balance",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "authority revocation clears an already revealed full demo",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "covered route rejects its old option and direct setter",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "another sample starts independently and rejects the old owner",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "closing returns Browse and rejects disposed callbacks",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "reopening the same sample resets route-only balance overrides",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "revoked raw sample denies without a live balance fallback",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "unauthorized sample cannot gain preview mode after construction",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "real UUID route never attaches local sample credit controls",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        },
+        {
+          "name": "route balance choices never purchase or change catalogue selection",
+          "classification": "MIXED",
+          "reason": "Every old-route sequence invokes unchanged _expectNoBackend, directly asserting retained telemetry remoteAcceptedCount/remoteFailureCount stay zero; same-route safety proof is inseparable"
+        }
+      ]
+    },
+    {
+      "original": "SOURCE/test/connections_design_defaults_test.dart",
+      "sibling": "SOURCE/test/connections_design_defaults_old_app_test.dart",
+      "declarations_before": 23,
+      "declarations_after": 23,
+      "declarations_byte_exact": true,
+      "helper_invocations": 0,
+      "helper_invocations_byte_exact": true,
+      "original_unchanged": false,
+      "declarations": [
+        {
+          "name": "Potential Paused and Ended hide Report until their card is expanded",
+          "kind": "testWidgets",
+          "sha256": "a1583473d2f46f3fde6143221550ba9b08a99ea85804a6a81b0245e64b53277c"
+        },
+        {
+          "name": "Journey cards use one centred header arrow only while collapsed",
+          "kind": "testWidgets",
+          "sha256": "626c47e16004afbc4c71fc2e0f225e1ab7b76ed3ef6d9805dcb69aac2623bdc1"
+        },
+        {
+          "name": "Considered Saved and Passed copy Potential arrow position",
+          "kind": "testWidgets",
+          "sha256": "23e403eed3856f524c308316281833c08b448531f3547822c40f5dceeb1076ec"
+        },
+        {
+          "name": "Activity cards show identity, exact actions, and expanded report flag",
+          "kind": "testWidgets",
+          "sha256": "c604aee739c96c49563045e91673b6682e813777ff1474ffddce3a6d0074b4fb"
+        },
+        {
+          "name": "Activity compact expansion survives narrow large text",
+          "kind": "testWidgets",
+          "sha256": "886ecc9a57b640f7768793ea4cf5816c716b11d7e5b29c8c2826ca207b6309df"
+        },
+        {
+          "name": "Activity main and Pass actions use one neutral glass colour",
+          "kind": "testWidgets",
+          "sha256": "93cf3f8b069eb44a1b6de45d932608ce5a341069eab73d1c0688eda7c1ac4891"
+        },
+        {
+          "name": "Journey and Activity allow only one expanded card",
+          "kind": "testWidgets",
+          "sha256": "4aa41663cabf8fde1bb6382a740e1e720eb93b8778095a07dcf50285c1370397"
+        },
+        {
+          "name": "moved Introduction keeps its Guardian attribution",
+          "kind": "testWidgets",
+          "sha256": "0438646097f833c54115250e6b2f465318112d42022fe1cee1d2efb653b8def1"
+        },
+        {
+          "name": "Compact Chips fill the card with three equal actions",
+          "kind": "testWidgets",
+          "sha256": "024ad47c20d299454a33a486028da2dca6182a2328a194c9f3776b15e5a2fa90"
+        },
+        {
+          "name": "approved Accent Marker heading omits numeric counts",
+          "kind": "testWidgets",
+          "sha256": "ead7f3cdfa8dd5d0c4e7b6b3e0e40f73dbb26a9ec0e84866625bd7d7b5d50b00"
+        },
+        {
+          "name": "Potential keeps Report top-right and gives two actions width",
+          "kind": "testWidgets",
+          "sha256": "b1687c3d38316a00b139c0c055e967c853e2f3f8940754e1a52ace5283f7660f"
+        },
+        {
+          "name": "Paused groups Journey references and leaves two card actions",
+          "kind": "testWidgets",
+          "sha256": "3823b2db38d4c967dff910213326fe993bc57d15b969e91d5a8fe4d24c0b7cf3"
+        },
+        {
+          "name": "Ended keeps Timeline and Compatibility in Journey section",
+          "kind": "testWidgets",
+          "sha256": "7808ab98857e6bf3296944bcf6a3096b854f0b839c6d8fd7b5724a63ba7a728e"
+        },
+        {
+          "name": "Founder TestFlight hold removes every Request New Journey control",
+          "kind": "testWidgets",
+          "sha256": "2a46c213513b4cdfa94ec60ca4d1b1db3c0dd2140e7eca66719f7e2b96a2bdbf"
+        },
+        {
+          "name": "Founder TestFlight hold short-circuits Journey request RPC wrappers",
+          "kind": "test",
+          "sha256": "b01c4e81b991aef112967aa6f336010520ca06d0886401373217790fa0fa3fff"
+        },
+        {
+          "name": "end and ended surfaces do not promise the held 60-day request path",
+          "kind": "testWidgets",
+          "sha256": "e2f2569392075aa8e229ef23d6ea74ea1cbb3b597a35580b237e56be4c16570c"
+        },
+        {
+          "name": "all Journey cards avoid overflow at compact large-text width",
+          "kind": "testWidgets",
+          "sha256": "4960c857b194fd56942eea956f821370dc0acc0904819f9e3ac1eaf9440daa8c"
+        },
+        {
+          "name": "Introduction fixtures preserve real rows and add unique extras",
+          "kind": "test",
+          "sha256": "28451ce0d7a7f98714eecf3befaa9f251b90fd13040091254104c731bb0f63a4"
+        },
+        {
+          "name": "local Introduction Preview bypasses only the development load gate",
+          "kind": "test",
+          "sha256": "549fdeca5ddb503599b58b0c8dbc0c5b24183e3e8a123709ed660a67c51954b9"
+        },
+        {
+          "name": "Activity previews preserve truth and remain unique by group",
+          "kind": "test",
+          "sha256": "6e7db9d6c8eb72fdd130908ab7a5103d6cd9f927a22fb2f6b92f13ac1ae4f5f8"
+        },
+        {
+          "name": "moved local fixtures appear in exactly one Activity section",
+          "kind": "test",
+          "sha256": "677e23a2f914e0df462554d475ee4997a6a37e99007592934b0366f6dd5bb323"
+        },
+        {
+          "name": "Introduction fixture surface renders exact 0, 1 and 5 rows",
+          "kind": "testWidgets",
+          "sha256": "ef8ba036e149f02fef45e98e6334578c134f4b2779392bbdd5e5b0cf7ce63357"
+        },
+        {
+          "name": "local Introduction fixture exposes safe local test actions",
+          "kind": "testWidgets",
+          "sha256": "a2243b49490fc4b120673d2565ecdf9d392e34363aadf46dcf19b23731bd9a7d"
+        }
+      ],
+      "runtime_before": [
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Potential Paused and Ended hide Report until their card is expanded",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Journey cards use one centred header arrow only while collapsed",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Considered Saved and Passed copy Potential arrow position",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Activity cards show identity, exact actions, and expanded report flag",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Activity compact expansion survives narrow large text",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Activity main and Pass actions use one neutral glass colour",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Journey and Activity allow only one expanded card",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "moved Introduction keeps its Guardian attribution",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Compact Chips fill the card with three equal actions",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "approved Accent Marker heading omits numeric counts",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Potential keeps Report top-right and gives two actions width",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Paused groups Journey references and leaves two card actions",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Ended keeps Timeline and Compatibility in Journey section",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Founder TestFlight hold removes every Request New Journey control",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Founder TestFlight hold short-circuits Journey request RPC wrappers",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "end and ended surfaces do not promise the held 60-day request path",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "all Journey cards avoid overflow at compact large-text width",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Introduction fixtures preserve real rows and add unique extras",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "local Introduction Preview bypasses only the development load gate",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Activity previews preserve truth and remain unique by group",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "moved local fixtures appear in exactly one Activity section",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Introduction fixture surface renders exact 0, 1 and 5 rows",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "local Introduction fixture exposes safe local test actions",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Founder TestFlight hold removes every Request New Journey control",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "Founder TestFlight hold short-circuits Journey request RPC wrappers",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_test.dart",
+          "name": "end and ended surfaces do not promise the held 60-day request path",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Potential Paused and Ended hide Report until their card is expanded",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Journey cards use one centred header arrow only while collapsed",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Considered Saved and Passed copy Potential arrow position",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Activity cards show identity, exact actions, and expanded report flag",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Activity compact expansion survives narrow large text",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Activity main and Pass actions use one neutral glass colour",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Journey and Activity allow only one expanded card",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "moved Introduction keeps its Guardian attribution",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Compact Chips fill the card with three equal actions",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "approved Accent Marker heading omits numeric counts",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Potential keeps Report top-right and gives two actions width",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Paused groups Journey references and leaves two card actions",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Ended keeps Timeline and Compatibility in Journey section",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "all Journey cards avoid overflow at compact large-text width",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Introduction fixtures preserve real rows and add unique extras",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "local Introduction Preview bypasses only the development load gate",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Activity previews preserve truth and remain unique by group",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "moved local fixtures appear in exactly one Activity section",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "Introduction fixture surface renders exact 0, 1 and 5 rows",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "connections_design_defaults_old_app_test.dart",
+          "name": "local Introduction fixture exposes safe local test actions",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true,
+      "planned_runtime": 1,
+      "old_only_moved_runtime": 20,
+      "mixed_left_whole_runtime": 2,
+      "old_only_unmoved_fixture_question_runtime": 0,
+      "mixed_split_runtime": 0,
+      "whole_file_old_only": false,
+      "classification": [
+        {
+          "name": "Potential Paused and Ended hide Report until their card is expanded",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsJourneyCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Journey cards use one centred header arrow only while collapsed",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsJourneyCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Considered Saved and Passed copy Potential arrow position",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsJourneyCardTestSurface",
+            "buildZyraConnectionsActivityCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Activity cards show identity, exact actions, and expanded report flag",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsActivityCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Activity compact expansion survives narrow large text",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsActivityCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Activity main and Pass actions use one neutral glass colour",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsActivityCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Journey and Activity allow only one expanded card",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsExclusiveExpansionTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "moved Introduction keeps its Guardian attribution",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsActivityCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Compact Chips fill the card with three equal actions",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsDesignTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "approved Accent Marker heading omits numeric counts",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsDesignTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Potential keeps Report top-right and gives two actions width",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsJourneyCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Paused groups Journey references and leaves two card actions",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsJourneyCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Ended keeps Timeline and Compatibility in Journey section",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsJourneyCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Founder TestFlight hold removes every Request New Journey control",
+          "classification": "MIXED",
+          "disposition": "retained whole under brief rule 3",
+          "targets": [
+            "ZyraReleaseGates.requestNewJourneyEnabled",
+            "buildZyraConnectionsJourneyCardTestSurface"
+          ],
+          "reason": "R4"
+        },
+        {
+          "name": "Founder TestFlight hold short-circuits Journey request RPC wrappers",
+          "classification": "PLANNED",
+          "disposition": "retained",
+          "targets": [
+            "ZyraJourneyService.fetchMayRequestNewJourneyIds",
+            "ZyraJourneyService.requestNewJourney",
+            "ZyraJourneyService.respondToJourneyRequest"
+          ],
+          "reason": "R5"
+        },
+        {
+          "name": "end and ended surfaces do not promise the held 60-day request path",
+          "classification": "MIXED",
+          "disposition": "retained whole under brief rule 3",
+          "targets": [
+            "ZyraReleaseGates.requestNewJourneyUnavailable",
+            "buildZyraEndConfirmationTestSurface",
+            "buildZyraJourneyEndedCompleteTestSurface",
+            "buildZyraEndedJourneyTestSurface"
+          ],
+          "reason": "R6"
+        },
+        {
+          "name": "all Journey cards avoid overflow at compact large-text width",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraConnectionsJourneyCardTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Introduction fixtures preserve real rows and add unique extras",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "composeZyraIntroductionPreviewSuggestions"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "local Introduction Preview bypasses only the development load gate",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "shouldZyraIntroductionShowLoading"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Activity previews preserve truth and remain unique by group",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "composeZyraActivityPreviewProfiles"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "moved local fixtures appear in exactly one Activity section",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "composeZyraActivityTestBuckets"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "Introduction fixture surface renders exact 0, 1 and 5 rows",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraIntroductionPreviewTestSurface"
+          ],
+          "reason": "R3"
+        },
+        {
+          "name": "local Introduction fixture exposes safe local test actions",
+          "classification": "OLD ONLY",
+          "disposition": "moved unchanged",
+          "targets": [
+            "buildZyraIntroductionPreviewTestSurface"
+          ],
+          "reason": "R3"
+        }
+      ]
+    },
+    {
+      "original": "SOURCE/test/dashboard_landing_and_surface_persistence_test.dart",
+      "sibling": null,
+      "declarations_before": 5,
+      "declarations_after": 5,
+      "declarations_byte_exact": true,
+      "helper_invocations": 0,
+      "helper_invocations_byte_exact": true,
+      "original_unchanged": true,
+      "declarations": [
+        {
+          "name": "fresh preferences start on Light and saved haptic levels are restored",
+          "kind": "test",
+          "sha256": "79cc80e8e28c5a8079274d171c44dc2f908af99fbeb363eeedf8f6490bcec930"
+        },
+        {
+          "name": "normal Seeker and Guardian shells default to Dashboard",
+          "kind": "test",
+          "sha256": "7dfde731428dcc0a5b338f8dee1a6a7932c2d8fd1fd6585e8a24e51da64b5ec8"
+        },
+        {
+          "name": "auth and missing-profile exceptions still bypass the home shell",
+          "kind": "test",
+          "sha256": "0bc1642a9ca9282d0d0bad0200467a0e67d1665b4a1c43922df5792b14d499af"
+        },
+        {
+          "name": "Glass Signals ignores and clears a retired stored surface",
+          "kind": "test",
+          "sha256": "7ec375f09f3009495536ae473313e73fc78ed8b6bd6a3e663e988b10c362da0d"
+        },
+        {
+          "name": "member Personalisation ignores retired colour choice and keeps haptics",
+          "kind": "test",
+          "sha256": "318875260dba1b6376a00a5daa13c551b82108d1bfe1ff6b3847d894f49dd2bb"
+        }
+      ],
+      "runtime_before": [
+        {
+          "file": "dashboard_landing_and_surface_persistence_test.dart",
+          "name": "fresh preferences start on Light and saved haptic levels are restored",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "dashboard_landing_and_surface_persistence_test.dart",
+          "name": "normal Seeker and Guardian shells default to Dashboard",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "dashboard_landing_and_surface_persistence_test.dart",
+          "name": "auth and missing-profile exceptions still bypass the home shell",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "dashboard_landing_and_surface_persistence_test.dart",
+          "name": "Glass Signals ignores and clears a retired stored surface",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "dashboard_landing_and_surface_persistence_test.dart",
+          "name": "member Personalisation ignores retired colour choice and keeps haptics",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "dashboard_landing_and_surface_persistence_test.dart",
+          "name": "fresh preferences start on Light and saved haptic levels are restored",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "dashboard_landing_and_surface_persistence_test.dart",
+          "name": "normal Seeker and Guardian shells default to Dashboard",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "dashboard_landing_and_surface_persistence_test.dart",
+          "name": "auth and missing-profile exceptions still bypass the home shell",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "dashboard_landing_and_surface_persistence_test.dart",
+          "name": "Glass Signals ignores and clears a retired stored surface",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "dashboard_landing_and_surface_persistence_test.dart",
+          "name": "member Personalisation ignores retired colour choice and keeps haptics",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true,
+      "planned_runtime": 4,
+      "old_only_moved_runtime": 0,
+      "mixed_left_whole_runtime": 1,
+      "old_only_unmoved_fixture_question_runtime": 0,
+      "mixed_split_runtime": 0,
+      "whole_file_old_only": false,
+      "classification": [
+        {
+          "name": "fresh preferences start on Light and saved haptic levels are restored",
+          "classification": "PLANNED",
+          "reason": "Retained preference/theme/haptics or Founder/auth routing contract"
+        },
+        {
+          "name": "normal Seeker and Guardian shells default to Dashboard",
+          "classification": "MIXED",
+          "reason": "Old HomeShell/Wali shell defaults integrated with retained session-router source contract"
+        },
+        {
+          "name": "auth and missing-profile exceptions still bypass the home shell",
+          "classification": "PLANNED",
+          "reason": "Retained preference/theme/haptics or Founder/auth routing contract"
+        },
+        {
+          "name": "Glass Signals ignores and clears a retired stored surface",
+          "classification": "PLANNED",
+          "reason": "Retained preference/theme/haptics or Founder/auth routing contract"
+        },
+        {
+          "name": "member Personalisation ignores retired colour choice and keeps haptics",
+          "classification": "PLANNED",
+          "reason": "Retained preference/theme/haptics or Founder/auth routing contract"
+        }
+      ]
+    },
+    {
+      "original": "SOURCE/test/deferred_onboarding_preview_safety_test.dart",
+      "sibling": "SOURCE/test/deferred_onboarding_preview_safety_old_app_test.dart",
+      "declarations_before": 7,
+      "declarations_after": 7,
+      "declarations_byte_exact": true,
+      "helper_invocations": 0,
+      "helper_invocations_byte_exact": true,
+      "original_unchanged": false,
+      "declarations": [
+        {
+          "name": "deferred Seeker routes default to ordinary member mode",
+          "kind": "test",
+          "sha256": "7c6886652af685a47b3cead2f50397e50d5a17faab27f1a6165863d9320c4ead"
+        },
+        {
+          "name": "$deniedKey closes on developer authorization revocation",
+          "kind": "testWidgets",
+          "sha256": "c59080d56bd91f1f0f326208f4f62b3aff19bca12a943eb3ba59c51bdd2841ee"
+        },
+        {
+          "name": "stale Chapter2 Continue cannot advance after revocation",
+          "kind": "testWidgets",
+          "sha256": "f818a32a1a53404e19268e2f2bd38ee07e3b620b4de32a157403869adfb23b39"
+        },
+        {
+          "name": "Article9 preview decisions never require a persistence client",
+          "kind": "testWidgets",
+          "sha256": "4c3b34e1bef522da9c25e39f613a0ea2f063e96b248083547e680082385336c1"
+        },
+        {
+          "name": "Values non-question Continue rejects a stale revoked callback",
+          "kind": "testWidgets",
+          "sha256": "d9d3765a75595abcc5343cc986c26ee2e24e3fc7c0b656e978e3f7bf584996ab"
+        },
+        {
+          "name": "code-selected real Continue callbacks traverse deferred Seeker pages to the safe end",
+          "kind": "testWidgets",
+          "sha256": "6deb1b8ab7010c14b4357d5228bfee0af9be136d36face618f60317bd4df45b7"
+        },
+        {
+          "name": "deferred member content remains usable on compact large text without Skip",
+          "kind": "testWidgets",
+          "sha256": "a5eb0667f3b5ddaeb399836a3fad9ddeb450cab1f2dac9c67d68d47391b043b6"
+        }
+      ],
+      "runtime_before": [
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "deferred Seeker routes default to ordinary member mode",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "chapter2_preview_denied closes on developer authorization revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "bio_preview_denied closes on developer authorization revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "values_preview_denied closes on developer authorization revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "profile_ready_preview_denied closes on developer authorization revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "article9_preview_denied closes on developer authorization revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "stale Chapter2 Continue cannot advance after revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "Article9 preview decisions never require a persistence client",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "Values non-question Continue rejects a stale revoked callback",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "code-selected real Continue callbacks traverse deferred Seeker pages to the safe end",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "deferred member content remains usable on compact large text without Skip",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_after": [
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "deferred Seeker routes default to ordinary member mode",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "chapter2_preview_denied closes on developer authorization revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "bio_preview_denied closes on developer authorization revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "values_preview_denied closes on developer authorization revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "profile_ready_preview_denied closes on developer authorization revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "article9_preview_denied closes on developer authorization revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_test.dart",
+          "name": "code-selected real Continue callbacks traverse deferred Seeker pages to the safe end",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_old_app_test.dart",
+          "name": "stale Chapter2 Continue cannot advance after revocation",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_old_app_test.dart",
+          "name": "Article9 preview decisions never require a persistence client",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_old_app_test.dart",
+          "name": "Values non-question Continue rejects a stale revoked callback",
+          "outcome": "success",
+          "skipped": false
+        },
+        {
+          "file": "deferred_onboarding_preview_safety_old_app_test.dart",
+          "name": "deferred member content remains usable on compact large text without Skip",
+          "outcome": "success",
+          "skipped": false
+        }
+      ],
+      "runtime_names_outcomes_skips_exact": true,
+      "planned_runtime": 0,
+      "old_only_moved_runtime": 4,
+      "mixed_left_whole_runtime": 7,
+      "old_only_unmoved_fixture_question_runtime": 0,
+      "mixed_split_runtime": 0,
+      "whole_file_old_only": false,
+      "classification": [
+        {
+          "name": "deferred Seeker routes default to ordinary member mode",
+          "classification": "MIXED",
+          "reason": "Keep default assertions, five-screen parameterized declaration including moved planned Bio, and end-to-end old\u2192planned Bio\u2192old Continue sequence whole; splitting changes proof or declaration count"
+        },
+        {
+          "name": "chapter2_preview_denied closes on developer authorization revocation",
+          "classification": "MIXED",
+          "reason": "Keep default assertions, five-screen parameterized declaration including moved planned Bio, and end-to-end old\u2192planned Bio\u2192old Continue sequence whole; splitting changes proof or declaration count"
+        },
+        {
+          "name": "bio_preview_denied closes on developer authorization revocation",
+          "classification": "MIXED",
+          "reason": "Keep default assertions, five-screen parameterized declaration including moved planned Bio, and end-to-end old\u2192planned Bio\u2192old Continue sequence whole; splitting changes proof or declaration count"
+        },
+        {
+          "name": "values_preview_denied closes on developer authorization revocation",
+          "classification": "MIXED",
+          "reason": "Keep default assertions, five-screen parameterized declaration including moved planned Bio, and end-to-end old\u2192planned Bio\u2192old Continue sequence whole; splitting changes proof or declaration count"
+        },
+        {
+          "name": "profile_ready_preview_denied closes on developer authorization revocation",
+          "classification": "MIXED",
+          "reason": "Keep default assertions, five-screen parameterized declaration including moved planned Bio, and end-to-end old\u2192planned Bio\u2192old Continue sequence whole; splitting changes proof or declaration count"
+        },
+        {
+          "name": "article9_preview_denied closes on developer authorization revocation",
+          "classification": "MIXED",
+          "reason": "Keep default assertions, five-screen parameterized declaration including moved planned Bio, and end-to-end old\u2192planned Bio\u2192old Continue sequence whole; splitting changes proof or declaration count"
+        },
+        {
+          "name": "stale Chapter2 Continue cannot advance after revocation",
+          "classification": "OLD ONLY",
+          "reason": "Legacy-only callbacks/compact content"
+        },
+        {
+          "name": "Article9 preview decisions never require a persistence client",
+          "classification": "OLD ONLY",
+          "reason": "Legacy-only callbacks/compact content"
+        },
+        {
+          "name": "Values non-question Continue rejects a stale revoked callback",
+          "classification": "OLD ONLY",
+          "reason": "Legacy-only callbacks/compact content"
+        },
+        {
+          "name": "code-selected real Continue callbacks traverse deferred Seeker pages to the safe end",
+          "classification": "MIXED",
+          "reason": "Keep default assertions, five-screen parameterized declaration including moved planned Bio, and end-to-end old\u2192planned Bio\u2192old Continue sequence whole; splitting changes proof or declaration count"
+        },
+        {
+          "name": "deferred member content remains usable on compact large text without Skip",
+          "classification": "OLD ONLY",
+          "reason": "Legacy-only callbacks/compact content"
+        }
+      ]
+    }
+  ],
+  "runtime": 99,
+  "declarations": 68,
+  "all_passed": true,
+  "skipped": 0,
+  "moved_runtime": 29,
+  "source_commit": "920028f94e1325b548c4aae42a6cbfaff5083f5e",
+  "planned_runtime": 13,
+  "old_only_moved_runtime": 29,
+  "mixed_retained_runtime": 41,
+  "old_only_fixture_question_runtime": 16,
+  "question": "Q261; related pending Q254",
+  "mixed_split_runtime": 0,
+  "classification_reason_definitions": {
+    "R1": "Exercises legacy Browse action emission/callback behavior; shared haptic style and platform mock support that target.",
+    "R2": "Mounts retained ConfirmSheetTestEntry/showZyraConfirm; no legacy Browse/Home surface is mounted.",
+    "R3": "Asserts legacy Connections/Journey surface or legacy composition output. Shared models, scenario objects and styling are fixture inputs/support, not independent planned targets.",
+    "R4": "One integrated case asserts the shared release-gate value and its effect on the mounted legacy ended card; preserve the exact gate-to-controls proof.",
+    "R5": "Directly asserts retained Journey service wrapper results under the shared release gate; no old widget is mounted.",
+    "R6": "Asserts the shared held-request message through all three legacy lifecycle surfaces in one unchanged sequence; preserve the integration proof.",
+    "R7": "Direct service/model result assertion without mounting legacy Browse.",
+    "R8": "Asserts legacy Browse UI/dispatch behavior. Retained service/result types are injected input or account harness; no direct retained-service return value is asserted. Separation needs an approved way to share the main-local mode/mock/session/wrapper closure without rewriting test bodies.",
+    "R9": "Mounts legacy Browse while directly asserting retained ZyraProfileImage fit, paint and photo transitions; splitting changes the integrated rendering proof."
+  },
+  "setup": {
+    "haptics": "One exact setup/teardown block and original calls list in original public registration helper. Sibling binds returned List<MethodCall>; bodies exact.",
+    "connections": "One exact ordered setup block shared by both mains; existing nonprivate helper bodies lifted byte-identically to original top level; explicit show import.",
+    "deferred": "One exact setup/teardown block shared by both mains. No captured local state or private names exposed."
+  }
+}
