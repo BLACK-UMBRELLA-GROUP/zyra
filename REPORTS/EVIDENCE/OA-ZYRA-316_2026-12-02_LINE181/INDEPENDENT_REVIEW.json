@@ -1,0 +1,10 @@
+{
+  "before_publication": true,
+  "read_only_reviewers": [
+    "review_capture_cases",
+    "review_visual_settings"
+  ],
+  "coverage": "All eight files, actual loops/mounted/asserted dependencies/private fixtures/skips/current libraries/discovery reviewed independently before evidence publication",
+  "conclusion": "PASS; all eight byte-identical under approved rules3/10/11. No new question, sibling, fixture arrangement or selector edit needed. Strict mixed classification corrected in evidence.",
+  "limitations": "Reviewers inspected source, root performed protected runtime checks and preservation proofs."
+}

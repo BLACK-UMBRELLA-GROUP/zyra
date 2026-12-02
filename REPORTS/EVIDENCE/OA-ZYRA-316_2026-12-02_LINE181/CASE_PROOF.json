@@ -1,0 +1,72 @@
+{
+  "cases_before": 200,
+  "cases_after": 200,
+  "exact_file_name_outcome_line_parity": true,
+  "per_file": {
+    "visual/signup_entry_guardian_capture_test.dart": {
+      "PASS": 0,
+      "SKIP": 8,
+      "FAIL": 0
+    },
+    "visual/signup_first_photo_visual_test.dart": {
+      "PASS": 3,
+      "SKIP": 0,
+      "FAIL": 0
+    },
+    "visual/signup_seeker_essentials_capture_test.dart": {
+      "PASS": 0,
+      "SKIP": 2,
+      "FAIL": 0
+    },
+    "visual/signup_seeker_extended_capture_test.dart": {
+      "PASS": 0,
+      "SKIP": 2,
+      "FAIL": 0
+    },
+    "visual/zyra_quiet_dashboard_visual_test.dart": {
+      "PASS": 33,
+      "SKIP": 0,
+      "FAIL": 0
+    },
+    "visual/zyra_visual_regression_test.dart": {
+      "PASS": 109,
+      "SKIP": 0,
+      "FAIL": 0
+    },
+    "whole_app_settings_destinations_test.dart": {
+      "PASS": 37,
+      "SKIP": 0,
+      "FAIL": 0
+    },
+    "zyra_bottom_promotion_test.dart": {
+      "PASS": 6,
+      "SKIP": 0,
+      "FAIL": 0
+    }
+  },
+  "totals": {
+    "PASS": 188,
+    "SKIP": 12,
+    "FAIL": 0
+  },
+  "declarations_before": 34,
+  "declarations_after": 34,
+  "declaration_counts_by_file": {
+    "visual/signup_entry_guardian_capture_test.dart": 6,
+    "visual/signup_first_photo_visual_test.dart": 1,
+    "visual/signup_seeker_essentials_capture_test.dart": 2,
+    "visual/signup_seeker_extended_capture_test.dart": 2,
+    "visual/zyra_quiet_dashboard_visual_test.dart": 1,
+    "visual/zyra_visual_regression_test.dart": 11,
+    "whole_app_settings_destinations_test.dart": 6,
+    "zyra_bottom_promotion_test.dart": 5
+  },
+  "count_method": "Actual protected JSON runtime registration and outcomes, combined with independent full source inspection and expansion of loop/helper declarations; hidden loader/setup/teardown testDone events excluded",
+  "bodies_assertions_grouping_hooks_imports_golden_paths": "All eight whole-file SHA256 hashes unchanged, proving all exact implementation bytes retained",
+  "moved": 0,
+  "split": 0,
+  "new_siblings": [],
+  "new_skips": 0,
+  "capture_generation_enabled": false,
+  "parser_correction": "Initial scratch summary included hidden loader/hooks; corrected to testDone.hidden and re-parsed original baseline JSON without rerunning baseline. Raw logs retained in chat work/."
+}

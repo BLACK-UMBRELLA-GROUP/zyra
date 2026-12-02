@@ -1,0 +1,57 @@
+{
+  "groups": {
+    "source_workflows": {
+      "files": 2441,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "d49093a97d1781bcdfeb095fcf7dc3de30677931ae14f2d24e70bcc74f9dba0a"
+    },
+    "production_lib": {
+      "files": 400,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5"
+    },
+    "scoped": {
+      "files": 8,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "a0f7e91c7659c0e0050d41c289f37d0b47dbc01b37bdbac70701d3588b5d0f9d"
+    },
+    "prior_receipts": {
+      "files": 26938,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "bd84e0cf3f581aff0c1e74760234cae2ea950210328794a4810f60c334ea316f"
+    },
+    "ignored_build_evidence": {
+      "files": 17639,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "e23211a25a4b9c495a204838782ab92e7fffc19c7c0bca5b5c794d47b147788f"
+    },
+    "golden_capture_images": {
+      "files": 11513,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "manifest_sha256": "42055c68e514e17ccba5fd4059fb467ea130c57e6559824bf05d39c3fd6923fd"
+    }
+  },
+  "foreign_index_entries": 10008,
+  "foreign_index_sha256": "23a160d2ec9d7916a7d536d123746dfca8e4a71cf5e567af7099bc7bb53f34f8",
+  "foreign_index_exact_equal": true,
+  "preexisting_dirty_paths": 771,
+  "changed_preexisting_dirty_paths": [],
+  "all_eight_files_byte_identical": true,
+  "no_source_or_workflow_changes": true,
+  "goldens_captures_unchanged": true,
+  "test_support_identity": "Tracked SOURCE/test/support and original helper files covered by exact source_workflows hashes",
+  "snapshots": "Hash manifests only in chat work/; no source or build copies",
+  "queue_exception": "Only authorized row181 status and built-on cells changed after this snapshot; inherited queue index excluded from publication. See QUEUE_RECEIPT.json."
+}

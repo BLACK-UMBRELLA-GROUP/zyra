@@ -1,0 +1,19 @@
+{
+  "explicit_smoke": ".github/scripts/zyra_test_scope.py:38 test/visual/zyra_visual_regression_test.dart",
+  "existing_smoke_bytes_unchanged": true,
+  "siblings": [],
+  "selector_manifest_shard_support_workflow_edits": [],
+  "same_scope": true,
+  "proof": "No original renamed or changed and no sibling created. Existing CI smoke file and fixture loops still register the identical109cases. No exact existing discovery list would omit any new sibling because none exists.",
+  "platform_skip_preserved": "g11/g12 exact reference tests retain existing non-macOS markTestSkipped. Focused Mac T15 runs include both PASS; hosted full totals include platform skips, so focused and hosted totals are not interchangeable.",
+  "capture_flags": "No capture dart-define, update-goldens or capture generation enabled.",
+  "s44": "Only existing focused eight-file local gate; no new whole-app gate.",
+  "full_dispatch_trigger": false,
+  "ordinary_shard_counts": [
+    223,
+    223,
+    222
+  ],
+  "ordinary_suite_count": 668,
+  "four_opt_in_exclusions_verified": true
+}

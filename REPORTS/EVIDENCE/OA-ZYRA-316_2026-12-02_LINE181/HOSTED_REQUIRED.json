@@ -1,0 +1,129 @@
+{
+  "checked_source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "accepted_commit": "edce9fa9fa41aa4336e023ed084f8ed48b60b377",
+  "push_run": 46913429463,
+  "manual_run": 46914832353,
+  "source_tree": "e66b08dbc423031e3f459a4be1669f54f235f918",
+  "workflow_tree": "593cc8ae0e28426530bd8838bb45343f1a3f7403",
+  "diff_source_workflow_empty": true,
+  "jobs": [
+    [
+      {
+        "id": 143576328837,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143576726651,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143576726733,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143576726959,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    [
+      {
+        "id": 143579845602,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143581391212,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143581391259,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143581391285,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  ],
+  "shard_totals": [
+    {
+      "job_id": 143576726651,
+      "passed": 2860,
+      "skipped": 41,
+      "failed": 0,
+      "full": true,
+      "log_length": 601902
+    },
+    {
+      "job_id": 143576726733,
+      "passed": 2704,
+      "skipped": 71,
+      "failed": 0,
+      "full": true,
+      "log_length": 585903
+    },
+    {
+      "job_id": 143576726959,
+      "passed": 2812,
+      "skipped": 139,
+      "failed": 0,
+      "full": true,
+      "log_length": 642204
+    },
+    {
+      "job_id": 143581391212,
+      "passed": 2812,
+      "skipped": 139,
+      "failed": 0,
+      "full": true,
+      "log_length": 641954
+    },
+    {
+      "job_id": 143581391259,
+      "passed": 2704,
+      "skipped": 71,
+      "failed": 0,
+      "full": true,
+      "log_length": 589939
+    },
+    {
+      "job_id": 143581391285,
+      "passed": 2860,
+      "skipped": 41,
+      "failed": 0,
+      "full": true,
+      "log_length": 600757
+    }
+  ],
+  "fresh_connector_verification": true,
+  "full_total_delta": 0,
+  "manual_full_required_for_T15": false,
+  "reason": "No manifest, shard, scope, test/support or workflow changes; line181 is not172/178/184",
+  "selection": "Both comparable runs execute the same full ordinary668suites with four opt-in raster drivers excluded. T15 focused200case scope is disclosed separately.",
+  "s44_preserved": true,
+  "totals": {
+    "passed": 8376,
+    "skipped": 251,
+    "failed": 0,
+    "total": 8627
+  },
+  "urls": {
+    "push": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46913429463",
+    "manual": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46914832353"
+  }
+}

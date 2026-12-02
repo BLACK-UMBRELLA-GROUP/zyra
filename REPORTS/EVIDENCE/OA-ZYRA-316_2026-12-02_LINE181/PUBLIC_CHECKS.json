@@ -1,0 +1,16 @@
+{
+  "A": {
+    "evidence_content_scan_exit": 0,
+    "finding_count": 0,
+    "outgoing_range": "Required final redacted origin/main..HEAD scan before push; final receipt in daily note/chat work, avoiding an evidence-only CI gate"
+  },
+  "B": {
+    "owned_evidence_public_check_exit": 0,
+    "owned_evidence_hits": 0,
+    "working_queue": "One inherited public-check hit at physical line169. Outside owned row181 status/built-on cells, all other queue bytes equal. Queue is excluded from publication; no flagged prose written by this line."
+  },
+  "C": "none - no roadmap completion",
+  "D": "none - no version change",
+  "E": "neutral wording",
+  "F": "none - no behavior or run-command change"
+}

@@ -1,0 +1,9 @@
+{
+  "commit_sha": "edce9fa9fa41aa4336e023ed084f8ed48b60b377",
+  "checked_source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "flutter_version": "3.44.2",
+  "build_mode": "Existing protected focused tests only; no app build",
+  "timestamp": "2026-12-02T16:26:19.996570+00:00",
+  "line": 181,
+  "live": false
+}

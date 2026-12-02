@@ -1,0 +1,13 @@
+{
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "analyze",
+    "--no-pub"
+  ],
+  "exit_code": 0,
+  "log_sha256": "8fd2bdbc8819ac55df45d984690cbd6b4d7403a03d00915166c10812fe9dccbd",
+  "finished_utc": "2026-12-02T16:24:25.955100+00:00",
+  "result": "Analyzing SOURCE...                                             \nNo issues found! (ran in 11.6s)"
+}

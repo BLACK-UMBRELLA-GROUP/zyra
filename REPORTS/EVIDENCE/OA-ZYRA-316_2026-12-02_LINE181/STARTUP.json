@@ -1,0 +1,21 @@
+{
+  "line": 181,
+  "slice": "T15",
+  "accepted_commit": "edce9fa9fa41aa4336e023ed084f8ed48b60b377",
+  "accepted_utc": "2026-12-02T16:22:22.536994+00:00",
+  "prior180_released": "Explicit delegation and published T14 task-note SOURCE/owned-index release",
+  "prior_receipt_verified": true,
+  "ready_design_followups": [],
+  "185_187": "BUILT",
+  "masters_dr01_dr30_present": true,
+  "available_bytes": 29960118272,
+  "owner": "this line181 chat; read-only reviewers only",
+  "row181_sha256": "53d1e194f8723799772e543833f25caa9061a487f48a3ee4ac89ddf7bac8f3c9",
+  "brief": "DOC-ZYRA-0558",
+  "authority": "Shakeel GO delegated fresh T15 owner",
+  "start_pack_bytes": 25038,
+  "start_pack_command": "python3 /Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py ZYRA ZYRA/PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T15_BRIEF_2026-12-01.md",
+  "conversation_created_utc": "2026-12-02T16:20:51.173Z",
+  "named_reads": "Live complete brief; named T15 map section; Q254/Q261/Q262; current eight files/dependencies; exact discovery/protected tooling; prior180 receipts.",
+  "startup_deviation": "Whole short active lessons page read under user before-work instruction; startup summary first call used incorrect argument then corrected immediately. No policy or tool bypass."
+}

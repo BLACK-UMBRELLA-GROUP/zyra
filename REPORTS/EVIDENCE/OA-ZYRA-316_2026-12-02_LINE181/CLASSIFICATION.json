@@ -1,0 +1,1999 @@
+{
+  "authority": "Live DOC-ZYRA-0558 rules3/10/11; Q254/Q261/Q262; OA-ZYRA-316; DR-ZYRA-274",
+  "total_cases": 200,
+  "totals": {
+    "MIXED": 41,
+    "OLD ONLY": 72,
+    "ENTRY": 8,
+    "PLANNED": 79
+  },
+  "files": [
+    {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rules": [
+        3,
+        11
+      ],
+      "helpers": [
+        "_page",
+        "_top",
+        "_pageScroll",
+        "_readingFrame",
+        "_entry",
+        "_key",
+        "main hooks"
+      ],
+      "reason": "Four ENTRY cases share private helpers/hooks with old Guardian tests. Actual path combines old Guardian route with planned identity and code pages. No extraction or fixture duplication authorized.",
+      "retirement": "R02/R05/R06/R13 keep the four ENTRY cases and planned steps when retiring old route cases.",
+      "file": "SOURCE/test/visual/signup_entry_guardian_capture_test.dart",
+      "cases": [
+        {
+          "file": "test/visual/signup_entry_guardian_capture_test.dart",
+          "name": "signup Guardian actual path through first tab (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/visual/signup_entry_guardian_capture_test.dart",
+          "name": "signup Guardian female relationship choices (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/signup_entry_guardian_capture_test.dart",
+          "name": "signup Guardian local photo loading error and selected states (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/signup_entry_guardian_capture_test.dart",
+          "name": "signup Guardian membership saving and error presenters (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/signup_entry_guardian_capture_test.dart",
+          "name": "signup offline provider states guardian (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY"
+        },
+        {
+          "file": "test/visual/signup_entry_guardian_capture_test.dart",
+          "name": "signup offline provider states seeker (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY"
+        },
+        {
+          "file": "test/visual/signup_entry_guardian_capture_test.dart",
+          "name": "signup shared entry sequence guardian (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY"
+        },
+        {
+          "file": "test/visual/signup_entry_guardian_capture_test.dart",
+          "name": "signup shared entry sequence seeker (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY"
+        }
+      ],
+      "counts": {
+        "MIXED": 1,
+        "OLD ONLY": 3,
+        "ENTRY": 4
+      },
+      "source_sha256": "9673fed4e3bca599d74a1369d5898787e6ed553c830288037bf874c5e7190ed1"
+    },
+    {
+      "disposition": "WHOLE FILE OLD ONLY",
+      "rules": [
+        10
+      ],
+      "helpers": [
+        "_capture",
+        "font setup"
+      ],
+      "reason": "One loop declaration emits phone/compact140/compact200; every case mounts old OnboardingFlow and its first-photo card.",
+      "retirement": "R01/R13 revalidate whole-test retirement.",
+      "file": "SOURCE/test/visual/signup_first_photo_visual_test.dart",
+      "cases": [
+        {
+          "file": "test/visual/signup_first_photo_visual_test.dart",
+          "name": "first required photo real fonts compact140",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/signup_first_photo_visual_test.dart",
+          "name": "first required photo real fonts compact200",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/signup_first_photo_visual_test.dart",
+          "name": "first required photo real fonts phone",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        }
+      ],
+      "counts": {
+        "OLD ONLY": 3
+      },
+      "source_sha256": "bfbf45bf82b00642a1f4e7e211f7e0faa0d22c24c2d1238be81ac8019af1737f"
+    },
+    {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rules": [
+        3,
+        11
+      ],
+      "helpers": [
+        "_page",
+        "_top",
+        "_pageScroll",
+        "_selectedPresentation",
+        "main hooks"
+      ],
+      "reason": "Actual sign-up continuity proves planned InitialIdentityCheckScreen inside the old onboarding flow, then old home. Membership presenter case shares private helpers and setup. Strictly MIXED plus OLD ONLY, not whole-file old-only.",
+      "retirement": "R01/R02/R05/R10/R13 preserve planned identity proof when retiring the old flow.",
+      "file": "SOURCE/test/visual/signup_seeker_essentials_capture_test.dart",
+      "cases": [
+        {
+          "file": "test/visual/signup_seeker_essentials_capture_test.dart",
+          "name": "signup Seeker essentials through actual finish-later first tab (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/visual/signup_seeker_essentials_capture_test.dart",
+          "name": "signup Seeker existing membership saving and error presenters (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        }
+      ],
+      "counts": {
+        "MIXED": 1,
+        "OLD ONLY": 1
+      },
+      "source_sha256": "73eadf82bf031ec49cb7e5f910f656ff7790d7fef6de62d328c7beed29a2c160"
+    },
+    {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rules": [
+        3,
+        11
+      ],
+      "helpers": [
+        "_compatibility",
+        "_questions",
+        "_page",
+        "_top",
+        "_selectedPresentation",
+        "main setUpAll/tearDownAll"
+      ],
+      "reason": "One continuous route captures planned BioOnboardingFlow between old Chapter2, consent, compatibility and home steps. Female compatibility case shares private fixtures.",
+      "retirement": "R02/R03 preserve planned Bio route coverage when retiring old route.",
+      "file": "SOURCE/test/visual/signup_seeker_extended_capture_test.dart",
+      "cases": [
+        {
+          "file": "test/visual/signup_seeker_extended_capture_test.dart",
+          "name": "capture complete optional Seeker Profile Bio and Compatibility route (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/visual/signup_seeker_extended_capture_test.dart",
+          "name": "capture existing female-only Compatibility wording and row differences (variant: TargetPlatform.iOS)",
+          "result": "SKIP",
+          "declared_skip": true,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        }
+      ],
+      "counts": {
+        "MIXED": 1,
+        "OLD ONLY": 1
+      },
+      "source_sha256": "d867779875d8eaf43ed9af10e0869a49f40b7004b8dd321ed30019cfff1d26f1"
+    },
+    {
+      "disposition": "WHOLE FILE OLD ONLY",
+      "rules": [
+        10
+      ],
+      "helpers": [
+        "_states",
+        "_variants",
+        "main hooks"
+      ],
+      "reason": "All 33 variants mount old ZyraQuietDashboard. Nine states and five variants with three standard-only states produce 6*5+3 cases; supportive fixtures/models provide setup only.",
+      "retirement": "R13 whole-test retirement after route cutover.",
+      "file": "SOURCE/test/visual/zyra_quiet_dashboard_visual_test.dart",
+      "cases": [
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__busy__large renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__busy__long-name renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__busy__small renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__busy__standard renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__busy__text-130 renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__failed__large renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__failed__long-name renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__failed__small renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__failed__standard renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__failed__text-130 renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-empty__large renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-empty__long-name renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-empty__small renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-empty__standard renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-empty__text-130 renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-failed__standard renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-populated__large renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-populated__long-name renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-populated__small renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-populated__standard renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__insights-populated__text-130 renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__last-known__large renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__last-known__long-name renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__last-known__small renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__last-known__standard renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__last-known__text-130 renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__loading__standard renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__quiet__large renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__quiet__long-name renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__quiet__small renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__quiet__standard renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__quiet__text-130 renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_quiet_dashboard_visual_test.dart",
+          "name": "quietIndex__resume-request__standard renders without overflow",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        }
+      ],
+      "counts": {
+        "OLD ONLY": 33
+      },
+      "source_sha256": "50d13e568b0a1418751de602ad3c093aac1a8f0673b54b73944e0017f5c92283"
+    },
+    {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rules": [
+        11
+      ],
+      "helpers": [
+        "_Fixture",
+        "_devices",
+        "_testApp",
+        "_gradientBody",
+        "_fixtures",
+        "main-local approved",
+        "font setUpAll",
+        "tearDownAll GNContext reset"
+      ],
+      "reason": "One fixture loop emits 26 OLD ONLY and 36 kept cases through shared private fixture registration; 47 other planned contracts/master/role/larger-text cases remain. Seven old fixtures and GNContext teardown cannot be extracted under rule11.",
+      "retirement": "R03/R05/R06/R13/C1 drop or re-host seven old fixtures and GNContext reset, preserving planned fixtures and manifest checks.",
+      "file": "SOURCE/test/visual/zyra_visual_regression_test.dart",
+      "cases": [
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Guardian Network Larger Text keeps words whole at 390 pt (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "LOCK 8 g10 Seekers role isolation large text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "LOCK 8 g10 Seekers role isolation small text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "LOCK 8 g10 Seekers role isolation standard text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "LOCK 8 g10 Seekers role isolation standard text scale 1.3 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Phase 1 v2 successors are promoted and supersessions finalized",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 1423,
+          "column": 3,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master all active comparisons have an exact current master",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 1006,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master g11_seeker__adam_main (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master g11_seeker__adam_main layout small text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master g11_seeker__adam_main layout standard text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master g11_seeker__adam_main layout standard text scale 1.3 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master g12_seeker__yusuf_additional (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master g12_seeker__yusuf_additional layout small text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master g12_seeker__yusuf_additional layout standard text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master g12_seeker__yusuf_additional layout standard text scale 1.3 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master gm01_family_review (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master gm01_family_review layout small text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master gm01_family_review layout standard text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master gm01_family_review layout standard text scale 1.3 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master gm04_all_caught_up (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master gm04_all_caught_up layout small text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master gm04_all_caught_up layout standard text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master gm04_all_caught_up layout standard text scale 1.3 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k07_card__omar_invited (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k07_card__omar_invited layout small text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k07_card__omar_invited layout standard text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k07_card__omar_invited layout standard text scale 1.3 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k08_card__add_a_guardian (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k08_card__add_a_guardian layout small text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k08_card__add_a_guardian layout standard text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k08_card__add_a_guardian layout standard text scale 1.3 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k17_basic__card_front_hassan (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k17_basic__card_front_hassan layout small text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k17_basic__card_front_hassan layout standard text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master k17_basic__card_front_hassan layout standard text scale 1.3 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master m05_new_member (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master m05_new_member layout small text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master m05_new_member layout standard text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master m05_new_member layout standard text scale 1.3 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master m06_seeker_basic (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master m06_seeker_basic layout small text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master m06_seeker_basic layout standard text scale 1.0 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Round 2 LOCK master m06_seeker_basic layout standard text scale 1.3 (variant: TargetPlatform.iOS)",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "Tier 1 retired screens have no active fixtures or baselines",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 1221,
+          "column": 3,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "active approved manifests are identical and fully byte-audited",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 1120,
+          "column": 3,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "all OA-ZYRA-282 candidate manifests record governed promotion",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 1316,
+          "column": 3,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "auth-normal__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "auth-normal__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "auth-normal__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "auth-normal__standard__text-130 renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-manager-empty__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-manager-empty__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-manager-empty__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-manager-empty__standard__text-130 renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-network-locked__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-network-locked__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-network-locked__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-network-locked__standard__text-130 renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-network-unavailable__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-network-unavailable__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-network-unavailable__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-network-unlinked__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-network-unlinked__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-network-unlinked__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-slider-six-seekers__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-slider-six-seekers__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-slider-six-seekers__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "guardian-slider-six-seekers__standard__text-130 renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "onboarding-intro__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "onboarding-intro__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "onboarding-intro__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "onboarding-intro__standard__text-130 renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-empty-long-copy__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-empty-long-copy__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-empty-long-copy__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-empty-long-copy__standard__text-130 renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-error__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-error__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-error__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-error__standard__text-130 renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-loading__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-loading__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "shared-loading__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-accentRing__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-accentRing__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-accentRing__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-floatingGlass__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-floatingGlass__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-floatingGlass__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-goldUnderline__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-goldUnderline__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-goldUnderline__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-labelledDock__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-labelledDock__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-labelledDock__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-quietDot__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-quietDot__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-quietDot__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-raisedCapsule__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-raisedCapsule__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-raisedCapsule__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-softTiles__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-softTiles__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "style-softTiles__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "subscription-upgrade__large renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "subscription-upgrade__small renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "subscription-upgrade__standard renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "subscription-upgrade__standard__text-130 renders without overflow or exceptions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/visual/zyra_visual_regression_test.dart",
+          "name": "superseded pixels are archived without byte deletion",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 1255,
+          "column": 3,
+          "classification": "PLANNED"
+        }
+      ],
+      "counts": {
+        "PLANNED": 79,
+        "ENTRY": 4,
+        "OLD ONLY": 26
+      },
+      "source_sha256": "c72847e0edd26a8e4f632a232e6cc14a659f939cee78215806bb8607674fd142"
+    },
+    {
+      "disposition": "LEFT WHOLE - MIXED",
+      "rules": [
+        3
+      ],
+      "helpers": [
+        "_noLiveActionWidgets",
+        "_ShellOwner.overview",
+        "main hooks"
+      ],
+      "reason": "All 37 planned Settings proofs assert eight old screen types are absent, directly or via _ShellOwner.overview; splitting/removing these negative expectations changes meaning.",
+      "retirement": "R11 narrow _noLiveActionWidgets before retiring its eight settings screens.",
+      "file": "SOURCE/test/whole_app_settings_destinations_test.dart",
+      "cases": [
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% appLock detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% appLock overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% deleteAccount detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% discovery detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% feedback detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% feedback overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% guardianPrivacy overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% hiddenProfiles detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% hiddenProfiles overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% notificationSettings overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% notifications detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% privacyPolicy detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% resetProfile detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% signInSecurity overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% terms detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "320px200% visibility overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal appLock detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal appLock overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal deleteAccount detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal discovery detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal feedback detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal feedback overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal guardianPrivacy overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal hiddenProfiles detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal hiddenProfiles overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal notificationSettings overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal notifications detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal privacyPolicy detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal resetProfile detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal signInSecurity overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal terms detail is truthful for both roles",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "393pxnormal visibility overview is specific and passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "Guardian actual Settings rows and every subpage keep their own return destination",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "Seeker actual Settings rows and every subpage keep their own return destination",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "actual hold cover denies saved Settings overview and detail actions",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "current policy availability and Help remain genuinely passive",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/whole_app_settings_destinations_test.dart",
+          "name": "saved email switch callbacks deny after page, role and owner changes",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        }
+      ],
+      "counts": {
+        "MIXED": 37
+      },
+      "source_sha256": "e37de4c461a4a525c32fc45f5862cbc316725bc6e2b60b4431a5b5b7f8f02f9b"
+    },
+    {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rules": [
+        3,
+        11
+      ],
+      "helpers": [
+        "main-local engine",
+        "main-local pumpBanner",
+        "main setUp/tearDown"
+      ],
+      "reason": "Five OLD ONLY banner cases share main-local engine/pumpBanner with developer reset clears event evidence, which proves the retained engine reset after a legacy banner impression. Keep inseparable assertion whole.",
+      "retirement": "R12 re-host engine reset proof before old banner retirement.",
+      "file": "SOURCE/test/zyra_bottom_promotion_test.dart",
+      "cases": [
+        {
+          "file": "test/zyra_bottom_promotion_test.dart",
+          "name": "developer reset clears event evidence",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED"
+        },
+        {
+          "file": "test/zyra_bottom_promotion_test.dart",
+          "name": "enabled notification preview updates without a success notice",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/zyra_bottom_promotion_test.dart",
+          "name": "notification explainer provides not-now and permanent decline",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/zyra_bottom_promotion_test.dart",
+          "name": "retired commercial preview stays hidden: guardianPlus",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/zyra_bottom_promotion_test.dart",
+          "name": "retired commercial preview stays hidden: zyraOne",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        },
+        {
+          "file": "test/zyra_bottom_promotion_test.dart",
+          "name": "unavailable notification permission keeps its truthful notice",
+          "result": "PASS",
+          "declared_skip": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY"
+        }
+      ],
+      "counts": {
+        "MIXED": 1,
+        "OLD ONLY": 5
+      },
+      "source_sha256": "ba38f3532e335be57d0d3a118d378b2dfdf78c60b6b3f7212d150ac8384ed007"
+    }
+  ],
+  "category_correction": "Queue181 caveat confirmed: Guardian actual-path and Seeker essentials actual-path are strictly MIXED. Essentials is rules3/11, not WHOLE FILE OLD ONLY. No queue prose changed.",
+  "current_planned_dependencies": "Identity, Bio and ZyraCode already import current lib/dev/zyra_planned_* declarations; none of mapped old targets moved there. Existing imports retained unchanged.",
+  "questions": []
+}

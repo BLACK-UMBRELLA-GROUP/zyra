@@ -1,0 +1,18 @@
+{
+  "line": 181,
+  "status_before": "WAITING",
+  "status_after": "BUILT",
+  "only_owner_cells_changed": [
+    4,
+    5
+  ],
+  "note_cell_unchanged": true,
+  "other_queue_bytes_equal": true,
+  "before_sha256": "e05d97b9c6f22828eb191e8eafc37460a153751f168de801d3360e5a162fe84d",
+  "after_sha256": "b6f13ec3c9d20930a3400a2f131b909e05330f2e653ff4582e4b669e8aea0863",
+  "other_rows_sha256": "d84cd2f7f13899aaa6f7bf230a627b7f9746bb22c15de7c93433dfc86795f05d",
+  "working_only": true,
+  "publication": "Inherited mixed-staged queue excluded; own two working-row cells evidenced here. Preserve exact inherited index.",
+  "new_question": null,
+  "live": false
+}
