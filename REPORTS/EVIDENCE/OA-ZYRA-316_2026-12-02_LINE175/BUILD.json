@@ -1,0 +1,24 @@
+{
+  "line": 175,
+  "slice": "T09",
+  "status": "BUILT",
+  "source_commit": "cfc1ef64872077c3f5b9624a8737987d9cc564ac",
+  "source_commits": [
+    "7c3b336dff24054d8a95fc7cbc8ae285c6d72dfe",
+    "cfc1ef64872077c3f5b9624a8737987d9cc564ac"
+  ],
+  "accepted_head": "25063b24a0806070127c5aab62fae2aaa2d4b5c5",
+  "source_tree": "911e978ded86629c53a74a5faa60e6e0ca759154",
+  "framework_version": "3.44.2",
+  "build_mode": "protected test-only separation; no app build",
+  "timestamp_utc": "2026-12-02T14:30:32.803977+00:00",
+  "live": false,
+  "changed_source_files": [
+    "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+    "SOURCE/test/onboarding_stage_intro_test.dart",
+    "SOURCE/test/onboarding_structure_old_app_test.dart",
+    "SOURCE/test/onboarding_structure_test.dart"
+  ],
+  "source_publications_required_jobs_green": true,
+  "evidence_commit": "this commit"
+}

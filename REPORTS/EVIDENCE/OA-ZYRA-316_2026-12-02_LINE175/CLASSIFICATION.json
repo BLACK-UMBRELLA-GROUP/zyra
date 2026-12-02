@@ -1,0 +1,1182 @@
+{
+  "cases": [
+    {
+      "original_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "question progress states its scope and position accessibly",
+      "classification": "PLANNED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Luma fractional progress uses a rail, exact stages use four segments",
+      "classification": "PLANNED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "path choice is unnumbered; Seeker overview and stages have distinct scopes",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "reason": "Retained RoleSelectionScreen and legacy OnboardingStageIntroScreen assertions are one declaration.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Seeker essentials count four questions including the first photo",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Guardian setup counts five questions including its photo",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Compatibility Part 1 rail advances across section boundaries",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Profile progress follows the consent-decline and no-preference path",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Seeker overview separates completed essentials from four stages",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Guardian overview is a roadmap, not a numbered page count",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "name": "Luma stage handoff stays concise",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks",
+        "_noop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "name": "post-identity handoff names the profile without false progress",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks",
+        "_noop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "name": "Luma fractional progress is a continuous local rail",
+      "classification": "PLANNED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": [
+        "main-local setUp/tearDown font and authorization hooks",
+        "_noop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary questions use Luma and gold arrow without DEV controls",
+      "classification": "PLANNED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "the selected Luma style retains the Continue interaction",
+      "classification": "PLANNED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary inactive question cannot advance",
+      "classification": "PLANNED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "only an optional chapter can finish later with invalid answer",
+      "classification": "PLANNED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "question details contains no nonfunctional support menu",
+      "classification": "PLANNED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "real Guardian essentials share UI and privately label birth date",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Legacy WaliOnboardingFlow UI plus retained repository.read(account-a).step checkpoint assertion.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "compact enlarged question keeps gold continuation reachable",
+      "classification": "PLANNED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 1 is safe on compact enlarged text",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 2 is safe on compact enlarged text",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 3 is safe on compact enlarged text",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 4 is safe on compact enlarged text",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 5 is safe on compact enlarged text",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary role choice uses Luma without advancing on selection",
+      "classification": "PLANNED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary Guardian handoff is readable with reachable gold arrow",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "main-local repository",
+        "setUp/tearDown",
+        "_question",
+        "Guardian step loop"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "page actions remain locked after halfway until both directions settle",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "cancelled edge gesture cannot start a page handoff",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "interrupted page animation rearms at its settled page",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "disposing a mid-transition intro cannot complete or setState",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "reduced motion settles without leaving the page latch locked",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "accessible navigation settles without leaving the page latch locked",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "Current intro responds to a light swipe on a standard phone",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "arrow mode reads long content first, can go back, and completes once",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "compact arrow mode removes Skip and keeps the centered member action",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "standalone Current comparator stage completes from content swipe once",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "failed async completion can be deliberately retried",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "parent rebuild during failed async continuation rearms a fresh edge swipe",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Legacy stage host plus retained ZyraOnboardingEdgeSwipe.enabled false-to-true assertions; map row720 retry/rebuild contract.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "Continue mode removes Skip and ignores child overscroll completion",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_pumpIntro",
+        "_pager",
+        "_continueCallback",
+        "_jumpToEnd",
+        "_dragPage",
+        "font/auth hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio rejects switch after its stage opens",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "One looped declaration tests planned BioOnboardingFlow with legacy Chapter2/stage or ValuesPreferences handoff and owner lifetime.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio rejects same ID new generation after its stage opens",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "One looped declaration tests planned BioOnboardingFlow with legacy Chapter2/stage or ValuesPreferences handoff and owner lifetime.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio rejects sign out after its stage opens",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "One looped declaration tests planned BioOnboardingFlow with legacy Chapter2/stage or ValuesPreferences handoff and owner lifetime.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio revoked preview cannot become a live route",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "One looped declaration tests planned BioOnboardingFlow with legacy Chapter2/stage or ValuesPreferences handoff and owner lifetime.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio repeated preview callbacks open once",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "One looped declaration tests planned BioOnboardingFlow with legacy Chapter2/stage or ValuesPreferences handoff and owner lifetime.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility rejects switch after its stage opens",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "One looped declaration tests planned BioOnboardingFlow with legacy Chapter2/stage or ValuesPreferences handoff and owner lifetime.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility rejects same ID new generation after its stage opens",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "One looped declaration tests planned BioOnboardingFlow with legacy Chapter2/stage or ValuesPreferences handoff and owner lifetime.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility rejects sign out after its stage opens",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "One looped declaration tests planned BioOnboardingFlow with legacy Chapter2/stage or ValuesPreferences handoff and owner lifetime.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility revoked preview cannot become a live route",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "One looped declaration tests planned BioOnboardingFlow with legacy Chapter2/stage or ValuesPreferences handoff and owner lifetime.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility repeated preview callbacks open once",
+      "classification": "MIXED",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "One looped declaration tests planned BioOnboardingFlow with legacy Chapter2/stage or ValuesPreferences handoff and owner lifetime.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview rejects switch after its stage opens",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview rejects same ID new generation after its stage opens",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview rejects sign out after its stage opens",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview revoked preview cannot become a live route",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview repeated preview callbacks open once",
+      "classification": "OLD ONLY",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "final_file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": [
+        "_Handoff",
+        "_stage",
+        "_nextForm",
+        "_settleHandoff",
+        "_session",
+        "_reply",
+        "_completeCompatibility",
+        "_answers",
+        "_writes",
+        "_observer",
+        "_HandoffObserver",
+        "_userA",
+        "_userB",
+        "same loop declarations",
+        "setup hooks"
+      ]
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "Seeker onboarding journey stages defines four ordered outcomes with clear visibility guidance",
+      "classification": "OLD ONLY",
+      "disposition": "MOVED UNCHANGED",
+      "final_file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "Seeker onboarding journey stages keeps Journey Bio out of Browse and answers private",
+      "classification": "OLD ONLY",
+      "disposition": "MOVED UNCHANGED",
+      "final_file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "later stage introduction fits an iPhone SE viewport",
+      "classification": "OLD ONLY",
+      "disposition": "MOVED UNCHANGED",
+      "final_file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "all later categories use one concise handoff before questions",
+      "classification": "OLD ONLY",
+      "disposition": "MOVED UNCHANGED",
+      "final_file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "Seeker overview does not repeat the opening ZYRA welcome",
+      "classification": "OLD ONLY",
+      "disposition": "MOVED UNCHANGED",
+      "final_file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "account handoff precedes essentials without premature roadmap",
+      "classification": "MIXED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "reason": "Legacy OnboardingFlow navigation and retained signup-draft step/showIntroduction/firstName/lastName checkpoint assertions are coupled.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "compatibility section transition is clear and navigable",
+      "classification": "OLD ONLY",
+      "disposition": "MOVED UNCHANGED",
+      "final_file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "reason": "Actual mounted/asserted legacy onboarding declaration; developer-preview mode does not relocate the host.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure keeps every original Values question exactly once per gender",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/onboarding_structure_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure keeps the two ch3_q26 client variants distinct",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/onboarding_structure_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure SQL question-bank suite is generated from the Dart bank",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/onboarding_structure_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure provides one transition message for every question section",
+      "classification": "OLD ONLY",
+      "disposition": "MOVED UNCHANGED",
+      "final_file": "SOURCE/test/onboarding_structure_old_app_test.dart",
+      "reason": "Old-only onboardingCategoryGuidance alignment with retained chapter3Categories; standalone case without shared setup.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Journey Bio privacy model supports a completely empty optional Bio",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/onboarding_structure_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Journey Bio privacy model serialises only populated and explicitly shared Journey fields",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/onboarding_structure_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Journey Bio privacy model the biography limit remains locked at 400 characters",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/onboarding_structure_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Default and Reset keep swipe-only return without Back chrome or alternative controls",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "hidden hold opens once at three seconds and X only returns",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Seeker default supports left-edge return without Back chrome or opting in",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Guardian default supports left-edge return without Back chrome or opting in",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Circle edge returns from Journey through the same Topics draft",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "holding unsupported Settings preserves the actual scroll state",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "an unavailable preview cannot acquire controls by holding",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Seeker own photo and retained editors use the same button; role changes preserve mode",
+      "classification": "MIXED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Planned MyProfilePreviewScreen and editors plus exact negative legacy SeekerProfileScreen assertion.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Circle preserves unsent composer text through controls and Back closes options first",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Past discussion returns to its mounted Circle Topics list",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Default Back preserves Manage Photos center paging to its virtual Add page and edge returns only the editor",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Guardian cards swipe both ways and Circle returns to the same roster",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Journey peer Guardian pager keeps center swipes and edge returns only to the selected Journey without changing its read-only roster",
+      "classification": "MIXED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Planned read-only peer roster and swipes plus exact negative legacy SeekerGuardianPage assertion; specifically retained by dispatch.",
+      "shared_names": []
+    },
+    {
+      "original_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Compact 2x Circle and Settings retain edge return without Back chrome or clipped controls",
+      "classification": "PLANNED",
+      "disposition": "RETAINED",
+      "final_file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "reason": "Retained planned host, shared component/service/model, entry contract, or explicit KEEP bank/SQL parity.",
+      "shared_names": []
+    }
+  ],
+  "totals": {
+    "PLANNED": 28,
+    "MIXED": 16,
+    "OLD ONLY": 38
+  },
+  "moved_old_only": 7,
+  "old_only_remaining_rule11": 31,
+  "mixed_split": 0,
+  "whole_file_old_only": [],
+  "new_question": null,
+  "rules": "DOC-ZYRA-0552 rules3/10/11; Q254/Q261/Q262 live answered",
+  "current_planned_libraries": "BioOnboardingFlow, EditPhotosScreen, MyProfilePreviewScreen and family messaging already import zyra_planned_*; retained in original cases."
+}

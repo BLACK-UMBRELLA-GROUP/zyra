@@ -1,0 +1,22 @@
+{
+  "A": {
+    "source_content_scans": {
+      "files": 4,
+      "findings": 0
+    },
+    "outgoing_source_commits_scans": {
+      "findings": 0
+    },
+    "evidence_content_preflight": {
+      "files": 12,
+      "findings": 0
+    },
+    "final_outgoing_evidence_scan": "Required after scoped evidence commit and before push; exact result in daily publication/release receipt."
+  },
+  "B": "Owned test and evidence text clear. Inherited queue and index excluded from publication.",
+  "C": "none - no ROADMAP row finished",
+  "D": "none - no version change",
+  "E": "neutral wording; case names preserved unchanged",
+  "F": "none - app behavior and run instructions unchanged",
+  "fable_public_preflight": "Checked 12 file(s); 0 hit(s) to review."
+}

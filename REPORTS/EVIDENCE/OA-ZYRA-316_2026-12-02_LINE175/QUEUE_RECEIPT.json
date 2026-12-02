@@ -1,0 +1,15 @@
+{
+  "line": 175,
+  "status": "BUILT",
+  "before_sha256": "04c87490d9c349d7490ef88099cf3299c812e7f85e8677efd544c6cbe716fa39",
+  "after_sha256": "246575ed707406c72a7cf10d02cf74f1b2d6aef5c6f01091439e6330c0d83b60",
+  "row_before_sha256": "8f3d1b0ed1b73af1abdd3233edc3386f104f8708953f6dfad56f099784b61ca5",
+  "row_after_sha256": "687960fb7088b5c7b3125c3b296068a31645632959417ab6c4aaf1ff18041736",
+  "only_row175_changed": true,
+  "all_other_working_queue_bytes_preserved": true,
+  "staged_queue_excluded_from_commit": true,
+  "preexisting_staged_queue_blob_unchanged": true,
+  "source_commit": "cfc1ef64872077c3f5b9624a8737987d9cc564ac",
+  "evidence_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE175",
+  "live": false
+}

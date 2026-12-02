@@ -1,0 +1,281 @@
+{
+  "source_commit": "cfc1ef64872077c3f5b9624a8737987d9cc564ac",
+  "run_id": 46900781277,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46900781277",
+  "required_jobs": [
+    {
+      "id": 143530241864,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46900781277,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Select affected tests or full suite shards",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": 143530598659,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46900781277,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    }
+  ],
+  "pass": 7,
+  "skip": 0,
+  "fail": 0,
+  "selection": [
+    "test/onboarding_stage_intro_old_app_test.dart",
+    "test/onboarding_stage_intro_test.dart"
+  ],
+  "progress_excerpt": [
+    "2026-12-02T14:21:03.8958088Z   ZYRA_TESTS: [\"test/onboarding_stage_intro_old_app_test.dart\",\"test/onboarding_stage_intro_test.dart\"]",
+    "2026-12-02T14:21:05.6162783Z 00:00 +0: loading /home/runner/work/zyra/zyra/SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+    "2026-12-02T14:21:22.3338847Z 00:00 +0: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_stage_intro_old_app_test.dart: Seeker onboarding journey stages defines four ordered outcomes with clear visibility guidance",
+    "2026-12-02T14:21:22.3485571Z 00:00 +1: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_stage_intro_old_app_test.dart: Seeker onboarding journey stages keeps Journey Bio out of Browse and answers private",
+    "2026-12-02T14:21:22.3513011Z 00:00 +2: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_stage_intro_old_app_test.dart: later stage introduction fits an iPhone SE viewport",
+    "2026-12-02T14:21:22.9361575Z 00:00 +3: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_stage_intro_test.dart: account handoff precedes essentials without premature roadmap",
+    "2026-12-02T14:21:23.0274984Z 00:00 +4: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_stage_intro_test.dart: account handoff precedes essentials without premature roadmap",
+    "2026-12-02T14:21:23.1296706Z 00:00 +5: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_stage_intro_test.dart: account handoff precedes essentials without premature roadmap",
+    "2026-12-02T14:21:23.2165852Z 00:00 +6: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_stage_intro_test.dart: account handoff precedes essentials without premature roadmap",
+    "2026-12-02T14:21:23.6297829Z 00:01 +7: All tests passed!"
+  ],
+  "per_name_proof": "Exact runtime name/occurrence/outcome ledger is the protected local baseline/final CASE_PROOF. Hosted progress is throttled/interleaved and not a complete name ledger.",
+  "earlier_structure_run": {
+    "run_id": 46900219164,
+    "commit": "7c3b336dff24054d8a95fc7cbc8ae285c6d72dfe",
+    "initial_required_flutter_job": 143528698641,
+    "initial_outcome": "cancelled by final source push",
+    "rerun_requested": true,
+    "requested_only_after_final_required_success": true,
+    "rerun_outcome": "success",
+    "receipt": {
+      "required": [
+        {
+          "id": 143535229052,
+          "name": "Flutter checks (shard 0)",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 46900219164,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Set up Flutter 3.44.2",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Set up offline app configuration",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Resolve dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Analyze",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Run the assigned Flutter tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 14
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 15
+            }
+          ]
+        },
+        {
+          "id": 143535232661,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 46900219164,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Select affected tests or full suite shards",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            }
+          ]
+        }
+      ],
+      "progress_excerpt": [
+        "2026-12-02T14:28:04.7906449Z   ZYRA_TESTS: [\"test/onboarding_structure_old_app_test.dart\",\"test/onboarding_structure_test.dart\"]",
+        "2026-12-02T14:28:06.5339825Z 00:00 +0: loading /home/runner/work/zyra/zyra/SOURCE/test/onboarding_structure_old_app_test.dart",
+        "2026-12-02T14:28:13.2330417Z 00:00 +0: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_structure_old_app_test.dart: Founder-approved onboarding structure provides one transition message for every question section",
+        "2026-12-02T14:28:23.9112358Z 00:10 +1: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_structure_test.dart: Founder-approved onboarding structure keeps every original Values question exactly once per gender",
+        "2026-12-02T14:28:23.9323321Z 00:10 +2: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_structure_test.dart: Founder-approved onboarding structure keeps the two ch3_q26 client variants distinct",
+        "2026-12-02T14:28:23.9384395Z 00:10 +3: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_structure_test.dart: Founder-approved onboarding structure SQL question-bank suite is generated from the Dart bank",
+        "2026-12-02T14:28:23.9522543Z 00:10 +4: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_structure_test.dart: Journey Bio privacy model supports a completely empty optional Bio",
+        "2026-12-02T14:28:23.9562457Z 00:10 +5: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_structure_test.dart: Journey Bio privacy model serialises only populated and explicitly shared Journey fields",
+        "2026-12-02T14:28:23.9591372Z 00:10 +6: /home/runner/work/zyra/zyra/SOURCE/test/onboarding_structure_test.dart: Journey Bio privacy model the biography limit remains locked at 400 characters",
+        "2026-12-02T14:28:23.9756306Z 00:10 +7: All tests passed!"
+      ],
+      "pass": 7,
+      "fail": 0,
+      "skip": 0,
+      "commit": "7c3b336dff24054d8a95fc7cbc8ae285c6d72dfe",
+      "run_id": 46900219164,
+      "attempt": 2,
+      "source_input_identity_at_final_commit": true
+    }
+  },
+  "manual_full_required": false,
+  "wait_for_evidence_only_ci": false,
+  "run_metadata": {
+    "conclusion": "cancelled",
+    "databaseId": 46900781277,
+    "event": "push",
+    "headSha": "cfc1ef64872077c3f5b9624a8737987d9cc564ac",
+    "status": "completed",
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46900781277"
+  },
+  "required_status": "selector and Flutter succeeded; report-only jobs may be cancelled by the earlier source-job rerun after required success",
+  "cumulative_source_case_total": 14,
+  "cumulative_source_case_delta": 0,
+  "both_source_publications_required_jobs_green": true
+}

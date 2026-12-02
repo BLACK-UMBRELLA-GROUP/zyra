@@ -1,0 +1,1217 @@
+{
+  "baseline_cases": [
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "question progress states its scope and position accessibly",
+      "result": "success",
+      "skipped": false,
+      "line": 31
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Luma fractional progress uses a rail, exact stages use four segments",
+      "result": "success",
+      "skipped": false,
+      "line": 57
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "path choice is unnumbered; Seeker overview and stages have distinct scopes",
+      "result": "success",
+      "skipped": false,
+      "line": 101
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Seeker essentials count four questions including the first photo",
+      "result": "success",
+      "skipped": false,
+      "line": 166
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Guardian setup counts five questions including its photo",
+      "result": "success",
+      "skipped": false,
+      "line": 193
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Compatibility Part 1 rail advances across section boundaries",
+      "result": "success",
+      "skipped": false,
+      "line": 211
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Profile progress follows the consent-decline and no-preference path",
+      "result": "success",
+      "skipped": false,
+      "line": 259
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Seeker overview separates completed essentials from four stages",
+      "result": "success",
+      "skipped": false,
+      "line": 314
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Guardian overview is a roadmap, not a numbered page count",
+      "result": "success",
+      "skipped": false,
+      "line": 352
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "name": "Luma stage handoff stays concise",
+      "result": "success",
+      "skipped": false,
+      "line": 18
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "name": "post-identity handoff names the profile without false progress",
+      "result": "success",
+      "skipped": false,
+      "line": 64
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "name": "Luma fractional progress is a continuous local rail",
+      "result": "success",
+      "skipped": false,
+      "line": 103
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary questions use Luma and gold arrow without DEV controls",
+      "result": "success",
+      "skipped": false,
+      "line": 55
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "the selected Luma style retains the Continue interaction",
+      "result": "success",
+      "skipped": false,
+      "line": 86
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary inactive question cannot advance",
+      "result": "success",
+      "skipped": false,
+      "line": 109
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "only an optional chapter can finish later with invalid answer",
+      "result": "success",
+      "skipped": false,
+      "line": 127
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "question details contains no nonfunctional support menu",
+      "result": "success",
+      "skipped": false,
+      "line": 150
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "real Guardian essentials share UI and privately label birth date",
+      "result": "success",
+      "skipped": false,
+      "line": 167
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "compact enlarged question keeps gold continuation reachable",
+      "result": "success",
+      "skipped": false,
+      "line": 210
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 1 is safe on compact enlarged text",
+      "result": "success",
+      "skipped": false,
+      "line": 238
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 2 is safe on compact enlarged text",
+      "result": "success",
+      "skipped": false,
+      "line": 238
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 3 is safe on compact enlarged text",
+      "result": "success",
+      "skipped": false,
+      "line": 238
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 4 is safe on compact enlarged text",
+      "result": "success",
+      "skipped": false,
+      "line": 238
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 5 is safe on compact enlarged text",
+      "result": "success",
+      "skipped": false,
+      "line": 238
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary role choice uses Luma without advancing on selection",
+      "result": "success",
+      "skipped": false,
+      "line": 280
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary Guardian handoff is readable with reachable gold arrow",
+      "result": "success",
+      "skipped": false,
+      "line": 311
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "page actions remain locked after halfway until both directions settle",
+      "result": "success",
+      "skipped": false,
+      "line": 118
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "cancelled edge gesture cannot start a page handoff",
+      "result": "success",
+      "skipped": false,
+      "line": 185
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "interrupted page animation rearms at its settled page",
+      "result": "success",
+      "skipped": false,
+      "line": 210
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "disposing a mid-transition intro cannot complete or setState",
+      "result": "success",
+      "skipped": false,
+      "line": 236
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "reduced motion settles without leaving the page latch locked",
+      "result": "success",
+      "skipped": false,
+      "line": 257
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "accessible navigation settles without leaving the page latch locked",
+      "result": "success",
+      "skipped": false,
+      "line": 257
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "Current intro responds to a light swipe on a standard phone",
+      "result": "success",
+      "skipped": false,
+      "line": 295
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "arrow mode reads long content first, can go back, and completes once",
+      "result": "success",
+      "skipped": false,
+      "line": 340
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "compact arrow mode removes Skip and keeps the centered member action",
+      "result": "success",
+      "skipped": false,
+      "line": 420
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "standalone Current comparator stage completes from content swipe once",
+      "result": "success",
+      "skipped": false,
+      "line": 461
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "failed async completion can be deliberately retried",
+      "result": "success",
+      "skipped": false,
+      "line": 491
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "parent rebuild during failed async continuation rearms a fresh edge swipe",
+      "result": "success",
+      "skipped": false,
+      "line": 515
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "Continue mode removes Skip and ignores child overscroll completion",
+      "result": "success",
+      "skipped": false,
+      "line": 574
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio rejects switch after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio rejects same ID new generation after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio rejects sign out after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio revoked preview cannot become a live route",
+      "result": "success",
+      "skipped": false,
+      "line": 346
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio repeated preview callbacks open once",
+      "result": "success",
+      "skipped": false,
+      "line": 365
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility rejects switch after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility rejects same ID new generation after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility rejects sign out after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility revoked preview cannot become a live route",
+      "result": "success",
+      "skipped": false,
+      "line": 346
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility repeated preview callbacks open once",
+      "result": "success",
+      "skipped": false,
+      "line": 365
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview rejects switch after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview rejects same ID new generation after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview rejects sign out after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview revoked preview cannot become a live route",
+      "result": "success",
+      "skipped": false,
+      "line": 346
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview repeated preview callbacks open once",
+      "result": "success",
+      "skipped": false,
+      "line": 365
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "Seeker onboarding journey stages defines four ordered outcomes with clear visibility guidance",
+      "result": "success",
+      "skipped": false,
+      "line": 13
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "Seeker onboarding journey stages keeps Journey Bio out of Browse and answers private",
+      "result": "success",
+      "skipped": false,
+      "line": 35
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "later stage introduction fits an iPhone SE viewport",
+      "result": "success",
+      "skipped": false,
+      "line": 45
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "all later categories use one concise handoff before questions",
+      "result": "success",
+      "skipped": false,
+      "line": 85
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "Seeker overview does not repeat the opening ZYRA welcome",
+      "result": "success",
+      "skipped": false,
+      "line": 110
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "account handoff precedes essentials without premature roadmap",
+      "result": "success",
+      "skipped": false,
+      "line": 125
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "compatibility section transition is clear and navigable",
+      "result": "success",
+      "skipped": false,
+      "line": 219
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure keeps every original Values question exactly once per gender",
+      "result": "success",
+      "skipped": false,
+      "line": 13
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure keeps the two ch3_q26 client variants distinct",
+      "result": "success",
+      "skipped": false,
+      "line": 34
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure SQL question-bank suite is generated from the Dart bank",
+      "result": "success",
+      "skipped": false,
+      "line": 63
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure provides one transition message for every question section",
+      "result": "success",
+      "skipped": false,
+      "line": 96
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Journey Bio privacy model supports a completely empty optional Bio",
+      "result": "success",
+      "skipped": false,
+      "line": 109
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Journey Bio privacy model serialises only populated and explicitly shared Journey fields",
+      "result": "success",
+      "skipped": false,
+      "line": 117
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Journey Bio privacy model the biography limit remains locked at 400 characters",
+      "result": "success",
+      "skipped": false,
+      "line": 132
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Default and Reset keep swipe-only return without Back chrome or alternative controls",
+      "result": "success",
+      "skipped": false,
+      "line": 418
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "hidden hold opens once at three seconds and X only returns",
+      "result": "success",
+      "skipped": false,
+      "line": 467
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Seeker default supports left-edge return without Back chrome or opting in",
+      "result": "success",
+      "skipped": false,
+      "line": 509
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Guardian default supports left-edge return without Back chrome or opting in",
+      "result": "success",
+      "skipped": false,
+      "line": 509
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Circle edge returns from Journey through the same Topics draft",
+      "result": "success",
+      "skipped": false,
+      "line": 533
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "holding unsupported Settings preserves the actual scroll state",
+      "result": "success",
+      "skipped": false,
+      "line": 582
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "an unavailable preview cannot acquire controls by holding",
+      "result": "success",
+      "skipped": false,
+      "line": 614
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Seeker own photo and retained editors use the same button; role changes preserve mode",
+      "result": "success",
+      "skipped": false,
+      "line": 645
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Circle preserves unsent composer text through controls and Back closes options first",
+      "result": "success",
+      "skipped": false,
+      "line": 743
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Past discussion returns to its mounted Circle Topics list",
+      "result": "success",
+      "skipped": false,
+      "line": 775
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Default Back preserves Manage Photos center paging to its virtual Add page and edge returns only the editor",
+      "result": "success",
+      "skipped": false,
+      "line": 830
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Guardian cards swipe both ways and Circle returns to the same roster",
+      "result": "success",
+      "skipped": false,
+      "line": 882
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Journey peer Guardian pager keeps center swipes and edge returns only to the selected Journey without changing its read-only roster",
+      "result": "success",
+      "skipped": false,
+      "line": 937
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Compact 2x Circle and Settings retain edge return without Back chrome or clipped controls",
+      "result": "success",
+      "skipped": false,
+      "line": 979
+    }
+  ],
+  "final_cases": [
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "question progress states its scope and position accessibly",
+      "result": "success",
+      "skipped": false,
+      "line": 31
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Luma fractional progress uses a rail, exact stages use four segments",
+      "result": "success",
+      "skipped": false,
+      "line": 57
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "path choice is unnumbered; Seeker overview and stages have distinct scopes",
+      "result": "success",
+      "skipped": false,
+      "line": 101
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Seeker essentials count four questions including the first photo",
+      "result": "success",
+      "skipped": false,
+      "line": 166
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Guardian setup counts five questions including its photo",
+      "result": "success",
+      "skipped": false,
+      "line": 193
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Compatibility Part 1 rail advances across section boundaries",
+      "result": "success",
+      "skipped": false,
+      "line": 211
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Profile progress follows the consent-decline and no-preference path",
+      "result": "success",
+      "skipped": false,
+      "line": 259
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Seeker overview separates completed essentials from four stages",
+      "result": "success",
+      "skipped": false,
+      "line": 314
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "name": "Guardian overview is a roadmap, not a numbered page count",
+      "result": "success",
+      "skipped": false,
+      "line": 352
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "name": "Luma stage handoff stays concise",
+      "result": "success",
+      "skipped": false,
+      "line": 18
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "name": "post-identity handoff names the profile without false progress",
+      "result": "success",
+      "skipped": false,
+      "line": 64
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_model_test.dart",
+      "name": "Luma fractional progress is a continuous local rail",
+      "result": "success",
+      "skipped": false,
+      "line": 103
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary questions use Luma and gold arrow without DEV controls",
+      "result": "success",
+      "skipped": false,
+      "line": 55
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "the selected Luma style retains the Continue interaction",
+      "result": "success",
+      "skipped": false,
+      "line": 86
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary inactive question cannot advance",
+      "result": "success",
+      "skipped": false,
+      "line": 109
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "only an optional chapter can finish later with invalid answer",
+      "result": "success",
+      "skipped": false,
+      "line": 127
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "question details contains no nonfunctional support menu",
+      "result": "success",
+      "skipped": false,
+      "line": 150
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "real Guardian essentials share UI and privately label birth date",
+      "result": "success",
+      "skipped": false,
+      "line": 167
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "compact enlarged question keeps gold continuation reachable",
+      "result": "success",
+      "skipped": false,
+      "line": 210
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 1 is safe on compact enlarged text",
+      "result": "success",
+      "skipped": false,
+      "line": 238
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 2 is safe on compact enlarged text",
+      "result": "success",
+      "skipped": false,
+      "line": 238
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 3 is safe on compact enlarged text",
+      "result": "success",
+      "skipped": false,
+      "line": 238
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 4 is safe on compact enlarged text",
+      "result": "success",
+      "skipped": false,
+      "line": 238
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "Guardian step 5 is safe on compact enlarged text",
+      "result": "success",
+      "skipped": false,
+      "line": 238
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary role choice uses Luma without advancing on selection",
+      "result": "success",
+      "skipped": false,
+      "line": 280
+    },
+    {
+      "file": "SOURCE/test/onboarding_question_style_unification_test.dart",
+      "name": "ordinary Guardian handoff is readable with reachable gold arrow",
+      "result": "success",
+      "skipped": false,
+      "line": 311
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "page actions remain locked after halfway until both directions settle",
+      "result": "success",
+      "skipped": false,
+      "line": 118
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "cancelled edge gesture cannot start a page handoff",
+      "result": "success",
+      "skipped": false,
+      "line": 185
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "interrupted page animation rearms at its settled page",
+      "result": "success",
+      "skipped": false,
+      "line": 210
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "disposing a mid-transition intro cannot complete or setState",
+      "result": "success",
+      "skipped": false,
+      "line": 236
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "reduced motion settles without leaving the page latch locked",
+      "result": "success",
+      "skipped": false,
+      "line": 257
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "accessible navigation settles without leaving the page latch locked",
+      "result": "success",
+      "skipped": false,
+      "line": 257
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "Current intro responds to a light swipe on a standard phone",
+      "result": "success",
+      "skipped": false,
+      "line": 295
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "arrow mode reads long content first, can go back, and completes once",
+      "result": "success",
+      "skipped": false,
+      "line": 340
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "compact arrow mode removes Skip and keeps the centered member action",
+      "result": "success",
+      "skipped": false,
+      "line": 420
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "standalone Current comparator stage completes from content swipe once",
+      "result": "success",
+      "skipped": false,
+      "line": 461
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "failed async completion can be deliberately retried",
+      "result": "success",
+      "skipped": false,
+      "line": 491
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "parent rebuild during failed async continuation rearms a fresh edge swipe",
+      "result": "success",
+      "skipped": false,
+      "line": 515
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+      "name": "Continue mode removes Skip and ignores child overscroll completion",
+      "result": "success",
+      "skipped": false,
+      "line": 574
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio rejects switch after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio rejects same ID new generation after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio rejects sign out after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio revoked preview cannot become a live route",
+      "result": "success",
+      "skipped": false,
+      "line": 346
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "profileToBio repeated preview callbacks open once",
+      "result": "success",
+      "skipped": false,
+      "line": 365
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility rejects switch after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility rejects same ID new generation after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility rejects sign out after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility revoked preview cannot become a live route",
+      "result": "success",
+      "skipped": false,
+      "line": 346
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "bioToCompatibility repeated preview callbacks open once",
+      "result": "success",
+      "skipped": false,
+      "line": 365
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview rejects switch after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview rejects same ID new generation after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview rejects sign out after its stage opens",
+      "result": "success",
+      "skipped": false,
+      "line": 310
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview revoked preview cannot become a live route",
+      "result": "success",
+      "skipped": false,
+      "line": 346
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "name": "compatibilityToReview repeated preview callbacks open once",
+      "result": "success",
+      "skipped": false,
+      "line": 365
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_test.dart",
+      "name": "account handoff precedes essentials without premature roadmap",
+      "result": "success",
+      "skipped": false,
+      "line": 9
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "name": "Seeker onboarding journey stages defines four ordered outcomes with clear visibility guidance",
+      "result": "success",
+      "skipped": false,
+      "line": 9
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "name": "Seeker onboarding journey stages keeps Journey Bio out of Browse and answers private",
+      "result": "success",
+      "skipped": false,
+      "line": 31
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "name": "later stage introduction fits an iPhone SE viewport",
+      "result": "success",
+      "skipped": false,
+      "line": 41
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "name": "all later categories use one concise handoff before questions",
+      "result": "success",
+      "skipped": false,
+      "line": 81
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "name": "Seeker overview does not repeat the opening ZYRA welcome",
+      "result": "success",
+      "skipped": false,
+      "line": 106
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+      "name": "compatibility section transition is clear and navigable",
+      "result": "success",
+      "skipped": false,
+      "line": 121
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure keeps every original Values question exactly once per gender",
+      "result": "success",
+      "skipped": false,
+      "line": 12
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure keeps the two ch3_q26 client variants distinct",
+      "result": "success",
+      "skipped": false,
+      "line": 33
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Founder-approved onboarding structure SQL question-bank suite is generated from the Dart bank",
+      "result": "success",
+      "skipped": false,
+      "line": 62
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Journey Bio privacy model supports a completely empty optional Bio",
+      "result": "success",
+      "skipped": false,
+      "line": 97
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Journey Bio privacy model serialises only populated and explicitly shared Journey fields",
+      "result": "success",
+      "skipped": false,
+      "line": 105
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_test.dart",
+      "name": "Journey Bio privacy model the biography limit remains locked at 400 characters",
+      "result": "success",
+      "skipped": false,
+      "line": 120
+    },
+    {
+      "file": "SOURCE/test/onboarding_structure_old_app_test.dart",
+      "name": "Founder-approved onboarding structure provides one transition message for every question section",
+      "result": "success",
+      "skipped": false,
+      "line": 7
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Default and Reset keep swipe-only return without Back chrome or alternative controls",
+      "result": "success",
+      "skipped": false,
+      "line": 418
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "hidden hold opens once at three seconds and X only returns",
+      "result": "success",
+      "skipped": false,
+      "line": 467
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Seeker default supports left-edge return without Back chrome or opting in",
+      "result": "success",
+      "skipped": false,
+      "line": 509
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Guardian default supports left-edge return without Back chrome or opting in",
+      "result": "success",
+      "skipped": false,
+      "line": 509
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Circle edge returns from Journey through the same Topics draft",
+      "result": "success",
+      "skipped": false,
+      "line": 533
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "holding unsupported Settings preserves the actual scroll state",
+      "result": "success",
+      "skipped": false,
+      "line": 582
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "an unavailable preview cannot acquire controls by holding",
+      "result": "success",
+      "skipped": false,
+      "line": 614
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Seeker own photo and retained editors use the same button; role changes preserve mode",
+      "result": "success",
+      "skipped": false,
+      "line": 645
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Circle preserves unsent composer text through controls and Back closes options first",
+      "result": "success",
+      "skipped": false,
+      "line": 743
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Past discussion returns to its mounted Circle Topics list",
+      "result": "success",
+      "skipped": false,
+      "line": 775
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Default Back preserves Manage Photos center paging to its virtual Add page and edge returns only the editor",
+      "result": "success",
+      "skipped": false,
+      "line": 830
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Guardian cards swipe both ways and Circle returns to the same roster",
+      "result": "success",
+      "skipped": false,
+      "line": 882
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Journey peer Guardian pager keeps center swipes and edge returns only to the selected Journey without changing its read-only roster",
+      "result": "success",
+      "skipped": false,
+      "line": 937
+    },
+    {
+      "file": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "name": "Compact 2x Circle and Settings retain edge return without Back chrome or clipped controls",
+      "result": "success",
+      "skipped": false,
+      "line": 979
+    }
+  ],
+  "same_names_occurrences_outcomes_skips": true,
+  "baseline_total": 82,
+  "final_total": 82,
+  "fail": 0,
+  "skip": 0,
+  "registration_declarations_before": {
+    "SOURCE/test/onboarding_progress_consistency_test.dart": 9,
+    "SOURCE/test/onboarding_progress_model_test.dart": 3,
+    "SOURCE/test/onboarding_question_style_unification_test.dart": 10,
+    "SOURCE/test/onboarding_stage_arrow_swipe_test.dart": 12,
+    "SOURCE/test/onboarding_stage_handoff_owner_test.dart": 3,
+    "SOURCE/test/onboarding_stage_intro_test.dart": 7,
+    "SOURCE/test/onboarding_structure_test.dart": 7,
+    "SOURCE/test/one_journey_back_button_preview_test.dart": 13
+  },
+  "registration_declarations_after": {
+    "SOURCE/test/onboarding_progress_consistency_test.dart": 9,
+    "SOURCE/test/onboarding_progress_model_test.dart": 3,
+    "SOURCE/test/onboarding_question_style_unification_test.dart": 10,
+    "SOURCE/test/onboarding_stage_arrow_swipe_test.dart": 12,
+    "SOURCE/test/onboarding_stage_handoff_owner_test.dart": 3,
+    "SOURCE/test/onboarding_stage_intro_test.dart": 1,
+    "SOURCE/test/onboarding_structure_test.dart": 6,
+    "SOURCE/test/one_journey_back_button_preview_test.dart": 13,
+    "SOURCE/test/onboarding_structure_old_app_test.dart": 1,
+    "SOURCE/test/onboarding_stage_intro_old_app_test.dart": 6
+  },
+  "declaration_total_before": 64,
+  "declaration_total_after": 64,
+  "runtime_counts_from": "Flutter JSON testStart/testDone events, excluding hidden loader/hook events. Runtime82 is independent of static64 declarations; handoff loops, Guardian-step loop, accessible-navigation loop and role loop are expanded by Flutter.",
+  "move_proofs": [
+    {
+      "original_before_sha256": "d50c157361734f2275117df98fd02afeba44f95fb7a933ca5f2ec526d6b8a7f4",
+      "original_after_sha256": "a29c18f9ed00e0b26252d5a14153e7e45ea1389d143d3737ce1b36bb92ce198a",
+      "sibling_sha256": "5093af8a5657a2959e9d28d1dde85e00270b6e5a70ba53b634c1067b85a2b5c9",
+      "moved_case_sha256": "6df120bb3a08fd7ba38229f6f557fdcfaad701d959f18c390433b9b3afc467a2",
+      "exact_body_retained": true,
+      "runtime_name": "Founder-approved onboarding structure provides one transition message for every question section",
+      "fixture_copy": false,
+      "old_import_removed": true,
+      "group_name_preserved": true
+    },
+    {
+      "before_sha256": "e36d668feb4954bb883dab7348d526690ca9d4d7e3e06210ac2bd23e6c918032",
+      "after_sha256": "046dd8780b3a8037b944addf7d5286ff5d71ac4df9471cfd73c366584cb225fa",
+      "sibling_sha256": "345ae3e10807697ee139e6487a59a6cb7c9aa167e9e54afe969221b33f391549",
+      "mixed_case_sha256": "303c7c41e8cb17bfb0431653b1363bfe7a3e6323dd65b602fd6e7a5c1938adc2",
+      "exact_mixed_block": true,
+      "moved_old_body_sha256": "7d59ac9298cc783a8a0ee24e2f1624e04c88c0754ceb6b242a78fd401adacfd8",
+      "exact_old_body": true,
+      "original_had_no_global_or_private_shared_setup": true,
+      "cases_moved": 6,
+      "fixture_copy": false
+    }
+  ],
+  "byte_identical_originals": [
+    "SOURCE/test/onboarding_progress_consistency_test.dart",
+    "SOURCE/test/onboarding_progress_model_test.dart",
+    "SOURCE/test/onboarding_question_style_unification_test.dart",
+    "SOURCE/test/onboarding_stage_arrow_swipe_test.dart",
+    "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+    "SOURCE/test/one_journey_back_button_preview_test.dart"
+  ]
+}

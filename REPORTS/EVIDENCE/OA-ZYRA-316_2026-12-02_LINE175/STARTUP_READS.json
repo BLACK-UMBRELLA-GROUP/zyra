@@ -1,0 +1,10 @@
+{
+  "start_pack_tool": "/Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py",
+  "start_pack_bytes": 25622,
+  "user_required_lessons_bytes": 27198,
+  "brief": "PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T09_BRIEF_2026-12-01.md",
+  "brief_bytes": 9805,
+  "conversation": "new; started14:05UK; SOURCE accepted14:10:56UK",
+  "read_scope": "AGENTS, protected start_pack, named T09 brief/map section, Q254/Q261/Q262, eight tests and actual dependencies, existing driver/selector/shard/workflow/code_size, prior174 receipts",
+  "queue_check": "174 released;185/186/187BUILT; no higher-priority ready WAITING design row at acceptance; disk29GB; later arrival does not preempt active175"
+}

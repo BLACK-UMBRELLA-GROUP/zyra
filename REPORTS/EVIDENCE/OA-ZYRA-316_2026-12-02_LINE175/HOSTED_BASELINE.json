@@ -1,0 +1,38 @@
+{
+  "full_green_run": 46887352404,
+  "full_green_commit": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+  "full_pass": 8376,
+  "full_skip": 251,
+  "full_total": 8627,
+  "selected_original_files": [
+    "onboarding_structure_test.dart",
+    "onboarding_stage_intro_test.dart"
+  ],
+  "selected_original_case_total": 14,
+  "selected_after_expected_total": 14,
+  "delta": 0,
+  "full_discovery_script_identical": true,
+  "accepted_transitive_and_SQL_paths_compared": 397,
+  "different_paths": [],
+  "full_progress_is_not_a_complete_per_case_ledger": true,
+  "manual_full_required": false,
+  "reason": "Only scoped test Dart files changed; no manifest/shard/scope/support/workflow edit; line175 is not a group-final line.",
+  "selected_original_case_count_provenance": "Local protected baseline JSON enumerates7structure+7stage cases on accepted originals. All397tracked transitive/SQL inputs match last full-green commit, whose full discovery script is identical. Full hosted progress does not enumerate every fast case; no14-name hosted ledger is claimed.",
+  "verified_full_totals": [
+    {
+      "shard": 0,
+      "job_id": 143482021729,
+      "total_line": "2026-12-02T13:20:58.1617953Z 08:15 +2694 ~71: All tests passed!"
+    },
+    {
+      "shard": 1,
+      "job_id": 143482021802,
+      "total_line": "2026-12-02T13:16:46.3401890Z 08:41 +2884 ~139: All tests passed!"
+    },
+    {
+      "shard": 2,
+      "job_id": 143482021818,
+      "total_line": "2026-12-02T13:24:02.8290451Z 11:25 +2798 ~41: All tests passed!"
+    }
+  ]
+}

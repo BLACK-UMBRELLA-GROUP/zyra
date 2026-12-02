@@ -1,0 +1,25 @@
+{
+  "reviewer": "Independent read-only /root/review_t09",
+  "result": "PASS before each source publication",
+  "final_source_files": [
+    "SOURCE/test/onboarding_stage_intro_old_app_test.dart",
+    "SOURCE/test/onboarding_stage_intro_test.dart",
+    "SOURCE/test/onboarding_structure_old_app_test.dart",
+    "SOURCE/test/onboarding_structure_test.dart"
+  ],
+  "case_parity": "82PASS0FAIL0SKIP;64declarations before/after",
+  "review_corrections_applied": [
+    "Guardian essentials retains signup-draft step checkpoint: MIXED",
+    "Arrow parent-rebuild retains EdgeSwipe.enabled retry/rebuild: MIXED",
+    "Account handoff retains signup-draft checkpoint: MIXED",
+    "Stage intro has no shared setup: six standalone old cases moved; mixed account case retained"
+  ],
+  "assertions_preserved": [
+    "negative SeekerProfileScreen",
+    "negative SeekerGuardianPage",
+    "mixed checkpoint and retry/rebuild contracts"
+  ],
+  "manifest_change_needed": false,
+  "private_setup_copied": false,
+  "new_question": null
+}

@@ -1,0 +1,34 @@
+{
+  "edited_lists": [],
+  "scope_script": ".github/scripts/zyra_test_scope.py",
+  "shard_script": ".github/scripts/zyra_test_shard.py",
+  "proof": "Scope derives tracked *_test.dart and imports; full shards recursively discover *_test.dart. New siblings are ordinary discovered tests.",
+  "cumulative_source_selection": [
+    "test/onboarding_stage_intro_old_app_test.dart",
+    "test/onboarding_stage_intro_test.dart",
+    "test/onboarding_structure_old_app_test.dart",
+    "test/onboarding_structure_test.dart"
+  ],
+  "cumulative_cases_before_after": [
+    14,
+    14
+  ],
+  "final_push_event_base": "7c3b336dff24054d8a95fc7cbc8ae285c6d72dfe",
+  "final_push_selection": [
+    "test/onboarding_stage_intro_old_app_test.dart",
+    "test/onboarding_stage_intro_test.dart"
+  ],
+  "final_push_expected_cases": 7,
+  "selection_difference": "Final push compares cfc1ef64 to7c3b336d and selects stage intro only; structure7cases were the earlier source push selection. Cumulative line delta selects14cases; local exact82case parity covers the whole T09 slice.",
+  "manual_full_required": false,
+  "S44": true,
+  "actual_final_push_selection": {
+    "mode": "selected",
+    "tests": [
+      "test/onboarding_stage_intro_old_app_test.dart",
+      "test/onboarding_stage_intro_test.dart"
+    ]
+  },
+  "structure_case_inputs_7c_to_cfc_identical": true,
+  "structure_identity_scope": "Both structure tests, all SOURCE/lib, test/support and .github trees unchanged7c\u2192cfc; only stage intro original/sibling changed."
+}

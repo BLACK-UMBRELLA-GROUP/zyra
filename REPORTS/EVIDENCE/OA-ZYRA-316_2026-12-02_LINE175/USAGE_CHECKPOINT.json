@@ -1,0 +1,11 @@
+{
+  "root_count_only_checkpoint": {
+    "input_tokens": 7833570,
+    "cached_input_tokens": 7582848,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 39599,
+    "reasoning_output_tokens": 16342,
+    "total_tokens": 7873169
+  },
+  "includes_helper_usage": false
+}

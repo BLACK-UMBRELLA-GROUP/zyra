@@ -1,0 +1,47 @@
+{
+  "accepted_head": "25063b24a0806070127c5aab62fae2aaa2d4b5c5",
+  "accepted_utc": "2026-12-02T14:10:56.080486+00:00",
+  "protected": {
+    "checked": 4195,
+    "changed": [
+      "SOURCE/test/onboarding_stage_intro_test.dart",
+      "SOURCE/test/onboarding_structure_test.dart"
+    ],
+    "manifest_sha256": "adca6aafd30d03481d9a2567b50891e6545595fd47c9880ac8b2bebdb901d9ac"
+  },
+  "lib": {
+    "checked": 400,
+    "changed": [],
+    "manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5"
+  },
+  "prior_evidence": {
+    "checked": 26665,
+    "changed": [],
+    "manifest_sha256": "42b3e7dc6a68c1402f9b5f38dc2e974604d84b2dcb63b38f3ada3bf690c240f2"
+  },
+  "source_build_evidence": {
+    "checked": 16751,
+    "changed": [],
+    "manifest_sha256": "d98f0ec88d1cff4a3dc3c8435d2ac93f2a48dd72008cdeef442cff93f57cedaf"
+  },
+  "foreign_dirty_files": {
+    "checked": 632,
+    "changed": [],
+    "manifest_sha256": "7799976856f5a2dd05fc9be8f4b38e8b436cc353bde7bdfbdf82cb95d4e3f31b"
+  },
+  "foreign_dirty_scope": "All initial porcelain file entries; initial untracked directory entries recorded by path. Hash evidence/build roots include their contents. No writes outside four SOURCE paths, this evidence directory and queue175 receipt.",
+  "golden_capture": {
+    "checked": 11634,
+    "changed": [],
+    "manifest_sha256": "7077ba469a8c1a68525ad614256e1dafc76efbb9c4bd7ba31d7197270b63475f"
+  },
+  "foreign_index_preserved": true,
+  "cached_paths_at_acceptance": 506,
+  "index_before_sha256": "9385ac5f3fc3ca7d3e568a8dab5adf19168ca0da339062101b713babfebf3703",
+  "ignored_paths_count": 60142,
+  "ignored_path_list_sha256": "10352a9ef71ee494c622c59aaf3e93064d8ca651cc3c440dcbf37596068a7671",
+  "ignored_coverage": "All prior REPORTS/EVIDENCE and APPROVED/*/BUILT files hashed; SOURCE/build text/JSON/log/image evidence hashed, compiled/native products and unit_test_assets excluded.",
+  "new_lib_files": [],
+  "checked_utc": "2026-12-02T14:18:36.921373+00:00",
+  "missing_lib_files": []
+}

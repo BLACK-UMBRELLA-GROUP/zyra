@@ -1,0 +1,59 @@
+{
+  "baseline_run": {
+    "command": [
+      "/Applications/ChatGPT.app/Contents/Resources/node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--reporter",
+      "json",
+      "--concurrency",
+      "1",
+      "test/onboarding_progress_consistency_test.dart",
+      "test/onboarding_progress_model_test.dart",
+      "test/onboarding_question_style_unification_test.dart",
+      "test/onboarding_stage_arrow_swipe_test.dart",
+      "test/onboarding_stage_handoff_owner_test.dart",
+      "test/onboarding_stage_intro_test.dart",
+      "test/onboarding_structure_test.dart",
+      "test/one_journey_back_button_preview_test.dart"
+    ],
+    "exit_code": 0,
+    "utc": "2026-12-02T14:11:33.275793+00:00"
+  },
+  "final_run": {
+    "command": [
+      "/Applications/ChatGPT.app/Contents/Resources/node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--reporter",
+      "json",
+      "--concurrency",
+      "1",
+      "test/onboarding_progress_consistency_test.dart",
+      "test/onboarding_progress_model_test.dart",
+      "test/onboarding_question_style_unification_test.dart",
+      "test/onboarding_stage_arrow_swipe_test.dart",
+      "test/onboarding_stage_handoff_owner_test.dart",
+      "test/onboarding_stage_intro_test.dart",
+      "test/onboarding_stage_intro_old_app_test.dart",
+      "test/onboarding_structure_test.dart",
+      "test/onboarding_structure_old_app_test.dart",
+      "test/one_journey_back_button_preview_test.dart"
+    ],
+    "exit_code": 0,
+    "utc": "2026-12-02T14:15:42.702840+00:00"
+  },
+  "analyzer_command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+  "analyzer_output": "Analyzing SOURCE...                                             \nNo issues found! (ran in 9.6s)\n",
+  "analyzer_clean": true,
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,544 lines in 704 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,554 lines in 706 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "capture_generation": false,
+  "new_whole_app_gate": false,
+  "full_gate_failures": 0,
+  "connectivity_failures": 0
+}

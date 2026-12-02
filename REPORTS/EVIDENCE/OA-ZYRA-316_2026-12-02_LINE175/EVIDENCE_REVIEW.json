@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "reviewer": "Independent read-only /root/review_t09",
+  "checked_utc": "2026-12-02T14:32:29.418898+00:00",
+  "source_findings_remaining": 0,
+  "evidence_findings_remaining": 0,
+  "exact_final_source_required_jobs": "cfc1ef64/run46900781277 selector+Flutter success7stage-intro cases",
+  "earlier_structure_required_jobs": "7c3b336d/run46900219164 attempt2 selector+Flutter success7structure cases; identical structure inputs at final source",
+  "local_proof": "82PASS0FAIL0SKIP;64declarations preserved; exact names/outcomes/occurrences",
+  "publication_scope": "Only this evidence directory; staged queue and506foreign staged entries excluded. Working queue175receipt authorized and isolated.",
+  "manual_full_required": false
+}
