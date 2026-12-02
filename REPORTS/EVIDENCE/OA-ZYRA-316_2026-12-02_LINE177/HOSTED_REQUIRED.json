@@ -1,0 +1,145 @@
+{
+  "run_id": 46911798160,
+  "source_commit": "31c8d042e9820c165a040e8d33cab563814e0434",
+  "source_run_event": "push",
+  "required_jobs": [
+    {
+      "id": 143569905653,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46911798160,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Select affected tests or full suite shards",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": 143570353002,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46911798160,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    }
+  ],
+  "required_green": true,
+  "analyzer_and_total_lines": [
+    "2026-12-02T15:16:36.3226228Z No issues found! (ran in 22.7s)",
+    "2026-12-02T15:16:53.2264482Z 00:00 +3: All tests passed!"
+  ],
+  "selector_lines": [
+    "2026-12-02T15:14:38.9425830Z Selected 2 tests by folder, import and source contract."
+  ],
+  "selected_tests": [
+    "test/profile_unlock_breakdown_old_app_test.dart",
+    "test/profile_unlock_breakdown_test.dart"
+  ],
+  "selected_cases": [
+    {
+      "name": "real area rows show locked or unavailable without scores",
+      "seen_in_hosted_log": true
+    },
+    {
+      "name": "ordinary full unlock recovery never accepts earlier overall access",
+      "seen_in_hosted_log": true
+    },
+    {
+      "name": "unified full reveal uses the held Plus entitlement",
+      "seen_in_hosted_log": true
+    }
+  ],
+  "pass": 3,
+  "skip": 0,
+  "fail": 0,
+  "baseline_selected_cases": 3,
+  "delta": 0,
+  "selection_differences": "Current2files3cases vs lastfullgreen8627cases. Exact local named parity+401unchanged committed inputs proves selected delta0; full progress is not a per-case ledger.",
+  "manual_full_required": false,
+  "workflow_nonblocking_audits": "Existing continue-on-error text audits are not required Flutter checks. No new whole-app gate or workflow change."
+}

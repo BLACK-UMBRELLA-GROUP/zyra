@@ -1,0 +1,2897 @@
+{
+  "accepted": "4172c68cdbe27ff6c81410f9f7ce73b316695eeb",
+  "full_green_commit": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+  "full_green_run": 46887352404,
+  "seeds": [
+    "SOURCE/test/profile_unlock_breakdown_test.dart",
+    "SOURCE/lib/screens/subscription/profile_unlock_screen.dart"
+  ],
+  "explicit_nonimport_source_contract": "SOURCE/lib/screens/subscription/profile_unlock_screen.dart",
+  "extra_inputs": [
+    "SOURCE/pubspec.lock",
+    "SOURCE/pubspec.yaml",
+    "SOURCE/analysis_options.yaml",
+    ".github/workflows/zyra-ci.yml",
+    ".github/scripts/zyra_test_scope.py",
+    ".github/scripts/zyra_test_shard.py",
+    "SOURCE/lib/config/oauth_config.dart.example",
+    "SOURCE/lib/config/supabase_config.dart.example"
+  ],
+  "transitive_count": 393,
+  "compared_input_count": 401,
+  "closure_path_set_equal": true,
+  "missing_dependencies": {
+    "accepted": [
+      "SOURCE/lib/config/oauth_config.dart",
+      "SOURCE/lib/config/supabase_config.dart"
+    ],
+    "last_full_green": [
+      "SOURCE/lib/config/oauth_config.dart",
+      "SOURCE/lib/config/supabase_config.dart"
+    ]
+  },
+  "different_paths": [],
+  "input_rows": [
+    {
+      "path": ".github/scripts/zyra_test_scope.py",
+      "sha256": {
+        "accepted": "a9a0b9bdb3cc95701be2528e128cc402ad4836732620c44d0d883eee6340d6dc",
+        "last_full_green": "a9a0b9bdb3cc95701be2528e128cc402ad4836732620c44d0d883eee6340d6dc"
+      }
+    },
+    {
+      "path": ".github/scripts/zyra_test_shard.py",
+      "sha256": {
+        "accepted": "4cb84e13a234190e6f67659ecb28e2838a69a0f2f0b3370298f60f9be16d2def",
+        "last_full_green": "4cb84e13a234190e6f67659ecb28e2838a69a0f2f0b3370298f60f9be16d2def"
+      }
+    },
+    {
+      "path": ".github/workflows/zyra-ci.yml",
+      "sha256": {
+        "accepted": "46951f2d0f2ba355b3d97115f406748cce55a86cd4d38136c9c4fcc3ce42bec2",
+        "last_full_green": "46951f2d0f2ba355b3d97115f406748cce55a86cd4d38136c9c4fcc3ce42bec2"
+      }
+    },
+    {
+      "path": "SOURCE/analysis_options.yaml",
+      "sha256": {
+        "accepted": "84d38e5a8441f815921a8b0adc21e0a5a649f7292f8bedf7ecae5bc585284921",
+        "last_full_green": "84d38e5a8441f815921a8b0adc21e0a5a649f7292f8bedf7ecae5bc585284921"
+      }
+    },
+    {
+      "path": "SOURCE/lib/config/zyra_app_variant.dart",
+      "sha256": {
+        "accepted": "f0750e6cbc462538518bf08cb91dc56c647940d5e5ad501bc4e010b450848015",
+        "last_full_green": "f0750e6cbc462538518bf08cb91dc56c647940d5e5ad501bc4e010b450848015"
+      }
+    },
+    {
+      "path": "SOURCE/lib/config/zyra_external_tester_policy.dart",
+      "sha256": {
+        "accepted": "aa389052ea008a2294a3844322d7e3caac8d3cc4900f89fdd19c6096087851cc",
+        "last_full_green": "aa389052ea008a2294a3844322d7e3caac8d3cc4900f89fdd19c6096087851cc"
+      }
+    },
+    {
+      "path": "SOURCE/lib/config/zyra_internal_founder_policy.dart",
+      "sha256": {
+        "accepted": "31411b99b14b4920d07d1828df19001c545cae0d6f4424b28b562b7f951ff71f",
+        "last_full_green": "31411b99b14b4920d07d1828df19001c545cae0d6f4424b28b562b7f951ff71f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/config/zyra_native_identity_policy.dart",
+      "sha256": {
+        "accepted": "d9e31d8fbf1f9a9a37053acbdde664be8a31a00da4780f3f2a84ddce383874c6",
+        "last_full_green": "d9e31d8fbf1f9a9a37053acbdde664be8a31a00da4780f3f2a84ddce383874c6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/constants/zyra_plan_names.dart",
+      "sha256": {
+        "accepted": "9964a97ccc304fb9b7a8b59ed4d4369c8cf3ed79df0496b5fce4fc304c0fbddd",
+        "last_full_green": "9964a97ccc304fb9b7a8b59ed4d4369c8cf3ed79df0496b5fce4fc304c0fbddd"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "sha256": {
+        "accepted": "07baa0454fc450607d404b128b3471ebc73b3f8bd23671c6c7c5c19cdb42caed",
+        "last_full_green": "07baa0454fc450607d404b128b3471ebc73b3f8bd23671c6c7c5c19cdb42caed"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/help_content.dart",
+      "sha256": {
+        "accepted": "4833457498bd53972b496da5ce2c51330d83f74b3cc8e1ed56c44144a4790776",
+        "last_full_green": "4833457498bd53972b496da5ce2c51330d83f74b3cc8e1ed56c44144a4790776"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/journey_questions.dart",
+      "sha256": {
+        "accepted": "1b7b3fc4e579eb77695ebe7d1add43a7ea5f2739c4fd22fd1ead3c3ef045ff03",
+        "last_full_green": "1b7b3fc4e579eb77695ebe7d1add43a7ea5f2739c4fd22fd1ead3c3ef045ff03"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/onboarding_category_guidance.dart",
+      "sha256": {
+        "accepted": "9391aca211737d41a75a850d1b10526848a021398e04a449b33ed7548c516e41",
+        "last_full_green": "9391aca211737d41a75a850d1b10526848a021398e04a449b33ed7548c516e41"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_entitlements.dart",
+      "sha256": {
+        "accepted": "ec74ba133d65a7460d9792834bd97be92a3730c2f70b3fedcc1aced511060545",
+        "last_full_green": "ec74ba133d65a7460d9792834bd97be92a3730c2f70b3fedcc1aced511060545"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_guardian_capacity.dart",
+      "sha256": {
+        "accepted": "33fae90d7df42043d8bbb547e01eaabb88f35ba821051e26c9556a8b60c74cb8",
+        "last_full_green": "33fae90d7df42043d8bbb547e01eaabb88f35ba821051e26c9556a8b60c74cb8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_journey_advance_policy.dart",
+      "sha256": {
+        "accepted": "81e01d21137667156186f34e5aeb42af5e9744739ef55c3b79b777451a7cf06d",
+        "last_full_green": "81e01d21137667156186f34e5aeb42af5e9744739ef55c3b79b777451a7cf06d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_journey_guardian_selection.dart",
+      "sha256": {
+        "accepted": "1550c6041f1607066e6651886178ada25cf2b0852e107a935159a054bc117f18",
+        "last_full_green": "1550c6041f1607066e6651886178ada25cf2b0852e107a935159a054bc117f18"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_journey_intelligence.dart",
+      "sha256": {
+        "accepted": "a6d9fdcfa5c3896a2fd72db6300fa89c18d57a0633d6cbf7335c6668d6002d74",
+        "last_full_green": "a6d9fdcfa5c3896a2fd72db6300fa89c18d57a0633d6cbf7335c6668d6002d74"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_journey_life_snapshot.dart",
+      "sha256": {
+        "accepted": "08e3016ed604111b96089b294d56b414050c5191f5e403dac86f40292465723e",
+        "last_full_green": "08e3016ed604111b96089b294d56b414050c5191f5e403dac86f40292465723e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_journey_pause_state.dart",
+      "sha256": {
+        "accepted": "b292b5042b8d393c5a6f1de0a6d62b4c92a15ac22895e124038cf3c46c79d205",
+        "last_full_green": "b292b5042b8d393c5a6f1de0a6d62b4c92a15ac22895e124038cf3c46c79d205"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_journey_scroll.dart",
+      "sha256": {
+        "accepted": "fef70772d923a1e4e2023c3b31c4830e5edb64c0bc55e5de17debdf425989112",
+        "last_full_green": "fef70772d923a1e4e2023c3b31c4830e5edb64c0bc55e5de17debdf425989112"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_journey_stages.dart",
+      "sha256": {
+        "accepted": "19019fac15039179ce5a449f76a9e1ed750adffdbaac6cb81dfec105200f6daf",
+        "last_full_green": "19019fac15039179ce5a449f76a9e1ed750adffdbaac6cb81dfec105200f6daf"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_membership_catalog.dart",
+      "sha256": {
+        "accepted": "3c750ebe892e803ef1bf18f2a7e4db5fce0ef25bdf9ae9f6470dd12fb475d00a",
+        "last_full_green": "3c750ebe892e803ef1bf18f2a7e4db5fce0ef25bdf9ae9f6470dd12fb475d00a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_reference_data.dart",
+      "sha256": {
+        "accepted": "61b2f845a6861cfd1de8b06a54a414575718184f26a1df4eb2f1bcd549036ff9",
+        "last_full_green": "61b2f845a6861cfd1de8b06a54a414575718184f26a1df4eb2f1bcd549036ff9"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_release_gates.dart",
+      "sha256": {
+        "accepted": "4be206b75c43fab929bdcbe43034435f803f1353ff6ae7496738bcd6ceea3ee4",
+        "last_full_green": "4be206b75c43fab929bdcbe43034435f803f1353ff6ae7496738bcd6ceea3ee4"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_seeker_basic_policy.dart",
+      "sha256": {
+        "accepted": "67a6ed930448aa00c6ab1b2596312fb43a25d3f42be998c31dbc9d5a26f570e1",
+        "last_full_green": "67a6ed930448aa00c6ab1b2596312fb43a25d3f42be998c31dbc9d5a26f570e1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_seeker_plan_limits.dart",
+      "sha256": {
+        "accepted": "381487acdd9449b38d13a44550466816c1d1c1f581cfe7d0dfadd0a4d82e05c1",
+        "last_full_green": "381487acdd9449b38d13a44550466816c1d1c1f581cfe7d0dfadd0a4d82e05c1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_timeline_milestones.dart",
+      "sha256": {
+        "accepted": "7fe8a5c6c97ef2a84b637057bf2c5bebb37a664b85b354e476a2ce8dbb6647a1",
+        "last_full_green": "7fe8a5c6c97ef2a84b637057bf2c5bebb37a664b85b354e476a2ce8dbb6647a1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/dev_discovery_directions.dart",
+      "sha256": {
+        "accepted": "8fc225557d55326e568f566b8b1e4e07f18ad545f83cba8632c77270eae75198",
+        "last_full_green": "8fc225557d55326e568f566b8b1e4e07f18ad545f83cba8632c77270eae75198"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/dev_onboarding_gold_design.dart",
+      "sha256": {
+        "accepted": "026f657696133d5474ee8855a8e39fbc0972b4c688bbf097f9ceb0c30ca28c93",
+        "last_full_green": "026f657696133d5474ee8855a8e39fbc0972b4c688bbf097f9ceb0c30ca28c93"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_app_gold_preview.dart",
+      "sha256": {
+        "accepted": "11b82b5004961de4973ee3ca277c945de450792ed837fff3299f2eb98e324112",
+        "last_full_green": "11b82b5004961de4973ee3ca277c945de450792ed837fff3299f2eb98e324112"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_browse_filter.dart",
+      "sha256": {
+        "accepted": "07f9d756f6d1794afd3f7bbbaecab62d59c4b46a4fecbf58c436d800327af63a",
+        "last_full_green": "07f9d756f6d1794afd3f7bbbaecab62d59c4b46a4fecbf58c436d800327af63a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_browse_history.dart",
+      "sha256": {
+        "accepted": "537ba48612c6ad7293c7060ca01750d65649d9af37c99464becce791bf56e192",
+        "last_full_green": "537ba48612c6ad7293c7060ca01750d65649d9af37c99464becce791bf56e192"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_browse_photo_renderer.dart",
+      "sha256": {
+        "accepted": "2a926934769375f41619cde0d932946189d14a3cb17b78a5f2f049e7c8934324",
+        "last_full_green": "2a926934769375f41619cde0d932946189d14a3cb17b78a5f2f049e7c8934324"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_discussion_archive.dart",
+      "sha256": {
+        "accepted": "dea4afc517afdf286500f70b31cccb4f8b1d8066d017fc0fe7fe374a155cb579",
+        "last_full_green": "dea4afc517afdf286500f70b31cccb4f8b1d8066d017fc0fe7fe374a155cb579"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_discussion_picker_presentation.dart",
+      "sha256": {
+        "accepted": "da0721048e1cc5481e5316f96ef106bf08a4266350233cd20463d5fa6c1df304",
+        "last_full_green": "da0721048e1cc5481e5316f96ef106bf08a4266350233cd20463d5fa6c1df304"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_send_button_presentation.dart",
+      "sha256": {
+        "accepted": "e138b4615f483f492ffaa35857887a2f9f27431ccc5a22ededa1168cc6dab30b",
+        "last_full_green": "e138b4615f483f492ffaa35857887a2f9f27431ccc5a22ededa1168cc6dab30b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "sha256": {
+        "accepted": "0e8cb14a1e5f1d9e69ba0d7ba8ca8ea4931c308e8e8386f0cd5d79f3c69c4e12",
+        "last_full_green": "0e8cb14a1e5f1d9e69ba0d7ba8ca8ea4931c308e8e8386f0cd5d79f3c69c4e12"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_compatibility_artwork.dart",
+      "sha256": {
+        "accepted": "f0e71c6ff00d4b45353eb2d361a4e43fbdd65fd8a944d86cc3014cb99ed77987",
+        "last_full_green": "f0e71c6ff00d4b45353eb2d361a4e43fbdd65fd8a944d86cc3014cb99ed77987"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_compatibility_demo.dart",
+      "sha256": {
+        "accepted": "67bed0c6179a82f8540ad81a74ec20ff977c0153999b2d9f1e6d0debbc8c576d",
+        "last_full_green": "67bed0c6179a82f8540ad81a74ec20ff977c0153999b2d9f1e6d0debbc8c576d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_concept_preview_boundary.dart",
+      "sha256": {
+        "accepted": "af171da9e20ff8ee2fbc06552c0ed23281d0056f9f357fd9705e8b333dac09d8",
+        "last_full_green": "af171da9e20ff8ee2fbc06552c0ed23281d0056f9f357fd9705e8b333dac09d8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_conversation_unread_badge.dart",
+      "sha256": {
+        "accepted": "e4c4d98ecf91f8ff41b0152359fa17ed7c827c4da5c563bf4eebb6c10d47aef3",
+        "last_full_green": "e4c4d98ecf91f8ff41b0152359fa17ed7c827c4da5c563bf4eebb6c10d47aef3"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_dev_local_preview.dart",
+      "sha256": {
+        "accepted": "cc0c1c636b0475d5d9ed55917e4e87b91a315ccd226de7db80802621f8af3910",
+        "last_full_green": "cc0c1c636b0475d5d9ed55917e4e87b91a315ccd226de7db80802621f8af3910"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_dev_personal_code_fixtures.dart",
+      "sha256": {
+        "accepted": "c95ff6395796630b2de38e819e6a1d5bc68a7abd494215758359b058878fc69d",
+        "last_full_green": "c95ff6395796630b2de38e819e6a1d5bc68a7abd494215758359b058878fc69d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_dev_scenario.dart",
+      "sha256": {
+        "accepted": "7e602500a0ddd2fa1b0723833fde264866a0cd5b4d23ccc57639b2eb0a70c04e",
+        "last_full_green": "7e602500a0ddd2fa1b0723833fde264866a0cd5b4d23ccc57639b2eb0a70c04e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_developer_focus_presets.dart",
+      "sha256": {
+        "accepted": "b503e24b8f011e9ff4f79759a90931802ef508c058f1403c492b07dd009502e6",
+        "last_full_green": "b503e24b8f011e9ff4f79759a90931802ef508c058f1403c492b07dd009502e6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_developer_inactivity_email.dart",
+      "sha256": {
+        "accepted": "4d08cef1181ce85db45a4e47592a6ea53681d93b7727746213889bf02617c7c0",
+        "last_full_green": "4d08cef1181ce85db45a4e47592a6ea53681d93b7727746213889bf02617c7c0"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_browse_utility_presentation.dart",
+      "sha256": {
+        "accepted": "07a790261f4c128b490ad34e28ba38a304150d5108538070176f8f3885e678c8",
+        "last_full_green": "07a790261f4c128b490ad34e28ba38a304150d5108538070176f8f3885e678c8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_code_entry.dart",
+      "sha256": {
+        "accepted": "ba1ef63a7198b04ecefb36f88788d489357fc8b70ceb82ea68ec704a8afe64b8",
+        "last_full_green": "ba1ef63a7198b04ecefb36f88788d489357fc8b70ceb82ea68ec704a8afe64b8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_access_store.dart",
+      "sha256": {
+        "accepted": "220e4fb31cea510e362dcadeda36a2c22ff5ac3b643e0a7090faf0a148d5c6b1",
+        "last_full_green": "220e4fb31cea510e362dcadeda36a2c22ff5ac3b643e0a7090faf0a148d5c6b1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_people.dart",
+      "sha256": {
+        "accepted": "4ab818b05830afff43a1204352fd0609ef06aa6d8b4b63da89247f8d5e323f87",
+        "last_full_green": "4ab818b05830afff43a1204352fd0609ef06aa6d8b4b63da89247f8d5e323f87"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart",
+      "sha256": {
+        "accepted": "b71e24716010f1ed290b078054b88cce42afb2c5180a5221f60efabfec39969b",
+        "last_full_green": "b71e24716010f1ed290b078054b88cce42afb2c5180a5221f60efabfec39969b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_preview.dart",
+      "sha256": {
+        "accepted": "81451a668ed5c5a945a326a4c1dcb8fa3698a3f6ddd34a1c34d710535fa159dd",
+        "last_full_green": "81451a668ed5c5a945a326a4c1dcb8fa3698a3f6ddd34a1c34d710535fa159dd"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_score_designs.dart",
+      "sha256": {
+        "accepted": "1847f5848969ba8f0265572161ee4d92014c8dc53e322e374425fa6de7a1f467",
+        "last_full_green": "1847f5848969ba8f0265572161ee4d92014c8dc53e322e374425fa6de7a1f467"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "sha256": {
+        "accepted": "04fa3e361e670b3b3b92bfe1ef7e5807ef1668e8556f76a01b0170bc3eb254a2",
+        "last_full_green": "04fa3e361e670b3b3b92bfe1ef7e5807ef1668e8556f76a01b0170bc3eb254a2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_journey_bio_presentation.dart",
+      "sha256": {
+        "accepted": "fa8924a67a52b9b670ad68e9b9bfd845b57593dc6f21b8418268967309638b64",
+        "last_full_green": "fa8924a67a52b9b670ad68e9b9bfd845b57593dc6f21b8418268967309638b64"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_local_code_aliases.dart",
+      "sha256": {
+        "accepted": "8114120625526d9b90f433ce2057cd553a0ec42c4cdd07306b563fbf55813fdc",
+        "last_full_green": "8114120625526d9b90f433ce2057cd553a0ec42c4cdd07306b563fbf55813fdc"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_local_code_page.dart",
+      "sha256": {
+        "accepted": "1b90da93043d0f01d0cabbc3ea65c5aecc55574d9ee9b493704eda45fafaeb46",
+        "last_full_green": "1b90da93043d0f01d0cabbc3ea65c5aecc55574d9ee9b493704eda45fafaeb46"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_safety_advice_presentation.dart",
+      "sha256": {
+        "accepted": "532b605a5f9e2d1bd898a7ff97a87a438011fa261b7c6a373b8a06c673dc0cd9",
+        "last_full_green": "532b605a5f9e2d1bd898a7ff97a87a438011fa261b7c6a373b8a06c673dc0cd9"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_timeline_presentation.dart",
+      "sha256": {
+        "accepted": "dc0801f93d4640b2cb1712bf031986784d55d64f120402e8b7f75eb39db0e0e2",
+        "last_full_green": "dc0801f93d4640b2cb1712bf031986784d55d64f120402e8b7f75eb39db0e0e2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_timeline_preview.dart",
+      "sha256": {
+        "accepted": "733a96bc1f0af0191b12464647409e309240b6e85104efe58c1f2c37b166a9b6",
+        "last_full_green": "733a96bc1f0af0191b12464647409e309240b6e85104efe58c1f2c37b166a9b6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_email_settings_preview.dart",
+      "sha256": {
+        "accepted": "5fb7c45ba900fa8ce5aff2447cea3cf66858d4b439d088b4bc7586cf209f09eb",
+        "last_full_green": "5fb7c45ba900fa8ce5aff2447cea3cf66858d4b439d088b4bc7586cf209f09eb"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_email_templates.dart",
+      "sha256": {
+        "accepted": "51820563d0ccdb47d0d84f49274b87e7ae299e0370ece9fec83b9f287dfe839f",
+        "last_full_green": "51820563d0ccdb47d0d84f49274b87e7ae299e0370ece9fec83b9f287dfe839f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_email_templates_data.dart",
+      "sha256": {
+        "accepted": "611c28e8626825011170ada2f086716d31b246057a765a3514d42169b360ed1d",
+        "last_full_green": "611c28e8626825011170ada2f086716d31b246057a765a3514d42169b360ed1d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_family_introduction_preview.dart",
+      "sha256": {
+        "accepted": "12fd903698f99343db2e3f07a15f1fdb705845ed7b8fe2d346d178387ee70532",
+        "last_full_green": "12fd903698f99343db2e3f07a15f1fdb705845ed7b8fe2d346d178387ee70532"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_first_tour_overlay.dart",
+      "sha256": {
+        "accepted": "bff4bf2258b3e1daf9206f2e8fb2b714f50cd6b50138819588698d270d7394cf",
+        "last_full_green": "bff4bf2258b3e1daf9206f2e8fb2b714f50cd6b50138819588698d270d7394cf"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_first_tour_steps.dart",
+      "sha256": {
+        "accepted": "5b8ba753ef91e27b60a9ee31cd4f6ef37bb1b463dbe9903a1769294d86cd6b65",
+        "last_full_green": "5b8ba753ef91e27b60a9ee31cd4f6ef37bb1b463dbe9903a1769294d86cd6b65"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_first_tour_store.dart",
+      "sha256": {
+        "accepted": "bfb48d1869d2f3db12e3c267d95e1c658490a96bb85d512a07b04939f1bb768b",
+        "last_full_green": "bfb48d1869d2f3db12e3c267d95e1c658490a96bb85d512a07b04939f1bb768b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_founder_launch_review.dart",
+      "sha256": {
+        "accepted": "e93f714314656161d2af6c1e0d3d9557e5c9b8214e4984f9d38cb8ed6946495f",
+        "last_full_green": "e93f714314656161d2af6c1e0d3d9557e5c9b8214e4984f9d38cb8ed6946495f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_founder_launch_screen.dart",
+      "sha256": {
+        "accepted": "1571313a7691344f44f2ffcc86ec70dee40a5173276602887200d7296cad0a93",
+        "last_full_green": "1571313a7691344f44f2ffcc86ec70dee40a5173276602887200d7296cad0a93"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_full_profile_preview.dart",
+      "sha256": {
+        "accepted": "6dae483575cc071dc03d28e3320d23ecfe3679adf51139636c2d2c733a70f0dc",
+        "last_full_green": "6dae483575cc071dc03d28e3320d23ecfe3679adf51139636c2d2c733a70f0dc"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_before_pay_preview.dart",
+      "sha256": {
+        "accepted": "c0e0202deff9cc2af4d9be96177a26a9faa89a2a2846d6212840c97305ef3a98",
+        "last_full_green": "c0e0202deff9cc2af4d9be96177a26a9faa89a2a2846d6212840c97305ef3a98"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_circle_preview.dart",
+      "sha256": {
+        "accepted": "992e8fb8a8cfc793e50d68877acd2c8019ea5ed797a9694f7bb80916af27204d",
+        "last_full_green": "992e8fb8a8cfc793e50d68877acd2c8019ea5ed797a9694f7bb80916af27204d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_circle_topic_options.dart",
+      "sha256": {
+        "accepted": "4fdf44325c8782e72ef7ea428710049d338c7d9bf80cc9025f4796cc2594900a",
+        "last_full_green": "4fdf44325c8782e72ef7ea428710049d338c7d9bf80cc9025f4796cc2594900a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_family_preview.dart",
+      "sha256": {
+        "accepted": "e92b6f1e5d0305ce8c725cc5b6130a2b298692e68c9a8e6ec4ff7b30793802a3",
+        "last_full_green": "e92b6f1e5d0305ce8c725cc5b6130a2b298692e68c9a8e6ec4ff7b30793802a3"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_history_presentation.dart",
+      "sha256": {
+        "accepted": "91159bd81f7abe666d3c81035de3e5ea5166df33cf069d53a0796c0e022a9897",
+        "last_full_green": "91159bd81f7abe666d3c81035de3e5ea5166df33cf069d53a0796c0e022a9897"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_help_safety_preview.dart",
+      "sha256": {
+        "accepted": "8e091a1125162c0c141b72e3b3fedf896969709aab76b7ba5a8b7c588291024c",
+        "last_full_green": "8e091a1125162c0c141b72e3b3fedf896969709aab76b7ba5a8b7c588291024c"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_journey_icon_selection.dart",
+      "sha256": {
+        "accepted": "4f262316c71ca5013b344c1e1a4fa106f1dcfd40210e7d169bc5b8d80d95aa29",
+        "last_full_green": "4f262316c71ca5013b344c1e1a4fa106f1dcfd40210e7d169bc5b8d80d95aa29"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_journey_peer_guardians_presentation.dart",
+      "sha256": {
+        "accepted": "db2a9f8de0473e5d0962c9d06927576ddf858c9e02201ce8c101eaab416623c4",
+        "last_full_green": "db2a9f8de0473e5d0962c9d06927576ddf858c9e02201ce8c101eaab416623c4"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_legal_preview_content.dart",
+      "sha256": {
+        "accepted": "71d35aa0aba71005234bde0745ccad686be7ca7343e12068a7cb42441b02ef19",
+        "last_full_green": "71d35aa0aba71005234bde0745ccad686be7ca7343e12068a7cb42441b02ef19"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_legal_reader_preview.dart",
+      "sha256": {
+        "accepted": "3566b68f575eff80fb3038e636818607356d80640ca0260372e8d40b7fb4a1a7",
+        "last_full_green": "3566b68f575eff80fb3038e636818607356d80640ca0260372e8d40b7fb4a1a7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_limits_preview.dart",
+      "sha256": {
+        "accepted": "1d561de5464556805ef0c524dd83555ab84554aad053cb209ca2f450771746d4",
+        "last_full_green": "1d561de5464556805ef0c524dd83555ab84554aad053cb209ca2f450771746d4"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_local_photo_import.dart",
+      "sha256": {
+        "accepted": "f4f885284bcadf1d2635bff60d8c4ada7bd27d7d69855820ff1037df74ba1721",
+        "last_full_green": "f4f885284bcadf1d2635bff60d8c4ada7bd27d7d69855820ff1037df74ba1721"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_membership_preview.dart",
+      "sha256": {
+        "accepted": "756d8f35b8f6dd16a7f7a83b67342c8cf7e2593502b0ef5032d0fd016745b267",
+        "last_full_green": "756d8f35b8f6dd16a7f7a83b67342c8cf7e2593502b0ef5032d0fd016745b267"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_my_zyra_activity_preview.dart",
+      "sha256": {
+        "accepted": "2ccc27eba6fc407e5bda0f9e3e94540580b56f25a3a7814e3d982f23230627e3",
+        "last_full_green": "2ccc27eba6fc407e5bda0f9e3e94540580b56f25a3a7814e3d982f23230627e3"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_my_zyra_focus.dart",
+      "sha256": {
+        "accepted": "891a4e4dd7d9410c28d46f313697c704656631190209d774eeed7db04cb307bf",
+        "last_full_green": "891a4e4dd7d9410c28d46f313697c704656631190209d774eeed7db04cb307bf"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_offers_preview.dart",
+      "sha256": {
+        "accepted": "7d3f00c33e54c4d2a1bcb3bfdf20b22c0e52fac251204a17f3825c2ae311ca65",
+        "last_full_green": "7d3f00c33e54c4d2a1bcb3bfdf20b22c0e52fac251204a17f3825c2ae311ca65"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart",
+      "sha256": {
+        "accepted": "1e1464001e9b1de03c3643139523e55bebcfab0e251d4bfd8e413977e7d1a62e",
+        "last_full_green": "1e1464001e9b1de03c3643139523e55bebcfab0e251d4bfd8e413977e7d1a62e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_browse_designs.dart",
+      "sha256": {
+        "accepted": "e0ab0c9182a8ceacbc72ee15ba8876bffa8f230e450f15eb1b7b9050d5f6d72d",
+        "last_full_green": "e0ab0c9182a8ceacbc72ee15ba8876bffa8f230e450f15eb1b7b9050d5f6d72d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_card_content.dart",
+      "sha256": {
+        "accepted": "7cbf5b11c4472c1a34632fdb7c4b7c403fe58baf6eeae762214a2cebb37bdd4b",
+        "last_full_green": "7cbf5b11c4472c1a34632fdb7c4b7c403fe58baf6eeae762214a2cebb37bdd4b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_circle_topics_state.dart",
+      "sha256": {
+        "accepted": "2615caa3dd6fb0168363f7843396da507418bae3f8dd5e3393caea8bc526022e",
+        "last_full_green": "2615caa3dd6fb0168363f7843396da507418bae3f8dd5e3393caea8bc526022e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": {
+        "accepted": "d39a7e170f538f658b4a6a783cc15838f544d032139c89c5c9a860fb85d5924e",
+        "last_full_green": "d39a7e170f538f658b4a6a783cc15838f544d032139c89c5c9a860fb85d5924e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_discovery_presentation.dart",
+      "sha256": {
+        "accepted": "b0f8f74f51b360063e30ba52ce4de6634bcab662f3b75f4016ad8a26d3c6f6b8",
+        "last_full_green": "b0f8f74f51b360063e30ba52ce4de6634bcab662f3b75f4016ad8a26d3c6f6b8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_filters_presentation.dart",
+      "sha256": {
+        "accepted": "1f5f6d6dcc751251521dc470ed44d257b656130e2091a5738bd2692f1e0619a5",
+        "last_full_green": "1f5f6d6dcc751251521dc470ed44d257b656130e2091a5738bd2692f1e0619a5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_action.dart",
+      "sha256": {
+        "accepted": "a2fd8a0aaae998c534d61f7f8e3a6a2021afe01422406cc26b433ff20f4fc393",
+        "last_full_green": "a2fd8a0aaae998c534d61f7f8e3a6a2021afe01422406cc26b433ff20f4fc393"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart",
+      "sha256": {
+        "accepted": "2373f5f16cf619cd0937932db40eea3e4d4c3601811fbcb3d8770ab24515d9e8",
+        "last_full_green": "2373f5f16cf619cd0937932db40eea3e4d4c3601811fbcb3d8770ab24515d9e8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "sha256": {
+        "accepted": "440a9c22c986bfd5ce9f207ec34c7ff90abeaa22a1f42fd602153a6f3a06fc25",
+        "last_full_green": "440a9c22c986bfd5ce9f207ec34c7ff90abeaa22a1f42fd602153a6f3a06fc25"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_info_presentation.dart",
+      "sha256": {
+        "accepted": "261fd2413c440059fc9e93140432f51c72e1eda8def9674616343ba548e9323a",
+        "last_full_green": "261fd2413c440059fc9e93140432f51c72e1eda8def9674616343ba548e9323a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seeker.dart",
+      "sha256": {
+        "accepted": "b7baa4fec2d03984c2f2765ef3ef0583e3224537735995e4d82565c77bbb226d",
+        "last_full_green": "b7baa4fec2d03984c2f2765ef3ef0583e3224537735995e4d82565c77bbb226d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "sha256": {
+        "accepted": "690e837f474f789b71be0ddc00417a6c87b30633a64687b7fe346509fa9369da",
+        "last_full_green": "690e837f474f789b71be0ddc00417a6c87b30633a64687b7fe346509fa9369da"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "sha256": {
+        "accepted": "e31227d8ed402d30b7c6dd08504066436e9f2f7e469c47c54a5dbd1f9a9f8af2",
+        "last_full_green": "e31227d8ed402d30b7c6dd08504066436e9f2f7e469c47c54a5dbd1f9a9f8af2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_journey_presentation.dart",
+      "sha256": {
+        "accepted": "4ddd8a917611587ebb1a0e8d8eed911dc54caa70e519847afc8e98cd70c47e95",
+        "last_full_green": "4ddd8a917611587ebb1a0e8d8eed911dc54caa70e519847afc8e98cd70c47e95"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_location.dart",
+      "sha256": {
+        "accepted": "882c3465f3d3939a87e20eeb05e5e487dd120d3eba4300f779f5f4c2475d5982",
+        "last_full_green": "882c3465f3d3939a87e20eeb05e5e487dd120d3eba4300f779f5f4c2475d5982"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_location_sheet.dart",
+      "sha256": {
+        "accepted": "2c085e8ff4199aa769a25ada6fdad503075ea11f23e783611f8fdd17d345e94a",
+        "last_full_green": "2c085e8ff4199aa769a25ada6fdad503075ea11f23e783611f8fdd17d345e94a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_monogram_presentation.dart",
+      "sha256": {
+        "accepted": "f3740a508dc8f61f15ea11cee68d68bbbbd9f842fed11b274b1ed90a9721b6ef",
+        "last_full_green": "f3740a508dc8f61f15ea11cee68d68bbbbd9f842fed11b274b1ed90a9721b6ef"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_options.dart",
+      "sha256": {
+        "accepted": "c6e58cd53b0d627d340f3a39921cec14e9b5d85bf2f35926e358e0022cfe9038",
+        "last_full_green": "c6e58cd53b0d627d340f3a39921cec14e9b5d85bf2f35926e358e0022cfe9038"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_options_page.dart",
+      "sha256": {
+        "accepted": "3344e969c5f632fa6f4987e76e40d839167ec9a900de443bc486b2a64a8d2272",
+        "last_full_green": "3344e969c5f632fa6f4987e76e40d839167ec9a900de443bc486b2a64a8d2272"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_phone_access.dart",
+      "sha256": {
+        "accepted": "2511c5317a61111d4277010ec57523adbf7eb6072152f1f6723f614730d6f497",
+        "last_full_green": "2511c5317a61111d4277010ec57523adbf7eb6072152f1f6723f614730d6f497"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_sample_photos.dart",
+      "sha256": {
+        "accepted": "2510d3d234788457336b3fe6e4970f158f370fd76ed6f61d0501f57986e0ece1",
+        "last_full_green": "2510d3d234788457336b3fe6e4970f158f370fd76ed6f61d0501f57986e0ece1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_settings_details.dart",
+      "sha256": {
+        "accepted": "f09fef0e2b3601c7a7abdb27e70e9d38b4b08c39eb1695750efa779d58c436fd",
+        "last_full_green": "f09fef0e2b3601c7a7abdb27e70e9d38b4b08c39eb1695750efa779d58c436fd"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_switch_signup_preview.dart",
+      "sha256": {
+        "accepted": "dee8f0909338bbce8b020a31935f64d0e882fb5b97fd64712cd9e22354205731",
+        "last_full_green": "dee8f0909338bbce8b020a31935f64d0e882fb5b97fd64712cd9e22354205731"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "sha256": {
+        "accepted": "416446a19c3019b7f6b0bf36c429576d17f4f216c97c8ba93f00fd45b5cd8b11",
+        "last_full_green": "416446a19c3019b7f6b0bf36c429576d17f4f216c97c8ba93f00fd45b5cd8b11"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_pause_private_preview.dart",
+      "sha256": {
+        "accepted": "ff4935450e310c61a6d5026e186e5010d62922f065e83a655d7b0c6329a65d37",
+        "last_full_green": "ff4935450e310c61a6d5026e186e5010d62922f065e83a655d7b0c6329a65d37"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_pause_private_preview_state.dart",
+      "sha256": {
+        "accepted": "306f8fd349d205f2976a14a9fb84bc208452d5ee98245d5775ecb57542f2321c",
+        "last_full_green": "306f8fd349d205f2976a14a9fb84bc208452d5ee98245d5775ecb57542f2321c"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_bio_onboarding_flow.dart",
+      "sha256": {
+        "accepted": "a5ee17b2050c8a406488e80949847741d23bc98ea2f5bc52a4ff53f07d40ab44",
+        "last_full_green": "a5ee17b2050c8a406488e80949847741d23bc98ea2f5bc52a4ff53f07d40ab44"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "sha256": {
+        "accepted": "4a94d3fed1a5387c3ee29380538d0f4cb15e6f7738a19928d08932807e644aa6",
+        "last_full_green": "4a94d3fed1a5387c3ee29380538d0f4cb15e6f7738a19928d08932807e644aa6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_connections_section_controller.dart",
+      "sha256": {
+        "accepted": "c6e4ee35e2e7aa518ce50a34f690cd3a7dcfef3d67de77a08d4fb011b1b5ff7e",
+        "last_full_green": "c6e4ee35e2e7aa518ce50a34f690cd3a7dcfef3d67de77a08d4fb011b1b5ff7e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+      "sha256": {
+        "accepted": "c79f115afeb03ef0e4573b3580669460d55eac855fe7cfe5f6c00b69ac2b16a0",
+        "last_full_green": "c79f115afeb03ef0e4573b3580669460d55eac855fe7cfe5f6c00b69ac2b16a0"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "sha256": {
+        "accepted": "53262343b5d9f6a5d9d7b8743a20fcbd8abd80c5efe05e9922c1064bd6ccd4fa",
+        "last_full_green": "53262343b5d9f6a5d9d7b8743a20fcbd8abd80c5efe05e9922c1064bd6ccd4fa"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "sha256": {
+        "accepted": "31779661e5d3805815ad4856762dad623c6986dfac8f591e9922359c94b62708",
+        "last_full_green": "31779661e5d3805815ad4856762dad623c6986dfac8f591e9922359c94b62708"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_help_support_screen.dart",
+      "sha256": {
+        "accepted": "3a014c3f5cc5fa2eac285eec5dcc73511fd08287e1832973f7f49b3cb761b45f",
+        "last_full_green": "3a014c3f5cc5fa2eac285eec5dcc73511fd08287e1832973f7f49b3cb761b45f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_identity_verification_screen.dart",
+      "sha256": {
+        "accepted": "f5ac7fd0c8eb73b658a78f33ac8ad6a3bd15115e537203de1014a0dbb9b8ffff",
+        "last_full_green": "f5ac7fd0c8eb73b658a78f33ac8ad6a3bd15115e537203de1014a0dbb9b8ffff"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_link_guardian_panel.dart",
+      "sha256": {
+        "accepted": "a7b8de235ea48c267d6fb8537a6fe293d7167208bd0fbacc8934b70517026fa9",
+        "last_full_green": "a7b8de235ea48c267d6fb8537a6fe293d7167208bd0fbacc8934b70517026fa9"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_my_profile_preview_screen.dart",
+      "sha256": {
+        "accepted": "85edfdfa9515b1a6ceed60ce2ffed2facbfab9ed412beeef69a21b8f6e37474c",
+        "last_full_green": "85edfdfa9515b1a6ceed60ce2ffed2facbfab9ed412beeef69a21b8f6e37474c"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_seeker_guardian_designs.dart",
+      "sha256": {
+        "accepted": "2db590234f4dd60e9c2afc4f4fac2aac6eb1af57a37449fb6f2a892a09cc6304",
+        "last_full_green": "2db590234f4dd60e9c2afc4f4fac2aac6eb1af57a37449fb6f2a892a09cc6304"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_zyra_code_screen.dart",
+      "sha256": {
+        "accepted": "8864312717d52c5ebcac11074cfba7075753d66698aee395748580f059cd9af8",
+        "last_full_green": "8864312717d52c5ebcac11074cfba7075753d66698aee395748580f059cd9af8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_zyra_one_upgrade_page.dart",
+      "sha256": {
+        "accepted": "ebd26e7acef34b9cefb9f280cc637e1bcee7de29764a449c932eb0aa9c79b81a",
+        "last_full_green": "ebd26e7acef34b9cefb9f280cc637e1bcee7de29764a449c932eb0aa9c79b81a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_zyra_sample_activity.dart",
+      "sha256": {
+        "accepted": "ea9e577d601bd6433a64a1fe50a5531744b4cb07aae9b11aedd16aba30d4059a",
+        "last_full_green": "ea9e577d601bd6433a64a1fe50a5531744b4cb07aae9b11aedd16aba30d4059a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart",
+      "sha256": {
+        "accepted": "f67601ae608027c7d24f1c43e23b3ec5709fe95d322d96ec2407a854405c7c98",
+        "last_full_green": "f67601ae608027c7d24f1c43e23b3ec5709fe95d322d96ec2407a854405c7c98"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_preview_resume_transition.dart",
+      "sha256": {
+        "accepted": "13adcc82810caf56ded1db46ed39676b2eb1af2aa2f52447d6d363d8df0afdf8",
+        "last_full_green": "13adcc82810caf56ded1db46ed39676b2eb1af2aa2f52447d6d363d8df0afdf8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_privacy_security_preview.dart",
+      "sha256": {
+        "accepted": "ea3ea9e5cefed9c2d8089665b2a8a28bc11534513466f7c6ed8333ba99b26525",
+        "last_full_green": "ea3ea9e5cefed9c2d8089665b2a8a28bc11534513466f7c6ed8333ba99b26525"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_profile_small_pages_preview.dart",
+      "sha256": {
+        "accepted": "e50582da050ee00b40caacc64083c76055114706627f1af6bf38f8727280e381",
+        "last_full_green": "e50582da050ee00b40caacc64083c76055114706627f1af6bf38f8727280e381"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_request_account_session.dart",
+      "sha256": {
+        "accepted": "077db94e0e5979729c77aaf116acc9f302283dcc70abb3cc7a44237cd885e147",
+        "last_full_green": "077db94e0e5979729c77aaf116acc9f302283dcc70abb3cc7a44237cd885e147"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_request_activity_presentation.dart",
+      "sha256": {
+        "accepted": "b4e143e153b7d583a92f21974d1308aaafc02654da01440f37f1147c2cb9e273",
+        "last_full_green": "b4e143e153b7d583a92f21974d1308aaafc02654da01440f37f1147c2cb9e273"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_request_capacity_choice.dart",
+      "sha256": {
+        "accepted": "523ec1b5f8a25882ed9c370decabff56ba0263c8d562e300046824f4c25b8cb5",
+        "last_full_green": "523ec1b5f8a25882ed9c370decabff56ba0263c8d562e300046824f4c25b8cb5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preferences_preview.dart",
+      "sha256": {
+        "accepted": "14947a76861f24f0f52a454fceffaabee52837708cff4e13935c6ddf0a4aa36b",
+        "last_full_green": "14947a76861f24f0f52a454fceffaabee52837708cff4e13935c6ddf0a4aa36b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "sha256": {
+        "accepted": "9fd37a93ee142497ec86ddd6fac7a82956729084ea88ee2e8d037ad213e2bd59",
+        "last_full_green": "9fd37a93ee142497ec86ddd6fac7a82956729084ea88ee2e8d037ad213e2bd59"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview_controller.dart",
+      "sha256": {
+        "accepted": "0957b9f15e562cc1c23b9a50099e420f4c502368643360a93fdec8d7a70bc6b5",
+        "last_full_green": "0957b9f15e562cc1c23b9a50099e420f4c502368643360a93fdec8d7a70bc6b5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_subscription_wallet_draft.dart",
+      "sha256": {
+        "accepted": "1e8d23ee35f11e884e11acbcde1e4a30e36dd70904d32086413de2a39e8a149b",
+        "last_full_green": "1e8d23ee35f11e884e11acbcde1e4a30e36dd70904d32086413de2a39e8a149b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_subscription_wallet_preview.dart",
+      "sha256": {
+        "accepted": "8ff0ea8a9ec76bbf071525fd6717b0483583bed367a73266d7f1dd49086e1f25",
+        "last_full_green": "8ff0ea8a9ec76bbf071525fd6717b0483583bed367a73266d7f1dd49086e1f25"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_supportive_dashboard_preview.dart",
+      "sha256": {
+        "accepted": "04e18d475aac8acd2e675a4ae3835fac0b02f6cd6931baeeaf0edcf88721c2a6",
+        "last_full_green": "04e18d475aac8acd2e675a4ae3835fac0b02f6cd6931baeeaf0edcf88721c2a6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "sha256": {
+        "accepted": "50977fb58c18f4e8502b9e830cc0ef5e1d90fdb8d2ee2b93e6eab5f0114d8d53",
+        "last_full_green": "50977fb58c18f4e8502b9e830cc0ef5e1d90fdb8d2ee2b93e6eab5f0114d8d53"
+      }
+    },
+    {
+      "path": "SOURCE/lib/main.dart",
+      "sha256": {
+        "accepted": "16ebbfe556b0f86cd03bbb8219ee97c8587ff6f5eafaf14880be126cc9ba84cb",
+        "last_full_green": "16ebbfe556b0f86cd03bbb8219ee97c8587ff6f5eafaf14880be126cc9ba84cb"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/journey_bio.dart",
+      "sha256": {
+        "accepted": "bbca078bb5d812c4d6b8fec5be40e6df98d26883a7bb8de3797938d53248e781",
+        "last_full_green": "bbca078bb5d812c4d6b8fec5be40e6df98d26883a7bb8de3797938d53248e781"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/journey_match.dart",
+      "sha256": {
+        "accepted": "cd8c5dc8698a989248c6bbd43ce9d96d1894835a2923a95a6f4b936ba1555a20",
+        "last_full_green": "cd8c5dc8698a989248c6bbd43ce9d96d1894835a2923a95a6f4b936ba1555a20"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/onboarding_question.dart",
+      "sha256": {
+        "accepted": "7d02d0efbe34a2f6c637a1f017f982f89e862fbaa1bcc83ed7971a7e7ab04aa7",
+        "last_full_green": "7d02d0efbe34a2f6c637a1f017f982f89e862fbaa1bcc83ed7971a7e7ab04aa7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/seeker_profile.dart",
+      "sha256": {
+        "accepted": "d9121beb69c7eec5c8f15f4aca6f33ba4e67c1199169dbaf33b39d9e3c08d43d",
+        "last_full_green": "d9121beb69c7eec5c8f15f4aca6f33ba4e67c1199169dbaf33b39d9e3c08d43d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/seeker_setup_checkpoint.dart",
+      "sha256": {
+        "accepted": "3ffca8f1a54a5794c6b78506c7f3795b85ec31bc7e925d92494b55558b4729f9",
+        "last_full_green": "3ffca8f1a54a5794c6b78506c7f3795b85ec31bc7e925d92494b55558b4729f9"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_code_format.dart",
+      "sha256": {
+        "accepted": "b429845dd7907a845fc00a0bca3368a2c6ff0c5fc3aba17b7d8dccf3ab3354f5",
+        "last_full_green": "b429845dd7907a845fc00a0bca3368a2c6ff0c5fc3aba17b7d8dccf3ab3354f5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_code_link.dart",
+      "sha256": {
+        "accepted": "3fe46169089b6c4b07d54400d6bd0e9114ae8ce22c75dee1569d6bc64e5bf968",
+        "last_full_green": "3fe46169089b6c4b07d54400d6bd0e9114ae8ce22c75dee1569d6bc64e5bf968"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_compatibility_area.dart",
+      "sha256": {
+        "accepted": "53c212b2885d4bc328b2d9fbba2af932fe76dfabe3dd4ac166dfa0b13c58a00c",
+        "last_full_green": "53c212b2885d4bc328b2d9fbba2af932fe76dfabe3dd4ac166dfa0b13c58a00c"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_dashboard_lab.dart",
+      "sha256": {
+        "accepted": "0115f6261517719a27444aa5165b5f46e09d8433d474b71f8921f27a86d706dd",
+        "last_full_green": "0115f6261517719a27444aa5165b5f46e09d8433d474b71f8921f27a86d706dd"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_dashboard_resolution.dart",
+      "sha256": {
+        "accepted": "4fb13c36b501cd820779d52a481bb09646558fb4f05835553a2e30999a9a4f31",
+        "last_full_green": "4fb13c36b501cd820779d52a481bb09646558fb4f05835553a2e30999a9a4f31"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_developer_preview.dart",
+      "sha256": {
+        "accepted": "21c3e870c0bd4acd39078d709a715751dbb99c89bab98a1a541c6bed9dccd914",
+        "last_full_green": "21c3e870c0bd4acd39078d709a715751dbb99c89bab98a1a541c6bed9dccd914"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_error_state.dart",
+      "sha256": {
+        "accepted": "90c76d922bdc2a59d96e40a3879f94d977152c6313bd095c80a0f4fecaed52ec",
+        "last_full_green": "90c76d922bdc2a59d96e40a3879f94d977152c6313bd095c80a0f4fecaed52ec"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_gender.dart",
+      "sha256": {
+        "accepted": "2d8bfc84762d8392f35932c5a1b1896f9d8553615d0464155d7e4586e466a6e0",
+        "last_full_green": "2d8bfc84762d8392f35932c5a1b1896f9d8553615d0464155d7e4586e466a6e0"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_identity_verification.dart",
+      "sha256": {
+        "accepted": "958754408356bb7d6d3a138b4e5c22fdb9f29cebbf289892c7bba6656a5848ea",
+        "last_full_green": "958754408356bb7d6d3a138b4e5c22fdb9f29cebbf289892c7bba6656a5848ea"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_initial_signup_draft.dart",
+      "sha256": {
+        "accepted": "b6933a7db69b9ff79cd37bc9c5973d15ce05f11f84fc04aa4fc76e01db1c5228",
+        "last_full_green": "b6933a7db69b9ff79cd37bc9c5973d15ce05f11f84fc04aa4fc76e01db1c5228"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_journey_presentation.dart",
+      "sha256": {
+        "accepted": "b20c25448756dcc22412d5be57ad89678c69b29367d512dc1179bb141e492e6a",
+        "last_full_green": "b20c25448756dcc22412d5be57ad89678c69b29367d512dc1179bb141e492e6a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_known_person_code.dart",
+      "sha256": {
+        "accepted": "0a3da6eb0258fb92a35c2f6a7216773f022826652f068e2cfe867812be5176b2",
+        "last_full_green": "0a3da6eb0258fb92a35c2f6a7216773f022826652f068e2cfe867812be5176b2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_membership_draft.dart",
+      "sha256": {
+        "accepted": "6264fbc1a8f82141b84793246a0b372b8ef8298dbd7227835d74745bd1247c08",
+        "last_full_green": "6264fbc1a8f82141b84793246a0b372b8ef8298dbd7227835d74745bd1247c08"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_moderation_review.dart",
+      "sha256": {
+        "accepted": "b066ce4f65adaa909192ced4b64461bef40151b67ef6625672d315a5db635874",
+        "last_full_green": "b066ce4f65adaa909192ced4b64461bef40151b67ef6625672d315a5db635874"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_offers_preview.dart",
+      "sha256": {
+        "accepted": "3366ff7a01fab1beed2ed3ddbf3b14cc0082db5b39c0adfd474b6120763aea7f",
+        "last_full_green": "3366ff7a01fab1beed2ed3ddbf3b14cc0082db5b39c0adfd474b6120763aea7f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_profile_photo_geometry.dart",
+      "sha256": {
+        "accepted": "cc331eca6db8bf5421d233b0097a5418eacde16f3f9bdef4e7403f9ae0e4094d",
+        "last_full_green": "cc331eca6db8bf5421d233b0097a5418eacde16f3f9bdef4e7403f9ae0e4094d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_signup_membership_choice.dart",
+      "sha256": {
+        "accepted": "fb53aedf1e71d52ca8cc9debd27d92770fe1c8c22b152b3509e10bb10aa0e2f0",
+        "last_full_green": "fb53aedf1e71d52ca8cc9debd27d92770fe1c8c22b152b3509e10bb10aa0e2f0"
+      }
+    },
+    {
+      "path": "SOURCE/lib/models/zyra_supportive_dashboard.dart",
+      "sha256": {
+        "accepted": "cde3865ffb9186cff3532b5f96c3fbd8874a4c93335b5c6660bf7b0c791b4871",
+        "last_full_green": "cde3865ffb9186cff3532b5f96c3fbd8874a4c93335b5c6660bf7b0c791b4871"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/auth/role_selection_screen.dart",
+      "sha256": {
+        "accepted": "5be99a5683b1e3e9d710f642a2db9f8a4c9df3195fa2b25e9a7e623a375d92fa",
+        "last_full_green": "5be99a5683b1e3e9d710f642a2db9f8a4c9df3195fa2b25e9a7e623a375d92fa"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/auth_gate.dart",
+      "sha256": {
+        "accepted": "586310502ffa95fa8aa03ef7395f908dd0b47675516cf9af9e523763ddf78d25",
+        "last_full_green": "586310502ffa95fa8aa03ef7395f908dd0b47675516cf9af9e523763ddf78d25"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/browse/browse_screen.dart",
+      "sha256": {
+        "accepted": "1f9a635e5fd8bf0a0eee1d97ce17617961e18968c1417b0f22d0dfbeb89aef3e",
+        "last_full_green": "1f9a635e5fd8bf0a0eee1d97ce17617961e18968c1417b0f22d0dfbeb89aef3e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/browse/browse_swipe_policy.dart",
+      "sha256": {
+        "accepted": "c4aa8378fc9d1709fe1d797fc43d41920e3aebc0b6c80b9f3231beabca1c1b60",
+        "last_full_green": "c4aa8378fc9d1709fe1d797fc43d41920e3aebc0b6c80b9f3231beabca1c1b60"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/browse/find_by_zyra_code_screen.dart",
+      "sha256": {
+        "accepted": "361717fcce7e6c2bb43747832fb712fa6cedb7bc0ed1df39e6193e8e911602ab",
+        "last_full_green": "361717fcce7e6c2bb43747832fb712fa6cedb7bc0ed1df39e6193e8e911602ab"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/browse/match_notification_screen.dart",
+      "sha256": {
+        "accepted": "96f2f5994445668d7fb365370c6dbfba654a3e7cfc30bc8710c9ba3336c3ee86",
+        "last_full_green": "96f2f5994445668d7fb365370c6dbfba654a3e7cfc30bc8710c9ba3336c3ee86"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/chat/chat_screen.dart",
+      "sha256": {
+        "accepted": "3be3c131a4a6668e8ac54bb60cd1cd5729ef6fed3c23000fa17f89877bd6f0d6",
+        "last_full_green": "3be3c131a4a6668e8ac54bb60cd1cd5729ef6fed3c23000fa17f89877bd6f0d6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/connections/connections_screen.dart",
+      "sha256": {
+        "accepted": "33882fb627e8d825f8647c889836d23d2609a78071bb9beee78236db4ece9079",
+        "last_full_green": "33882fb627e8d825f8647c889836d23d2609a78071bb9beee78236db4ece9079"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/connections/connections_section_controller.dart",
+      "sha256": {
+        "accepted": "c042a2d0aec59107fe24975e606fb0019323ce70fb1a743533b828529377991e",
+        "last_full_green": "c042a2d0aec59107fe24975e606fb0019323ce70fb1a743533b828529377991e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/connections/zyra_sample_activity.dart",
+      "sha256": {
+        "accepted": "7d228a72ce8638160027ce6c8741d724fe120b862fe25d3fe940f5ae594dd8d6",
+        "last_full_green": "7d228a72ce8638160027ce6c8741d724fe120b862fe25d3fe940f5ae594dd8d6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/home/home_shell.dart",
+      "sha256": {
+        "accepted": "ead5ee340981537d220b20bdfdd672fe8ec837afe2fb42db638c948e2a46060a",
+        "last_full_green": "ead5ee340981537d220b20bdfdd672fe8ec837afe2fb42db638c948e2a46060a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/home/seeker_dashboard_screen.dart",
+      "sha256": {
+        "accepted": "a5b6a319c9fbe3e684bb7a205edb346a4c03fb30596d11998f8be58743420a6b",
+        "last_full_green": "a5b6a319c9fbe3e684bb7a205edb346a4c03fb30596d11998f8be58743420a6b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/home/unread_badge_coordinator.dart",
+      "sha256": {
+        "accepted": "f2520c97eff6428c027d015e988d89a397060efeab00564c9360bc774b4dc426",
+        "last_full_green": "f2520c97eff6428c027d015e988d89a397060efeab00564c9360bc774b4dc426"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/journey/journey_flow_screen.dart",
+      "sha256": {
+        "accepted": "d8bdcb4518e34b718139e8a6a60072c6292ca1b1493fce8a720b76cfd0cb182a",
+        "last_full_green": "d8bdcb4518e34b718139e8a6a60072c6292ca1b1493fce8a720b76cfd0cb182a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/matches/journey_timeline_screen.dart",
+      "sha256": {
+        "accepted": "f9c2a402a74217bc664d2be579e3ca3fccfa368caefcf1e33c03a13b1efca5e1",
+        "last_full_green": "f9c2a402a74217bc664d2be579e3ca3fccfa368caefcf1e33c03a13b1efca5e1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/account_path_overview_screen.dart",
+      "sha256": {
+        "accepted": "6e745e77bd89ce351db5d8b1aa3dfc8b9c6959c4336874660b6a7b5eb03377b5",
+        "last_full_green": "6e745e77bd89ce351db5d8b1aa3dfc8b9c6959c4336874660b6a7b5eb03377b5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/article9_consent_screen.dart",
+      "sha256": {
+        "accepted": "e33b7a778341c36aa38f47f38911333debdb3de6aa0ebc044519de101374c961",
+        "last_full_green": "e33b7a778341c36aa38f47f38911333debdb3de6aa0ebc044519de101374c961"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/bio_onboarding_flow.dart",
+      "sha256": {
+        "accepted": "89512ee2c6ca1f436ddfdc2ba897076c297abf62c468c2467862be725219e95e",
+        "last_full_green": "89512ee2c6ca1f436ddfdc2ba897076c297abf62c468c2467862be725219e95e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/category_summary_screen.dart",
+      "sha256": {
+        "accepted": "407355e414bbdb9868324e533c0aeae5684ae2cdd8f23c95760aed620722e8f6",
+        "last_full_green": "407355e414bbdb9868324e533c0aeae5684ae2cdd8f23c95760aed620722e8f6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/chapter2_flow.dart",
+      "sha256": {
+        "accepted": "c5ef78e79e87a90c622bc837bca1c490b01628ea7ebe590127f5e47f293f3582",
+        "last_full_green": "c5ef78e79e87a90c622bc837bca1c490b01628ea7ebe590127f5e47f293f3582"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/compatibility_category_intro_screen.dart",
+      "sha256": {
+        "accepted": "101260969a1bf4d8773fec6375fe0254baf61a38c363b895e43c5a3c61ca54f3",
+        "last_full_green": "101260969a1bf4d8773fec6375fe0254baf61a38c363b895e43c5a3c61ca54f3"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/generic_select_question_screen.dart",
+      "sha256": {
+        "accepted": "ca7f296ee07ebfb6ea4dc34c36ebe96ad4079287170ebea0f0deb9a14ae8cbc0",
+        "last_full_green": "ca7f296ee07ebfb6ea4dc34c36ebe96ad4079287170ebea0f0deb9a14ae8cbc0"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/identity_verification_screen.dart",
+      "sha256": {
+        "accepted": "e9312848dd6288dd32b84b2a74990405dc6ce229fcd972890c35ad7eef41f4f1",
+        "last_full_green": "e9312848dd6288dd32b84b2a74990405dc6ce229fcd972890c35ad7eef41f4f1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/onboarding_flow.dart",
+      "sha256": {
+        "accepted": "cadf6a350200450fd1affe8dce281e71cd2ff4138dd82150591779d5d52da204",
+        "last_full_green": "cadf6a350200450fd1affe8dce281e71cd2ff4138dd82150591779d5d52da204"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/onboarding_stage_intro_screen.dart",
+      "sha256": {
+        "accepted": "cd267e1ece91da8430746a4fd740c7f22818485d08436b7f90dbeb52997331ee",
+        "last_full_green": "cd267e1ece91da8430746a4fd740c7f22818485d08436b7f90dbeb52997331ee"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/profile_ready_screen.dart",
+      "sha256": {
+        "accepted": "da40f6232ebaae37c574bc9a8338d996dd11f07a41408cef1be959fe3f2d5d43",
+        "last_full_green": "da40f6232ebaae37c574bc9a8338d996dd11f07a41408cef1be959fe3f2d5d43"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/seeker_setup_navigation.dart",
+      "sha256": {
+        "accepted": "f936bfae20e6fabd4aed3d8e0f3fed145cf020ad0c4c2a7c2b7532c8a28a07dd",
+        "last_full_green": "f936bfae20e6fabd4aed3d8e0f3fed145cf020ad0c4c2a7c2b7532c8a28a07dd"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/signup_membership_choice_screen.dart",
+      "sha256": {
+        "accepted": "2c73cdfefa018d177de43c3d8e3421b89cbd13175e6283d3803f2b5692437b03",
+        "last_full_green": "2c73cdfefa018d177de43c3d8e3421b89cbd13175e6283d3803f2b5692437b03"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/traffic_light_question_screen.dart",
+      "sha256": {
+        "accepted": "cae45a9dc2a08f07eb168713102d6c0513a166879ed095f8a513c1b70286a62c",
+        "last_full_green": "cae45a9dc2a08f07eb168713102d6c0513a166879ed095f8a513c1b70286a62c"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/transition_screen.dart",
+      "sha256": {
+        "accepted": "60c730859a9ac40fd079e13877976ce06a361c5ca4b5c8f1df2119a3c6532bd9",
+        "last_full_green": "60c730859a9ac40fd079e13877976ce06a361c5ca4b5c8f1df2119a3c6532bd9"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/values_preferences_flow.dart",
+      "sha256": {
+        "accepted": "788d14ba4d69aa5dfb0e848a4ebe03c09bb1a9097ea437259f96a9ec3ce06814",
+        "last_full_green": "788d14ba4d69aa5dfb0e848a4ebe03c09bb1a9097ea437259f96a9ec3ce06814"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/avatar_adjust_screen.dart",
+      "sha256": {
+        "accepted": "c85b4ba11f00832ad8f912ecc476055fe6d6761d012ea53f0d3c4ca2c5c548db",
+        "last_full_green": "c85b4ba11f00832ad8f912ecc476055fe6d6761d012ea53f0d3c4ca2c5c548db"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_editors.dart",
+      "sha256": {
+        "accepted": "2b4acc69432add0cdf8b136c88aed676714b123620fd87094342c4c51ffcf2f3",
+        "last_full_green": "2b4acc69432add0cdf8b136c88aed676714b123620fd87094342c4c51ffcf2f3"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/compatibility_result_quick_check.dart",
+      "sha256": {
+        "accepted": "35070b7b5e4533b8c267790733bc36c11488225762960a63fc5ee3406a032b29",
+        "last_full_green": "35070b7b5e4533b8c267790733bc36c11488225762960a63fc5ee3406a032b29"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/edit_photos_screen.dart",
+      "sha256": {
+        "accepted": "28a99002d632b5c694bf8c0d5b308a0c368ae20fb382c7bee2b087797afede1f",
+        "last_full_green": "28a99002d632b5c694bf8c0d5b308a0c368ae20fb382c7bee2b087797afede1f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/edit_profile_screen.dart",
+      "sha256": {
+        "accepted": "6763514e747393a22f96d4033c8cc1acdacb8cdf8027c780834b613955551e09",
+        "last_full_green": "6763514e747393a22f96d4033c8cc1acdacb8cdf8027c780834b613955551e09"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/my_profile_preview_screen.dart",
+      "sha256": {
+        "accepted": "88d29d66d88c64c226ad35e94f81d1c7f68865ebfe6151598b02dec28ea93f84",
+        "last_full_green": "88d29d66d88c64c226ad35e94f81d1c7f68865ebfe6151598b02dec28ea93f84"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/past_journeys_screen.dart",
+      "sha256": {
+        "accepted": "101154c08a3ea2fce0b8083873c041a486a87cd708f77aa86fddb14f04955fda",
+        "last_full_green": "101154c08a3ea2fce0b8083873c041a486a87cd708f77aa86fddb14f04955fda"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/photo_crop_review_screen.dart",
+      "sha256": {
+        "accepted": "0ff4245c937ea8af064370dc6a1dd3260f47d89a835164dd0d5733a894850367",
+        "last_full_green": "0ff4245c937ea8af064370dc6a1dd3260f47d89a835164dd0d5733a894850367"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/profile_screen.dart",
+      "sha256": {
+        "accepted": "7acc9135af23b1f3dcc1f47f8dfcae3560a69a594f041a5a5fc78588820e4fe1",
+        "last_full_green": "7acc9135af23b1f3dcc1f47f8dfcae3560a69a594f041a5a5fc78588820e4fe1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/seeker_profile_screen.dart",
+      "sha256": {
+        "accepted": "e218592cba4bfc892a2060cb2d8e8c66ea55859745fbedbad1dbdb7613df3a49",
+        "last_full_green": "e218592cba4bfc892a2060cb2d8e8c66ea55859745fbedbad1dbdb7613df3a49"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/zyra_manage_profile_video.dart",
+      "sha256": {
+        "accepted": "6828d742a72d8386a460b6608a92192f5cd5012d69c621edd4a37e484f7db30c",
+        "last_full_green": "6828d742a72d8386a460b6608a92192f5cd5012d69c621edd4a37e484f7db30c"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/zyra_photo_batch_flow.dart",
+      "sha256": {
+        "accepted": "4e7c8e0d3b1a37629623b398d7b1a873bc39d6515e0505372e8234826ed9460a",
+        "last_full_green": "4e7c8e0d3b1a37629623b398d7b1a873bc39d6515e0505372e8234826ed9460a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/profile/zyra_profile_video_trim_screen.dart",
+      "sha256": {
+        "accepted": "caacd22af8d3aeeadec5206aeb8d107499dd001a96070c4c173248e1c1babf34",
+        "last_full_green": "caacd22af8d3aeeadec5206aeb8d107499dd001a96070c4c173248e1c1babf34"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/account_advanced_screen.dart",
+      "sha256": {
+        "accepted": "fd995af3423637d90b0a17fcd76931e6c8c251dba57e9e98868fcc55bb701fae",
+        "last_full_green": "fd995af3423637d90b0a17fcd76931e6c8c251dba57e9e98868fcc55bb701fae"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/app_lock_screen.dart",
+      "sha256": {
+        "accepted": "0d389b87c5c209b7eaabd679a58f8495bcbcd474eec59d4f5542fdfd6ec3f882",
+        "last_full_green": "0d389b87c5c209b7eaabd679a58f8495bcbcd474eec59d4f5542fdfd6ec3f882"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/feedback_screen.dart",
+      "sha256": {
+        "accepted": "e6490019cd9c312e8bf6ef14e1da7144e5c75c9aba7f38eaa371cef09c6c3fd8",
+        "last_full_green": "e6490019cd9c312e8bf6ef14e1da7144e5c75c9aba7f38eaa371cef09c6c3fd8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/help_support_screen.dart",
+      "sha256": {
+        "accepted": "af8caa7fbaf618db26b656ba14cbb13d3bfae93efdb3824aa12c352a1660817b",
+        "last_full_green": "af8caa7fbaf618db26b656ba14cbb13d3bfae93efdb3824aa12c352a1660817b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/hidden_profiles_screen.dart",
+      "sha256": {
+        "accepted": "e2b5d2233782a73c43490b45c17722e9ad26dcea6dab41c8a377c6d83dfb06f7",
+        "last_full_green": "e2b5d2233782a73c43490b45c17722e9ad26dcea6dab41c8a377c6d83dfb06f7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/legal_document_screen.dart",
+      "sha256": {
+        "accepted": "75a33f15cb84a91fa39199b5f06ec01ed20651ea00b132c21d6fe8e010b0661f",
+        "last_full_green": "75a33f15cb84a91fa39199b5f06ec01ed20651ea00b132c21d6fe8e010b0661f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/notification_settings_screen.dart",
+      "sha256": {
+        "accepted": "b0cf7e61510327a4e01d5ba119cfc1c35fae2d83da1f79184796293d667be38c",
+        "last_full_green": "b0cf7e61510327a4e01d5ba119cfc1c35fae2d83da1f79184796293d667be38c"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/privacy_and_data_screen.dart",
+      "sha256": {
+        "accepted": "b11512c7b8267ae4b800b0a5269549bb8f478ef53996c35589fca34112b0ba13",
+        "last_full_green": "b11512c7b8267ae4b800b0a5269549bb8f478ef53996c35589fca34112b0ba13"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/privacy_settings_screen.dart",
+      "sha256": {
+        "accepted": "affb7182528ca2439af805dc2193a2d0f3846d464ff3d9878125d3cfa047d394",
+        "last_full_green": "affb7182528ca2439af805dc2193a2d0f3846d464ff3d9878125d3cfa047d394"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/safety_case_status_screen.dart",
+      "sha256": {
+        "accepted": "4721e5c0f6ccd1e40aca37c3467169ca22f9bc94eacb06769454a0c764d3ded2",
+        "last_full_green": "4721e5c0f6ccd1e40aca37c3467169ca22f9bc94eacb06769454a0c764d3ded2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/settings_screen.dart",
+      "sha256": {
+        "accepted": "f7917634d56e4d30c7657c94ab8441cf33f022768c1c356d5a7636218e7287c2",
+        "last_full_green": "f7917634d56e4d30c7657c94ab8441cf33f022768c1c356d5a7636218e7287c2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/settings/sign_in_security_screen.dart",
+      "sha256": {
+        "accepted": "25aada303bbeeef814401123768aa4cd57b0bf88c6ae81644270a19ed3b68fe5",
+        "last_full_green": "25aada303bbeeef814401123768aa4cd57b0bf88c6ae81644270a19ed3b68fe5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/splash_screen.dart",
+      "sha256": {
+        "accepted": "ac3286ce319f2bc4a87480903123a1d81003ec22455886f26d322ed3e6953787",
+        "last_full_green": "ac3286ce319f2bc4a87480903123a1d81003ec22455886f26d322ed3e6953787"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/membership_required_screen.dart",
+      "sha256": {
+        "accepted": "e9ff61cdf4d096db8341200ba945d5f60eea47cb1948a82eff3ba519ed9ca765",
+        "last_full_green": "e9ff61cdf4d096db8341200ba945d5f60eea47cb1948a82eff3ba519ed9ca765"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/profile_unlock_screen.dart",
+      "sha256": {
+        "accepted": "4bfa6d1858921b3541e00f0a2e67143284574e3351bd8b414a22500d5174e78b",
+        "last_full_green": "4bfa6d1858921b3541e00f0a2e67143284574e3351bd8b414a22500d5174e78b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/upgrade_screen.dart",
+      "sha256": {
+        "accepted": "71fd955861e28a1ecdbf72b043e8b3580aeaea6c75898931e9e72e11bd4c96cb",
+        "last_full_green": "71fd955861e28a1ecdbf72b043e8b3580aeaea6c75898931e9e72e11bd4c96cb"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/subscription/zyra_one_upgrade_page.dart",
+      "sha256": {
+        "accepted": "ccc81931b5d2193dbef60847d07fc7ac7fe1f7fe00f29ef64bb7d49ba1bc8327",
+        "last_full_green": "ccc81931b5d2193dbef60847d07fc7ac7fe1f7fe00f29ef64bb7d49ba1bc8327"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/accept_guardian_invite_screen.dart",
+      "sha256": {
+        "accepted": "43c58c743bca2d5fec61c0b14f6968a061ffeff8ba13856481d3f5931418be3a",
+        "last_full_green": "43c58c743bca2d5fec61c0b14f6968a061ffeff8ba13856481d3f5931418be3a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/accept_wali_invite_screen.dart",
+      "sha256": {
+        "accepted": "34914fcfddf252e478177321e65989ebfa169358e42cb476b65f7a08d2fe30f4",
+        "last_full_green": "34914fcfddf252e478177321e65989ebfa169358e42cb476b65f7a08d2fe30f4"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/family_messaging_screens.dart",
+      "sha256": {
+        "accepted": "225d7bd5b7e071f0334c0e327c8a1634906a770b19b26d52939282a4a0b194c3",
+        "last_full_green": "225d7bd5b7e071f0334c0e327c8a1634906a770b19b26d52939282a4a0b194c3"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/link_guardian_panel.dart",
+      "sha256": {
+        "accepted": "3f0bdce42f2ab2cc9089d24794eac32aa66c77c39f4dc8d64dcef57392fc3ce5",
+        "last_full_green": "3f0bdce42f2ab2cc9089d24794eac32aa66c77c39f4dc8d64dcef57392fc3ce5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/link_wali_screen.dart",
+      "sha256": {
+        "accepted": "04792652f7622540bd78fa13b98df016815cb1f1e34c55aa25ee18deedc9a2d1",
+        "last_full_green": "04792652f7622540bd78fa13b98df016815cb1f1e34c55aa25ee18deedc9a2d1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/seeker_guardian_designs.dart",
+      "sha256": {
+        "accepted": "b731c2e80858b0354671cea4fb04d1b7ccd67487f012953b451e3129975e0e47",
+        "last_full_green": "b731c2e80858b0354671cea4fb04d1b7ccd67487f012953b451e3129975e0e47"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/seeker_wali_tab.dart",
+      "sha256": {
+        "accepted": "be6eefd86bb5947fb253b94b7faad0bed2cdf61551cb1aaa23df62c77c658aa1",
+        "last_full_green": "be6eefd86bb5947fb253b94b7faad0bed2cdf61551cb1aaa23df62c77c658aa1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_dashboard_screen.dart",
+      "sha256": {
+        "accepted": "290bb1fc665ea283028df504895f3fd05ce9b708d503e5be66d572b2f19b8b60",
+        "last_full_green": "290bb1fc665ea283028df504895f3fd05ce9b708d503e5be66d572b2f19b8b60"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+      "sha256": {
+        "accepted": "365e447453cfa012f6ef93ea473f6bb0e216fa1d39f057a0c118426c67f7178a",
+        "last_full_green": "365e447453cfa012f6ef93ea473f6bb0e216fa1d39f057a0c118426c67f7178a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_home_shell.dart",
+      "sha256": {
+        "accepted": "e55c32004d4cc7ea66e69c98bc81bcd99bc580d23c593731e3da7c038a7c6237",
+        "last_full_green": "e55c32004d4cc7ea66e69c98bc81bcd99bc580d23c593731e3da7c038a7c6237"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_invite_seeker_screen.dart",
+      "sha256": {
+        "accepted": "268ed500e1f1f3767784161fa13cc703f112031095e210390ac206d746358bb6",
+        "last_full_green": "268ed500e1f1f3767784161fa13cc703f112031095e210390ac206d746358bb6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_journey_detail_screen.dart",
+      "sha256": {
+        "accepted": "37d62f0b6ec6674ed4db38f296179f34f8e1daa7a17d18beedc50c00a40553d6",
+        "last_full_green": "37d62f0b6ec6674ed4db38f296179f34f8e1daa7a17d18beedc50c00a40553d6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_network_screen.dart",
+      "sha256": {
+        "accepted": "0a1b2047bb0c5d9e693d97a8fd40aaea947d318cbc0fdc0e7aea01962cdac521",
+        "last_full_green": "0a1b2047bb0c5d9e693d97a8fd40aaea947d318cbc0fdc0e7aea01962cdac521"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_onboarding_flow.dart",
+      "sha256": {
+        "accepted": "1995fb5e8e9a04b73ce3b3d08617acf6ce92d9d33068c473b4541ece63aabc2f",
+        "last_full_green": "1995fb5e8e9a04b73ce3b3d08617acf6ce92d9d33068c473b4541ece63aabc2f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_profile_screen.dart",
+      "sha256": {
+        "accepted": "a0e14619c40cd425829a00e53188e1cf471f02bce352d2108ae533458c95508e",
+        "last_full_green": "a0e14619c40cd425829a00e53188e1cf471f02bce352d2108ae533458c95508e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_seeker_workspace_screen.dart",
+      "sha256": {
+        "accepted": "456326d761b692ae92555de072517fca4f37f8294f38ba24fec14622fb54efd7",
+        "last_full_green": "456326d761b692ae92555de072517fca4f37f8294f38ba24fec14622fb54efd7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_seekers_screen.dart",
+      "sha256": {
+        "accepted": "fcb0bf42a3aa8a2c3e96cc210d1c207e95b65a48b3813ffe1e8252a058181477",
+        "last_full_green": "fcb0bf42a3aa8a2c3e96cc210d1c207e95b65a48b3813ffe1e8252a058181477"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/zyra_code_screen.dart",
+      "sha256": {
+        "accepted": "e2d17b226caf5ed3cb325f65262906a930ebb6edf949b7c867bd45cd7cec40fa",
+        "last_full_green": "e2d17b226caf5ed3cb325f65262906a930ebb6edf949b7c867bd45cd7cec40fa"
+      }
+    },
+    {
+      "path": "SOURCE/lib/screens/welcome_screen.dart",
+      "sha256": {
+        "accepted": "977ea1516c1a4adb4234d39eec6e77da24f7ba1fe7d4c6fa9fb2c9453a55dc54",
+        "last_full_green": "977ea1516c1a4adb4234d39eec6e77da24f7ba1fe7d4c6fa9fb2c9453a55dc54"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_account_state.dart",
+      "sha256": {
+        "accepted": "7b66406f47bf1ae2779b32f1034c75bc990bab56570e107032e1895ed3be6f2a",
+        "last_full_green": "7b66406f47bf1ae2779b32f1034c75bc990bab56570e107032e1895ed3be6f2a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_ages_service.dart",
+      "sha256": {
+        "accepted": "4ef20dce56de57050351a669d1f7098e21d6019b9505245a4cadf2ac0dc42168",
+        "last_full_green": "4ef20dce56de57050351a669d1f7098e21d6019b9505245a4cadf2ac0dc42168"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_app_invite.dart",
+      "sha256": {
+        "accepted": "45fbd9330562a063bb414e2401f62d32ba35b76ce404e49909a578363d347b2b",
+        "last_full_green": "45fbd9330562a063bb414e2401f62d32ba35b76ce404e49909a578363d347b2b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_app_lock.dart",
+      "sha256": {
+        "accepted": "b5659367749d8ceb35707660297ff79a3396d6f3774fd5de84dbee4c786ea967",
+        "last_full_green": "b5659367749d8ceb35707660297ff79a3396d6f3774fd5de84dbee4c786ea967"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_auth.dart",
+      "sha256": {
+        "accepted": "42b39e869659716b81a360b234ca08bc2f91b70f2308941d03994a602e2d5509",
+        "last_full_green": "42b39e869659716b81a360b234ca08bc2f91b70f2308941d03994a602e2d5509"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_code_link_coordinator.dart",
+      "sha256": {
+        "accepted": "4e0cd856efd89780e9e37f221d351903f6fd153b60cf2ad947f8c6f8a1b2d173",
+        "last_full_green": "4e0cd856efd89780e9e37f221d351903f6fd153b60cf2ad947f8c6f8a1b2d173"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_code_link_service.dart",
+      "sha256": {
+        "accepted": "d686dbc8ff6b53fd67bfd892816e9ec555b765447ae5e5f94eed0e15993d76c8",
+        "last_full_green": "d686dbc8ff6b53fd67bfd892816e9ec555b765447ae5e5f94eed0e15993d76c8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_compatibility_topics_service.dart",
+      "sha256": {
+        "accepted": "2e4995608261633144a3ee1ed1581ae7eb66a885d534e6ca2251078af0f08647",
+        "last_full_green": "2e4995608261633144a3ee1ed1581ae7eb66a885d534e6ca2251078af0f08647"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_consent_service.dart",
+      "sha256": {
+        "accepted": "cd9bbb01e536d3908fa1d828644c15e93c6ec6ace39eef2a5db3dc9061a23eb8",
+        "last_full_green": "cd9bbb01e536d3908fa1d828644c15e93c6ec6ace39eef2a5db3dc9061a23eb8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_dashboard_adapter.dart",
+      "sha256": {
+        "accepted": "fb8fbf195bfc496201478a5722fc076e27f449b023abd880bf8710fbbad2bc76",
+        "last_full_green": "fb8fbf195bfc496201478a5722fc076e27f449b023abd880bf8710fbbad2bc76"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_dashboard_updates_service.dart",
+      "sha256": {
+        "accepted": "e182d7dab2ce8c0f8c834a2633521af2d7fed93e5d275a0bb1ef4b5078c445b8",
+        "last_full_green": "e182d7dab2ce8c0f8c834a2633521af2d7fed93e5d275a0bb1ef4b5078c445b8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_developer_access.dart",
+      "sha256": {
+        "accepted": "ea544e2ee86e8a90afe51bcd8e1f6bcb6fabd4bbe358dff300157d6f31b20af7",
+        "last_full_green": "ea544e2ee86e8a90afe51bcd8e1f6bcb6fabd4bbe358dff300157d6f31b20af7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_discovery_service.dart",
+      "sha256": {
+        "accepted": "f26e3a5a4f3735da2507aa0c48283e422a41dfb779e089273dc714c5b71d7037",
+        "last_full_green": "f26e3a5a4f3735da2507aa0c48283e422a41dfb779e089273dc714c5b71d7037"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_entitlement_service.dart",
+      "sha256": {
+        "accepted": "ef2b45dd92c812fe59756d43df0a35560c81066993e612eededd217b86a39ee7",
+        "last_full_green": "ef2b45dd92c812fe59756d43df0a35560c81066993e612eededd217b86a39ee7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_family_messaging_service.dart",
+      "sha256": {
+        "accepted": "0e0f14edcc93d9287d738c1c388b55442ec8e81fb54022878ce6b6b563a50c91",
+        "last_full_green": "0e0f14edcc93d9287d738c1c388b55442ec8e81fb54022878ce6b6b563a50c91"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_feedback_service.dart",
+      "sha256": {
+        "accepted": "9faf0b4e728efcba1bd26fe96d5556330344a13446bce7e94c1f746dcabb349d",
+        "last_full_green": "9faf0b4e728efcba1bd26fe96d5556330344a13446bce7e94c1f746dcabb349d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_guardian_dashboard_resolver.dart",
+      "sha256": {
+        "accepted": "e03fc170a4287d30ac733c928bbf60b16b16bab244d9264299eaa8c4e42b6bce",
+        "last_full_green": "e03fc170a4287d30ac733c928bbf60b16b16bab244d9264299eaa8c4e42b6bce"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_guardian_info_service.dart",
+      "sha256": {
+        "accepted": "6396f43899a545805bd32f331dcb54e58cbbcf842d695b10dafecd9f51016722",
+        "last_full_green": "6396f43899a545805bd32f331dcb54e58cbbcf842d695b10dafecd9f51016722"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_guardian_seeker_roster_resolver.dart",
+      "sha256": {
+        "accepted": "98d36bcc2548b753ddb7c6e95fa27def6828895c940b0ecfb1deb1a036ff3f39",
+        "last_full_green": "98d36bcc2548b753ddb7c6e95fa27def6828895c940b0ecfb1deb1a036ff3f39"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_guardian_suggestion_service.dart",
+      "sha256": {
+        "accepted": "bc4804079bd99ef8847502e3c47d93ed136db3627d34a384f37839341fe92bb1",
+        "last_full_green": "bc4804079bd99ef8847502e3c47d93ed136db3627d34a384f37839341fe92bb1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_hidden_profile_store.dart",
+      "sha256": {
+        "accepted": "e3f6d1c02b7b63466027d01c155281be6ba8d2b9f74797e598d291b18f40e129",
+        "last_full_green": "e3f6d1c02b7b63466027d01c155281be6ba8d2b9f74797e598d291b18f40e129"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_identity_admission_policy.dart",
+      "sha256": {
+        "accepted": "e662a576cb6bb0e9652732052078c87cf9347a3de6b099294526c420fa55dbda",
+        "last_full_green": "e662a576cb6bb0e9652732052078c87cf9347a3de6b099294526c420fa55dbda"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_identity_verification_service.dart",
+      "sha256": {
+        "accepted": "f8f0b82f74c0deb52a89a437bbb67b1510208dd21dc5323c8e70ff0f32f79ccd",
+        "last_full_green": "f8f0b82f74c0deb52a89a437bbb67b1510208dd21dc5323c8e70ff0f32f79ccd"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_image_cache.dart",
+      "sha256": {
+        "accepted": "0ab26a598d5ade50de83e6d99e0682df71a3babee24be7a0625d87744756b832",
+        "last_full_green": "0ab26a598d5ade50de83e6d99e0682df71a3babee24be7a0625d87744756b832"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_initial_signup_draft_service.dart",
+      "sha256": {
+        "accepted": "c7031064158dcf2cc8676e34f7074d887cc7b2406dc11befe5f9e2215fdb4d71",
+        "last_full_green": "c7031064158dcf2cc8676e34f7074d887cc7b2406dc11befe5f9e2215fdb4d71"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_internal_preview_client.dart",
+      "sha256": {
+        "accepted": "dfadd955d13ef9b7ba2060579901856fe896715cc9055cb3f7d724db7348c87d",
+        "last_full_green": "dfadd955d13ef9b7ba2060579901856fe896715cc9055cb3f7d724db7348c87d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_journey_service.dart",
+      "sha256": {
+        "accepted": "18fcc861bcaa9b6c377523b13a029327b42c9ddc5c653b8f3c66c6b583db45c1",
+        "last_full_green": "18fcc861bcaa9b6c377523b13a029327b42c9ddc5c653b8f3c66c6b583db45c1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_local_prefs.dart",
+      "sha256": {
+        "accepted": "c7bdff7a9efb08e3bd6b9c9f9af2a3bf5b8629a5d77136a613b5e89c8b930ca7",
+        "last_full_green": "c7bdff7a9efb08e3bd6b9c9f9af2a3bf5b8629a5d77136a613b5e89c8b930ca7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_match_service.dart",
+      "sha256": {
+        "accepted": "cb47188fc88b55f5f1a88e7e8f68c1a847492cb30284ae1adfae77517a6d7241",
+        "last_full_green": "cb47188fc88b55f5f1a88e7e8f68c1a847492cb30284ae1adfae77517a6d7241"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_moderation_preview_store.dart",
+      "sha256": {
+        "accepted": "f19608a027d31588a7940ca626fb86945227c188d7cdb73416a56bece31c62b0",
+        "last_full_green": "f19608a027d31588a7940ca626fb86945227c188d7cdb73416a56bece31c62b0"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_notification_prefs_service.dart",
+      "sha256": {
+        "accepted": "de1d15a965cf7e650d49c47a4d185559d926630a2ab25e9aff2bad49b4f3d13a",
+        "last_full_green": "de1d15a965cf7e650d49c47a4d185559d926630a2ab25e9aff2bad49b4f3d13a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_notification_service.dart",
+      "sha256": {
+        "accepted": "7734e1e574dd98da9e8625602f0c02510607481e43720e32228d92cebce168b2",
+        "last_full_green": "7734e1e574dd98da9e8625602f0c02510607481e43720e32228d92cebce168b2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_onboarding_answers_service.dart",
+      "sha256": {
+        "accepted": "f6700aee42590643ada27133b2c10866f593801044131f9f45d7849815147be5",
+        "last_full_green": "f6700aee42590643ada27133b2c10866f593801044131f9f45d7849815147be5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_personal_hide_service.dart",
+      "sha256": {
+        "accepted": "b8725468688660ae54d3c691745576b675ccb24d6d9c588629e0ea15b00be963",
+        "last_full_green": "b8725468688660ae54d3c691745576b675ccb24d6d9c588629e0ea15b00be963"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_photo_service.dart",
+      "sha256": {
+        "accepted": "250ee2eb89747b9b9776e9bc8e357673720495d509f4a081c73dc1c053ca51ec",
+        "last_full_green": "250ee2eb89747b9b9776e9bc8e357673720495d509f4a081c73dc1c053ca51ec"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_product_telemetry.dart",
+      "sha256": {
+        "accepted": "a5afb057c224d32d927554f7b3f5be64320183b93431d90bd48e833331c8f15e",
+        "last_full_green": "a5afb057c224d32d927554f7b3f5be64320183b93431d90bd48e833331c8f15e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_profile_pause_service.dart",
+      "sha256": {
+        "accepted": "55b6e0c8fb96a022587e8479a0cc83fa5eaad596f221b6c679e26d28c23e3fd7",
+        "last_full_green": "55b6e0c8fb96a022587e8479a0cc83fa5eaad596f221b6c679e26d28c23e3fd7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_profile_photo_processor.dart",
+      "sha256": {
+        "accepted": "60298e0867e2fe250a65b3c0d7454dcab5a86b277cfb5dab2cb2206d7d93ac02",
+        "last_full_green": "60298e0867e2fe250a65b3c0d7454dcab5a86b277cfb5dab2cb2206d7d93ac02"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_profile_service.dart",
+      "sha256": {
+        "accepted": "a1b4a4efc9a020a52391348834aaa3b42bfb24a8ff077699c084ddca3968e217",
+        "last_full_green": "a1b4a4efc9a020a52391348834aaa3b42bfb24a8ff077699c084ddca3968e217"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_profile_video_service.dart",
+      "sha256": {
+        "accepted": "ec145346b8a2631ce6b6f64e0e41e0064a12c872b177a029f9df0c80bbb8b983",
+        "last_full_green": "ec145346b8a2631ce6b6f64e0e41e0064a12c872b177a029f9df0c80bbb8b983"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_promotion_engine.dart",
+      "sha256": {
+        "accepted": "a6babbd9084516fe6875a43c731029af29f036b30c3b8613472c92a16a6a5ff5",
+        "last_full_green": "a6babbd9084516fe6875a43c731029af29f036b30c3b8613472c92a16a6a5ff5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_release_diagnostics.dart",
+      "sha256": {
+        "accepted": "f80a309352bdf4555fed814c2af5251008b8775305c3318140b3a5c58b0a361d",
+        "last_full_green": "f80a309352bdf4555fed814c2af5251008b8775305c3318140b3a5c58b0a361d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_reliability_monitor.dart",
+      "sha256": {
+        "accepted": "05364aca6e4e1e2378ed445b75904f02df5ee4b7b9513ae2bfade964762f23e2",
+        "last_full_green": "05364aca6e4e1e2378ed445b75904f02df5ee4b7b9513ae2bfade964762f23e2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_report_service.dart",
+      "sha256": {
+        "accepted": "801849de596f115a0ca5a9d99f785ad52079ea3c5e729acfa953e3b79befe4f6",
+        "last_full_green": "801849de596f115a0ca5a9d99f785ad52079ea3c5e729acfa953e3b79befe4f6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_seeker_basic_usage_store.dart",
+      "sha256": {
+        "accepted": "a044048f1a5d97115f3ed7a19ad38b3da48e48b0fb5acc646d680003cd0078e2",
+        "last_full_green": "a044048f1a5d97115f3ed7a19ad38b3da48e48b0fb5acc646d680003cd0078e2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_seeker_details_service.dart",
+      "sha256": {
+        "accepted": "c3b59dce66d5389cbd16a22edf05c00bf9304b4e0d2a288d79bcb3af72d453b1",
+        "last_full_green": "c3b59dce66d5389cbd16a22edf05c00bf9304b4e0d2a288d79bcb3af72d453b1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_session_router.dart",
+      "sha256": {
+        "accepted": "766c3b8efc081d9f530391425e6e9b892b5607e6528b57062f943a30ea63f98b",
+        "last_full_green": "766c3b8efc081d9f530391425e6e9b892b5607e6528b57062f943a30ea63f98b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_truthful_write.dart",
+      "sha256": {
+        "accepted": "f813860b1b42c40a6fa125253bb9d0cce78aa10b0024d6abe179c530e4a16ad3",
+        "last_full_green": "f813860b1b42c40a6fa125253bb9d0cce78aa10b0024d6abe179c530e4a16ad3"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_unlock_service.dart",
+      "sha256": {
+        "accepted": "b6c1fd3faf70561d977016747071d05892e8fc3cb3472e0c693cfedc0cf6090e",
+        "last_full_green": "b6c1fd3faf70561d977016747071d05892e8fc3cb3472e0c693cfedc0cf6090e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_wali_journey_service.dart",
+      "sha256": {
+        "accepted": "ff034390c31dd02efbf0b43af43a4fb55497f0ae4ab9d0edb0abab9ff817ecc8",
+        "last_full_green": "ff034390c31dd02efbf0b43af43a4fb55497f0ae4ab9d0edb0abab9ff817ecc8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_wali_link_service.dart",
+      "sha256": {
+        "accepted": "551f3ba274eb8500a267ea8b12c256f9e6d36f59d8550cea3b9203c8a746162a",
+        "last_full_green": "551f3ba274eb8500a267ea8b12c256f9e6d36f59d8550cea3b9203c8a746162a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/state/app_state.dart",
+      "sha256": {
+        "accepted": "f7d63eeb5c5755971caa2f1bd7ca347f3c32a1f1dd4a800a21c99df54b620d37",
+        "last_full_green": "f7d63eeb5c5755971caa2f1bd7ca347f3c32a1f1dd4a800a21c99df54b620d37"
+      }
+    },
+    {
+      "path": "SOURCE/lib/state/zyra_developer_samples.dart",
+      "sha256": {
+        "accepted": "ffefb1224e1e0acd2f6187d05dc427203145171524c39ba059049514cf9218ca",
+        "last_full_green": "ffefb1224e1e0acd2f6187d05dc427203145171524c39ba059049514cf9218ca"
+      }
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_app_gold_style.dart",
+      "sha256": {
+        "accepted": "c22658bb743074fcc49b8d11902169e38647cafede274394ed992379e0a2e83e",
+        "last_full_green": "c22658bb743074fcc49b8d11902169e38647cafede274394ed992379e0a2e83e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_button_style.dart",
+      "sha256": {
+        "accepted": "8f4add57834fdcd744c36e3c0416f0dd760ca8e239f6ea6836d8f14563e013e6",
+        "last_full_green": "8f4add57834fdcd744c36e3c0416f0dd760ca8e239f6ea6836d8f14563e013e6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_card_metrics.dart",
+      "sha256": {
+        "accepted": "61c62f5d461db60e071d1d50c714577975c2d14b87d4e8fb3aa4b465165d13b1",
+        "last_full_green": "61c62f5d461db60e071d1d50c714577975c2d14b87d4e8fb3aa4b465165d13b1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_colors.dart",
+      "sha256": {
+        "accepted": "7f09e45e1c3ad5254e3d3f121942ef3f1b988bd0e044ad0fc2f769d022c58fd6",
+        "last_full_green": "7f09e45e1c3ad5254e3d3f121942ef3f1b988bd0e044ad0fc2f769d022c58fd6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_interaction_style.dart",
+      "sha256": {
+        "accepted": "328ebc6b6c252fdb58550892ee089379be0f8922f482200b15f0e7403afef6a0",
+        "last_full_green": "328ebc6b6c252fdb58550892ee089379be0f8922f482200b15f0e7403afef6a0"
+      }
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_motion.dart",
+      "sha256": {
+        "accepted": "1001c8afc156e7db2dcce656179e3a44c9bd1895d0acbbff736639ef0e8feb25",
+        "last_full_green": "1001c8afc156e7db2dcce656179e3a44c9bd1895d0acbbff736639ef0e8feb25"
+      }
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_preview_spacing.dart",
+      "sha256": {
+        "accepted": "2ed27fb7bc5a9a7c599fea4b3953b04e0d14bde52634cca6cf88bd0539c40912",
+        "last_full_green": "2ed27fb7bc5a9a7c599fea4b3953b04e0d14bde52634cca6cf88bd0539c40912"
+      }
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_text.dart",
+      "sha256": {
+        "accepted": "588eb20532a1fbbf1bd3bb37b3f52d64d8fb5f3d62dfce4080707707a2038b78",
+        "last_full_green": "588eb20532a1fbbf1bd3bb37b3f52d64d8fb5f3d62dfce4080707707a2038b78"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/flexibility_choice.dart",
+      "sha256": {
+        "accepted": "407e6eaaaa8f3b6843424298861d6d9b357bf68bfa53458a3756f25a35f99c88",
+        "last_full_green": "407e6eaaaa8f3b6843424298861d6d9b357bf68bfa53458a3756f25a35f99c88"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/floating_nav_bar.dart",
+      "sha256": {
+        "accepted": "d9f8bdc0c338068492743e6878394520264cee72093c41225bb96a164aaf225d",
+        "last_full_green": "d9f8bdc0c338068492743e6878394520264cee72093c41225bb96a164aaf225d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/onboarding_scaffold.dart",
+      "sha256": {
+        "accepted": "34f18e4c91ab0d9b4caba1792261e561bf3efc321bb3b80ec4f076cda1807263",
+        "last_full_green": "34f18e4c91ab0d9b4caba1792261e561bf3efc321bb3b80ec4f076cda1807263"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/onboarding_top_bar.dart",
+      "sha256": {
+        "accepted": "df16bb70ab8d73a024b063ba4076b564969fed30b8e6421d0da46cac1977da2e",
+        "last_full_green": "df16bb70ab8d73a024b063ba4076b564969fed30b8e6421d0da46cac1977da2e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/privacy_indicator.dart",
+      "sha256": {
+        "accepted": "60b40d2cc46479c4da41505bf53ed1b5ce138befdd2bb13e1c6742f1beb21b73",
+        "last_full_green": "60b40d2cc46479c4da41505bf53ed1b5ce138befdd2bb13e1c6742f1beb21b73"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/report_profile_sheet.dart",
+      "sha256": {
+        "accepted": "f67be7f37d9615e75ef0f293eb531926a978ae8b069da083fc0b9c390f9e5301",
+        "last_full_green": "f67be7f37d9615e75ef0f293eb531926a978ae8b069da083fc0b9c390f9e5301"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/searchable_list_picker.dart",
+      "sha256": {
+        "accepted": "20e0565df3a1603660f9abf524455c49d1c05c9cb30a3c8b6f30bfd2aafd1524",
+        "last_full_green": "20e0565df3a1603660f9abf524455c49d1c05c9cb30a3c8b6f30bfd2aafd1524"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_account_session_host.dart",
+      "sha256": {
+        "accepted": "1468fb4ef858411411310ccf19a5c8c9a6da998e17850a539f3ba4bdb290274f",
+        "last_full_green": "1468fb4ef858411411310ccf19a5c8c9a6da998e17850a539f3ba4bdb290274f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_account_switch_sheet.dart",
+      "sha256": {
+        "accepted": "d3c71f5d8b42e061859fd72d8d25dacb7d30e6a05949afbc786e10d1931bbb67",
+        "last_full_green": "d3c71f5d8b42e061859fd72d8d25dacb7d30e6a05949afbc786e10d1931bbb67"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_app_lock_gate.dart",
+      "sha256": {
+        "accepted": "932dd33d1b47dbd9f621ef2ab061e55b18ad6cdffa8b1eb2a2b120ea3a67091a",
+        "last_full_green": "932dd33d1b47dbd9f621ef2ab061e55b18ad6cdffa8b1eb2a2b120ea3a67091a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_bottom_promotion.dart",
+      "sha256": {
+        "accepted": "53dcee3761ad2f710609c8e13ebc60d3a0f023482ae708681be06234a7a73dbd",
+        "last_full_green": "53dcee3761ad2f710609c8e13ebc60d3a0f023482ae708681be06234a7a73dbd"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_browse_designs.dart",
+      "sha256": {
+        "accepted": "55cb26bc23d46002a4cb768109e7e79a27e3a4b4be76e999ff9ac9ed384bb63f",
+        "last_full_green": "55cb26bc23d46002a4cb768109e7e79a27e3a4b4be76e999ff9ac9ed384bb63f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_browse_next_photo_motion.dart",
+      "sha256": {
+        "accepted": "ef5e2f5f57e963de9bea172686a464c443050855c21a3c173ef48dab5f25dcde",
+        "last_full_green": "ef5e2f5f57e963de9bea172686a464c443050855c21a3c173ef48dab5f25dcde"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_browse_options_button.dart",
+      "sha256": {
+        "accepted": "d161da259cfb6d01d32ac2f604e48c64308b0b364e7bef4f3d8927eca52a6229",
+        "last_full_green": "d161da259cfb6d01d32ac2f604e48c64308b0b364e7bef4f3d8927eca52a6229"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_comet_rule.dart",
+      "sha256": {
+        "accepted": "04d2506583accf1688927ac1146142b35b98fca52fb728bf7874f34f0a221177",
+        "last_full_green": "04d2506583accf1688927ac1146142b35b98fca52fb728bf7874f34f0a221177"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_compatibility_area_row.dart",
+      "sha256": {
+        "accepted": "fc3e8603f8b042c735b0babea3561115c97a204189ede23fc7d4a34ace945d84",
+        "last_full_green": "fc3e8603f8b042c735b0babea3561115c97a204189ede23fc7d4a34ace945d84"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_confirm_sheet.dart",
+      "sha256": {
+        "accepted": "1f2cd3de9c2e09179c67ec01e9abfd02198fdc29f0666ef497130310648e76df",
+        "last_full_green": "1f2cd3de9c2e09179c67ec01e9abfd02198fdc29f0666ef497130310648e76df"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_developer_panel.dart",
+      "sha256": {
+        "accepted": "7034a86c51dce37172940bba9ae79c650b5d41829be390cadccacf5d358b618a",
+        "last_full_green": "7034a86c51dce37172940bba9ae79c650b5d41829be390cadccacf5d358b618a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_developer_title.dart",
+      "sha256": {
+        "accepted": "14b72d6f6671bca5afcc038cbf28dd229af93aab0759334b88e35d2bf286f7f9",
+        "last_full_green": "14b72d6f6671bca5afcc038cbf28dd229af93aab0759334b88e35d2bf286f7f9"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "sha256": {
+        "accepted": "adfb500a1ab57413f95462b0924a934cf8099b94ce81daa320bce9012599a7e7",
+        "last_full_green": "adfb500a1ab57413f95462b0924a934cf8099b94ce81daa320bce9012599a7e7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_fade_edges.dart",
+      "sha256": {
+        "accepted": "49bda76cb827e3ae40d990d4af0689706ee771b3904c4b7138b6288f3b3149ed",
+        "last_full_green": "49bda76cb827e3ae40d990d4af0689706ee771b3904c4b7138b6288f3b3149ed"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_floating_surface.dart",
+      "sha256": {
+        "accepted": "a407a71ed91e2cc7b6888ae18b7bef295b065a69131a84bf4376f8df6d492b96",
+        "last_full_green": "a407a71ed91e2cc7b6888ae18b7bef295b065a69131a84bf4376f8df6d492b96"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_focus_dashboard.dart",
+      "sha256": {
+        "accepted": "c86116c4a6711bad9900b1ed6477a0ad653d223df4ef7881e7638a4e0168c828",
+        "last_full_green": "c86116c4a6711bad9900b1ed6477a0ad653d223df4ef7881e7638a4e0168c828"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_full_screen_error.dart",
+      "sha256": {
+        "accepted": "ecd58a764c348483d7d6498908b143e0bf8378c17360e658f48bf0edcc89413c",
+        "last_full_green": "ecd58a764c348483d7d6498908b143e0bf8378c17360e658f48bf0edcc89413c"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_full_screen_profile_gallery.dart",
+      "sha256": {
+        "accepted": "d23cdbae1a3c7c097a6e16764d0f8cfd81910f306ef276c17f8e61249e034ce7",
+        "last_full_green": "d23cdbae1a3c7c097a6e16764d0f8cfd81910f306ef276c17f8e61249e034ce7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_glass_dialog.dart",
+      "sha256": {
+        "accepted": "2f8890e805cf29f25a17e7073a6c9d40db21d7cfc234e2350f61b5c7fd8bd340",
+        "last_full_green": "2f8890e805cf29f25a17e7073a6c9d40db21d7cfc234e2350f61b5c7fd8bd340"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_gold_action_pill.dart",
+      "sha256": {
+        "accepted": "5b4d879a2c76e6218f11ee378fd9b7a8c77c451c750616ea69aa87816cd1c909",
+        "last_full_green": "5b4d879a2c76e6218f11ee378fd9b7a8c77c451c750616ea69aa87816cd1c909"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_guardian_add_card.dart",
+      "sha256": {
+        "accepted": "be932d6de774a9613fd6c88b7192471531adc47013ff05b04a72d67127c053ad",
+        "last_full_green": "be932d6de774a9613fd6c88b7192471531adc47013ff05b04a72d67127c053ad"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_guardian_capacity_notice.dart",
+      "sha256": {
+        "accepted": "cc509013623d9509876dcb824b8a2f81a6fe436f5ea50d016aa05493c8c0efa1",
+        "last_full_green": "cc509013623d9509876dcb824b8a2f81a6fe436f5ea50d016aa05493c8c0efa1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_guardian_dashboard_profile_card.dart",
+      "sha256": {
+        "accepted": "c398da3ec1351d40846eee3ad31f343172d8d2a44a4f8d52787654f5a44c98c0",
+        "last_full_green": "c398da3ec1351d40846eee3ad31f343172d8d2a44a4f8d52787654f5a44c98c0"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_guardian_invitation_dashboard.dart",
+      "sha256": {
+        "accepted": "aa26ee412226c6d61797a8e91b25c1c97e383464de377eea625128e5703b9c16",
+        "last_full_green": "aa26ee412226c6d61797a8e91b25c1c97e383464de377eea625128e5703b9c16"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_guardian_preview_lifetime.dart",
+      "sha256": {
+        "accepted": "6778b3fa489c2585a0df53ea97a5d909ea6bc4aef402630f8b70f5c18ad3fd34",
+        "last_full_green": "6778b3fa489c2585a0df53ea97a5d909ea6bc4aef402630f8b70f5c18ad3fd34"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_haptics_setting.dart",
+      "sha256": {
+        "accepted": "b393d387c0d89852c451db0b2ea2a3eba5b832812a61e874799dde834fd1200a",
+        "last_full_green": "b393d387c0d89852c451db0b2ea2a3eba5b832812a61e874799dde834fd1200a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_help_support_page.dart",
+      "sha256": {
+        "accepted": "1a9323ab36aca559533ee5498919c5fe8327667047f8ddbdd11e47a722fe0367",
+        "last_full_green": "1a9323ab36aca559533ee5498919c5fe8327667047f8ddbdd11e47a722fe0367"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_info_row.dart",
+      "sha256": {
+        "accepted": "dafd1ade022d5b79860e22f9e99c246f7eb755565daba10cddecacc41867e496",
+        "last_full_green": "dafd1ade022d5b79860e22f9e99c246f7eb755565daba10cddecacc41867e496"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_intelligence_card.dart",
+      "sha256": {
+        "accepted": "72726790705f41065ce532499696b8315203b81b4b2e8de85b719f2b20848f7c",
+        "last_full_green": "72726790705f41065ce532499696b8315203b81b4b2e8de85b719f2b20848f7c"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_invitation_label.dart",
+      "sha256": {
+        "accepted": "28c5136ea22e4fca3977a88687c6b584c370f2894ecadb87e7bcabd4ca45fff6",
+        "last_full_green": "28c5136ea22e4fca3977a88687c6b584c370f2894ecadb87e7bcabd4ca45fff6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_invitation_outline.dart",
+      "sha256": {
+        "accepted": "ea7d7bbbd8e3a8b030f8c6a0c9047f31bc1704e0a605ca9cc836690aa6846e40",
+        "last_full_green": "ea7d7bbbd8e3a8b030f8c6a0c9047f31bc1704e0a605ca9cc836690aa6846e40"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_journey_icon.dart",
+      "sha256": {
+        "accepted": "1e252e13e9561a9c9722015100f01a709c9616a12ed7ca6dd92cbdac746e550a",
+        "last_full_green": "1e252e13e9561a9c9722015100f01a709c9616a12ed7ca6dd92cbdac746e550a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_keyboard_dismiss_scope.dart",
+      "sha256": {
+        "accepted": "c59f2b8443ef175a3229c0d5b10414d26b0c329cfb3aab91671af5032cbe680b",
+        "last_full_green": "c59f2b8443ef175a3229c0d5b10414d26b0c329cfb3aab91671af5032cbe680b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_known_person_code_content.dart",
+      "sha256": {
+        "accepted": "c0b762e9adfbbd838867f525ddcdfddf46c05697c847dc17c1dee33964041d8e",
+        "last_full_green": "c0b762e9adfbbd838867f525ddcdfddf46c05697c847dc17c1dee33964041d8e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_loading.dart",
+      "sha256": {
+        "accepted": "9c2b7e1c7c63a486a4d9e8e3aaece8358e7425b433d13584baaf6d6c6129bbc5",
+        "last_full_green": "9c2b7e1c7c63a486a4d9e8e3aaece8358e7425b433d13584baaf6d6c6129bbc5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_locked_feature_upgrade.dart",
+      "sha256": {
+        "accepted": "c4efd4d80c38cb0da620407ecfe470967e260343a540ec8d792a5306cf07343f",
+        "last_full_green": "c4efd4d80c38cb0da620407ecfe470967e260343a540ec8d792a5306cf07343f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_meet_and_pass_rule.dart",
+      "sha256": {
+        "accepted": "a742c6fff337720b20b204454c514060f9176d7ebac0b48e1240f42692f6efde",
+        "last_full_green": "a742c6fff337720b20b204454c514060f9176d7ebac0b48e1240f42692f6efde"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_membership_choices.dart",
+      "sha256": {
+        "accepted": "8f0d7ed9cc9b510c7fd2f7959ea38946e24446b8117907310217bcc85c5c6ff9",
+        "last_full_green": "8f0d7ed9cc9b510c7fd2f7959ea38946e24446b8117907310217bcc85c5c6ff9"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_membership_history_lock.dart",
+      "sha256": {
+        "accepted": "5733dbbc39b03e9eae5a08637e6af058fdd6306d90c3ac788d0bb07d822a4126",
+        "last_full_green": "5733dbbc39b03e9eae5a08637e6af058fdd6306d90c3ac788d0bb07d822a4126"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_menu_sheet.dart",
+      "sha256": {
+        "accepted": "aa4638a5358e466ad115928bb1ca261b208da5d519d9e4ddc7775bfb89360148",
+        "last_full_green": "aa4638a5358e466ad115928bb1ca261b208da5d519d9e4ddc7775bfb89360148"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_message_receipt.dart",
+      "sha256": {
+        "accepted": "06e5a59de835ec0ec74d2e2039895568e645531bfeec6364a7fc798fe849e3c2",
+        "last_full_green": "06e5a59de835ec0ec74d2e2039895568e645531bfeec6364a7fc798fe849e3c2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_moment.dart",
+      "sha256": {
+        "accepted": "f4b0b3e3ffd49c0ddb57c555f87c2ccaeb03584d7485bc3dbb127b4bd8bcd6aa",
+        "last_full_green": "f4b0b3e3ffd49c0ddb57c555f87c2ccaeb03584d7485bc3dbb127b4bd8bcd6aa"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_my_zyra_design_kit.dart",
+      "sha256": {
+        "accepted": "e171ab9272f41af0f346225bd88547d6f569268aad3dc7e65e9f63ca78fd747e",
+        "last_full_green": "e171ab9272f41af0f346225bd88547d6f569268aad3dc7e65e9f63ca78fd747e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_my_zyra_navigation_card.dart",
+      "sha256": {
+        "accepted": "2fd3a1d9afa9b3a798f7c1e0b2ce6142788a9f940a717ce420d4be45755b216a",
+        "last_full_green": "2fd3a1d9afa9b3a798f7c1e0b2ce6142788a9f940a717ce420d4be45755b216a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_account_exit.dart",
+      "sha256": {
+        "accepted": "f7bac7355a1f49618d74c21434e4082ac2323c0f2f5e70ce760a3f0318a1805b",
+        "last_full_green": "f7bac7355a1f49618d74c21434e4082ac2323c0f2f5e70ce760a3f0318a1805b"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_choice_card.dart",
+      "sha256": {
+        "accepted": "a6e79b1744d53ca23678704ac75f1a95cc17de507417fea1214086d2f7ceaf6d",
+        "last_full_green": "a6e79b1744d53ca23678704ac75f1a95cc17de507417fea1214086d2f7ceaf6d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_continue_action.dart",
+      "sha256": {
+        "accepted": "be856177a975cb582d57f663c28d54ec0b078ffff1ec92ce954ac7e68112e133",
+        "last_full_green": "be856177a975cb582d57f663c28d54ec0b078ffff1ec92ce954ac7e68112e133"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_direction_style.dart",
+      "sha256": {
+        "accepted": "00627e3689e5d30bac11f1efa88cc67a2c4090f699c852cbe64c52e0b84088e6",
+        "last_full_green": "00627e3689e5d30bac11f1efa88cc67a2c4090f699c852cbe64c52e0b84088e6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_edge_swipe.dart",
+      "sha256": {
+        "accepted": "ea3187a09911d74920d95b6c973f55f7db0d29d841db499bd86ee1173164b868",
+        "last_full_green": "ea3187a09911d74920d95b6c973f55f7db0d29d841db499bd86ee1173164b868"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_name_field.dart",
+      "sha256": {
+        "accepted": "83183fc875f5f3001dd5e99f20d57010644de20b134460774409373a3264b6d8",
+        "last_full_green": "83183fc875f5f3001dd5e99f20d57010644de20b134460774409373a3264b6d8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_one_pill.dart",
+      "sha256": {
+        "accepted": "84353858b7a4ea3dc792baadf3f4bb6fe973a47813a1759bff719de4c32b49ed",
+        "last_full_green": "84353858b7a4ea3dc792baadf3f4bb6fe973a47813a1759bff719de4c32b49ed"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_one_profile_avatar.dart",
+      "sha256": {
+        "accepted": "6d78a24d4a5b7d56de3b1a7f6c4abfcebcc9b9a3eae5628185078df90e7d2cd0",
+        "last_full_green": "6d78a24d4a5b7d56de3b1a7f6c4abfcebcc9b9a3eae5628185078df90e7d2cd0"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_photo_card_header.dart",
+      "sha256": {
+        "accepted": "9ffb44e4ab157bb59c47e1d1bcee9a84fe0341282698e2776dd90471b1180d1a",
+        "last_full_green": "9ffb44e4ab157bb59c47e1d1bcee9a84fe0341282698e2776dd90471b1180d1a"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_photo_rules_card.dart",
+      "sha256": {
+        "accepted": "3b9c50c26c53c07fdc3e62bcc05b2f5b9f7d7f9582d5923524aa306ae807d7e6",
+        "last_full_green": "3b9c50c26c53c07fdc3e62bcc05b2f5b9f7d7f9582d5923524aa306ae807d7e6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_photo_text_fade.dart",
+      "sha256": {
+        "accepted": "a327ab0755a0dd163b27c8f73ad1c674a9bd79f0b9d7b16b16214ada5924cd04",
+        "last_full_green": "a327ab0755a0dd163b27c8f73ad1c674a9bd79f0b9d7b16b16214ada5924cd04"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_press_feedback.dart",
+      "sha256": {
+        "accepted": "11e3c5aa789b7374d8498f8a93c485254a57037f365c1dc0437616f2b2d501f5",
+        "last_full_green": "11e3c5aa789b7374d8498f8a93c485254a57037f365c1dc0437616f2b2d501f5"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_content_sheet.dart",
+      "sha256": {
+        "accepted": "cae5203bf12476f00fcf39715ef540ee1e048ca7dbc9ac132bdefa75d3e4fb91",
+        "last_full_green": "cae5203bf12476f00fcf39715ef540ee1e048ca7dbc9ac132bdefa75d3e4fb91"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "sha256": {
+        "accepted": "8dfb69376a96af168fcd41ce0ae8125993ef90c4131eb953dfe500fa4b70ae18",
+        "last_full_green": "8dfb69376a96af168fcd41ce0ae8125993ef90c4131eb953dfe500fa4b70ae18"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_image.dart",
+      "sha256": {
+        "accepted": "1d4deca42b6b6259993a09e6f6343a33f4558f4e05705bc52ad0523d8b27ea64",
+        "last_full_green": "1d4deca42b6b6259993a09e6f6343a33f4558f4e05705bc52ad0523d8b27ea64"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_membership_row.dart",
+      "sha256": {
+        "accepted": "4b2eb75c059e7d85964e8a17346a5aeb20a0389996f747991bee9c1c7fd3d677",
+        "last_full_green": "4b2eb75c059e7d85964e8a17346a5aeb20a0389996f747991bee9c1c7fd3d677"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_name_block.dart",
+      "sha256": {
+        "accepted": "ba6f6bf99fe4a5636533f8d0245d4e2deac7328c7666e8b4438ac4b1fb32e8ab",
+        "last_full_green": "ba6f6bf99fe4a5636533f8d0245d4e2deac7328c7666e8b4438ac4b1fb32e8ab"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_video_player.dart",
+      "sha256": {
+        "accepted": "c38bd9899b181c26543dc681b18198a79a177d0ed1055b322d6b5b2a5a66f146",
+        "last_full_green": "c38bd9899b181c26543dc681b18198a79a177d0ed1055b322d6b5b2a5a66f146"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profiles_components.dart",
+      "sha256": {
+        "accepted": "fc63f126faee8b7527d4eb8b4d2ed702d30348268e515fae7f448623b8aeaca1",
+        "last_full_green": "fc63f126faee8b7527d4eb8b4d2ed702d30348268e515fae7f448623b8aeaca1"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_pull_down_back_scope.dart",
+      "sha256": {
+        "accepted": "08eeaa3ad3123d36148adc09863a10a142cafc8ca367c5316c2be0396ad7dd17",
+        "last_full_green": "08eeaa3ad3123d36148adc09863a10a142cafc8ca367c5316c2be0396ad7dd17"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_purchase_fine_print.dart",
+      "sha256": {
+        "accepted": "6450806f515305fbb066516da1e3894da73c656acd37ecaf8480465e156f33a2",
+        "last_full_green": "6450806f515305fbb066516da1e3894da73c656acd37ecaf8480465e156f33a2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_quiet_dashboard.dart",
+      "sha256": {
+        "accepted": "a15a50908009522047d83c07441389b144c94a35abe2511699e56583588b70c2",
+        "last_full_green": "a15a50908009522047d83c07441389b144c94a35abe2511699e56583588b70c2"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_reference_label.dart",
+      "sha256": {
+        "accepted": "e94544f52a2458d277b659709830a89b405530dc5cb4486927841e93b4e66c74",
+        "last_full_green": "e94544f52a2458d277b659709830a89b405530dc5cb4486927841e93b4e66c74"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_request_tab_pill.dart",
+      "sha256": {
+        "accepted": "18dd5dfb0f84ce990410499ed40cc5bbc83e8ab8d6b6ac0e60fc3ee415729d23",
+        "last_full_green": "18dd5dfb0f84ce990410499ed40cc5bbc83e8ab8d6b6ac0e60fc3ee415729d23"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_scrollable_seeker_selector.dart",
+      "sha256": {
+        "accepted": "b1d5e2422122de02b989b32630fd3d987e909f899a5e160a01962a09f84dc6b3",
+        "last_full_green": "b1d5e2422122de02b989b32630fd3d987e909f899a5e160a01962a09f84dc6b3"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_seeker_avatar.dart",
+      "sha256": {
+        "accepted": "10f17468101808fe77a87d5776931014d7eb1615ab8cdd5bd16bf3fbb3f7a4d6",
+        "last_full_green": "10f17468101808fe77a87d5776931014d7eb1615ab8cdd5bd16bf3fbb3f7a4d6"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_segmented_toggle.dart",
+      "sha256": {
+        "accepted": "a716b9f473c00edbe12072904a028c1a661890857debc0f0e40fa1ffc6f9fab8",
+        "last_full_green": "a716b9f473c00edbe12072904a028c1a661890857debc0f0e40fa1ffc6f9fab8"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_shell_navigation.dart",
+      "sha256": {
+        "accepted": "ff0da828a4550ebaf14dd8de6bf3080ba9e3c559766a6aa1d7fefdb803c8d862",
+        "last_full_green": "ff0da828a4550ebaf14dd8de6bf3080ba9e3c559766a6aa1d7fefdb803c8d862"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_signup_first_photo_card.dart",
+      "sha256": {
+        "accepted": "f6767925d91abf9cdf501fa2077156e457c8aa327d269e1069c332bceaf9242d",
+        "last_full_green": "f6767925d91abf9cdf501fa2077156e457c8aa327d269e1069c332bceaf9242d"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_splash_artwork.dart",
+      "sha256": {
+        "accepted": "b247818c5d54fec8723e3895b0d5e8914a70935e1f37095d36472d62082e3840",
+        "last_full_green": "b247818c5d54fec8723e3895b0d5e8914a70935e1f37095d36472d62082e3840"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_splash_motion.dart",
+      "sha256": {
+        "accepted": "ec9b54df89986c1fe83cddd70b3608145a038c915082168eb51a16de0e7c1c3f",
+        "last_full_green": "ec9b54df89986c1fe83cddd70b3608145a038c915082168eb51a16de0e7c1c3f"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_state_widgets.dart",
+      "sha256": {
+        "accepted": "531da2ecf96c52fc7009886e20114bab9635843d7e0c9e204f9e98cacef72314",
+        "last_full_green": "531da2ecf96c52fc7009886e20114bab9635843d7e0c9e204f9e98cacef72314"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_swipe_track.dart",
+      "sha256": {
+        "accepted": "626bc2b0f8e8d70677793b75d21f68f61f8d96fcd9c4d7333281bcadab3af5b7",
+        "last_full_green": "626bc2b0f8e8d70677793b75d21f68f61f8d96fcd9c4d7333281bcadab3af5b7"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_tab_title.dart",
+      "sha256": {
+        "accepted": "4da603f9a875104c04b407cf1f966ccc2ccfbd7bd0dfd6d815d197defbac766e",
+        "last_full_green": "4da603f9a875104c04b407cf1f966ccc2ccfbd7bd0dfd6d815d197defbac766e"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_tap_feedback.dart",
+      "sha256": {
+        "accepted": "4448d7539e855ee45380bb84a75c8c24003db464de9311e534f23f0334703599",
+        "last_full_green": "4448d7539e855ee45380bb84a75c8c24003db464de9311e534f23f0334703599"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_ward_card.dart",
+      "sha256": {
+        "accepted": "a402d9dd27210b7b8687265111a23df89fac2a13741ea76495326942dc468d92",
+        "last_full_green": "a402d9dd27210b7b8687265111a23df89fac2a13741ea76495326942dc468d92"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_wordmark.dart",
+      "sha256": {
+        "accepted": "0a7453263ea8d576a73e6374cbecf65be4abfa12ac21a571fdb2a99041997288",
+        "last_full_green": "0a7453263ea8d576a73e6374cbecf65be4abfa12ac21a571fdb2a99041997288"
+      }
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_write_feedback.dart",
+      "sha256": {
+        "accepted": "a50a3706a62110ffb30a8f6659961d7139778442ba318be9f42cc508243ba33c",
+        "last_full_green": "a50a3706a62110ffb30a8f6659961d7139778442ba318be9f42cc508243ba33c"
+      }
+    },
+    {
+      "path": "SOURCE/pubspec.lock",
+      "sha256": {
+        "accepted": "1456bc466a68411eaadb94947e044c9643c385da608473e4c21a0036c3a860dc",
+        "last_full_green": "1456bc466a68411eaadb94947e044c9643c385da608473e4c21a0036c3a860dc"
+      }
+    },
+    {
+      "path": "SOURCE/pubspec.yaml",
+      "sha256": {
+        "accepted": "0a642d6ceae9c2f1ec063a7bc6b9298d766431b94cb27b8f9d4d5ca98a5c0e28",
+        "last_full_green": "0a642d6ceae9c2f1ec063a7bc6b9298d766431b94cb27b8f9d4d5ca98a5c0e28"
+      }
+    },
+    {
+      "path": "SOURCE/test/profile_unlock_breakdown_test.dart",
+      "sha256": {
+        "accepted": "6e6441977eac173a884ce16046de853cd87fa72ad83096a64efda06bfc76a500",
+        "last_full_green": "6e6441977eac173a884ce16046de853cd87fa72ad83096a64efda06bfc76a500"
+      }
+    },
+    {
+      "path": "SOURCE/lib/config/oauth_config.dart.example",
+      "sha256": {
+        "accepted": "3227b4c3d378ec615eedf49f7f27bb2cecc5a91e6aad123d966e9f52a1f15a7c",
+        "last_full_green": "3227b4c3d378ec615eedf49f7f27bb2cecc5a91e6aad123d966e9f52a1f15a7c"
+      }
+    },
+    {
+      "path": "SOURCE/lib/config/supabase_config.dart.example",
+      "sha256": {
+        "accepted": "e2043540766f3a9d050a21292769f99ec23de104acdbff9f81e9251354830400",
+        "last_full_green": "e2043540766f3a9d050a21292769f99ec23de104acdbff9f81e9251354830400"
+      }
+    }
+  ],
+  "baseline_case_scope": [
+    "real area rows show locked or unavailable without scores",
+    "unified full reveal uses the held Plus entitlement",
+    "ordinary full unlock recovery never accepts earlier overall access"
+  ],
+  "baseline_selected_case_count": 3,
+  "final_selected_file_count": 2,
+  "selection_difference": "Last full green runs the ordinary full suite; required T11 source push selects original+sibling, three exact cases. The full expanded progress log is not a per-case ledger; exact local names/outcomes plus unchanged transitive inputs establish selected parity.",
+  "manual_full_required": false,
+  "manual_full_reason": "Line177 is not172/178/184 and changes no manifest/shard/scope/support/workflow input.",
+  "offline_missing_dependency_resolution": "Both omitted live config paths are deliberately untracked; hosted workflow copies the two exact unchanged .example files above to those paths. No local credential file was read.",
+  "hosted_full_totals": {
+    "run_id": 46887352404,
+    "commit": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+    "jobs": [
+      {
+        "job_id": 143482021729,
+        "mode": "full",
+        "pass": 2694,
+        "skip": 71,
+        "fail": 0,
+        "total": 2765,
+        "last_line": "2026-12-02T13:20:58.1617953Z 08:15 +2694 ~71: All tests passed!",
+        "analyzer": "2026-12-02T13:12:25.1168333Z No issues found! (ran in 25.1s)"
+      },
+      {
+        "job_id": 143482021802,
+        "mode": "full",
+        "pass": 2884,
+        "skip": 139,
+        "fail": 0,
+        "total": 3023,
+        "last_line": "2026-12-02T13:16:46.3401890Z 08:41 +2884 ~139: All tests passed!",
+        "analyzer": "2026-12-02T13:07:46.6891692Z No issues found! (ran in 26.0s)"
+      },
+      {
+        "job_id": 143482021818,
+        "mode": "full",
+        "pass": 2798,
+        "skip": 41,
+        "fail": 0,
+        "total": 2839,
+        "last_line": "2026-12-02T13:24:02.8290451Z 11:25 +2798 ~41: All tests passed!",
+        "analyzer": "2026-12-02T13:12:15.6777612Z No issues found! (ran in 32.6s)"
+      }
+    ],
+    "pass": 8376,
+    "skip": 251,
+    "fail": 0,
+    "total": 8627,
+    "source": "GitHub connector decoded job logs fetched 2 Dec 2026; full mode verified in each log",
+    "limit": "Expanded full progress is not a complete per-case ledger."
+  },
+  "selection_differences": "Last full green8627cases vs current selected2files3cases; exact local selected name/outcome parity and401unchanged committed inputs prove delta0. Full progress log is not a per-case ledger."
+}

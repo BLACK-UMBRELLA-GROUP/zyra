@@ -1,0 +1,12 @@
+{
+  "line": 177,
+  "status": "BUILT",
+  "source_commit": "31c8d042e9820c165a040e8d33cab563814e0434",
+  "required_run": 46911798160,
+  "working_row_before_sha256": "60abcd4d575ce16b4b92509f093469e53690439d0825b31051e935d84305e157",
+  "working_row_after_sha256": "bc7a36eb69361a57e25780e9f4c6798baf4e7ea19e805ec02d0959618767b033",
+  "working_queue_row_only": true,
+  "inherited_staged_queue_excluded_from_publication": true,
+  "new_questions": [],
+  "live": false
+}

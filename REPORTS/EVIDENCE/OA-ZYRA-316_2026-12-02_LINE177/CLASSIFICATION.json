@@ -1,0 +1,641 @@
+{
+  "line": 177,
+  "slice": "T11",
+  "files": [
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rules": [
+        11
+      ],
+      "dependencies": [
+        "planned MyProfilePreviewScreen",
+        "old PastJourneysScreen (R10)",
+        "SHARED SeekerProfileScreen negative assertion"
+      ],
+      "shared_names": [
+        "displayTest",
+        "requests",
+        "_sdkSession",
+        "_sessionRevision",
+        "_a",
+        "_b",
+        "_photo",
+        "_localPhoto",
+        "_flush",
+        "_paused",
+        "setUpAll",
+        "setUp",
+        "tearDown",
+        "tearDownAll"
+      ],
+      "reason": "All cases register through main-local displayTest with no-request assertion/cleanup; shared loop emits profile and history cases. No new registration/fixture interface authorized.",
+      "cases": [
+        {
+          "name": "SDK replacement prevents the second sequential history read",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "history withdraws on SDK A B A before AccountState binds",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "history withdraws on different SDK owner before AccountState binds",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "profile image fixture decodes completely offline",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "profile withdraws on SDK A B A before AccountState binds",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "profile withdraws on different SDK owner before AccountState binds",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        }
+      ],
+      "counts": {
+        "OLD ONLY": 3,
+        "PLANNED": 3
+      }
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE; LEFT WHOLE - MIXED",
+      "rules": [
+        11,
+        3
+      ],
+      "dependencies": [
+        "old ProfileScreen/WaliProfileScreen (R02)",
+        "old UpgradeScreen/CompatibilityUnlockStoreScreen/ZyraOneProfileAvatar (R13)",
+        "old Settings/Notifications (R11)",
+        "planned ZyraOneUpgradePage"
+      ],
+      "shared_names": [
+        "pumpProfile",
+        "loadZyraStorePf7Font",
+        "setUpAll",
+        "setUp",
+        "tearDown",
+        "unexpected",
+        "network",
+        "previousNetwork",
+        "expectOrdinaryBinding",
+        "disposeFixtureAfter",
+        "_ordinaryGuardianSession",
+        "_NoExternalNetwork",
+        "_ordinaryGuardianId",
+        "_ordinaryGuardianHost",
+        "_tapStoreBack",
+        "_tapActions"
+      ],
+      "reason": "Old cases share main-local pumpProfile and hooks with retained mixed cases. Positive Seeker Basic route plus planned destination stays together; inactive case also checks planned destination absent. This second negative mixed assertion refines stale preflight classification without byte changes.",
+      "cases": [
+        {
+          "name": "Guardian Profile and Settings keep the canonical paid role label and avatar semantics",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Profile account rows adapt to narrow large-text layouts",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker Profile Unlocks word, arrow and padding open the same page once at 320.0/2.0",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker Profile Unlocks word, arrow and padding open the same page once at 393.0/1.0",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker Profile and Settings keep the canonical paid role label and avatar semantics",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker and Guardian details wrap at narrow large-text sizes",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker orders membership, compatibility, profile and about",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "inactive profile offers membership without a One avatar ring",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "ordinary Guardian Settings navigation Guardian follows the Seeker profile section hierarchy",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "ordinary Guardian Settings navigation Guardian opens the shared notification controls through Settings",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "verified Seeker Basic Profile opens Seeker One comparison",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        }
+      ],
+      "counts": {
+        "OLD ONLY": 9,
+        "MIXED": 2
+      }
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "disposition": "LEFT WHOLE - MIXED",
+      "rules": [
+        3
+      ],
+      "dependencies": [
+        "old ProfileScreen (R02)",
+        "planned MyProfilePreviewScreen",
+        "SHARED SeekerProfileScreen negative assertion"
+      ],
+      "shared_names": [
+        "_ownCard",
+        "_openOwnPreview",
+        "_bindProfileOwner",
+        "_ownPhoto",
+        "_localPhoto",
+        "_seedOwnPhotoProfile",
+        "_scopeKey",
+        "_backKey",
+        "existing driver import",
+        "existing hooks"
+      ],
+      "reason": "Two cases cover old Profile entry, planned card details/photo behavior and edge return together; splitting would change route behavior proved.",
+      "cases": [
+        {
+          "name": "Preview my profile opens the bounded read-only card with edge return and no Back header",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "covered own preview removes only its revoked exact route",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "no-client synthetic own preview survives a harmless theme update",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "ordinary own card keeps center photo paging read-only and edge returns to Profile",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "ordinary own preview cannot revive after owner A B A",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "ordinary own preview only uses the hydrated Seeker plan",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "ordinary own preview withdraws loaded photos on owner change",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "own profile memory fixture decodes completely offline",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        }
+      ],
+      "counts": {
+        "MIXED": 2,
+        "PLANNED": 6
+      }
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_breakdown_test.dart",
+      "disposition": "2 OLD ONLY MOVED; 1 PLANNED RETAINED",
+      "rules": [
+        2
+      ],
+      "dependencies": [
+        "old buildZyraCompatibilityBreakdownTestSurface in profile_unlock_screen.dart (R12)",
+        "explicit File text contract of old profile_unlock_screen.dart",
+        "retained ZyraUnlockService"
+      ],
+      "shared_names": [],
+      "reason": "No hooks or shared local/private fixture. Both old declarations move byte-for-byte; pure service entitlement case remains byte-for-byte. Source-reader assertions are of old implementation text, not an independently exercised planned service.",
+      "cases": [
+        {
+          "name": "ordinary full unlock recovery never accepts earlier overall access",
+          "classification": "OLD ONLY",
+          "action": "MOVED UNCHANGED"
+        },
+        {
+          "name": "real area rows show locked or unavailable without scores",
+          "classification": "OLD ONLY",
+          "action": "MOVED UNCHANGED"
+        },
+        {
+          "name": "unified full reveal uses the held Plus entitlement",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        }
+      ],
+      "counts": {
+        "OLD ONLY": 2,
+        "PLANNED": 1
+      }
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_preview_test.dart",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rules": [
+        11
+      ],
+      "dependencies": [
+        "old ProfileUnlockScreen (R12)",
+        "retained ZyraUnlockService"
+      ],
+      "shared_names": [
+        "profile",
+        "setUp",
+        "tearDown",
+        "ZyraText.useTestFontStubs",
+        "ZyraDeveloperAccess testing authorization",
+        "ZyraUnlockService reset"
+      ],
+      "reason": "Old screen case and two retained service cases share main-local profile and lifecycle fixtures.",
+      "cases": [
+        {
+          "name": "Founder preview completes Compatibility Unlock locally",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "earlier overall access never confirms a unified full unlock",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "ordinary accounts cannot obtain a fixture score",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        }
+      ],
+      "counts": {
+        "OLD ONLY": 1,
+        "PLANNED": 2
+      }
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "disposition": "WHOLE FILE OLD ONLY",
+      "rules": [
+        10
+      ],
+      "dependencies": [
+        "old ZyraQuietDashboard (R13)",
+        "shared dashboard models used as setup"
+      ],
+      "shared_names": [
+        "_app",
+        "_resolution",
+        "_details",
+        "_saved",
+        "_first",
+        "_second",
+        "setUp",
+        "tearDown"
+      ],
+      "reason": "Every case mounts old dashboard; shared models only construct its fixtures. Keep original exact for R line, no sibling or shell.",
+      "cases": [
+        {
+          "name": "Now-Insights-Now cannot revive a saved notification action",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "covered detail action does not pretend the hidden row was opened",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "local fixture details never emit an ordinary read signal",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "opening A details emits A only, closing and tabs emit nothing",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "read rows emit no unread acknowledgement signal",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "retained callback cannot become the replacement callback",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "retained old-resolution detail action cannot acknowledge replacement rows",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        }
+      ],
+      "counts": {
+        "OLD ONLY": 7
+      }
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rules": [
+        11
+      ],
+      "dependencies": [
+        "old showReportProfileSheet (R12)",
+        "old SafetyCaseStatusScreen (R11)",
+        "retained ZyraReportService"
+      ],
+      "shared_names": [
+        "respond",
+        "requests",
+        "json",
+        "open",
+        "safetyCase",
+        "_session",
+        "_a",
+        "_b",
+        "_target",
+        "setUpAll",
+        "setUp",
+        "tearDown",
+        "tearDownAll"
+      ],
+      "reason": "Seven old widget cases share main-local mock-client/account lifecycle fixtures with six retained service cases. Safety status remains in old file despite planned help ordinary branch importing it.",
+      "cases": [
+        {
+          "name": "an owned report acknowledgement survives a temporary covering page",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "block explicitly pins the initiating bearer",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "late block acknowledgement cannot become current-account success",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "late report cannot chain a block into a replacement account",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "late safety history is unavailable after account replacement",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "late unblock acknowledgement cannot become current-account success",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "loaded safety statuses withdraw when the account changes",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "pending safety statuses cannot publish after A to B to A",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "report sheet discards late acknowledgement and never hides as B",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "retained duplicate submit callback sends one report only",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "retained submit callback cannot dispatch after A to B to A",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "thrown safety-status lookup stays recoverable",
+          "classification": "OLD ONLY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "unblock explicitly pins the initiating bearer",
+          "classification": "PLANNED",
+          "action": "RETAINED UNCHANGED"
+        }
+      ],
+      "counts": {
+        "OLD ONLY": 7,
+        "PLANNED": 6
+      }
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "disposition": "LEFT WHOLE - MIXED",
+      "rules": [
+        3
+      ],
+      "dependencies": [
+        "ENTRY RoleSelectionScreen",
+        "old OnboardingFlow (R01)",
+        "old GuardianOnboardingOverviewScreen (R02)"
+      ],
+      "shared_names": [
+        "_expectDestination",
+        "_RoleRouteAudit",
+        "_mountRoleChoice",
+        "_roleScrollView",
+        "_roleScrollController",
+        "_chooseRole",
+        "role keys",
+        "hooks"
+      ],
+      "reason": "16 cases exercise entry readiness/gestures and old destinations together: 4 cases with inline negative destination assertions,12 cases with positive destinations (most through _expectDestination). Keep exact routes and assertions for C0/R lines.",
+      "cases": [
+        {
+          "name": "Guardian arrow reaches the same single destination",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Guardian compact overflow must be read before swipe advance",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Guardian early focus swipe cannot advance",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Guardian finger drag does not bounce fitted content",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Guardian repeated arrow callbacks open once",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Guardian swipe reaches the same single destination",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Guided paths is the ordinary role-choice default",
+          "classification": "ENTRY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker arrow reaches the same single destination",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker compact overflow must be read before swipe advance",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker early focus swipe cannot advance",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker finger drag does not bounce fitted content",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker repeated arrow callbacks open once",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "Seeker swipe reaches the same single destination",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "both role choices stay legible and tappable in the retained direction",
+          "classification": "ENTRY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "changing selection cancels the stale focus guard",
+          "classification": "ENTRY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "disposing focused role choice cancels its readiness deadline",
+          "classification": "ENTRY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "reduced motion has no entrance or focus continuation delay",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "reduced-motion setting shows the chosen state immediately",
+          "classification": "ENTRY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "revoked preview cannot advance when focus finishes",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "role cards announce one clear button each",
+          "classification": "ENTRY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "role entrance must finish before continuing",
+          "classification": "ENTRY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "selected Seeker can continue with a light upward swipe",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "selected card grows continuously while the other recedes",
+          "classification": "ENTRY",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "selected role expands; tapping it again restores both choices",
+          "classification": "MIXED",
+          "action": "RETAINED UNCHANGED"
+        },
+        {
+          "name": "stale continue callback cannot bypass a fresh focus animation",
+          "classification": "ENTRY",
+          "action": "RETAINED UNCHANGED"
+        }
+      ],
+      "counts": {
+        "MIXED": 16,
+        "ENTRY": 9
+      }
+    }
+  ],
+  "totals": {
+    "OLD ONLY": 29,
+    "PLANNED": 18,
+    "MIXED": 20,
+    "ENTRY": 9
+  },
+  "old_cases_moved": 2,
+  "old_cases_left_whole_shared_private": 20,
+  "old_cases_whole_old_file": 7,
+  "mixed_cases_retained": 20,
+  "mixed_splits": 0,
+  "new_questions": [],
+  "goldens_or_capture_cases": false,
+  "current_library_verification": "Current planned preview and upgrade imports remain in dev/zyra_planned_*; named old declarations remain in mapped old libraries. No stale E1-E6 declaration was moved."
+}

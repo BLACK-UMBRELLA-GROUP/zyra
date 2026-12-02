@@ -1,0 +1,45 @@
+{
+  "protected": {
+    "checked": 2440,
+    "changed": [
+      "SOURCE/test/profile_unlock_breakdown_test.dart"
+    ],
+    "manifest_sha256": "5ac6a45ad32e7c5169e1503f80499262c540666ebc016f4663ca93235a103ccd"
+  },
+  "lib": {
+    "checked": 400,
+    "changed": [],
+    "manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5"
+  },
+  "prior_evidence": {
+    "checked": 26856,
+    "changed": [],
+    "manifest_sha256": "452f5ff2fe5a2616370dbe7146d5e68f52478b5dd9ede6f50fbed7c962e53fce"
+  },
+  "source_build_evidence": {
+    "checked": 17662,
+    "changed": [],
+    "manifest_sha256": "626214409a3aa69fa16ec05631bc7b65909c3284e50895b05ba4dfe42d507580"
+  },
+  "golden_capture": {
+    "checked": 11808,
+    "changed": [],
+    "manifest_sha256": "dcd13ef036fe50d626840482309c625b90c1f94ace67579072c3d31111781161"
+  },
+  "foreign_dirty": {
+    "checked": 633,
+    "changed": [
+      "PRODUCT/APPROVED/BUILD_QUEUE.md"
+    ],
+    "manifest_sha256": "8dd81a8e65122af7385f0d62eecfaacb530aaa65f6452afb7debc75c1b12405d"
+  },
+  "accepted_head": "4172c68cdbe27ff6c81410f9f7ce73b316695eeb",
+  "accepted_utc": "2026-12-02T15:07:59.103808+00:00",
+  "checked_utc": "2026-12-02T15:19:29.098533+00:00",
+  "initial_staged_path_count": 506,
+  "foreign_index_preserved": true,
+  "index_before_sha256": "745b932077e9c2667238758ec7e385c351be3f3c44052db6708700cbf7e934aa",
+  "source_dirty_at_acceptance": "",
+  "new_lib_files": [],
+  "scope": "Hash-only manifests: tracked SOURCE/.github; all lib; all prior REPORTS/EVIDENCE and feature BUILT receipts including ignored evidence; selected SOURCE/build JSON/text/log/images excluding compiled/native/caches; existing test/evidence/capture images; initial unrelated dirty files. No source copies."
+}

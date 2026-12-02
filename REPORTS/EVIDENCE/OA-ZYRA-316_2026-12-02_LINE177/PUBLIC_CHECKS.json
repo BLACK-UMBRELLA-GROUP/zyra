@@ -1,0 +1,30 @@
+{
+  "A": {
+    "source_content_scan_exit": 0,
+    "outgoing_source_gitleaks_exit": 0,
+    "redacted": true,
+    "evidence_content_scan_exit": 0,
+    "outgoing_evidence_scan": "Exact outgoing commit scan is a mandatory pre-push gate; result is recorded in daily publication/release note."
+  },
+  "B": {
+    "source_public_check_exit": 0,
+    "private_material": false,
+    "evidence_public_check_exit": 0,
+    "evidence_files_scanned": 16,
+    "working_queue_scan": {
+      "exit": 1,
+      "hit_count": 1,
+      "line": 169,
+      "queue_row": "142",
+      "review": "Inherited unowned queue-row money-word flag; unchanged by T11, not published. Owned177 row has no money-word hit. All inherited staged queue bytes preserved."
+    }
+  },
+  "C": "none - no roadmap row",
+  "D": "none - no version change",
+  "E": "neutral community wording",
+  "F": "none - no app behavior or run-command change",
+  "source_review": "PASS before source commit",
+  "source_push": "31c8d042e9820c165a040e8d33cab563814e0434",
+  "evidence_scans": "PASS:candidate evidence content secret scan0; independent final evidence content/tree/queue/note review PASS. All16final evidence files receive public check before commit; exact outgoing commit gate occurs before push.",
+  "source_post_push_public_check_exit": 0
+}

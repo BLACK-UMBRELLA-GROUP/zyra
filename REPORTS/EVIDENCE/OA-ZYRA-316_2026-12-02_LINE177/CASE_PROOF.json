@@ -1,0 +1,980 @@
+{
+  "before": [
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "SDK replacement prevents the second sequential history read",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "history withdraws on SDK A B A before AccountState binds",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "history withdraws on different SDK owner before AccountState binds",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "profile image fixture decodes completely offline",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "profile withdraws on SDK A B A before AccountState binds",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "profile withdraws on different SDK owner before AccountState binds",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Guardian Profile and Settings keep the canonical paid role label and avatar semantics",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Profile account rows adapt to narrow large-text layouts",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Seeker Profile Unlocks word, arrow and padding open the same page once at 320.0/2.0",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Seeker Profile Unlocks word, arrow and padding open the same page once at 393.0/1.0",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Seeker Profile and Settings keep the canonical paid role label and avatar semantics",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Seeker and Guardian details wrap at narrow large-text sizes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Seeker orders membership, compatibility, profile and about",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "inactive profile offers membership without a One avatar ring",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "ordinary Guardian Settings navigation Guardian follows the Seeker profile section hierarchy",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "ordinary Guardian Settings navigation Guardian opens the shared notification controls through Settings",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "verified Seeker Basic Profile opens Seeker One comparison",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "Preview my profile opens the bounded read-only card with edge return and no Back header",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "covered own preview removes only its revoked exact route",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "no-client synthetic own preview survives a harmless theme update",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "ordinary own card keeps center photo paging read-only and edge returns to Profile",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "ordinary own preview cannot revive after owner A B A",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "ordinary own preview only uses the hydrated Seeker plan",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "ordinary own preview withdraws loaded photos on owner change",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "own profile memory fixture decodes completely offline",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_breakdown_test.dart",
+      "name": "ordinary full unlock recovery never accepts earlier overall access",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_breakdown_test.dart",
+      "name": "real area rows show locked or unavailable without scores",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_breakdown_test.dart",
+      "name": "unified full reveal uses the held Plus entitlement",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_preview_test.dart",
+      "name": "Founder preview completes Compatibility Unlock locally",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_preview_test.dart",
+      "name": "earlier overall access never confirms a unified full unlock",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_preview_test.dart",
+      "name": "ordinary accounts cannot obtain a fixture score",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "Now-Insights-Now cannot revive a saved notification action",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "covered detail action does not pretend the hidden row was opened",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "local fixture details never emit an ordinary read signal",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "opening A details emits A only, closing and tabs emit nothing",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "read rows emit no unread acknowledgement signal",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "retained callback cannot become the replacement callback",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "retained old-resolution detail action cannot acknowledge replacement rows",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "an owned report acknowledgement survives a temporary covering page",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "block explicitly pins the initiating bearer",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "late block acknowledgement cannot become current-account success",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "late report cannot chain a block into a replacement account",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "late safety history is unavailable after account replacement",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "late unblock acknowledgement cannot become current-account success",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "loaded safety statuses withdraw when the account changes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "pending safety statuses cannot publish after A to B to A",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "report sheet discards late acknowledgement and never hides as B",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "retained duplicate submit callback sends one report only",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "retained submit callback cannot dispatch after A to B to A",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "thrown safety-status lookup stays recoverable",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "unblock explicitly pins the initiating bearer",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian arrow reaches the same single destination",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian compact overflow must be read before swipe advance",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian early focus swipe cannot advance",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian finger drag does not bounce fitted content",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian repeated arrow callbacks open once",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian swipe reaches the same single destination",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guided paths is the ordinary role-choice default",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker arrow reaches the same single destination",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker compact overflow must be read before swipe advance",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker early focus swipe cannot advance",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker finger drag does not bounce fitted content",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker repeated arrow callbacks open once",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker swipe reaches the same single destination",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "both role choices stay legible and tappable in the retained direction",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "changing selection cancels the stale focus guard",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "disposing focused role choice cancels its readiness deadline",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "reduced motion has no entrance or focus continuation delay",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "reduced-motion setting shows the chosen state immediately",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "revoked preview cannot advance when focus finishes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "role cards announce one clear button each",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "role entrance must finish before continuing",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "selected Seeker can continue with a light upward swipe",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "selected card grows continuously while the other recedes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "selected role expands; tapping it again restores both choices",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "stale continue callback cannot bypass a fresh focus animation",
+      "outcome": "success",
+      "skipped": false
+    }
+  ],
+  "after": [
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "SDK replacement prevents the second sequential history read",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "history withdraws on SDK A B A before AccountState binds",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "history withdraws on different SDK owner before AccountState binds",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "profile image fixture decodes completely offline",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "profile withdraws on SDK A B A before AccountState binds",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "name": "profile withdraws on different SDK owner before AccountState binds",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Guardian Profile and Settings keep the canonical paid role label and avatar semantics",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Profile account rows adapt to narrow large-text layouts",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Seeker Profile Unlocks word, arrow and padding open the same page once at 320.0/2.0",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Seeker Profile Unlocks word, arrow and padding open the same page once at 393.0/1.0",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Seeker Profile and Settings keep the canonical paid role label and avatar semantics",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Seeker and Guardian details wrap at narrow large-text sizes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "Seeker orders membership, compatibility, profile and about",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "inactive profile offers membership without a One avatar ring",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "ordinary Guardian Settings navigation Guardian follows the Seeker profile section hierarchy",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "ordinary Guardian Settings navigation Guardian opens the shared notification controls through Settings",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_membership_consistency_test.dart",
+      "name": "verified Seeker Basic Profile opens Seeker One comparison",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "Preview my profile opens the bounded read-only card with edge return and no Back header",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "covered own preview removes only its revoked exact route",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "no-client synthetic own preview survives a harmless theme update",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "ordinary own card keeps center photo paging read-only and edge returns to Profile",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "ordinary own preview cannot revive after owner A B A",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "ordinary own preview only uses the hydrated Seeker plan",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "ordinary own preview withdraws loaded photos on owner change",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_preview_test.dart",
+      "name": "own profile memory fixture decodes completely offline",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_breakdown_old_app_test.dart",
+      "name": "ordinary full unlock recovery never accepts earlier overall access",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_breakdown_old_app_test.dart",
+      "name": "real area rows show locked or unavailable without scores",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_breakdown_test.dart",
+      "name": "unified full reveal uses the held Plus entitlement",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_preview_test.dart",
+      "name": "Founder preview completes Compatibility Unlock locally",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_preview_test.dart",
+      "name": "earlier overall access never confirms a unified full unlock",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/profile_unlock_preview_test.dart",
+      "name": "ordinary accounts cannot obtain a fixture score",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "Now-Insights-Now cannot revive a saved notification action",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "covered detail action does not pretend the hidden row was opened",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "local fixture details never emit an ordinary read signal",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "opening A details emits A only, closing and tabs emit nothing",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "read rows emit no unread acknowledgement signal",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "retained callback cannot become the replacement callback",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "name": "retained old-resolution detail action cannot acknowledge replacement rows",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "an owned report acknowledgement survives a temporary covering page",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "block explicitly pins the initiating bearer",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "late block acknowledgement cannot become current-account success",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "late report cannot chain a block into a replacement account",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "late safety history is unavailable after account replacement",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "late unblock acknowledgement cannot become current-account success",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "loaded safety statuses withdraw when the account changes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "pending safety statuses cannot publish after A to B to A",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "report sheet discards late acknowledgement and never hides as B",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "retained duplicate submit callback sends one report only",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "retained submit callback cannot dispatch after A to B to A",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "thrown safety-status lookup stays recoverable",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/report_account_lifetime_test.dart",
+      "name": "unblock explicitly pins the initiating bearer",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian arrow reaches the same single destination",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian compact overflow must be read before swipe advance",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian early focus swipe cannot advance",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian finger drag does not bounce fitted content",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian repeated arrow callbacks open once",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guardian swipe reaches the same single destination",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Guided paths is the ordinary role-choice default",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker arrow reaches the same single destination",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker compact overflow must be read before swipe advance",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker early focus swipe cannot advance",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker finger drag does not bounce fitted content",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker repeated arrow callbacks open once",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "Seeker swipe reaches the same single destination",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "both role choices stay legible and tappable in the retained direction",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "changing selection cancels the stale focus guard",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "disposing focused role choice cancels its readiness deadline",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "reduced motion has no entrance or focus continuation delay",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "reduced-motion setting shows the chosen state immediately",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "revoked preview cannot advance when focus finishes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "role cards announce one clear button each",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "role entrance must finish before continuing",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "selected Seeker can continue with a light upward swipe",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "selected card grows continuously while the other recedes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "selected role expands; tapping it again restores both choices",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/role_selection_cards_test.dart",
+      "name": "stale continue callback cannot bypass a fresh focus animation",
+      "outcome": "success",
+      "skipped": false
+    }
+  ],
+  "case_count_before": 76,
+  "case_count_after": 76,
+  "exact_named_outcome_multiset_equal": true,
+  "declarations_before": {
+    "SOURCE/test/profile_history_sdk_lifetime_test.dart": 1,
+    "SOURCE/test/profile_membership_consistency_test.dart": 9,
+    "SOURCE/test/profile_preview_test.dart": 8,
+    "SOURCE/test/profile_unlock_breakdown_test.dart": 3,
+    "SOURCE/test/profile_unlock_preview_test.dart": 3,
+    "SOURCE/test/quiet_dashboard_notification_view_test.dart": 7,
+    "SOURCE/test/report_account_lifetime_test.dart": 11,
+    "SOURCE/test/role_selection_cards_test.dart": 18
+  },
+  "declarations_after": {
+    "SOURCE/test/profile_history_sdk_lifetime_test.dart": 1,
+    "SOURCE/test/profile_membership_consistency_test.dart": 9,
+    "SOURCE/test/profile_preview_test.dart": 8,
+    "SOURCE/test/profile_unlock_breakdown_test.dart": 1,
+    "SOURCE/test/profile_unlock_preview_test.dart": 3,
+    "SOURCE/test/quiet_dashboard_notification_view_test.dart": 7,
+    "SOURCE/test/report_account_lifetime_test.dart": 11,
+    "SOURCE/test/role_selection_cards_test.dart": 18,
+    "SOURCE/test/profile_unlock_breakdown_old_app_test.dart": 2
+  },
+  "count_method": "Actual Flutter JSON testStart/testDone ledger, excluding hidden lifecycle/loading events; textual declarations are a separate invariant. Includes dynamic loops and displayTest registration.",
+  "moved_and_retained_body_proof": {
+    "moved": [
+      {
+        "name": "real area rows show locked or unavailable without scores",
+        "sha256": "020e713af9cb436941f802129518355a897a0cb49567c6441af745c34ef79f12",
+        "bytes": 2170
+      },
+      {
+        "name": "ordinary full unlock recovery never accepts earlier overall access",
+        "sha256": "cd5200500cdacff899b6526f3925bdf835456c54f78f97d6c310f6b315aecf91",
+        "bytes": 1497
+      }
+    ],
+    "retained": {
+      "name": "unified full reveal uses the held Plus entitlement",
+      "sha256": "c28415cb80d8acbd7643501360b223afaf8397f68861b97cac0e769b05db059e",
+      "bytes": 384
+    },
+    "unchanged_originals": [
+      "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+      "SOURCE/test/profile_membership_consistency_test.dart",
+      "SOURCE/test/profile_preview_test.dart",
+      "SOURCE/test/profile_unlock_preview_test.dart",
+      "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+      "SOURCE/test/report_account_lifetime_test.dart",
+      "SOURCE/test/role_selection_cards_test.dart"
+    ]
+  },
+  "originals_byte_identical": [
+    "SOURCE/test/profile_history_sdk_lifetime_test.dart",
+    "SOURCE/test/profile_membership_consistency_test.dart",
+    "SOURCE/test/profile_preview_test.dart",
+    "SOURCE/test/profile_unlock_preview_test.dart",
+    "SOURCE/test/quiet_dashboard_notification_view_test.dart",
+    "SOURCE/test/report_account_lifetime_test.dart",
+    "SOURCE/test/role_selection_cards_test.dart"
+  ]
+}

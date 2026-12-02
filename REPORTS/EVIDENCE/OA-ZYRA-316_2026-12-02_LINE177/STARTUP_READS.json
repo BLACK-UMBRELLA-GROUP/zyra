@@ -1,0 +1,13 @@
+{
+  "approved_tool": "/Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py",
+  "start_pack_bytes": 23294,
+  "user_required_lessons_bytes": 27198,
+  "brief_bytes": 8475,
+  "map_read": "T slices heading and T11 exact row only; startup MAP bounded by tool",
+  "questions_read": [
+    254,
+    261,
+    262
+  ],
+  "note": "Initial start pack read before acceptance; count-only re-evaluation records exact output length. User explicitly required reading lessons before work."
+}

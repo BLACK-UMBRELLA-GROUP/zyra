@@ -1,0 +1,27 @@
+{
+  "changed_tests": [
+    "SOURCE/test/profile_unlock_breakdown_test.dart",
+    "SOURCE/test/profile_unlock_breakdown_old_app_test.dart"
+  ],
+  "actual_named_list_dependencies": [],
+  "searched_roots": [
+    ".github",
+    "SOURCE/test",
+    "SOURCE/tool",
+    "SOURCE/tools"
+  ],
+  "search_result": "No named imports/manifest/scope/shard/support lists refer to the eight source paths. Existing recursive discovery admits new same-folder _test.dart sibling.",
+  "workflow_shard_scope_support_unchanged": true,
+  "manual_full_required": false,
+  "reason": "No manifest, shard, scope, support or workflow change; line177 is not172/178/184.",
+  "selection_before": [
+    "test/profile_unlock_breakdown_test.dart"
+  ],
+  "selection_after": [
+    "test/profile_unlock_breakdown_old_app_test.dart",
+    "test/profile_unlock_breakdown_test.dart"
+  ],
+  "selected_case_count_before": 3,
+  "selected_case_count_after": 3,
+  "selection_delta": 0
+}

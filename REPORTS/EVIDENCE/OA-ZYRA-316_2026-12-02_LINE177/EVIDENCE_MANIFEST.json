@@ -1,0 +1,68 @@
+{
+  "line": 177,
+  "source_commit": "31c8d042e9820c165a040e8d33cab563814e0434",
+  "files": {
+    "BUILD.json": {
+      "bytes": 678,
+      "sha256": "bc0492591000d9b77cc491673b4ac3efaa0657494ec85f3aae7d7c841fed93f2"
+    },
+    "CASE_PROOF.json": {
+      "bytes": 33927,
+      "sha256": "0defbd88b9cfcea993f42d62098c531da5c2cfcd52ee5dc1cdfc6214b8e38dd4"
+    },
+    "CHECKS.json": {
+      "bytes": 1445,
+      "sha256": "d01b5a2ee9711d59948b31cc41bc8703ce933d24ce8ad2239bf76f4741fee79a"
+    },
+    "CLASSIFICATION.json": {
+      "bytes": 21459,
+      "sha256": "36addca2ca8800f5be3db1d88ecd9dcc121bc70aa0672afc22b665ea9b63c1ab"
+    },
+    "DISCOVERY.json": {
+      "bytes": 939,
+      "sha256": "8b4e438d3d6fc3f2f8f7769b24db1b6cfc253bb66426318a9fa1fd7f1c29a475"
+    },
+    "EVIDENCE_REVIEW.json": {
+      "bytes": 1034,
+      "sha256": "8cbc9ee905edd8f8646a3267a89bd08b53a89046dc26105e8c445eb9c3646a86"
+    },
+    "HOSTED_BASELINE.json": {
+      "bytes": 118814,
+      "sha256": "8e31403686d4c3a42111b420149d189f8dd6b9ab30fe0fb766286b46fb614573"
+    },
+    "HOSTED_REQUIRED.json": {
+      "bytes": 4186,
+      "sha256": "06f6606afb46f08ead8e15701293e3dd87e0e1ca0ff7e3397eafea8a7f12e3e9"
+    },
+    "INDEPENDENT_REVIEW.json": {
+      "bytes": 543,
+      "sha256": "a3007ade20cf7c4efa87d963530924159bdf3720e6974e1749bf1cc38c4fcc3b"
+    },
+    "PRESERVATION.json": {
+      "bytes": 1749,
+      "sha256": "0cf8f8695c982f3c598717378c3b87dfff3fc62649985e935cf6914bb7ca0c73"
+    },
+    "PUBLIC_CHECKS.json": {
+      "bytes": 1291,
+      "sha256": "add1726a40afd42f4bb651837ced14d63ebce62febccad515c0752c68a23c100"
+    },
+    "QUEUE_RECEIPT.json": {
+      "bytes": 464,
+      "sha256": "997dbc4cd97737adebe6cded7d255f26debdb12ca326ce26bd2a7ed5fc4c8a91"
+    },
+    "STARTUP_READS.json": {
+      "bytes": 510,
+      "sha256": "d6ee9249ec24e838fdcb1bcd6fce232238acceaa7a30b08b07a59535e4e4394e"
+    },
+    "TASK_NOTE_2026-12-02.md": {
+      "bytes": 3263,
+      "sha256": "1b6eeeef288b163eb7e43f49a69d384093d65e6724f44da1e0fc4856064dfacb"
+    },
+    "USAGE_CHECKPOINT.json": {
+      "bytes": 269,
+      "sha256": "e8416b664b7c799c2f5b71d2f3d9dba1be59a4a97b6b432c18da944309202a13"
+    }
+  },
+  "self_excluded": true,
+  "compiled_apps_or_source_copies": false
+}

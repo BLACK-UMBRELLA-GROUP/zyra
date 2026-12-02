@@ -1,0 +1,19 @@
+{
+  "line": 177,
+  "slice": "T11",
+  "status": "BUILT",
+  "accepted_head": "4172c68cdbe27ff6c81410f9f7ce73b316695eeb",
+  "source_commit": "31c8d042e9820c165a040e8d33cab563814e0434",
+  "source_tree": "e66b08dbc423031e3f459a4be1669f54f235f918",
+  "framework_version": "3.44.2",
+  "build_mode": "protected test-only separation; no app build",
+  "timestamp_utc": "2026-12-02T15:18:28.229421+00:00",
+  "live": false,
+  "changed_source_files": [
+    "SOURCE/test/profile_unlock_breakdown_test.dart",
+    "SOURCE/test/profile_unlock_breakdown_old_app_test.dart"
+  ],
+  "required_run": 46911798160,
+  "source_publication_required_jobs_green": true,
+  "evidence_commit": "this commit"
+}
