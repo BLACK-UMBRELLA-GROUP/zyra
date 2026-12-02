@@ -1,0 +1,25 @@
+{
+  "verdict": "PASS",
+  "before_source_commit": true,
+  "reviewer": "ci_research (read-only Codex subagent; not implementation author)",
+  "method": "Independent reconstruction of all3 exact partitions from git show7149c0d1, and independent parsing of both raw runner logs.",
+  "runtime_cases_before_after": [
+    63,
+    63
+  ],
+  "direct_declarations_before_after": [
+    46,
+    46
+  ],
+  "helper_registration_sites_before_after": [
+    7,
+    7
+  ],
+  "names_metadata_outcome_multiset_equal": true,
+  "five_untouched_originals_byte_identical": true,
+  "other_protected_paths_unchanged": 4173,
+  "private_fixture_boundary_preserved": true,
+  "preexisting_index_byte_identical_before_staging": true,
+  "manifest_change_required": false,
+  "findings": []
+}

@@ -1,0 +1,56 @@
+{
+  "latest_comparable": {
+    "run_id": 46882984662,
+    "commit": "7149c0d15ab7c444d4b71c50f42097894f0e8476",
+    "event": "push",
+    "ordinary_required_shards": "all completed success before T06 push; later report-only audit not used as gate",
+    "shards": [
+      {
+        "shard": 0,
+        "mode": "full",
+        "pass": 2720,
+        "skip": 71,
+        "fail": 0
+      },
+      {
+        "shard": 1,
+        "mode": "full",
+        "pass": 2910,
+        "skip": 139,
+        "fail": 0
+      },
+      {
+        "shard": 2,
+        "mode": "full",
+        "pass": 2746,
+        "skip": 41,
+        "fail": 0
+      }
+    ],
+    "pass": 8376,
+    "skip": 251,
+    "fail": 0,
+    "total": 8627,
+    "ordinary_suites": 657
+  },
+  "previous_comparable": {
+    "run_id": 46863744747,
+    "commit": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
+    "pass": 8376,
+    "skip": 251,
+    "fail": 0,
+    "total": 8627,
+    "ordinary_suites": 655
+  },
+  "T06_original_preimages_equal_previous_full_green": {
+    "SOURCE/test/guardianship_manager_phase1_test.dart": true,
+    "SOURCE/test/hidden_profiles_and_support_test.dart": true,
+    "SOURCE/test/identity_privacy_preview_boundary_test.dart": true,
+    "SOURCE/test/initial_signup_flow_recovery_test.dart": true,
+    "SOURCE/test/journey_busy_flags_test.dart": true,
+    "SOURCE/test/journey_pause_state_test.dart": true,
+    "SOURCE/test/known_person_code_matching_test.dart": true,
+    "SOURCE/test/legal_document_destinations_test.dart": true
+  },
+  "disclosure": "Source push selects6 T06 original/sibling suites (expected13 cases), while full dispatch runs all ordinary suites. Full totals compared only to full; exact local parity covers all63 cases. T04/T05 added2 suites with unchanged cases since c250; T06 adds3 suites with unchanged cases. Rendered-text audit drivers remain opt-in, excluded by existing ordinary workflow."
+}

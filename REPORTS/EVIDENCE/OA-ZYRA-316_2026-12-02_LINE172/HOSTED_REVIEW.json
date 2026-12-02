@@ -1,0 +1,27 @@
+{
+  "verdict": "PASS",
+  "reviewer": "ci_research (independent read-only hosted evidence review)",
+  "source_commit": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+  "required_push": {
+    "run": 46887286119,
+    "pass": 13,
+    "skip": 0,
+    "fail": 0,
+    "exact_head": true,
+    "mode": "selected"
+  },
+  "manual_full": {
+    "run": 46887352404,
+    "pass": 8376,
+    "skip": 251,
+    "fail": 0,
+    "total": 8627,
+    "case_delta": 0,
+    "exact_head": true,
+    "all_three_mode_full": true
+  },
+  "raw_log_hashes_match_receipts": true,
+  "suite_scope_disclosed": true,
+  "report_only_audits_not_gate": true,
+  "findings": []
+}

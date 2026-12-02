@@ -1,0 +1,27 @@
+{
+  "line": 172,
+  "slice": "T06",
+  "authority": "OA-ZYRA-316 / DOC-ZYRA-0549",
+  "accepted_baseline": {
+    "accepted_utc": "2026-12-02T12:46:01.124671+00:00",
+    "head": "7149c0d15ab7c444d4b71c50f42097894f0e8476",
+    "disk_free": 16952348672,
+    "start_pack_bytes": 24457,
+    "scope": [
+      "SOURCE/test/guardianship_manager_phase1_test.dart",
+      "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "SOURCE/test/journey_busy_flags_test.dart",
+      "SOURCE/test/journey_pause_state_test.dart",
+      "SOURCE/test/known_person_code_matching_test.dart",
+      "SOURCE/test/legal_document_destinations_test.dart"
+    ]
+  },
+  "source_commit": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+  "flutter_version": "3.44.2",
+  "build_mode": "test-only; no app build",
+  "timestamp_utc": "2026-12-02T12:58:25.880182+00:00",
+  "live": false,
+  "design_or_app_bytes_changed": false
+}

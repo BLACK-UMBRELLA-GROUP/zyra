@@ -1,0 +1,14 @@
+{
+  "root": {
+    "timestamp": "2026-12-02T13:25:03.691Z",
+    "usage": {
+      "input_tokens": 12800655,
+      "cached_input_tokens": 12505600,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 50832,
+      "reasoning_output_tokens": 20204,
+      "total_tokens": 12851487
+    }
+  },
+  "scope": "Count-only root checkpoint; helper usage separate; includes cached input. Not final all-agent usage."
+}

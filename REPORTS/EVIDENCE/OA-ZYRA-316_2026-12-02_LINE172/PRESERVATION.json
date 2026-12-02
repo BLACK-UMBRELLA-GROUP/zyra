@@ -1,0 +1,39 @@
+{
+  "protected": {
+    "checked": 4173,
+    "changed": [],
+    "manifest_sha256": "ec78973d5544c5c9ad1cef4c624fb7e172426eb19020305146acd5b18821700d"
+  },
+  "prior_evidence": {
+    "checked": 26614,
+    "changed": [],
+    "manifest_sha256": "c65021cd2738bba770a0ddf3e89fadcaff8df3143719d5841bef076ab777f4b8"
+  },
+  "golden_capture": {
+    "checked": 3516,
+    "changed": [],
+    "manifest_sha256": "0717b7b7e9837d714495b7c0cf5131e32c254c9a4b82ae207c6df4416954bdfb"
+  },
+  "ignored_evidence": {
+    "checked": 22408,
+    "changed": [],
+    "manifest_sha256": "4adacbdd8ec53c7ee9f713f18c229e79af1bfdefc3be5a5fe4f2550e0ddfa016"
+  },
+  "foreign_dirty": {
+    "checked": 748,
+    "changed": [],
+    "manifest_sha256": "b99ef7f3c61b279eab8a710539c380890ed399d3cbc93d66c270847df9a53ccd"
+  },
+  "preexisting_index": {
+    "byte_identical": true,
+    "sha256": "9cb54d15ba678d02f40758336aba5a93cfddb3970e7fa508e7c51d275e2cd28d"
+  },
+  "supplemental_ignored_source_evidence": {
+    "provenance": "Inherited pre-task line170 source/build evidence hash manifest, independently rechecked by171; checked after focused tests with no captures enabled. Not a new pre-test snapshot.",
+    "manifest_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/supplemental_intake.json",
+    "manifest_sha256": "917741af4d7c9a0034b82df8a5d79ece67d19952e487213ac6a0dc98d8f3a10a",
+    "checked": 14112,
+    "changed": []
+  },
+  "checked_utc": "2026-12-02T12:55:40.863541+00:00"
+}

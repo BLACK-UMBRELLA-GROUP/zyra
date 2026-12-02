@@ -1,0 +1,70 @@
+[
+  {
+    "original": "SOURCE/test/guardianship_manager_phase1_test.dart",
+    "sibling": "SOURCE/test/guardianship_manager_phase1_old_app_test.dart",
+    "before_sha256": "ee7dcca25f606ec268c792b545c9302606ec5199d48385195604aa01cccd064e",
+    "after_original_sha256": "5128afe993d55e72dc100c5407b26ffe5effcf0bc5ed7760bc22d07ca5c1bb9e",
+    "after_sibling_sha256": "302d142502212e58d8437e97c0b4f7c80844a725476c612fbca84ff098bd920b",
+    "blocks": [
+      {
+        "destination": "sibling",
+        "bytes": 10425,
+        "sha256": "279b3ad75a2b91c995fd3522858ea4c5f7d05a0bebb0cfd6bd049de631ab3979"
+      },
+      {
+        "destination": "original",
+        "bytes": 654,
+        "sha256": "45decfc92728d4782fa9be611925c201fd7525eb3c8153280ce7a65675c7ffb0"
+      }
+    ],
+    "exact_body_partition": true,
+    "fixture_handling": "Original fixture/setup block moves once with its dependent old cases; retained source assertions do not use it. No copied or exposed fixture."
+  },
+  {
+    "original": "SOURCE/test/journey_busy_flags_test.dart",
+    "sibling": "SOURCE/test/journey_busy_flags_old_app_test.dart",
+    "before_sha256": "f113cc879d4912eb7ae30b04948025437eecdd1831a0bbc60682447cce3a7192",
+    "after_original_sha256": "fef27ce79008ac071daf313c5d6aee4e1b3e1bd3ace7fbe33178dfe8067cb109",
+    "after_sibling_sha256": "a4a6a6fb0b22f8b6138b455bf1f45af655408a9f9a15238987ef6081751e050c",
+    "blocks": [
+      {
+        "destination": "original",
+        "bytes": 324,
+        "sha256": "c2965e298e252586d054db37fb93a15ebea59cadf715e211ca99825398b4fde0"
+      },
+      {
+        "destination": "sibling",
+        "bytes": 319,
+        "sha256": "9df44212583e6e603318588390fbaaa3cc43922ecd7135b908d9233971bfbd7e"
+      }
+    ],
+    "exact_body_partition": true,
+    "fixture_handling": "Two independent unit/source cases with no setup or shared fixture."
+  },
+  {
+    "original": "SOURCE/test/known_person_code_matching_test.dart",
+    "sibling": "SOURCE/test/known_person_code_matching_old_app_test.dart",
+    "before_sha256": "5482500688dcf01f5e4550863fca5ac24c9144ccdf2f592ad67e21690b8a080e",
+    "after_original_sha256": "65f72941b04594b744c4fb2793fcd22b1ec6b74e3e0d7575759073c3c408b0ca",
+    "after_sibling_sha256": "42fc13d1d3f37316b20df5d32b4347be116823548b4b2ec555e95e8051b5ccae",
+    "blocks": [
+      {
+        "destination": "sibling",
+        "bytes": 2784,
+        "sha256": "19b597e6615c9b7a6b15c640edf8c50ade27dd23d0584c571a0852885bed5fee"
+      },
+      {
+        "destination": "original",
+        "bytes": 998,
+        "sha256": "24e812ee590f3b2064db46a6e67a7af6cec0b2404743bb8c9cc1f0791b568f82"
+      },
+      {
+        "destination": "sibling",
+        "bytes": 317,
+        "sha256": "a5099d626cfc595f2f1b65a8d1e6e32f7bfe1ef03d795759194be84effc3d0ec"
+      }
+    ],
+    "exact_body_partition": true,
+    "fixture_handling": "Original fixture/setup block moves once with its dependent old cases; retained source assertions do not use it. No copied or exposed fixture."
+  }
+]

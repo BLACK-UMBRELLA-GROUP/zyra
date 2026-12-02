@@ -1,0 +1,30 @@
+{
+  "before_ordinary_suites": 657,
+  "after_ordinary_suites": 660,
+  "added": [
+    "test/guardianship_manager_phase1_old_app_test.dart",
+    "test/journey_busy_flags_old_app_test.dart",
+    "test/known_person_code_matching_old_app_test.dart"
+  ],
+  "removed": [],
+  "retained_existing_opt_in_exclusions": [
+    "test/zyra_clearer_text_contrast_430_test.dart",
+    "test/zyra_clearer_text_contrast_large_375_test.dart",
+    "test/zyra_clearer_text_contrast_large_430_test.dart",
+    "test/zyra_clearer_text_contrast_test.dart"
+  ],
+  "precise_list_edits": [],
+  "automatic_selector": {
+    "mode": "selected",
+    "tests": [
+      "test/guardianship_manager_phase1_old_app_test.dart",
+      "test/guardianship_manager_phase1_test.dart",
+      "test/journey_busy_flags_old_app_test.dart",
+      "test/journey_busy_flags_test.dart",
+      "test/known_person_code_matching_old_app_test.dart",
+      "test/known_person_code_matching_test.dart"
+    ]
+  },
+  "selected_case_count": 13,
+  "full_case_count_expected": 8627
+}

@@ -1,0 +1,85 @@
+{
+  "verdict": "PASS",
+  "run_id": 46887352404,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46887352404",
+  "commit": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+  "event": "workflow_dispatch",
+  "workflow": "zyra-ci.yml existing, bare workflow_dispatch; no inputs",
+  "required_scope": "Select Flutter tests and all3 ordinary Flutter checks; report-only text audits remain continue-on-error and are not a T gate",
+  "required_jobs": [
+    {
+      "name": "Select Flutter tests",
+      "id": 143481910408,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Flutter checks (shard 0)",
+      "id": 143482021729,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Flutter checks (shard 1)",
+      "id": 143482021802,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Flutter checks (shard 2)",
+      "id": 143482021818,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "shards": [
+    {
+      "shard": 0,
+      "job_id": 143482021729,
+      "status": "completed",
+      "conclusion": "success",
+      "mode": "full",
+      "pass": 2694,
+      "skip": 71,
+      "fail": 0,
+      "log_sha256": "ed8ec142c45fae77bcd9974b84776933b2f7a7ae97759c9c4f1d7de1b68f83b2"
+    },
+    {
+      "shard": 1,
+      "job_id": 143482021802,
+      "status": "completed",
+      "conclusion": "success",
+      "mode": "full",
+      "pass": 2884,
+      "skip": 139,
+      "fail": 0,
+      "log_sha256": "2116467a2532b9869592337df6f20d576fecf3e91266e6519eb48a7f668a0f55"
+    },
+    {
+      "shard": 2,
+      "job_id": 143482021818,
+      "status": "completed",
+      "conclusion": "success",
+      "mode": "full",
+      "pass": 2798,
+      "skip": 41,
+      "fail": 0,
+      "log_sha256": "86a72e1b6bf8afb8753b9a393f735573193f82e4ff9402bb800e08420868e53c"
+    }
+  ],
+  "pass": 8376,
+  "skip": 251,
+  "fail": 0,
+  "total": 8627,
+  "baseline_run_id": 46882984662,
+  "baseline_commit": "7149c0d15ab7c444d4b71c50f42097894f0e8476",
+  "baseline_total": 8627,
+  "case_delta": 0,
+  "ordinary_suites_before_after": [
+    657,
+    660
+  ],
+  "scope_difference": "Only3 added sibling suites; all prior ordinary suites retained. Existing4 rendered-text corpus drivers excluded in both full runs. File partition changes per-shard distributions, not total cases. No new workflow, scope, manifest or shared test support edits.",
+  "failed_full_runs": 0,
+  "failed_connectivity_attempts": 0
+}

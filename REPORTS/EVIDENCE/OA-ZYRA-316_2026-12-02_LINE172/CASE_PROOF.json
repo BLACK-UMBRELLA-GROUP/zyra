@@ -1,0 +1,1288 @@
+{
+  "baseline_commit": "7149c0d15ab7c444d4b71c50f42097894f0e8476",
+  "baseline": [
+    {
+      "file": "test/guardianship_manager_phase1_test.dart",
+      "name": "Guardian keeps one Add flow in the top-right plus",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "hidden-profile summaries persist locally and unhide removes them",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "demo reporting completes locally without a Supabase client",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_test.dart",
+      "name": "empty Add a Guardian group is vertically centred",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_test.dart",
+      "name": "compact 200 percent Guardian empty retains shared styling and top Add",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_test.dart",
+      "name": "confirmed empty Seekers uses the shared prompt at normal size",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_test.dart",
+      "name": "confirmed empty Seekers uses the shared prompt at compact200 size",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_test.dart",
+      "name": "unavailable Seekers roster remains an error instead of an empty prompt",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_test.dart",
+      "name": "Main is first in a vertical uncapped roster with no movement",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_test.dart",
+      "name": "new comparison family is present and corrected hint is pinned",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "toggle fixture reporting delegates hide without account writes",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "Connections Block Hana expands inline and requires confirmation",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "Hidden Profiles shows identity and confirms local unhide",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "Hidden Profiles does not describe a failed read as empty",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "confirmed Hidden empty uses a bounded plain state at normal size",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "confirmed Hidden empty uses a bounded plain state at compact200 size",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "stale account read cannot publish a hidden-profile result",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "support address, mailto and one-line responsive contract are current",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "Seeker completed name persists before gender and survives widget restart",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "protected identity privacy policy FAQ and Back stay local 393px",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "Seeker cannot advance until secure save readback completes",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "failed save stays on current question with an honest retry message",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "Guardian restores each saved question and first name",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "Guardian first answer survives restart at date of birth",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "Founder preview intro and first answer do not touch draft storage",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_busy_flags_test.dart",
+      "name": "OA-ZYRA-204 maps the server busy signal onto each match id",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_busy_flags_test.dart",
+      "name": "OA-ZYRA-204 keeps the honest busy-card copy in Activity",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "protected identity privacy policy FAQ and Back stay local 320px200%",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "ordinary identity privacy summary remains a real ordinary destination",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "preview privacy mode and callback replacements deny rather than fall through",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "saved privacy push and Back cannot affect a covering route or disposed owner",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "same-mode replacement owner cannot revive a mounted privacy page",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "developer revocation ABA permanently withdraws the nested privacy route",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "parent preview mode cannot become ordinary consent or borrow a replacement skip",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/known_person_code_matching_test.dart",
+      "name": "known-person code confirms identity then sends Consider",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine a request locks the Journey but keeps its Active slot",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine agreeing settles a neutral mutual Pause and frees Active capacity",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine continuation request keeps both sides locked until A decides",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine resuming is also mutual",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine the requester cannot answer their own request",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine a stale second action is rejected by the phase rule",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "developer matrix every listed scenario resolves without inventing production data",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "developer matrix deadline and capacity edge states remain locked",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface requester waits while responder receives equal choices",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/known_person_code_matching_test.dart",
+      "name": "staged RPC keeps known-person matching behind every hard gate",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/known_person_code_matching_test.dart",
+      "name": "Browse action mode exposes the dedicated ZYRA Code route",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface paused-cap conflict blocks Pause but not Continue",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Seeker privacyPolicy normal summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface mutual Pause and resume decision remain visibly distinct",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface expired deadline states no automatic outcome",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface male and female Seekers receive the same decision contract",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Seeker privacyPolicy compact 200% summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Seeker terms normal summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Seeker terms compact 200% summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Guardian privacyPolicy normal summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Guardian privacyPolicy compact 200% summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Guardian terms normal summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Guardian terms compact 200% summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "privacy summary states provider sign-in and build telemetry boundary",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "saved document Help callback cannot navigate under a covering route",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "identity privacy summary scrolls at 100%",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "identity privacy summary scrolls at 200%",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "disposed legal and summary callbacks cannot reopen a route",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    }
+  ],
+  "final": [
+    {
+      "file": "test/guardianship_manager_phase1_test.dart",
+      "name": "new comparison family is present and corrected hint is pinned",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "Guardian keeps one Add flow in the top-right plus",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "hidden-profile summaries persist locally and unhide removes them",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "demo reporting completes locally without a Supabase client",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "empty Add a Guardian group is vertically centred",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "compact 200 percent Guardian empty retains shared styling and top Add",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "confirmed empty Seekers uses the shared prompt at normal size",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "confirmed empty Seekers uses the shared prompt at compact200 size",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "unavailable Seekers roster remains an error instead of an empty prompt",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "Main is first in a vertical uncapped roster with no movement",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "protected identity privacy policy FAQ and Back stay local 393px",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "toggle fixture reporting delegates hide without account writes",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "Seeker completed name persists before gender and survives widget restart",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "Connections Block Hana expands inline and requires confirmation",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "Hidden Profiles shows identity and confirms local unhide",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_busy_flags_test.dart",
+      "name": "OA-ZYRA-204 maps the server busy signal onto each match id",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "Hidden Profiles does not describe a failed read as empty",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "confirmed Hidden empty uses a bounded plain state at normal size",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "confirmed Hidden empty uses a bounded plain state at compact200 size",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "stale account read cannot publish a hidden-profile result",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/hidden_profiles_and_support_test.dart",
+      "name": "support address, mailto and one-line responsive contract are current",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "Seeker cannot advance until secure save readback completes",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "failed save stays on current question with an honest retry message",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_busy_flags_old_app_test.dart",
+      "name": "OA-ZYRA-204 keeps the honest busy-card copy in Activity",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "Guardian restores each saved question and first name",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "protected identity privacy policy FAQ and Back stay local 320px200%",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "Guardian first answer survives restart at date of birth",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/initial_signup_flow_recovery_test.dart",
+      "name": "Founder preview intro and first answer do not touch draft storage",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/known_person_code_matching_test.dart",
+      "name": "staged RPC keeps known-person matching behind every hard gate",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "ordinary identity privacy summary remains a real ordinary destination",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "preview privacy mode and callback replacements deny rather than fall through",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "saved privacy push and Back cannot affect a covering route or disposed owner",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "same-mode replacement owner cannot revive a mounted privacy page",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "developer revocation ABA permanently withdraws the nested privacy route",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine a request locks the Journey but keeps its Active slot",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine agreeing settles a neutral mutual Pause and frees Active capacity",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine continuation request keeps both sides locked until A decides",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine resuming is also mutual",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine the requester cannot answer their own request",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine a stale second action is rejected by the phase rule",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "developer matrix every listed scenario resolves without inventing production data",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "developer matrix deadline and capacity edge states remain locked",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface requester waits while responder receives equal choices",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/identity_privacy_preview_boundary_test.dart",
+      "name": "parent preview mode cannot become ordinary consent or borrow a replacement skip",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/known_person_code_matching_old_app_test.dart",
+      "name": "known-person code confirms identity then sends Consider",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface paused-cap conflict blocks Pause but not Continue",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Seeker privacyPolicy normal summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface mutual Pause and resume decision remain visibly distinct",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface expired deadline states no automatic outcome",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface male and female Seekers receive the same decision contract",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/known_person_code_matching_old_app_test.dart",
+      "name": "Browse action mode exposes the dedicated ZYRA Code route",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Seeker privacyPolicy compact 200% summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Seeker terms normal summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Seeker terms compact 200% summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Guardian privacyPolicy normal summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Guardian privacyPolicy compact 200% summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Guardian terms normal summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "Guardian terms compact 200% summary/document/Help/back",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "privacy summary states provider sign-in and build telemetry boundary",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "saved document Help callback cannot navigate under a covering route",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "identity privacy summary scrolls at 100%",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "identity privacy summary scrolls at 200%",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/legal_document_destinations_test.dart",
+      "name": "disposed legal and summary callbacks cannot reopen a route",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    }
+  ],
+  "baseline_completion": {
+    "success": true,
+    "type": "done",
+    "time": 16272
+  },
+  "final_completion": {
+    "success": true,
+    "type": "done",
+    "time": 8577
+  },
+  "same_case_name_outcome_metadata_multiset": true,
+  "direct_declarations_before": 46,
+  "direct_declarations_after": 46,
+  "helper_registration_sites_before": 7,
+  "helper_registration_sites_after": 7,
+  "case_count_before": 63,
+  "case_count_after": 63,
+  "pass_before": 63,
+  "pass_after": 63,
+  "skip_before": 0,
+  "skip_after": 0
+}

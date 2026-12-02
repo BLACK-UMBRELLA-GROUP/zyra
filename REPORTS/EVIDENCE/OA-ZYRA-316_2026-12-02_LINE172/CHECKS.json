@@ -1,0 +1,64 @@
+{
+  "protected_driver_check": {
+    "sdk": "3.44.2",
+    "pins": 5,
+    "execDenial": "PASS",
+    "nestedExecDenial": "PASS"
+  },
+  "focused_baseline": {
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --machine <8 originals>",
+    "pass": 63,
+    "fail": 0,
+    "skip": 0
+  },
+  "focused_final": {
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --machine <8 originals +3 siblings>",
+    "pass": 63,
+    "fail": 0,
+    "skip": 0
+  },
+  "analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "exit": 0,
+    "result": "Analyzing SOURCE...                                             \nNo issues found! (ran in 9.7s)"
+  },
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,517 lines in 697 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,529 lines in 700 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "source_public_check": {
+    "files": 6,
+    "hits": 0,
+    "exit": 0
+  },
+  "source_secret_checks": {
+    "candidate_stdin_exit": 0,
+    "candidate_findings": 0,
+    "outgoing_origin_main_to_HEAD_findings": 0,
+    "after_source_push_findings": 0
+  },
+  "public_A_F": {
+    "A": "scoped source and outgoing clear",
+    "B": "owned files clear",
+    "C": "none",
+    "D": "none",
+    "E": "neutral",
+    "F": "none: behavior/run method unchanged"
+  },
+  "ci_lists_changed": [],
+  "manual_full_required": "line172 sixth-slice checkpoint; existing workflow_dispatch, no inputs and no workflow change",
+  "new_whole_app_local_gate": false,
+  "capture_generation_enabled": false,
+  "hosted_required": "PASS: HOSTED_REQUIRED.json",
+  "hosted_full": "PASS: HOSTED_FULL.json,8627total,delta0",
+  "evidence_public": {
+    "owned_hits": 0,
+    "inherited_queue_hit": {
+      "line": 169,
+      "kind": "money",
+      "review": "Existing queue line169 bytes unchanged by exact line172-only edit proof; whole staged queue excluded from publication."
+    }
+  },
+  "evidence_secret": {
+    "findings": 0,
+    "exit": 0
+  }
+}

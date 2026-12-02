@@ -1,0 +1,16 @@
+{
+  "verdict": "PASS",
+  "reviewer": "classify_b (independent read-only evidence audit)",
+  "case_records_matched": 126,
+  "classifications": {
+    "PLANNED": 12,
+    "OLD ONLY": 21,
+    "MIXED": 30
+  },
+  "moved_old_only": 10,
+  "exact_partition_digests_match": true,
+  "five_originals_byte_identical": true,
+  "foreign_index_entries_preserved": true,
+  "scope": "CASE_PROOF/CLASSIFICATION/MOVE_PROOF/PRESERVATION before hosted receipts; final hosted receipt audit separately recorded.",
+  "findings": []
+}

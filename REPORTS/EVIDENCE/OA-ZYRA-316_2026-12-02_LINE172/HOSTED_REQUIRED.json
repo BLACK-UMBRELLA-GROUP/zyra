@@ -1,0 +1,184 @@
+{
+  "run_id": 46887286119,
+  "commit": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46887286119",
+  "event": "push",
+  "required_jobs": [
+    {
+      "name": "Select Flutter tests",
+      "id": 143481663049,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Flutter checks (shard 0)",
+      "id": 143481960385,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "mode": "selected",
+  "selection": {
+    "mode": "selected",
+    "tests": [
+      "test/guardianship_manager_phase1_old_app_test.dart",
+      "test/guardianship_manager_phase1_test.dart",
+      "test/journey_busy_flags_old_app_test.dart",
+      "test/journey_busy_flags_test.dart",
+      "test/known_person_code_matching_old_app_test.dart",
+      "test/known_person_code_matching_test.dart"
+    ]
+  },
+  "pass": 13,
+  "skip": 0,
+  "fail": 0,
+  "expected_cases": [
+    {
+      "file": "test/guardianship_manager_phase1_test.dart",
+      "name": "new comparison family is present and corrected hint is pinned",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "Guardian keeps one Add flow in the top-right plus",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "empty Add a Guardian group is vertically centred",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "compact 200 percent Guardian empty retains shared styling and top Add",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "confirmed empty Seekers uses the shared prompt at normal size",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "confirmed empty Seekers uses the shared prompt at compact200 size",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "unavailable Seekers roster remains an error instead of an empty prompt",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/guardianship_manager_phase1_old_app_test.dart",
+      "name": "Main is first in a vertical uncapped roster with no movement",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_busy_flags_test.dart",
+      "name": "OA-ZYRA-204 maps the server busy signal onto each match id",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/journey_busy_flags_old_app_test.dart",
+      "name": "OA-ZYRA-204 keeps the honest busy-card copy in Activity",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/known_person_code_matching_test.dart",
+      "name": "staged RPC keeps known-person matching behind every hard gate",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/known_person_code_matching_old_app_test.dart",
+      "name": "known-person code confirms identity then sends Consider",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    },
+    {
+      "file": "test/known_person_code_matching_old_app_test.dart",
+      "name": "Browse action mode exposes the dedicated ZYRA Code route",
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false
+    }
+  ],
+  "console_names_observed": [
+    "new comparison family is present and corrected hint is pinned",
+    "Guardian keeps one Add flow in the top-right plus",
+    "empty Add a Guardian group is vertically centred",
+    "compact 200 percent Guardian empty retains shared styling and top Add",
+    "confirmed empty Seekers uses the shared prompt at normal size",
+    "confirmed empty Seekers uses the shared prompt at compact200 size",
+    "unavailable Seekers roster remains an error instead of an empty prompt",
+    "Main is first in a vertical uncapped roster with no movement",
+    "OA-ZYRA-204 maps the server busy signal onto each match id",
+    "known-person code confirms identity then sends Consider",
+    "Browse action mode exposes the dedicated ZYRA Code route"
+  ],
+  "console_names_observed_count": 11,
+  "baseline_same_case_scope": 13,
+  "comparison": "All13case definitions are exact disjoint partitions of unchanged T06 preimages in known full-green baselines. Full baseline contains8627 cases; selected source push covers only13. Raw local machine logs prove exact13case names/metadata/outcomes. Console may omit fast intermediate names.",
+  "log_sha256": "dd119fc491ddcabb60cfeb87f5323aeca8612203e2111ff0875a3322b1766629"
+}

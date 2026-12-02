@@ -1,0 +1,47 @@
+{
+  "protected": {
+    "checked": 4173,
+    "changed": []
+  },
+  "prior_evidence": {
+    "checked": 26614,
+    "changed": []
+  },
+  "golden_capture": {
+    "checked": 3516,
+    "changed": []
+  },
+  "ignored_evidence": {
+    "checked": 22408,
+    "changed": []
+  },
+  "foreign_dirty": {
+    "checked": 747,
+    "changed": []
+  },
+  "foreign_index_preserved": true,
+  "foreign_staged_paths": 506,
+  "source_worktree_clean": true,
+  "lib_files_exact": 400,
+  "dart_lib_files_exact": 398,
+  "test_pngs_exact": 3061,
+  "new_test_pngs": [],
+  "supplemental_ignored_source_evidence": {
+    "provenance": "Inherited pre-task line170 source/build evidence hash manifest, independently rechecked by171; checked after focused tests with no captures enabled. Not a new pre-test snapshot.",
+    "manifest_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-170-t04/work/supplemental_intake.json",
+    "manifest_sha256": "917741af4d7c9a0034b82df8a5d79ece67d19952e487213ac6a0dc98d8f3a10a",
+    "checked": 14112,
+    "changed": []
+  },
+  "verified_utc": "2026-12-02T13:24:04.358663+00:00",
+  "queue172_edit_proof": {
+    "before_sha256": "1455e11a921fb05c1fea57e8e6877809dbfc2b2695636ac03178f42a5e6b2726",
+    "after_sha256": "15534ac14f00903fbaa89f5744403f6d0a9a80f40d5cbce0c7246947ad760c0a",
+    "old_row_sha256": "f148cd3e342c5e672e64f1700c564272973668a2cac49d12c4f475d50314e735",
+    "new_row_sha256": "e6a7544bb501518fa03331279e0478fb36dea2837e09721e4c4a0d4b81d10d5d",
+    "only_line172_status_receipt_and_live_tag_changed": true,
+    "all_other_bytes_exact": true,
+    "preexisting_staged_queue_entry_excluded_from_publication": true
+  },
+  "verified_queue_utc": "2026-12-02T13:25:12.484549+00:00"
+}

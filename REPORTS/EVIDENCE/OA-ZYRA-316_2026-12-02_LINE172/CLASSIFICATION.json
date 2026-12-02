@@ -1,0 +1,622 @@
+{
+  "authority": [
+    "Shakeel GO",
+    "OA-ZYRA-316",
+    "DOC-ZYRA-0549 live rules1-11",
+    "line160 T06 named section",
+    "Q254/Q261/Q262 answered"
+  ],
+  "files": {
+    "guardianship_manager_phase1": {
+      "disposition": "MOVE 7 OLD ONLY; retain 1 inseparable MIXED source case (rule3/Q254)",
+      "fixtures_moved_once": [
+        "mainGuardian",
+        "additionalGuardian",
+        "manager",
+        "binding initialization",
+        "setUp",
+        "tearDown"
+      ],
+      "dependency": "GuardianshipManagerView and WaliSeekersScreen remain old. Source case checks old SeekerGuardianPage plus retained ZyraWaliLinkService hints; no fixture dependency in retained case.",
+      "counts": {
+        "OLD ONLY": 7,
+        "MIXED": 1
+      },
+      "moved_old_only": 7,
+      "runtime_cases": 8,
+      "mixed_split": 0
+    },
+    "hidden_profiles_and_support": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE (rule11/Q261/Q262)",
+      "shared_names": [
+        "demo",
+        "setUp",
+        "tearDown",
+        "hiddenWidgetTest",
+        "_settleUntil",
+        "_completeHiddenOperation",
+        "_disposeAndRehomeHiddenQueue",
+        "_hiddenRecords"
+      ],
+      "dependency": "Old HiddenProfilesScreen/report sheet; retained hidden-store persistence and account-state assertions. Mixed support text case asserts planned HelpSupportScreen and old report source; keep together. Seven helper registrations expand to eight runtime cases.",
+      "counts": {
+        "PLANNED": 1,
+        "MIXED": 5,
+        "OLD ONLY": 4
+      },
+      "moved_old_only": 0,
+      "runtime_cases": 10,
+      "mixed_split": 0
+    },
+    "identity_privacy_preview_boundary": {
+      "disposition": "RETAIN 1 PLANNED and 7 inseparable MIXED cases (rule3); no OLD ONLY case",
+      "shared_names": [
+        "_app",
+        "_tap",
+        "_noOrdinary",
+        "_capture",
+        "_NoNetwork",
+        "network",
+        "nativeCalls",
+        "nativeChannels",
+        "setUpAll",
+        "setUp",
+        "tearDown"
+      ],
+      "dependency": "Both identity classes and HelpSupportScreen already import current planned libraries. Negative PrivacyAndDataScreen/LegalDocumentScreen/SafetyCaseStatusScreen absence checks remain in six preview cases. Ordinary summary exercises planned identity-to-old privacy route. Capture define not enabled.",
+      "counts": {
+        "MIXED": 7,
+        "PLANNED": 1
+      },
+      "moved_old_only": 0,
+      "runtime_cases": 8,
+      "mixed_split": 0
+    },
+    "initial_signup_flow_recovery": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE (rule11); keep 5 MIXED repository/old-host integrations under rule3",
+      "shared_names": [
+        "store",
+        "repository",
+        "show",
+        "flushPersistence",
+        "setUp",
+        "tearDown",
+        "existing imported FakeSignupStore"
+      ],
+      "dependency": "All six still mount old OnboardingFlow or WaliOnboardingFlow. Five directly assert retained repository/store persistence/readback/failure/isolation. Guardian question restoration only asserts old UI. Founder-labelled last case still mounts old OnboardingFlow(devPreview:true), not a planned host. Four internal Guardian iterations remain one case.",
+      "counts": {
+        "MIXED": 5,
+        "OLD ONLY": 1
+      },
+      "moved_old_only": 0,
+      "runtime_cases": 6,
+      "mixed_split": 0
+    },
+    "journey_busy_flags": {
+      "disposition": "MOVE 1 OLD ONLY source case; retain 1 PLANNED/SHARED service case",
+      "fixtures_moved_once": [],
+      "dependency": "Independent old connections_screen.dart text check moves; shared ZyraJourneyService.busyFlagsFromRows contract stays.",
+      "counts": {
+        "PLANNED": 1,
+        "OLD ONLY": 1
+      },
+      "moved_old_only": 1,
+      "runtime_cases": 2,
+      "mixed_split": 0
+    },
+    "journey_pause_state": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE (rule11)",
+      "shared_names": [
+        "a",
+        "b",
+        "now"
+      ],
+      "dependency": "Eight retained state/policy/scenario cases use shared data retained by planned shell/fixtures. Five widget cases mount actual old buildZyraPauseDecisionTestSurface. Main-local a/b/now shared by both; do not expose/copy. Male/female body loop remains one runtime case.",
+      "counts": {
+        "PLANNED": 8,
+        "OLD ONLY": 5
+      },
+      "moved_old_only": 0,
+      "runtime_cases": 13,
+      "mixed_split": 0
+    },
+    "known_person_code_matching": {
+      "disposition": "MOVE 2 OLD ONLY; retain 1 PLANNED/SHARED staged SQL case",
+      "fixtures_moved_once": [
+        "binding initialization",
+        "setUp",
+        "tearDown",
+        "developer authorization",
+        "preview client",
+        "AppState fixture",
+        "platform channel mock",
+        "theme reset"
+      ],
+      "dependency": "Old FindByZyraCodeScreen widget and old HomeShell source route checks move. Retained staged SQL File/expect case has no dependency on any moved widget setup state.",
+      "counts": {
+        "OLD ONLY": 2,
+        "PLANNED": 1
+      },
+      "moved_old_only": 2,
+      "runtime_cases": 3,
+      "mixed_split": 0
+    },
+    "legal_document_destinations": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE (rule11); retain 12 inseparable MIXED route/callback cases (rule3)",
+      "shared_names": [
+        "_app",
+        "_reveal",
+        "_NoNetwork",
+        "oldHttp",
+        "network",
+        "requests",
+        "native",
+        "nativeCalls",
+        "setUpAll",
+        "setUp",
+        "tearDown",
+        "tearDownAll"
+      ],
+      "dependency": "Old PrivacyAndDataScreen/LegalDocumentScreen route to planned HelpSupportScreen or are reached from planned IdentityVerificationPrivacyScreen. Old-only privacy summary renders ordinary UI (telemetry flag is its expected-copy input). Shared private offline harness with mixed cases prevents moving that case. Loop declarations expand to eight document cases and two identity cases.",
+      "counts": {
+        "MIXED": 12,
+        "OLD ONLY": 1
+      },
+      "moved_old_only": 0,
+      "runtime_cases": 13,
+      "mixed_split": 0
+    }
+  },
+  "cases": [
+    {
+      "original": "SOURCE/test/guardianship_manager_phase1_test.dart",
+      "name": "Guardian keeps one Add flow in the top-right plus",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/guardianship_manager_phase1_old_app_test.dart",
+      "moved": true
+    },
+    {
+      "original": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "name": "hidden-profile summaries persist locally and unhide removes them",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "name": "demo reporting completes locally without a Supabase client",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/guardianship_manager_phase1_test.dart",
+      "name": "empty Add a Guardian group is vertically centred",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/guardianship_manager_phase1_old_app_test.dart",
+      "moved": true
+    },
+    {
+      "original": "SOURCE/test/guardianship_manager_phase1_test.dart",
+      "name": "compact 200 percent Guardian empty retains shared styling and top Add",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/guardianship_manager_phase1_old_app_test.dart",
+      "moved": true
+    },
+    {
+      "original": "SOURCE/test/guardianship_manager_phase1_test.dart",
+      "name": "confirmed empty Seekers uses the shared prompt at normal size",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/guardianship_manager_phase1_old_app_test.dart",
+      "moved": true
+    },
+    {
+      "original": "SOURCE/test/guardianship_manager_phase1_test.dart",
+      "name": "confirmed empty Seekers uses the shared prompt at compact200 size",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/guardianship_manager_phase1_old_app_test.dart",
+      "moved": true
+    },
+    {
+      "original": "SOURCE/test/guardianship_manager_phase1_test.dart",
+      "name": "unavailable Seekers roster remains an error instead of an empty prompt",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/guardianship_manager_phase1_old_app_test.dart",
+      "moved": true
+    },
+    {
+      "original": "SOURCE/test/guardianship_manager_phase1_test.dart",
+      "name": "Main is first in a vertical uncapped roster with no movement",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/guardianship_manager_phase1_old_app_test.dart",
+      "moved": true
+    },
+    {
+      "original": "SOURCE/test/guardianship_manager_phase1_test.dart",
+      "name": "new comparison family is present and corrected hint is pinned",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/guardianship_manager_phase1_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "name": "toggle fixture reporting delegates hide without account writes",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "name": "Connections Block Hana expands inline and requires confirmation",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "name": "Hidden Profiles shows identity and confirms local unhide",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "name": "Hidden Profiles does not describe a failed read as empty",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "name": "confirmed Hidden empty uses a bounded plain state at normal size",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "name": "confirmed Hidden empty uses a bounded plain state at compact200 size",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "name": "stale account read cannot publish a hidden-profile result",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "name": "support address, mailto and one-line responsive contract are current",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/hidden_profiles_and_support_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "name": "Seeker completed name persists before gender and survives widget restart",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "name": "protected identity privacy policy FAQ and Back stay local 393px",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "name": "Seeker cannot advance until secure save readback completes",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "name": "failed save stays on current question with an honest retry message",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "name": "Guardian restores each saved question and first name",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "name": "Guardian first answer survives restart at date of birth",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "name": "Founder preview intro and first answer do not touch draft storage",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/initial_signup_flow_recovery_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_busy_flags_test.dart",
+      "name": "OA-ZYRA-204 maps the server busy signal onto each match id",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/journey_busy_flags_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_busy_flags_test.dart",
+      "name": "OA-ZYRA-204 keeps the honest busy-card copy in Activity",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/journey_busy_flags_old_app_test.dart",
+      "moved": true
+    },
+    {
+      "original": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "name": "protected identity privacy policy FAQ and Back stay local 320px200%",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "name": "ordinary identity privacy summary remains a real ordinary destination",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "name": "preview privacy mode and callback replacements deny rather than fall through",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "name": "saved privacy push and Back cannot affect a covering route or disposed owner",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "name": "same-mode replacement owner cannot revive a mounted privacy page",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "name": "developer revocation ABA permanently withdraws the nested privacy route",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "name": "parent preview mode cannot become ordinary consent or borrow a replacement skip",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/identity_privacy_preview_boundary_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/known_person_code_matching_test.dart",
+      "name": "known-person code confirms identity then sends Consider",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/known_person_code_matching_old_app_test.dart",
+      "moved": true
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine a request locks the Journey but keeps its Active slot",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine agreeing settles a neutral mutual Pause and frees Active capacity",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine continuation request keeps both sides locked until A decides",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine resuming is also mutual",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine the requester cannot answer their own request",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision state machine a stale second action is rejected by the phase rule",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "developer matrix every listed scenario resolves without inventing production data",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "developer matrix deadline and capacity edge states remain locked",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface requester waits while responder receives equal choices",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/known_person_code_matching_test.dart",
+      "name": "staged RPC keeps known-person matching behind every hard gate",
+      "classification": "PLANNED",
+      "destination": "SOURCE/test/known_person_code_matching_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/known_person_code_matching_test.dart",
+      "name": "Browse action mode exposes the dedicated ZYRA Code route",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/known_person_code_matching_old_app_test.dart",
+      "moved": true
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface paused-cap conflict blocks Pause but not Continue",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "Seeker privacyPolicy normal summary/document/Help/back",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface mutual Pause and resume decision remain visibly distinct",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface expired deadline states no automatic outcome",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/journey_pause_state_test.dart",
+      "name": "shared Pause decision surface male and female Seekers receive the same decision contract",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/journey_pause_state_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "Seeker privacyPolicy compact 200% summary/document/Help/back",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "Seeker terms normal summary/document/Help/back",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "Seeker terms compact 200% summary/document/Help/back",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "Guardian privacyPolicy normal summary/document/Help/back",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "Guardian privacyPolicy compact 200% summary/document/Help/back",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "Guardian terms normal summary/document/Help/back",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "Guardian terms compact 200% summary/document/Help/back",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "privacy summary states provider sign-in and build telemetry boundary",
+      "classification": "OLD ONLY",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "saved document Help callback cannot navigate under a covering route",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "identity privacy summary scrolls at 100%",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "identity privacy summary scrolls at 200%",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    },
+    {
+      "original": "SOURCE/test/legal_document_destinations_test.dart",
+      "name": "disposed legal and summary callbacks cannot reopen a route",
+      "classification": "MIXED",
+      "destination": "SOURCE/test/legal_document_destinations_test.dart",
+      "moved": false
+    }
+  ],
+  "totals": {
+    "OLD ONLY": 21,
+    "PLANNED": 12,
+    "MIXED": 30
+  },
+  "old_only_moved": 10,
+  "whole_file_old_only": [],
+  "new_questions": [],
+  "follow_up": "Unmoved old/mixed dependencies remain for OA-ZYRA-316 R lines after route cutover; no next line started."
+}
