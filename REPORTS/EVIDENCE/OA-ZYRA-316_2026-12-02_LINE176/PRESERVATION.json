@@ -1,0 +1,45 @@
+{
+  "protected": {
+    "checked": 2439,
+    "changed": [
+      "SOURCE/test/paid_only_promotions_test.dart"
+    ],
+    "manifest_sha256": "f1867d4b667fc105b9b6f42eb53c81b72575c9f908dde6f10ff4ce2d3befb4c5"
+  },
+  "lib": {
+    "checked": 400,
+    "changed": [],
+    "manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5"
+  },
+  "prior_evidence": {
+    "checked": 26841,
+    "changed": [],
+    "manifest_sha256": "63ad67a4c09594f8f108d7dc56163549182dc1b1c28fdf59084f24be3af794fe"
+  },
+  "source_build_evidence": {
+    "checked": 16751,
+    "changed": [],
+    "manifest_sha256": "d98f0ec88d1cff4a3dc3c8435d2ac93f2a48dd72008cdeef442cff93f57cedaf"
+  },
+  "golden_capture": {
+    "checked": 11349,
+    "changed": [],
+    "manifest_sha256": "64074d8d2145b0e4e29ad858d13ed1b7eeb386d34a7c415473bb6ac4e55dadd1"
+  },
+  "foreign_dirty": {
+    "checked": 771,
+    "changed": [],
+    "manifest_sha256": "a72c436d990dfe05e56634ae3ac18f559617d3cdc5fd816d59da070a49b3e8da"
+  },
+  "accepted_head": "796e85bad1d478fd5f21a91338c0e07c1182ad24",
+  "accepted_utc": "2026-12-02T14:46:56.003249+00:00",
+  "foreign_index_preserved": true,
+  "initial_staged_path_count": 506,
+  "initial_status_entries": 825,
+  "source_dirty_at_acceptance": [],
+  "index_before_sha256": "007080e1a1c7d3e6f19a4580ed61912ec3bfbe305669f2f960ee3b08de03628d",
+  "snapshot_scope": "All tracked SOURCE/.github files; all400lib files; prior REPORTS/EVIDENCE and APPROVED/*/BUILT; SOURCE/build text,JSON,log andimages excluding compiled/native/caches; existing foreign dirty file contents; preexisting images in those evidence/test roots. No source copies.",
+  "checked_utc": "2026-12-02T14:59:42.925435+00:00",
+  "new_lib_files": [],
+  "missing_lib_files": []
+}

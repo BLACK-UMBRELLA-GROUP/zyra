@@ -1,0 +1,170 @@
+{
+  "files": {
+    "one_journey_current_presentation_test.dart": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rule": 11,
+      "helpers": [
+        "_mount",
+        "_app",
+        "main-local font and hit-test hooks"
+      ],
+      "old_target": "GuardianSeekerRosterView;R06;resolverKEEP",
+      "case_counts": {
+        "PLANNED": 40,
+        "OLD ONLY": 1
+      },
+      "exceptions": [
+        "ordinary Guardian roster decoration is unchanged; isolated canvas is explicit"
+      ],
+      "before_sha256": "e40a7366cd5ab323d407a486b7d0568e5d9048c08b3740b5e9a96fc8f798a0fb",
+      "after_sha256": "e40a7366cd5ab323d407a486b7d0568e5d9048c08b3740b5e9a96fc8f798a0fb"
+    },
+    "one_journey_guardian_details_polish_test.dart": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rule": 11,
+      "helpers": [
+        "_mount",
+        "_key",
+        "_NoNetwork",
+        "main-local network/auth/font hooks",
+        "_page",
+        "_body",
+        "_swipe"
+      ],
+      "old_target": "SeekerWaliTab,R04;SeekerGuardianPage,C1",
+      "case_counts": {
+        "PLANNED": 13,
+        "OLD ONLY": 2
+      },
+      "exceptions": [
+        "ordinary supplied Guardian records retain real metadata",
+        "ordinary supplied Guardian records retain real metadata and null truth"
+      ],
+      "before_sha256": "01c70881271b7b5bfee4d48442e6c6c5c824a6e8983053fadb88a9365747a37f",
+      "after_sha256": "01c70881271b7b5bfee4d48442e6c6c5c824a6e8983053fadb88a9365747a37f"
+    },
+    "one_journey_resume_checkpoint_test.dart": {
+      "disposition": "RETAINED MIXED NEGATIVE ASSERTION",
+      "rule": 3,
+      "reason": "plannedpeerrestoration proves oldSeekerGuardianPageabsent;keep exactnegative assertion/import;plannedBio/photo/Help/compatibilitylibrariesremaincurrent",
+      "case_counts": {
+        "PLANNED": 54,
+        "MIXED": 1
+      },
+      "exceptions": [
+        "restored peer Guardians never becomes own management"
+      ],
+      "before_sha256": "0f6a065f3ff86d0fabd1ab5186d53efa7a1309d2ce03596f526064215cf0ce13",
+      "after_sha256": "0f6a065f3ff86d0fabd1ab5186d53efa7a1309d2ce03596f526064215cf0ce13"
+    },
+    "one_journey_timeline_test.dart": {
+      "disposition": "RETAINED MIXED VOCABULARY CONTRACT",
+      "rule": 3,
+      "reason": "onecasecomparescurrentmilestones/draftentrywith legacyjourney_timeline_screen.dartvocabulary;splitwouldchange declarationcount",
+      "case_counts": {
+        "PLANNED": 20,
+        "MIXED": 1
+      },
+      "exceptions": [
+        "one exact existing17-event vocabulary, no private-event expansion"
+      ],
+      "before_sha256": "d4c818ef619e17c3d79e4400da7aa422fae0c6b309ba2c0ff82cfc1c02608e0f",
+      "after_sha256": "d4c818ef619e17c3d79e4400da7aa422fae0c6b309ba2c0ff82cfc1c02608e0f"
+    },
+    "option_retirement_test.dart": {
+      "disposition": "RETAINED MIXED SOURCE CONTRACT",
+      "rule": 3,
+      "reason": "onecaseprovesoldroutershellsexistandplannedIvoryreturncue;globalretirementscanplanned",
+      "case_counts": {
+        "PLANNED": 1,
+        "MIXED": 1
+      },
+      "exceptions": [
+        "retirement preserves member destinations and locked Ivory return cue"
+      ],
+      "before_sha256": "4345806421a0716059b5260573e93e75b72fabb1140da72accfac908208b1ab4",
+      "after_sha256": "4345806421a0716059b5260573e93e75b72fabb1140da72accfac908208b1ab4"
+    },
+    "paid_only_membership_catalog_test.dart": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rule": 11,
+      "helpers": [
+        "main-local ZyraText font-stub setUp/tearDown",
+        "width x scale registration loop"
+      ],
+      "old_target": "UpgradeScreen,CompatibilityUnlockStoreContent,R13;waliPagesForMembership,R02",
+      "mixed_reason": "upgrade_screen.dart+profile_unlock_screen.dart,R12andretainedunlockserviceinoneassertioncontract",
+      "case_counts": {
+        "PLANNED": 5,
+        "OLD ONLY": 5,
+        "MIXED": 1
+      },
+      "exceptions": [
+        "Guardian Basic keeps Network visible as a locked destination",
+        "membership information fits 320.0 at text scale 1.0",
+        "membership information fits 320.0 at text scale 2.0",
+        "membership information fits 390.0 at text scale 1.0",
+        "membership information fits 390.0 at text scale 2.0",
+        "membership screen cannot activate trial, mock purchase or downgrade"
+      ],
+      "before_sha256": "410f4d906b3c269c42be4e5f59f1ae49459d78707895998e5f13abbc28507aa9",
+      "after_sha256": "410f4d906b3c269c42be4e5f59f1ae49459d78707895998e5f13abbc28507aa9"
+    },
+    "paid_only_promotions_test.dart": {
+      "disposition": "1 OLD ONLY CASE MOVED UNCHANGED",
+      "new_sibling": "SOURCE/test/paid_only_promotions_old_app_test.dart",
+      "rule": 2,
+      "old_target": "zyraBrowseLimitReached,R04",
+      "setup_identity": "Retainednow/engine/surfaceandallhooksbyteexact;movedpurecaseusesnone;no fixturecopy ornewinterface",
+      "case_counts": {
+        "PLANNED": 4,
+        "OLD ONLY": 1
+      },
+      "exceptions": [
+        "ZYRA One browsing is unlimited and Seeker Basic stops at 25"
+      ],
+      "before_sha256": "a963727dd5c46af17ea3f4128922701ea3ef9508412a399d54d8ac4169b631f1",
+      "after_sha256": "000916a6cf70726f98b0017caaa87913f77487bcf415061ec9cf56ea671ac2d3"
+    },
+    "profile_action_subtitle_removal_test.dart": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rule": 11,
+      "helpers": [
+        "protected x compact single declaration",
+        "_mount",
+        "_scrollable",
+        "_reveal",
+        "_expectRemovedCopy",
+        "_capture",
+        "_actions",
+        "_removed",
+        "_NoNetwork",
+        "main-local lifecycle/hooks"
+      ],
+      "old_target": "ProfileScreen,R02",
+      "case_counts": {
+        "PLANNED": 2,
+        "OLD ONLY": 2
+      },
+      "exceptions": [
+        "ordinary Profile keeps clean actions 393px",
+        "ordinary Profile keeps clean actions 320px200%"
+      ],
+      "before_sha256": "390e4d52710b1c792470380a9cf04b07c8d1af0202cac84d559bbafc00c1807b",
+      "after_sha256": "390e4d52710b1c792470380a9cf04b07c8d1af0202cac84d559bbafc00c1807b"
+    }
+  },
+  "planned": 139,
+  "old_only": 11,
+  "mixed_dependency_contracts": 4,
+  "old_moved": 1,
+  "old_remaining_rule11": 10,
+  "mixed_split": 0,
+  "whole_file_old_only": [],
+  "questions": [],
+  "all_case_names": "CASE_PROOF.json",
+  "current_old_declarations_verified": true,
+  "planned_E1_E6_libraries_retained": true,
+  "no_new_questions_for_approved_patterns": true,
+  "later_R_work": "R02/R04/R06/R12/R13andC1rehostorreviewremainingoldfixturesandnegative/sourcecontracts;thisline retiresnothing"
+}

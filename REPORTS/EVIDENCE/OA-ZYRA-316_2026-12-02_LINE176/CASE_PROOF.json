@@ -1,0 +1,2391 @@
+{
+  "totals": {
+    "before": 154,
+    "after": 154,
+    "pass": 154,
+    "fail": 0,
+    "skip": 0,
+    "declarations_before": 89,
+    "declarations_after": 89
+  },
+  "per_file_before": {
+    "one_journey_resume_checkpoint_test.dart": 55,
+    "one_journey_timeline_test.dart": 21,
+    "one_journey_guardian_details_polish_test.dart": 15,
+    "one_journey_current_presentation_test.dart": 41,
+    "option_retirement_test.dart": 2,
+    "paid_only_membership_catalog_test.dart": 11,
+    "paid_only_promotions_test.dart": 5,
+    "profile_action_subtitle_removal_test.dart": 4
+  },
+  "per_file_after": {
+    "one_journey_timeline_test.dart": 21,
+    "one_journey_current_presentation_test.dart": 41,
+    "one_journey_resume_checkpoint_test.dart": 55,
+    "one_journey_guardian_details_polish_test.dart": 15,
+    "option_retirement_test.dart": 2,
+    "paid_only_membership_catalog_test.dart": 11,
+    "paid_only_promotions_test.dart": 4,
+    "paid_only_promotions_old_app_test.dart": 1,
+    "profile_action_subtitle_removal_test.dart": 4
+  },
+  "declarations_before": {
+    "one_journey_current_presentation_test.dart": 16,
+    "one_journey_guardian_details_polish_test.dart": 9,
+    "one_journey_resume_checkpoint_test.dart": 28,
+    "one_journey_timeline_test.dart": 20,
+    "option_retirement_test.dart": 2,
+    "paid_only_membership_catalog_test.dart": 8,
+    "paid_only_promotions_test.dart": 5,
+    "profile_action_subtitle_removal_test.dart": 1
+  },
+  "declarations_after": {
+    "one_journey_current_presentation_test.dart": 16,
+    "one_journey_guardian_details_polish_test.dart": 9,
+    "one_journey_resume_checkpoint_test.dart": 28,
+    "one_journey_timeline_test.dart": 20,
+    "option_retirement_test.dart": 2,
+    "paid_only_membership_catalog_test.dart": 8,
+    "paid_only_promotions_test.dart": 4,
+    "profile_action_subtitle_removal_test.dart": 1,
+    "paid_only_promotions_old_app_test.dart": 1
+  },
+  "classification_counts": {
+    "PLANNED": 139,
+    "MIXED": 4,
+    "OLD ONLY": 11
+  },
+  "moved_exact_block_sha256": "58195df0b501fcda0d7905398473aab9ab88aa68f57aa878013dd6db73e21bee",
+  "retained_original_equals_only_authorized_cut": true,
+  "unchanged_originals": [
+    "SOURCE/test/one_journey_current_presentation_test.dart",
+    "SOURCE/test/one_journey_guardian_details_polish_test.dart",
+    "SOURCE/test/one_journey_resume_checkpoint_test.dart",
+    "SOURCE/test/one_journey_timeline_test.dart",
+    "SOURCE/test/option_retirement_test.dart",
+    "SOURCE/test/paid_only_membership_catalog_test.dart",
+    "SOURCE/test/profile_action_subtitle_removal_test.dart"
+  ],
+  "baseline_cases": [
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh shell resumes seeker tab 0 from its captured value",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "three immutable attempts project chronological metadata without consent carry-forward",
+      "result": "success",
+      "skipped": false,
+      "line": 226,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh shell resumes seeker tab 1 from its captured value",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "current history toggle changes only draft-guardian-yusuf consent",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "portraitCard bounded Browse at 1.0 is local and deliberate",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh shell resumes seeker tab 2 from its captured value",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "fixture relationship and linked date survive Main reassignment with clear dots",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "attempt headings retain each Journey and only explicit score doors",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "one exact existing17-event vocabulary, no private-event expansion",
+      "result": "success",
+      "skipped": false,
+      "line": 318,
+      "classification": "MIXED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "normal draft uses proven progress and never invents dates or answers",
+      "result": "success",
+      "skipped": false,
+      "line": 360,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "review gallery is explicit, fixed, chronological and immutable",
+      "result": "success",
+      "skipped": false,
+      "line": 405,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "all canonical positions use the same eight-stage map",
+      "result": "success",
+      "skipped": false,
+      "line": 434,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "pending mutual milestones are not recorded until confirmation",
+      "result": "success",
+      "skipped": false,
+      "line": 443,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "empty loading and unavailable stay distinct with local retry",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "standalone ready empty Timeline centers its LOCK 22 gold-ring state at normal size",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "standalone ready empty Timeline centers its LOCK 22 gold-ring state at compact200 size",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "embedded empty Timeline keeps its inline owner layout",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "portraitCard bounded Browse at 1.4 is local and deliberate",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "pending or current-stage facts do not become standalone empty Timelines",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh shell resumes seeker tab 3 from its captured value",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "standard title and explicit context use existing typography",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "locked answers cannot paint supplied hidden answer payload",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "three exact attempts and per-Guardian consent remain independent",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "revealed phase answer opens interactively, same canonical question",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "compatibility door needs both admitted view and caller callback",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "portraitCard bounded Browse at 2.0 is local and deliberate",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "pending confirmation calls only provided local callbacks and busy is inert",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current Portrait rejects network photo input",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh shell resumes seeker tab 4 from its captured value",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "ordinary Guardian roster decoration is unchanged; isolated canvas is explicit",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "all planned rows are available and small double text can scroll safely",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "request section 0 survives a fresh shell",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "all8 position states have one current marker and exact road",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "date formatting preserves supplied calendar components",
+      "result": "success",
+      "skipped": false,
+      "line": 778,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "Basic chat remains denied for draft-guardian-hassan including a Main promotion",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "all sixteen original local stock portraits load offline",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current Browse gallery does not invoke Journey actions",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "optional real-Poppins Timeline visual evidence",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "request section 1 survives a fresh shell",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Connections uses current linked PageView and segmented motion",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current Connections cards share one expansion and photo metrics (reduced true)",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "request section 2 survives a fresh shell",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current Connections cards share one expansion and photo metrics (reduced false)",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "standalone Introductions survives a fresh shell independently",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile preserves LOCK 21 copy and callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "Basic chat remains denied for draft-guardian-yusuf including a Main promotion",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Past request checkpoint stays on Requests without remapping to Introductions",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile preserves LOCK 21 copy and callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Profile Unlocks word, row and chevron share one action and retain balances at 393.0/1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Profile Unlocks word, row and chevron share one action and retain balances at 320.0/2.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "long absence resets location but retains all three Journeys",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile chevrons use one size and tone at 393.0/1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile chevrons use one size and tone at 320.0/2.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile chevrons use one size and tone at 393.0/1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "Guardian details and real controls stay reachable at 1.0x text",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile chevrons use one size and tone at 320.0/2.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Profile Unlocks unknown and zero balances stay distinct and accessible",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile name stays complete above Switch at 440.0/1.0/Adam Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile name stays complete above Switch at 430.0/1.0/Muhammad Ibrahim",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile name stays complete above Switch at 393.0/1.0/Abdulrahman Muhammad Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile name stays complete above Switch at 320.0/2.0/Abdulrahman Muhammad Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile name stays complete above Switch at 320.0/2.0/ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "Guardian details and real controls stay reachable at 2.0x text",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile name stays complete above Switch at 440.0/1.0/Adam Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile name stays complete above Switch at 430.0/1.0/Muhammad Ibrahim",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile name stays complete above Switch at 393.0/1.0/Abdulrahman Muhammad Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile name stays complete above Switch at 320.0/2.0/Abdulrahman Muhammad Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile name stays complete above Switch at 320.0/2.0/ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "completed read-only Journey paths retain their exact subject",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Settings keeps the actual category and row wording",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "option_retirement_test.dart",
+      "name": "active runtime has no retired app-comparison implementation",
+      "result": "success",
+      "skipped": false,
+      "line": 6,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "option_retirement_test.dart",
+      "name": "retirement preserves member destinations and locked Ivory return cue",
+      "result": "success",
+      "skipped": false,
+      "line": 28,
+      "classification": "MIXED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "retained Guardian card actions refuse tab before writes",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Settings keeps the actual category and row wording",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "hidden inspection resumes with read-only parent ownership",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "hidden-origin checkpoint refuses no-longer-hidden profile inspection",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "retained Guardian card actions refuse revocation before writes",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Membership has Current controls and four separate plan sections",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current salam_exchange arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current compatibility_reveal arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current wali_gate arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current phase_1 arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "hidden-origin checkpoint refuses blocked profile inspection",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current phase_2 arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current phase_3 arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current family_stage arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current conversation arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "retained Guardian card actions refuse ABA before writes",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes an informational overview without inventing a detail",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current Journey frame pages without completing a stage",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "retained Guardian card actions refuse account generation before writes",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker discards a retired recovery detail when resuming Sign-in and security",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "LOCK44 resumes visibility and drops retired discovery detail",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "public catalog restores Basic joining fees without activating access",
+      "result": "success",
+      "skipped": false,
+      "line": 17,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "canonical role labels preserve every stored plan identifier",
+      "result": "success",
+      "skipped": false,
+      "line": 70,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "Guardian Basic keeps Network visible as a locked destination",
+      "result": "success",
+      "skipped": false,
+      "line": 112,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "Seeker One, Guardian One and Family stay monthly-only",
+      "result": "success",
+      "skipped": false,
+      "line": 127,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "Basic Help preserves role boundaries and never calls joining free",
+      "result": "success",
+      "skipped": false,
+      "line": 160,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "one full compatibility product uses former Plus prices and no checkout",
+      "result": "success",
+      "skipped": false,
+      "line": 181,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "LOCK44 resumes privateMode and drops retired discovery detail",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "removed Guardian cannot receive a retained card write",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational appLock/appLock with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_promotions_test.dart",
+      "name": "commercial products cannot be offered for any entry or role",
+      "result": "success",
+      "skipped": false,
+      "line": 36,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_promotions_test.dart",
+      "name": "retired value moments and developer requests cannot queue a sale",
+      "result": "success",
+      "skipped": false,
+      "line": 73,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_promotions_test.dart",
+      "name": "old commercial history is discarded while notification opt-out survives",
+      "result": "success",
+      "skipped": false,
+      "line": 98,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_promotions_test.dart",
+      "name": "notification education remains available without a commercial offer",
+      "result": "success",
+      "skipped": false,
+      "line": 128,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_promotions_test.dart",
+      "name": "ZYRA One browsing is unlimited and Seeker Basic stops at 25",
+      "result": "success",
+      "skipped": false,
+      "line": 141,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational advanced/deleteAccount with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "protected Guardian polish never changes ordinary account state",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational advanced/resetProfile with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "ordinary supplied Guardian records retain real metadata",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational hiddenProfiles/hiddenProfiles with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "ordinary supplied Guardian records retain real metadata and null truth",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational notificationSettings/notifications with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "membership information fits 320.0 at text scale 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational feedback/feedback with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "membership information fits 320.0 at text scale 2.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational privacyData/privacyPolicy with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "membership information fits 390.0 at text scale 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "membership information fits 390.0 at text scale 2.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational privacyData/terms with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "membership screen cannot activate trial, mock purchase or downgrade",
+      "result": "success",
+      "skipped": false,
+      "line": 334,
+      "classification": "MIXED"
+    },
+    {
+      "file": "profile_action_subtitle_removal_test.dart",
+      "name": "protected Profile keeps clean actions 393px",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker recreates Help without retaining its old query or callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "profile_action_subtitle_removal_test.dart",
+      "name": "protected Profile keeps clean actions 320px200%",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker long return drops informational destinations and subjects",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "profile_action_subtitle_removal_test.dart",
+      "name": "ordinary Profile keeps clean actions 393px",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes an informational overview without inventing a detail",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "profile_action_subtitle_removal_test.dart",
+      "name": "ordinary Profile keeps clean actions 320px200%",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "OLD ONLY"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian discards a retired recovery detail when resuming Sign-in and security",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational appLock/appLock with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational advanced/deleteAccount with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational advanced/resetProfile with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational notificationSettings/notifications with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational feedback/feedback with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational privacyData/privacyPolicy with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational privacyData/terms with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian recreates Help without retaining its old query or callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian long return drops informational destinations and subjects",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "unsafe informational IDs parents roles and siblings collapse safely",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes only a fresh EditProfile hub, not private editor state",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "unsafe editors camera and confirmations collapse safely",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh Seeker owner restores Photos without borrowing its old editor",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh Guardian owner restores Photos without borrowing its old editor",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "long Guardian return resets navigation to My ZYRA",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "a checkpoint for a different role is ignored, not borrowed",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Browse restores history and gallery on first prepared frame",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "legacy photo checkpoints open Browse details without remapping",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Details-first gallery resumes without shifting actual photo ordinals",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "restored gallery pages require known IDs and bounded ordinals",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "LOCK41 profile leaf resumes on the shared details page",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh generic page restores the exact scrolled position",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "restored peer Guardians never becomes own management",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "MIXED"
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh denial rejects retained actions and publications",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "classification": "PLANNED"
+    }
+  ],
+  "final_cases": [
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "three immutable attempts project chronological metadata without consent carry-forward",
+      "result": "success",
+      "skipped": false,
+      "line": 226
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "portraitCard bounded Browse at 1.0 is local and deliberate",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh shell resumes seeker tab 0 from its captured value",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh shell resumes seeker tab 1 from its captured value",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "portraitCard bounded Browse at 1.4 is local and deliberate",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "current history toggle changes only draft-guardian-yusuf consent",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "attempt headings retain each Journey and only explicit score doors",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "one exact existing17-event vocabulary, no private-event expansion",
+      "result": "success",
+      "skipped": false,
+      "line": 318
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "normal draft uses proven progress and never invents dates or answers",
+      "result": "success",
+      "skipped": false,
+      "line": 360
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "review gallery is explicit, fixed, chronological and immutable",
+      "result": "success",
+      "skipped": false,
+      "line": 405
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "all canonical positions use the same eight-stage map",
+      "result": "success",
+      "skipped": false,
+      "line": 434
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "portraitCard bounded Browse at 2.0 is local and deliberate",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "pending mutual milestones are not recorded until confirmation",
+      "result": "success",
+      "skipped": false,
+      "line": 443
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current Portrait rejects network photo input",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "empty loading and unavailable stay distinct with local retry",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh shell resumes seeker tab 2 from its captured value",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "standalone ready empty Timeline centers its LOCK 22 gold-ring state at normal size",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "ordinary Guardian roster decoration is unchanged; isolated canvas is explicit",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "standalone ready empty Timeline centers its LOCK 22 gold-ring state at compact200 size",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "embedded empty Timeline keeps its inline owner layout",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "pending or current-stage facts do not become standalone empty Timelines",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "standard title and explicit context use existing typography",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "locked answers cannot paint supplied hidden answer payload",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh shell resumes seeker tab 3 from its captured value",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "revealed phase answer opens interactively, same canonical question",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "all sixteen original local stock portraits load offline",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "compatibility door needs both admitted view and caller callback",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "fixture relationship and linked date survive Main reassignment with clear dots",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current Browse gallery does not invoke Journey actions",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "pending confirmation calls only provided local callbacks and busy is inert",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "all planned rows are available and small double text can scroll safely",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh shell resumes seeker tab 4 from its captured value",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Connections uses current linked PageView and segmented motion",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current Connections cards share one expansion and photo metrics (reduced true)",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "all8 position states have one current marker and exact road",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "date formatting preserves supplied calendar components",
+      "result": "success",
+      "skipped": false,
+      "line": 778
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current Connections cards share one expansion and photo metrics (reduced false)",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "three exact attempts and per-Guardian consent remain independent",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "request section 0 survives a fresh shell",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_timeline_test.dart",
+      "name": "optional real-Poppins Timeline visual evidence",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile preserves LOCK 21 copy and callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "request section 1 survives a fresh shell",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile preserves LOCK 21 copy and callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Profile Unlocks word, row and chevron share one action and retain balances at 393.0/1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "request section 2 survives a fresh shell",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Profile Unlocks word, row and chevron share one action and retain balances at 320.0/2.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "Basic chat remains denied for draft-guardian-hassan including a Main promotion",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile chevrons use one size and tone at 393.0/1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile chevrons use one size and tone at 320.0/2.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "standalone Introductions survives a fresh shell independently",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile chevrons use one size and tone at 393.0/1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile chevrons use one size and tone at 320.0/2.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Past request checkpoint stays on Requests without remapping to Introductions",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Profile Unlocks unknown and zero balances stay distinct and accessible",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile name stays complete above Switch at 440.0/1.0/Adam Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile name stays complete above Switch at 430.0/1.0/Muhammad Ibrahim",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile name stays complete above Switch at 393.0/1.0/Abdulrahman Muhammad Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile name stays complete above Switch at 320.0/2.0/Abdulrahman Muhammad Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "long absence resets location but retains all three Journeys",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Profile name stays complete above Switch at 320.0/2.0/ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "Basic chat remains denied for draft-guardian-yusuf including a Main promotion",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile name stays complete above Switch at 440.0/1.0/Adam Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile name stays complete above Switch at 430.0/1.0/Muhammad Ibrahim",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile name stays complete above Switch at 393.0/1.0/Abdulrahman Muhammad Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile name stays complete above Switch at 320.0/2.0/Abdulrahman Muhammad Khan",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Profile name stays complete above Switch at 320.0/2.0/ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Seeker Settings keeps the actual category and row wording",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Guardian Settings keeps the actual category and row wording",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "Guardian details and real controls stay reachable at 1.0x text",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "option_retirement_test.dart",
+      "name": "active runtime has no retired app-comparison implementation",
+      "result": "success",
+      "skipped": false,
+      "line": 6
+    },
+    {
+      "file": "option_retirement_test.dart",
+      "name": "retirement preserves member destinations and locked Ivory return cue",
+      "result": "success",
+      "skipped": false,
+      "line": 28
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "completed read-only Journey paths retain their exact subject",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "Membership has Current controls and four separate plan sections",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current salam_exchange arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current compatibility_reveal arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current wali_gate arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current phase_1 arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current phase_2 arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "Guardian details and real controls stay reachable at 2.0x text",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current phase_3 arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "hidden inspection resumes with read-only parent ownership",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current family_stage arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current conversation arrival keeps canonical copy",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "hidden-origin checkpoint refuses no-longer-hidden profile inspection",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_current_presentation_test.dart",
+      "name": "current Journey frame pages without completing a stage",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "hidden-origin checkpoint refuses blocked profile inspection",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "retained Guardian card actions refuse tab before writes",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes an informational overview without inventing a detail",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker discards a retired recovery detail when resuming Sign-in and security",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "retained Guardian card actions refuse revocation before writes",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "public catalog restores Basic joining fees without activating access",
+      "result": "success",
+      "skipped": false,
+      "line": 17
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "canonical role labels preserve every stored plan identifier",
+      "result": "success",
+      "skipped": false,
+      "line": 70
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "Guardian Basic keeps Network visible as a locked destination",
+      "result": "success",
+      "skipped": false,
+      "line": 112
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "Seeker One, Guardian One and Family stay monthly-only",
+      "result": "success",
+      "skipped": false,
+      "line": 127
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "Basic Help preserves role boundaries and never calls joining free",
+      "result": "success",
+      "skipped": false,
+      "line": 160
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "one full compatibility product uses former Plus prices and no checkout",
+      "result": "success",
+      "skipped": false,
+      "line": 181
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "LOCK44 resumes visibility and drops retired discovery detail",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "retained Guardian card actions refuse ABA before writes",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "paid_only_promotions_test.dart",
+      "name": "commercial products cannot be offered for any entry or role",
+      "result": "success",
+      "skipped": false,
+      "line": 34
+    },
+    {
+      "file": "paid_only_promotions_test.dart",
+      "name": "retired value moments and developer requests cannot queue a sale",
+      "result": "success",
+      "skipped": false,
+      "line": 71
+    },
+    {
+      "file": "paid_only_promotions_test.dart",
+      "name": "old commercial history is discarded while notification opt-out survives",
+      "result": "success",
+      "skipped": false,
+      "line": 96
+    },
+    {
+      "file": "paid_only_promotions_test.dart",
+      "name": "notification education remains available without a commercial offer",
+      "result": "success",
+      "skipped": false,
+      "line": 126
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "LOCK44 resumes privateMode and drops retired discovery detail",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "retained Guardian card actions refuse account generation before writes",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational appLock/appLock with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational advanced/deleteAccount with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational advanced/resetProfile with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "removed Guardian cannot receive a retained card write",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational hiddenProfiles/hiddenProfiles with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "paid_only_promotions_old_app_test.dart",
+      "name": "ZYRA One browsing is unlimited and Seeker Basic stops at 25",
+      "result": "success",
+      "skipped": false,
+      "line": 6
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "membership information fits 320.0 at text scale 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational notificationSettings/notifications with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "protected Guardian polish never changes ordinary account state",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational feedback/feedback with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "membership information fits 320.0 at text scale 2.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational privacyData/privacyPolicy with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "ordinary supplied Guardian records retain real metadata",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "membership information fits 390.0 at text scale 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_guardian_details_polish_test.dart",
+      "name": "ordinary supplied Guardian records retain real metadata and null truth",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes informational privacyData/terms with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "membership information fits 390.0 at text scale 2.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "paid_only_membership_catalog_test.dart",
+      "name": "membership screen cannot activate trial, mock purchase or downgrade",
+      "result": "success",
+      "skipped": false,
+      "line": 334
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker recreates Help without retaining its old query or callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker long return drops informational destinations and subjects",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes an informational overview without inventing a detail",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "profile_action_subtitle_removal_test.dart",
+      "name": "protected Profile keeps clean actions 393px",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian discards a retired recovery detail when resuming Sign-in and security",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "profile_action_subtitle_removal_test.dart",
+      "name": "protected Profile keeps clean actions 320px200%",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational appLock/appLock with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "profile_action_subtitle_removal_test.dart",
+      "name": "ordinary Profile keeps clean actions 393px",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational advanced/deleteAccount with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "profile_action_subtitle_removal_test.dart",
+      "name": "ordinary Profile keeps clean actions 320px200%",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational advanced/resetProfile with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational notificationSettings/notifications with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational feedback/feedback with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational privacyData/privacyPolicy with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian resumes informational privacyData/terms with fresh callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian recreates Help without retaining its old query or callbacks",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Guardian long return drops informational destinations and subjects",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "unsafe informational IDs parents roles and siblings collapse safely",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Seeker resumes only a fresh EditProfile hub, not private editor state",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "unsafe editors camera and confirmations collapse safely",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh Seeker owner restores Photos without borrowing its old editor",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh Guardian owner restores Photos without borrowing its old editor",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "long Guardian return resets navigation to My ZYRA",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "a checkpoint for a different role is ignored, not borrowed",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Browse restores history and gallery on first prepared frame",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "legacy photo checkpoints open Browse details without remapping",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "Details-first gallery resumes without shifting actual photo ordinals",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "restored gallery pages require known IDs and bounded ordinals",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "LOCK41 profile leaf resumes on the shared details page",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh generic page restores the exact scrolled position",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "restored peer Guardians never becomes own management",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    },
+    {
+      "file": "one_journey_resume_checkpoint_test.dart",
+      "name": "fresh denial rejects retained actions and publications",
+      "result": "success",
+      "skipped": false,
+      "line": 174
+    }
+  ],
+  "baseline_jsonl_sha256": "a30182d5e10d8831255ce2352e3b1585a655e5212ec55204294a110bd329c061",
+  "final_jsonl_sha256": "c6af6ae89983d3a3e904abecf1c86e980807a68cb5e3c89656153e1e68beeadf",
+  "hidden_protocol_events_excluded": true,
+  "declaration_count_method": "Textual call count cross-checked against independent complete source registration/loop inspection and runtime JSON ledger; not inferred from file names.",
+  "normalized_origin_and_named_outcome_multiset": true,
+  "origin_file_mapping": {
+    "paid_only_promotions_old_app_test.dart": "paid_only_promotions_test.dart"
+  }
+}

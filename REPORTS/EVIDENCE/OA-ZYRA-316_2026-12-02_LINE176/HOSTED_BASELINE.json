@@ -1,0 +1,41 @@
+{
+  "last_full_green_run": 46887352404,
+  "last_full_green_commit": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+  "verified_hosted_pass": 8376,
+  "verified_hosted_skip": 251,
+  "verified_hosted_total": 8627,
+  "selection_before": [
+    "test/paid_only_promotions_test.dart"
+  ],
+  "selection_after": [
+    "test/paid_only_promotions_test.dart",
+    "test/paid_only_promotions_old_app_test.dart"
+  ],
+  "selected_baseline_cases": 5,
+  "selected_final_cases": 5,
+  "selected_case_delta": 0,
+  "compared_unchanged_transitive_inputs": 397,
+  "different_paths": [],
+  "full_progress_is_not_per_case_ledger": true,
+  "hosted_comparison_limit": "Lastfullgreenfullprogressdoesnotnameeveryfastcase;selected5baselineisprovenbyexactunchangedcommittedtransitiveinputsandlocaloriginalJSON;donotclaimhosted5-nameledger.",
+  "manual_full_required": false,
+  "reason": "No manifest/shard/scope/support/workflowchange;line176notgroupfinal.",
+  "selection_differences": "Fullbaseline8627cases;requiredtest-onlypushselects2files/5cases;unchanged7T10filesverifiedlocally.",
+  "full_totals": [
+    {
+      "job": 143482021729,
+      "pass": 2694,
+      "skip": 71
+    },
+    {
+      "job": 143482021802,
+      "pass": 2884,
+      "skip": 139
+    },
+    {
+      "job": 143482021818,
+      "pass": 2798,
+      "skip": 41
+    }
+  ]
+}

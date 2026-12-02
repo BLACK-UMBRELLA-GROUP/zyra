@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "reviewer": "independent_review subagent",
+  "exact_cases_and_outcomes": 154,
+  "declarations": 89,
+  "unchanged_originals": 7,
+  "moved_exact_block": true,
+  "lib_files_unchanged": 400,
+  "all397transitive_inputs_match_full_green": true,
+  "hosted_full_totals_independently_verified": true,
+  "foreign_index_preserved": true,
+  "normalized_origin_mapping_explicit": true,
+  "required_source_gate_owner_verified": true,
+  "new_question": null
+}

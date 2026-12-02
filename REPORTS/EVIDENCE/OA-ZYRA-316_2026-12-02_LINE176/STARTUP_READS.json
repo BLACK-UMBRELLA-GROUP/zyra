@@ -1,0 +1,22 @@
+{
+  "conversation": "new",
+  "prior_release": "line175explicitSOURCE/indexrelease verified by compact completed-thread snapshot",
+  "accepted_utc": "2026-12-02T14:46:56.003249+00:00",
+  "start_pack_tool": "/Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py",
+  "start_pack_bytes": 24022,
+  "user_required_lessons_bytes": 27198,
+  "brief": "PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T10_BRIEF_2026-12-01.md",
+  "brief_sha256": "0bb429e35cf2345a290decf34b81e8fe90a1dff4ae5ba06a4c8322e3d07c00a6",
+  "map_section": "T slices: retain and separate mixed tests before source retirement / T10",
+  "questions": [
+    "Q254ANSWERED",
+    "Q261ANSWERED",
+    "Q262ANSWERED"
+  ],
+  "rule11_read": true,
+  "design185_186_187": "BUILT",
+  "no_ready_design_priority_at_acceptance": true,
+  "masters_dr01_dr30": "allpresent;185alreadyBUILT",
+  "disk_gb_available": 29,
+  "named_reads": "8T10tests;currentdeclarations;protecteddriver;CIworkflow/scope/shard;code_size;prior175receiptandbaseline;queueheader/ownrow/prioritystatuses"
+}

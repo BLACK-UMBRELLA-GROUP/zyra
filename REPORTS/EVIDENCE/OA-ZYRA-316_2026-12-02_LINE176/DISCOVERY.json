@@ -1,0 +1,15 @@
+{
+  "selection": {
+    "mode": "selected",
+    "tests": [
+      "test/paid_only_promotions_old_app_test.dart",
+      "test/paid_only_promotions_test.dart"
+    ]
+  },
+  "manifests_touched": [],
+  "literal_scope_references": [],
+  "method": "Inspected existingCIworkflow/scope/shard andtest/support references;tracked*_test.dart andrecursiveos.walkdiscover sibling. Exactscope is4retained+1movedversus5original.",
+  "fixture_support_changes": false,
+  "workflow_changes": false,
+  "full_workflow_trigger": false
+}

@@ -1,0 +1,37 @@
+{
+  "A": {
+    "source_content_secret_scan": "PASS",
+    "outgoing_source_commit_scan": "PASS,1commit,0findings",
+    "redacted": true,
+    "evidence_content_secret_scan": "PASS,0findings"
+  },
+  "B": {
+    "owned_files_checked": true,
+    "reviewed_false_positive_hits": [
+      {
+        "file": "CASE_PROOF.json",
+        "lines": [
+          816,
+          856,
+          1936,
+          1971
+        ],
+        "kind": "money",
+        "reason": "Only exact preexisting test-case names are repeated in before/after ledgers. No amounts or business material."
+      }
+    ],
+    "inherited_queue_hit": {
+      "line": 169,
+      "kind": "money",
+      "unchanged": true,
+      "basis": "All queue bytes except row176 match pre-edit hash; initial queue file also matched acceptance immediately before the row edit. Inherited staged queue excluded.",
+      "action": "Refuse out-of-scope edit."
+    }
+  },
+  "C": "none;noROADMAProwfinished",
+  "D": "none;appversionunchanged",
+  "E": "neutralwording;exactexistingtestnamespreserved",
+  "F": "none;noappbehaviororruncommandchange",
+  "foreign_queue_index": "preservedandexcludedfrompublication",
+  "evidence_outgoing_scan": "Scoped outgoing scan required after evidence commit and before push"
+}

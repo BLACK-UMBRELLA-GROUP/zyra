@@ -1,0 +1,17 @@
+{
+  "protected_route": "node tooling/no_git_driver.mjs",
+  "baseline_command": "flutter test --no-pub --reporter json <8originalT10files>",
+  "final_command": "flutter test --no-pub --reporter json <8originalT10files+newSibling>",
+  "baseline_pass": 154,
+  "final_pass": 154,
+  "failures": 0,
+  "skips": 0,
+  "named_case_multiset_equal": true,
+  "analyzer_command": "flutter analyze --no-pub",
+  "analyzer_result": "Analyzing SOURCE...                                             \nNo issues found! (ran in 10.1s)",
+  "captures_enabled": false,
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,554 lines in 706 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,557 lines in 707 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "no_app_byte_changes": true,
+  "new_whole_app_gate": false
+}

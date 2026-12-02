@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "reviewer": "independent_review subagent",
+  "before_source_commit": true,
+  "only_authorized_transformation": true,
+  "exact_moved_case_sha256": "58195df0b501fcda0d7905398473aab9ab88aa68f57aa878013dd6db73e21bee",
+  "seven_originals_byte_identical": true,
+  "all400lib_bytes_identical": true,
+  "fixture_independence_checked": true,
+  "no_selector_changes_needed": true,
+  "baseline_protocol_hidden_filter_checked": true,
+  "final_local_ledger_owner_verified": true
+}

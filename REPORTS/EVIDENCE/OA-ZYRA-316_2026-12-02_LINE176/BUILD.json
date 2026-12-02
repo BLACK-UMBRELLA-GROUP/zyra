@@ -1,0 +1,19 @@
+{
+  "line": 176,
+  "slice": "T10",
+  "status": "BUILT",
+  "accepted_head": "796e85bad1d478fd5f21a91338c0e07c1182ad24",
+  "source_commit": "e4269193598f6a4ca0f5226aef3252ddb8a7aa18",
+  "source_tree": "2a1839c96dfe83027e1a445c5c8789a49526523e",
+  "framework_version": "3.44.2",
+  "build_mode": "protected test-only separation;noappbuild",
+  "timestamp_utc": "2026-12-02T15:02:06.070552+00:00",
+  "live": false,
+  "changed_source_files": [
+    "SOURCE/test/paid_only_promotions_test.dart",
+    "SOURCE/test/paid_only_promotions_old_app_test.dart"
+  ],
+  "required_run": 46908897005,
+  "evidence_commit": "this commit",
+  "source_publication_required_jobs_green": true
+}

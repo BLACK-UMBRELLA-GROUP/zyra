@@ -1,0 +1,128 @@
+{
+  "run_id": 46908897005,
+  "source_commit": "e4269193598f6a4ca0f5226aef3252ddb8a7aa18",
+  "required_jobs": [
+    {
+      "id": 143558596440,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46908897005,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Select affected tests or full suite shards",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": 143558985637,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46908897005,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    }
+  ],
+  "required_green": true,
+  "analyzer": [
+    "2026-12-02T15:00:47.5627423Z No issues found! (ran in 23.6s)"
+  ],
+  "total_line": [
+    "2026-12-02T15:01:04.0568649Z 00:01 +5: All tests passed!"
+  ],
+  "selected_tests": [
+    "test/paid_only_promotions_old_app_test.dart",
+    "test/paid_only_promotions_test.dart"
+  ],
+  "pass": 5,
+  "skip": 0,
+  "fail": 0,
+  "source_run_event": "push",
+  "workflow_nonblocking_audits": "Existing continue-on-error full-text audits are not the required Flutter gate; no new workflow or local whole-app test.",
+  "baseline_selected_cases": 5,
+  "delta": 0
+}

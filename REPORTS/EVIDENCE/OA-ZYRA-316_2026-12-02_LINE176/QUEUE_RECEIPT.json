@@ -1,0 +1,13 @@
+{
+  "line": 176,
+  "before_status": "WAITING",
+  "after_status": "BUILT",
+  "only_owned_working_row_changed": true,
+  "before_row_sha256": "4a13fd9172b94a186caeff0fd7a1d2a15bd3ceea68b3f6f6d197e36f2cdef28c",
+  "after_row_sha256": "9dbf5221f2a6afeaa0fb80d73ff6e86b66ae83ca798c80bf3dc1121c90455184",
+  "other_queue_bytes_sha256": "cab679b28079cb1ff8e5390ea109fbf6363f79c4fe00d4920e1728607e7926ba",
+  "staged_queue_preserved_and_excluded": true,
+  "source_commit": "e4269193598f6a4ca0f5226aef3252ddb8a7aa18",
+  "live": false,
+  "task_note": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE176/TASK_NOTE_2026-12-02.md"
+}
