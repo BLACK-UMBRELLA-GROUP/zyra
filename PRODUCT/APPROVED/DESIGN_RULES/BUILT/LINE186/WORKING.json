@@ -1,13 +1,13 @@
 {
   "line": 186,
   "oa": "OA-ZYRA-422",
-  "status": "WORKING",
-  "source_owner_active": true,
-  "source_released": false,
+  "status": "BUILT",
+  "source_owner_active": false,
+  "source_released": true,
   "source_owner_since": "2026-12-02T08:57:23.141592+00:00",
-  "head": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "head": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
   "max_hours": 6,
-  "full_gate_failures": 1,
+  "full_gate_failures": 2,
   "connectivity_failures": 0,
   "owned_paths": [
     "SOURCE scoped page implementation/tests",
@@ -263,13 +263,16 @@
     }
   ],
   "start_pack_bytes": 23577,
-  "phase": "Final reviewed test repairs pass locally; third hosted candidate pending push",
-  "updated_at": "2026-12-02T10:40:41.410951+00:00",
+  "phase": "BUILT; required exact source gate PASS, SOURCE and owned index released; no other line started",
+  "updated_at": "2026-12-02T11:03:57.224278+00:00",
   "task_note": "TASK_NOTE_2026-12-02.md",
-  "source_commit": "9db95757df0484e46b333146c959ac876a3b6af9",
+  "source_commit": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
   "questions": {
     "263": "ANSWERED9:36UK"
   },
-  "superseded_known_incorrect_candidates": 1,
-  "remaining_full_candidate_attempts": 1
+  "index_owner_active": false,
+  "index_released": true,
+  "released_at": "2026-12-02T11:03:57.224278+00:00",
+  "base_head": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "index_release_note": "All521 unrelated staged path records preserved; own scoped source/evidence only committed. Shared queue has working-only row186 proof."
 }

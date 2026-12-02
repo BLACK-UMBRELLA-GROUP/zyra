@@ -17,5 +17,40 @@
   "C": "none \u2014 no ROADMAP row closed",
   "D": "none \u2014 version unchanged",
   "E": "authored prose neutral; locked bank data/app wording retained",
-  "F": "README updated"
+  "F": "README updated",
+  "final_source": {
+    "checked_files": 53,
+    "flags": 70,
+    "review": "checks/FINAL_THIRD_PUBLIC_SOURCE_REVIEW.json",
+    "actual_new_private_material": 0
+  },
+  "final_evidence": {
+    "checked_files": 209,
+    "flags": 464,
+    "types": {
+      "email": 443,
+      "money": 13,
+      "wording": 8
+    },
+    "scan": "checks/FINAL_PUBLIC_EVIDENCE.log",
+    "review": "All443 email matches independently checked as @1x/@2x/@3x PNG filenames; 13 money matches are existing test names/catalogue/record-selector review metadata; eight unchanged locked bank text-metric captures already covered by OA-ZYRA-422. No new private material."
+  },
+  "third_source_push": {
+    "commit": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
+    "outgoing_secrets": 0,
+    "proof": "checks/THIRD_SECRET_OUTGOING.json",
+    "postpush_scoped_source_clean": true
+  },
+  "closeout": {
+    "timestamp": "2026-12-02T11:04:56.966858+00:00",
+    "text_files_checked": 17,
+    "secret_findings": 0,
+    "public_flags": 1,
+    "review": "Existing PUBLIC_CHECKS.json money-review explanation, already reviewed; no private material",
+    "changed_source_files": 0,
+    "C": "none",
+    "D": "none",
+    "E": "authored neutral; unchanged locked bank captures retained",
+    "F": "README already in source commit"
+  }
 }

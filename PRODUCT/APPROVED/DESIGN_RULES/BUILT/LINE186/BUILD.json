@@ -1,6 +1,6 @@
 {
   "line": 186,
-  "status": "Code complete \u2014 exact hosted gate pending",
+  "status": "BUILT",
   "authority": [
     "DOC-ZYRA-0566",
     "LOCK52 V4 \u00a7\u00a79\u201313",
@@ -11,11 +11,11 @@
     "OA-ZYRA-422"
   ],
   "base_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
-  "source_commit": "9db95757df0484e46b333146c959ac876a3b6af9",
+  "source_commit": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
   "flutter": "3.44.2",
   "mode": "Protected offline Flutter widget preview/test renders; no native application build",
-  "timestamp": "2026-12-02T09:47:12.647260+00:00",
-  "current_state": "All authorized line186 scope implemented including answeredQ263 counts; Welcome back explicitly waitsC0. Known hosted old-layout/entry assertions migrated with no skip/tolerance/behavior weakening.",
+  "timestamp": "2026-12-02T11:03:57.224278+00:00",
+  "current_state": "All authorized line186 page changes and Q263 counters implemented, tested and handed over. Welcome back waitsC0; recovery support remains locked preview toast.",
   "live": false,
   "source_manifest": "SOURCE_FILES.json",
   "verification": "CURRENT_VERIFICATION.json",
@@ -44,10 +44,12 @@
   "comparison": "All17 dr masters paired with builds; exact differences recorded, no dr MATCH claim/golden refresh. Q260 retained pixels exact, two role goldens refreshed.",
   "independent_review": [
     "INDEPENDENT_REVIEW.json",
-    "TEST_PRESERVATION_REVIEW.json"
+    "TEST_PRESERVATION_REVIEW.json",
+    "CI_REPAIR_INDEPENDENT_REVIEW.json",
+    "FINAL_PRESERVATION_REVIEW.json"
   ],
-  "source_owner_active": true,
-  "source_released": false,
+  "source_owner_active": false,
+  "source_released": true,
   "answers_applied": [
     "Q258 (DR440 supersedes1)",
     "Q260",
@@ -55,19 +57,34 @@
   ],
   "CI_repair": {
     "initial_run": 46854218046,
-    "known_failed_cases": 21,
     "repair_files": 13,
     "focused_pass": 272,
     "production_changes": "none except independently approvedQ263 counter",
     "review": "CI_REPAIR_INDEPENDENT_REVIEW.json",
     "whole_founder_file_pass": 100,
     "final_analyzer": "clean",
-    "third_candidate": "pending commit"
+    "third_candidate": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
+    "known_failed_cases_at_first_repair": 21,
+    "second_run": 46861041618
   },
-  "updated_at": "2026-12-02T10:40:41.410951+00:00",
+  "updated_at": "2026-12-02T11:03:57.224278+00:00",
   "source_commits": [
     "359c330e4677fb2ff2ba377c8b9e62018345a58b",
-    "9db95757df0484e46b333146c959ac876a3b6af9"
+    "9db95757df0484e46b333146c959ac876a3b6af9",
+    "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461"
   ],
-  "phase": "Final reviewed test repairs pass locally; third hosted candidate pending push"
+  "phase": "BUILT; required exact source gate PASS, SOURCE and owned index released; no other line started",
+  "index_owner_active": false,
+  "index_released": true,
+  "released_at": "2026-12-02T11:03:57.224278+00:00",
+  "hosted": {
+    "run": 46863744747,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46863744747",
+    "selector": "PASS",
+    "required_shards": "3/3 PASS",
+    "passed": 8376,
+    "existing_skip": 251,
+    "failed": 0,
+    "receipt": "checks/CI_c250_REQUIRED.json"
+  }
 }

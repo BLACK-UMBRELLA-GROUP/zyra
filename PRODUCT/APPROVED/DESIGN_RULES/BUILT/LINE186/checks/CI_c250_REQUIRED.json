@@ -1,0 +1,166 @@
+{
+  "run_id": 46863744747,
+  "commit": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46863744747",
+  "required_jobs": [
+    "Select Flutter tests",
+    "Flutter checks (shard 0)",
+    "Flutter checks (shard 1)",
+    "Flutter checks (shard 2)"
+  ],
+  "status": "PASS",
+  "qualification": "Only selector and three required Flutter shards; full text audit/report-only jobs do not decide this receipt. Read-only connector; no reruns or git mutations.",
+  "started_utc": "2026-12-02T10:42:59.184995+00:00",
+  "latest": {
+    "timestamp_utc": "2026-12-02 11:02:31 UTC",
+    "jobs": [
+      {
+        "id": 143399660191,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success",
+        "current_step": null,
+        "failed_steps": []
+      },
+      {
+        "id": 143399980440,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success",
+        "current_step": null,
+        "failed_steps": []
+      },
+      {
+        "id": 143399980556,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success",
+        "current_step": null,
+        "failed_steps": []
+      },
+      {
+        "id": 143399980667,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success",
+        "current_step": null,
+        "failed_steps": []
+      }
+    ],
+    "all_completed": true,
+    "all_passed": true
+  },
+  "completed_test_summaries": {
+    "2": {
+      "job_id": 143399980667,
+      "name": "Flutter checks (shard 2)",
+      "conclusion": "success",
+      "pass": 2766,
+      "existing_skip": 139,
+      "fail": 0,
+      "summary_line": "2026-12-02T10:53:11.5217049Z 08:29 +2766 ~139: All tests passed!",
+      "actual_failure_markers": []
+    },
+    "1": {
+      "job_id": 143399980556,
+      "name": "Flutter checks (shard 1)",
+      "conclusion": "success",
+      "pass": 2781,
+      "existing_skip": 71,
+      "fail": 0,
+      "summary_line": "2026-12-02T11:00:17.8446544Z 08:26 +2781 ~71: All tests passed!",
+      "actual_failure_markers": []
+    },
+    "0": {
+      "job_id": 143399980440,
+      "name": "Flutter checks (shard 0)",
+      "conclusion": "success",
+      "pass": 2829,
+      "existing_skip": 41,
+      "fail": 0,
+      "summary_line": "2026-12-02T11:01:25.7375776Z 10:15 +2829 ~41: All tests passed!",
+      "actual_failure_markers": []
+    }
+  },
+  "completed_utc": "2026-12-02 11:02:31 UTC",
+  "totals": {
+    "pass": 8376,
+    "existing_skip": 251,
+    "fail": 0
+  },
+  "poll_count": 16,
+  "state_transitions": [
+    {
+      "first_observed_utc": "2026-12-02 10:43:41 UTC",
+      "observed_through_utc": "2026-12-02 10:43:41 UTC",
+      "states": {
+        "Select Flutter tests": "success",
+        "Flutter checks (shard 0)": "queued",
+        "Flutter checks (shard 1)": "queued",
+        "Flutter checks (shard 2)": "queued"
+      }
+    },
+    {
+      "first_observed_utc": "2026-12-02 10:45:01 UTC",
+      "observed_through_utc": "2026-12-02 10:47:57 UTC",
+      "states": {
+        "Select Flutter tests": "success",
+        "Flutter checks (shard 0)": "queued",
+        "Flutter checks (shard 1)": "queued",
+        "Flutter checks (shard 2)": "in_progress"
+      }
+    },
+    {
+      "first_observed_utc": "2026-12-02 10:49:26 UTC",
+      "observed_through_utc": "2026-12-02 10:51:51 UTC",
+      "states": {
+        "Select Flutter tests": "success",
+        "Flutter checks (shard 0)": "in_progress",
+        "Flutter checks (shard 1)": "in_progress",
+        "Flutter checks (shard 2)": "in_progress"
+      }
+    },
+    {
+      "first_observed_utc": "2026-12-02 10:53:01 UTC",
+      "observed_through_utc": "2026-12-02 10:53:01 UTC",
+      "states": {
+        "Select Flutter tests": "success",
+        "Flutter checks (shard 0)": "Run the assigned Flutter tests",
+        "Flutter checks (shard 1)": "Run the assigned Flutter tests",
+        "Flutter checks (shard 2)": "Run the assigned Flutter tests"
+      }
+    },
+    {
+      "first_observed_utc": "2026-12-02 10:54:03 UTC",
+      "observed_through_utc": "2026-12-02 10:59:50 UTC",
+      "states": {
+        "Select Flutter tests": "success",
+        "Flutter checks (shard 0)": "Run the assigned Flutter tests",
+        "Flutter checks (shard 1)": "Run the assigned Flutter tests",
+        "Flutter checks (shard 2)": "success"
+      }
+    },
+    {
+      "first_observed_utc": "2026-12-02 11:01:18 UTC",
+      "observed_through_utc": "2026-12-02 11:01:18 UTC",
+      "states": {
+        "Select Flutter tests": "success",
+        "Flutter checks (shard 0)": "Run the assigned Flutter tests",
+        "Flutter checks (shard 1)": "success",
+        "Flutter checks (shard 2)": "success"
+      }
+    },
+    {
+      "first_observed_utc": "2026-12-02 11:02:31 UTC",
+      "observed_through_utc": "2026-12-02 11:02:31 UTC",
+      "states": {
+        "Select Flutter tests": "success",
+        "Flutter checks (shard 0)": "success",
+        "Flutter checks (shard 1)": "success",
+        "Flutter checks (shard 2)": "success"
+      }
+    }
+  ],
+  "monitor_stopped": true,
+  "no_reruns_or_git_mutations": true
+}

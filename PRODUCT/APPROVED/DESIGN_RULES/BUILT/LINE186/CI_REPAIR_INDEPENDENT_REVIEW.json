@@ -199,5 +199,14 @@
     "tests_run_by_reviewer": 0,
     "actionable_issues": []
   },
-  "latest_reviewed_source_head": "9db95757df0484e46b333146c959ac876a3b6af9"
+  "latest_reviewed_source_head": "9db95757df0484e46b333146c959ac876a3b6af9",
+  "final_manifest_review": {
+    "commit": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
+    "unique_paths": 55,
+    "current_and_before_hashes_bytes": "55/55 PASS",
+    "unlisted_or_unchanged_paths": "none",
+    "production_delta_since_9db": "none",
+    "reviewer": "preferences_edit",
+    "verdict": "PASS"
+  }
 }

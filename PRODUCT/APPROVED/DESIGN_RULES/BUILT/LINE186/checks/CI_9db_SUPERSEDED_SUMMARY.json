@@ -1,0 +1,33 @@
+{
+  "run_id": 46861041618,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46861041618",
+  "superseded_by": 46863744747,
+  "shard2": {
+    "job_id": 143390454308,
+    "status": "completed",
+    "conclusion": "success",
+    "pass": 2766,
+    "existing_skip": 139,
+    "fail": 0
+  },
+  "shard1": {
+    "job_id": 143390454342,
+    "status": "completed",
+    "conclusion": "cancelled",
+    "observed_pass": 1643,
+    "observed_skip": 57,
+    "observed_fail": 1,
+    "not_full_run_result": true,
+    "actual_failures": [
+      {
+        "file": "test/founder_launch_style_test.dart",
+        "case": "protected Founder Guardian management changes only its confirmed target",
+        "expected": "one widget with text Hassan",
+        "observed": "none; new full-name UI",
+        "first_observed_utc": "2026-12-02T10:36:09Z"
+      }
+    ],
+    "termination": "The operation was canceled at 2026-12-02T10:41:53Z"
+  },
+  "qualification": "Read-only fetched finished/cancelled job logs; no reruns, no source edits; only actual failing test marker counted, not words failed/cancelled inside successful test names or synthetic service logs."
+}

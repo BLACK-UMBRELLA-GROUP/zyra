@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-02T11:03:57.224278+00:00",
+  "line": 186,
+  "source_commit": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
+  "scope_manifest_paths": 55,
+  "exact_required_hosted_gate": {
+    "run": 46863744747,
+    "selector": "success",
+    "shards": [
+      "success",
+      "success",
+      "success"
+    ],
+    "passed": 8376,
+    "existing_skip": 251,
+    "failures": 0,
+    "root_independent_live_verification": true
+  },
+  "source_and_index_released": true,
+  "other_line_started": false,
+  "source_unchanged_after_green_gate": true,
+  "tests": "No new skips/timeouts/tolerance change; independent review PASS",
+  "captures": "17pages/68renders/17pairs; measured differences explicit; no overall masterMATCH claim",
+  "limitations": [
+    "Welcome back waits C0/Q263",
+    "Contact support is locked preview toast",
+    "Phone update separate Founder-present step",
+    "No server/live/native/signing change"
+  ],
+  "daily_note": "Own <4KB task note goes in daily report; final source-identical published-head check is recorded there and in chat",
+  "public_checks": "PUBLIC_CHECKS.json",
+  "preservation": "FINAL_PRESERVATION_REVIEW.json",
+  "task_note_bytes": 3868
+}

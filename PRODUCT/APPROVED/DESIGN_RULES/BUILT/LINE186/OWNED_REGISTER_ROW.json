@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-02T11:03:57.224278+00:00",
+  "line": 186,
+  "before": "| 186 | 2026-12-01 | `PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_PAGES.md` | WAITING | | **LOCKed build - phone batch 4, part 2 (LOCK 52 \u00a79-\u00a712, LOCK 30 V6, LOCK 45 V3; DR-ZYRA-423, 427, 428, 429, 431; Fable brief DOC-ZYRA-0566).** Guardian tab + Seekers tab one design with the Circle in the header; Seeker My ZYRA tiles two per row + greeting; sign-up question at the top; No Journey yet in the dashed card; Guardian Ended Journeys keeps the nav; Partner preferences rows in one card and the Quick check removed; one Edit profile as 23 Nov (Founder \"Keep 23 Nov version (Recommended)\"), none for Guardians; sample father Hassan Khan. `Needs: none`. `NEEDS line 185 BUILT` (shared parts) and the same masters. Then the phone update for batch 4 (Founder present). Budget 6 h or 3 failed full runs. Line added by Fable. |",
+  "after": "| 186 | 2026-12-01 | `PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_PAGES.md` | BUILT | Built \u00b7 2026-12-02 \u00b7 `DESIGN_RULES/BUILT/LINE186/TASK_NOTE_2026-12-02.md` \u00b7 `c2509df4` | **LOCKed build - phone batch 4, part 2 (LOCK 52 \u00a79-\u00a712, LOCK 30 V6, LOCK 45 V3; DR-ZYRA-423, 427, 428, 429, 431; Fable brief DOC-ZYRA-0566).** Guardian tab + Seekers tab one design with the Circle in the header; Seeker My ZYRA tiles two per row + greeting; sign-up question at the top; No Journey yet in the dashed card; Guardian Ended Journeys keeps the nav; Partner preferences rows in one card and the Quick check removed; one Edit profile as 23 Nov (Founder \"Keep 23 Nov version (Recommended)\"), none for Guardians; sample father Hassan Khan. `Needs: none`. `NEEDS line 185 BUILT` (shared parts) and the same masters. Then the phone update for batch 4 (Founder present). Budget 6 h or 3 failed full runs. Line added by Fable. |",
+  "all_other_queue_bytes": "unchanged by this mutation",
+  "outside_owned_row_sha256": "04a9d717b957e5b3dd9ce68ec8f776a5e297d003a0d408ddf6c2ffc671fbcdf0",
+  "working_only": true,
+  "reason": "Preserve shared unrelated staged queue content; only owned row changed in working proof",
+  "source_and_owned_index": "released",
+  "other_line_started": false
+}

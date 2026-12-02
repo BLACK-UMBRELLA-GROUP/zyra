@@ -25,12 +25,36 @@
     ],
     "unchanged_retained_pixels": true
   },
-  "hosted": "PENDING exact scoped-source push",
+  "hosted": {
+    "commit": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
+    "run": 46863744747,
+    "status": "PASS",
+    "receipt": "checks/CI_c250_REQUIRED.json",
+    "passed": 8376,
+    "existing_skip": 251,
+    "failed": 0,
+    "required_jobs": "selector and all3Flutter shards SUCCESS"
+  },
   "Q263": {
     "status": "ANSWERED",
     "followup_pass": 30,
     "followup_fail": 0,
     "Welcome_back": "waitsC0; no route/step/control/admission change",
     "threshold": "onlysignupYourNamefrom0; limits30/40 andotherfive-left fields unchanged"
-  }
+  },
+  "CI_repair_additional_focused": {
+    "files_changed": 13,
+    "passes": 272,
+    "qualification": "Additional repair checks overlap initial coverage; do not add to a whole-suite total",
+    "whole_founder_file": {
+      "pass": 100,
+      "skip": 0,
+      "fail": 0,
+      "duration_ms": 49831,
+      "proof": "checks/FOUNDER_REGRESSIONS/FINAL_FOUNDER_SUMMARY.json"
+    },
+    "independent_preservation_review": "CI_REPAIR_INDEPENDENT_REVIEW.json",
+    "analyzer": "clean, final run10.4s"
+  },
+  "updated_at": "2026-12-02T11:03:57.224278+00:00"
 }

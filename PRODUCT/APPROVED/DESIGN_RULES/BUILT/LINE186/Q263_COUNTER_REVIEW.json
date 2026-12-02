@@ -15,5 +15,12 @@
     "SOURCE/test/line121_signup_preview_widget_test.dart": "d59f1565aa21e2d60e62acb6978d516078116dc01bbf3411c2071522f59aeeec",
     "SOURCE/test/visual/line186_signup_pages_test.dart": "967ff68ad3aaedbcb3c6f3aa7e42418ea2d9ca0133aa3f628d7dbd5804c1bb0a"
   },
-  "tests": "Implementation owner final focused/capture run pending; inspect logs before commit"
+  "tests": {
+    "focused": "30 PASS, zero failures/skips",
+    "evidence": "signup/Q263/FINAL.json",
+    "analyzer": "clean",
+    "capture": "All four dr21 size/scale variants and comparison pair refreshed; other twelve signup PNGs unchanged",
+    "counter_contract": "MATCH under Q263; whole-page DIFFERENT explicitly retained"
+  },
+  "final_reviewed_at": "2026-12-02T10:48:33.722347+00:00"
 }

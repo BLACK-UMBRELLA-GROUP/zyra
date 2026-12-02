@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-12-02T10:45:46.141041+00:00",
+  "reviewer": "preferences_edit, read-only independent review",
+  "commit": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
+  "baseline_files_checked": 9665,
+  "existing_owned_files_changed": 51,
+  "owned_additions": 4,
+  "protected_unchanged": {
+    "github": 6,
+    "line185_evidence": 199,
+    "dependencies_native": 571,
+    "wider_desktop_web": 606,
+    "masters": 30,
+    "bank_service_result_scorer_contracts": 73
+  },
+  "external_changed_preserved_untouched": [
+    "AGENTS.md",
+    "PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_PAGES.md",
+    "PRODUCT/APPROVED/BUILD_QUEUE.md",
+    "PRODUCT/APPROVED/SIGN_UP/RECORD/SIGN_UP_SPEC_CURRENT_VERSION_V4.md",
+    "PRODUCT/APPROVED/NAME_DISPLAY/RECORD/NAME_DISPLAY_SPEC_CURRENT_VERSION_V1.md",
+    "PRODUCT/APPROVED/QUESTIONS.md"
+  ],
+  "staged_changes": 506,
+  "staged_renames": 15,
+  "staged_path_records": 521,
+  "staged_status_and_rename_pairs": "exactly identical to baseline",
+  "mutations": "none",
+  "verdict": "PASS"
+}
