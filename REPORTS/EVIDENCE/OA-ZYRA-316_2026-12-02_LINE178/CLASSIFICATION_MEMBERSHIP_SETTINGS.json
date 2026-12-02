@@ -1,0 +1,487 @@
+{
+  "audit": "Read-only current T12 source audit; no SOURCE/index writes; root runs runtime tests",
+  "files": [
+    {
+      "file": "SOURCE/test/seeker_membership_limits_test.dart",
+      "sha256": "8a94a36ed1f58b258dfb2b094cc56f2d6d677ed3d738de0965198fb99b6d9a4e",
+      "textual_declarations": 11,
+      "runtime_cases": 12,
+      "classification_totals": {
+        "PLANNED": 5,
+        "OLD ONLY": 5,
+        "MIXED": 2
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "shared_names": [
+        "_profile",
+        "_targetId",
+        "pumpCard",
+        "tapConsider",
+        "setUpAll",
+        "setUp",
+        "tearDown",
+        "tearDownAll"
+      ],
+      "reason": "Old card cases share private _profile and main hooks with retained AppState/model tests; no new fixture or copied setup authorized. Connections fifth is classified literally MIXED because the store itself is asserted; preflight preferred OLD ONLY but either leaves the identical file.",
+      "cases": [
+        {
+          "line": 86,
+          "name": "Founder limits and every capped add boundary",
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraSeekerPlanLimits / ZyraEntitlements / AppState / ZyraSeekerBasicUsageStore directly, no old widget mount."
+        },
+        {
+          "line": 141,
+          "name": "downgrade preserves profiles and recent-decline display copies",
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraSeekerPlanLimits / ZyraEntitlements / AppState / ZyraSeekerBasicUsageStore directly, no old widget mount."
+        },
+        {
+          "line": 168,
+          "name": "hydrated newest-first declines and new/repeated Pass keep latest ten",
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraSeekerPlanLimits / ZyraEntitlements / AppState / ZyraSeekerBasicUsageStore directly, no old widget mount."
+        },
+        {
+          "line": 338,
+          "name": "simultaneous page claims share five slots; account key is captured",
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraSeekerPlanLimits / ZyraEntitlements / AppState / ZyraSeekerBasicUsageStore directly, no old widget mount."
+        },
+        {
+          "line": 358,
+          "name": "a delayed swipe cannot overwrite a newer daily Consider claim",
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraSeekerPlanLimits / ZyraEntitlements / AppState / ZyraSeekerBasicUsageStore directly, no old widget mount."
+        },
+        {
+          "line": 227,
+          "name": "Save at cap keeps prior decision; Pass still removes Consider",
+          "classification": "OLD ONLY",
+          "dependency": "Exercises old Connections activity-card surface via main-local pumpCard/tapConsider; shared AppState and usage values check the old action effect."
+        },
+        {
+          "line": 247,
+          "name": "daily refusal does not change a Saved profile",
+          "classification": "OLD ONLY",
+          "dependency": "Exercises old Connections activity-card surface via main-local pumpCard/tapConsider; shared AppState and usage values check the old action effect."
+        },
+        {
+          "line": 414,
+          "name": "duplicate Consider does not consume daily allowance",
+          "classification": "MIXED",
+          "dependency": "Old Connections activity card action plus direct retained ZyraSeekerBasicUsageStore.load().considersToday == 0 assertion at422; no split of the cause/effect case."
+        },
+        {
+          "line": 396,
+          "name": "failed allowance write (false) preserves prior state",
+          "classification": "OLD ONLY",
+          "dependency": "Old Connections activity card through pumpCard/tapConsider; _FailedStore write-failure fixture."
+        },
+        {
+          "line": 396,
+          "name": "failed allowance write (true) preserves prior state",
+          "classification": "OLD ONLY",
+          "dependency": "Old Connections activity card through pumpCard/tapConsider; _FailedStore write-failure fixture."
+        },
+        {
+          "line": 262,
+          "name": "Connections fifth blocks Browse with an old four-use display cache",
+          "classification": "MIXED",
+          "dependency": "Old Connections activity card and Browse source text are checked together with direct retained ZyraSeekerBasicUsageStore tryRecordConsider refusal and cache semantics. Preserve one case under rule3; do not split assertions."
+        },
+        {
+          "line": 426,
+          "name": "history lock Upgrade opens honest information, never changes plan",
+          "classification": "OLD ONLY",
+          "dependency": "Mounts old ZyraMembershipHistoryLock and opens old UpgradeScreen; shared plan is unchanged."
+        }
+      ],
+      "skips": 0,
+      "goldens": false,
+      "safe_move": false,
+      "classification_convention": "Direct assertions of retained method/contract outcomes or positive/negative planned destination types are MIXED. Fixture safety/precondition setup and primitive AppState fields observed solely as effects of an old widget action do not independently make a case mixed. All assertions and bytes stay untouched."
+    },
+    {
+      "file": "SOURCE/test/settings_navigation_opening_owner_test.dart",
+      "sha256": "c3d8dfc6c2d31232ee289b61fd8e6ae0b4eb6c24dc32a1129f20b4acdbe8c7e3",
+      "textual_declarations": 10,
+      "runtime_cases": 18,
+      "classification_totals": {
+        "PLANNED": 0,
+        "OLD ONLY": 17,
+        "MIXED": 1
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "shared_names": [
+        "_session",
+        "_sessionJson",
+        "_emit",
+        "_flush",
+        "_settle",
+        "_until",
+        "_operation",
+        "_Sources",
+        "_rows",
+        "_row",
+        "_a",
+        "_b",
+        "_settingsKey",
+        "_coverKey",
+        "unexpected",
+        "navigation",
+        "sources",
+        "display",
+        "settings",
+        "mount",
+        "retain",
+        "denyAssertions",
+        "setUpAll",
+        "setUp",
+        "tearDown",
+        "tearDownAll"
+      ],
+      "reason": "All old cases share private/main-local fixtures and hooks with the retained haptics mixed case; rule11 requires whole identical file, with rule3 haptics exception.",
+      "cases": [
+        {
+          "line": 281,
+          "name": "actual Settings keeps saved strength and rejects a stale slider after a newer choice or account switch",
+          "classification": "MIXED",
+          "dependency": "Old SettingsScreen hosts retained ZyraHapticsSetting; directly checks ZyraInteractionStyle and ZyraLocalPrefs saved values and stale gesture refusal."
+        },
+        {
+          "line": 338,
+          "name": "Seeker retained rows deny account replacement",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen retained row callback authority and absent old NotificationSettingsScreen."
+        },
+        {
+          "line": 338,
+          "name": "Seeker retained rows deny account ABA",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen retained row callback authority and absent old NotificationSettingsScreen."
+        },
+        {
+          "line": 360,
+          "name": "Seeker covered rows do nothing and remain usable after return",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen row opens old NotificationSettingsScreen only after cover returns."
+        },
+        {
+          "line": 394,
+          "name": "Seeker disposed row callbacks never look up a deactivated ancestor",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen disposed retained callbacks."
+        },
+        {
+          "line": 338,
+          "name": "Guardian retained rows deny account replacement",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen retained row callback authority and absent old NotificationSettingsScreen."
+        },
+        {
+          "line": 338,
+          "name": "Guardian retained rows deny account ABA",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen retained row callback authority and absent old NotificationSettingsScreen."
+        },
+        {
+          "line": 360,
+          "name": "Guardian covered rows do nothing and remain usable after return",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen row opens old NotificationSettingsScreen only after cover returns."
+        },
+        {
+          "line": 394,
+          "name": "Guardian disposed row callbacks never look up a deactivated ancestor",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen disposed retained callbacks."
+        },
+        {
+          "line": 413,
+          "name": "SDK-only ABA cannot reuse old Settings without a generation change",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen retained row authority. ZyraAccountState.generation unchanged assertion at430 verifies the SDK-only ABA fixture precondition; subsequent behavior asserted is old Settings row denial. Shared mount access=false assertions are also setup safety checks."
+        },
+        {
+          "line": 481,
+          "name": "preview latch ABA cannot make old ordinary rows active again",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen and old NotificationSettingsScreen / SignInSecurityScreen destination callback authority; shared account/session values supply lifetime fixtures."
+        },
+        {
+          "line": 498,
+          "name": "same-member token refresh and healthy rebuild preserve navigation",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen and old NotificationSettingsScreen / SignInSecurityScreen destination callback authority; shared account/session values supply lifetime fixtures."
+        },
+        {
+          "line": 522,
+          "name": "account change during a child never refreshes stale row authority",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen and old NotificationSettingsScreen / SignInSecurityScreen destination callback authority; shared account/session values supply lifetime fixtures."
+        },
+        {
+          "line": 441,
+          "name": "same-key role replacement permanently denies retained rows",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen constructor replacement invalidates retained row callbacks."
+        },
+        {
+          "line": 441,
+          "name": "same-key sources replacement permanently denies retained rows",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen constructor replacement invalidates retained row callbacks."
+        },
+        {
+          "line": 441,
+          "name": "same-key membership display replacement permanently denies retained rows",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen constructor replacement invalidates retained row callbacks."
+        },
+        {
+          "line": 546,
+          "name": "retained Settings Back respects cover and current owner",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen Back callback respects current owner and cover."
+        },
+        {
+          "line": 546,
+          "name": "retained Settings Back respects cover and changed owner",
+          "classification": "OLD ONLY",
+          "dependency": "Old SettingsScreen Back callback respects current owner and cover."
+        }
+      ],
+      "skips": 0,
+      "goldens": false,
+      "safe_move": false,
+      "classification_convention": "Direct assertions of retained method/contract outcomes or positive/negative planned destination types are MIXED. Fixture safety/precondition setup and primitive AppState fields observed solely as effects of an old widget action do not independently make a case mixed. All assertions and bytes stay untouched."
+    },
+    {
+      "file": "SOURCE/test/signup_membership_choice_test.dart",
+      "sha256": "d3ab39290b120f5c6ecc6846fbfc38c3b91e28c3be47a63179e85379aa0e2d6e",
+      "textual_declarations": 19,
+      "runtime_cases": 31,
+      "classification_totals": {
+        "PLANNED": 8,
+        "OLD ONLY": 7,
+        "MIXED": 16
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "shared_names": [
+        "store",
+        "repository",
+        "owner",
+        "preview",
+        "generation",
+        "mount",
+        "setUpAll",
+        "setUp",
+        "tearDown",
+        "tearDownAll"
+      ],
+      "reason": "Old widget cases share main-local repository/store state and all hooks with retained direct repository tests. Existing FakeSignupStore import stays; _EpochReplacingSignupRepository is old-only but does not remove the shared setup dependency. No mixed registration loop across kinds. Rule11 requires whole identical file.",
+      "cases": [
+        {
+          "line": 105,
+          "name": "Family counts are independent and include the signup account role",
+          "classification": "PLANNED",
+          "dependency": "Direct retained signup membership model / draft repository tests; no old widget mount."
+        },
+        {
+          "line": 147,
+          "name": "malformed preference and authority-bearing payloads are rejected",
+          "classification": "PLANNED",
+          "dependency": "Direct retained signup membership model / draft repository tests; no old widget mount."
+        },
+        {
+          "line": 225,
+          "name": "opaque intent survives form erasure, then signout erases both",
+          "classification": "PLANNED",
+          "dependency": "Direct retained signup membership model / draft repository tests; no old widget mount."
+        },
+        {
+          "line": 259,
+          "name": "membership writes require confirmed readback and current owner",
+          "classification": "PLANNED",
+          "dependency": "Direct retained signup membership model / draft repository tests; no old widget mount."
+        },
+        {
+          "line": 286,
+          "name": "preview storage is denied rather than becoming ordinary signup",
+          "classification": "PLANNED",
+          "dependency": "Direct retained signup membership model / draft repository tests; no old widget mount."
+        },
+        {
+          "line": 306,
+          "name": "delayed intent read refuses same-owner epoch replacement",
+          "classification": "PLANNED",
+          "dependency": "Direct retained signup membership model / draft repository tests; no old widget mount."
+        },
+        {
+          "line": 165,
+          "name": "seeker old form preserves answers before photo and membership",
+          "classification": "PLANNED",
+          "dependency": "ZyraInitialSignupDraft model backwards compatibility and membership model, no old route mount."
+        },
+        {
+          "line": 370,
+          "name": "seeker complete form shows separate required Membership choice",
+          "classification": "MIXED",
+          "dependency": "Mounts old OnboardingFlow/WaliOnboardingFlow and old SignupMembershipChoiceScreen; planned IDV is asserted absent only. Direct planned InitialIdentityCheckScreen negative destination comparison (findsNothing) is retained planned coverage as in T11; literal rule1."
+        },
+        {
+          "line": 417,
+          "name": "seeker protected walkthrough reaches choice then IDV without storage",
+          "classification": "MIXED",
+          "dependency": "Old OnboardingFlow/WaliOnboardingFlow through old SignupMembershipChoiceScreen then positively opens planned InitialIdentityCheckScreen in lib/dev/zyra_planned_identity_verification_screen.dart."
+        },
+        {
+          "line": 461,
+          "name": "seeker introductory offer stays in the protected Seeker preview false",
+          "classification": "OLD ONLY",
+          "dependency": "Old SignupMembershipChoiceScreen wording/offer states only; devPreview remains old widget mode."
+        },
+        {
+          "line": 590,
+          "name": "seeker Family first-month total and renewal stay separate in preview false",
+          "classification": "MIXED",
+          "dependency": "Old SignupMembershipChoiceScreen Family account/count controls; devPreview remains old widget mode. Direct retained ZyraSignupMembershipChoice.isValidFor return-value assertion at619 or739 alongside old widget UI; literal rule1."
+        },
+        {
+          "line": 461,
+          "name": "seeker introductory offer stays in the protected Seeker preview true",
+          "classification": "OLD ONLY",
+          "dependency": "Old SignupMembershipChoiceScreen wording/offer states only; devPreview remains old widget mode."
+        },
+        {
+          "line": 590,
+          "name": "seeker Family first-month total and renewal stay separate in preview true",
+          "classification": "MIXED",
+          "dependency": "Old SignupMembershipChoiceScreen Family account/count controls; devPreview remains old widget mode. Direct retained ZyraSignupMembershipChoice.isValidFor return-value assertion at619 or739 alongside old widget UI; literal rule1."
+        },
+        {
+          "line": 750,
+          "name": "seeker epoch replacement between saves cannot publish intent",
+          "classification": "MIXED",
+          "dependency": "Old OnboardingFlow/WaliOnboardingFlow and SignupMembershipChoiceScreen callback lifetime/storage contract; planned IDV is absent only. Direct planned InitialIdentityCheckScreen negative destination comparison (findsNothing) is retained planned coverage as in T11; literal rule1."
+        },
+        {
+          "line": 802,
+          "name": "seeker stale same-account flow cannot save or publish a new choice",
+          "classification": "MIXED",
+          "dependency": "Old OnboardingFlow/WaliOnboardingFlow and SignupMembershipChoiceScreen callback lifetime/storage contract; planned IDV is absent only. Direct planned InitialIdentityCheckScreen negative destination comparison (findsNothing) is retained planned coverage as in T11; literal rule1."
+        },
+        {
+          "line": 841,
+          "name": "seeker revoked preview cannot use retained membership callbacks",
+          "classification": "MIXED",
+          "dependency": "Old OnboardingFlow/WaliOnboardingFlow and SignupMembershipChoiceScreen callback lifetime/storage contract; planned IDV is absent only. Direct planned InitialIdentityCheckScreen negative destination comparison (findsNothing) is retained planned coverage as in T11; literal rule1."
+        },
+        {
+          "line": 165,
+          "name": "guardian old form preserves answers before photo and membership",
+          "classification": "PLANNED",
+          "dependency": "ZyraInitialSignupDraft model backwards compatibility and membership model, no old route mount."
+        },
+        {
+          "line": 370,
+          "name": "guardian complete form shows separate required Membership choice",
+          "classification": "MIXED",
+          "dependency": "Mounts old OnboardingFlow/WaliOnboardingFlow and old SignupMembershipChoiceScreen; planned IDV is asserted absent only. Direct planned InitialIdentityCheckScreen negative destination comparison (findsNothing) is retained planned coverage as in T11; literal rule1."
+        },
+        {
+          "line": 417,
+          "name": "guardian protected walkthrough reaches choice then IDV without storage",
+          "classification": "MIXED",
+          "dependency": "Old OnboardingFlow/WaliOnboardingFlow through old SignupMembershipChoiceScreen then positively opens planned InitialIdentityCheckScreen in lib/dev/zyra_planned_identity_verification_screen.dart."
+        },
+        {
+          "line": 461,
+          "name": "guardian introductory offer stays in the protected Seeker preview false",
+          "classification": "OLD ONLY",
+          "dependency": "Old SignupMembershipChoiceScreen wording/offer states only; devPreview remains old widget mode."
+        },
+        {
+          "line": 590,
+          "name": "guardian Family first-month total and renewal stay separate in preview false",
+          "classification": "MIXED",
+          "dependency": "Old SignupMembershipChoiceScreen Family account/count controls; devPreview remains old widget mode. Direct retained ZyraSignupMembershipChoice.isValidFor return-value assertion at619 or739 alongside old widget UI; literal rule1."
+        },
+        {
+          "line": 461,
+          "name": "guardian introductory offer stays in the protected Seeker preview true",
+          "classification": "OLD ONLY",
+          "dependency": "Old SignupMembershipChoiceScreen wording/offer states only; devPreview remains old widget mode."
+        },
+        {
+          "line": 590,
+          "name": "guardian Family first-month total and renewal stay separate in preview true",
+          "classification": "MIXED",
+          "dependency": "Old SignupMembershipChoiceScreen Family account/count controls; devPreview remains old widget mode. Direct retained ZyraSignupMembershipChoice.isValidFor return-value assertion at619 or739 alongside old widget UI; literal rule1."
+        },
+        {
+          "line": 750,
+          "name": "guardian epoch replacement between saves cannot publish intent",
+          "classification": "MIXED",
+          "dependency": "Old OnboardingFlow/WaliOnboardingFlow and SignupMembershipChoiceScreen callback lifetime/storage contract; planned IDV is absent only. Direct planned InitialIdentityCheckScreen negative destination comparison (findsNothing) is retained planned coverage as in T11; literal rule1."
+        },
+        {
+          "line": 802,
+          "name": "guardian stale same-account flow cannot save or publish a new choice",
+          "classification": "MIXED",
+          "dependency": "Old OnboardingFlow/WaliOnboardingFlow and SignupMembershipChoiceScreen callback lifetime/storage contract; planned IDV is absent only. Direct planned InitialIdentityCheckScreen negative destination comparison (findsNothing) is retained planned coverage as in T11; literal rule1."
+        },
+        {
+          "line": 841,
+          "name": "guardian revoked preview cannot use retained membership callbacks",
+          "classification": "MIXED",
+          "dependency": "Old OnboardingFlow/WaliOnboardingFlow and SignupMembershipChoiceScreen callback lifetime/storage contract; planned IDV is absent only. Direct planned InitialIdentityCheckScreen negative destination comparison (findsNothing) is retained planned coverage as in T11; literal rule1."
+        },
+        {
+          "line": 509,
+          "name": "Basic stays chosen until the explicit One suggestion is pressed",
+          "classification": "OLD ONLY",
+          "dependency": "Old SignupMembershipChoiceScreen or OnboardingFlow widget behavior; retained model/store supplies fixtures and observed old action effect."
+        },
+        {
+          "line": 561,
+          "name": "saving disables the offer suggestion and preserves Basic",
+          "classification": "OLD ONLY",
+          "dependency": "Old SignupMembershipChoiceScreen or OnboardingFlow widget behavior; retained model/store supplies fixtures and observed old action effect."
+        },
+        {
+          "line": 673,
+          "name": "saving disables Family count changes",
+          "classification": "OLD ONLY",
+          "dependency": "Old SignupMembershipChoiceScreen or OnboardingFlow widget behavior; retained model/store supplies fixtures and observed old action effect."
+        },
+        {
+          "line": 705,
+          "name": "Family keeps the selected account role and permits zero other-role places",
+          "classification": "MIXED",
+          "dependency": "Old SignupMembershipChoiceScreen or OnboardingFlow widget behavior; retained model/store supplies fixtures and observed old action effect. Direct retained ZyraSignupMembershipChoice.isValidFor return-value assertion at619 or739 alongside old widget UI; literal rule1."
+        },
+        {
+          "line": 893,
+          "name": "failed secure choice save remains on Membership with retry message",
+          "classification": "MIXED",
+          "dependency": "Old SignupMembershipChoiceScreen or OnboardingFlow widget behavior; retained model/store supplies fixtures and observed old action effect. Direct planned InitialIdentityCheckScreen negative destination comparison (findsNothing) is retained planned coverage as in T11; literal rule1."
+        }
+      ],
+      "skips": 0,
+      "goldens": false,
+      "safe_move": false,
+      "classification_convention": "Direct assertions of retained method/contract outcomes or positive/negative planned destination types are MIXED. Fixture safety/precondition setup and primitive AppState fields observed solely as effects of an old widget action do not independently make a case mixed. All assertions and bytes stay untouched."
+    }
+  ],
+  "totals": {
+    "textual_declarations": 40,
+    "runtime_cases": 61,
+    "classification_totals": {
+      "PLANNED": 13,
+      "OLD ONLY": 29,
+      "MIXED": 19
+    }
+  }
+}

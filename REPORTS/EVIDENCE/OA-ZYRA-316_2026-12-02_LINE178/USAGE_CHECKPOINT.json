@@ -1,0 +1,60 @@
+{
+  "checkpoint_utc": "2026-12-02T15:46:25.754146+00:00",
+  "count_only": true,
+  "threads": [
+    {
+      "thread": "01a2375b-abe4-7d62-abd6-fd027b4176d1",
+      "role": "owner",
+      "counts": {
+        "input_tokens": 8105470,
+        "cached_input_tokens": 7969152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 38970,
+        "reasoning_output_tokens": 16315,
+        "total_tokens": 8144440
+      },
+      "timestamp": "2026-12-02T15:45:58.977Z"
+    },
+    {
+      "thread": "01a2375c-49b0-7601-b0b1-3465ebc631f0",
+      "role": "read-only helper",
+      "counts": {
+        "input_tokens": 1547517,
+        "cached_input_tokens": 1514624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7259,
+        "reasoning_output_tokens": 2136,
+        "total_tokens": 1554776
+      },
+      "timestamp": "2026-12-02T15:33:27.023Z"
+    },
+    {
+      "thread": "01a2375c-5d3c-7c33-9d6c-1f41e6b6a674",
+      "role": "read-only helper",
+      "counts": {
+        "input_tokens": 1564826,
+        "cached_input_tokens": 1525376,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6875,
+        "reasoning_output_tokens": 2608,
+        "total_tokens": 1571701
+      },
+      "timestamp": "2026-12-02T15:33:36.839Z"
+    },
+    {
+      "thread": "01a2375d-a31e-7291-87c0-c9ea50f2fef1",
+      "role": "read-only helper",
+      "counts": {
+        "input_tokens": 4277623,
+        "cached_input_tokens": 4212736,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15143,
+        "reasoning_output_tokens": 2811,
+        "total_tokens": 4292766
+      },
+      "timestamp": "2026-12-02T15:46:20.793Z"
+    }
+  ],
+  "total_tokens": 15563683,
+  "note": "Actual last token_count counters; no conversation content retained. Snapshot precedes final publication steps."
+}

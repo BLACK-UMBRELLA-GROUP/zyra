@@ -1,0 +1,15 @@
+{
+  "A": {
+    "content_scan": "gitleaks dir scoped evidence",
+    "content_exit": 0,
+    "outgoing_scan": "gitleaks detect --source . --log-opts=origin/main..HEAD --redact after commit and before push; result in final daily/publication receipt",
+    "content_report_findings": 0
+  },
+  "B": "Scoped evidence contains no private material; final evidence scanner0hits. Working queue has one inherited money-word hit at line169, row142; that row is byte-unchanged by queue receipt proof and excluded from this commit. Only178Status/Built on cells changed; no authored hit. Existing generic description wording in classification rephrased, no case names or source altered.",
+  "C": "none - no ROADMAP row",
+  "D": "none - no app version change",
+  "E": "Neutral authored wording",
+  "F": "none - no behavior or run command change",
+  "scope": "Only line178 evidence is published. Working queue Status/Built on cells recorded but excluded from commit; unrelated staged content untouched.",
+  "timestamp_utc": "2026-12-02T15:46:53.313018+00:00"
+}

@@ -1,0 +1,90 @@
+{
+  "result": "PASS - final evidence content and exact-source hosted gates verified before scoped publication",
+  "reviewed_utc": "2026-12-02T15:49:58.801016+00:00",
+  "scope": "Read-only independent final evidence review; wrote work/final_evidence_review.json only; no source/index/test actions",
+  "findings": [],
+  "prior_findings": "T12-REVIEW-01 and02 resolved in merged/subordinate classification; direct planned-negative and retained API assertions correctly MIXED",
+  "counts": {
+    "declarations": 99,
+    "slice_cases": 127,
+    "consumer_cases": 87,
+    "local_total": 214,
+    "local_before_after": "214 PASS /0 FAIL /0 SKIP both; exact names/outcomes",
+    "classification": {
+      "PLANNED": 17,
+      "OLD ONLY": 89,
+      "MIXED": 21
+    },
+    "old_whole_file": 45,
+    "old_shared_private_fixture": 44,
+    "moved": 0,
+    "splits": 0,
+    "new_siblings": 0,
+    "new_questions": 0
+  },
+  "verified": {
+    "source_ci_diff_empty": true,
+    "all_current_scoped_case_file_hashes_equal_before_after": true,
+    "five_consumers_scope_preserved": true,
+    "GNContext_guard_identity_preserved": true,
+    "all_case_names_exact_after_neutral_reason_wording_change": true,
+    "queue_other_rows_current_hash_matches_immediate_preedit_receipt": true,
+    "foreign_index_exact_equal": true,
+    "note_bytes": 3530,
+    "code_size_exact_equal": true,
+    "scope_comparison": "668 ordinary suites vs660 line172;8 prior T siblings added, none removed; same4 opt-in drivers excluded",
+    "preflight_comparator": "46887352404 /3deee2e5 /8627 cases",
+    "latest_manual_comparator": "46913429463 full push, completed15:44:05 before manual15:45:04; same source,8627cases",
+    "no_new_local_full_gate": true
+  },
+  "queue_proof_scope": "QUEUE_RECEIPT compares the latest queue read immediately before the owner edit: only178Status/Built-on changed; current other-rows hash matches that receipt. Acceptance-to-final whole-queue identity is not claimed: an outside178 update since acceptance was retained, without attribution or rollback. Owner independently checked its initial178 row from its own count/hash-only tool-result evidence; its Note cell is unchanged. PRESERVATION records queue as the sole changed initial working file. Queue is excluded from this publication; source, complete index and all other snapshot groups remain exact.",
+  "hosted": [
+    {
+      "summary": "HOSTED_REQUIRED.json",
+      "run": 46913429463,
+      "event": "push",
+      "source": "f6ee9392db8a94247784b8e4224319b046442222",
+      "required_jobs_green": 4,
+      "passed": 8376,
+      "skipped": 251,
+      "failed": 0,
+      "total": 8627,
+      "case_delta": 0,
+      "max_completed_utc": "2026-12-02T15:44:05Z",
+      "shard_log_hashes_and_actual_totals_verified": true
+    },
+    {
+      "summary": "HOSTED_FULL.json",
+      "run": 46914832353,
+      "event": "workflow_dispatch",
+      "source": "f6ee9392db8a94247784b8e4224319b046442222",
+      "required_jobs_green": 4,
+      "passed": 8376,
+      "skipped": 251,
+      "failed": 0,
+      "total": 8627,
+      "case_delta": 0,
+      "max_completed_utc": "2026-12-02T15:45:04Z",
+      "shard_log_hashes_and_actual_totals_verified": true
+    }
+  ],
+  "public_scan_status": "PUBLIC_CHECKS.json records scoped content secret scan0findings and public evidence0hits; working-queue scanner hit belongs to unchanged inherited row142 excluded from publication. Complete the recorded outgoing commit-range scan after commit and before push, including this review, as the remaining routine publication step.",
+  "reviewed_evidence_sha256": {
+    "CHECKS.json": "37d81582b3c74a9e60fb0c985ee92322d877f3807619c931f10879c19e70a723",
+    "BUILD.json": "a648f5df137de47c2120b8501a2e64185fff4e3b2c0adf597c8bfb399102a66b",
+    "CLASSIFICATION.json": "77c4fd4430690b5e9c7c5582b65919c0c6781f9e3bc4e4130fb8c7a9f86f4ec0",
+    "TASK_NOTE_2026-12-02.md": "abba3e50c576ff929a76ebb0c46f3cb12093773f26749f4187fa2984923dc390",
+    "HOSTED_REQUIRED.json": "ff9ae8584a7ed94beeab2d4213283e8070be6a8d75ec0082b69457a6cd516ff5",
+    "HOSTED_FULL.json": "7128d573a7416e3c387e2a7d9c9bed91221d412d5f4ca2dfc39f76baf57a2760",
+    "QUEUE_RECEIPT.json": "de3f7dbefe593bbaf8be3d0b001b768a331923acd9f15ad3e144af8f596416f7",
+    "PRESERVATION.json": "9735197835731cd6dd49e51776f893505813750e297169d4f2f02e69efbc8b96",
+    "BASELINE_CASES.json": "8d659386205ce78b7725fa6c4592fef322f8c9215cfe0a862312bb371937d992",
+    "FINAL_CASES.json": "0b53584ac6dee5babf1c74921f179dc08e2dae7d5791554fd3bb0ab6d7617556",
+    "CASE_PROOF.json": "a3c723c4e58b654aa80deadb645a5f16e655c82e3272c84cd2526261362a44e8",
+    "ANALYZE.json": "3dfa032fd3d9e1952657fa56ddc3d2e4c1ed97994aac8e8b5c80fca8d0d7f0fe",
+    "CODE_SIZE.json": "868378f31903eecca4d46ee8e1375e545021cdc3c91bf8d609390791f809493c",
+    "DISCOVERY.json": "1129eb1d166b1b4f662c03a92ce5f0ff8fe2985696e4a3a9033394c606134f7f",
+    "HOSTED_COMPARISON_INPUTS.json": "f6e0be17305b71a10714c852249633c846e49fd601e3e18336baad7bfd614ae3",
+    "PUBLIC_CHECKS.json": "6780f38bff76309cd42ab7618c1e8152b643edfaee04d1358f4bdf2d4dc06be0"
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "auditor": "read-only child classify_dashboard_signup",
+  "reviewed_current_source": true,
+  "tests_run": false,
+  "files": [
+    {
+      "file": "SOURCE/test/seeker_dashboard_screen_test.dart",
+      "sha256": "c480d7f8bee1f14d8bffe71792f484b0a211467d796c730a3b2de9680a2a3d58",
+      "declarations": 27,
+      "runtime_cases": 27,
+      "cases": [
+        {
+          "name": "production Dashboard uses Quiet Index with real current status",
+          "classification": "OLD ONLY",
+          "declaration_line": 112,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "scrolling cards fade cleanly before the floating navigation",
+          "classification": "OLD ONLY",
+          "declaration_line": 138,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "a count alone grants no bulk read action or header bell",
+          "classification": "OLD ONLY",
+          "declaration_line": 169,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "fixture failures do not offer an inert Retry in the shared renderer",
+          "classification": "OLD ONLY",
+          "declaration_line": 183,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "My ZYRA swipes between Now and Insights in both directions",
+          "classification": "OLD ONLY",
+          "declaration_line": 203,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "an initial Insights page selects the matching pill",
+          "classification": "OLD ONLY",
+          "declaration_line": 230,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "long counts do not acknowledge unidentified unseen rows",
+          "classification": "OLD ONLY",
+          "declaration_line": 257,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "actual shown unread notification IDs enable the bulk action",
+          "classification": "OLD ONLY",
+          "declaration_line": 269,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "a domain event with unread-looking metadata is not a notification ID",
+          "classification": "OLD ONLY",
+          "declaration_line": 297,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "incomplete onboarding is the answer and opens setup",
+          "classification": "OLD ONLY",
+          "declaration_line": 321,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "protected first-use Seeker landing shows unfinished setup without server reads or stale lab content",
+          "classification": "OLD ONLY",
+          "declaration_line": 349,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "unlatched first-use preview never falls through to live reads",
+          "classification": "OLD ONLY",
+          "declaration_line": 411,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "partial action-source failure never renders a calm day",
+          "classification": "OLD ONLY",
+          "declaration_line": 445,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "Quiet Index shows relevant actions and changes without inventory",
+          "classification": "OLD ONLY",
+          "declaration_line": 481,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "a real future Guardian invitation expiry opens its owner",
+          "classification": "OLD ONLY",
+          "declaration_line": 580,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "an invitation summary without a real future expiry invents no date",
+          "classification": "OLD ONLY",
+          "declaration_line": 627,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "Guardian-status failure retries without guessing a missing Guardian",
+          "classification": "OLD ONLY",
+          "declaration_line": 666,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "Now retains a real missing-Guardian route across tab changes",
+          "classification": "OLD ONLY",
+          "declaration_line": 700,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "a short caught-up dashboard shows the quiet state and can refresh",
+          "classification": "OLD ONLY",
+          "declaration_line": 731,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "Updates failure never renders the successful empty state",
+          "classification": "OLD ONLY",
+          "declaration_line": 784,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "failed refresh visibly retains the last-known Updates rows",
+          "classification": "OLD ONLY",
+          "declaration_line": 801,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "only TRUE unread rows receive an unread affordance",
+          "classification": "OLD ONLY",
+          "declaration_line": 845,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "Insights failure never renders the honest-empty state",
+          "classification": "OLD ONLY",
+          "declaration_line": 897,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "unentitled Insights stays visible with a lock and upgrade route",
+          "classification": "OLD ONLY",
+          "declaration_line": 914,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "a calm advisory does not become personalised account content",
+          "classification": "OLD ONLY",
+          "declaration_line": 961,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "legacy Dashboard Lab state cannot bypass the blank developer default",
+          "classification": "OLD ONLY",
+          "declaration_line": 999,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "production Dashboard fits compact large-text viewport with glassSignals",
+          "classification": "OLD ONLY",
+          "declaration_line": 1051,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        }
+      ],
+      "disposition": "WHOLE FILE OLD ONLY (rule10)",
+      "safe_moves": false,
+      "rereview_direct_positive_negative_planned_comparisons": {
+        "planned_moved_type_assertions": [],
+        "actual_target_notes": "Every case mounts SeekerDashboardScreen except an initial Insights page selects the matching pill, which mounts old ZyraQuietDashboard directly. Its ZyraSegmentedToggle.labels/position assertions are the old dashboard composition contract (Now/Insights selectedTabIndex), not standalone planned toggle behavior. Scrolling case checks old ZyraFadeEdges receives shared ZyraNavBarMetrics; model, theme, sample and AppState uses are fixture inputs or old-owner output expectations. No planned dev-library surface is mounted or asserted positively/negatively."
+      }
+    },
+    {
+      "file": "SOURCE/test/seeker_post_identity_choice_test.dart",
+      "sha256": "d5e6852ec96c8e91b37e18f68f61b6dc58898d2d7b74fe14a0494ec32af04e5a",
+      "declarations": 14,
+      "runtime_cases": 18,
+      "cases": [
+        {
+          "name": "live continue_setup refuses a replaced same-ID account epoch",
+          "classification": "OLD ONLY",
+          "declaration_line": 47,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "live finish_later refuses a replaced same-ID account epoch",
+          "classification": "OLD ONLY",
+          "declaration_line": 47,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "live continue_setup retained callback is harmless after disposal",
+          "classification": "OLD ONLY",
+          "declaration_line": 83,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "live finish_later retained callback is harmless after disposal",
+          "classification": "OLD ONLY",
+          "declaration_line": 83,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "live continue_setup cannot navigate from a covered choice route",
+          "classification": "OLD ONLY",
+          "declaration_line": 115,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "live finish_later cannot navigate from a covered choice route",
+          "classification": "OLD ONLY",
+          "declaration_line": 115,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "live handoff refuses both actions after account switch",
+          "classification": "OLD ONLY",
+          "declaration_line": 157,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "Seeker handoff explains finish-later consequence before app",
+          "classification": "OLD ONLY",
+          "declaration_line": 192,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "account-ready choices use quiet plum and readable accents",
+          "classification": "OLD ONLY",
+          "declaration_line": 216,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "account-ready copy and idle time do not choose for the user",
+          "classification": "OLD ONLY",
+          "declaration_line": 247,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "opposite choice after continue_setup cannot push twice",
+          "classification": "OLD ONLY",
+          "declaration_line": 269,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "opposite choice after finish_later cannot push twice",
+          "classification": "OLD ONLY",
+          "declaration_line": 269,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "local option carries identity to real next overview",
+          "classification": "OLD ONLY",
+          "declaration_line": 311,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "revoked or unlatched local choice never becomes live",
+          "classification": "OLD ONLY",
+          "declaration_line": 358,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "compact large-text decision keeps both actions reachable",
+          "classification": "OLD ONLY",
+          "declaration_line": 390,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "both role overviews use protected Continue without developer Skip",
+          "classification": "OLD ONLY",
+          "declaration_line": 425,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "first-use My ZYRA mounts no inactive account readers",
+          "classification": "OLD ONLY",
+          "declaration_line": 509,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "unlatched Home preview never mounts a live Browse tab",
+          "classification": "OLD ONLY",
+          "declaration_line": 561,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        }
+      ],
+      "disposition": "WHOLE FILE OLD ONLY (rule10)",
+      "safe_moves": false,
+      "rereview_direct_positive_negative_planned_comparisons": {
+        "planned_moved_type_assertions": [],
+        "actual_target_notes": "All type assertions refer to old SeekerPostIdentityChoiceScreen, SeekerOnboardingOverviewScreen, HomeShell, Chapter2Flow, OnboardingStageIntroScreen, WaliOnboardingFlow, BrowseScreen, or shared FloatingNavBar rendered by old HomeShell. BioOnboardingFlow is not imported or asserted. Although actual overview source can select Bio for another checkpoint, all mounted overview fixtures here use profile-incomplete state. Continue reaches old Chapter2Flow and stops there; no Chapter2 completion/next callback can reach Bio. Positive and negative old destination assertions remain old-only. AppState name/gender assertions check old route identity handoff, not a retained route."
+      }
+    },
+    {
+      "file": "SOURCE/test/signup_first_photo_flow_test.dart",
+      "sha256": "3835d969088c93ccf3d2161170edbbacd0a5b2b70940573e92008533d210ba23",
+      "declarations": 16,
+      "runtime_cases": 17,
+      "cases": [
+        {
+          "name": "Seeker requires one photo after DOB and before membership",
+          "classification": "OLD ONLY",
+          "declaration_line": 399,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "cancelled picker keeps the photo question available for retry",
+          "classification": "OLD ONLY",
+          "declaration_line": 419,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "picker error retries successfully without advancing automatically",
+          "classification": "OLD ONLY",
+          "declaration_line": 442,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "busy selection blocks duplicate pick and advance callbacks",
+          "classification": "OLD ONLY",
+          "declaration_line": 469,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "ordinary photo is not advanceable until secure save confirms",
+          "classification": "OLD ONLY",
+          "declaration_line": 506,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "failed replacement retains the confirmed first photo and retries",
+          "classification": "OLD ONLY",
+          "declaration_line": 538,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "foreign storage photo cannot become a signup photo",
+          "classification": "OLD ONLY",
+          "declaration_line": 580,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "upload, signup and batch signing request one-hour photo URLs",
+          "classification": "PLANNED",
+          "declaration_line": 602,
+          "reason": "Direct ZyraPhotoService saveReviewedPhoto/signupPhotoUrl/signedUrlsFor assertions, no old widget mounted."
+        },
+        {
+          "name": "six saved photos reuse the main photo and block a seventh selection",
+          "classification": "OLD ONLY",
+          "declaration_line": 626,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "saved-photo load failure blocks changes and advance until retry succeeds",
+          "classification": "OLD ONLY",
+          "declaration_line": 676,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "six saved photos repair a staged seventh reference to the saved main photo",
+          "classification": "OLD ONLY",
+          "declaration_line": 729,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "marker-only photo recovery failure preserves the untouched essentials sequence",
+          "classification": "OLD ONLY",
+          "declaration_line": 775,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "pending photo ignores a changed owner",
+          "classification": "OLD ONLY",
+          "declaration_line": 843,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "pending photo ignores a changed account epoch",
+          "classification": "OLD ONLY",
+          "declaration_line": 843,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "disposed photo question ignores late progress and picker result",
+          "classification": "OLD ONLY",
+          "declaration_line": 878,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        },
+        {
+          "name": "protected preview photo carries through identity into profile setup",
+          "classification": "MIXED",
+          "declaration_line": 902,
+          "reason": "Old OnboardingFlow/SignupMembershipChoiceScreen leads through current planned InitialIdentityCheckScreen; asserts identity_dev_skip absent, taps planned identity-continue and expects old SeekerPostIdentityChoiceScreen, then old Chapter2Flow photo state. Keep whole; never split its cross-route photo-state assertion. Conservative strict classification; no disposition difference."
+        },
+        {
+          "name": "large-text photo action remains reachable with one clear semantic button",
+          "classification": "OLD ONLY",
+          "declaration_line": 948,
+          "reason": "Case drives/asserts an old onboarding or dashboard surface; shared services/model values supply fixture state or bounds."
+        }
+      ],
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE (rule11); protected cross-route case also rule3",
+      "shared_names": [
+        "setUpAll MockClient closure",
+        "setUp",
+        "tearDown",
+        "tearDownAll",
+        "_installLocalSession",
+        "_ownerId",
+        "_firstUrl",
+        "_localPhoto",
+        "signingLifetimes",
+        "httpCalls",
+        "photoRequests",
+        "savedPhotoRows",
+        "Supabase local transport"
+      ],
+      "safe_moves": false,
+      "rereview_direct_positive_negative_planned_comparisons": {
+        "planned_moved_behavior_assertions": [
+          {
+            "case": "protected preview photo carries through identity into profile setup",
+            "definition": "lib/dev/zyra_planned_identity_verification_screen.dart::InitialIdentityCheckScreen",
+            "reached_via": "lib/screens/onboarding/identity_verification_screen.dart export; OnboardingFlow._verificationScreen (onboarding_flow.dart:497)",
+            "assertions": [
+              "identity_dev_skip absent",
+              "tap identity-continue successfully opens old SeekerPostIdentityChoiceScreen",
+              "retains photo through old handoff and subsequent Chapter2Flow"
+            ]
+          }
+        ],
+        "actual_target_notes": "Other old widget cases stop on old SignupMembershipChoiceScreen or assert it absent. They never reach planned InitialIdentityCheckScreen. advanceSignupQuestionFromCode runs only three pre-photo answers here (name/gender/DOB); its separate verifiedIdentityFixtureCallback is never invoked by this file. OnboardingScaffold and ZyraOnboardingArrowAction are shared rendered containers configured by the old owner; their parameter assertions check old question placement/progression. Photo runner results are injected fixture values, not tests of retained batch code."
+      }
+    }
+  ],
+  "rereview_result": "No classification changes. No extra moved planned type/behavior assertion found beyond protected preview photo MIXED case already recorded. Current source hashes unchanged."
+}

@@ -1,0 +1,141 @@
+{
+  "files": [
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/ANALYZE.json",
+      "bytes": 330,
+      "sha256": "3dfa032fd3d9e1952657fa56ddc3d2e4c1ed97994aac8e8b5c80fca8d0d7f0fe"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/BASELINE_CASES.json",
+      "bytes": 49778,
+      "sha256": "8d659386205ce78b7725fa6c4592fef322f8c9215cfe0a862312bb371937d992"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/BUILD.json",
+      "bytes": 444,
+      "sha256": "a648f5df137de47c2120b8501a2e64185fff4e3b2c0adf597c8bfb399102a66b"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/CASE_PROOF.json",
+      "bytes": 3304,
+      "sha256": "a3c723c4e58b654aa80deadb645a5f16e655c82e3272c84cd2526261362a44e8"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/CHECKS.json",
+      "bytes": 1566,
+      "sha256": "37d81582b3c74a9e60fb0c985ee92322d877f3807619c931f10879c19e70a723"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/CLASSIFICATION.json",
+      "bytes": 49947,
+      "sha256": "77c4fd4430690b5e9c7c5582b65919c0c6781f9e3bc4e4130fb8c7a9f86f4ec0"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/CLASSIFICATION_DASHBOARD_SIGNUP.json",
+      "bytes": 24765,
+      "sha256": "cc7a71b8dcc3191df4382f7e99e4dd3b7320867fcc21cb37f973a4164a35f6f5"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/CLASSIFICATION_MEMBERSHIP_SETTINGS.json",
+      "bytes": 25403,
+      "sha256": "8c2ca4491549a7db6ea4f1e3a5ee26bcaa6b15ac73d15e9e7d35f9fd8d97658a"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/CODE_SIZE.json",
+      "bytes": 875,
+      "sha256": "868378f31903eecca4d46ee8e1375e545021cdc3c91bf8d609390791f809493c"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/DISCOVERY.json",
+      "bytes": 1188,
+      "sha256": "1129eb1d166b1b4f662c03a92ce5f0ff8fe2985696e4a3a9033394c606134f7f"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/EVIDENCE_REVIEW.json",
+      "bytes": 5073,
+      "sha256": "90d6f2a247390b0b7881f788432ff5b67d04d48be4c9890a29c363aae755fa02"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/FINAL_CASES.json",
+      "bytes": 49778,
+      "sha256": "0b53584ac6dee5babf1c74921f179dc08e2dae7d5791554fd3bb0ab6d7617556"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/HOSTED_BASELINE.json",
+      "bytes": 908,
+      "sha256": "38253bb188af4dfa438bb9a8beaee46786bb57898e873b3e8793b149bb4fdb27"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/HOSTED_COMPARISON_INPUTS.json",
+      "bytes": 82155,
+      "sha256": "f6e0be17305b71a10714c852249633c846e49fd601e3e18336baad7bfd614ae3"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/HOSTED_FULL.json",
+      "bytes": 2700,
+      "sha256": "7128d573a7416e3c387e2a7d9c9bed91221d412d5f4ca2dfc39f76baf57a2760"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/HOSTED_REQUIRED.json",
+      "bytes": 2262,
+      "sha256": "ff9ae8584a7ed94beeab2d4213283e8070be6a8d75ec0082b69457a6cd516ff5"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/HOSTED_RUN_46887352404.json",
+      "bytes": 9769,
+      "sha256": "18d22df589466f7442cc6aff89e561ff3316ef4db84f52072806ec58c8cf4831"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/HOSTED_RUN_46913429463.json",
+      "bytes": 10051,
+      "sha256": "a0f683a4b7d473a4ddc1b582881882d66ba11a9bd8f9737ea45886595cfe7e29"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/HOSTED_RUN_46914832353.json",
+      "bytes": 9769,
+      "sha256": "4ddae99bab4df3e0100d71ec17e0af874f9bc9d10e321b0781ca1ed721d28bad"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/INDEPENDENT_HELPER_REVIEW.json",
+      "bytes": 5426,
+      "sha256": "129c2ce2c72c5a259b48e6d254dd2017b7637c62979cd63a4b6da90e7c567095"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/INDEPENDENT_REVIEW.json",
+      "bytes": 8360,
+      "sha256": "71f56b56f3802e2a9092d270c9dc9bd05d3b98b06d5c89de4b89ac2427f7425d"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/PRESERVATION.json",
+      "bytes": 2268,
+      "sha256": "9735197835731cd6dd49e51776f893505813750e297169d4f2f02e69efbc8b96"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/PUBLIC_CHECKS.json",
+      "bytes": 1042,
+      "sha256": "6780f38bff76309cd42ab7618c1e8152b643edfaee04d1358f4bdf2d4dc06be0"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/QUEUE_RECEIPT.json",
+      "bytes": 1574,
+      "sha256": "de3f7dbefe593bbaf8be3d0b001b768a331923acd9f15ad3e144af8f596416f7"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/STARTUP_READS.json",
+      "bytes": 995,
+      "sha256": "fda13eef8773b5663baeb0714df50476be01bb3e99809a7ed00796e94c6a5ceb"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/TASK_NOTE_2026-12-02.md",
+      "bytes": 3530,
+      "sha256": "abba3e50c576ff929a76ebb0c46f3cb12093773f26749f4187fa2984923dc390"
+    },
+    {
+      "path": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/USAGE_CHECKPOINT.json",
+      "bytes": 1812,
+      "sha256": "9c5a0534ff9ca4569854498781dff45eb5aafacbf2fba6e1a15775830cae7a3e"
+    }
+  ],
+  "scope": "Only line178 evidence; manifest excludes its own bytes",
+  "timestamp_utc": "2026-12-02T15:50:42.617140+00:00"
+}

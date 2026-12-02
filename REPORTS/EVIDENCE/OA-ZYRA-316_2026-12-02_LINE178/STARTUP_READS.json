@@ -1,0 +1,15 @@
+{
+  "start_pack_bytes": 24948,
+  "start_pack_sha256": "702d229b3725469fa622e92b54df671064f7d9b2ae4ed73c1cb2eb5531fa0ebb",
+  "absolute_tool": "/Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py",
+  "reads": {
+    "AGENTS.md": 17045,
+    "PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T12_BRIEF_2026-12-01.md": 10129
+  },
+  "user_required_lessons_bytes": 27198,
+  "other_reads": "Current named T12 map row and T section rules; live Q254/Q261/Q262; queue header/177/178/185-187; named tests/helper/current declarations/5consumers/CI scope,shard,workflow/protected driver/code_size; prior177release/172full receipts",
+  "priority": "185/186/187 BUILT; all dr01-dr30 present (dr13 has2); no higher ready follow-up row at acceptance",
+  "prior_release": "177 owner final receipt explicitly released SOURCE and owned index",
+  "source_head": "f6ee9392db8a94247784b8e4224319b046442222",
+  "disk": "31 GiB available at preflight; greater than15GB"
+}

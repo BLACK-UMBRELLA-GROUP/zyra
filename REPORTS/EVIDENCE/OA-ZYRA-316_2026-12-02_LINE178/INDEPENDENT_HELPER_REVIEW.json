@@ -1,0 +1,123 @@
+{
+  "reviewer": "independent read-only helper/slider reviewer",
+  "result": "PASS - no extraction permitted or needed under current rules3/4/5/11",
+  "scope": "Current source audit only; no test execution or hosted workflow action by reviewer",
+  "inputs": {
+    "SOURCE/test/support/queue44_scenario_fixture_catalog.dart": "40fcc6b20273f5b2c5834bb723f9b09df44a071e35c73fd0968d14526fa13635",
+    "SOURCE/test/segmented_slider_consistency_test.dart": "25169724527d89840ade83148a04708193bf757c30d0fb77a8a466d7601125ac",
+    "SOURCE/test/dev_toggle_subtext_cleanup_test.dart": "372fbd4535a311cd841e2f7d00c5e9f4ea266cfe98aea881a8540e219ed7f79b",
+    "SOURCE/test/dev_scenario_panel_policy_test.dart": "1799119e1a6424a6ec46b1eebeb6c3cf729da575f51a86a0cdc1ccc2d306833e",
+    "SOURCE/test/guardian_design_control_test.dart": "b5f6d3e03f398d2a72f4dfabadeab6fd38db1e82c813af00487171c0396f6b99",
+    "SOURCE/test/zyra_seeker_page_options_test.dart": "824b99e8e41df9adb38f1b95af1b1b616c1bd1585f8b6c5918cebb034b7558c6",
+    "SOURCE/test/zyra_guardian_page_options_test.dart": "3b299c13f85157a65c9ed4c58996a688c9e0696881fbae6277c15852d8c3249f"
+  },
+  "helper": {
+    "file": "SOURCE/test/support/queue44_scenario_fixture_catalog.dart",
+    "declarations": 0,
+    "runtime_cases": 0,
+    "public_classes": [
+      "Queue44SeekerCatalog",
+      "Queue44GuardianCatalog"
+    ],
+    "disposition": "LEFT WHOLE - MIXED SHARED HELPER (rules3/4)",
+    "reason": "No OLD ONLY exported declaration. Queue44SeekerCatalog has no legacy GN dependency. Queue44GuardianCatalog serves dashboard, Seekers, Network and Notifications; its context getter reads GNContext.instance.isMainWali for all pages. options captures context before mapping every _pageOptions choice; every non-null callback rejects non-current owner, revoked developer access, or changed context before invoking the existing choice. Moving only Network rows would not eliminate old dependency and changing guard would weaken stale callback semantics. Extracting private _networkOptions/_roles would cross private library boundaries and change existing helper identity. Preserve file and imports byte-for-byte.",
+    "private_members": [
+      "_s",
+      "_promotion",
+      "_pageOptions",
+      "_networkOptions",
+      "_roles",
+      "_linkedSeekers",
+      "_counts",
+      "_unreadBadge",
+      "_dashboardOptions",
+      "_journeys"
+    ],
+    "guard_lines": [
+      356,
+      359,
+      374,
+      377,
+      380
+    ],
+    "consumers": [
+      "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+      "SOURCE/test/dev_scenario_panel_policy_test.dart",
+      "SOURCE/test/guardian_design_control_test.dart",
+      "SOURCE/test/zyra_seeker_page_options_test.dart",
+      "SOURCE/test/zyra_guardian_page_options_test.dart"
+    ],
+    "old_declarations": [
+      {
+        "name": "GNScene",
+        "file": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+        "line": 58
+      },
+      {
+        "name": "GNNetworkCardDesign",
+        "file": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+        "line": 167
+      },
+      {
+        "name": "GNNetworkActionLayout",
+        "file": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+        "line": 176
+      },
+      {
+        "name": "GNNetworkPreviewArea",
+        "file": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+        "line": 186
+      },
+      {
+        "name": "GNContext",
+        "file": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+        "line": 188
+      }
+    ],
+    "planned_library_move_found": false
+  },
+  "slider": {
+    "file": "SOURCE/test/segmented_slider_consistency_test.dart",
+    "declarations": 2,
+    "runtime_cases": 4,
+    "cases": [
+      {
+        "name": "Connections motion is the single segmented-slider specification",
+        "class": "MIXED",
+        "reason": "Asserts retained shared ZyraSegmentedMotion values and reads all five old surface source files to require common motion. Splitting adds a declaration/name contrary to rule5 and Q254; retain rule3 exception."
+      },
+      {
+        "name": "2 segments retain unseen counts without painted dots",
+        "class": "PLANNED",
+        "reason": "Mounts shared ZyraSegmentedToggle and asserts its badges, semantics, locked upgrade labeling, touch selection and motion at large text."
+      },
+      {
+        "name": "3 segments retain unseen counts without painted dots",
+        "class": "PLANNED",
+        "reason": "Mounts shared ZyraSegmentedToggle and asserts its badges, semantics, locked upgrade labeling, touch selection and motion at large text."
+      },
+      {
+        "name": "4 segments retain unseen counts without painted dots",
+        "class": "PLANNED",
+        "reason": "Mounts shared ZyraSegmentedToggle and asserts its badges, semantics, locked upgrade labeling, touch selection and motion at large text."
+      }
+    ],
+    "text_reads": [
+      "lib/screens/connections/connections_screen.dart",
+      "lib/widgets/zyra_quiet_dashboard.dart",
+      "lib/screens/profile/past_journeys_screen.dart",
+      "lib/screens/wali/wali_network_screen.dart",
+      "lib/screens/wali/wali_dashboard_screen.dart"
+    ],
+    "old_only_cases": 0,
+    "disposition": "LEFT WHOLE - MIXED rule3; no OLD ONLY case"
+  },
+  "findings": [],
+  "new_question_needed": false,
+  "reviewed_rules": [
+    "DOC-ZYRA-0555 live How3/4/5/10/11 and Checks",
+    "Q254 answered",
+    "Q261 answered",
+    "Q262 answered"
+  ]
+}

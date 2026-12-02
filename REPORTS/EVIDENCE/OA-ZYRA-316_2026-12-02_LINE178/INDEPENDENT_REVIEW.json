@@ -1,0 +1,166 @@
+{
+  "result": "PASS - local evidence reviewed before publication; classification findings resolved; hosted gates PENDING",
+  "reviewed_utc": "2026-12-02T15:35:09.263377+00:00",
+  "reviewer": "independent pre-publication reviewer (read-only repo; wrote only work/prepublication_review.json)",
+  "reviewed_evidence_sha256": {
+    "CLASSIFICATION.json": "7463cb87f0febe4a8c5f406d06a56761247ca03390005bc9a356977fc3f17665",
+    "BASELINE_CASES.json": "8d659386205ce78b7725fa6c4592fef322f8c9215cfe0a862312bb371937d992",
+    "FINAL_CASES.json": "0b53584ac6dee5babf1c74921f179dc08e2dae7d5791554fd3bb0ab6d7617556",
+    "CASE_PROOF.json": "a3c723c4e58b654aa80deadb645a5f16e655c82e3272c84cd2526261362a44e8",
+    "ANALYZE.json": "3dfa032fd3d9e1952657fa56ddc3d2e4c1ed97994aac8e8b5c80fca8d0d7f0fe",
+    "CODE_SIZE.json": "868378f31903eecca4d46ee8e1375e545021cdc3c91bf8d609390791f809493c",
+    "PRESERVATION.json": "dd98c9d5395a7e6818c963992abaf61c7f5cd15e3212e9d841979cf8add0222a",
+    "DISCOVERY.json": "1129eb1d166b1b4f662c03a92ce5f0ff8fe2985696e4a3a9033394c606134f7f",
+    "INDEPENDENT_HELPER_REVIEW.json": "129c2ce2c72c5a259b48e6d254dd2017b7637c62979cd63a4b6da90e7c567095",
+    "HOSTED_RUN_46913429463.json": "8238e01d9395112745fe5cae10bb678c8c2b8d4a8df166350077c26824793950",
+    "HOSTED_RUN_46914832353.json": "a6e74c70ee649d647330e94d552f008308edc3e9c207dc84c433cc5345f95a47"
+  },
+  "findings": [
+    {
+      "id": "T12-REVIEW-01",
+      "action_under": "OA-ZYRA-316 / DOC-ZYRA-0555 evidence classification correction",
+      "file": "SOURCE/test/signup_membership_choice_test.dart",
+      "severity": "evidence accuracy; no source effect",
+      "finding": "Nine OLD ONLY runtime cases directly assert that planned InitialIdentityCheckScreen is absent. Under literal actual asserted dependency rule and T11 precedent, they are MIXED. Their old route refusal contract is inseparable and remains whole under rule3, while private setup keeps all old-only cases whole under rule11.",
+      "required_action": "Reclassify the nine listed cases MIXED and update merged totals/task note; no source mutation and no new QUESTION.",
+      "case_names": [
+        "seeker complete form shows separate required Membership choice",
+        "seeker epoch replacement between saves cannot publish intent",
+        "seeker stale same-account flow cannot save or publish a new choice",
+        "seeker revoked preview cannot use retained membership callbacks",
+        "guardian complete form shows separate required Membership choice",
+        "guardian epoch replacement between saves cannot publish intent",
+        "guardian stale same-account flow cannot save or publish a new choice",
+        "guardian revoked preview cannot use retained membership callbacks",
+        "failed secure choice save remains on Membership with retry message"
+      ],
+      "assertion_lines": [
+        386,
+        796,
+        835,
+        887,
+        912
+      ],
+      "expected_file_totals": {
+        "PLANNED": 8,
+        "OLD ONLY": 12,
+        "MIXED": 11
+      },
+      "expected_slice_totals": {
+        "PLANNED": 17,
+        "OLD ONLY": 89,
+        "MIXED": 21
+      },
+      "status": "RESOLVED in refreshed merged and subordinate classifications"
+    },
+    {
+      "id": "T12-REVIEW-02",
+      "action_under": "OA-ZYRA-316 / DOC-ZYRA-0555 evidence classification correction",
+      "severity": "evidence accuracy; no source effect",
+      "finding": "Six additional OLD ONLY cases directly assert retained model/service API method results, separately from observing old widget effects. They are MIXED under rule1 and remain inseparable rule3 exceptions in rule11 whole files.",
+      "cases": [
+        {
+          "file": "SOURCE/test/seeker_membership_limits_test.dart",
+          "name": "duplicate Consider does not consume daily allowance",
+          "assertion_line": 422,
+          "api": "ZyraSeekerBasicUsageStore.load().considersToday"
+        },
+        {
+          "file": "SOURCE/test/signup_membership_choice_test.dart",
+          "name": "seeker Family first-month total and renewal stay separate in preview false",
+          "assertion_line": 619,
+          "api": "choice.isValidFor(role)"
+        },
+        {
+          "file": "SOURCE/test/signup_membership_choice_test.dart",
+          "name": "seeker Family first-month total and renewal stay separate in preview true",
+          "assertion_line": 619,
+          "api": "choice.isValidFor(role)"
+        },
+        {
+          "file": "SOURCE/test/signup_membership_choice_test.dart",
+          "name": "guardian Family first-month total and renewal stay separate in preview false",
+          "assertion_line": 619,
+          "api": "choice.isValidFor(role)"
+        },
+        {
+          "file": "SOURCE/test/signup_membership_choice_test.dart",
+          "name": "guardian Family first-month total and renewal stay separate in preview true",
+          "assertion_line": 619,
+          "api": "choice.isValidFor(role)"
+        },
+        {
+          "file": "SOURCE/test/signup_membership_choice_test.dart",
+          "name": "Family keeps the selected account role and permits zero other-role places",
+          "assertion_line": 739,
+          "api": "choice.isValidFor(ZyraSignupRole.guardian)"
+        }
+      ],
+      "status": "RESOLVED in refreshed merged and subordinate classifications"
+    }
+  ],
+  "verified": {
+    "declarations": 99,
+    "slice_runtime_cases": 127,
+    "consumer_runtime_cases": 87,
+    "total_runtime_cases": 214,
+    "all_classified_case_names_equal_runtime_names": true,
+    "case_name_result_skip_hidden_parity": true,
+    "before_exit": 0,
+    "after_exit": 0,
+    "all_twelve_suites_passed_no_skip_no_failure": true,
+    "seven_test_files_before_after_current_hash_equal": true,
+    "helper_bytes_equal_and_same_five_consumers": true,
+    "slice_fixture_assertions_setup_and_group_order_unchanged": true,
+    "analyzer_clean_protected_no_pub": true,
+    "code_size_before_after_equal": true,
+    "no_source_app_lib_changes": true,
+    "independently_rehashed_snapshot_groups": {
+      "protected": 2441,
+      "lib": 400,
+      "prior_evidence": 26873,
+      "source_build_evidence": 16751,
+      "golden_capture": 11337,
+      "foreign_dirty": 343
+    },
+    "snapshot_changes": [],
+    "scope_lists_support_and_workflow_unchanged": true,
+    "other_direct_negative_planned_type_assertions_found": false,
+    "protected_preview_photo_cross_planned_idv_mixed_confirmed": true,
+    "direct_membership_store_refusal_mixed_confirmed": true,
+    "final_classification_totals": {
+      "PLANNED": 17,
+      "OLD ONLY": 89,
+      "MIXED": 21
+    },
+    "foreign_index_exact_equal": true,
+    "no_retained_model_service_method_assertions_left_misclassified_old_only": true,
+    "current_source_and_ci_tracked_diff_empty": true
+  },
+  "helper_review": "GNContext.instance.isMainWali in Queue44GuardianCatalog.context is captured and checked around every non-null Guardian choice callback across all pages. No OLD ONLY export. Whole helper under rules3/4, unchanged. Five importers match DISCOVERY and test selection.",
+  "consumers": {
+    "test/dev_toggle_subtext_cleanup_test.dart": 26,
+    "test/dev_scenario_panel_policy_test.dart": 29,
+    "test/guardian_design_control_test.dart": 2,
+    "test/zyra_seeker_page_options_test.dart": 16,
+    "test/zyra_guardian_page_options_test.dart": 14
+  },
+  "hosted": {
+    "required_push": {
+      "run": 46913429463,
+      "head": "f6ee9392db8a94247784b8e4224319b046442222",
+      "status": "PENDING at supplied snapshot"
+    },
+    "mandatory_manual_full": {
+      "run": 46914832353,
+      "head": "f6ee9392db8a94247784b8e4224319b046442222",
+      "status": "PENDING at supplied snapshot"
+    },
+    "release_requirement": "Verify exact-source required jobs green and manual full total equals latest comparable full8,627 cases; do not publish evidence while doing so would cancel required source gates."
+  },
+  "no_new_question_required": true,
+  "no_source_edits_recommended": true,
+  "classification_boundary": "Direct planned component assertions, positive or negative, and direct retained model/service method assertions are MIXED. Shared model/primitive values used only as old-widget fixtures or observed old action effects do not alone create a separate planned contract.",
+  "oa": "OA-ZYRA-316",
+  "brief": "DOC-ZYRA-0555"
+}

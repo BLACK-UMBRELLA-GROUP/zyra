@@ -1,0 +1,85 @@
+{
+  "verdict": "PASS",
+  "run_id": 46914832353,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46914832353",
+  "commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "event": "workflow_dispatch",
+  "workflow": "Existing zyra-ci.yml; bare workflow_dispatch with no inputs",
+  "required_jobs": [
+    {
+      "name": "Select Flutter tests",
+      "databaseId": 143579845602,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Flutter checks (shard 0)",
+      "databaseId": 143581391212,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Flutter checks (shard 2)",
+      "databaseId": 143581391259,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Flutter checks (shard 1)",
+      "databaseId": 143581391285,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "shards": [
+    {
+      "shard": 0,
+      "job_id": 143581391212,
+      "status": "completed",
+      "conclusion": "success",
+      "mode": "full",
+      "passed": 2812,
+      "skipped": 139,
+      "failed": 0,
+      "log_sha256": "0f6eb45099fd8cfb1e4302507a904f81c5a22aa896414a23d3c92a1e1cfed409"
+    },
+    {
+      "shard": 2,
+      "job_id": 143581391259,
+      "status": "completed",
+      "conclusion": "success",
+      "mode": "full",
+      "passed": 2704,
+      "skipped": 71,
+      "failed": 0,
+      "log_sha256": "55d7479e46bbc8731f67c408646e6fa027230bdcc9957d9784cea4e56044694b"
+    },
+    {
+      "shard": 1,
+      "job_id": 143581391285,
+      "status": "completed",
+      "conclusion": "success",
+      "mode": "full",
+      "passed": 2860,
+      "skipped": 41,
+      "failed": 0,
+      "log_sha256": "594fa876e8cff20961704f4bbc0cbf5e3c5c2ba10aac5bc8fef4bbc77bc52e31"
+    }
+  ],
+  "passed": 8376,
+  "skipped": 251,
+  "failed": 0,
+  "total": 8627,
+  "baseline_run": 46913429463,
+  "baseline_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "baseline_total": 8627,
+  "case_delta": 0,
+  "scope": "Full ordinary discovery:668suites vs660at line172;8earlier T sibling files added, no suites removed; same4opt-in rendered-text drivers excluded. T12 changes no SOURCE or workflow bytes.",
+  "failed_full_runs": 0,
+  "failed_connectivity_attempts": 0,
+  "preflight_full_green_run": 46887352404,
+  "preflight_full_green_commit": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+  "preflight_total": 8627,
+  "baseline_event": "push, proven full ordinary mode",
+  "latest_comparable_policy": "Compare against the latest earlier completed green ordinary full job set; also preserve the independent line172 preflight full baseline. Optional rendered-text audit jobs are not this gate."
+}

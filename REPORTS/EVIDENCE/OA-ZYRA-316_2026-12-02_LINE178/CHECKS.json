@@ -1,0 +1,48 @@
+{
+  "line": 178,
+  "slice": "T12",
+  "oa": "OA-ZYRA-316",
+  "brief": "DOC-ZYRA-0555",
+  "source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "local": "PASS: exact BASELINE_CASES.json / FINAL_CASES.json and CASE_PROOF.json",
+  "slice_cases": 127,
+  "consumer_cases": 87,
+  "passed_before_after": [
+    214,
+    214
+  ],
+  "skipped_before_after": [
+    0,
+    0
+  ],
+  "failed_before_after": [
+    0,
+    0
+  ],
+  "declarations_before_after": [
+    99,
+    99
+  ],
+  "classification": {
+    "PLANNED": 17,
+    "OLD ONLY": 89,
+    "MIXED": 21
+  },
+  "moved_cases": 0,
+  "new_siblings": [],
+  "analyzer": "PASS: ANALYZE.json, protected --no-pub",
+  "code_size": "PASS: CODE_SIZE.json, exact equality",
+  "independent_review": "PASS local: INDEPENDENT_REVIEW.json",
+  "public": "PUBLIC_CHECKS.json",
+  "hosted_required": "PASS: HOSTED_REQUIRED.json, run46913429463, exact accepted source, full ordinary mode",
+  "hosted_full": "PASS: HOSTED_FULL.json, run46914832353, existing workflow_dispatch,8627total,delta0",
+  "manual_full_reason": "178 is the mandatory sixth-slice checkpoint; existing bare workflow_dispatch, no inputs and no workflow change",
+  "source_and_evidence_preservation": "PASS: PRESERVATION.json",
+  "new_questions": [],
+  "exceptions": "Rules3/4/10/11; detailed per-case CLASSIFICATION.json and helper DISCOVERY.json",
+  "failed_full_runs": 0,
+  "failed_connectivity_attempts": 0,
+  "s44": "No new whole-app local gate; existing ordinary hosted full checkpoint only",
+  "live": false,
+  "completed_utc": "2026-12-02T15:45:47.148387+00:00"
+}

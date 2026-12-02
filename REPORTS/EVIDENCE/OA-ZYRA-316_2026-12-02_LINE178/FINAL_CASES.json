@@ -1,0 +1,1592 @@
+{
+  "exit_code": 0,
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "test",
+    "--no-pub",
+    "--reporter",
+    "json",
+    "test/seeker_dashboard_screen_test.dart",
+    "test/seeker_membership_limits_test.dart",
+    "test/seeker_post_identity_choice_test.dart",
+    "test/segmented_slider_consistency_test.dart",
+    "test/settings_navigation_opening_owner_test.dart",
+    "test/signup_first_photo_flow_test.dart",
+    "test/signup_membership_choice_test.dart",
+    "test/dev_toggle_subtext_cleanup_test.dart",
+    "test/dev_scenario_panel_policy_test.dart",
+    "test/guardian_design_control_test.dart",
+    "test/zyra_seeker_page_options_test.dart",
+    "test/zyra_guardian_page_options_test.dart"
+  ],
+  "done": {
+    "success": true,
+    "type": "done",
+    "time": 15002
+  },
+  "cases": [
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "Founder limits and every capped add boundary",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "downgrade preserves profiles and recent-decline display copies",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "hydrated newest-first declines and new/repeated Pass keep latest ten",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "Save at cap keeps prior decision; Pass still removes Consider",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "daily refusal does not change a Saved profile",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "Connections fifth blocks Browse with an old four-use display cache",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "simultaneous page claims share five slots; account key is captured",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "a delayed swipe cannot overwrite a newer daily Consider claim",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "failed allowance write (false) preserves prior state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "failed allowance write (true) preserves prior state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "duplicate Consider does not consume daily allowance",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_membership_limits_test.dart",
+      "name": "history lock Upgrade opens honest information, never changes plan",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "production Dashboard uses Quiet Index with real current status",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "live continue_setup refuses a replaced same-ID account epoch",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "scrolling cards fade cleanly before the floating navigation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "live continue_setup retained callback is harmless after disposal",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "live continue_setup cannot navigate from a covered choice route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "live finish_later refuses a replaced same-ID account epoch",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "a count alone grants no bulk read action or header bell",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "live finish_later retained callback is harmless after disposal",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "fixture failures do not offer an inert Retry in the shared renderer",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "live finish_later cannot navigate from a covered choice route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "My ZYRA swipes between Now and Insights in both directions",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "live handoff refuses both actions after account switch",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "Seeker handoff explains finish-later consequence before app",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "account-ready choices use quiet plum and readable accents",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "an initial Insights page selects the matching pill",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "account-ready copy and idle time do not choose for the user",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "long counts do not acknowledge unidentified unseen rows",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "opposite choice after continue_setup cannot push twice",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "actual shown unread notification IDs enable the bulk action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "a domain event with unread-looking metadata is not a notification ID",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "incomplete onboarding is the answer and opens setup",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "opposite choice after finish_later cannot push twice",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "protected first-use Seeker landing shows unfinished setup without server reads or stale lab content",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "unlatched first-use preview never falls through to live reads",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "partial action-source failure never renders a calm day",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "Quiet Index shows relevant actions and changes without inventory",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "local option carries identity to real next overview",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "a real future Guardian invitation expiry opens its owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "an invitation summary without a real future expiry invents no date",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "Guardian-status failure retries without guessing a missing Guardian",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "revoked or unlatched local choice never becomes live",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "Now retains a real missing-Guardian route across tab changes",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "compact large-text decision keeps both actions reachable",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "both role overviews use protected Continue without developer Skip",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "a short caught-up dashboard shows the quiet state and can refresh",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "Updates failure never renders the successful empty state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "failed refresh visibly retains the last-known Updates rows",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "only TRUE unread rows receive an unread affordance",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "Insights failure never renders the honest-empty state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "unentitled Insights stays visible with a lock and upgrade route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "first-use My ZYRA mounts no inactive account readers",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_post_identity_choice_test.dart",
+      "name": "unlatched Home preview never mounts a live Browse tab",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "a calm advisory does not become personalised account content",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "legacy Dashboard Lab state cannot bypass the blank developer default",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/seeker_dashboard_screen_test.dart",
+      "name": "production Dashboard fits compact large-text viewport with glassSignals",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/segmented_slider_consistency_test.dart",
+      "name": "Connections motion is the single segmented-slider specification",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/segmented_slider_consistency_test.dart",
+      "name": "2 segments retain unseen counts without painted dots",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/segmented_slider_consistency_test.dart",
+      "name": "3 segments retain unseen counts without painted dots",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/segmented_slider_consistency_test.dart",
+      "name": "4 segments retain unseen counts without painted dots",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "actual Settings keeps saved strength and rejects a stale slider after a newer choice or account switch",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "Seeker requires one photo after DOB and before membership",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "Seeker retained rows deny account replacement",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "Seeker retained rows deny account ABA",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "Seeker covered rows do nothing and remain usable after return",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "Family counts are independent and include the signup account role",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "malformed preference and authority-bearing payloads are rejected",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "seeker old form preserves answers before photo and membership",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "guardian old form preserves answers before photo and membership",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "opaque intent survives form erasure, then signout erases both",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "membership writes require confirmed readback and current owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "preview storage is denied rather than becoming ordinary signup",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "delayed intent read refuses same-owner epoch replacement",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "seeker complete form shows separate required Membership choice",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "Seeker disposed row callbacks never look up a deactivated ancestor",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "cancelled picker keeps the photo question available for retry",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "Guardian retained rows deny account replacement",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "Guardian retained rows deny account ABA",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "picker error retries successfully without advancing automatically",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "Guardian covered rows do nothing and remain usable after return",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "busy selection blocks duplicate pick and advance callbacks",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "Guardian disposed row callbacks never look up a deactivated ancestor",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "ordinary photo is not advanceable until secure save confirms",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "SDK-only ABA cannot reuse old Settings without a generation change",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "seeker protected walkthrough reaches choice then IDV without storage",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "393 Home is compact without losing options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "same-key role replacement permanently denies retained rows",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "failed replacement retains the confirmed first photo and retries",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "same-key sources replacement permanently denies retained rows",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "foreign storage photo cannot become a signup photo",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "same-key membership display replacement permanently denies retained rows",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "upload, signup and batch signing request one-hour photo URLs",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "preview latch ABA cannot make old ordinary rows active again",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "six saved photos reuse the main photo and block a seventh selection",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "430 Home is compact without losing options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "all Home actions keep exactly their supplied callback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "busy Home retains existing disabled and enabled actions",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "same-member token refresh and healthy rebuild preserve navigation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "saved-photo load failure blocks changes and advance until retry succeeds",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "motion options remain label-only and enabled=true",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "motion options remain label-only and enabled=false",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "short option labels still select their local presentation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "six saved photos repair a staged seventh reference to the saved main photo",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "guardian complete form shows separate required Membership choice",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "entry 393 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "entry 430 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "entry 320_200 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "account change during a child never refreshes stale row authority",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "entry 393_200 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "guardian protected walkthrough reaches choice then IDV without storage",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "marker-only photo recovery failure preserves the untouched essentials sequence",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "entry 430_200 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "seeker 393 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "seeker 430 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "seeker 320_200 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "seeker 393_200 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "seeker 430_200 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "guardian 393 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "guardian 430 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "retained Settings Back respects cover and current owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "guardian 320_200 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "guardian 393_200 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "guardian 430_200 panel keeps concise usable doors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "ordinary members see no developer rail or picker options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "page options retain disabled reasons and actionable errors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "Seeker reset explanation remains and Cancel does not reset",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_toggle_subtext_cleanup_test.dart",
+      "name": "short recovery labels still open and leave the actual error",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "seeker introductory offer stays in the protected Seeker preview false",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/settings_navigation_opening_owner_test.dart",
+      "name": "retained Settings Back respects cover and changed owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "seeker introductory offer stays in the protected Seeker preview true",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "guardian introductory offer stays in the protected Seeker preview false",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "guardian introductory offer stays in the protected Seeker preview true",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "Basic stays chosen until the explicit One suggestion is pressed",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "pending photo ignores a changed owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "pending photo ignores a changed account epoch",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "saving disables the offer suggestion and preserves Basic",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "disposed photo question ignores late progress and picker result",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "seeker Family first-month total and renewal stay separate in preview false",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "protected preview photo carries through identity into profile setup",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "seeker Family first-month total and renewal stay separate in preview true",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "guardian Family first-month total and renewal stay separate in preview false",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "guardian Family first-month total and renewal stay separate in preview true",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_first_photo_flow_test.dart",
+      "name": "large-text photo action remains reachable with one clear semantic button",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "saving disables Family count changes",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "Family keeps the selected account role and permits zero other-role places",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "seeker epoch replacement between saves cannot publish intent",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "seeker stale same-account flow cannot save or publish a new choice",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "seeker revoked preview cannot use retained membership callbacks",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "guardian epoch replacement between saves cannot publish intent",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "guardian stale same-account flow cannot save or publish a new choice",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "guardian revoked preview cannot use retained membership callbacks",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "zero preview counts never hide a real Journey",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "developer reset enters an isolated zero-card Connections state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "preview counts add cards without replacing real account truth",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "clean panel migration removes only retired invisible counters",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "developer popups retain limits but no sponsored-card state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Active Journey preview options follow the current plan limits",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Connections keeps the chosen card and heading styles",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Introduction lab clamps 0\u20135 and reset clears local previews",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Activity labs clamp 0\u20135 and reset clears all local previews",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "local Activity actions move one fixture without account-state writes",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Introduction fixtures use the same local destination boundary",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Comet line is the locked shared loading motion",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Browse swipe lab retains Full Aura as its reset default",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Home tools omit the retired compatibility breakdown toggle",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/signup_membership_choice_test.dart",
+      "name": "failed secure choice save remains on Membership with retry message",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Browse motion lab appends five distinct local profiles",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Browse preview pool follows the opposite-gender rule",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "shared Pause preview exposes every approved state and resets",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "style lab has 18 reading faces and never changes the wordmark",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "the Poppins default is bundled for offline first launch",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "the separate Syne wordmark is bundled for offline first paint",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "retired palette selections keep the locked Ivory background",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "three developer doors omit retired visual comparisons",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Developer controls do not expose loading or style selectors",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "main-app Founder panel exposes local scenarios but omits server tools",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "main-app Founder membership is local and live Guardian source is absent",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Connections actions follow the actual segment without another selector",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/guardian_design_control_test.dart",
+      "name": "Guardian preview includes zero through three active Journeys",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Pause decision state belongs only to page-aware Active Journey actions",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/guardian_design_control_test.dart",
+      "name": "Quiet sections is canonical and has no comparison toggle",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Introduction control stages locally and opens the real segment",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/dev_scenario_panel_policy_test.dart",
+      "name": "Guardian uses the same page-aware three-door control",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "browse Actions separates every contextual category",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "connections Actions separates every contextual category",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "dashboard Actions separates every contextual category",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "guardian Actions separates every contextual category",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "profile Actions separates every contextual category",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "activeJourney Actions separates every contextual category",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "Browse keeps Full Aura and plan-appropriate limit previews",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "Journeys keeps all bounded counts without live actions",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "Connections follows real section state without selecting or staging",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "Introduction selection calls its existing reveal once",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "Guardian and active Journey retain only their own choices",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "Profile membership is local and stale or revoked callbacks are inert",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "separate category controls fit a narrow screen at large text",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "My ZYRA header follows the active renderer tab",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "legacy seeded controls remain in their existing page catalogs",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_seeker_page_options_test.dart",
+      "name": "failed membership selection stays unchanged and reports failure",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "dashboard Actions separates every category without nested panels",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "network Actions separates every category without nested panels",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "seekers Actions separates every category without nested panels",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "notifications Actions separates every category without nested panels",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "profile Actions separates every category without nested panels",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "Seekers named values use existing bounded counts and preserve received-invite denial",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "Additional Guardian denies all Journey preview setters and reveals no Journey rows",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "Main Journey choices retain slot caps, canonical stages and review prerequisite",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "Network role, scene and reset operate the existing GNContext without granting production authority",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "Guardian Insights excludes Now-only legacy Journey and roster choices",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "Home and second Preview retain their own existing tools",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "a menu opened before a role change cannot restore Main access",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "Guardian grouped menu opens on narrow large-text screens",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "test/zyra_guardian_page_options_test.dart",
+      "name": "ordinary members receive no Guardian developer panel",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    }
+  ],
+  "by_file": {
+    "test/seeker_membership_limits_test.dart": {
+      "passed": 12,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/seeker_dashboard_screen_test.dart": {
+      "passed": 27,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/seeker_post_identity_choice_test.dart": {
+      "passed": 18,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/segmented_slider_consistency_test.dart": {
+      "passed": 4,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/settings_navigation_opening_owner_test.dart": {
+      "passed": 18,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/signup_first_photo_flow_test.dart": {
+      "passed": 17,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/signup_membership_choice_test.dart": {
+      "passed": 31,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/dev_toggle_subtext_cleanup_test.dart": {
+      "passed": 26,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/dev_scenario_panel_policy_test.dart": {
+      "passed": 29,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/guardian_design_control_test.dart": {
+      "passed": 2,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/zyra_seeker_page_options_test.dart": {
+      "passed": 16,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/zyra_guardian_page_options_test.dart": {
+      "passed": 14,
+      "skipped": 0,
+      "failed": 0
+    }
+  },
+  "log_sha256": "29ce8de711da45cb3d2d99112fa8d872c492f8197b1fe5e1c0fcd1f9ff12372c"
+}

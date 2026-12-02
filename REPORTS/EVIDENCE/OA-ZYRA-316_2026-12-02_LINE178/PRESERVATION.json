@@ -1,0 +1,50 @@
+{
+  "protected": {
+    "checked": 2441,
+    "changed": [],
+    "manifest_sha256": "d49093a97d1781bcdfeb095fcf7dc3de30677931ae14f2d24e70bcc74f9dba0a"
+  },
+  "lib": {
+    "checked": 400,
+    "changed": [],
+    "manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5"
+  },
+  "prior_evidence": {
+    "checked": 26873,
+    "changed": [],
+    "manifest_sha256": "b4212564da2763e76901c58e7120afcfc7d1418a7e68add921ecc8e1c91b0647"
+  },
+  "source_build_evidence": {
+    "checked": 16751,
+    "changed": [],
+    "manifest_sha256": "d98f0ec88d1cff4a3dc3c8435d2ac93f2a48dd72008cdeef442cff93f57cedaf"
+  },
+  "golden_capture": {
+    "checked": 11337,
+    "changed": [],
+    "manifest_sha256": "f17daa3d903611f0c93078be610a77578a44fd6cd42a6ec6eb8c045807f2389d"
+  },
+  "foreign_dirty": {
+    "checked": 343,
+    "changed": [
+      "PRODUCT/APPROVED/BUILD_QUEUE.md"
+    ],
+    "manifest_sha256": "c1958d2accd8d6e99152b3bbef0aef0d6be5bc2f2a5ad62169af262fe2af1f5f"
+  },
+  "accepted_head": "f6ee9392db8a94247784b8e4224319b046442222",
+  "accepted_utc": "2026-12-02T15:27:24.226614+00:00",
+  "checked_utc": "2026-12-02T15:46:09.660451+00:00",
+  "foreign_index_preserved": true,
+  "index_before_sha256": "df61cc9ecf20ba80e371cf6dfec6411e6859457a8c2db5fc83bea5559c0578cc",
+  "new_lib_files": [],
+  "staged_only_worktree": {
+    "checked": 428,
+    "changed": [],
+    "method": "Initial porcelain status shows no worktree difference, so initial bytes equal captured index blob; current working bytes match that exact initial Git blob ID."
+  },
+  "initial_staged_path_count": 506,
+  "initial_index_entries": 9943,
+  "authorized_working_change": "Only queue178 Status/Built on cells, confirmed QUEUE_RECEIPT.json; preexisting queue index entry unchanged",
+  "scope": "Hash-only manifests; no source or build copies. SOURCE/.github, all lib, prior receipts including ignored, SOURCE/build review files excluding native/compiled/caches, test/evidence/capture images, foreign worktree/index entries.",
+  "queue_scope": "Only178Status/Built on cells changed by owner, compared with latest immediate pre-edit queue. A separate outside178queue update since acceptance is retained; whole queue byte identity since acceptance is not claimed. Inherited index entry exact."
+}

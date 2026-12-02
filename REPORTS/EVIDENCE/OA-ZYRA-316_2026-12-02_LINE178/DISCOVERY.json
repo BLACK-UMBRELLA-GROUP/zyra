@@ -1,0 +1,19 @@
+{
+  "ordinary_discovery": "Recursive _test.dart discovery via existing zyra_test_shard.py",
+  "changed_lists": [],
+  "changed_test_support": [],
+  "changed_workflows": [],
+  "new_siblings": [],
+  "manifest_case_scope_unchanged": true,
+  "helper": "SOURCE/test/support/queue44_scenario_fixture_catalog.dart",
+  "helper_old_import": "package:zyra/screens/wali/wali_gn_shared.dart",
+  "consumers": [
+    "SOURCE/test/dev_toggle_subtext_cleanup_test.dart",
+    "SOURCE/test/dev_scenario_panel_policy_test.dart",
+    "SOURCE/test/guardian_design_control_test.dart",
+    "SOURCE/test/zyra_seeker_page_options_test.dart",
+    "SOURCE/test/zyra_guardian_page_options_test.dart"
+  ],
+  "guard": "Queue44GuardianCatalog.context:356 captures GNContext.instance.isMainWali for all options; options:359-380 rejects stale current/access/context before callback. No old-only export. Leave whole under rules3/4.",
+  "retirement_followups": "Existing OA-ZYRA-316 R06 rehosts Guardian catalog/guard and GN-context-dependent tests; R05/R08/R10/R13 narrow slider source text contract; R01/R02/R05/R08/R10/R11/R13 handle whole files and shared-fixture cases after route cutover. No work on R lines in T12."
+}

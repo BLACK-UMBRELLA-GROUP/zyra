@@ -1,0 +1,303 @@
+{
+  "conclusion": "success",
+  "createdAt": "2026-12-02T13:02:59Z",
+  "databaseId": 46887352404,
+  "event": "workflow_dispatch",
+  "headSha": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+  "jobs": [
+    {
+      "completedAt": "2026-12-02T13:03:11Z",
+      "conclusion": "success",
+      "databaseId": 143481910408,
+      "name": "Select Flutter tests",
+      "startedAt": "2026-12-02T13:03:07Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-02T13:03:09Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-02T13:03:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:03:09Z",
+          "conclusion": "skipped",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-02T13:03:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:03:09Z",
+          "conclusion": "success",
+          "name": "Select affected tests or full suite shards",
+          "number": 3,
+          "startedAt": "2026-12-02T13:03:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:03:09Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 4,
+          "startedAt": "2026-12-02T13:03:09Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46887352404/job/143481910408"
+    },
+    {
+      "completedAt": "2026-12-02T13:20:59Z",
+      "conclusion": "success",
+      "databaseId": 143482021729,
+      "name": "Flutter checks (shard 0)",
+      "startedAt": "2026-12-02T13:10:13Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-02T13:10:15Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-02T13:10:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:10:57Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-02T13:10:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:11:47Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-02T13:10:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:11:47Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-02T13:11:47Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:11:59Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-02T13:11:47Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:12:25Z",
+          "conclusion": "success",
+          "name": "Analyze",
+          "number": 6,
+          "startedAt": "2026-12-02T13:11:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:20:58Z",
+          "conclusion": "success",
+          "name": "Run the assigned Flutter tests",
+          "number": 7,
+          "startedAt": "2026-12-02T13:12:25Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:20:58Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 14,
+          "startedAt": "2026-12-02T13:20:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:20:58Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 15,
+          "startedAt": "2026-12-02T13:20:58Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46887352404/job/143482021729"
+    },
+    {
+      "completedAt": "2026-12-02T13:16:50Z",
+      "conclusion": "success",
+      "databaseId": 143482021802,
+      "name": "Flutter checks (shard 1)",
+      "startedAt": "2026-12-02T13:05:30Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-02T13:05:32Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-02T13:05:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:06:13Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-02T13:05:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:07:04Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-02T13:06:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:07:04Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-02T13:07:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:07:20Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-02T13:07:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:07:46Z",
+          "conclusion": "success",
+          "name": "Analyze",
+          "number": 6,
+          "startedAt": "2026-12-02T13:07:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:16:46Z",
+          "conclusion": "success",
+          "name": "Run the assigned Flutter tests",
+          "number": 7,
+          "startedAt": "2026-12-02T13:07:46Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:16:46Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 14,
+          "startedAt": "2026-12-02T13:16:46Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:16:46Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 15,
+          "startedAt": "2026-12-02T13:16:46Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46887352404/job/143482021802"
+    },
+    {
+      "completedAt": "2026-12-02T13:24:06Z",
+      "conclusion": "success",
+      "databaseId": 143482021818,
+      "name": "Flutter checks (shard 2)",
+      "startedAt": "2026-12-02T13:09:39Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-02T13:09:41Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-02T13:09:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:10:22Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 2,
+          "startedAt": "2026-12-02T13:09:41Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:11:22Z",
+          "conclusion": "success",
+          "name": "Set up Flutter 3.44.2",
+          "number": 3,
+          "startedAt": "2026-12-02T13:10:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:11:22Z",
+          "conclusion": "success",
+          "name": "Set up offline app configuration",
+          "number": 4,
+          "startedAt": "2026-12-02T13:11:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:11:42Z",
+          "conclusion": "success",
+          "name": "Resolve dependencies",
+          "number": 5,
+          "startedAt": "2026-12-02T13:11:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:12:15Z",
+          "conclusion": "success",
+          "name": "Analyze",
+          "number": 6,
+          "startedAt": "2026-12-02T13:11:42Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:24:03Z",
+          "conclusion": "success",
+          "name": "Run the assigned Flutter tests",
+          "number": 7,
+          "startedAt": "2026-12-02T13:12:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:24:03Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "number": 14,
+          "startedAt": "2026-12-02T13:24:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-02T13:24:03Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 15,
+          "startedAt": "2026-12-02T13:24:03Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46887352404/job/143482021818"
+    }
+  ],
+  "status": "completed",
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46887352404"
+}

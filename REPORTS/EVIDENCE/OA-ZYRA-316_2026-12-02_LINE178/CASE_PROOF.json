@@ -1,0 +1,137 @@
+{
+  "exact_names_outcomes_skips_equal": true,
+  "source_file_bytes_equal": true,
+  "support_identity_equal": true,
+  "setup_body_assertion_group_order": "All eight scoped files byte-identical; no relocation or edit",
+  "slice_cases": 127,
+  "consumer_cases": 87,
+  "total_cases": 214,
+  "before_by_file": {
+    "test/seeker_membership_limits_test.dart": {
+      "passed": 12,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/seeker_dashboard_screen_test.dart": {
+      "passed": 27,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/segmented_slider_consistency_test.dart": {
+      "passed": 4,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/seeker_post_identity_choice_test.dart": {
+      "passed": 18,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/settings_navigation_opening_owner_test.dart": {
+      "passed": 18,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/signup_first_photo_flow_test.dart": {
+      "passed": 17,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/signup_membership_choice_test.dart": {
+      "passed": 31,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/dev_toggle_subtext_cleanup_test.dart": {
+      "passed": 26,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/dev_scenario_panel_policy_test.dart": {
+      "passed": 29,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/guardian_design_control_test.dart": {
+      "passed": 2,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/zyra_seeker_page_options_test.dart": {
+      "passed": 16,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/zyra_guardian_page_options_test.dart": {
+      "passed": 14,
+      "skipped": 0,
+      "failed": 0
+    }
+  },
+  "after_by_file": {
+    "test/seeker_membership_limits_test.dart": {
+      "passed": 12,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/seeker_dashboard_screen_test.dart": {
+      "passed": 27,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/seeker_post_identity_choice_test.dart": {
+      "passed": 18,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/segmented_slider_consistency_test.dart": {
+      "passed": 4,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/settings_navigation_opening_owner_test.dart": {
+      "passed": 18,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/signup_first_photo_flow_test.dart": {
+      "passed": 17,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/signup_membership_choice_test.dart": {
+      "passed": 31,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/dev_toggle_subtext_cleanup_test.dart": {
+      "passed": 26,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/dev_scenario_panel_policy_test.dart": {
+      "passed": 29,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/guardian_design_control_test.dart": {
+      "passed": 2,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/zyra_seeker_page_options_test.dart": {
+      "passed": 16,
+      "skipped": 0,
+      "failed": 0
+    },
+    "test/zyra_guardian_page_options_test.dart": {
+      "passed": 14,
+      "skipped": 0,
+      "failed": 0
+    }
+  },
+  "declarations": 99,
+  "dynamic_expansions": "Current enums and loops inspected by independent audit; exact runtime names compared, not regex-derived counts",
+  "before_exit": 0,
+  "after_exit": 0
+}

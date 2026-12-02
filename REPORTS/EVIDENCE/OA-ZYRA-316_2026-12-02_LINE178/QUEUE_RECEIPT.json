@@ -1,0 +1,25 @@
+{
+  "line": 178,
+  "status_before": "WAITING",
+  "status_after": "BUILT",
+  "built_on": "Built \u00b7 2026-12-02 \u00b7 `REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE178/TASK_NOTE_2026-12-02.md` \u00b7 source unchanged `f6ee9392`",
+  "only_owner_cells_changed": [
+    4,
+    5
+  ],
+  "note_cell_unchanged": true,
+  "other_queue_bytes_equal": true,
+  "other_rows_sha256": "d541ddbd0971baf28d2d64e1e54221c06a0992c35b2bce6e614d91b007c9595f",
+  "working_only": true,
+  "publication": "Queue itself excluded from scoped commit to preserve mixed inherited staged changes; this JSON is the scoped receipt",
+  "source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "manual_full_run": 46914832353,
+  "new_question": null,
+  "live": false,
+  "comparison_scope": "Latest queue read immediately before the owner changed178cells; every other byte from that latest read preserved",
+  "acceptance_full_queue_sha256": "f6248b7d50167809e0168843f86bcdb2b10708de4aa14944a6d1ce802016ea56",
+  "latest_preedit_full_queue_sha256": "4175b3dc9f9ee6fef9ed3a32edf71098420ce9769b99578beb2f425650dfd8c8",
+  "acceptance_full_queue_equal_to_preedit": false,
+  "external_queue_changes_retained": "The queue changed outside178 between acceptance and the owner edit; initial178notes equal current notes. The owner read latest bytes and changed only178Status/Built on, retaining newer unrelated rows. No attribution or rollback.",
+  "acceptance_scope_limitation": "Whole queue byte identity from acceptance is not claimed. Exact SOURCE/lib/workflow/prior evidence/index preservation remains proven."
+}
