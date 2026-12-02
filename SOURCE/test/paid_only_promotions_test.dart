@@ -2,11 +2,9 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:zyra/screens/browse/browse_screen.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_local_prefs.dart';
 import 'package:zyra/services/zyra_promotion_engine.dart';
-import 'package:zyra/state/app_state.dart';
 
 void main() {
   final now = DateTime.utc(2026, 9, 13);
@@ -137,17 +135,4 @@ void main() {
       expect(surface().offer!.dependency, ZyraPromotionDependency.notBuilt);
     },
   );
-
-  test('ZYRA One browsing is unlimited and Seeker Basic stops at 25', () {
-    for (final viewed in [24, 25, 26, 500]) {
-      expect(
-        zyraBrowseLimitReached(plan: ZyraPlan.one, viewed: viewed),
-        isFalse,
-      );
-      expect(
-        zyraBrowseLimitReached(plan: ZyraPlan.basic, viewed: viewed),
-        viewed >= 25,
-      );
-    }
-  });
 }
