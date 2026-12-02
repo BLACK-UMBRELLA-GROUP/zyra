@@ -64,7 +64,7 @@ void main() {
     final border = decoration.border! as Border;
 
     expect(decoration.color, ZyraColors.ivoryTop);
-    expect(border.top.color, ZyraColors.journeyGold.withValues(alpha: .6));
+    expect(border.top.color, ZyraColors.journeyGold.withValues(alpha: .7));
     expect(
       tester.widget<Text>(find.text('Unlock Compatibility+')).style!.color,
       ZyraColors.espresso,

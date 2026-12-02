@@ -831,7 +831,7 @@ class _FloatingNavBarState extends State<FloatingNavBar> {
                                                             : ZyraNavBarMetrics
                                                                   .breath,
                                                         style: ZyraText.subtext(
-                                                          size: 12,
+                                                          size: 10,
                                                           color: color,
                                                         ),
                                                         child: Text(item.label),

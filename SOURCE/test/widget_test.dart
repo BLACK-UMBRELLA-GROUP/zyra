@@ -69,7 +69,8 @@ void main() {
     );
 
     test('every bottom sheet and popup shares the locked Ivory surface', () {
-      expect(ZyraColors.modalSheetSurface, ZyraColors.ivoryTop);
+      expect(ZyraColors.confirmSheetSurface, const Color(0xFFF7F2EA));
+      expect(ZyraColors.modalSheetSurface, ZyraColors.confirmSheetSurface);
       expect(ZyraColors.sheetSurface, ZyraColors.modalSheetSurface);
       expect(ZyraColors.waliSheetBg, ZyraColors.modalSheetSurface);
       expect(ZyraColors.sheetGradient.colors, [

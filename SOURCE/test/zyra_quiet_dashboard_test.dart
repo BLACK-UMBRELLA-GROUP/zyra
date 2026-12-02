@@ -257,7 +257,7 @@ void main() {
     expect(tester.getTopLeft(slider).dx, 20);
     expect(tester.getSize(dashboard).width - tester.getSize(slider).width, 40);
     expect(tester.getTopLeft(slider).dy - tester.getBottomLeft(title).dy, 8);
-    expect(titleText.style, ZyraText.heading(size: 26));
+    expect(titleText.style, ZyraText.title());
     expect(toggle.labelSize, 11.5);
   });
 

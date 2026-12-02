@@ -29,8 +29,10 @@ void main() {
   for (final (size, scale) in [
     (const Size(375, 667), 1.0),
     (const Size(375, 667), 1.3),
+    (const Size(375, 667), 23 / 17),
     (const Size(430, 932), 1.0),
     (const Size(430, 932), 1.3),
+    (const Size(430, 932), 23 / 17),
   ]) {
     testWidgets('PF7 real 14-page store raster at $size/$scale', (t) async {
       addTearDown(t.view.resetPhysicalSize);

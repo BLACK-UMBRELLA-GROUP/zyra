@@ -50,7 +50,7 @@ void main() {
       style.foregroundColor!.resolve(<WidgetState>{}),
       ZyraColors.foreground,
     );
-    expect(style.minimumSize!.resolve(<WidgetState>{})!.height, 48);
+    expect(style.minimumSize!.resolve(<WidgetState>{})!.height, 52);
     expect(style.shape!.resolve(<WidgetState>{}), isA<StadiumBorder>());
   });
 

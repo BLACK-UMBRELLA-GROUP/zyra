@@ -70,10 +70,22 @@ class _ZyraDraftCompatibilityStorePresentationState
           : 'SEEKER ONE INCLUDES 3 EACH MONTH';
       final ringSize = _balanceDiameter(balance, width, scaler, direction);
       final rail = (width - 16) / 3 < scaler.scale(78);
+      // Offer text inherits button tracking; reserve the metrics it renders.
+      final offerTextStyle =
+          OutlinedButtonTheme.of(
+            context,
+          ).style?.textStyle?.resolve(const <WidgetState>{}) ??
+          Theme.of(context).textTheme.labelLarge ??
+          const TextStyle();
       final cardWidth = rail
-          ? _preferredCardWidth(scaler, direction)
+          ? _preferredCardWidth(scaler, direction, offerTextStyle)
           : (width - 16) / 3;
-      final cardHeight = _cardHeight(cardWidth, scaler, direction);
+      final cardHeight = _cardHeight(
+        cardWidth,
+        scaler,
+        direction,
+        offerTextStyle,
+      );
       final pagerHeight = _previewHeight(
         width,
         scaler,
@@ -789,7 +801,11 @@ double _balanceDiameter(
   return (number.longestSide + 26).clamp(96, width).toDouble();
 }
 
-double _preferredCardWidth(TextScaler scaler, TextDirection direction) {
+double _preferredCardWidth(
+  TextScaler scaler,
+  TextDirection direction,
+  TextStyle buttonTextStyle,
+) {
   var width = 96.0;
   for (final offer in _offers) {
     for (final (text, style) in [
@@ -798,34 +814,46 @@ double _preferredCardWidth(TextScaler scaler, TextDirection direction) {
       (offer.unitLine, _helperStyle),
     ]) {
       final candidate =
-          _textSize(text, style, scaler, direction, double.infinity).width + 20;
+          _textSize(
+            text,
+            buttonTextStyle.merge(style),
+            scaler,
+            direction,
+            double.infinity,
+          ).width +
+          20;
       if (candidate > width) width = candidate;
     }
   }
   return width;
 }
 
-double _cardHeight(double width, TextScaler scaler, TextDirection direction) {
+double _cardHeight(
+  double width,
+  TextScaler scaler,
+  TextDirection direction,
+  TextStyle buttonTextStyle,
+) {
   var height = 92.0;
   for (final offer in _offers) {
     final candidate =
         _textSize(
           offer.quantity,
-          _helperStyle,
+          buttonTextStyle.merge(_helperStyle),
           scaler,
           direction,
           width - 14,
         ).height +
         _textSize(
           ZyraMembershipCatalog.pounds(offer.pricePence),
-          _priceStyle,
+          buttonTextStyle.merge(_priceStyle),
           scaler,
           direction,
           width - 14,
         ).height +
         _textSize(
           offer.unitLine,
-          _helperStyle,
+          buttonTextStyle.merge(_helperStyle),
           scaler,
           direction,
           width - 14,

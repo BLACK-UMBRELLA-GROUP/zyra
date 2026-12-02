@@ -269,9 +269,43 @@ Future<void> _expectDemoResult(WidgetTester tester) async {
     );
   }
   final guardian = find.byKey(const ValueKey('compatibility-demo-guardian'));
-  await tester.ensureVisible(guardian);
+  expect(guardian, findsOneWidget);
+  final guardianDetail = find.descendant(
+    of: guardian,
+    matching: find.text('Main Guardian · Fictional example'),
+  );
+  expect(guardianDetail, findsOneWidget);
+  // This legacy result is one natural reader, not the two-page score reader.
+  // Its Guardian key is on Padding, whose center can fall in a blank gap.
+  // Reveal the actual final text and retain the ancestor hit check there.
+  await tester.ensureVisible(guardianDetail);
   await tester.pumpAndSettle();
-  expect(guardian.hitTestable(), findsOneWidget);
+  final guardianBounds = tester.getRect(guardian);
+  final detailBounds = tester.getRect(guardianDetail);
+  final viewport = find.ancestor(
+    of: guardianDetail,
+    matching: find.byType(Scrollable),
+  );
+  expect(viewport, findsOneWidget);
+  final viewportBounds = tester.getRect(viewport);
+  expect(detailBounds.top, greaterThanOrEqualTo(viewportBounds.top));
+  expect(detailBounds.bottom, lessThanOrEqualTo(viewportBounds.bottom));
+  expect(guardianDetail.hitTestable(), findsOneWidget);
+  expect(
+    guardian.hitTestable(
+      at: Alignment(
+        (detailBounds.center.dx - guardianBounds.left) *
+                2 /
+                guardianBounds.width -
+            1,
+        (detailBounds.center.dy - guardianBounds.top) *
+                2 /
+                guardianBounds.height -
+            1,
+      ),
+    ),
+    findsOneWidget,
+  );
   expect(
     find.descendant(
       of: guardian,

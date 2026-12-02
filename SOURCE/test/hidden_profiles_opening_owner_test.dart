@@ -118,7 +118,9 @@ VoidCallback _rowAction(WidgetTester tester) => tester
     .onPressed!;
 
 VoidCallback _confirmationAction(WidgetTester tester) => tester
-    .widget<TextButton>(find.byKey(const ValueKey('unhide-profile-approve')))
+    .widget<OutlinedButton>(
+      find.byKey(const ValueKey('unhide-profile-approve')),
+    )
     .onPressed!;
 
 void main() {

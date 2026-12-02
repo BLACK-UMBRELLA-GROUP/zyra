@@ -48,7 +48,7 @@ void main() {
       await h.mount(tab: 4, pages: const ['settings'], model: model);
       final current = h.shellFixture.model;
       await h.tap('concept_settings_hiddenProfiles');
-      expect(find.text('Hidden and blocked'), findsOneWidget);
+      expect(find.text('Hidden and blocked').hitTestable(), findsOneWidget);
       expect(find.text('Sara'), findsOneWidget);
       expect(find.byKey(const ValueKey('privacy_show_$_sara')), findsOneWidget);
       expect(find.text('View profile'), findsNothing);
