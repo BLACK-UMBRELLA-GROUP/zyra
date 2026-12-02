@@ -1,0 +1,71 @@
+{
+  "result": "PASS",
+  "cases_before": 69,
+  "cases_after": 69,
+  "passed": 65,
+  "existing_skipped": 4,
+  "failed": 0,
+  "declarations_before": 18,
+  "declarations_after": 18,
+  "comparison": "Exact (file, runtime name, outcome, skip) multiset, plus exact eight file hashes for bodies, assertions, declarations, grouping, helper identity, hook order and paths",
+  "counts_before": {
+    "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart": {
+      "SUCCESS": 26
+    },
+    "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart": {
+      "SUCCESS": 3
+    },
+    "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart": {
+      "SUCCESS": 11
+    },
+    "SOURCE/test/visual/line120_recovery_removal_capture_test.dart": {
+      "SKIP": 4
+    },
+    "SOURCE/test/visual/line92_result_quick_check_test.dart": {
+      "SUCCESS": 5
+    },
+    "SOURCE/test/visual/lock9_code_page_capture_test.dart": {
+      "SUCCESS": 6
+    },
+    "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart": {
+      "SUCCESS": 10
+    },
+    "SOURCE/test/visual/onboarding_progress_visual_test.dart": {
+      "SUCCESS": 4
+    }
+  },
+  "counts_after": {
+    "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart": {
+      "SUCCESS": 26
+    },
+    "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart": {
+      "SUCCESS": 3
+    },
+    "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart": {
+      "SUCCESS": 11
+    },
+    "SOURCE/test/visual/line120_recovery_removal_capture_test.dart": {
+      "SKIP": 4
+    },
+    "SOURCE/test/visual/line92_result_quick_check_test.dart": {
+      "SUCCESS": 5
+    },
+    "SOURCE/test/visual/lock9_code_page_capture_test.dart": {
+      "SUCCESS": 6
+    },
+    "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart": {
+      "SUCCESS": 10
+    },
+    "SOURCE/test/visual/onboarding_progress_visual_test.dart": {
+      "SUCCESS": 4
+    }
+  },
+  "case_changes": [],
+  "goldens_changed": false,
+  "moved": 0,
+  "split": 0,
+  "new_siblings": [],
+  "new_questions": [],
+  "skip_reason": "Four line120 cases retain original capture/text-audit guard, platform and output; no flags enabled",
+  "runtime_loops": "Counts come from JSON reporter, not declaration regex: dashboard24+2; first-photo3; line1012+8+1; recovery2+1+1; line921+2+2; lock96; guided10; progress4"
+}

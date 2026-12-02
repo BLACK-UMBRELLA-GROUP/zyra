@@ -1,0 +1,20 @@
+{
+  "line": 180,
+  "status_before": "WAITING",
+  "status_after": "BUILT",
+  "only_owner_cells_changed": [
+    4,
+    5
+  ],
+  "note_cell_unchanged": true,
+  "other_queue_bytes_equal": true,
+  "other_rows_sha256": "49c615fdc414e8d93ec0f2180d26d7d3bfa57e2cb57d76f04a821041b099a343",
+  "before_sha256": "d2b918e8f08f2939178cf420c17aaf368f7d0f4fd78a1cc971d442f05aa05502",
+  "after_sha256": "e05d97b9c6f22828eb191e8eafc37460a153751f168de801d3360e5a162fe84d",
+  "working_only": true,
+  "publication": "Exclude inherited mixed-staged queue; preserve exact index and evidence own two cells here",
+  "accepted_commit": "6a72737cf4941d2a921fa9694d4124ef97279f60",
+  "checked_source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "new_question": null,
+  "live": false
+}

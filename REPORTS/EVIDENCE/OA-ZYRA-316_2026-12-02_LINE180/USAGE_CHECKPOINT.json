@@ -1,0 +1,13 @@
+{
+  "thread_id": "01a23786-aa62-70e0-af07-bcdef722c25e",
+  "timestamp": "2026-12-02T16:18:35.556Z",
+  "usage": {
+    "input_tokens": 4298880,
+    "cached_input_tokens": 4162560,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 20311,
+    "reasoning_output_tokens": 5370,
+    "total_tokens": 4319191
+  },
+  "scope": "Actual root count-only checkpoint; helper separate; no transcript content retained"
+}

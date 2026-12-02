@@ -1,0 +1,44 @@
+{
+  "review": "Independent T14 prepublication evidence review",
+  "reviewer": "t14_dependency_review",
+  "reviewed_utc": "2026-12-02T16:18:36.387505+00:00",
+  "result": "PASS",
+  "material_findings": [],
+  "checks": {
+    "raw_reporter_recomputed": "69 unique named cases each run:65 success,4 preexisting SKIP,0 failures; exact file/name/result/skip multiset equals published baseline/final",
+    "classifications": "32 PLANNED,3 ENTRY,13 MIXED,21 OLD ONLY;18 declarations; authorized rules3/10/11 justify all8 byte-identical originals and0siblings",
+    "bodies_helpers_assertions": "All8 current source SHA256s equal independent dependency review and both snapshots; exact bytes preserve bodies, assertions, declarations, grouping, setup order, imports and paths",
+    "recovery": "Original corpus import36/registration146 occurs once; all4 cases unchanged with existing flags/skips/platform/output",
+    "lock9": "One declaration emits6 runtime cases:2dimensions \u00d73modes;4planned and2old; no split",
+    "source_preservation": "All6 initial before/after hash groups exactly equal including2441source/workflow paths,400lib files,8scoped,26920prior receipts,187ignored evidence paths,9620images; SOURCE/.github working status clean",
+    "foreign_state": "Initial/final index snapshots identical9990entries;656preexisting dirty hashes identical at snapshot; authorized later queue cells4/5 isolated by exact reconstructed before/after hashes",
+    "queue_receipt": "Reconstructed full queue before using work/queue_owned_delta.json matches before SHA; current full queue matches after SHA; only cells4/5 changed; remainder of row and other-rows digest identical; mixed staged queue excluded",
+    "supplement": "17246 supplemental ignored-build paths independently rehashed current:0changes. PRESERVATION explicitly discloses post-focused-run snapshot window and missing pre-run baseline for extra paths",
+    "analyzer": "Protected analyze --no-pub log reports No issues found",
+    "code_size": "All before/after values equal; app line delta0",
+    "hosted": "Independent fresh GitHub connector:push46913429463 and manual46914832353 completed SUCCESS on f6ee9392; selector and3Flutter jobs success in each; recorded shard totals8376PASS+251SKIP=8627 agree across runs;accepted SOURCE/.github trees exactly equivalent",
+    "scope": "No SOURCE/support/selector/manifest/shard/workflow edits; no new full-run trigger for180; existing full comparison668ordinary suites, same4opt-in raster exclusions; focused69cases disclosed separately;S44 preserved",
+    "task_note": {
+      "bytes": 3443,
+      "under4KB": true,
+      "per_file_counts": true,
+      "exceptions_helpers_named": true,
+      "source_commit_exact": true,
+      "evidence_commit_reference": "this commit",
+      "live": false,
+      "creation_time_correction": "Parent will correct Conversation to16:11UK from current session header before publication"
+    }
+  },
+  "limitations": [
+    "Supplemental ignored-build hashes begin after focused test runs; extra paths lack a pre-run cryptographic baseline, explicitly disclosed in PRESERVATION.json.",
+    "Hosted shard totals independently cross-checked arithmetically against hosted_fresh.json; remote run status/head SHA and required jobs independently fetched; parent fetched underlying logs.",
+    "Parent owns final public/secret scans, scoped index publication and final release verification."
+  ],
+  "actual_helper_usage_checkpoint": {
+    "available": false,
+    "reason": "No reliable child-session count-only checkpoint exposed to this reviewer; no estimate invented."
+  },
+  "repo_mutations_by_reviewer": false,
+  "tests_run_by_reviewer": false,
+  "parent_verified_final_note_correction": "TASK_NOTE now says started16:11 UK matching current session creation2026-12-02T16:11:42.148Z"
+}

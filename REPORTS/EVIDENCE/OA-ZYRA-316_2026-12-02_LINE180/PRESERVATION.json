@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-02T16:15:31.120398+00:00",
+  "groups": {
+    "source_workflows": {
+      "files": 2441,
+      "changed_existing_paths": [],
+      "manifest_sha256": "d49093a97d1781bcdfeb095fcf7dc3de30677931ae14f2d24e70bcc74f9dba0a",
+      "exact_existing_bytes_equal": true
+    },
+    "production_lib": {
+      "files": 400,
+      "changed_existing_paths": [],
+      "manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5",
+      "exact_existing_bytes_equal": true
+    },
+    "scoped": {
+      "files": 8,
+      "changed_existing_paths": [],
+      "manifest_sha256": "82b5091928ffaea706d587a3985d149c523e2733b96f611ac3a0e680ca965212",
+      "exact_existing_bytes_equal": true
+    },
+    "prior_receipts": {
+      "files": 26920,
+      "changed_existing_paths": [],
+      "manifest_sha256": "9d27a5ee23109a37e43ae82762edfe51f6ac02fad7dc545f3718fd1fc411fb27",
+      "exact_existing_bytes_equal": true
+    },
+    "build_evidence": {
+      "files": 187,
+      "changed_existing_paths": [],
+      "manifest_sha256": "90f65a608f000391e0d1a62ad1c252c7ef92fc4e729aad269a033ce90e6bd772",
+      "exact_existing_bytes_equal": true
+    },
+    "golden_capture_images": {
+      "files": 9620,
+      "changed_existing_paths": [],
+      "manifest_sha256": "cd29497d8b5c1d62bb66af95d8c1fbe05230ef412bda76599a89ddcf0c47f520",
+      "exact_existing_bytes_equal": true
+    }
+  },
+  "foreign_index_entries": 9990,
+  "foreign_index_sha256": "d4eabbb2b3d65a67e765c999f2dc061683ed87d809e9afe1cf90c77bfb5a0136",
+  "foreign_index_exact_equal": true,
+  "preexisting_dirty_paths": 656,
+  "changed_preexisting_dirty_paths": [],
+  "new_golden_or_capture_paths": [],
+  "all_eight_files_byte_identical": true,
+  "no_source_or_workflow_changes": true,
+  "snapshots": "Hash manifests only in chat work/; no source copies",
+  "supplemental_ignored_build_evidence": {
+    "files": 17246,
+    "snapshot_utc": "2026-12-02T16:15:16.782049+00:00",
+    "hash_manifest_sha256": "dc0657223ae80e5df6aae158d515a8a019cf007792ab08492c7b0d2712ce9acd",
+    "changed_existing_paths": [],
+    "equal": true,
+    "timing": "Supplement ignored evidence beyond paths explicitly containing evidence; read-only focused tests completed with capture generation disabled",
+    "limitation": "Supplemental hashes cover the publication window after focused runs. Extra paths lack a pre-run cryptographic baseline. Protected tests used no capture/update flags; SOURCE and primary captured paths are byte-identical."
+  },
+  "queue_exception": "Authorized row180 cells4/5 changed after preservation snapshot; exact owned delta in QUEUE_RECEIPT, inherited index untouched"
+}

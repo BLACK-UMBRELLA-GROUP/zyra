@@ -1,0 +1,6 @@
+{
+  "result": "PASS",
+  "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+  "output": "Analyzing SOURCE...                                             \nNo issues found! (ran in 9.3s)",
+  "log_sha256": "5b236d2664c3f9f1e660b572940c26f7dc78d8af650cfa5d33eddd9a95bce4ee"
+}

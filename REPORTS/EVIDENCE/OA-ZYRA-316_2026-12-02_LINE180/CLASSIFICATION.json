@@ -1,0 +1,881 @@
+{
+  "review": "Independent T14 dependency and authorized-exception review",
+  "reviewer": "t14_dependency_review",
+  "reviewed_utc": "2026-12-02T16:13:44.211910+00:00",
+  "reviewed_head": "6a72737cf4941d2a921fa9694d4124ef97279f60",
+  "scope": "Read-only; no SOURCE modifications or tests run by reviewer",
+  "files": [
+    {
+      "path": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "sha256": "8ae1734c5be2883ae8a906886be944a55f071b5bc6163778f9dffcbe342c8b49",
+      "bytes": 10229,
+      "declarations": 2,
+      "runtime_cases": 26,
+      "planned": 24,
+      "entry": 0,
+      "mixed": 0,
+      "old_only": 2,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "reason": "setUpAll/setUp/tearDown/tearDownAll at27-69; _capture, _root, _localPhoto; planned standalone card declaration79 emits24; old WaliDashboardScreen declaration177 emits2",
+      "named_cases": [
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "photo width 320.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "long-identity width 320.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "null-profile width 320.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "loading width 320.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "photo width 320.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "long-identity width 320.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "null-profile width 320.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "loading width 320.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "photo width 390.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "long-identity width 390.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "null-profile width 390.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "loading width 390.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "photo width 390.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "long-identity width 390.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "null-profile width 390.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "loading width 390.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "photo width 430.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "long-identity width 430.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "null-profile width 430.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "loading width 430.0 text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "photo width 430.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "long-identity width 430.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "null-profile width 430.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "loading width 430.0 text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "profile card in actual Dashboard text 1.0",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+          "name": "profile card in actual Dashboard text 1.4",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        }
+      ],
+      "moved": 0,
+      "split": 0,
+      "new_sibling": null,
+      "current_lines": 275
+    },
+    {
+      "path": "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart",
+      "sha256": "c671f3652c6138f36332a76c64130ab18bbba0a5866b4c618960015daef32906",
+      "bytes": 9035,
+      "declarations": 1,
+      "runtime_cases": 3,
+      "planned": 0,
+      "entry": 0,
+      "mixed": 0,
+      "old_only": 3,
+      "disposition": "WHOLE FILE OLD ONLY",
+      "reason": "declaration109 emits phone/compact140/compact200; mounts WaliOnboardingFlow138 and reaches SignupMembershipChoiceScreen205",
+      "named_cases": [
+        {
+          "file": "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart",
+          "name": "Guardian required photo real fonts phone",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart",
+          "name": "Guardian required photo real fonts compact140",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart",
+          "name": "Guardian required photo real fonts compact200",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        }
+      ],
+      "moved": 0,
+      "split": 0,
+      "new_sibling": null,
+      "current_lines": 247
+    },
+    {
+      "path": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "sha256": "b09f1d67ef9b6c3df96e1c71e324569815b52151c0e51644a97d1cf4964323b2",
+      "bytes": 17624,
+      "declarations": 3,
+      "runtime_cases": 11,
+      "planned": 0,
+      "entry": 0,
+      "mixed": 9,
+      "old_only": 2,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE; rule3 MIXED",
+      "reason": "main-local mount202-257 always mounts HomeShell247; linkedCount/localPhoto/linkReads and common lifecycle; declaration264 emits2 old;325 emits8 mixed;472 one mixed",
+      "named_cases": [
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary Scan menu and Guardian Add a Seeker at 430x932",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary basic with 0 links at 430x932",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary basic with 1 links at 430x932",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary one with 0 links at 430x932",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary one with 1 links at 430x932",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary Scan menu and Guardian Add a Seeker at 375x667",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary basic with 0 links at 375x667",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary basic with 1 links at 375x667",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary one with 0 links at 375x667",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary one with 1 links at 375x667",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+          "name": "ordinary full roster has ten Guardian pages and no Add page",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        }
+      ],
+      "moved": 0,
+      "split": 0,
+      "new_sibling": null,
+      "current_lines": 490
+    },
+    {
+      "path": "SOURCE/test/visual/line120_recovery_removal_capture_test.dart",
+      "sha256": "9af9dddaa086a082d9aae94475c1ea814008ad97102e5765dab2622a6fbf19b2",
+      "bytes": 4902,
+      "declarations": 3,
+      "runtime_cases": 4,
+      "planned": 1,
+      "entry": 2,
+      "mixed": 0,
+      "old_only": 1,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "reason": "declaration70 emits2 ENTRY Welcome;109 planned Founder security;129 old PrivacyAndDataScreen; _harness27, _checkpoint16, _capture47, _noRecoveryText42; lifecycle56-65",
+      "named_cases": [
+        {
+          "file": "SOURCE/test/visual/line120_recovery_removal_capture_test.dart",
+          "name": "line 120 actual welcome_ios has only native-ordered provider entry (variant: TargetPlatform.iOS)",
+          "result": "success",
+          "skipped": true,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line120_recovery_removal_capture_test.dart",
+          "name": "line 120 actual welcome_android has only native-ordered provider entry (variant: TargetPlatform.android)",
+          "result": "success",
+          "skipped": true,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line120_recovery_removal_capture_test.dart",
+          "name": "line 120 Founder Sign-in and security has no recovery destination (variant: TargetPlatform.iOS)",
+          "result": "success",
+          "skipped": true,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line120_recovery_removal_capture_test.dart",
+          "name": "line 120 actual Privacy and data describes provider sign-in only (variant: TargetPlatform.iOS)",
+          "result": "success",
+          "skipped": true,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        }
+      ],
+      "moved": 0,
+      "split": 0,
+      "new_sibling": null,
+      "current_lines": 147
+    },
+    {
+      "path": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+      "sha256": "e7dff01b1ffb42473a7c4e694e462dc6c9b478f2bd0b223bb52eef604b1935a7",
+      "bytes": 9359,
+      "declarations": 3,
+      "runtime_cases": 5,
+      "planned": 1,
+      "entry": 0,
+      "mixed": 2,
+      "old_only": 2,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE; rule3 MIXED",
+      "reason": "39 planned ZyraCompatibilityDraft from current dev/zyra_planned_compatibility_editors import9;56 emits2 mixed old quick-check \u2192 planned score presentation;145 emits2 old; private _ResultFixture188, _visible19, _hidden27, _missing18",
+      "named_cases": [
+        {
+          "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+          "name": "V201 male viewer has 320 Chapter 3 choices",
+          "result": "success",
+          "skipped": false,
+          "line": 39,
+          "column": 3,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+          "name": "V201 compatibility result and combined check at 430x932",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+          "name": "Q116 combined check shows missing and Amber at 430x932",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+          "name": "V201 compatibility result and combined check at 375x667",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+          "name": "Q116 combined check shows missing and Amber at 375x667",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        }
+      ],
+      "moved": 0,
+      "split": 0,
+      "new_sibling": null,
+      "current_lines": 258
+    },
+    {
+      "path": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+      "sha256": "4aa82c79f6512387e5476b9f4f3cdd8d74f57977d76384616594d2b79d400749",
+      "bytes": 4600,
+      "declarations": 1,
+      "runtime_cases": 6,
+      "planned": 4,
+      "entry": 0,
+      "mixed": 0,
+      "old_only": 2,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "reason": "declaration26 emits2 dimensions \u00d73 modes; scan/add_guardian planned; guardian_signup_add_seeker old WaliInviteSeekerScreen47; splitting shared loop alters declaration count",
+      "named_cases": [
+        {
+          "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+          "name": "LOCK9 actual scan states and local effect boundary at 430x932 (variant: TargetPlatform.iOS)",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+          "name": "LOCK9 actual add_guardian states and local effect boundary at 430x932 (variant: TargetPlatform.iOS)",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+          "name": "LOCK9 actual guardian_signup_add_seeker states and local effect boundary at 430x932 (variant: TargetPlatform.iOS)",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+          "name": "LOCK9 actual scan states and local effect boundary at 375x667 (variant: TargetPlatform.iOS)",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+          "name": "LOCK9 actual add_guardian states and local effect boundary at 375x667 (variant: TargetPlatform.iOS)",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+          "name": "LOCK9 actual guardian_signup_add_seeker states and local effect boundary at 375x667 (variant: TargetPlatform.iOS)",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        }
+      ],
+      "moved": 0,
+      "split": 0,
+      "new_sibling": null,
+      "current_lines": 120
+    },
+    {
+      "path": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "sha256": "3213085234cf6f2b7b01c5d6bff529f89b8226a198704dba888f43c5fa610d3f",
+      "bytes": 7735,
+      "declarations": 1,
+      "runtime_cases": 10,
+      "planned": 2,
+      "entry": 0,
+      "mixed": 2,
+      "old_only": 6,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "reason": "declaration84 emits2 compact states \u00d75 pages; seeker_gender/guardian_gender/guardian_relationship old; compatibility shared/planned GenericSelectQuestionScreen; flexibility mixed old FlexibilityChoice in shared OnboardingScaffold; _page141 and _candidate201",
+      "named_cases": [
+        {
+          "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+          "name": "guided choices seeker_gender phone",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+          "name": "guided choices guardian_gender phone",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+          "name": "guided choices guardian_relationship phone",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+          "name": "guided choices compatibility phone",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+          "name": "guided choices flexibility phone",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+          "name": "guided choices seeker_gender compact140",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+          "name": "guided choices guardian_gender compact140",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+          "name": "guided choices guardian_relationship compact140",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+          "name": "guided choices compatibility compact140",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+          "name": "guided choices flexibility compact140",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        }
+      ],
+      "moved": 0,
+      "split": 0,
+      "new_sibling": null,
+      "current_lines": 223
+    },
+    {
+      "path": "SOURCE/test/visual/onboarding_progress_visual_test.dart",
+      "sha256": "87daa5d96719203609e889cb31ccf96829df4dc8dd66d37f486defd18af75a48",
+      "bytes": 7903,
+      "declarations": 4,
+      "runtime_cases": 4,
+      "planned": 0,
+      "entry": 1,
+      "mixed": 0,
+      "old_only": 3,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "reason": "140 ENTRY RoleSelectionScreen;152 old buildProfile intro;197 old journeyBio intro;221 old WaliOnboardingFlow; _mount36, _luma31, _candidate59, _noOpContinue29 and common lifecycle84-138",
+      "named_cases": [
+        {
+          "file": "SOURCE/test/visual/onboarding_progress_visual_test.dart",
+          "name": "Atoms role choice is a branch without invented progress",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "ENTRY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_progress_visual_test.dart",
+          "name": "Seeker overview retains the Luma roadmap and numbered handoff",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_progress_visual_test.dart",
+          "name": "later Seeker handoff names its category without duplicate progress",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        },
+        {
+          "file": "SOURCE/test/visual/onboarding_progress_visual_test.dart",
+          "name": "Guardian question shows five-question local progress",
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "body_assertions_setup_imports_identity": "Exact file SHA256 unchanged before/after; all declaration bytes, grouping, helpers, hook order, assertions, flags and golden paths preserved"
+        }
+      ],
+      "moved": 0,
+      "split": 0,
+      "new_sibling": null,
+      "current_lines": 230
+    }
+  ],
+  "totals": {
+    "declarations": 18,
+    "runtime_cases": 69,
+    "planned": 32,
+    "entry": 3,
+    "mixed": 13,
+    "old_only": 21
+  },
+  "source_edits_required": false,
+  "new_siblings_required": false,
+  "manifest_changes_required": false,
+  "new_question_required": false,
+  "recovery_registration": {
+    "import_line": 36,
+    "registration_line": 146,
+    "registration_count": 1,
+    "sha256": "8f6a18ea773788fb4ac9ab3c314ba2440c35430a2fbeac875a8a0168cb00f54c",
+    "preserved": "Keep recovery.main original whole; all4 cases retain exact existing output/skip/platform. No moved registration is needed."
+  },
+  "other_discovery_dependency": "SOURCE/test/visual/line185_design_rules_capture_test.dart194 hashes dashboard source; keep exact bytes",
+  "limitations": "Static independent review only. Parent owns protected baseline/final execution, byte snapshots, hosted checks and publication.",
+  "outcome": "PASS: no SOURCE edits authorized or necessary under current rules3/10/11",
+  "classification_totals": {
+    "PLANNED": 32,
+    "OLD ONLY": 21,
+    "MIXED": 13,
+    "ENTRY": 3
+  },
+  "old_import_exceptions": "Rules3/10/11 expressly exempt the listed retained cases/files; no private names exposed or fixtures copied",
+  "planned_move_check": "Current ZyraCompatibilityDraft already imports dev/zyra_planned_compatibility_editors.dart and its case stays. All13 brief-named legacy declarations remain in original11 libraries. Stage intro planned flow references compatibility stage; progress cases reach buildProfile/journeyBio legacy stages."
+}

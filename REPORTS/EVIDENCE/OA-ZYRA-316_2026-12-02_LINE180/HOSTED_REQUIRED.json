@@ -1,0 +1,129 @@
+{
+  "checked_source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "push_run": 46913429463,
+  "manual_run": 46914832353,
+  "jobs": [
+    [
+      {
+        "id": 143576328837,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143576726651,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143576726733,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143576726959,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    [
+      {
+        "id": 143579845602,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143581391212,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143581391259,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143581391285,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  ],
+  "shard_totals": [
+    {
+      "job_id": 143576726651,
+      "passed": 2860,
+      "skipped": 41,
+      "failed": 0,
+      "full": true,
+      "length": 601902
+    },
+    {
+      "job_id": 143576726733,
+      "passed": 2704,
+      "skipped": 71,
+      "failed": 0,
+      "full": true,
+      "length": 585903
+    },
+    {
+      "job_id": 143576726959,
+      "passed": 2812,
+      "skipped": 139,
+      "failed": 0,
+      "full": true,
+      "length": 642204
+    },
+    {
+      "job_id": 143581391212,
+      "passed": 2812,
+      "skipped": 139,
+      "failed": 0,
+      "full": true,
+      "length": 641954
+    },
+    {
+      "job_id": 143581391259,
+      "passed": 2704,
+      "skipped": 71,
+      "failed": 0,
+      "full": true,
+      "length": 589939
+    },
+    {
+      "job_id": 143581391285,
+      "passed": 2860,
+      "skipped": 41,
+      "failed": 0,
+      "full": true,
+      "length": 600757
+    }
+  ],
+  "fresh_connector_verification": true,
+  "totals": {
+    "passed": 8376,
+    "skipped": 251,
+    "failed": 0,
+    "total": 8627
+  },
+  "full_total_delta": 0,
+  "result": "PASS by exact SOURCE/workflow tree equivalence; T14 publishes evidence only",
+  "accepted_commit": "6a72737cf4941d2a921fa9694d4124ef97279f60",
+  "accepted_source_tree": "e66b08dbc423031e3f459a4be1669f54f235f918",
+  "checked_source_tree": "e66b08dbc423031e3f459a4be1669f54f235f918",
+  "accepted_workflow_tree": "593cc8ae0e28426530bd8838bb45343f1a3f7403",
+  "checked_workflow_tree": "593cc8ae0e28426530bd8838bb45343f1a3f7403",
+  "diff_source_workflow_empty": true,
+  "manual_full_required_for_T14": false,
+  "reason": "No manifest, shard, scope, support or workflow change; line180 is not172/178/184",
+  "evidence_only_gate": "Required unchanged source jobs are already green; no separate evidence-only CI wait",
+  "selection": "Full ordinary668suites in both comparable runs; same4opt-in raster drivers excluded; no selection difference between these two runs; T14focused run is69cases and not presented as full",
+  "s44_preserved": true
+}

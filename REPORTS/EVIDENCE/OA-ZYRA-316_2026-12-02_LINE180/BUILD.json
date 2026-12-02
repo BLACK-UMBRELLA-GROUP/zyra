@@ -1,0 +1,15 @@
+{
+  "line": 180,
+  "slice": "T14",
+  "oa": "OA-ZYRA-316",
+  "brief": "DOC-ZYRA-0557",
+  "accepted_commit": "6a72737cf4941d2a921fa9694d4124ef97279f60",
+  "checked_source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "source_changed": false,
+  "lib_changed": false,
+  "flutter_version": "3.44.2",
+  "mode": "Protected local unit/widget tests --no-pub; no app build",
+  "timestamp_utc": "2026-12-02T16:16:13.587153+00:00",
+  "capture_generation_enabled": false,
+  "live": false
+}

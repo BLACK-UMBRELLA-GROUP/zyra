@@ -1,0 +1,15 @@
+{
+  "A": "Scoped content scan zero; precommit outgoing origin/main..HEAD zero; repeat outgoing after scoped commit before push",
+  "B": "Owned evidence neutral and no private material. Working queue full scan has1inherited hit at169; our status/receipt cells have0hits and inherited queue is excluded from publication",
+  "C": "none - no roadmap row completed",
+  "D": "none - no version change",
+  "E": "Neutral authored documentation; original case names unchanged",
+  "F": "none - no app behavior or run instructions change",
+  "owned_files_initial": 12,
+  "owned_hits_initial": 0,
+  "precommit_files_with_queue": 16,
+  "inherited_hits": 1,
+  "owned_hits": 0,
+  "secret_findings": 0,
+  "queue_publication": false
+}

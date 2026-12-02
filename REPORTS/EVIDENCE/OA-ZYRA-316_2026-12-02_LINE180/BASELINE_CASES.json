@@ -1,0 +1,613 @@
+{
+  "phase": "baseline",
+  "command": [
+    "node",
+    "tooling/no_git_driver.mjs",
+    "flutter",
+    "test",
+    "--no-pub",
+    "--reporter",
+    "json",
+    "test/visual/guardian_dashboard_profile_card_visual_test.dart",
+    "test/visual/guardian_signup_first_photo_visual_test.dart",
+    "test/visual/line101_ordinary_guardian_tab_test.dart",
+    "test/visual/line120_recovery_removal_capture_test.dart",
+    "test/visual/line92_result_quick_check_test.dart",
+    "test/visual/lock9_code_page_capture_test.dart",
+    "test/visual/onboarding_guided_choices_visual_test.dart",
+    "test/visual/onboarding_progress_visual_test.dart"
+  ],
+  "started": "2026-12-02T16:13:38.061814+00:00",
+  "finished": "2026-12-02T16:13:54.040220+00:00",
+  "exit_code": 0,
+  "counts": {
+    "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart": {
+      "SUCCESS": 26
+    },
+    "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart": {
+      "SUCCESS": 3
+    },
+    "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart": {
+      "SUCCESS": 11
+    },
+    "SOURCE/test/visual/line120_recovery_removal_capture_test.dart": {
+      "SKIP": 4
+    },
+    "SOURCE/test/visual/line92_result_quick_check_test.dart": {
+      "SUCCESS": 5
+    },
+    "SOURCE/test/visual/lock9_code_page_capture_test.dart": {
+      "SUCCESS": 6
+    },
+    "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart": {
+      "SUCCESS": 10
+    },
+    "SOURCE/test/visual/onboarding_progress_visual_test.dart": {
+      "SUCCESS": 4
+    }
+  },
+  "total": 69,
+  "cases": [
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "photo width 320.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "long-identity width 320.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "null-profile width 320.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "loading width 320.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "photo width 320.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "long-identity width 320.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "null-profile width 320.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "loading width 320.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "photo width 390.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "long-identity width 390.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "null-profile width 390.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "loading width 390.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "photo width 390.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "long-identity width 390.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "null-profile width 390.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "loading width 390.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "photo width 430.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "long-identity width 430.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary Scan menu and Guardian Add a Seeker at 430x932",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "null-profile width 430.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "loading width 430.0 text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "photo width 430.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "long-identity width 430.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "null-profile width 430.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "loading width 430.0 text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "profile card in actual Dashboard text 1.0",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart",
+      "name": "Guardian required photo real fonts phone",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "name": "profile card in actual Dashboard text 1.4",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart",
+      "name": "Guardian required photo real fonts compact140",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary basic with 0 links at 430x932",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart",
+      "name": "Guardian required photo real fonts compact200",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary basic with 1 links at 430x932",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line120_recovery_removal_capture_test.dart",
+      "name": "line 120 actual welcome_ios has only native-ordered provider entry (variant: TargetPlatform.iOS)",
+      "result": "success",
+      "skipped": true,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line120_recovery_removal_capture_test.dart",
+      "name": "line 120 actual welcome_android has only native-ordered provider entry (variant: TargetPlatform.android)",
+      "result": "success",
+      "skipped": true,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line120_recovery_removal_capture_test.dart",
+      "name": "line 120 Founder Sign-in and security has no recovery destination (variant: TargetPlatform.iOS)",
+      "result": "success",
+      "skipped": true,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line120_recovery_removal_capture_test.dart",
+      "name": "line 120 actual Privacy and data describes provider sign-in only (variant: TargetPlatform.iOS)",
+      "result": "success",
+      "skipped": true,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary one with 0 links at 430x932",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary one with 1 links at 430x932",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary Scan menu and Guardian Add a Seeker at 375x667",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary basic with 0 links at 375x667",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary basic with 1 links at 375x667",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary one with 0 links at 375x667",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary one with 1 links at 375x667",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line101_ordinary_guardian_tab_test.dart",
+      "name": "ordinary full roster has ten Guardian pages and no Add page",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+      "name": "LOCK9 actual scan states and local effect boundary at 430x932 (variant: TargetPlatform.iOS)",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+      "name": "V201 male viewer has 320 Chapter 3 choices",
+      "result": "success",
+      "skipped": false,
+      "line": 39,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+      "name": "V201 compatibility result and combined check at 430x932",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "name": "guided choices seeker_gender phone",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+      "name": "LOCK9 actual add_guardian states and local effect boundary at 430x932 (variant: TargetPlatform.iOS)",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+      "name": "LOCK9 actual guardian_signup_add_seeker states and local effect boundary at 430x932 (variant: TargetPlatform.iOS)",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "name": "guided choices guardian_gender phone",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "name": "guided choices guardian_relationship phone",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+      "name": "LOCK9 actual scan states and local effect boundary at 375x667 (variant: TargetPlatform.iOS)",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "name": "guided choices compatibility phone",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "name": "guided choices flexibility phone",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "name": "guided choices seeker_gender compact140",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "name": "guided choices guardian_gender compact140",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "name": "guided choices guardian_relationship compact140",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+      "name": "LOCK9 actual add_guardian states and local effect boundary at 375x667 (variant: TargetPlatform.iOS)",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "name": "guided choices compatibility compact140",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_guided_choices_visual_test.dart",
+      "name": "guided choices flexibility compact140",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_progress_visual_test.dart",
+      "name": "Atoms role choice is a branch without invented progress",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+      "name": "Q116 combined check shows missing and Amber at 430x932",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+      "name": "V201 compatibility result and combined check at 375x667",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/lock9_code_page_capture_test.dart",
+      "name": "LOCK9 actual guardian_signup_add_seeker states and local effect boundary at 375x667 (variant: TargetPlatform.iOS)",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+      "name": "Q116 combined check shows missing and Amber at 375x667",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_progress_visual_test.dart",
+      "name": "Seeker overview retains the Luma roadmap and numbered handoff",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_progress_visual_test.dart",
+      "name": "later Seeker handoff names its category without duplicate progress",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/visual/onboarding_progress_visual_test.dart",
+      "name": "Guardian question shows five-question local progress",
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    }
+  ],
+  "raw_log_sha256": "8d1137bcc68d12593c2db6bf940e9ca659b65a910f9c7f51338ab6e3de8c1d43",
+  "errors": [],
+  "terminal": [
+    {
+      "success": true,
+      "type": "done",
+      "time": 14527
+    }
+  ]
+}

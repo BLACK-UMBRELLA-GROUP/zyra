@@ -1,0 +1,19 @@
+{
+  "line": 180,
+  "slice": "T14",
+  "oa": "OA-ZYRA-316",
+  "brief": "DOC-ZYRA-0557",
+  "authority": "Shakeel GO delegated to fresh line owner",
+  "start_pack_bytes": 23583,
+  "start_pack_command": "python3 /Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py ZYRA ZYRA/PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T14_BRIEF_2026-12-01.md",
+  "source_accepted_utc": "2026-12-02T16:13:22.974906+00:00",
+  "accepted_commit": "6a72737cf4941d2a921fa9694d4124ef97279f60",
+  "prior179_release_verified": true,
+  "design185_187": "BUILT",
+  "higher_priority_ready_waiting_rows": [],
+  "dr01_dr30_present": true,
+  "available_bytes": 30005501952,
+  "source_dirty": "",
+  "read_scope": "Live brief, T14 map row, Q254/Q261/Q262, eight current files and actual dependencies, precise discovery, prior receipts and protected tooling; no capture flags",
+  "conversation_created_utc": "2026-12-02T16:11:42.148Z"
+}

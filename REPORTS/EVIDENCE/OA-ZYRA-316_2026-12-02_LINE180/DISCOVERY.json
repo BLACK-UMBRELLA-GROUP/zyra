@@ -1,0 +1,25 @@
+{
+  "siblings": [],
+  "manifest_support_workflow_edits": [],
+  "selector": ".github/scripts/zyra_test_scope.py",
+  "sharder": ".github/scripts/zyra_test_shard.py",
+  "ordinary_suite_count": 668,
+  "same_opt_in_raster_exclusions": [
+    "test/zyra_clearer_text_contrast_430_test.dart",
+    "test/zyra_clearer_text_contrast_large_375_test.dart",
+    "test/zyra_clearer_text_contrast_large_430_test.dart",
+    "test/zyra_clearer_text_contrast_test.dart"
+  ],
+  "recovery": {
+    "library": "SOURCE/test/visual/line120_recovery_removal_capture_test.dart",
+    "import_line": 36,
+    "registration_line": 146,
+    "registration_count": 1,
+    "corpus_sha256": "8f6a18ea773788fb4ac9ab3c314ba2440c35430a2fbeac875a8a0168cb00f54c",
+    "privacy_case_registration": "Original recovery.main unchanged; old Privacy and data case still exactly once with identical skip/platform/output"
+  },
+  "dashboard_hash_dependency": "SOURCE/test/visual/line185_design_rules_capture_test.dart:194 unchanged",
+  "scope_equal": true,
+  "reason": "Zero moved cases, zero new siblings, all SOURCE and workflow bytes equal; no actual list would omit cases",
+  "capture_generation_enabled": false
+}

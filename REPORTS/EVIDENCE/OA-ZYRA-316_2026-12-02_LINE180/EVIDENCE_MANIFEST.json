@@ -1,0 +1,78 @@
+{
+  "line": 180,
+  "oa": "OA-ZYRA-316",
+  "brief": "DOC-ZYRA-0557",
+  "files": {
+    "ANALYZE.json": {
+      "bytes": 291,
+      "sha256": "9fbd21e7cd309c8f18873d22cc94cd53ac073c1e5bacb49c59ebd1d7015b0a8f"
+    },
+    "BASELINE_CASES.json": {
+      "bytes": 18716,
+      "sha256": "b458c52ba34b947ebf4db6be858cbb43ab65653ab5edf1608f216fb4293ec93e"
+    },
+    "BUILD.json": {
+      "bytes": 486,
+      "sha256": "3df006ad06d82464b4f6485439b27f5860cd35561750c723f59c43d50771c99a"
+    },
+    "CASE_PROOF.json": {
+      "bytes": 2350,
+      "sha256": "47048b418ac9101003d64323a91d9fa7d56dd4112d40e807e8635a614da632c0"
+    },
+    "CLASSIFICATION.json": {
+      "bytes": 42927,
+      "sha256": "9030b6b3d7054cae2d364c197ea55f41fd2313db50f72a5cf9360f1f840fc914"
+    },
+    "CODE_SIZE.json": {
+      "bytes": 953,
+      "sha256": "f2ad1f89ea07bf3d0ca1cc6a252ee766d22a3760aa74830f106bc9b9fe5045e2"
+    },
+    "DISCOVERY.json": {
+      "bytes": 1168,
+      "sha256": "55b6dcf52027e3a86a3f3eaeeecb04e08bee9a763502de87973a5e698b9e292a"
+    },
+    "EVIDENCE_REVIEW.json": {
+      "bytes": 3818,
+      "sha256": "3c7c20a12778844a83fe73fd6e10bbc1364befab9d1e5f2f4ae5136fc9c2b5b3"
+    },
+    "FINAL_CASES.json": {
+      "bytes": 18712,
+      "sha256": "302fe604f83cd995d764c74b495946ca55de1bd12a45a913207b8769a1ce646c"
+    },
+    "HOSTED_REQUIRED.json": {
+      "bytes": 3402,
+      "sha256": "931f3fa56ad40bbf860bd8674ce25341d1bcda7b7166be6251f15c54e0ada7cb"
+    },
+    "INDEPENDENT_REVIEW.json": {
+      "bytes": 5937,
+      "sha256": "c87289575b39b6521f94ffd79d4998ceb401a7aff9fd80a3e1db5e61e468293b"
+    },
+    "PRESERVATION.json": {
+      "bytes": 2650,
+      "sha256": "03d1b1ed187fb6ede3884bc87da1b8eb465a34a801a62bd5b47fb40fffb98bce"
+    },
+    "PUBLIC_CHECKS.json": {
+      "bytes": 718,
+      "sha256": "4d040ea2b631c53b0affa60a94a5be66d8c8f0a56ea8264b27261c065b7a7d94"
+    },
+    "QUEUE_RECEIPT.json": {
+      "bytes": 767,
+      "sha256": "1c3fa34f4d0320e35ae711e0bd995568e4e040cf06ea0123eb109bcaaf142c0e"
+    },
+    "STARTUP.json": {
+      "bytes": 952,
+      "sha256": "719ea4e1191a18bab572a5730d298fbc6a31bbc9a918b6f46c50ef9afadd49e7"
+    },
+    "TASK_NOTE_2026-12-02.md": {
+      "bytes": 3443,
+      "sha256": "c4ec911b019a253612f6dc06dc30dd7cae77cbcdfbeb7f4056ec4b8688f15034"
+    },
+    "USAGE_CHECKPOINT.json": {
+      "bytes": 409,
+      "sha256": "8cf54960c9bef696cf48ff4b634b8ba78a840ae4d00351a4f0e518cc0aeca062"
+    }
+  },
+  "daily_task_note_appended": true,
+  "daily_report": "BLACK UMBRELLA GROUP/REPORTS/DAILY/2026-12/2026-12-02_CODEX_REPORT.md",
+  "timestamp_utc": "2026-12-02T16:19:08.585693+00:00"
+}
