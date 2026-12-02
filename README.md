@@ -6,6 +6,8 @@ The app is intended for adult members of that community and their guardians. It 
 
 Phone batch 4 page updates align the Guardian and Seekers cards, keep Circle access in the header, and show Seeker My ZYRA shortcuts two per row. Sign-up questions share one top position, with live name counts from zero. The preview uses one Seeker Edit profile page and grouped Partner preferences rows without Quick check prompts; existing preference data and services are retained. The no-Journey state uses the dashed place card. These changes remain in the local Founder preview.
 
+The Founder preview uses the shared grey caps label for Overall Compatibility and each Filters current choice. Locked SEEKER ONE tags and the Guardian Circle unread marker stay gold.
+
 Welcome offers Apple and Google sign-in, with Apple first on iPhone and Google first on Android. Recovery email entry and setup have been removed from the app.
 
 In the Founder preview, the first entry after sample sign-up opens the mandatory

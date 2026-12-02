@@ -9,10 +9,14 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
 import 'package:zyra/dev/zyra_limits_preview.dart';
+import 'package:zyra/dev/zyra_guardian_circle_preview.dart';
+import 'package:zyra/dev/zyra_circle_topics_presentation.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/main.dart' show ZyraApp;
 import 'package:zyra/models/zyra_error_state.dart';
+import 'package:zyra/services/zyra_family_messaging_service.dart';
+import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_confirm_sheet.dart';
 import 'package:zyra/widgets/zyra_full_screen_error.dart';
@@ -24,7 +28,10 @@ const _capture = bool.fromEnvironment('ZYRA_LINE185_CAPTURE');
 const _headerDiagnostics = bool.fromEnvironment(
   'ZYRA_LINE185_HEADER_DIAGNOSTICS',
 );
-const _root = 'build/line185';
+const _root = String.fromEnvironment(
+  'ZYRA_LINE185_CAPTURE_DIR',
+  defaultValue: 'build/line185',
+);
 const _sara = 'draft-sara';
 const _amira = 'draft-amira';
 const _captureSources = [
@@ -283,6 +290,7 @@ BaselineHarness _harness(
   String id,
   double scale, {
   Size size = const Size(430, 932),
+  ZyraCirclePreviewArrivals? circleArrivalsFor,
 }) {
   addTearDown(tester.view.resetPhysicalSize);
   addTearDown(tester.view.resetDevicePixelRatio);
@@ -300,6 +308,7 @@ BaselineHarness _harness(
         ? const EdgeInsets.only(top: 20)
         : const EdgeInsets.only(top: 59, bottom: 34),
     reduceMotion: true,
+    circleArrivalsFor: circleArrivalsFor,
   );
 }
 
@@ -704,6 +713,10 @@ void main() {
       await _mount(h, pages: const ['compatibility']);
       await h.tap('draft_compatibility_reveal');
       expect(find.text('OVERALL COMPATIBILITY'), findsOneWidget);
+      expect(
+        tester.widget<Text>(find.text('OVERALL COMPATIBILITY')).style,
+        ZyraText.label(),
+      );
       await _frame(h, 'dr06_text__compatibility_page1', scale);
     });
     testWidgets('dr07 Actual Settings rows $suffix', (tester) async {
@@ -731,8 +744,38 @@ void main() {
     testWidgets('dr09 Guardian Circle real tabs and composer $suffix', (
       tester,
     ) async {
-      final h = _harness(tester, 'dr09', scale);
+      final h = _harness(
+        tester,
+        'dr09',
+        scale,
+        circleArrivalsFor: (seeker, viewer) => [
+          ZyraFamilyMessage(
+            id: 'line187-unread-control',
+            senderId: 'draft-guardian-hassan',
+            senderFirstName: 'Hassan',
+            body: 'Wa alaikum assalam. We’re here to support you.',
+            createdAt: DateTime.utc(2026, 12, 2, 1, 12),
+            unreadForMe: true,
+          ),
+        ],
+      );
       await _openCircle(h);
+      final controller = tester
+          .widget<ZyraCircleTopicsPresentation>(
+            find.byType(ZyraCircleTopicsPresentation),
+          )
+          .scrollController;
+      await tester.scrollUntilVisible(
+        find.text('UNREAD MESSAGES'),
+        -200,
+        scrollable: find.byWidgetPredicate(
+          (widget) => widget is Scrollable && widget.controller == controller,
+        ),
+      );
+      expect(
+        tester.widget<Text>(find.text('UNREAD MESSAGES')).style!.color,
+        ZyraColors.goldText,
+      );
       await _frame(h, 'dr09_tabs__guardian_circle', scale);
       await h.tap('circle_topics_topic_$_sara');
       expect(find.text('Sara'), findsWidgets);
@@ -753,6 +796,10 @@ void main() {
       await h.flush();
       h.assertPage('filters');
       expect(find.text('Show profiles'), findsOneWidget);
+      expect(
+        tester.widget<Text>(_key('filter_current_choice')).style,
+        ZyraText.label(),
+      );
       await _frame(h, 'dr10_filters__show_profiles', scale);
       await h.tap('concept_apply_filter');
       expect(h.latest.pages, isEmpty);

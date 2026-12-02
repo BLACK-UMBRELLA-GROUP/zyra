@@ -159,7 +159,7 @@ void main() {
         final choice = tester.widget<Text>(_key('filter_current_choice'));
         expect(choice.style!.fontSize, 11);
         expect(choice.style!.letterSpacing, 1);
-        expect(choice.style!.color, ZyraColors.goldText);
+        expect(choice.style!.color, ZyraColors.secondaryText);
         expect(choice.textAlign, TextAlign.center);
         expect(choice.maxLines, isNull);
         if (index < 3) await tapFilterStep(tester, 1);

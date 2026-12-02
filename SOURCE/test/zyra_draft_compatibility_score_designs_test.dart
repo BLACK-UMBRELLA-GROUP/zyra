@@ -106,6 +106,9 @@ void _expectPage(WidgetTester tester, int index) {
     tester.widget<Text>(title).data,
     index == 0 ? 'OVERALL COMPATIBILITY' : _names[index],
   );
+  if (index == 0) {
+    expect(tester.widget<Text>(title).style, ZyraText.label());
+  }
   final dots = compatibilityPageDots(tester);
   expect(dots.count, 2);
   expect(dots.onSelected, isNotNull);

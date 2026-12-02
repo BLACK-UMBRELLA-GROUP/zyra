@@ -901,7 +901,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             locked ? 'SEEKER ONE' : _currentChoice(page),
             key: const ValueKey('filter_current_choice'),
             textAlign: TextAlign.center,
-            style: ZyraText.label(color: ZyraColors.goldText),
+            style: ZyraText.label(color: locked ? ZyraColors.goldText : null),
           ),
           const SizedBox(height: 8),
           _text(_subtitles[page], align: TextAlign.center),

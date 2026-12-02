@@ -297,7 +297,7 @@ class _ZyraCompatibilityScoreReaderState
                   'OVERALL COMPATIBILITY',
                   key: const ValueKey('draft_compatibility_score_title_0'),
                   textAlign: TextAlign.center,
-                  style: ZyraText.label(color: ZyraColors.goldText),
+                  style: ZyraText.label(),
                 ),
                 const Spacer(flex: 5),
                 const SizedBox(height: 8),
