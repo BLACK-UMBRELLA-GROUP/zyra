@@ -1,0 +1,23 @@
+{
+  "commit_sha": "6345374ff004989041a2fc6b19ce5de791c41edb",
+  "flutter_version": "3.44.2",
+  "build_mode": "protected focused tests; no app build",
+  "timestamp_utc": "2026-12-02T01:42:51.976006+00:00",
+  "queue_line": 169,
+  "brief": "DOC-ZYRA-0546",
+  "oa": "OA-ZYRA-316",
+  "status": "QUESTION Q262; six files complete, two unchanged",
+  "case_total": 129,
+  "declarations": 100,
+  "planned_cases": 67,
+  "mixed_cases_retained_whole": 56,
+  "old_cases_moved": 3,
+  "old_cases_blocked": 3,
+  "source_lib_byte_changes": 0,
+  "golden_changes": 0,
+  "hosted_ci": 46788676844,
+  "required_source_ci": "PASS required selection+Flutter jobs;4PASS/0SKIP;analyzer0",
+  "source_index_ownership": "Ready for scoped evidence publication; final release time/evidence commit recorded in working queue and daily note after push; no evidence-only CI gate.",
+  "live": false,
+  "hosted_visible_case_names": 1
+}

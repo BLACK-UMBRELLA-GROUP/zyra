@@ -1,0 +1,2113 @@
+{
+  "queue_line": 169,
+  "brief": "DOC-ZYRA-0546",
+  "oa": "OA-ZYRA-316",
+  "baseline_head": "dfee63217106f926e6f99cb70adbf6bd892e6fc0",
+  "source_commit": "6345374ff004989041a2fc6b19ce5de791c41edb",
+  "status": "QUESTION Q262; six files complete, two intact",
+  "live": false,
+  "focused_commands": {
+    "baseline": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json <8 originals>",
+    "final": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json <8 originals+1sibling>",
+    "analyze": "node tooling/no_git_driver.mjs flutter analyze --no-pub"
+  },
+  "local": {
+    "before_pass": 129,
+    "after_pass": 129,
+    "skipped_before_after": 0,
+    "declarations_before_after": 100,
+    "analyzer_issues": 0,
+    "classification": {
+      "planned": 67,
+      "mixed_whole": 56,
+      "old_only_moved": 3,
+      "old_only_blocked": 3
+    },
+    "capture_only_cases_unregistered": 4,
+    "capture_only_declarations": 2,
+    "all_implementations_names_grouping_outcomes_exact": true
+  },
+  "per_file": {
+    "dev_onboarding_directions_test.dart": {
+      "planned": 9,
+      "mixed_whole": 2,
+      "old_moved": 0,
+      "old_blocked": 0
+    },
+    "dev_signup_code_boundary_test.dart": {
+      "planned": 0,
+      "mixed_whole": 9,
+      "old_moved": 0,
+      "old_blocked": 0
+    },
+    "dev_settings_design_test.dart": {
+      "planned": 1,
+      "mixed_whole": 0,
+      "old_moved": 3,
+      "old_blocked": 0
+    },
+    "dev_onboarding_home_integration_test.dart": {
+      "planned": 6,
+      "mixed_whole": 2,
+      "old_moved": 0,
+      "old_blocked": 1
+    },
+    "dev_signup_entry_compatibility_test.dart": {
+      "planned": 1,
+      "mixed_whole": 8,
+      "old_moved": 0,
+      "old_blocked": 0
+    },
+    "dev_signup_toggle_options_test.dart": {
+      "planned": 6,
+      "mixed_whole": 0,
+      "old_moved": 0,
+      "old_blocked": 2
+    },
+    "dev_signup_process_test.dart": {
+      "planned": 39,
+      "mixed_whole": 34,
+      "old_moved": 0,
+      "old_blocked": 0
+    },
+    "edit_photos_screen_test.dart": {
+      "planned": 5,
+      "mixed_whole": 1,
+      "old_moved": 0,
+      "old_blocked": 0
+    }
+  },
+  "new_siblings": [
+    "SOURCE/test/dev_settings_design_old_app_test.dart"
+  ],
+  "shared_setup": "New registerDevSettingsDesignFixture in original registers same exact hooks once per suite; sibling imports it explicitly. No private names exposed and no duplicated setup.",
+  "rule3": "56 exact mixed cases retained whole: actual legacy-host/retained-model, route, persisted-state, or moved-renderer contracts. Code constructor and default-live cross-entry comparisons kept together. Invite wrapper forwards to moved Code; gallery case transitions from old ProfileScreen to moved EditPhotos. Complete case-specific reasons in CASE_PROOF and classification inventories.",
+  "mixed_split": 0,
+  "whole_file_old_only": [],
+  "question": {
+    "id": 262,
+    "related": 254,
+    "files": [
+      "SOURCE/test/dev_onboarding_home_integration_test.dart",
+      "SOURCE/test/dev_signup_toggle_options_test.dart"
+    ],
+    "old_cases_blocked": 3,
+    "reason": "Shared private _member and one unchanged role-loop declaration emitting old and retained cases; both files byte-identical. Distinct from approved rule3 exceptions."
+  },
+  "manifests": {
+    "changed": false,
+    "expected_selection": {
+      "mode": "selected",
+      "tests": [
+        "test/dev_settings_design_old_app_test.dart",
+        "test/dev_settings_design_test.dart"
+      ]
+    },
+    "reason": "Recursive _test.dart discovery and current import scope include sibling. queue44_home_fixture_catalog hit is a Settings UI fixture-choice id, not a test file/discovery list. No list/support/workflow changes;169 is not172/178/184, so manual full is not required."
+  },
+  "startup": {
+    "start_pack_bytes": 23341,
+    "brief_bytes": 8459,
+    "user_required_extra_active_lessons_bytes": 25833,
+    "named_reads": [
+      "T03 section of line160 map",
+      "current8testfiles",
+      "current imported declarations/forwarding/helpers",
+      "Q254 live row and corrected brief CI rule",
+      "protected driver/code_size/existing CI selector/shard/workflow",
+      "prior release receipt"
+    ],
+    "count_method": "start_pack remeasured without printing; input text unchanged"
+  },
+  "protected_driver": {
+    "sdk": "3.44.2",
+    "pins": 5,
+    "exec_denial": "PASS",
+    "nested_exec_denial": "PASS",
+    "unchanged": true
+  },
+  "preservation": {
+    "source_tracked": {
+      "initial_files": 2413,
+      "changed": [
+        "SOURCE/test/dev_settings_design_test.dart"
+      ],
+      "unexpected_changes": [],
+      "new_files": []
+    },
+    "lib": {
+      "initial_files": 399,
+      "changed": [],
+      "unexpected_changes": [],
+      "new_files": []
+    },
+    "workflow": {
+      "initial_files": 6,
+      "changed": [],
+      "unexpected_changes": [],
+      "new_files": []
+    },
+    "selected_tests": {
+      "initial_files": 8,
+      "changed": [
+        "SOURCE/test/dev_settings_design_test.dart"
+      ],
+      "unexpected_changes": [],
+      "new_files": []
+    },
+    "support": {
+      "initial_files": 30,
+      "changed": [],
+      "unexpected_changes": [],
+      "new_files": []
+    },
+    "prior_built": {
+      "initial_files": 4700,
+      "changed": [],
+      "unexpected_changes": [],
+      "new_files": []
+    },
+    "prior_evidence": {
+      "initial_files": 21321,
+      "changed": [],
+      "unexpected_changes": [],
+      "new_files": []
+    },
+    "goldens": {
+      "initial_files": 3061,
+      "changed": [],
+      "unexpected_changes": [],
+      "new_files": []
+    },
+    "captures": {
+      "initial_files": 1962,
+      "changed": [],
+      "unexpected_changes": [],
+      "new_files": []
+    },
+    "held185": {
+      "initial_files": 7,
+      "changed": [],
+      "unexpected_changes": [],
+      "new_files": []
+    },
+    "ignored_evidence": {
+      "initial_files": 19584,
+      "changed": [],
+      "unexpected_changes": [],
+      "new_files": [
+        "SOURCE/build/line185/EVIDENCE_GITLEAKS_DIR.json",
+        "SOURCE/build/line185/EVIDENCE_GITLEAKS_DIR.log",
+        "SOURCE/build/line185/EVIDENCE_GITLEAKS_DIR_FINAL.json",
+        "SOURCE/build/line185/EVIDENCE_GITLEAKS_DIR_FINAL.log"
+      ]
+    },
+    "unrelated_index_exact": true,
+    "existing_ignored_evidence_exact": true,
+    "external_evidence_additions": "Four new SOURCE/build/line185/EVIDENCE_GITLEAKS_DIR{,_FINAL}.{json,log} files from independently permitted185evidence-only work; all preexisting ignored evidence bytes unchanged."
+  },
+  "independent_review": {
+    "result": "PASS",
+    "baseline": "dfee63217106f926e6f99cb70adbf6bd892e6fc0",
+    "settings": {
+      "exact_moved_declarations": 3,
+      "exact_retained_declarations": 1,
+      "declarations_before_after": [
+        4,
+        4
+      ],
+      "moved_sha256": [
+        "89bb9bf234cce771d425fb7fdff2e3df4349c7f2f7399e6be4329ce4737a81b0",
+        "412141888ed6a6fe951f3bdd36cae6ecf8158e1f0673b1012e6e98a9f3f1fe19",
+        "53b426d028485b68225fc30952cbb89aad62046ee8798091a96742b227d8fd43"
+      ],
+      "retained_sha256": "866acde9c78ccf956c32f19a5ab1471548de9276f88b55a710c240a6ae6a1072",
+      "hook_sha256": "439e3dd4f80b6f13122a950530def989ab8636214154116d324bd61a44026175",
+      "hook_body_and_order_exact": true,
+      "fixture_registration_each_suite_once": true,
+      "original_no_old_import": true,
+      "sibling_explicit_fixture_import": true
+    },
+    "publication_review": "No actionable finding in exact settings diff. No SOURCE/lib change. Only settings original plus new same-folder sibling in current SOURCE status. Classification totals67planned56mixed3moved3blocked sum129; six-file independent classification28planned13mixed3moved3blocked plus process39planned34mixed and boundary9mixed reconcile."
+  },
+  "hosted_baseline": {
+    "runId": 46756582900,
+    "head": "6112b675749841cdd8086c6ed3a6403be60515a7",
+    "jobs": [
+      {
+        "id": 143034901141,
+        "name": "Flutter checks (shard 2)",
+        "green": true,
+        "mode": "full",
+        "terminal": "2026-12-01T22:27:17.1654907Z 08:39 +2676 ~78: All tests passed!",
+        "settingsNames": []
+      },
+      {
+        "id": 143034901163,
+        "name": "Flutter checks (shard 1)",
+        "green": true,
+        "mode": "full",
+        "terminal": "2026-12-01T22:23:29.4403406Z 10:14 +2874 ~97: All tests passed!",
+        "settingsNames": [
+          "Founder opens the current Guardian Settings without a design picker",
+          "comparison is absent without Founder preview authority",
+          "current Settings fits a compact phone with enlarged text",
+          "Seeker current Settings retains seeker privacy destinations"
+        ]
+      },
+      {
+        "id": 143034901176,
+        "name": "Flutter checks (shard 0)",
+        "green": true,
+        "mode": "full",
+        "terminal": "2026-12-01T22:29:42.7912239Z 09:51 +2749 ~76: All tests passed!",
+        "settingsNames": []
+      }
+    ],
+    "passTotal": 8299,
+    "skipTotal": 251,
+    "affectedCaseTotal": 4,
+    "aggregateParityClaim": false,
+    "selectionDifference": "Latest green full run had three shards,8299PASS/251SKIP. This T03 push selects only Settings original+sibling with4cases; exact4historical names visible. Local full T03 parity129cases. Historical aggregate is not comparable to scoped4cases."
+  },
+  "hosted_required": {
+    "run_id": 46788676844,
+    "source_commit": "6345374ff004989041a2fc6b19ce5de791c41edb",
+    "required_jobs": [
+      {
+        "id": 143145776370,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143146020360,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "all_required_green": true,
+    "mode": "selected",
+    "selected_files": [
+      "test/dev_settings_design_old_app_test.dart",
+      "test/dev_settings_design_test.dart"
+    ],
+    "passed": 4,
+    "skipped": 0,
+    "failed": 0,
+    "analyzer_issues": 0,
+    "visible_case_names": [
+      "current Settings fits a compact phone with enlarged text"
+    ],
+    "console_limitation": "Expanded concurrent console shows1/4exact case names; scoped terminal4PASS and exact2suite selection are visible. All4names/outcomes are independently exact in local baseline/finalJSON. Historicalfullgreen showsall4originalnames. No machine hosted per-case artifact claim.",
+    "last_comparable_green_affected_total": 4,
+    "case_total_delta": 0,
+    "aggregate_full_run_parity_claim": false,
+    "log_sha256": "0c2813d2a2b969efac59d583a275e8f4a1589d3fb48f7ffaa1fa869ca986f4a2",
+    "report_only_audits": "Separate existing report-only jobs need not finish; no whole-workflow-complete claim."
+  },
+  "code_size_before": "All app198734/397; dev81319/116; Founder46023/51; tests276659/687; goldens3061/335MB; Pause40/Restart1",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,672 lines in 688 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "public_checks": {
+    "A": "Working,committed outgoing and post-source-push clean; exact owned path scopes exclude protected folders before traversal",
+    "B": "Source2files/evidence3JSON zero hits;11 working receipt hits matched exact pre-task lines; no newly authored private material.",
+    "C": "none",
+    "D": "none",
+    "E": "authored wording neutral; unchanged test/app words preserved",
+    "F": "none; app behavior/run commands unchanged"
+  },
+  "refusal": "No production app/spec/master/route/server/device/download/SDK/guard/retirement/next-line/whole-app local test changes. No unrelated staged documents published.",
+  "full_failed_runs": 0,
+  "connectivity_failures": 0,
+  "source_scope": "Only2Settings test files. SOURCE/lib399files byte-identical.",
+  "raw_proof_files": [
+    {
+      "name": "baseline.jsonl",
+      "sha256": "fe9d13f4fc8243daf36c51109b279efea553afa9544183f82b0491d10a3d07db",
+      "bytes": 71971
+    },
+    {
+      "name": "baseline.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "name": "final.jsonl",
+      "sha256": "ec4829c3d7f5d873c5abe0d90464c570bbcabf7c803e79ef46421498da4fd85a",
+      "bytes": 72790
+    },
+    {
+      "name": "final.stderr",
+      "sha256": "e79d957dc156378e662f738d5731d4aea7ee13f9d634b349525a57c30a3c9b39",
+      "bytes": 67
+    },
+    {
+      "name": "analyze_final.log",
+      "sha256": "9bff767689b25fa5281985e427242f1a139567ce302e7a960d8773291ae374b1",
+      "bytes": 97
+    },
+    {
+      "name": "baseline_snapshot.json",
+      "sha256": "9196537475da22912ccb9890fa925f4eae5d0c4168707e47d33605d03ffe5caa",
+      "bytes": 10320365
+    },
+    {
+      "name": "case_proof.json",
+      "sha256": "3773ed36531554023fdbab6ddbf91b0810526c0e9433db2344e2e640f232aa60",
+      "bytes": 112101
+    },
+    {
+      "name": "preservation.json",
+      "sha256": "91a68069833b68dbf044bf90e9749095752bb5efdb1982163152dc1966e4b7ff",
+      "bytes": 1729
+    },
+    {
+      "name": "independent_settings_review.json",
+      "sha256": "3b55923b5578a6afb6166d095f413dcc1a235901ccd8d9b7ee77820c93a52352",
+      "bytes": 1189
+    },
+    {
+      "name": "gitleaks_working.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "name": "gitleaks_committed.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "name": "gitleaks_post_source_push.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "name": "public_source.log",
+      "sha256": "9980bb2a131062b7fdcd7f74e716c29aad9f57994429eb4c9c2c481e336bc41a",
+      "bytes": 39
+    },
+    {
+      "name": "expected_selection.json",
+      "sha256": "1450908389c66ae5a295586feb39518d7299d434a792a802d650d4ccc357185a",
+      "bytes": 116
+    },
+    {
+      "name": "hosted_baseline.json",
+      "sha256": "5a5c76ac3ea5a80b00baa35af8136d94856eb0c77c2a575af0ae238df6710e4a",
+      "bytes": 1461
+    },
+    {
+      "name": "startup_bytes.json",
+      "sha256": "b93216077d289cb9cd647cb00ebc5dc3ea074060f223913504e700db6e6b29df",
+      "bytes": 476
+    },
+    {
+      "name": "receipt_reverse_proof.json",
+      "sha256": "ecbf5aa7a91377472b31774979bf6a0c76bf1b382f4f1467f08d4c777dec40af",
+      "bytes": 159
+    },
+    {
+      "name": "evidence_independent_review.json",
+      "sha256": "57678c9eaa351ebf0ff07da9f693629ff31c9ada01d44ca1e921c4196cc45a68",
+      "bytes": 3098
+    },
+    {
+      "name": "public_receipts_review.json",
+      "sha256": "615ad33642acab91ae9e8213374fd5af3ed17520e4b8e25d9c2dbe2e327d76db",
+      "bytes": 2440
+    },
+    {
+      "name": "hosted_final.json",
+      "sha256": "b08a8c915395f1de070c09e5199029019673e4e7eb65b27a0980bf7b6b377342",
+      "bytes": 1337
+    },
+    {
+      "name": "hosted_required.log",
+      "sha256": "0c2813d2a2b969efac59d583a275e8f4a1589d3fb48f7ffaa1fa869ca986f4a2",
+      "bytes": 31282
+    },
+    {
+      "name": "unrelated_working_hashes.json",
+      "sha256": "a021adb653c725197a8f20c7687f9a3b0aae896e729ebdd3f7a7abc63cebd2ff",
+      "bytes": 71446
+    }
+  ],
+  "classification_inventories": {
+    "small_classification.json": {
+      "scope": "Read-only six-file current-source classification. No repo edits, tests, or git mutations. Runtime counts are manual interpretation of actual loops; verify against protected runner output.",
+      "files": {
+        "dev_onboarding_directions_test.dart": {
+          "declarations": 11,
+          "runtime": 11,
+          "planned": [
+            "the selected Luma onboarding study does not replace the main splash",
+            "standalone directions preview starts with Luma",
+            "luma continues through four visual-only slides",
+            "luma supports reversible slide swipes",
+            "Luma shows the approved four-page story and attributed quote",
+            "luma retains every approved closing line",
+            "comparison pages advance sequentially and Back stays reversible",
+            "revocation hides artwork but leaves the host stack intact",
+            "reduced motion continues immediately without animation delays"
+          ],
+          "old_only": [],
+          "mixed": {
+            "unauthorized direct route exposes only a close action": "Retained OnboardingStoryFixture permission failure asserts absence of old OnboardingStageIntroScreen together with retained study/Splash/control absence; retain whole rule3.",
+            "visual studies cannot import or invoke live onboarding side effects": "Source isolation across retained study/fixture/Splash and old signup/overview; constructs old intro default then correlates approved opt-in file inventory and overview guards. Retain whole rule3."
+          },
+          "recommendation": "No sibling; preserve exact file. One current enum value luma; loops each emit one case. Old import retained for mixed rule3 cases."
+        },
+        "dev_onboarding_home_integration_test.dart": {
+          "declarations": 7,
+          "runtime": 9,
+          "planned": [
+            "member entry retains provider defaults without developer comparisons",
+            "code-selected signup starts at Welcome and preserves invoking route identity",
+            "entry member screen survives a code-only onboarding route",
+            "busy member provider rejects duplicate entry while its request is pending",
+            "revoked Welcome provider callback cannot open onboarding",
+            "unauthorized member entry exposes no developer comparisons or signup shortcut"
+          ],
+          "old_only": [
+            "member question Continue stays reachable at320px and2xtext without pickers"
+          ],
+          "mixed": {
+            "Seeker member screen survives a code-only onboarding route": "Old OnboardingFlow state plus retained SignupFlowFixture route lifecycle, route identity and preserved editable text are one round-trip contract.",
+            "Guardian member screen survives a code-only onboarding route": "Old WaliOnboardingFlow state plus retained SignupFlowFixture route lifecycle, route identity and preserved editable text are one round-trip contract."
+          },
+          "recommendation": "Leave file intact and question arrangement for shared private _member (lines18-58), needed by old-only case199 and retained cases; no copying or public renaming. Member loop emits3 distinct cases."
+        },
+        "dev_settings_design_test.dart": {
+          "declarations": 4,
+          "runtime": 4,
+          "planned": [
+            "current Settings fits a compact phone with enlarged text"
+          ],
+          "old_only": [
+            "Founder opens the current Guardian Settings without a design picker",
+            "comparison is absent without Founder preview authority",
+            "Seeker current Settings retains seeker privacy destinations"
+          ],
+          "mixed": {},
+          "recommendation": "Move three unchanged old cases to dev_settings_design_old_app_test.dart. Share existing setup registration via original-file public register wrapper; no private fixture names exist. Planned case62 mounts ZyraOneJourneyConceptShell via BaselineHarness.mount (support949-1030), no capture method invoked."
+        },
+        "dev_signup_entry_compatibility_test.dart": {
+          "declarations": 8,
+          "runtime": 9,
+          "planned": [
+            "ordinary signup entry has no developer option groups and retains its nested route"
+          ],
+          "old_only": [],
+          "mixed": {
+            "code credit fixtures assign exact repeatable unified balances without member mutation": "Direct planned ZyraDraftCompatibilityAccessStore actions linked to old ZyraCompatibilityFixture balances and old ProfileUnlock route.",
+            "covered nested route refuses retained code credit mutation": "Old route/fixture mutation guarded by retained nested-flow owner/current-route lifecycle.",
+            "a new nested sample owner rejects the first owner code mutation": "Old compatibility fixture linked to retained nested sample owner/lifetime callback contract.",
+            "revocation keeps credit menus absent and refuses a captured fixture callback": "Old fixture callback plus retained developer authorization and nested SignupFlowFixture denial.",
+            "code close retains the invoking root and rejects disposed credit callbacks": "Old fixture callback and retained OnboardingFixtureController/root routing/disposal contract.",
+            "real UUIDs never acquire code credit capability or sample menus": "Direct planned ZyraDraftCompatibilityAccessStore denial/result tied to old fixture current guard.",
+            "nested Compatibility member action stays reachable without credit menus at 390.0/1.0": "Old ProfileUnlockScreen is mounted into retained SignupFlowFixture nested navigator. _expectBounded asserts retained controller entryLabel/preview, root canPop and exact root audit2 pushes/0 replacements/0 removals after old child navigation; this is a correlated nested-boundary contract, not generic harness setup. Splitting would need another mounted sequence or sever the old-child-to-root boundedness assertion. Retain unchanged rule3.",
+            "nested Compatibility member action stays reachable without credit menus at 320.0/1.3": "Old ProfileUnlockScreen is mounted into retained SignupFlowFixture nested navigator. _expectBounded asserts retained controller entryLabel/preview, root canPop and exact root audit2 pushes/0 replacements/0 removals after old child navigation; this is a correlated nested-boundary contract, not generic harness setup. Splitting would need another mounted sequence or sever the old-child-to-root boundedness assertion. Retain unchanged rule3."
+          },
+          "recommendation": "Leave file complete unchanged: 1PLANNED+8MIXED runtime, no OLD ONLY cases. Retain old import for inseparable nested routing, store, authority and fixture lifetime contracts under rule3. Private helpers remain private and no fixture question is needed for this file."
+        },
+        "dev_signup_toggle_options_test.dart": {
+          "declarations": 6,
+          "runtime": 8,
+          "planned": [
+            "member entry keeps providers while developer Onboarding categories are absent",
+            "code-selected entry state restarts its nested Navigator without a root route",
+            "Onboarding signup preserves its member action without developer style options",
+            "revoked retained provider preview callback cannot navigate or call OAuth",
+            "member role choices remain reachable at320px and2xtext without Actions menu",
+            "unauthorized entry retains provider sign-in without developer choices"
+          ],
+          "old_only": [
+            "Seeker signup preserves its member action without developer style options",
+            "Guardian signup preserves its member action without developer style options"
+          ],
+          "mixed": {},
+          "recommendation": "Question loop94 arrangement: one unchanged testWidgets declaration emits old Seeker/Guardian and retained Welcome Onboarding cases; splitting or copying loop changes declaration count or implementation. Retained role choices use ENTRY RoleSelectionScreen, not old. Shared setup preserves original reset order."
+        },
+        "edit_photos_screen_test.dart": {
+          "declarations": 6,
+          "runtime": 6,
+          "planned": [
+            "main photo swipe reveals independent avatar adjustment",
+            "photo removal is confirmed and updates the profile state",
+            "compact view selects and promotes a new main photo",
+            "Developer Preview adds a reviewed local photo batch",
+            "empty page uses the shared text-led empty state"
+          ],
+          "old_only": [],
+          "mixed": {
+            "Photos opens as a large swipeable ZYRA gallery": "Mounts old ProfileScreen and taps old entry, then directly asserts planned EditPhotosScreen type, layout/gallery actions, absence of chevrons and crops; one navigation-to-gallery integration, retain whole rule3."
+          },
+          "recommendation": "No sibling. Current import already planned EditPhotos implementation (E4); five direct cases stay; old ProfileScreen import retained only for genuine mixed first case."
+        }
+      },
+      "totals": {
+        "declarations": 42,
+        "runtime": 47,
+        "planned": 28,
+        "old_only": 6,
+        "mixed": 13
+      },
+      "current_source_evidence": {
+        "old_only": "OnboardingFlow,OnboardingStageIntroScreen,SeekerOnboardingStage,WaliOnboardingFlow,SettingsScreen,ProfileScreen,ZyraCompatibilityFixture,ProfileUnlockScreen remain declared in original old libraries.",
+        "retained": "WelcomeScreen,RoleSelectionScreen,SplashScreen are ENTRY; SignupFlowFixture and story/removed-controls fixtures are retained SHARED test support. EditPhotosScreen is now dev/zyra_planned_edit_photos_screen.dart.",
+        "goldens": "No matchesGoldenFile/testGoldens/capture call in these six case implementations. Settings planned compact case uses baselineSetUp plus mount/flush only."
+      },
+      "fixture_review": {
+        "verdict": "APPROVE proposed settings-only wrapper structure under brief rule4, contingent on exact diff review.",
+        "reason": "Existing setUp/tearDown contain no private names or main-local mutable variables. Move unchanged hook registration statements into a new public function in original; both original and same-folder sibling import/call that function once before registering cases. This preserves fixture identity, setup order and hook behavior without copying callbacks or exposing/renaming private declarations. This is the existing authorized original-file shared-fixture relationship of rule4; current precedent registerAccountAdvancedLifetimeFixture in T01 uses the same relationship.",
+        "constraints": [
+          "Keep hook bodies and ordering byte-identical.",
+          "Original main invokes wrapper exactly once before planned test registration.",
+          "Sibling main invokes imported wrapper exactly once before all3 moved cases.",
+          "No import of sibling from original; original only imports baseline support and retained dependencies.",
+          "Keep moved declaration blocks byte-identical, retain same-folder visual support relative imports.",
+          "Do not change BaselineHarness/capture support or production lib."
+        ]
+      },
+      "provenance": {
+        "read_source_files": [
+          "SOURCE/test/dev_onboarding_directions_test.dart",
+          "SOURCE/test/dev_onboarding_home_integration_test.dart",
+          "SOURCE/test/dev_settings_design_test.dart",
+          "SOURCE/test/dev_signup_entry_compatibility_test.dart",
+          "SOURCE/test/dev_signup_toggle_options_test.dart",
+          "SOURCE/test/edit_photos_screen_test.dart"
+        ],
+        "current_declaration_libraries": [
+          "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+          "SOURCE/lib/screens/settings/settings_screen.dart",
+          "SOURCE/lib/screens/onboarding/onboarding_stage_intro_screen.dart",
+          "SOURCE/lib/screens/subscription/profile_unlock_screen.dart",
+          "SOURCE/lib/screens/welcome_screen.dart",
+          "SOURCE/lib/screens/auth/role_selection_screen.dart",
+          "SOURCE/lib/widgets/zyra_onboarding_study.dart"
+        ],
+        "current_test_support": [
+          "SOURCE/test/support/queue44_removed_controls_fixture.dart",
+          "SOURCE/test/support/queue44_signup_flow_fixture.dart",
+          "SOURCE/test/support/queue44_onboarding_story_fixture.dart",
+          "SOURCE/test/visual/baseline_capture_support.dart"
+        ],
+        "map_lines": {
+          "directions": 536,
+          "home": 538,
+          "settings": 546,
+          "entry": 548,
+          "toggle": 551,
+          "photos": 557
+        },
+        "retained_entry_map_lines": [
+          352,
+          354,
+          355
+        ],
+        "old_library_map_lines": [
+          261,
+          262,
+          270,
+          280,
+          283,
+          295
+        ],
+        "settings_planned_harness_lines": [
+          949,
+          1005,
+          1011
+        ]
+      },
+      "entry_viewport_independent_reassessment": {
+        "verdict": "AGREE: both viewport cases are genuine inseparable MIXED.",
+        "critique": "Initial OLD ONLY classification over-weighted the local old Unlock UI action and map prose236+ while under-weighting helper-defined assertions. _mountSignup constructs the retained nested flow/root pair; _openCompatibility pushes the old child through that flow; subsequent _expectBounded tests exactly that old navigation did not add root pushes or cause root replacement/removal and that the retained invoking route remains poppable. Those assertions have a specific shared navigation dependency. A generic retained AppState/setup or no-exception assertion alone would not justify MIXED, but this exact root audit and controller/preview contract does. Keeping only the planned audit in a separate test would no longer prove boundedness of this mounted old child; replaying old navigation in a planned half would retain the old dependency anyway.",
+        "case_names": [
+          "nested Compatibility member action stays reachable without credit menus at 390.0/1.0",
+          "nested Compatibility member action stays reachable without credit menus at 320.0/1.3"
+        ],
+        "provenance": [
+          "_mountSignup lines66-121",
+          "_openCompatibility lines123-143",
+          "_expectBounded lines162-170",
+          "viewport registration lines208-234"
+        ]
+      }
+    },
+    "signup_inventory.json": {
+      "file": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_process_test.dart",
+      "source_sha256": "bfb1ede9a40f9ce70a1b9c6af8d4c80dad2a5e79b9d11ea847f83807b36fba80",
+      "declarations": 49,
+      "default_registered_cases": 73,
+      "default_classifications": {
+        "PLANNED": 39,
+        "MIXED": 34
+      },
+      "conditional_capture_cases": 4,
+      "capture_flags_default": false,
+      "existing_skip_arguments": false,
+      "status": "UNCHANGED \u2014 PLANNED cases and integrated MIXED safety proofs; no old-only case requires separation",
+      "rows": [
+        {
+          "start": 781,
+          "end": 810,
+          "kind": "testWidgets",
+          "name_expression": "'fresh protected onboarding defaults to animated down arrow'",
+          "declaration_sha256": "f32b5c5b8e952798235e770860d8b4d79ae327d4a064ee955b1b2bba7f0ef635",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "fresh protected onboarding defaults to animated down arrow",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 813,
+          "end": 888,
+          "kind": "testWidgets",
+          "name_expression": "'${navigation.name} Guardian checkpoint arrow lifts only intro foreground and brings role content up over fixed purple'",
+          "declaration_sha256": "0687c649c854b0809c2636c6bccba0940deb5e6a058bdbf01b75c98e6de64496",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {
+            "navigation.name": [
+              "tapThrough",
+              "scrollDown"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "tapThrough Guardian checkpoint arrow lifts only intro foreground and brings role content up over fixed purple",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "scrollDown Guardian checkpoint arrow lifts only intro foreground and brings role content up over fixed purple",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 890,
+          "end": 964,
+          "kind": "testWidgets",
+          "name_expression": "'${navigation.name} Guardian checkpoint upward edge swipe uses the same down handoff'",
+          "declaration_sha256": "ee752868082f0e3c9275d884599d809c9ef91c12ec020a7e9b287ff9b635c5e3",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {
+            "navigation.name": [
+              "tapThrough",
+              "scrollDown"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "tapThrough Guardian checkpoint upward edge swipe uses the same down handoff",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "scrollDown Guardian checkpoint upward edge swipe uses the same down handoff",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 967,
+          "end": 1000,
+          "kind": "testWidgets",
+          "name_expression": "'rapid final arrow callbacks create only one role route'",
+          "declaration_sha256": "0b4c1567a61894420f2bbdaa181606db1bd9ca4de2301409f9ea19bb06eac78b",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "rapid final arrow callbacks create only one role route",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1002,
+          "end": 1063,
+          "kind": "testWidgets",
+          "name_expression": "'restart during the Guardian checkpoint exit cannot open a stale role route'",
+          "declaration_sha256": "fea52afc426ce12dd34ba0883c5638bd092be7a25037cefc1294f53319ccdcd7",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "restart during the Guardian checkpoint exit cannot open a stale role route",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1065,
+          "end": 1106,
+          "kind": "testWidgets",
+          "name_expression": "'outgoing intro remains faintly present until route handoff'",
+          "declaration_sha256": "a4e19cd4a074cd7a233d744fa141417058f546cd42a0472ce838ae4c3c6b3e88",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "outgoing intro remains faintly present until route handoff",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1108,
+          "end": 1176,
+          "kind": "testWidgets",
+          "name_expression": "'reduced motion skips travel and Tap-through keeps the downward checkpoint handoff'",
+          "declaration_sha256": "d61ff913e4f240a87bdd024f9b3fbeb480b69bf52ba75c2e8b2545d7ee04bcf5",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "reduced motion skips travel and Tap-through keeps the downward checkpoint handoff",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1178,
+          "end": 1187,
+          "kind": "test",
+          "name_expression": "'ordinary Welcome, role selection, and Guardian overview default live'",
+          "declaration_sha256": "410182161c2004a2f645975babc382caa402869d0826c9b5b27042f6161e4561",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "ordinary Welcome, role selection, and Guardian overview default live",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One cross-constructor default-parity case asserts retained Welcome/RoleSelection together with old Guardian overview/Seeker/Guardian form defaults. Keep the exact name, declaration and expectations whole; partitioning would change case scope/declaration parity."
+        },
+        {
+          "start": 1189,
+          "end": 1207,
+          "kind": "testWidgets",
+          "name_expression": "'fresh protected Onboarding starts Luma, not Current'",
+          "declaration_sha256": "600578bf75ce6cf943be0c801604a73046ab310251c28cf4f521bf11261a18e3",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "fresh protected Onboarding starts Luma, not Current",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1209,
+          "end": 1261,
+          "kind": "testWidgets",
+          "name_expression": "'selected intro transition begins at provider-to-welcome route'",
+          "declaration_sha256": "c4247523883b97eae8d9b646ad883c1608bbe01b08c14c806fdd9e69c838a7c4",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "selected intro transition begins at provider-to-welcome route",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1263,
+          "end": 1334,
+          "kind": "testWidgets",
+          "name_expression": "'Welcome and four-slide introduction stay connected with ordinary Back'",
+          "declaration_sha256": "b2a2d82af5aca3efb86aa3778a8396db83ec202e42b80139ae0a455d64a6e212",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "Welcome and four-slide introduction stay connected with ordinary Back",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1336,
+          "end": 1393,
+          "kind": "testWidgets",
+          "name_expression": "'Trust and Photos reject repeated Next and Back callbacks without skipping'",
+          "declaration_sha256": "8822bad47542611ec17430427fc4d9f27e31299e04ddb450b02828c076317506",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "Trust and Photos reject repeated Next and Back callbacks without skipping",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1395,
+          "end": 1408,
+          "kind": "testWidgets",
+          "name_expression": "'Back on first welcome line returns to provider entry'",
+          "declaration_sha256": "2c7e20c5c10262e291287fb06460d45689c3f733570aad83f196bf06a7eec935",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "Back on first welcome line returns to provider entry",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1410,
+          "end": 1452,
+          "kind": "testWidgets",
+          "name_expression": "'code fixtures traverse real Seeker forms to unfinished My ZYRA'",
+          "declaration_sha256": "6fe0b589bf803c3ed6a25b14953738546f3b63220df1e73877e506dc9abdcacb",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "code fixtures traverse real Seeker forms to unfinished My ZYRA",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 1455,
+          "end": 1504,
+          "kind": "testWidgets",
+          "name_expression": "'${direction.name} is edge-to-edge while each child owns safe insets'",
+          "declaration_sha256": "b720277c793547d8bf214afebcd0a027eec181ec9f3ce52c978e163753bb5c8f",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {
+            "direction.name": [
+              "luma"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "luma is edge-to-edge while each child owns safe insets",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1507,
+          "end": 1522,
+          "kind": "testWidgets",
+          "name_expression": "'code fixture exit is available at Welcome without on-page close chrome'",
+          "declaration_sha256": "7aee91c0b5bd653d2685943e89e00411ad20471d379bd4782c7a1ea493cd22e2",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "code fixture exit is available at Welcome without on-page close chrome",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1524,
+          "end": 1556,
+          "kind": "testWidgets",
+          "name_expression": "'retained Settings haptic action rejects revocation and owner disposal'",
+          "declaration_sha256": "b448f79e095c52a4149a828eba8e52f7ed86fa308ac7a0aa2a043c5723eac234",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "retained Settings haptic action rejects revocation and owner disposal",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1558,
+          "end": 1596,
+          "kind": "testWidgets",
+          "name_expression": "'an old Settings haptic action cannot mutate the next mounted owner'",
+          "declaration_sha256": "30d37b4f49caabeeaa6de3e9ec6a02bc1b722c31e2f8842e04d7de66a1c2aa35",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "an old Settings haptic action cannot mutate the next mounted owner",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1604,
+          "end": 1686,
+          "kind": "testWidgets",
+          "name_expression": "'Welcome, role, and Guardian overview are reachable with real fonts ${viewport.label}'",
+          "declaration_sha256": "bf792182a3379c1567892c318a911e1673df1bf9aae2cddd790c0850cbe9ecfe",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {
+            "viewport.label": [
+              "standard",
+              "large text",
+              "compact",
+              "compact large text"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "Welcome, role, and Guardian overview are reachable with real fonts standard",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "Welcome, role, and Guardian overview are reachable with real fonts large text",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "Welcome, role, and Guardian overview are reachable with real fonts compact",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "Welcome, role, and Guardian overview are reachable with real fonts compact large text",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 1691,
+          "end": 1789,
+          "kind": "testWidgets",
+          "name_expression": "'$provider simulation runs real ${guardian ? 'Guardian' : 'Seeker'} first-use questions locally'",
+          "declaration_sha256": "6059223c22816ba5bee9ee3a71fa44522228a764da158698eac7af7e72da6b5a",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {
+            "provider": [
+              "google",
+              "apple"
+            ],
+            "guardian": [
+              false,
+              true
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "google simulation runs real Seeker first-use questions locally",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "google simulation runs real Guardian first-use questions locally",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "apple simulation runs real Seeker first-use questions locally",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "apple simulation runs real Guardian first-use questions locally",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 1792,
+          "end": 1816,
+          "kind": "testWidgets",
+          "name_expression": "'preview $provider never calls an injected OAuth function'",
+          "declaration_sha256": "b2d6537962220036d5568bc4f234414ad7f8e5cefe1882bbc898a31ff5ffb5cd",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {
+            "provider": [
+              "google",
+              "apple"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "preview google never calls an injected OAuth function",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "preview apple never calls an injected OAuth function",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1818,
+          "end": 1855,
+          "kind": "testWidgets",
+          "name_expression": "'ordinary $provider still calls its actual auth callback'",
+          "declaration_sha256": "25dcf7f98015697db2a462c9fda03006b74cd0a5e78b79d79ff463d56f5db9f1",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {
+            "provider": [
+              "google",
+              "apple"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "ordinary google still calls its actual auth callback",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "ordinary apple still calls its actual auth callback",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1857,
+          "end": 1895,
+          "kind": "testWidgets",
+          "name_expression": "'stale $provider preview callback cannot become real OAuth'",
+          "declaration_sha256": "a15f9b57f0022bec541d91bf8384c5315e8366be2a28023e15b6786523be49d7",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {
+            "provider": [
+              "google",
+              "apple"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "stale google preview callback cannot become real OAuth",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "stale apple preview callback cannot become real OAuth",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 1900,
+          "end": 2024,
+          "kind": "testWidgets",
+          "name_expression": "'${direction.name} begins at Welcome and completes the full ${guardian ? 'Guardian' : 'Seeker'} onboarding locally'",
+          "declaration_sha256": "ded7d9a6597146240f2267a342547e72440f4a27115571940f869ba4abfd233e",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {
+            "direction.name": [
+              "luma"
+            ],
+            "guardian": [
+              false,
+              true
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "luma begins at Welcome and completes the full Seeker onboarding locally",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "luma begins at Welcome and completes the full Guardian onboarding locally",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2036,
+          "end": 2115,
+          "kind": "testWidgets",
+          "name_expression": "'${direction.name} Seeker downstream style ${viewport.label}'",
+          "declaration_sha256": "3c2a439c685d9f05d9081b53d847deffd7113842e58fc50be70b99ed64f44783",
+          "classification": "MIXED",
+          "registered_by_default": false,
+          "scope": {
+            "direction.name": [
+              "luma"
+            ],
+            "viewport.label": [
+              "standard",
+              "compact_140"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "luma Seeker downstream style standard",
+              "classification": "MIXED",
+              "registered_by_default": false
+            },
+            {
+              "name": "luma Seeker downstream style compact_140",
+              "classification": "MIXED",
+              "registered_by_default": false
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2117,
+          "end": 2183,
+          "kind": "testWidgets",
+          "name_expression": "'${direction.name} Guardian downstream style ${viewport.label}'",
+          "declaration_sha256": "deb513fa74008697dae3297e158e1ed30deb88f9277db558a04967b04354f9e4",
+          "classification": "MIXED",
+          "registered_by_default": false,
+          "scope": {
+            "direction.name": [
+              "luma"
+            ],
+            "viewport.label": [
+              "standard",
+              "compact_140"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "luma Guardian downstream style standard",
+              "classification": "MIXED",
+              "registered_by_default": false
+            },
+            {
+              "name": "luma Guardian downstream style compact_140",
+              "classification": "MIXED",
+              "registered_by_default": false
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2188,
+          "end": 2269,
+          "kind": "testWidgets",
+          "name_expression": "'restarting Luma halfway returns to Welcome inside the same outer route'",
+          "declaration_sha256": "915defc11eec9626a92e07eb3402eeaf5f0f8a012f858dbe3e2deff9362f207f",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "restarting Luma halfway returns to Welcome inside the same outer route",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2271,
+          "end": 2322,
+          "kind": "testWidgets",
+          "name_expression": "'stale final introduction action cannot advance a restarted flow'",
+          "declaration_sha256": "3b7f0d0795b156b758359b6f0fa813dd923b36c73d2fcb3fc68e839c77de3856",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "stale final introduction action cannot advance a restarted flow",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 2324,
+          "end": 2359,
+          "kind": "testWidgets",
+          "name_expression": "'code-selected Onboarding fixture restarts an already open flow'",
+          "declaration_sha256": "02d68a142d11bbaeb2b5b28a381345e0ca0e859cc28dc8395f3a40b26e865181",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "code-selected Onboarding fixture restarts an already open flow",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2361,
+          "end": 2397,
+          "kind": "testWidgets",
+          "name_expression": "'completed introduction callback cannot reopen role selection'",
+          "declaration_sha256": "802a5594d13482ea3207b91b7caca10e071ee944a4df6f8fc8907dbee9f1d552",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "completed introduction callback cannot reopen role selection",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2399,
+          "end": 2432,
+          "kind": "testWidgets",
+          "name_expression": "'denial and regrant cannot revive an old introduction callback'",
+          "declaration_sha256": "0b4162f18ea3cde884969985617bd3b2f83fbfc7220e98708c387d745fa69d98",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "denial and regrant cannot revive an old introduction callback",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 2434,
+          "end": 2482,
+          "kind": "testWidgets",
+          "name_expression": "'completed Seeker flow restarts cleanly through code fixture state'",
+          "declaration_sha256": "13b847577388483709ad9dcaba424d3d81270646ca08dfe64c6516cc0ab0db93",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "completed Seeker flow restarts cleanly through code fixture state",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2499,
+          "end": 2512,
+          "kind": "testWidgets",
+          "name_expression": "'$deniedKey denies direct unauthorized construction'",
+          "declaration_sha256": "0d0b997d11f776f4fcdc0019c02fd83ff337535fae1a74778f7af25bd90cde17",
+          "classification": "PARAMETERIZED PLANNED/MIXED",
+          "registered_by_default": true,
+          "scope": {
+            "deniedKey": [
+              "welcome_preview_denied",
+              "role_preview_denied",
+              "guardian_overview_preview_denied",
+              "dev_signup_denied"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "welcome_preview_denied denies direct unauthorized construction",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "role_preview_denied denies direct unauthorized construction",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "guardian_overview_preview_denied denies direct unauthorized construction",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "dev_signup_denied denies direct unauthorized construction",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "The mounted old overview/form host is acted on, then unchanged _expectNoSideEffects directly binds retained ZyraLocalPrefs and asserts cached identity and persisted preference contents remain unchanged. Host isolation and retained-state safety are proved in the same action sequence; no independent assertion can replace that integration."
+        },
+        {
+          "start": 2516,
+          "end": 2565,
+          "kind": "testWidgets",
+          "name_expression": "'stale ${guardian ? 'Guardian' : 'Seeker'} role choice callbacks cannot save a live draft'",
+          "declaration_sha256": "2a660a14baf2284ac9cb719bd78cbce4a5d3f83f5b0739d83dd46a06d98283d2",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {
+            "guardian": [
+              false,
+              true
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "stale Seeker role choice callbacks cannot save a live draft",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "stale Guardian role choice callbacks cannot save a live draft",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 2567,
+          "end": 2613,
+          "kind": "testWidgets",
+          "name_expression": "'ordinary ${guardian ? 'Guardian' : 'Seeker'} role selection persists its account-bound choice'",
+          "declaration_sha256": "8bb542836f86360685533be21f00b27d292ee8d8a87ace52ac2099827492d807",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {
+            "guardian": [
+              false,
+              true
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "ordinary Seeker role selection persists its account-bound choice",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "ordinary Guardian role selection persists its account-bound choice",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2615,
+          "end": 2635,
+          "kind": "testWidgets",
+          "name_expression": "'revoked ${guardian ? 'Guardian' : 'Seeker'} questions disappear without live fallback'",
+          "declaration_sha256": "40ae2297446d0f947938b785e6787f6791343c60fb89df2c539b172f5c05c29f",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {
+            "guardian": [
+              false,
+              true
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "revoked Seeker questions disappear without live fallback",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "revoked Guardian questions disappear without live fallback",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2637,
+          "end": 2658,
+          "kind": "testWidgets",
+          "name_expression": "'stale enabled ${guardian ? 'Guardian' : 'Seeker'} question action cannot write after revocation'",
+          "declaration_sha256": "b892a4e674131fc2763a493759c96cb0de930c2437c995bc266384b438121b07",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {
+            "guardian": [
+              false,
+              true
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "stale enabled Seeker question action cannot write after revocation",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "stale enabled Guardian question action cannot write after revocation",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2660,
+          "end": 2702,
+          "kind": "testWidgets",
+          "name_expression": "'direct requested ${guardian ? 'Guardian' : 'Seeker'} questions never read a live draft when denied'",
+          "declaration_sha256": "b13264e2619363082b2f30b17152cab79a0560f2e0b8f75b5449089be97edda4",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {
+            "guardian": [
+              false,
+              true
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "direct requested Seeker questions never read a live draft when denied",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "direct requested Guardian questions never read a live draft when denied",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "The mounted old overview/form host is acted on, then unchanged _expectNoSideEffects directly binds retained ZyraLocalPrefs and asserts cached identity and persisted preference contents remain unchanged. Host isolation and retained-state safety are proved in the same action sequence; no independent assertion can replace that integration."
+        },
+        {
+          "start": 2704,
+          "end": 2754,
+          "kind": "testWidgets",
+          "name_expression": "'direct ${guardian ? 'Guardian' : 'Seeker'} stale enabled question stays isolated with a live draft owner'",
+          "declaration_sha256": "662a32e120941149e8e2eebd38bc82843a7726636d10d72ee6db76a500dbf1fb",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {
+            "guardian": [
+              false,
+              true
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "direct Seeker stale enabled question stays isolated with a live draft owner",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "direct Guardian stale enabled question stays isolated with a live draft owner",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "The mounted old overview/form host is acted on, then unchanged _expectNoSideEffects directly binds retained ZyraLocalPrefs and asserts cached identity and persisted preference contents remain unchanged. Host isolation and retained-state safety are proved in the same action sequence; no independent assertion can replace that integration."
+        },
+        {
+          "start": 2757,
+          "end": 2788,
+          "kind": "testWidgets",
+          "name_expression": "'rapid Seeker arrow actions save once and replace one route'",
+          "declaration_sha256": "202f2443ec8a3262d17120f225160be6c283465a9f4e757dd9a42741e10a2a36",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "rapid Seeker arrow actions save once and replace one route",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 2790,
+          "end": 2813,
+          "kind": "testWidgets",
+          "name_expression": "'stale Guardian overview action cannot open non-preview questions'",
+          "declaration_sha256": "3d2d3f54bfc10770e5359a6f0d101a8f4bb67f24738103dee1b6f90c60ec9348",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "stale Guardian overview action cannot open non-preview questions",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "The mounted old overview/form host is acted on, then unchanged _expectNoSideEffects directly binds retained ZyraLocalPrefs and asserts cached identity and persisted preference contents remain unchanged. Host isolation and retained-state safety are proved in the same action sequence; no independent assertion can replace that integration."
+        },
+        {
+          "start": 2815,
+          "end": 2846,
+          "kind": "testWidgets",
+          "name_expression": "'rapid Guardian overview actions replace only one route'",
+          "declaration_sha256": "06a00ce3c62b8a5489f170465d756c3cbec1ff2bd5c70bf32a03d31f988e60bb",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "rapid Guardian overview actions replace only one route",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "The mounted old overview/form host is acted on, then unchanged _expectNoSideEffects directly binds retained ZyraLocalPrefs and asserts cached identity and persisted preference contents remain unchanged. Host isolation and retained-state safety are proved in the same action sequence; no independent assertion can replace that integration."
+        },
+        {
+          "start": 2849,
+          "end": 2884,
+          "kind": "testWidgets",
+          "name_expression": "'${disposed ? 'disposed' : 'covered'} Guardian overview rejects its retained action'",
+          "declaration_sha256": "918449424717ecbf3080f868a0e7b510e91e8298c12ca8872e3bf7797249391e",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {
+            "disposed": [
+              false,
+              true
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "covered Guardian overview rejects its retained action",
+              "classification": "MIXED",
+              "registered_by_default": true
+            },
+            {
+              "name": "disposed Guardian overview rejects its retained action",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "The mounted old overview/form host is acted on, then unchanged _expectNoSideEffects directly binds retained ZyraLocalPrefs and asserts cached identity and persisted preference contents remain unchanged. Host isolation and retained-state safety are proved in the same action sequence; no independent assertion can replace that integration."
+        },
+        {
+          "start": 2887,
+          "end": 2906,
+          "kind": "testWidgets",
+          "name_expression": "'requested identity preview denies direct unauthorized entry'",
+          "declaration_sha256": "67c6379b645946f4aa471f1d11bf2bbc0a5962a8936efd0a32ee23b2e669453c",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "requested identity preview denies direct unauthorized entry",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 2908,
+          "end": 2924,
+          "kind": "testWidgets",
+          "name_expression": "'direct authorized signup process latches before its first child'",
+          "declaration_sha256": "ee916414568f2fa29243dab516787196cfedcc245d4db8c0d9633ddd66df1da9",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "direct authorized signup process latches before its first child",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 2933,
+          "end": 3013,
+          "kind": "testWidgets",
+          "name_expression": "'stale identity $action callback cannot become a live action'",
+          "declaration_sha256": "c123b8643aed718af1b7489871dca65d7c83d27a881614d1fc79c11ab9f56722",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {
+            "action": [
+              "agree",
+              "decline",
+              "dev-state",
+              "leave",
+              "finish"
+            ]
+          },
+          "runtime_cases": [
+            {
+              "name": "stale identity agree callback cannot become a live action",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "stale identity decline callback cannot become a live action",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "stale identity dev-state callback cannot become a live action",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "stale identity leave callback cannot become a live action",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            },
+            {
+              "name": "stale identity finish callback cannot become a live action",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        },
+        {
+          "start": 3016,
+          "end": 3061,
+          "kind": "testWidgets",
+          "name_expression": "'Seeker completion can remove nested routes without erasing the outer host'",
+          "declaration_sha256": "f74595c4458987b965aef6e5f55a12b51b59ac05b74c39d9e242f6f83a253b74",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "Seeker completion can remove nested routes without erasing the outer host",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "One traversal asserts retained Welcome/RoleSelection/fixture navigation or moved planned identity/code behavior and actual legacy forms/overview/transition/home behavior; preserve the integrated route/lifetime proof."
+        },
+        {
+          "start": 3063,
+          "end": 3204,
+          "kind": "testWidgets",
+          "name_expression": "'Guardian completion reaches pure local code orientation without native actions'",
+          "declaration_sha256": "1463ca9e88b25748e88a1ed346d32b0e0a40c17c5a9d9e5046ab94d7f0cfcde1",
+          "classification": "MIXED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "Guardian completion reaches pure local code orientation without native actions",
+              "classification": "MIXED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Legacy Guardian forms, TransitionScreen and WaliInviteSeekerScreen hand off to moved planned ZyraCodeScreen; both positive type assertions and stale-callback/no-native-action proof occur in one route chain. Keep whole under rule 3."
+        },
+        {
+          "start": 3206,
+          "end": 3233,
+          "kind": "testWidgets",
+          "name_expression": "'signup fixture selects state from code without global developer options'",
+          "declaration_sha256": "043022c032a467c0591e94cbfb2e1143d8bcd6a0effd5c0cd525900dc50fc79b",
+          "classification": "PLANNED",
+          "registered_by_default": true,
+          "scope": {},
+          "runtime_cases": [
+            {
+              "name": "signup fixture selects state from code without global developer options",
+              "classification": "PLANNED",
+              "registered_by_default": true
+            }
+          ],
+          "reason": "Actual assertions target retained Welcome/RoleSelection/study fixtures, retained haptics, or the moved planned identity renderer; old-type absence checks do not mount an old target."
+        }
+      ],
+      "shared_fixture_note": "Private original-library helpers/bootstrap are retained in place. They would obstruct a normal sibling import, but no old-only case needs a move after evaluating explicit retained preference-safety assertions.",
+      "classification_correction": "Initial classification treated _expectNoSideEffects as incidental harness. Its retained ZyraLocalPrefs.bindAccount and cachedFirstName/cachedGender/cachedRole plus actual persisted snapshot assertions are explicit state-result proof. Like T02 retained telemetry safety, each old host action is coupled to a retained-state assertion in the same sequence.",
+      "retained_safety_helper": {
+        "source_lines": [
+          464,
+          477
+        ],
+        "direct_results": [
+          "ZyraLocalPrefs.cachedFirstName == Existing member",
+          "ZyraLocalPrefs.cachedGender == female",
+          "ZyraLocalPrefs.cachedRole == seeker",
+          "_preferenceSnapshot() == _initialPrefs"
+        ],
+        "direct_call": "await tester.runAsync(() => ZyraLocalPrefs.bindAccount(_account))",
+        "additional_guard_assertions": [
+          "_httpCalls == 0",
+          "_store.operations == 0",
+          "_ownerChecks == 0"
+        ]
+      }
+    },
+    "signup_boundary_inventory.json": {
+      "file": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_code_boundary_test.dart",
+      "source_sha256": "9a41286de1a27368c47dde60ba55e01e50788907cf1179a654642ed30b28a405",
+      "declarations": 9,
+      "default_registered_cases": 9,
+      "default_classifications": {
+        "MIXED": 9,
+        "PLANNED": 0,
+        "OLD ONLY": 0
+      },
+      "existing_skip_arguments": false,
+      "status": "UNCHANGED \u2014 all cases integrate legacy wrapper with current planned renderer; no old-only fixture question",
+      "provenance": [
+        {
+          "file": "SOURCE/lib/screens/wali/wali_invite_seeker_screen.dart",
+          "lines": [
+            21,
+            26
+          ],
+          "fact": "build returns ZyraCodeScreen asGuardian true, forwarding requested signupPreview, identity and link arguments."
+        },
+        {
+          "file": "SOURCE/lib/screens/wali/zyra_code_screen.dart",
+          "lines": [
+            1,
+            1
+          ],
+          "fact": "Compatibility library only exports ../../dev/zyra_planned_zyra_code_screen.dart."
+        },
+        {
+          "file": "SOURCE/lib/dev/zyra_planned_zyra_code_screen.dart",
+          "lines": [
+            76,
+            76
+          ],
+          "fact": "Actual ZyraCodeScreen declaration lives in retained planned library."
+        },
+        {
+          "file": "SOURCE/lib/dev/zyra_planned_zyra_code_screen.dart",
+          "lines": [
+            1088,
+            1090
+          ],
+          "fact": "Planned renderer owns signup_code_preview_denied output."
+        },
+        {
+          "file": "SOURCE/lib/dev/zyra_planned_zyra_code_screen.dart",
+          "lines": [
+            1197,
+            1208
+          ],
+          "fact": "Planned renderer owns signup_code_action_info and signup_code_preview outputs."
+        }
+      ],
+      "rows": [
+        {
+          "start": 122,
+          "end": 126,
+          "kind": "test",
+          "name": "live code and invite constructors remain default OFF",
+          "classification": "MIXED",
+          "disposition": "retain whole unchanged",
+          "declaration_sha256": "54f3141c680571849a0bb8cfad23ee31c8c6b043e44fd7ccfa6dc9dea28f0f87",
+          "reason": "One constructor-default parity case asserts old WaliInviteSeekerScreen and moved planned ZyraCodeScreen defaults together."
+        },
+        {
+          "start": 128,
+          "end": 147,
+          "kind": "testWidgets",
+          "name": "requested signup uses fictional code without Founder latch",
+          "classification": "MIXED",
+          "disposition": "retain whole unchanged",
+          "declaration_sha256": "ade807c5cd4cbc89ec186270f6807ae00246256e0192f16b43010484770b703d",
+          "reason": "Old WaliInviteSeekerScreen forwards requested mode into moved planned Code. Assertions inspect planned Code output plus explicit retained preview-client, Founder flag and telemetry results."
+        },
+        {
+          "start": 149,
+          "end": 164,
+          "kind": "testWidgets",
+          "name": "denied direct requested preview exposes no code or actions",
+          "classification": "MIXED",
+          "disposition": "retain whole unchanged",
+          "declaration_sha256": "d0e32dbe02d9c1e95575aeeda5b197856f8eff5fd05b231bbcab24850412b4cf",
+          "reason": "Old wrapper mounts moved planned Code; signup_code_preview_denied and action/scanner suppression belong to the planned Code authorization path."
+        },
+        {
+          "start": 166,
+          "end": 179,
+          "kind": "testWidgets",
+          "name": "authorization grant loads only the local orientation",
+          "classification": "MIXED",
+          "disposition": "retain whole unchanged",
+          "declaration_sha256": "e13a0dafd793a89c9ba81a52b396b50d6f48fc015fee13480e4aa2d02c01b318",
+          "reason": "Old wrapper mounts moved planned Code; same revocation-to-grant sequence asserts planned local orientation and explicit retained preview-client state remains false."
+        },
+        {
+          "start": 181,
+          "end": 210,
+          "kind": "testWidgets",
+          "name": "external actions explain locally without device or link calls",
+          "classification": "MIXED",
+          "disposition": "retain whole unchanged",
+          "declaration_sha256": "fc78c6eb26d21ae15fc96ae90cc63d09ab6a967d538f4693c97391b50443c78b",
+          "reason": "Old wrapper mounts moved planned Code; planned action-info result and same-route no-native/no-link behavior are coupled to explicit retained telemetry session count."
+        },
+        {
+          "start": 212,
+          "end": 221,
+          "kind": "testWidgets",
+          "name": "My code immediately encodes the fictional code",
+          "classification": "MIXED",
+          "disposition": "retain whole unchanged",
+          "declaration_sha256": "1f81e740ed5f344d3307d1b9a57d9eac04a259a10c89cd954344156a85daedd1",
+          "reason": "The fictional QR payload, My code/Their code change and no-scanner outputs come from the moved planned Code renderer invoked through the unchanged old wrapper."
+        },
+        {
+          "start": 223,
+          "end": 247,
+          "kind": "testWidgets",
+          "name": "revocation denies presentation and stale external callbacks",
+          "classification": "MIXED",
+          "disposition": "retain whole unchanged",
+          "declaration_sha256": "21d8003d97ef0433cda6d75521c67b239d64186a008e750a86ba4aa7ab9ca48e",
+          "reason": "Callbacks come from moved planned Code actions invoked through the old wrapper; revocation must deny that planned presentation and reject the retained callbacks in the same sequence."
+        },
+        {
+          "start": 249,
+          "end": 259,
+          "kind": "testWidgets",
+          "name": "invitation refresh does not mix live rows into signup preview",
+          "classification": "MIXED",
+          "disposition": "retain whole unchanged",
+          "declaration_sha256": "9f61379353d9f332db60d95709b1768c48743dddc974a3d89b79afc483461697",
+          "reason": "Retained ZyraWaliLinkService invitationRevision is advanced while old wrapper hosts moved planned Code, whose fictional orientation must remain free of live rows/errors."
+        },
+        {
+          "start": 261,
+          "end": 279,
+          "kind": "testWidgets",
+          "name": "preview remains reachable on compact large-text viewport",
+          "classification": "MIXED",
+          "disposition": "retain whole unchanged",
+          "declaration_sha256": "3c1c60abac1800044ef63c736786e434aed86345505c57953c67f2dbbbb7887a",
+          "reason": "Old wrapper hosts moved planned Code; compact viewport reachability inspects the planned renderer action keys. Replacing the wrapper mount would change the existing widget implementation."
+        }
+      ]
+    }
+  },
+  "evidence_independent_review": {
+    "result": "PASS \u2014 evidence internally consistent; exact-source hosted CI remains pending",
+    "reviewer": "independent signup_review agent",
+    "timestamp_utc": "2026-12-02T01:40:02.488379+00:00",
+    "source_commit": "6345374ff004989041a2fc6b19ce5de791c41edb",
+    "reviewed_sha256": {
+      "case_proof.json": "3773ed36531554023fdbab6ddbf91b0810526c0e9433db2344e2e640f232aa60",
+      "preservation.json": "91a68069833b68dbf044bf90e9749095752bb5efdb1982163152dc1966e4b7ff",
+      "expected_selection.json": "1450908389c66ae5a295586feb39518d7299d434a792a802d650d4ccc357185a",
+      "hosted_baseline.json": "5a5c76ac3ea5a80b00baa35af8136d94856eb0c77c2a575af0ae238df6710e4a",
+      "working_receipts.json": "56e95d062b59449fcd2af283141aa200a0e88e49d572dc61e57b46c320c1be09",
+      "CHECKS_draft.json": "fd92822a4e93a5925b269b60ed576feec7fd1bbbeede7fd1fcf13be26e212358"
+    },
+    "independently_verified": {
+      "raw_reporter_cases_before_after": 129,
+      "all_passed_before_after": true,
+      "skips_before_after": 0,
+      "exact_normalized_runtime_names_outcomes": true,
+      "exact_declaration_blocks_before_after": 100,
+      "unchanged_original_files": 7,
+      "moved_settings_cases": 3,
+      "unchanged_settings_hook_bodies_and_order": true,
+      "fixture_registration_each_suite_once": true,
+      "classification": {
+        "planned": 67,
+        "mixed": 56,
+        "old_only_moved": 3,
+        "old_only_blocked": 3
+      },
+      "process_runtime_name_expansion_matches_reporter": 73,
+      "boundary_runtime_names_match_reporter": 9,
+      "capture_only_cases_unregistered": 4,
+      "source_commit_paths": [
+        "SOURCE/test/dev_settings_design_old_app_test.dart",
+        "SOURCE/test/dev_settings_design_test.dart"
+      ],
+      "current_lib_files_byte_identical": 399,
+      "current_workflow_and_support_unchanged": true,
+      "unrelated_index_unchanged": true,
+      "question262_files": [
+        "dev_onboarding_home_integration_test.dart",
+        "dev_signup_toggle_options_test.dart"
+      ],
+      "working_receipt_diff_scope": "Q262 append, queue169 receipt and one code-size table row only"
+    },
+    "classification_review": "Retained current planned renderer forwarding, nested-route contracts and explicit persisted-preference safety results justify unchanged mixed cases; cross-entry default policy cases remain whole consistently with the briefed boundary122 example. No unjustified split, private exposure or replacement assertion found.",
+    "hosted": {
+      "historical_run": 46756582900,
+      "historical_full_pass": 8299,
+      "historical_full_skip": 251,
+      "historical_affected_settings_cases": 4,
+      "aggregate_full_to_scoped_parity_claim": false,
+      "expected_current_scope_cases": 4,
+      "exact_source_run": 46788676844,
+      "exact_source_status_at_review": "pending",
+      "manual_full_required": false
+    },
+    "findings": [],
+    "scope_limit": "Audited stored historical hosted receipt and affected names; final exact-source hosted result must be recorded after green. Existing large evidence/golden/capture preservation checked against baseline/final manifests; lib/workflow/support rehashed against current files."
+  },
+  "preservation_timing": "Intake hashes for source/lib/selectedtests/support/workflow/priorbuilt/evidence/goldens/captures/held185/ignored evidence before baseline. Dirty paths and full index entries captured at intake; supplemental501dirtyworkingbytehashes after local checks, before evidence publication. No earlier full dirtyworkingbytehash claim.",
+  "public_receipt_hit_review": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "line": 169,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "2ed72c4d09429e75f88da743b4398c2d4af8d3f24bf9f0d886d6904488a23cd1"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 60,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "08e2b44f3cfad7293c3359ee8e416e182097e88e24059df1e4a906f188f825f4"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 88,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "091f666e1b3800e877ad71fe6cd267b7c412494d94829ad4063a6547a28af744"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 91,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "0c32622506e4ae659b323984ccabb2676e1072212f0976794750f2be0c857d29"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 105,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "c437192ee261a564bff521b2b48e394eac89cadef1ec4edea3a6a5ba6d0b47ad"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 141,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "1f8997113ae2cb15b32a0c3e8b9cddb1ab4a5a33665e343ce0624c5559d112d8"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 238,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "90634bd0bbfd557458923952d85793e24befe7f76d31b5d58933665d6c26d0d1"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 240,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "f45060326987b65043e66a8740f367b3ce3a6ccff057a7f2faee2d94ccae7459"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 244,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "d6e3ff7969b598bfe588ebc6195cb41288c659adc8eea30e47213cd108566efe"
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 489,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "8a76e208024d0eb0cf036a77b00943fd52f0195ccb882105619e84390555e3bd"
+    },
+    {
+      "path": "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md",
+      "line": 633,
+      "kind": "money",
+      "inherited_exact_pre_task_line": true,
+      "sha256": "3cec020c941fa22655931fe30857b868f4d559a0b68fc32b24cb75dd95f4b835"
+    }
+  ],
+  "working_receipts": {
+    "reverse_proof": {
+      "PRODUCT/APPROVED/QUESTIONS.md": true,
+      "PRODUCT/APPROVED/BUILD_QUEUE.md": true,
+      "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md": true
+    },
+    "publication": "Queue169/Q262/size working receipts only; preexisting staged versions preserved/excluded."
+  },
+  "independent_reviews_before_publication": "Source exact move/setup review PASS before source commit; raw-case/classification/preservation/evidence audit PASS before evidence publication."
+}

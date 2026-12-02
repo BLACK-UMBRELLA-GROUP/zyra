@@ -1,0 +1,3545 @@
+{
+  "baseline_head": "dfee63217106f926e6f99cb70adbf6bd892e6fc0",
+  "total_before_after": 129,
+  "declarations_before_after": 100,
+  "passed_before_after": 129,
+  "existing_skipped": 0,
+  "classification_totals": {
+    "PLANNED": 67,
+    "MIXED": 56,
+    "OLD ONLY": 6
+  },
+  "moved_cases": 3,
+  "old_cases_blocked": 3,
+  "all_exact_case_outcomes": true,
+  "pseudo_events_excluded": {
+    "before": [
+      {
+        "file": "dev_onboarding_directions_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_onboarding_directions_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_settings_design_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_settings_design_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_onboarding_home_integration_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_onboarding_home_integration_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_code_boundary_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_code_boundary_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_entry_compatibility_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_entry_compatibility_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_process_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_process_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_process_test.dart",
+        "name": "(setUpAll)",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_toggle_options_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_toggle_options_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "edit_photos_screen_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/edit_photos_screen_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_process_test.dart",
+        "name": "(tearDownAll)",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      }
+    ],
+    "after": [
+      {
+        "file": "dev_onboarding_home_integration_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_onboarding_home_integration_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_settings_design_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_settings_design_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_onboarding_directions_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_onboarding_directions_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_code_boundary_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_code_boundary_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_entry_compatibility_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_entry_compatibility_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_process_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_process_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_toggle_options_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_signup_toggle_options_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_process_test.dart",
+        "name": "(setUpAll)",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "edit_photos_screen_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/edit_photos_screen_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_settings_design_old_app_test.dart",
+        "name": "loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/dev_settings_design_old_app_test.dart",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      },
+      {
+        "file": "dev_signup_process_test.dart",
+        "name": "(tearDownAll)",
+        "result": "success",
+        "skipped": false,
+        "hidden": true
+      }
+    ]
+  },
+  "per_file_before": {
+    "dev_onboarding_directions_test.dart": 11,
+    "dev_signup_code_boundary_test.dart": 9,
+    "dev_settings_design_test.dart": 4,
+    "dev_onboarding_home_integration_test.dart": 9,
+    "dev_signup_entry_compatibility_test.dart": 9,
+    "dev_signup_toggle_options_test.dart": 8,
+    "dev_signup_process_test.dart": 73,
+    "edit_photos_screen_test.dart": 6
+  },
+  "per_file_after": {
+    "dev_onboarding_home_integration_test.dart": 9,
+    "dev_onboarding_directions_test.dart": 11,
+    "dev_signup_code_boundary_test.dart": 9,
+    "dev_settings_design_test.dart": 1,
+    "dev_signup_entry_compatibility_test.dart": 9,
+    "dev_signup_toggle_options_test.dart": 8,
+    "dev_signup_process_test.dart": 73,
+    "edit_photos_screen_test.dart": 6,
+    "dev_settings_design_old_app_test.dart": 3
+  },
+  "before_cases": [
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "the selected Luma onboarding study does not replace the main splash",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "standalone directions preview starts with Luma",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "live code and invite constructors remain default OFF",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "luma continues through four visual-only slides",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "luma supports reversible slide swipes",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_settings_design_test.dart",
+      "name": "Founder opens the current Guardian Settings without a design picker",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "OLD ONLY",
+      "disposition": "moved unchanged"
+    },
+    {
+      "file": "dev_settings_design_test.dart",
+      "name": "comparison is absent without Founder preview authority",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "OLD ONLY",
+      "disposition": "moved unchanged"
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "Luma shows the approved four-page story and attributed quote",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "member entry retains provider defaults without developer comparisons",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "requested signup uses fictional code without Founder latch",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "denied direct requested preview exposes no code or actions",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "authorization grant loads only the local orientation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "code-selected signup starts at Welcome and preserves invoking route identity",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "luma retains every approved closing line",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_settings_design_test.dart",
+      "name": "current Settings fits a compact phone with enlarged text",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "entry member screen survives a code-only onboarding route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_settings_design_test.dart",
+      "name": "Seeker current Settings retains seeker privacy destinations",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "OLD ONLY",
+      "disposition": "moved unchanged"
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "external actions explain locally without device or link calls",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "My code immediately encodes the fictional code",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "revocation denies presentation and stale external callbacks",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "invitation refresh does not mix live rows into signup preview",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "comparison pages advance sequentially and Back stays reversible",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "unauthorized direct route exposes only a close action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "preview remains reachable on compact large-text viewport",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "Seeker member screen survives a code-only onboarding route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "revocation hides artwork but leaves the host stack intact",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "Guardian member screen survives a code-only onboarding route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "busy member provider rejects duplicate entry while its request is pending",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "reduced motion continues immediately without animation delays",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "revoked Welcome provider callback cannot open onboarding",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "member question Continue stays reachable at320px and2xtext without pickers",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "OLD ONLY",
+      "disposition": "blocked intact Q262"
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "unauthorized member entry exposes no developer comparisons or signup shortcut",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "visual studies cannot import or invoke live onboarding side effects",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "ordinary signup entry has no developer option groups and retains its nested route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "nested Compatibility member action stays reachable without credit menus at 390.0/1.0",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "nested Compatibility member action stays reachable without credit menus at 320.0/1.3",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "code credit fixtures assign exact repeatable unified balances without member mutation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "covered nested route refuses retained code credit mutation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "a new nested sample owner rejects the first owner code mutation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "revocation keeps credit menus absent and refuses a captured fixture callback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "code close retains the invoking root and rejects disposed credit callbacks",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "real UUIDs never acquire code credit capability or sample menus",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "member entry keeps providers while developer Onboarding categories are absent",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "code-selected entry state restarts its nested Navigator without a root route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "fresh protected onboarding defaults to animated down arrow",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "Seeker signup preserves its member action without developer style options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "OLD ONLY",
+      "disposition": "blocked intact Q262"
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "Photos opens as a large swipeable ZYRA gallery",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "Guardian signup preserves its member action without developer style options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "OLD ONLY",
+      "disposition": "blocked intact Q262"
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "Onboarding signup preserves its member action without developer style options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "revoked retained provider preview callback cannot navigate or call OAuth",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "member role choices remain reachable at320px and2xtext without Actions menu",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "tapThrough Guardian checkpoint arrow lifts only intro foreground and brings role content up over fixed purple",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "unauthorized entry retains provider sign-in without developer choices",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "main photo swipe reveals independent avatar adjustment",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "photo removal is confirmed and updates the profile state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "compact view selects and promotes a new main photo",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "tapThrough Guardian checkpoint upward edge swipe uses the same down handoff",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "Developer Preview adds a reviewed local photo batch",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "scrollDown Guardian checkpoint arrow lifts only intro foreground and brings role content up over fixed purple",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "empty page uses the shared text-led empty state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "scrollDown Guardian checkpoint upward edge swipe uses the same down handoff",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "rapid final arrow callbacks create only one role route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "restart during the Guardian checkpoint exit cannot open a stale role route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "outgoing intro remains faintly present until route handoff",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "reduced motion skips travel and Tap-through keeps the downward checkpoint handoff",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "ordinary Welcome, role selection, and Guardian overview default live",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "fresh protected Onboarding starts Luma, not Current",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "selected intro transition begins at provider-to-welcome route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Welcome and four-slide introduction stay connected with ordinary Back",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Trust and Photos reject repeated Next and Back callbacks without skipping",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Back on first welcome line returns to provider entry",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "code fixtures traverse real Seeker forms to unfinished My ZYRA",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "luma is edge-to-edge while each child owns safe insets",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "code fixture exit is available at Welcome without on-page close chrome",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "retained Settings haptic action rejects revocation and owner disposal",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "an old Settings haptic action cannot mutate the next mounted owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Welcome, role, and Guardian overview are reachable with real fonts standard",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Welcome, role, and Guardian overview are reachable with real fonts large text",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Welcome, role, and Guardian overview are reachable with real fonts compact",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Welcome, role, and Guardian overview are reachable with real fonts compact large text",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "google simulation runs real Seeker first-use questions locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "google simulation runs real Guardian first-use questions locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "preview google never calls an injected OAuth function",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "ordinary google still calls its actual auth callback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale google preview callback cannot become real OAuth",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "apple simulation runs real Seeker first-use questions locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "apple simulation runs real Guardian first-use questions locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "preview apple never calls an injected OAuth function",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "ordinary apple still calls its actual auth callback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale apple preview callback cannot become real OAuth",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "luma begins at Welcome and completes the full Seeker onboarding locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "luma begins at Welcome and completes the full Guardian onboarding locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "restarting Luma halfway returns to Welcome inside the same outer route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale final introduction action cannot advance a restarted flow",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "code-selected Onboarding fixture restarts an already open flow",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "completed introduction callback cannot reopen role selection",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "denial and regrant cannot revive an old introduction callback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "completed Seeker flow restarts cleanly through code fixture state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "welcome_preview_denied denies direct unauthorized construction",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "role_preview_denied denies direct unauthorized construction",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "guardian_overview_preview_denied denies direct unauthorized construction",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "dev_signup_denied denies direct unauthorized construction",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale Seeker role choice callbacks cannot save a live draft",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "ordinary Seeker role selection persists its account-bound choice",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "revoked Seeker questions disappear without live fallback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale enabled Seeker question action cannot write after revocation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "direct requested Seeker questions never read a live draft when denied",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "direct Seeker stale enabled question stays isolated with a live draft owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale Guardian role choice callbacks cannot save a live draft",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "ordinary Guardian role selection persists its account-bound choice",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "revoked Guardian questions disappear without live fallback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale enabled Guardian question action cannot write after revocation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "direct requested Guardian questions never read a live draft when denied",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "direct Guardian stale enabled question stays isolated with a live draft owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "rapid Seeker arrow actions save once and replace one route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale Guardian overview action cannot open non-preview questions",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "rapid Guardian overview actions replace only one route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "covered Guardian overview rejects its retained action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "disposed Guardian overview rejects its retained action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "requested identity preview denies direct unauthorized entry",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "direct authorized signup process latches before its first child",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale identity agree callback cannot become a live action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale identity decline callback cannot become a live action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale identity dev-state callback cannot become a live action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale identity leave callback cannot become a live action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale identity finish callback cannot become a live action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Seeker completion can remove nested routes without erasing the outer host",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Guardian completion reaches pure local code orientation without native actions",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "MIXED",
+      "disposition": "retained unchanged"
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "signup fixture selects state from code without global developer options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false,
+      "classification": "PLANNED",
+      "disposition": "retained unchanged"
+    }
+  ],
+  "after_cases": [
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "member entry retains provider defaults without developer comparisons",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "the selected Luma onboarding study does not replace the main splash",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "code-selected signup starts at Welcome and preserves invoking route identity",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "entry member screen survives a code-only onboarding route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "Seeker member screen survives a code-only onboarding route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "Guardian member screen survives a code-only onboarding route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "busy member provider rejects duplicate entry while its request is pending",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "standalone directions preview starts with Luma",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "revoked Welcome provider callback cannot open onboarding",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "member question Continue stays reachable at320px and2xtext without pickers",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "live code and invite constructors remain default OFF",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_home_integration_test.dart",
+      "name": "unauthorized member entry exposes no developer comparisons or signup shortcut",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_settings_design_test.dart",
+      "name": "current Settings fits a compact phone with enlarged text",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "luma continues through four visual-only slides",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "luma supports reversible slide swipes",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "requested signup uses fictional code without Founder latch",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "denied direct requested preview exposes no code or actions",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "authorization grant loads only the local orientation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "external actions explain locally without device or link calls",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "Luma shows the approved four-page story and attributed quote",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "My code immediately encodes the fictional code",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "luma retains every approved closing line",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "ordinary signup entry has no developer option groups and retains its nested route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "revocation denies presentation and stale external callbacks",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "invitation refresh does not mix live rows into signup preview",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_code_boundary_test.dart",
+      "name": "preview remains reachable on compact large-text viewport",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "nested Compatibility member action stays reachable without credit menus at 390.0/1.0",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "comparison pages advance sequentially and Back stays reversible",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "unauthorized direct route exposes only a close action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "nested Compatibility member action stays reachable without credit menus at 320.0/1.3",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "revocation hides artwork but leaves the host stack intact",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "code credit fixtures assign exact repeatable unified balances without member mutation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "reduced motion continues immediately without animation delays",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "covered nested route refuses retained code credit mutation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_onboarding_directions_test.dart",
+      "name": "visual studies cannot import or invoke live onboarding side effects",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "a new nested sample owner rejects the first owner code mutation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "revocation keeps credit menus absent and refuses a captured fixture callback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "code close retains the invoking root and rejects disposed credit callbacks",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_entry_compatibility_test.dart",
+      "name": "real UUIDs never acquire code credit capability or sample menus",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "member entry keeps providers while developer Onboarding categories are absent",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "fresh protected onboarding defaults to animated down arrow",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "code-selected entry state restarts its nested Navigator without a root route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "Seeker signup preserves its member action without developer style options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "tapThrough Guardian checkpoint arrow lifts only intro foreground and brings role content up over fixed purple",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "Guardian signup preserves its member action without developer style options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "Onboarding signup preserves its member action without developer style options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "revoked retained provider preview callback cannot navigate or call OAuth",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "member role choices remain reachable at320px and2xtext without Actions menu",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_toggle_options_test.dart",
+      "name": "unauthorized entry retains provider sign-in without developer choices",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "tapThrough Guardian checkpoint upward edge swipe uses the same down handoff",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "Photos opens as a large swipeable ZYRA gallery",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "main photo swipe reveals independent avatar adjustment",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "scrollDown Guardian checkpoint arrow lifts only intro foreground and brings role content up over fixed purple",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "photo removal is confirmed and updates the profile state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "scrollDown Guardian checkpoint upward edge swipe uses the same down handoff",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "compact view selects and promotes a new main photo",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_settings_design_old_app_test.dart",
+      "name": "Founder opens the current Guardian Settings without a design picker",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_settings_design_old_app_test.dart",
+      "name": "comparison is absent without Founder preview authority",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "Developer Preview adds a reviewed local photo batch",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "rapid final arrow callbacks create only one role route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_settings_design_old_app_test.dart",
+      "name": "Seeker current Settings retains seeker privacy destinations",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "edit_photos_screen_test.dart",
+      "name": "empty page uses the shared text-led empty state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "restart during the Guardian checkpoint exit cannot open a stale role route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "outgoing intro remains faintly present until route handoff",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "reduced motion skips travel and Tap-through keeps the downward checkpoint handoff",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "ordinary Welcome, role selection, and Guardian overview default live",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "fresh protected Onboarding starts Luma, not Current",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "selected intro transition begins at provider-to-welcome route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Welcome and four-slide introduction stay connected with ordinary Back",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Trust and Photos reject repeated Next and Back callbacks without skipping",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Back on first welcome line returns to provider entry",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "code fixtures traverse real Seeker forms to unfinished My ZYRA",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "luma is edge-to-edge while each child owns safe insets",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "code fixture exit is available at Welcome without on-page close chrome",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "retained Settings haptic action rejects revocation and owner disposal",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "an old Settings haptic action cannot mutate the next mounted owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Welcome, role, and Guardian overview are reachable with real fonts standard",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Welcome, role, and Guardian overview are reachable with real fonts large text",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Welcome, role, and Guardian overview are reachable with real fonts compact",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Welcome, role, and Guardian overview are reachable with real fonts compact large text",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "google simulation runs real Seeker first-use questions locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "google simulation runs real Guardian first-use questions locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "preview google never calls an injected OAuth function",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "ordinary google still calls its actual auth callback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale google preview callback cannot become real OAuth",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "apple simulation runs real Seeker first-use questions locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "apple simulation runs real Guardian first-use questions locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "preview apple never calls an injected OAuth function",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "ordinary apple still calls its actual auth callback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale apple preview callback cannot become real OAuth",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "luma begins at Welcome and completes the full Seeker onboarding locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "luma begins at Welcome and completes the full Guardian onboarding locally",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "restarting Luma halfway returns to Welcome inside the same outer route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale final introduction action cannot advance a restarted flow",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "code-selected Onboarding fixture restarts an already open flow",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "completed introduction callback cannot reopen role selection",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "denial and regrant cannot revive an old introduction callback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "completed Seeker flow restarts cleanly through code fixture state",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "welcome_preview_denied denies direct unauthorized construction",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "role_preview_denied denies direct unauthorized construction",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "guardian_overview_preview_denied denies direct unauthorized construction",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "dev_signup_denied denies direct unauthorized construction",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale Seeker role choice callbacks cannot save a live draft",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "ordinary Seeker role selection persists its account-bound choice",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "revoked Seeker questions disappear without live fallback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale enabled Seeker question action cannot write after revocation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "direct requested Seeker questions never read a live draft when denied",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "direct Seeker stale enabled question stays isolated with a live draft owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale Guardian role choice callbacks cannot save a live draft",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "ordinary Guardian role selection persists its account-bound choice",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "revoked Guardian questions disappear without live fallback",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale enabled Guardian question action cannot write after revocation",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "direct requested Guardian questions never read a live draft when denied",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "direct Guardian stale enabled question stays isolated with a live draft owner",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "rapid Seeker arrow actions save once and replace one route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale Guardian overview action cannot open non-preview questions",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "rapid Guardian overview actions replace only one route",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "covered Guardian overview rejects its retained action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "disposed Guardian overview rejects its retained action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "requested identity preview denies direct unauthorized entry",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "direct authorized signup process latches before its first child",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale identity agree callback cannot become a live action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale identity decline callback cannot become a live action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale identity dev-state callback cannot become a live action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale identity leave callback cannot become a live action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "stale identity finish callback cannot become a live action",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Seeker completion can remove nested routes without erasing the outer host",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "Guardian completion reaches pure local code orientation without native actions",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    },
+    {
+      "file": "dev_signup_process_test.dart",
+      "name": "signup fixture selects state from code without global developer options",
+      "result": "success",
+      "skipped": false,
+      "hidden": false
+    }
+  ],
+  "exact_declarations": {
+    "dev_onboarding_directions_test.dart": {
+      "declarations_before": 11,
+      "declarations_after": 11,
+      "exact_declaration_multiset": true,
+      "original_byte_identical": true,
+      "before": [
+        {
+          "line": 100,
+          "end": 116,
+          "kind": "test",
+          "sha256": "04b2c8434f830a5d09b8d649c23da6714645396fc603102865572e52d697678d"
+        },
+        {
+          "line": 118,
+          "end": 137,
+          "kind": "testWidgets",
+          "sha256": "601e55523d6f5c490ee3b83cbaa61c9841c84ab9af9a881bb77aec8bad83f0cb"
+        },
+        {
+          "line": 140,
+          "end": 167,
+          "kind": "testWidgets",
+          "sha256": "6112e16db62bbdb9dfe64d422ddc11a49e09011653c823f56707bbf0989ab618"
+        },
+        {
+          "line": 169,
+          "end": 184,
+          "kind": "testWidgets",
+          "sha256": "68e12ab063a7d6dc2798c34823416603ff0ecfa822ec39ec8ba64e250dff2624"
+        },
+        {
+          "line": 187,
+          "end": 284,
+          "kind": "testWidgets",
+          "sha256": "61853e23c85ef02d445c9c62dc646af6f9c49a5e9c6178e3aa47e4cfec3c7840"
+        },
+        {
+          "line": 287,
+          "end": 313,
+          "kind": "testWidgets",
+          "sha256": "0bf042a4f8fcab68b421d2ee4415054d71f65ee9bad67806394831345919a14a"
+        },
+        {
+          "line": 316,
+          "end": 355,
+          "kind": "testWidgets",
+          "sha256": "a66f1936545cc626d4be4949d4ade9d6953c3670d2fcd8c1a600f8ca014bcf13"
+        },
+        {
+          "line": 357,
+          "end": 373,
+          "kind": "testWidgets",
+          "sha256": "3ce13f884865f6cc15a4386fbe22c216540f3cd4820fa4fefce9c2584d4ddad1"
+        },
+        {
+          "line": 375,
+          "end": 398,
+          "kind": "testWidgets",
+          "sha256": "e679da087e87b20433c8811c1bf3c53b5f44e3fa3091f86b97589b2a45277fc2"
+        },
+        {
+          "line": 400,
+          "end": 420,
+          "kind": "testWidgets",
+          "sha256": "47d2c06cb7d8924e5c4a3a304df5420ead4500c8d5561bac9655203646ae85ce"
+        },
+        {
+          "line": 422,
+          "end": 490,
+          "kind": "test",
+          "sha256": "7b15e3709c03f6a2e0cae907589bca4d5e3bdd95156505ab64e4c441b442eff0"
+        }
+      ],
+      "after": [
+        {
+          "line": 100,
+          "end": 116,
+          "kind": "test",
+          "sha256": "04b2c8434f830a5d09b8d649c23da6714645396fc603102865572e52d697678d"
+        },
+        {
+          "line": 118,
+          "end": 137,
+          "kind": "testWidgets",
+          "sha256": "601e55523d6f5c490ee3b83cbaa61c9841c84ab9af9a881bb77aec8bad83f0cb"
+        },
+        {
+          "line": 140,
+          "end": 167,
+          "kind": "testWidgets",
+          "sha256": "6112e16db62bbdb9dfe64d422ddc11a49e09011653c823f56707bbf0989ab618"
+        },
+        {
+          "line": 169,
+          "end": 184,
+          "kind": "testWidgets",
+          "sha256": "68e12ab063a7d6dc2798c34823416603ff0ecfa822ec39ec8ba64e250dff2624"
+        },
+        {
+          "line": 187,
+          "end": 284,
+          "kind": "testWidgets",
+          "sha256": "61853e23c85ef02d445c9c62dc646af6f9c49a5e9c6178e3aa47e4cfec3c7840"
+        },
+        {
+          "line": 287,
+          "end": 313,
+          "kind": "testWidgets",
+          "sha256": "0bf042a4f8fcab68b421d2ee4415054d71f65ee9bad67806394831345919a14a"
+        },
+        {
+          "line": 316,
+          "end": 355,
+          "kind": "testWidgets",
+          "sha256": "a66f1936545cc626d4be4949d4ade9d6953c3670d2fcd8c1a600f8ca014bcf13"
+        },
+        {
+          "line": 357,
+          "end": 373,
+          "kind": "testWidgets",
+          "sha256": "3ce13f884865f6cc15a4386fbe22c216540f3cd4820fa4fefce9c2584d4ddad1"
+        },
+        {
+          "line": 375,
+          "end": 398,
+          "kind": "testWidgets",
+          "sha256": "e679da087e87b20433c8811c1bf3c53b5f44e3fa3091f86b97589b2a45277fc2"
+        },
+        {
+          "line": 400,
+          "end": 420,
+          "kind": "testWidgets",
+          "sha256": "47d2c06cb7d8924e5c4a3a304df5420ead4500c8d5561bac9655203646ae85ce"
+        },
+        {
+          "line": 422,
+          "end": 490,
+          "kind": "test",
+          "sha256": "7b15e3709c03f6a2e0cae907589bca4d5e3bdd95156505ab64e4c441b442eff0"
+        }
+      ]
+    },
+    "dev_onboarding_home_integration_test.dart": {
+      "declarations_before": 7,
+      "declarations_after": 7,
+      "exact_declaration_multiset": true,
+      "original_byte_identical": true,
+      "before": [
+        {
+          "line": 85,
+          "end": 100,
+          "kind": "testWidgets",
+          "sha256": "c389c79b3f6a2e3a0cd3133f9b4ce741594ae2d3a21341fc2b0c8893906f13fd"
+        },
+        {
+          "line": 101,
+          "end": 114,
+          "kind": "testWidgets",
+          "sha256": "c600ce38b6057f9719d104c949465d1a6b304d8eaa0a6e7532cab7495b9e5906"
+        },
+        {
+          "line": 116,
+          "end": 133,
+          "kind": "testWidgets",
+          "sha256": "2c6d520bdfc09fc3331f0cca343667267e2bcaaa5f808b0bfe9d48236732e7c1"
+        },
+        {
+          "line": 135,
+          "end": 166,
+          "kind": "testWidgets",
+          "sha256": "c0dd92e8fb963f9b1bff5d0eaa3d9d9e8cf8ed2736bf5f01ad040c96c1f652dd"
+        },
+        {
+          "line": 167,
+          "end": 198,
+          "kind": "testWidgets",
+          "sha256": "7253b1aa395a35531ce4b35260baed88cbb5e4a3c08311947fbbe89a2c8e6a59"
+        },
+        {
+          "line": 199,
+          "end": 220,
+          "kind": "testWidgets",
+          "sha256": "d8c856e4c316ddffe1135e77ee1e34f5ca8dcdcf763b6c7de10ab636546d8ba3"
+        },
+        {
+          "line": 221,
+          "end": 235,
+          "kind": "testWidgets",
+          "sha256": "ddd532720c8e519633d9c2a71f75eeb71bea021619fe8a77844af348a5e3f950"
+        }
+      ],
+      "after": [
+        {
+          "line": 85,
+          "end": 100,
+          "kind": "testWidgets",
+          "sha256": "c389c79b3f6a2e3a0cd3133f9b4ce741594ae2d3a21341fc2b0c8893906f13fd"
+        },
+        {
+          "line": 101,
+          "end": 114,
+          "kind": "testWidgets",
+          "sha256": "c600ce38b6057f9719d104c949465d1a6b304d8eaa0a6e7532cab7495b9e5906"
+        },
+        {
+          "line": 116,
+          "end": 133,
+          "kind": "testWidgets",
+          "sha256": "2c6d520bdfc09fc3331f0cca343667267e2bcaaa5f808b0bfe9d48236732e7c1"
+        },
+        {
+          "line": 135,
+          "end": 166,
+          "kind": "testWidgets",
+          "sha256": "c0dd92e8fb963f9b1bff5d0eaa3d9d9e8cf8ed2736bf5f01ad040c96c1f652dd"
+        },
+        {
+          "line": 167,
+          "end": 198,
+          "kind": "testWidgets",
+          "sha256": "7253b1aa395a35531ce4b35260baed88cbb5e4a3c08311947fbbe89a2c8e6a59"
+        },
+        {
+          "line": 199,
+          "end": 220,
+          "kind": "testWidgets",
+          "sha256": "d8c856e4c316ddffe1135e77ee1e34f5ca8dcdcf763b6c7de10ab636546d8ba3"
+        },
+        {
+          "line": 221,
+          "end": 235,
+          "kind": "testWidgets",
+          "sha256": "ddd532720c8e519633d9c2a71f75eeb71bea021619fe8a77844af348a5e3f950"
+        }
+      ]
+    },
+    "dev_settings_design_test.dart": {
+      "declarations_before": 4,
+      "declarations_after": 4,
+      "exact_declaration_multiset": true,
+      "original_byte_identical": false,
+      "before": [
+        {
+          "line": 21,
+          "end": 41,
+          "kind": "testWidgets",
+          "sha256": "05b1c86e17fe23ae3aa5656951845152a1fa985e7c3ae04b8795344d7d9fd308"
+        },
+        {
+          "line": 43,
+          "end": 60,
+          "kind": "testWidgets",
+          "sha256": "fb8fa2e45e25e65c93ab48cc3709fe02f356764d866666004695a32eca81d591"
+        },
+        {
+          "line": 62,
+          "end": 87,
+          "kind": "testWidgets",
+          "sha256": "08a91f331ea17658529aadf4cee88d2aecced79b2f4dfc2a6cda3e27802d8189"
+        },
+        {
+          "line": 89,
+          "end": 101,
+          "kind": "testWidgets",
+          "sha256": "0ebe995a1c7df3fccf8762b35f471b0ddf77cd0291432b53c503b7d34368e78d"
+        }
+      ],
+      "after": [
+        {
+          "line": 24,
+          "end": 49,
+          "kind": "testWidgets",
+          "sha256": "08a91f331ea17658529aadf4cee88d2aecced79b2f4dfc2a6cda3e27802d8189"
+        },
+        {
+          "line": 11,
+          "end": 31,
+          "kind": "testWidgets",
+          "sha256": "05b1c86e17fe23ae3aa5656951845152a1fa985e7c3ae04b8795344d7d9fd308"
+        },
+        {
+          "line": 33,
+          "end": 50,
+          "kind": "testWidgets",
+          "sha256": "fb8fa2e45e25e65c93ab48cc3709fe02f356764d866666004695a32eca81d591"
+        },
+        {
+          "line": 52,
+          "end": 64,
+          "kind": "testWidgets",
+          "sha256": "0ebe995a1c7df3fccf8762b35f471b0ddf77cd0291432b53c503b7d34368e78d"
+        }
+      ]
+    },
+    "dev_signup_code_boundary_test.dart": {
+      "declarations_before": 9,
+      "declarations_after": 9,
+      "exact_declaration_multiset": true,
+      "original_byte_identical": true,
+      "before": [
+        {
+          "line": 122,
+          "end": 126,
+          "kind": "test",
+          "sha256": "2fc5043c774f726e5f01d4fcfce1ff6961c7d801d5ebc3a0c6c4d11c56acc3e1"
+        },
+        {
+          "line": 128,
+          "end": 147,
+          "kind": "testWidgets",
+          "sha256": "fe78d6e0c9c5b102814d95772c6f83480c29429fdee13fa0fe88ce141e6fe3fa"
+        },
+        {
+          "line": 149,
+          "end": 164,
+          "kind": "testWidgets",
+          "sha256": "b98958cd3400cc4645fef613d007a577ce2c83b7787aa3ed703ef7d861ac10d7"
+        },
+        {
+          "line": 166,
+          "end": 179,
+          "kind": "testWidgets",
+          "sha256": "84193504278b2192f047e17ed7ebbb06ef293cd5f5bdaa39e2acdd57fea5557c"
+        },
+        {
+          "line": 181,
+          "end": 210,
+          "kind": "testWidgets",
+          "sha256": "23bffe4e5f52ba6baa1e6efd42e931cd4201ea91cf27e496d51ce58d927c9621"
+        },
+        {
+          "line": 212,
+          "end": 221,
+          "kind": "testWidgets",
+          "sha256": "835faaa866b2aa5aee7dee138d6236aa973335a57b913fa064945eaf703fed70"
+        },
+        {
+          "line": 223,
+          "end": 247,
+          "kind": "testWidgets",
+          "sha256": "563dcb914738103e23246755d1b4dd629d69ed5e183ce41f084e775aeacfa8b9"
+        },
+        {
+          "line": 249,
+          "end": 259,
+          "kind": "testWidgets",
+          "sha256": "d1095f49a8fedee8b60d8242f9db7d64c8e8c3de9f2d43617a80ec760800cda0"
+        },
+        {
+          "line": 261,
+          "end": 279,
+          "kind": "testWidgets",
+          "sha256": "a57874e74f96cb91db9583e4dbff929a2366c423d08a98908275bbf5c474a4d7"
+        }
+      ],
+      "after": [
+        {
+          "line": 122,
+          "end": 126,
+          "kind": "test",
+          "sha256": "2fc5043c774f726e5f01d4fcfce1ff6961c7d801d5ebc3a0c6c4d11c56acc3e1"
+        },
+        {
+          "line": 128,
+          "end": 147,
+          "kind": "testWidgets",
+          "sha256": "fe78d6e0c9c5b102814d95772c6f83480c29429fdee13fa0fe88ce141e6fe3fa"
+        },
+        {
+          "line": 149,
+          "end": 164,
+          "kind": "testWidgets",
+          "sha256": "b98958cd3400cc4645fef613d007a577ce2c83b7787aa3ed703ef7d861ac10d7"
+        },
+        {
+          "line": 166,
+          "end": 179,
+          "kind": "testWidgets",
+          "sha256": "84193504278b2192f047e17ed7ebbb06ef293cd5f5bdaa39e2acdd57fea5557c"
+        },
+        {
+          "line": 181,
+          "end": 210,
+          "kind": "testWidgets",
+          "sha256": "23bffe4e5f52ba6baa1e6efd42e931cd4201ea91cf27e496d51ce58d927c9621"
+        },
+        {
+          "line": 212,
+          "end": 221,
+          "kind": "testWidgets",
+          "sha256": "835faaa866b2aa5aee7dee138d6236aa973335a57b913fa064945eaf703fed70"
+        },
+        {
+          "line": 223,
+          "end": 247,
+          "kind": "testWidgets",
+          "sha256": "563dcb914738103e23246755d1b4dd629d69ed5e183ce41f084e775aeacfa8b9"
+        },
+        {
+          "line": 249,
+          "end": 259,
+          "kind": "testWidgets",
+          "sha256": "d1095f49a8fedee8b60d8242f9db7d64c8e8c3de9f2d43617a80ec760800cda0"
+        },
+        {
+          "line": 261,
+          "end": 279,
+          "kind": "testWidgets",
+          "sha256": "a57874e74f96cb91db9583e4dbff929a2366c423d08a98908275bbf5c474a4d7"
+        }
+      ]
+    },
+    "dev_signup_entry_compatibility_test.dart": {
+      "declarations_before": 8,
+      "declarations_after": 8,
+      "exact_declaration_multiset": true,
+      "original_byte_identical": true,
+      "before": [
+        {
+          "line": 197,
+          "end": 206,
+          "kind": "testWidgets",
+          "sha256": "d5652d6dbc8f0688290382c1003e242047caed2d195bf75349e964b6e4e5873b"
+        },
+        {
+          "line": 212,
+          "end": 233,
+          "kind": "testWidgets",
+          "sha256": "45409f0532e6532969fee14bdd5e329a986c0692006b75d35482ec2cb6b117a9"
+        },
+        {
+          "line": 236,
+          "end": 269,
+          "kind": "testWidgets",
+          "sha256": "e4c37b62d6bc19d8cd2b1752a1d28ac1c95609a7cb2a951ea865b8b87ada5c93"
+        },
+        {
+          "line": 271,
+          "end": 297,
+          "kind": "testWidgets",
+          "sha256": "abab7bf9c90b1e5e52ef012d96c412df693cfc0e9ecc9a2b5e43444682bc305a"
+        },
+        {
+          "line": 299,
+          "end": 321,
+          "kind": "testWidgets",
+          "sha256": "bf676400ed69776285934044ad5deb1e325248028c24fc3b6f563abc63ff1b2b"
+        },
+        {
+          "line": 323,
+          "end": 339,
+          "kind": "testWidgets",
+          "sha256": "32a571d7fc906397fa8bc2a70966166c98c721e6dc5520f92d726c2c9d470f2b"
+        },
+        {
+          "line": 341,
+          "end": 362,
+          "kind": "testWidgets",
+          "sha256": "9e8f4fd5e342ffb66709ad9641ff13b8ce13eb16a26b60c3fd99cf9c9e623189"
+        },
+        {
+          "line": 364,
+          "end": 381,
+          "kind": "testWidgets",
+          "sha256": "444e84a39f46dfd7ea02fff58b578f0db00fd855b4d0e7800581b30fb5bffe7b"
+        }
+      ],
+      "after": [
+        {
+          "line": 197,
+          "end": 206,
+          "kind": "testWidgets",
+          "sha256": "d5652d6dbc8f0688290382c1003e242047caed2d195bf75349e964b6e4e5873b"
+        },
+        {
+          "line": 212,
+          "end": 233,
+          "kind": "testWidgets",
+          "sha256": "45409f0532e6532969fee14bdd5e329a986c0692006b75d35482ec2cb6b117a9"
+        },
+        {
+          "line": 236,
+          "end": 269,
+          "kind": "testWidgets",
+          "sha256": "e4c37b62d6bc19d8cd2b1752a1d28ac1c95609a7cb2a951ea865b8b87ada5c93"
+        },
+        {
+          "line": 271,
+          "end": 297,
+          "kind": "testWidgets",
+          "sha256": "abab7bf9c90b1e5e52ef012d96c412df693cfc0e9ecc9a2b5e43444682bc305a"
+        },
+        {
+          "line": 299,
+          "end": 321,
+          "kind": "testWidgets",
+          "sha256": "bf676400ed69776285934044ad5deb1e325248028c24fc3b6f563abc63ff1b2b"
+        },
+        {
+          "line": 323,
+          "end": 339,
+          "kind": "testWidgets",
+          "sha256": "32a571d7fc906397fa8bc2a70966166c98c721e6dc5520f92d726c2c9d470f2b"
+        },
+        {
+          "line": 341,
+          "end": 362,
+          "kind": "testWidgets",
+          "sha256": "9e8f4fd5e342ffb66709ad9641ff13b8ce13eb16a26b60c3fd99cf9c9e623189"
+        },
+        {
+          "line": 364,
+          "end": 381,
+          "kind": "testWidgets",
+          "sha256": "444e84a39f46dfd7ea02fff58b578f0db00fd855b4d0e7800581b30fb5bffe7b"
+        }
+      ]
+    },
+    "dev_signup_process_test.dart": {
+      "declarations_before": 49,
+      "declarations_after": 49,
+      "exact_declaration_multiset": true,
+      "original_byte_identical": true,
+      "before": [
+        {
+          "line": 781,
+          "end": 810,
+          "kind": "testWidgets",
+          "sha256": "3fe0ea1dd3c49e59a4c7ed123a3a259b0c99ade5a9d92789c3456a6ee088e508"
+        },
+        {
+          "line": 813,
+          "end": 888,
+          "kind": "testWidgets",
+          "sha256": "e7d7a921f5ee9f05956da012a3dce98a7d06cc17167602154c7dfbd665e5ab70"
+        },
+        {
+          "line": 890,
+          "end": 964,
+          "kind": "testWidgets",
+          "sha256": "c054936f835ecbde1cb288ebc3a18de39a4b73ec2e3501778f41662077daaf10"
+        },
+        {
+          "line": 967,
+          "end": 1000,
+          "kind": "testWidgets",
+          "sha256": "8e740e82e47dedde7f344bd8e98b96244cd2769e1d64a732a9bedc9a92dd44a2"
+        },
+        {
+          "line": 1002,
+          "end": 1063,
+          "kind": "testWidgets",
+          "sha256": "d7cc04add5c2feead9d4299711d161a89c142adf2beb6215eacdb1f87d24e6c2"
+        },
+        {
+          "line": 1065,
+          "end": 1106,
+          "kind": "testWidgets",
+          "sha256": "29370af3988473178f5228eba895901a5891a3663f89b40a90b52acee671895d"
+        },
+        {
+          "line": 1108,
+          "end": 1176,
+          "kind": "testWidgets",
+          "sha256": "40564170e83f05c40221d8ab71f62b7c24c2ef5068bbb5eb73993abc825708c1"
+        },
+        {
+          "line": 1178,
+          "end": 1187,
+          "kind": "test",
+          "sha256": "0eac1bc493b139464fb95a47756558fff870fe772473a2164f5065052c9a7030"
+        },
+        {
+          "line": 1189,
+          "end": 1207,
+          "kind": "testWidgets",
+          "sha256": "5e8504c27a1e3229568fc34f98b972e6d41ab074811a9a1eadd8ae3f2663dabb"
+        },
+        {
+          "line": 1209,
+          "end": 1261,
+          "kind": "testWidgets",
+          "sha256": "7a71d2791d89724748ceabb8d8f454bc0d1d079f9c4f6b9435503751984efbee"
+        },
+        {
+          "line": 1263,
+          "end": 1334,
+          "kind": "testWidgets",
+          "sha256": "56f5b90c0c28b0daaf2e6bea649e7604f72acebf4af2177480c5ec9a34a0954e"
+        },
+        {
+          "line": 1336,
+          "end": 1393,
+          "kind": "testWidgets",
+          "sha256": "6ba335310e9ee32639c1adbfb98471f40ef0860e13bdf614ac5f39105e8b2639"
+        },
+        {
+          "line": 1395,
+          "end": 1408,
+          "kind": "testWidgets",
+          "sha256": "16f43f47345ee4a94d548d5e417d837a65896084c93d01f1212fcb60a4e2d9f1"
+        },
+        {
+          "line": 1410,
+          "end": 1452,
+          "kind": "testWidgets",
+          "sha256": "c6ebf6feab68fb4ee3992a1cb8db6540c6c41b0017425b7cb6625ed0d201a24a"
+        },
+        {
+          "line": 1455,
+          "end": 1504,
+          "kind": "testWidgets",
+          "sha256": "089ec0c577b3cf080c2dae2a8ac203835a7cda5e03dce8247c1c4c0b85892de6"
+        },
+        {
+          "line": 1507,
+          "end": 1522,
+          "kind": "testWidgets",
+          "sha256": "e55178e95d8a0564f9ac265adfd44201785125a842efcbef8a1ebd0041d6bd04"
+        },
+        {
+          "line": 1524,
+          "end": 1556,
+          "kind": "testWidgets",
+          "sha256": "fb9c40f6ad165e7605ebe4e231bbfed878a30f792c573b5ec79712972051bed3"
+        },
+        {
+          "line": 1558,
+          "end": 1596,
+          "kind": "testWidgets",
+          "sha256": "5e597210764c5282cbf8ad6953681b8f0807eb5c117c712566eac928de7f3135"
+        },
+        {
+          "line": 1604,
+          "end": 1686,
+          "kind": "testWidgets",
+          "sha256": "4794bd18ef8c8942929ac5ebc4631e47129519b9a01715353325126429e64d3d"
+        },
+        {
+          "line": 1691,
+          "end": 1789,
+          "kind": "testWidgets",
+          "sha256": "0397a8754de7a16ee089418a4269948e27d9acd537ac554290cd6f05b7d8812d"
+        },
+        {
+          "line": 1792,
+          "end": 1816,
+          "kind": "testWidgets",
+          "sha256": "a9b7c91185b8b596a9c6ad885b392b005c9b814b4085036944d1eeb62701605a"
+        },
+        {
+          "line": 1818,
+          "end": 1855,
+          "kind": "testWidgets",
+          "sha256": "ab903e41bc7b31f798d950744502d136ba9456d467dc37e0467151c56adb9902"
+        },
+        {
+          "line": 1857,
+          "end": 1895,
+          "kind": "testWidgets",
+          "sha256": "d62d7bfd3f78b938d9eca5860190106225c0805048588886ec36fdd6f8c30af6"
+        },
+        {
+          "line": 1900,
+          "end": 2024,
+          "kind": "testWidgets",
+          "sha256": "cf75f18796c3a16bcc5c838200d8274a619968a4e599af9d971708e4ecaef4b0"
+        },
+        {
+          "line": 2036,
+          "end": 2115,
+          "kind": "testWidgets",
+          "sha256": "248bca498b88571d3348d779a89274720eb0c6139f4124ccee45077b4f2d36d0"
+        },
+        {
+          "line": 2117,
+          "end": 2183,
+          "kind": "testWidgets",
+          "sha256": "75eb7a1b52fe6342779ab040c0952926fde89f9927aade438b2131537e3bf083"
+        },
+        {
+          "line": 2188,
+          "end": 2269,
+          "kind": "testWidgets",
+          "sha256": "214e689a0efbc6ce6bffff84d1cbba9f11e20c0617edb33a7dfd93a7a6e886c4"
+        },
+        {
+          "line": 2271,
+          "end": 2322,
+          "kind": "testWidgets",
+          "sha256": "4b200a61072497d9258ffe58bee54a7f39a0a2d2032d2c0819400de85c1d94a1"
+        },
+        {
+          "line": 2324,
+          "end": 2359,
+          "kind": "testWidgets",
+          "sha256": "c74c688e6ec4a1fa885ba1afc46f43ddde10d54547a9235ebbc8797a0d60c99c"
+        },
+        {
+          "line": 2361,
+          "end": 2397,
+          "kind": "testWidgets",
+          "sha256": "4083f23720b5e4a7252abc0869bdffad2d81e0082b6d1603c5e9f2469a7ca86e"
+        },
+        {
+          "line": 2399,
+          "end": 2432,
+          "kind": "testWidgets",
+          "sha256": "31689c8243172b8976182d120152a87964200f617f2f4a6ea626c16bad638c4b"
+        },
+        {
+          "line": 2434,
+          "end": 2482,
+          "kind": "testWidgets",
+          "sha256": "20c48be56730b933846c33bee2b2e11a0c0233603b92c260c27299ef9b91d6e7"
+        },
+        {
+          "line": 2499,
+          "end": 2512,
+          "kind": "testWidgets",
+          "sha256": "d1216ed88e418c32b69b53c094ba642df7bb526dd9b213e93bf40c4bb117bda0"
+        },
+        {
+          "line": 2516,
+          "end": 2565,
+          "kind": "testWidgets",
+          "sha256": "9515268e7d3ef042ca68e857dabd78b668987a8e74ec2cbf57041ee0635ed262"
+        },
+        {
+          "line": 2567,
+          "end": 2613,
+          "kind": "testWidgets",
+          "sha256": "a713e1d17b62e2248c7640b64714b15517848e4276b72894c79f2bd6154a783c"
+        },
+        {
+          "line": 2615,
+          "end": 2635,
+          "kind": "testWidgets",
+          "sha256": "32ae37bdb6f22a52d3f9a80adbf1884c77d1f5d633fff2b3546c3c5835ec1c4b"
+        },
+        {
+          "line": 2637,
+          "end": 2658,
+          "kind": "testWidgets",
+          "sha256": "6b2010e311c1df55ae5ac69e23c3bd5fe5d839f58a446d5016cf98c25d773ccf"
+        },
+        {
+          "line": 2660,
+          "end": 2702,
+          "kind": "testWidgets",
+          "sha256": "4daa0f8515cea455b51afc680a4a4561c370a90c3f1db76f79a85dea22f87b3a"
+        },
+        {
+          "line": 2704,
+          "end": 2754,
+          "kind": "testWidgets",
+          "sha256": "b4e52b95e9b1b570d213a53afb445f6481d4a171b9c077e3d89b6f16065ed3b8"
+        },
+        {
+          "line": 2757,
+          "end": 2788,
+          "kind": "testWidgets",
+          "sha256": "8d59b602f382dce8d08621836859d77ae7fa751ac8be5fc3678d743903680bb0"
+        },
+        {
+          "line": 2790,
+          "end": 2813,
+          "kind": "testWidgets",
+          "sha256": "9eddaf53598cae56da3f54586d5c72cf43bd5623b5aa297a9e5fe7fe288c6cf6"
+        },
+        {
+          "line": 2815,
+          "end": 2846,
+          "kind": "testWidgets",
+          "sha256": "b6430d9ce7d18d87f5622d5a020d2021a9797ca503f88b0b9b11d76a2956d915"
+        },
+        {
+          "line": 2849,
+          "end": 2884,
+          "kind": "testWidgets",
+          "sha256": "7b47eca302b00709bc9205fad04c0040ba8e51fe2c23ceeaec1f05e38d1baf2b"
+        },
+        {
+          "line": 2887,
+          "end": 2906,
+          "kind": "testWidgets",
+          "sha256": "b0684da40a28d216b47de054ea1a96c6efe0e428e9b84fe08984bd01c68ba50d"
+        },
+        {
+          "line": 2908,
+          "end": 2924,
+          "kind": "testWidgets",
+          "sha256": "2bdd6a935468700db3ff721676e452c82a24ad89bf8cdd0c81a354b3bb231bde"
+        },
+        {
+          "line": 2933,
+          "end": 3013,
+          "kind": "testWidgets",
+          "sha256": "8e0c5f8d4e2811dde68ab1420db75c00aa22d41e1905f5b0affdf46fd7c5feea"
+        },
+        {
+          "line": 3016,
+          "end": 3061,
+          "kind": "testWidgets",
+          "sha256": "fe8fb07a5f2551c547dd9974f8e1ba8a33c2c3045036cb0845579af60b9617a4"
+        },
+        {
+          "line": 3063,
+          "end": 3204,
+          "kind": "testWidgets",
+          "sha256": "41464a55f473eaa2df95719298e6dddd73d0efea3517e4762070fd9912a28a62"
+        },
+        {
+          "line": 3206,
+          "end": 3233,
+          "kind": "testWidgets",
+          "sha256": "b2e9747f56b69ca87947bf3e830b84952e1ccce667b745eaf07a312e273bd4b8"
+        }
+      ],
+      "after": [
+        {
+          "line": 781,
+          "end": 810,
+          "kind": "testWidgets",
+          "sha256": "3fe0ea1dd3c49e59a4c7ed123a3a259b0c99ade5a9d92789c3456a6ee088e508"
+        },
+        {
+          "line": 813,
+          "end": 888,
+          "kind": "testWidgets",
+          "sha256": "e7d7a921f5ee9f05956da012a3dce98a7d06cc17167602154c7dfbd665e5ab70"
+        },
+        {
+          "line": 890,
+          "end": 964,
+          "kind": "testWidgets",
+          "sha256": "c054936f835ecbde1cb288ebc3a18de39a4b73ec2e3501778f41662077daaf10"
+        },
+        {
+          "line": 967,
+          "end": 1000,
+          "kind": "testWidgets",
+          "sha256": "8e740e82e47dedde7f344bd8e98b96244cd2769e1d64a732a9bedc9a92dd44a2"
+        },
+        {
+          "line": 1002,
+          "end": 1063,
+          "kind": "testWidgets",
+          "sha256": "d7cc04add5c2feead9d4299711d161a89c142adf2beb6215eacdb1f87d24e6c2"
+        },
+        {
+          "line": 1065,
+          "end": 1106,
+          "kind": "testWidgets",
+          "sha256": "29370af3988473178f5228eba895901a5891a3663f89b40a90b52acee671895d"
+        },
+        {
+          "line": 1108,
+          "end": 1176,
+          "kind": "testWidgets",
+          "sha256": "40564170e83f05c40221d8ab71f62b7c24c2ef5068bbb5eb73993abc825708c1"
+        },
+        {
+          "line": 1178,
+          "end": 1187,
+          "kind": "test",
+          "sha256": "0eac1bc493b139464fb95a47756558fff870fe772473a2164f5065052c9a7030"
+        },
+        {
+          "line": 1189,
+          "end": 1207,
+          "kind": "testWidgets",
+          "sha256": "5e8504c27a1e3229568fc34f98b972e6d41ab074811a9a1eadd8ae3f2663dabb"
+        },
+        {
+          "line": 1209,
+          "end": 1261,
+          "kind": "testWidgets",
+          "sha256": "7a71d2791d89724748ceabb8d8f454bc0d1d079f9c4f6b9435503751984efbee"
+        },
+        {
+          "line": 1263,
+          "end": 1334,
+          "kind": "testWidgets",
+          "sha256": "56f5b90c0c28b0daaf2e6bea649e7604f72acebf4af2177480c5ec9a34a0954e"
+        },
+        {
+          "line": 1336,
+          "end": 1393,
+          "kind": "testWidgets",
+          "sha256": "6ba335310e9ee32639c1adbfb98471f40ef0860e13bdf614ac5f39105e8b2639"
+        },
+        {
+          "line": 1395,
+          "end": 1408,
+          "kind": "testWidgets",
+          "sha256": "16f43f47345ee4a94d548d5e417d837a65896084c93d01f1212fcb60a4e2d9f1"
+        },
+        {
+          "line": 1410,
+          "end": 1452,
+          "kind": "testWidgets",
+          "sha256": "c6ebf6feab68fb4ee3992a1cb8db6540c6c41b0017425b7cb6625ed0d201a24a"
+        },
+        {
+          "line": 1455,
+          "end": 1504,
+          "kind": "testWidgets",
+          "sha256": "089ec0c577b3cf080c2dae2a8ac203835a7cda5e03dce8247c1c4c0b85892de6"
+        },
+        {
+          "line": 1507,
+          "end": 1522,
+          "kind": "testWidgets",
+          "sha256": "e55178e95d8a0564f9ac265adfd44201785125a842efcbef8a1ebd0041d6bd04"
+        },
+        {
+          "line": 1524,
+          "end": 1556,
+          "kind": "testWidgets",
+          "sha256": "fb9c40f6ad165e7605ebe4e231bbfed878a30f792c573b5ec79712972051bed3"
+        },
+        {
+          "line": 1558,
+          "end": 1596,
+          "kind": "testWidgets",
+          "sha256": "5e597210764c5282cbf8ad6953681b8f0807eb5c117c712566eac928de7f3135"
+        },
+        {
+          "line": 1604,
+          "end": 1686,
+          "kind": "testWidgets",
+          "sha256": "4794bd18ef8c8942929ac5ebc4631e47129519b9a01715353325126429e64d3d"
+        },
+        {
+          "line": 1691,
+          "end": 1789,
+          "kind": "testWidgets",
+          "sha256": "0397a8754de7a16ee089418a4269948e27d9acd537ac554290cd6f05b7d8812d"
+        },
+        {
+          "line": 1792,
+          "end": 1816,
+          "kind": "testWidgets",
+          "sha256": "a9b7c91185b8b596a9c6ad885b392b005c9b814b4085036944d1eeb62701605a"
+        },
+        {
+          "line": 1818,
+          "end": 1855,
+          "kind": "testWidgets",
+          "sha256": "ab903e41bc7b31f798d950744502d136ba9456d467dc37e0467151c56adb9902"
+        },
+        {
+          "line": 1857,
+          "end": 1895,
+          "kind": "testWidgets",
+          "sha256": "d62d7bfd3f78b938d9eca5860190106225c0805048588886ec36fdd6f8c30af6"
+        },
+        {
+          "line": 1900,
+          "end": 2024,
+          "kind": "testWidgets",
+          "sha256": "cf75f18796c3a16bcc5c838200d8274a619968a4e599af9d971708e4ecaef4b0"
+        },
+        {
+          "line": 2036,
+          "end": 2115,
+          "kind": "testWidgets",
+          "sha256": "248bca498b88571d3348d779a89274720eb0c6139f4124ccee45077b4f2d36d0"
+        },
+        {
+          "line": 2117,
+          "end": 2183,
+          "kind": "testWidgets",
+          "sha256": "75eb7a1b52fe6342779ab040c0952926fde89f9927aade438b2131537e3bf083"
+        },
+        {
+          "line": 2188,
+          "end": 2269,
+          "kind": "testWidgets",
+          "sha256": "214e689a0efbc6ce6bffff84d1cbba9f11e20c0617edb33a7dfd93a7a6e886c4"
+        },
+        {
+          "line": 2271,
+          "end": 2322,
+          "kind": "testWidgets",
+          "sha256": "4b200a61072497d9258ffe58bee54a7f39a0a2d2032d2c0819400de85c1d94a1"
+        },
+        {
+          "line": 2324,
+          "end": 2359,
+          "kind": "testWidgets",
+          "sha256": "c74c688e6ec4a1fa885ba1afc46f43ddde10d54547a9235ebbc8797a0d60c99c"
+        },
+        {
+          "line": 2361,
+          "end": 2397,
+          "kind": "testWidgets",
+          "sha256": "4083f23720b5e4a7252abc0869bdffad2d81e0082b6d1603c5e9f2469a7ca86e"
+        },
+        {
+          "line": 2399,
+          "end": 2432,
+          "kind": "testWidgets",
+          "sha256": "31689c8243172b8976182d120152a87964200f617f2f4a6ea626c16bad638c4b"
+        },
+        {
+          "line": 2434,
+          "end": 2482,
+          "kind": "testWidgets",
+          "sha256": "20c48be56730b933846c33bee2b2e11a0c0233603b92c260c27299ef9b91d6e7"
+        },
+        {
+          "line": 2499,
+          "end": 2512,
+          "kind": "testWidgets",
+          "sha256": "d1216ed88e418c32b69b53c094ba642df7bb526dd9b213e93bf40c4bb117bda0"
+        },
+        {
+          "line": 2516,
+          "end": 2565,
+          "kind": "testWidgets",
+          "sha256": "9515268e7d3ef042ca68e857dabd78b668987a8e74ec2cbf57041ee0635ed262"
+        },
+        {
+          "line": 2567,
+          "end": 2613,
+          "kind": "testWidgets",
+          "sha256": "a713e1d17b62e2248c7640b64714b15517848e4276b72894c79f2bd6154a783c"
+        },
+        {
+          "line": 2615,
+          "end": 2635,
+          "kind": "testWidgets",
+          "sha256": "32ae37bdb6f22a52d3f9a80adbf1884c77d1f5d633fff2b3546c3c5835ec1c4b"
+        },
+        {
+          "line": 2637,
+          "end": 2658,
+          "kind": "testWidgets",
+          "sha256": "6b2010e311c1df55ae5ac69e23c3bd5fe5d839f58a446d5016cf98c25d773ccf"
+        },
+        {
+          "line": 2660,
+          "end": 2702,
+          "kind": "testWidgets",
+          "sha256": "4daa0f8515cea455b51afc680a4a4561c370a90c3f1db76f79a85dea22f87b3a"
+        },
+        {
+          "line": 2704,
+          "end": 2754,
+          "kind": "testWidgets",
+          "sha256": "b4e52b95e9b1b570d213a53afb445f6481d4a171b9c077e3d89b6f16065ed3b8"
+        },
+        {
+          "line": 2757,
+          "end": 2788,
+          "kind": "testWidgets",
+          "sha256": "8d59b602f382dce8d08621836859d77ae7fa751ac8be5fc3678d743903680bb0"
+        },
+        {
+          "line": 2790,
+          "end": 2813,
+          "kind": "testWidgets",
+          "sha256": "9eddaf53598cae56da3f54586d5c72cf43bd5623b5aa297a9e5fe7fe288c6cf6"
+        },
+        {
+          "line": 2815,
+          "end": 2846,
+          "kind": "testWidgets",
+          "sha256": "b6430d9ce7d18d87f5622d5a020d2021a9797ca503f88b0b9b11d76a2956d915"
+        },
+        {
+          "line": 2849,
+          "end": 2884,
+          "kind": "testWidgets",
+          "sha256": "7b47eca302b00709bc9205fad04c0040ba8e51fe2c23ceeaec1f05e38d1baf2b"
+        },
+        {
+          "line": 2887,
+          "end": 2906,
+          "kind": "testWidgets",
+          "sha256": "b0684da40a28d216b47de054ea1a96c6efe0e428e9b84fe08984bd01c68ba50d"
+        },
+        {
+          "line": 2908,
+          "end": 2924,
+          "kind": "testWidgets",
+          "sha256": "2bdd6a935468700db3ff721676e452c82a24ad89bf8cdd0c81a354b3bb231bde"
+        },
+        {
+          "line": 2933,
+          "end": 3013,
+          "kind": "testWidgets",
+          "sha256": "8e0c5f8d4e2811dde68ab1420db75c00aa22d41e1905f5b0affdf46fd7c5feea"
+        },
+        {
+          "line": 3016,
+          "end": 3061,
+          "kind": "testWidgets",
+          "sha256": "fe8fb07a5f2551c547dd9974f8e1ba8a33c2c3045036cb0845579af60b9617a4"
+        },
+        {
+          "line": 3063,
+          "end": 3204,
+          "kind": "testWidgets",
+          "sha256": "41464a55f473eaa2df95719298e6dddd73d0efea3517e4762070fd9912a28a62"
+        },
+        {
+          "line": 3206,
+          "end": 3233,
+          "kind": "testWidgets",
+          "sha256": "b2e9747f56b69ca87947bf3e830b84952e1ccce667b745eaf07a312e273bd4b8"
+        }
+      ]
+    },
+    "dev_signup_toggle_options_test.dart": {
+      "declarations_before": 6,
+      "declarations_after": 6,
+      "exact_declaration_multiset": true,
+      "original_byte_identical": true,
+      "before": [
+        {
+          "line": 38,
+          "end": 55,
+          "kind": "testWidgets",
+          "sha256": "24fef53892d4071caca7b08d7dbdd6231ece5d2c17e53c24e298127bdd14dddc"
+        },
+        {
+          "line": 56,
+          "end": 93,
+          "kind": "testWidgets",
+          "sha256": "53e64daee067e8a881a3be269c118a59a2862859980ec6790bf2503d0d7a48f8"
+        },
+        {
+          "line": 95,
+          "end": 141,
+          "kind": "testWidgets",
+          "sha256": "14c0e3f9da34239e2fc6df421343ccfa9c9b26421c7ea934973cd2ed96655abf"
+        },
+        {
+          "line": 143,
+          "end": 171,
+          "kind": "testWidgets",
+          "sha256": "ab537aba51818f70af0f5f25b5d4f6c6068f46cb4aa561cd8b84c59022fcefea"
+        },
+        {
+          "line": 172,
+          "end": 195,
+          "kind": "testWidgets",
+          "sha256": "03554be86b4d60c64856fc09517852d09f09d5c3ca134f925bc61973fa9ae318"
+        },
+        {
+          "line": 196,
+          "end": 209,
+          "kind": "testWidgets",
+          "sha256": "aa550e544771a61963ee12c1b6a21c5a747451e38dcfa7716e1b0c6a583b4ebf"
+        }
+      ],
+      "after": [
+        {
+          "line": 38,
+          "end": 55,
+          "kind": "testWidgets",
+          "sha256": "24fef53892d4071caca7b08d7dbdd6231ece5d2c17e53c24e298127bdd14dddc"
+        },
+        {
+          "line": 56,
+          "end": 93,
+          "kind": "testWidgets",
+          "sha256": "53e64daee067e8a881a3be269c118a59a2862859980ec6790bf2503d0d7a48f8"
+        },
+        {
+          "line": 95,
+          "end": 141,
+          "kind": "testWidgets",
+          "sha256": "14c0e3f9da34239e2fc6df421343ccfa9c9b26421c7ea934973cd2ed96655abf"
+        },
+        {
+          "line": 143,
+          "end": 171,
+          "kind": "testWidgets",
+          "sha256": "ab537aba51818f70af0f5f25b5d4f6c6068f46cb4aa561cd8b84c59022fcefea"
+        },
+        {
+          "line": 172,
+          "end": 195,
+          "kind": "testWidgets",
+          "sha256": "03554be86b4d60c64856fc09517852d09f09d5c3ca134f925bc61973fa9ae318"
+        },
+        {
+          "line": 196,
+          "end": 209,
+          "kind": "testWidgets",
+          "sha256": "aa550e544771a61963ee12c1b6a21c5a747451e38dcfa7716e1b0c6a583b4ebf"
+        }
+      ]
+    },
+    "edit_photos_screen_test.dart": {
+      "declarations_before": 6,
+      "declarations_after": 6,
+      "exact_declaration_multiset": true,
+      "original_byte_identical": true,
+      "before": [
+        {
+          "line": 34,
+          "end": 93,
+          "kind": "testWidgets",
+          "sha256": "edbd6e5a1605e45eaf91f91f9fbfc09e117f6cff71b432a287cf6bad18eb2a8d"
+        },
+        {
+          "line": 95,
+          "end": 163,
+          "kind": "testWidgets",
+          "sha256": "5f442807e212cae45f92e1350bd18c2eab7e6552d5b5daedb9fa101d2613984c"
+        },
+        {
+          "line": 165,
+          "end": 186,
+          "kind": "testWidgets",
+          "sha256": "321f032707ff23fd8f4ebc3d6804d4b1e51c40066d501f407bb3c3cea7c2e521"
+        },
+        {
+          "line": 188,
+          "end": 228,
+          "kind": "testWidgets",
+          "sha256": "38203281d814465376f7c6b57a68e4d0460f0f05a1138c01e63d1a958b511059"
+        },
+        {
+          "line": 230,
+          "end": 262,
+          "kind": "testWidgets",
+          "sha256": "0281504ba0dd1a96ab28245ce52966c685437efae347e626123a212b5413cf7c"
+        },
+        {
+          "line": 264,
+          "end": 281,
+          "kind": "testWidgets",
+          "sha256": "856572392c8a984e9d1f0bf74b2b06cdb7397b2e4ff129ba16d46dc65b4cc5e3"
+        }
+      ],
+      "after": [
+        {
+          "line": 34,
+          "end": 93,
+          "kind": "testWidgets",
+          "sha256": "edbd6e5a1605e45eaf91f91f9fbfc09e117f6cff71b432a287cf6bad18eb2a8d"
+        },
+        {
+          "line": 95,
+          "end": 163,
+          "kind": "testWidgets",
+          "sha256": "5f442807e212cae45f92e1350bd18c2eab7e6552d5b5daedb9fa101d2613984c"
+        },
+        {
+          "line": 165,
+          "end": 186,
+          "kind": "testWidgets",
+          "sha256": "321f032707ff23fd8f4ebc3d6804d4b1e51c40066d501f407bb3c3cea7c2e521"
+        },
+        {
+          "line": 188,
+          "end": 228,
+          "kind": "testWidgets",
+          "sha256": "38203281d814465376f7c6b57a68e4d0460f0f05a1138c01e63d1a958b511059"
+        },
+        {
+          "line": 230,
+          "end": 262,
+          "kind": "testWidgets",
+          "sha256": "0281504ba0dd1a96ab28245ce52966c685437efae347e626123a212b5413cf7c"
+        },
+        {
+          "line": 264,
+          "end": 281,
+          "kind": "testWidgets",
+          "sha256": "856572392c8a984e9d1f0bf74b2b06cdb7397b2e4ff129ba16d46dc65b4cc5e3"
+        }
+      ]
+    }
+  },
+  "settings_hook_sha256": "439e3dd4f80b6f13122a950530def989ab8636214154116d324bd61a44026175",
+  "capture_only": {
+    "unregistered_cases": 4,
+    "declarations": 2,
+    "flags": "unchanged false; no generation enabled"
+  }
+}
