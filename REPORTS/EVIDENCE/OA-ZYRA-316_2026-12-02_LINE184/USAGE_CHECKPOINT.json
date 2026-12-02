@@ -1,0 +1,96 @@
+{
+  "root_id": "01a237b9-cadd-7c80-a50b-423930e329da",
+  "sessions": [
+    {
+      "session_id": "01a237b9-cadd-7c80-a50b-423930e329da",
+      "source": "vscode",
+      "count_only": {
+        "timestamp": "2026-12-02T17:27:02.501Z",
+        "total_token_usage": {
+          "input_tokens": 9421932,
+          "cached_input_tokens": 9192064,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 39649,
+          "reasoning_output_tokens": 17530,
+          "total_tokens": 9461581
+        }
+      }
+    },
+    {
+      "session_id": "01a237ba-454c-7341-8c61-bb4397282d6a",
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a237b9-cadd-7c80-a50b-423930e329da",
+            "depth": 1,
+            "agent_path": "/root/case_review_a",
+            "agent_nickname": "Averroes",
+            "agent_role": null
+          }
+        }
+      },
+      "count_only": {
+        "timestamp": "2026-12-02T17:20:20.887Z",
+        "total_token_usage": {
+          "input_tokens": 4497917,
+          "cached_input_tokens": 4275072,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 19112,
+          "reasoning_output_tokens": 4682,
+          "total_tokens": 4517029
+        }
+      }
+    },
+    {
+      "session_id": "01a237ba-e8b4-7b61-b0ce-9b40d5ddf12b",
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a237b9-cadd-7c80-a50b-423930e329da",
+            "depth": 1,
+            "agent_path": "/root/ci_baseline_review",
+            "agent_nickname": "Planck",
+            "agent_role": null
+          }
+        }
+      },
+      "count_only": {
+        "timestamp": "2026-12-02T17:26:45.239Z",
+        "total_token_usage": {
+          "input_tokens": 5628654,
+          "cached_input_tokens": 5591936,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 11715,
+          "reasoning_output_tokens": 2607,
+          "total_tokens": 5640369
+        }
+      }
+    },
+    {
+      "session_id": "01a237ba-5a9f-78e3-b7f8-f955275c04df",
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a237b9-cadd-7c80-a50b-423930e329da",
+            "depth": 1,
+            "agent_path": "/root/case_review_b",
+            "agent_nickname": "Pascal",
+            "agent_role": null
+          }
+        }
+      },
+      "count_only": {
+        "timestamp": "2026-12-02T17:12:34.233Z",
+        "total_token_usage": {
+          "input_tokens": 2093498,
+          "cached_input_tokens": 2020736,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 10439,
+          "reasoning_output_tokens": 2711,
+          "total_tokens": 2103937
+        }
+      }
+    }
+  ],
+  "note": "Actual count-only checkpoint; root and metadata-linked children only. Final turn adds usage."
+}

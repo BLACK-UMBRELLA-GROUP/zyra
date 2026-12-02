@@ -1,0 +1,29 @@
+{
+  "status": "PASS prepublication; fresh outgoing commit scan and post-push verification required before release",
+  "A": {
+    "content_scan": "0 findings; final scanner runs after evidence ledger and manifest finalization",
+    "initial_generated_hash_flags": 7,
+    "resolution": "All seven verified as computed SHA256 digests; evidence representation corrected; no scanner exception, guard change or secret value published",
+    "outgoing_precommit_findings": 0,
+    "required_final_outgoing_scan_before_push": true,
+    "redaction": true,
+    "precommit_outgoing_findings": 0
+  },
+  "B": {
+    "owned_evidence_initial": {
+      "files": 13,
+      "hits": 0
+    },
+    "working_queue_baseline": "1 inherited money flag at line169; owned row184 at line211 has0; mixed staged queue will not be published; compare unchanged flag after owner status edit",
+    "owned_evidence_final": {
+      "files": 24,
+      "hits": 0
+    },
+    "working_queue_after": "Same1inherited money flag at line169; checker output byte-identical before/after. Owned row211 has0; mixed staged queue excluded.",
+    "review_packet_editorial_flag": "Technical timing sentence reworded; no business data present"
+  },
+  "C": "none: no roadmap row completed",
+  "D": "none: no app version change",
+  "E": "neutral community wording, no member text change",
+  "F": "none: app behavior and run commands unchanged"
+}

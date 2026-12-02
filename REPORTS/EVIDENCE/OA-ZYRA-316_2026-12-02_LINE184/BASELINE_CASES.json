@@ -1,0 +1,1612 @@
+[
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "A to B to A during result read uses only A request authority",
+    "outcome": "success",
+    "line": 845,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "Guardian account switch during create never publishes the next account",
+    "outcome": "success",
+    "line": 825,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "Guardian failed publication retains a resumable checkpoint despite created row",
+    "outcome": "success",
+    "line": 806,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "Guardian role choice preserves a working back route",
+    "outcome": "success",
+    "line": 503,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "ZyraSignupRole.guardian cold-start reconstructs saved verification checkpoint",
+    "outcome": "success",
+    "line": 389,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "ZyraSignupRole.guardian old draft with existing profile resumes required surname",
+    "outcome": "success",
+    "line": 355,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "ZyraSignupRole.seeker cold-start reconstructs saved verification checkpoint",
+    "outcome": "success",
+    "line": 389,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "ZyraSignupRole.seeker old draft with existing profile resumes required surname",
+    "outcome": "success",
+    "line": 355,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "attachment retry preserves all saved photos and primary/order",
+    "outcome": "success",
+    "line": 684,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "changed actor after consent cannot reuse its result",
+    "outcome": "success",
+    "line": 925,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "changed actor after deletion cannot continue old screen",
+    "outcome": "success",
+    "line": 936,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "changed actor after result read throws instead of returning foreign state",
+    "outcome": "success",
+    "line": 946,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "consent A to B to A remains bound to A",
+    "outcome": "success",
+    "line": 911,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "consent and deletion use only the explicitly bound principal",
+    "outcome": "success",
+    "line": 892,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "different account cannot finalize or recover original draft",
+    "outcome": "success",
+    "line": 862,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "enabled IDV fuse cannot be skipped by a failed profile lookup",
+    "outcome": "skip",
+    "line": 545,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "failed draft read on an existing row cannot use cached member shell",
+    "outcome": "success",
+    "line": 536,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "failed marker erasure never grants account-ready continuation",
+    "outcome": "success",
+    "line": 636,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "failed state lookup cannot use a cached member shell",
+    "outcome": "success",
+    "line": 530,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "first-photo attachment never creates a seventh photo",
+    "outcome": "success",
+    "line": 713,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "first-photo insert failure keeps draft and pending retry marker",
+    "outcome": "success",
+    "line": 591,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "first-photo insert same-user ABA keeps recovery and never admits",
+    "outcome": "success",
+    "line": 733,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "first-photo readback failure keeps draft and pending retry marker",
+    "outcome": "success",
+    "line": 591,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "first-photo sign failure keeps draft and pending retry marker",
+    "outcome": "success",
+    "line": 591,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "first-photo sign same-user ABA keeps recovery and never admits",
+    "outcome": "success",
+    "line": 733,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "fresh pending result denies finalization despite former UI verified state",
+    "outcome": "success",
+    "line": 554,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "legacy missing draft resumes server verification, not page one",
+    "outcome": "success",
+    "line": 413,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "legacy verified asks honestly for never-saved details",
+    "outcome": "success",
+    "line": 423,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "mismatched actor cannot send bound read, consent or delete",
+    "outcome": "success",
+    "line": 957,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "no draft and no server attempt is genuine new setup",
+    "outcome": "success",
+    "line": 429,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "pending first-photo finalization survives sign-out with profile=false",
+    "outcome": "success",
+    "line": 656,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "pending first-photo finalization survives sign-out with profile=true",
+    "outcome": "success",
+    "line": 656,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "pending marker confirmation failure stops before profile creation",
+    "outcome": "success",
+    "line": 618,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "pending marker write failure stops before profile creation",
+    "outcome": "success",
+    "line": 618,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "personal Google signup exit cancel preserves its session and protected draft",
+    "outcome": "success",
+    "line": 434,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "personal Google signup exit confirms one local logout and clears only its draft",
+    "outcome": "success",
+    "line": 981,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "provider detection accepts app_metadata.provider without identities",
+    "outcome": "success",
+    "line": 334,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "provider detection accepts app_metadata.providers without identities",
+    "outcome": "success",
+    "line": 343,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "signup account exit never signs out a replacement principal",
+    "outcome": "success",
+    "line": 476,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "signup references reject capabilities, traversal, foreign owner/backend",
+    "outcome": "success",
+    "line": 759,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "stale picker guard cancels before processing or upload",
+    "outcome": "success",
+    "line": 796,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "verified Guardian confirms publication before clearing draft",
+    "outcome": "success",
+    "line": 872,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_signup_runtime_test.dart",
+    "name": "verified Seeker finalization confirms row before deleting exact draft",
+    "outcome": "success",
+    "line": 567,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "A to B to A during hydration still rejects the obsolete generation",
+    "outcome": "success",
+    "line": 488,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "a cached member role never rescues a switched-account failure",
+    "outcome": "success",
+    "line": 539,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "account change during /rest/v1/profiles cannot publish or return old state",
+    "outcome": "success",
+    "line": 463,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "account change during /rest/v1/rpc/ages_for_one cannot publish or return old state",
+    "outcome": "success",
+    "line": 463,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "account change during /rest/v1/rpc/zyra_my_onboarding_progress cannot publish or return old state",
+    "outcome": "success",
+    "line": 463,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "account change during /rest/v1/subscriptions cannot publish or return old state",
+    "outcome": "success",
+    "line": 463,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "configured ZyraApp first raster is styled Splash with normal motion",
+    "outcome": "success",
+    "line": 262,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "configured ZyraApp first raster is styled Splash with reduced motion",
+    "outcome": "success",
+    "line": 262,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "denied preview opens one error without a card or member traffic",
+    "outcome": "success",
+    "line": 556,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "failed Founder refresh cannot read a profile or reuse cached role",
+    "outcome": "success",
+    "line": 429,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "fresh Founder authorization resolves before any member request",
+    "outcome": "success",
+    "line": 417,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "hung profile read recovers and late response cannot hydrate the account",
+    "outcome": "success",
+    "line": 367,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "latched preview denies member routing after a personal sign-in",
+    "outcome": "success",
+    "line": 445,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "late background decisions cannot erase the next account’s choices",
+    "outcome": "success",
+    "line": 512,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "ordinary account still hydrates and opens its own member shell",
+    "outcome": "success",
+    "line": 407,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "ordinary service recovery Retry and reopening restore the same member shell",
+    "outcome": "success",
+    "line": 588,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_startup_routing_test.dart",
+    "name": "timed-out subscription response cannot later publish a paid plan",
+    "outcome": "success",
+    "line": 389,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "Founder can select a scenario then restore the loaded current view",
+    "outcome": "success",
+    "line": 468,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "What Changed remains the governed Updates projection capped at three",
+    "outcome": "success",
+    "line": 368,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "a notification-shaped decision does not become a domain action",
+    "outcome": "success",
+    "line": 331,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "action continuation is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "action ending is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "action familyReview is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "action guardianGate is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "action guardianRequest is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "action journeyRequest is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "action payment is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "action resumeRequest is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "all four evidence fields are required for personalised samples",
+    "outcome": "success",
+    "line": 258,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "all-Now scenario fits 320px with 130 percent text",
+    "outcome": "success",
+    "line": 1002,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "authority revocation closes a mounted fixture immediately",
+    "outcome": "success",
+    "line": 631,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "change ended is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "change guardianConnected is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "change introduction is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "change mainChanged is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "change paused is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "change resumed is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "change reviewCompleted is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "change stage is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "change started is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "default member receives the selected Quiet Index production view",
+    "outcome": "success",
+    "line": 431,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "domain card navigates to owner intent without inline decisions",
+    "outcome": "success",
+    "line": 891,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "editorial community is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "editorial feature is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "editorial journeyGuide is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "editorial maintenance is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "editorial newsletter is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "editorial preparation is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "editorial productUpdate is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "editorial supportedVersion is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "equal wording or date never invents a shared semantic identity",
+    "outcome": "success",
+    "line": 203,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "existing-source mode ignores poisoned fixture editorial and Insights",
+    "outcome": "success",
+    "line": 725,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "failed or loading Insights cannot display supplied personal samples or empty copy",
+    "outcome": "success",
+    "line": 830,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "general guidance is admitted distinctly without a personal claim",
+    "outcome": "success",
+    "line": 299,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight all is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight completedJourneys is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight deen is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight familyInvolvement is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight familyValues is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight generalGuide is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight helpfulReflections is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight pausedJourneys is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight personalisedGuide is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight reflectionTheme is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "insight repeatedStage is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "last-known rows remain visibly stale after failed refresh",
+    "outcome": "success",
+    "line": 797,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "movement preserves true, false and absent unread semantics",
+    "outcome": "success",
+    "line": 349,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "no-Main family state becomes a Now action, not a calm status",
+    "outcome": "success",
+    "line": 236,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "null-read-state movement gets neither read nor unread language",
+    "outcome": "success",
+    "line": 866,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "only confirmed all-clear uses the calm copy and omits section shells",
+    "outcome": "success",
+    "line": 760,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "ordinary connected or active state is not a permanent account snapshot",
+    "outcome": "success",
+    "line": 411,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "personalised sample explains all evidence and can hide/mute locally",
+    "outcome": "success",
+    "line": 926,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "quick check keeps its locked action label",
+    "outcome": "success",
+    "line": 160,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "read state cannot remove a genuinely unresolved domain action",
+    "outcome": "success",
+    "line": 312,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "real projection cannot populate editorial or production Insights",
+    "outcome": "success",
+    "line": 396,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "reflection clarity is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "reflection communication is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "reflection directCommunication is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "reflection expectations is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "reflection family is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "reflection familyEarlier is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "reflection locationEarlier is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "reflection moreTime is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "reflection pace is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "reflection sharedValues is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "release denies preview even with refreshed developer authority",
+    "outcome": "success",
+    "line": 558,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "revoking a fixture-first screen starts and completes the real loader",
+    "outcome": "success",
+    "line": 649,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "same explicit issue gets one highest-priority presentation",
+    "outcome": "success",
+    "line": 190,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "sample routes open only local destination preview, never owner callback",
+    "outcome": "success",
+    "line": 525,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "shared renderer guards fixtures explicitly in release",
+    "outcome": "success",
+    "line": 460,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "source failure stays visible and Retry invokes its callback",
+    "outcome": "success",
+    "line": 780,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "status grace is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "status invitationExpiry is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "status membershipEnding is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "status noGuardian is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "status paused is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "status trialEnding is selectable and renders its sample",
+    "outcome": "success",
+    "line": 1044,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "supplements cannot demote an existing unresolved obligation",
+    "outcome": "success",
+    "line": 216,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "the eight visible section names match the Founder brief exactly",
+    "outcome": "success",
+    "line": 147,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "unauthorized direct fixture and selection calls expose no samples",
+    "outcome": "success",
+    "line": 572,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "unauthorized leaf denies injected fixture and source content",
+    "outcome": "success",
+    "line": 600,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_supportive_dashboard_test.dart",
+    "name": "unknown updates and failed Guardian status never imply all-clear",
+    "outcome": "success",
+    "line": 810,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_truthful_failure_test.dart",
+    "name": "a successful decision retry leaves no confirmation snackbar",
+    "outcome": "success",
+    "line": 127,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_truthful_failure_test.dart",
+    "name": "decision failure is visible and a failed retry stays honest",
+    "outcome": "success",
+    "line": 58,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_truthful_failure_test.dart",
+    "name": "developer decision previews never paint a bottom snackbar",
+    "outcome": "success",
+    "line": 179,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_truthful_failure_test.dart",
+    "name": "family-answer failure tells the user to submit again",
+    "outcome": "success",
+    "line": 101,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_truthful_failure_test.dart",
+    "name": "truthful persistence boundary Pause maps named refusals and rethrows unknown failures",
+    "outcome": "success",
+    "line": 36,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_truthful_failure_test.dart",
+    "name": "truthful persistence boundary a duplicate is success only where the caller declares it",
+    "outcome": "success",
+    "line": 27,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_truthful_failure_test.dart",
+    "name": "truthful persistence boundary an exception is a failure, never success",
+    "outcome": "success",
+    "line": 19,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_truthful_failure_test.dart",
+    "name": "unknown Pause failure keeps confirmation open with an error",
+    "outcome": "success",
+    "line": 206,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "a genuine empty ledger succeeds with zero, unlike a failed read",
+    "outcome": "success",
+    "line": 355,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "a newer same-owner load supersedes an older snapshot",
+    "outcome": "success",
+    "line": 397,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "auth stream error is handled and withdraws route data",
+    "outcome": "success",
+    "line": 610,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "automatic_match permanently grants Standard without a repeat debit",
+    "outcome": "success",
+    "line": 117,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "covered full-product route rejects a retained read callback",
+    "outcome": "success",
+    "line": 645,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "failed ledger read remains unknown rather than none left",
+    "outcome": "success",
+    "line": 263,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "late Guardian, score and balance cannot publish to the next owner",
+    "outcome": "success",
+    "line": 559,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "late load cannot erase a confirmed permanent unlock",
+    "outcome": "success",
+    "line": 242,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "late score and balance cannot publish after route disposal",
+    "outcome": "success",
+    "line": 512,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "malformed ledger [{tier: paid_single, balance: -1}] is unknown, not zero",
+    "outcome": "success",
+    "line": 389,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "malformed ledger [{tier: paid_single, balance: 1.5}] is unknown, not zero",
+    "outcome": "success",
+    "line": 389,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "malformed ledger [{tier: paid_single, balance: 1}, {tier: paid_single, balance: 2}] is unknown, not zero",
+    "outcome": "success",
+    "line": 389,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "malformed ledger [{tier: paid_single, balance: 3}] is unknown, not zero",
+    "outcome": "success",
+    "line": 389,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "malformed ledger [{tier: unknown, balance: 3}] is unknown, not zero",
+    "outcome": "success",
+    "line": 389,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "malformed ledger null is unknown, not zero",
+    "outcome": "success",
+    "line": 389,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "ordinary sample ids cannot manufacture local access",
+    "outcome": "success",
+    "line": 199,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "paid_bundle permanently grants Standard without a repeat debit",
+    "outcome": "success",
+    "line": 117,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "paid_plus_bundle permanently grants Standard without a repeat debit",
+    "outcome": "success",
+    "line": 117,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "paid_plus_single permanently grants Standard without a repeat debit",
+    "outcome": "success",
+    "line": 117,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "paid_single permanently grants Standard without a repeat debit",
+    "outcome": "success",
+    "line": 117,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "permanent historical access is preserved without a new debit, full=false",
+    "outcome": "success",
+    "line": 442,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "permanent historical access is preserved without a new debit, full=true",
+    "outcome": "success",
+    "line": 442,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "retained route withdraws old results on owner change",
+    "outcome": "success",
+    "line": 695,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "same-owner generation reset rejects a late balance",
+    "outcome": "success",
+    "line": 421,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "same-target in-flight attempts issue one RPC",
+    "outcome": "success",
+    "line": 224,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "server Plus hold is an explicit unavailable outcome",
+    "outcome": "success",
+    "line": 141,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "signed-out UUID cannot manufacture a live success",
+    "outcome": "success",
+    "line": 212,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "transport loss requires recovery and never retries the debit",
+    "outcome": "success",
+    "line": 176,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "uncertain acknowledgement {status: not_a_known_ack} requires read-only recovery",
+    "outcome": "success",
+    "line": 156,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "uncertain acknowledgement {status: recovery_required, charged: false} requires read-only recovery",
+    "outcome": "success",
+    "line": 156,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_recovery_test.dart",
+    "name": "uncertain acknowledgement {} requires read-only recovery",
+    "outcome": "success",
+    "line": 156,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "Journey flag and five credits are not numeric-read authority",
+    "outcome": "success",
+    "line": 297,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "Q115 Profiles retry shows readiness and keeps Guardian text legible",
+    "outcome": "success",
+    "line": 358,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "Q116 paid result check saves an unset sect light only after a tap and Done",
+    "outcome": "success",
+    "line": 358,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "Q116 unavailable paid result has no score, bands or spend",
+    "outcome": "success",
+    "line": 632,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "Q245 actual member Compatibility masks Guardian for failure identity",
+    "outcome": "success",
+    "line": 358,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "Q245 actual member Compatibility masks Guardian for late generation identity",
+    "outcome": "success",
+    "line": 358,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "Q245 actual member Compatibility masks Guardian for late owner identity",
+    "outcome": "success",
+    "line": 358,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "Q245 actual member Compatibility masks Guardian for retry_required identity",
+    "outcome": "success",
+    "line": 358,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "Q245 actual member Compatibility masks Guardian for unknown identity",
+    "outcome": "success",
+    "line": 358,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "candidate UUID comparison accepts matching normalized case",
+    "outcome": "success",
+    "line": 216,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "late numeric response is withdrawn after ABA change",
+    "outcome": "success",
+    "line": 241,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "late numeric response is withdrawn after epoch restored change",
+    "outcome": "success",
+    "line": 241,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "late numeric response is withdrawn after generation change",
+    "outcome": "success",
+    "line": 241,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "late numeric response is withdrawn after owner change",
+    "outcome": "success",
+    "line": 241,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "malformed numeric result [] is withheld",
+    "outcome": "success",
+    "line": 198,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004502, score: 77}] is withheld",
+    "outcome": "success",
+    "line": 198,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: -1}] is withheld",
+    "outcome": "success",
+    "line": 198,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: 101}] is withheld",
+    "outcome": "success",
+    "line": 198,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: 77}, {candidate_id: 00000000-0000-4000-8000-000000004503, score: 88}] is withheld",
+    "outcome": "success",
+    "line": 198,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: 77}] is withheld",
+    "outcome": "success",
+    "line": 198,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "malformed numeric result [{candidate_id: 77, score: 77}] is withheld",
+    "outcome": "success",
+    "line": 198,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "malformed numeric result [{candidate_id: not-a-uuid, score: 77}] is withheld",
+    "outcome": "success",
+    "line": 198,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "malformed numeric result [{candidate_id: null, score: 77}] is withheld",
+    "outcome": "success",
+    "line": 198,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "malformed numeric result [{score: 77}] is withheld",
+    "outcome": "success",
+    "line": 198,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "paid grant loads when initial full-cache hydration is absent",
+    "outcome": "success",
+    "line": 317,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "paid result checks both owner lists and rereads its saved score",
+    "outcome": "success",
+    "line": 358,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "paid_bundle ownership is checked before the numeric endpoint",
+    "outcome": "success",
+    "line": 145,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "paid_plus_bundle ownership is checked before the numeric endpoint",
+    "outcome": "success",
+    "line": 145,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "paid_single ownership is checked before the numeric endpoint",
+    "outcome": "success",
+    "line": 145,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "sample and signed-out callers request no numeric data",
+    "outcome": "success",
+    "line": 288,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "unknown grant can be checked using existing read-only recovery",
+    "outcome": "success",
+    "line": 678,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "unknown ownership never requests a numeric score",
+    "outcome": "success",
+    "line": 137,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_unlock_score_disclosure_test.dart",
+    "name": "unowned target never requests a numeric score",
+    "outcome": "success",
+    "line": 130,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "Guardian membership header is gold",
+    "outcome": "success",
+    "line": 122,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "Seeker membership header is gold",
+    "outcome": "success",
+    "line": 122,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "a bundled test font alias retains the canonical wordmark colour",
+    "outcome": "success",
+    "line": 63,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "offline recovery retains the gold wordmark",
+    "outcome": "success",
+    "line": 80,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "ordinary headings and reading text keep their existing colours",
+    "outcome": "success",
+    "line": 71,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "page recovery retains the gold wordmark",
+    "outcome": "success",
+    "line": 80,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "previewAccess recovery retains the gold wordmark",
+    "outcome": "success",
+    "line": 80,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "production wordmark defaults to the approved splash gold",
+    "outcome": "success",
+    "line": 34,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "production wordmark preserves deliberate colour overrides",
+    "outcome": "success",
+    "line": 49,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "serviceUnavailable recovery retains the gold wordmark",
+    "outcome": "success",
+    "line": 80,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "sessionExpired recovery retains the gold wordmark",
+    "outcome": "success",
+    "line": 80,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "test-stub wordmark defaults to the approved splash gold",
+    "outcome": "success",
+    "line": 34,
+    "skipReason": null
+  },
+  {
+    "file": "test/zyra_wordmark_colour_test.dart",
+    "name": "test-stub wordmark preserves deliberate colour overrides",
+    "outcome": "success",
+    "line": 49,
+    "skipReason": null
+  }
+]

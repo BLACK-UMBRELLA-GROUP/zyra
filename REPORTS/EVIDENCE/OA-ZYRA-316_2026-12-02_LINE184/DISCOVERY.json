@@ -1,0 +1,18 @@
+{
+  "changed_source_files": [],
+  "manifests_shards_scope_test_support_workflows_touched": [],
+  "new_siblings": [],
+  "same_scope": true,
+  "existing_reference": "SOURCE/README.md names startup original; support catalog names a library, no slice case list requiring edits; all unchanged",
+  "manual_full_required": true,
+  "reason": "line184 is mandatory sixth-slice checkpoint under live corrected CI rule",
+  "S44": "No new whole-app local gate, skip, capture generation or workflow code",
+  "side_effect_review": "All7 named tests read-only with opt-in absent; startup _rootRaster writes only inside ZYRA_LINE151_CAPTURE guard; real compact raster assertions still execute in memory",
+  "T16_unrelated_panel_test_not_run": true,
+  "capture_environment_presence": {
+    "ZYRA_LINE151_CAPTURE": false,
+    "DART_DEFINES": false,
+    "FLUTTER_TEST_ARGS": false
+  },
+  "test_command_no_capture_defines": true
+}

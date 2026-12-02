@@ -1,0 +1,1713 @@
+{
+  "basis": "Current exact source, mounted/asserted dependencies, live brief rules3/10/11; Q254/Q261/Q262",
+  "files": [
+    {
+      "file": "SOURCE/test/zyra_signup_runtime_test.dart",
+      "sha256_before": "391e43645279aee4544b24b45b8a6f52d83ddb7c195dfbc5decd38dc51cec8d0",
+      "sha256_after": "391e43645279aee4544b24b45b8a6f52d83ddb7c195dfbc5decd38dc51cec8d0",
+      "declarations_before": 36,
+      "declarations_after": 36,
+      "runtime_cases": 43,
+      "categories": {
+        "PLANNED": 34,
+        "OLD ONLY": 4,
+        "MIXED": 5
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "moved_cases": 0,
+      "cases": [
+        {
+          "line": 334,
+          "name": "provider detection accepts app_metadata.provider without identities",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 343,
+          "name": "provider detection accepts app_metadata.providers without identities",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 355,
+          "name": "ZyraSignupRole.seeker old draft with existing profile resumes required surname",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 355,
+          "name": "ZyraSignupRole.guardian old draft with existing profile resumes required surname",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 389,
+          "name": "ZyraSignupRole.seeker cold-start reconstructs saved verification checkpoint",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 389,
+          "name": "ZyraSignupRole.guardian cold-start reconstructs saved verification checkpoint",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 413,
+          "name": "legacy missing draft resumes server verification, not page one",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 423,
+          "name": "legacy verified asks honestly for never-saved details",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 429,
+          "name": "no draft and no server attempt is genuine new setup",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 434,
+          "name": "personal Google signup exit cancel preserves its session and protected draft",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 476,
+          "name": "signup account exit never signs out a replacement principal",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 503,
+          "name": "Guardian role choice preserves a working back route",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 530,
+          "name": "failed state lookup cannot use a cached member shell",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 536,
+          "name": "failed draft read on an existing row cannot use cached member shell",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 545,
+          "name": "enabled IDV fuse cannot be skipped by a failed profile lookup",
+          "category": "PLANNED",
+          "existing_skip": true
+        },
+        {
+          "line": 554,
+          "name": "fresh pending result denies finalization despite former UI verified state",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 567,
+          "name": "verified Seeker finalization confirms row before deleting exact draft",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 591,
+          "name": "first-photo sign failure keeps draft and pending retry marker",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 591,
+          "name": "first-photo insert failure keeps draft and pending retry marker",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 591,
+          "name": "first-photo readback failure keeps draft and pending retry marker",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 618,
+          "name": "pending marker write failure stops before profile creation",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 618,
+          "name": "pending marker confirmation failure stops before profile creation",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 636,
+          "name": "failed marker erasure never grants account-ready continuation",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 656,
+          "name": "pending first-photo finalization survives sign-out with profile=false",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 656,
+          "name": "pending first-photo finalization survives sign-out with profile=true",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 684,
+          "name": "attachment retry preserves all saved photos and primary/order",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 713,
+          "name": "first-photo attachment never creates a seventh photo",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 733,
+          "name": "first-photo sign same-user ABA keeps recovery and never admits",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 733,
+          "name": "first-photo insert same-user ABA keeps recovery and never admits",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 759,
+          "name": "signup references reject capabilities, traversal, foreign owner/backend",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 796,
+          "name": "stale picker guard cancels before processing or upload",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 806,
+          "name": "Guardian failed publication retains a resumable checkpoint despite created row",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 825,
+          "name": "Guardian account switch during create never publishes the next account",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 845,
+          "name": "A to B to A during result read uses only A request authority",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 862,
+          "name": "different account cannot finalize or recover original draft",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 872,
+          "name": "verified Guardian confirms publication before clearing draft",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 892,
+          "name": "consent and deletion use only the explicitly bound principal",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 911,
+          "name": "consent A to B to A remains bound to A",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 925,
+          "name": "changed actor after consent cannot reuse its result",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 936,
+          "name": "changed actor after deletion cannot continue old screen",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 946,
+          "name": "changed actor after result read throws instead of returning foreign state",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 957,
+          "name": "mismatched actor cannot send bound read, consent or delete",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 981,
+          "name": "personal Google signup exit confirms one local logout and clears only its draft",
+          "category": "PLANNED",
+          "existing_skip": false
+        }
+      ],
+      "fixture_and_dependency_review": {
+        "old_libraries": {
+          "GuardianOnboardingOverviewScreen": "screens/onboarding/account_path_overview_screen.dart:690",
+          "OnboardingFlow": "screens/onboarding/onboarding_flow.dart:45",
+          "WaliOnboardingFlow": "screens/wali/wali_onboarding_flow.dart:53"
+        },
+        "private_fixture_names": [
+          "_a",
+          "_b",
+          "_token",
+          "_sessionWithMetadata",
+          "_session",
+          "_Store",
+          "_draft"
+        ],
+        "main_local_shared_names": [
+          "store",
+          "repository",
+          "profile",
+          "result",
+          "profileFails",
+          "stateFails",
+          "publishSucceeds",
+          "creates",
+          "publications",
+          "photoRows",
+          "photoInsertFails",
+          "photoSignFails",
+          "photoReadbackMissing",
+          "duringPhotoSign",
+          "duringPhotoInsert",
+          "duringCreate",
+          "duringState",
+          "duringConsent",
+          "duringDelete",
+          "authorities",
+          "authLogoutScopes",
+          "googleSignOuts",
+          "state",
+          "installRepository"
+        ],
+        "hooks": {
+          "setUpAll": 158,
+          "tearDownAll": 286,
+          "setUp": 288,
+          "tearDown": 325
+        },
+        "mixed_rationale": {
+          "503": "ENTRY RoleSelectionScreen is asserted before and after the old GuardianOnboardingOverviewScreen route, with real back navigation. One route lifetime regression.",
+          "636": "Direct retained finalize result and repository pending/read state assertions precede old OnboardingFlow recovery fields, one recovery chain.",
+          "656": "Retained repository signOut and account-bound pending/draft/membership state assertions with old OnboardingFlow resumed fields; one account round trip.",
+          "806": "Retained finalize failure, publication count and saved draft recovery together with WaliOnboardingFlow initialDraft."
+        },
+        "old_rationale": "The two role-parameterized declarations assert the old OnboardingFlow/WaliOnboardingFlow initial draft and verification props; repository and mock state arrange and guard that route, not a separate planned UI assertion.",
+        "kept_rationale": "All remaining cases assert retained ENTRY/auth/router/draft/IDV/photo services, RoleSelectionScreen or WelcomeScreen; InitialIdentityCheckScreen import already points to dev/zyra_planned_identity_verification_screen.dart.",
+        "existing_skips": [
+          {
+            "line": 545,
+            "condition": "!const bool.fromEnvironment('ZYRA_IDV_ENFORCE_EXISTING_ACCOUNTS')",
+            "ordinary_skipped_cases": 1
+          }
+        ]
+      }
+    },
+    {
+      "file": "SOURCE/test/zyra_startup_routing_test.dart",
+      "sha256_before": "e9bacfadc11d8613dcecf0f90bd9ee9dc1a61fc0042400d8e1d92b1bfdb63a1b",
+      "sha256_after": "e9bacfadc11d8613dcecf0f90bd9ee9dc1a61fc0042400d8e1d92b1bfdb63a1b",
+      "declarations_before": 13,
+      "declarations_after": 13,
+      "runtime_cases": 17,
+      "categories": {
+        "PLANNED": 10,
+        "OLD ONLY": 0,
+        "MIXED": 7
+      },
+      "disposition": "LEFT WHOLE - MIXED",
+      "moved_cases": 0,
+      "cases": [
+        {
+          "line": 262,
+          "name": "configured ZyraApp first raster is styled Splash with normal motion",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 262,
+          "name": "configured ZyraApp first raster is styled Splash with reduced motion",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 367,
+          "name": "hung profile read recovers and late response cannot hydrate the account",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 389,
+          "name": "timed-out subscription response cannot later publish a paid plan",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 407,
+          "name": "ordinary account still hydrates and opens its own member shell",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 417,
+          "name": "fresh Founder authorization resolves before any member request",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 429,
+          "name": "failed Founder refresh cannot read a profile or reuse cached role",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 445,
+          "name": "latched preview denies member routing after a personal sign-in",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 463,
+          "name": "account change during /rest/v1/profiles cannot publish or return old state",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 463,
+          "name": "account change during /rest/v1/rpc/ages_for_one cannot publish or return old state",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 463,
+          "name": "account change during /rest/v1/subscriptions cannot publish or return old state",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 463,
+          "name": "account change during /rest/v1/rpc/zyra_my_onboarding_progress cannot publish or return old state",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 488,
+          "name": "A to B to A during hydration still rejects the obsolete generation",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 512,
+          "name": "late background decisions cannot erase the next account’s choices",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 539,
+          "name": "a cached member role never rescues a switched-account failure",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 556,
+          "name": "denied preview opens one error without a card or member traffic",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 588,
+          "name": "ordinary service recovery Retry and reopening restore the same member shell",
+          "category": "MIXED",
+          "existing_skip": false
+        }
+      ],
+      "fixture_and_dependency_review": {
+        "old_libraries": {
+          "HomeShell": "screens/home/home_shell.dart:83"
+        },
+        "private_fixture_names": [
+          "_a",
+          "_b",
+          "_founder",
+          "_capture",
+          "_output",
+          "_rootBoundary",
+          "_rootRaster",
+          "_expectStyledSplash",
+          "_session",
+          "_settlePreview",
+          "_disposePreviewAndDrain"
+        ],
+        "main_local_shared_names": [
+          "requests",
+          "beforeResponse",
+          "refreshFails",
+          "profileFails"
+        ],
+        "hooks": {
+          "setUpAll": 152,
+          "setUp": 223,
+          "tearDown": 249,
+          "tearDownAll": 259
+        },
+        "mixed_rationale": {
+          "262": "Configured ZyraApp first/arrival raster and real retained Splash progress, inactive pixel cover and lifecycle assertions interleave with ordinary HomeShell arrival and same-shell resume. Two runtime modes.",
+          "556": "One regression for denied Founder AuthGate: retained error/authorization denied plus no Founder card, no old HomeShell and no member HTTP traffic. The absence/traffic outcome belongs to one denied resolution; preserve whole.",
+          "389": "Retained timeout behavior independently ensures AppState.plan stays basic after a late subscription response, together with HomeShell route outcome. One delayed-response regression.",
+          "407": "Retained ZyraSessionRouter independently hydrates AppState name/gender and cached role, together with old HomeShell route. Keep one ordinary account-routing regression.",
+          "512": "Retained account/state ownership: late background decisions cannot erase replacement account saved choices; the old HomeShell route starts that background read. Preserve one old/new account lifetime.",
+          "588": "Retained AuthGate/ZyraFullScreenError service-unavailable recovery, fresh owner-bound read count and no DeveloperAccessScreen, together with restored/reopened HomeShell. One ordinary Retry regression, separate from556 denied-Founder regression."
+        },
+        "kept_rationale": "Other cases exercise retained session router/authorization/account generation rejection with no old widget assertion. MAIN hook establishes synthetic intercepted account and authorizer for all cases.",
+        "existing_skips": [],
+        "side_effects": "_rootRaster returns raw RGBA in memory. Its only write File(...launch_store...) is guarded by _capture = bool.fromEnvironment(ZYRA_LINE151_CAPTURE), lines39,56-60. Leave opt-in absent."
+      }
+    },
+    {
+      "file": "SOURCE/test/zyra_supportive_dashboard_test.dart",
+      "sha256_before": "9c86a304e97655eef8aa4a87a6429c2f96ba9ff92734bf21ce39748c078156b2",
+      "sha256_after": "9c86a304e97655eef8aa4a87a6429c2f96ba9ff92734bf21ce39748c078156b2",
+      "declarations_before": 34,
+      "declarations_after": 34,
+      "runtime_cases": 85,
+      "categories": {
+        "PLANNED": 16,
+        "OLD ONLY": 17,
+        "MIXED": 52
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "moved_cases": 0,
+      "cases": [
+        {
+          "line": 147,
+          "name": "the eight visible section names match the Founder brief exactly",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 160,
+          "name": "quick check keeps its locked action label",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 190,
+          "name": "same explicit issue gets one highest-priority presentation",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 203,
+          "name": "equal wording or date never invents a shared semantic identity",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 216,
+          "name": "supplements cannot demote an existing unresolved obligation",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 236,
+          "name": "no-Main family state becomes a Now action, not a calm status",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 258,
+          "name": "all four evidence fields are required for personalised samples",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 299,
+          "name": "general guidance is admitted distinctly without a personal claim",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 312,
+          "name": "read state cannot remove a genuinely unresolved domain action",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 331,
+          "name": "a notification-shaped decision does not become a domain action",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 349,
+          "name": "movement preserves true, false and absent unread semantics",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 368,
+          "name": "What Changed remains the governed Updates projection capped at three",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 396,
+          "name": "real projection cannot populate editorial or production Insights",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 411,
+          "name": "ordinary connected or active state is not a permanent account snapshot",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 431,
+          "name": "default member receives the selected Quiet Index production view",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 460,
+          "name": "shared renderer guards fixtures explicitly in release",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 468,
+          "name": "Founder can select a scenario then restore the loaded current view",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 525,
+          "name": "sample routes open only local destination preview, never owner callback",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 558,
+          "name": "release denies preview even with refreshed developer authority",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 572,
+          "name": "unauthorized direct fixture and selection calls expose no samples",
+          "category": "PLANNED",
+          "existing_skip": false
+        },
+        {
+          "line": 600,
+          "name": "unauthorized leaf denies injected fixture and source content",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 631,
+          "name": "authority revocation closes a mounted fixture immediately",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 649,
+          "name": "revoking a fixture-first screen starts and completes the real loader",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 725,
+          "name": "existing-source mode ignores poisoned fixture editorial and Insights",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 760,
+          "name": "only confirmed all-clear uses the calm copy and omits section shells",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 780,
+          "name": "source failure stays visible and Retry invokes its callback",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 797,
+          "name": "last-known rows remain visibly stale after failed refresh",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 810,
+          "name": "unknown updates and failed Guardian status never imply all-clear",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 830,
+          "name": "failed or loading Insights cannot display supplied personal samples or empty copy",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 866,
+          "name": "null-read-state movement gets neither read nor unread language",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 891,
+          "name": "domain card navigates to owner intent without inline decisions",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 926,
+          "name": "personalised sample explains all evidence and can hide/mute locally",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 1002,
+          "name": "all-Now scenario fits 320px with 130 percent text",
+          "category": "OLD ONLY",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "action guardianRequest is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "action journeyRequest is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "action continuation is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "action resumeRequest is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "action ending is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "action familyReview is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "action guardianGate is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "action payment is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "status noGuardian is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "status paused is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "status trialEnding is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "status grace is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "status membershipEnding is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "status invitationExpiry is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "change started is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "change paused is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "change resumed is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "change ended is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "change stage is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "change guardianConnected is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "change mainChanged is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "change reviewCompleted is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "change introduction is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "editorial productUpdate is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "editorial feature is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "editorial newsletter is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "editorial journeyGuide is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "editorial preparation is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "editorial community is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "editorial maintenance is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "editorial supportedVersion is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight all is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight familyValues is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight deen is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight helpfulReflections is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight familyInvolvement is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight completedJourneys is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight pausedJourneys is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight repeatedStage is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight reflectionTheme is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight personalisedGuide is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "insight generalGuide is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "reflection communication is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "reflection sharedValues is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "reflection family is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "reflection pace is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "reflection clarity is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "reflection locationEarlier is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "reflection familyEarlier is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "reflection expectations is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "reflection moreTime is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        },
+        {
+          "line": 1044,
+          "name": "reflection directCommunication is selectable and renders its sample",
+          "category": "MIXED",
+          "existing_skip": false
+        }
+      ],
+      "fixture_and_dependency_review": {
+        "old_libraries": {
+          "SeekerDashboardScreen": "screens/home/seeker_dashboard_screen.dart:35",
+          "ZyraQuietDashboard": "widgets/zyra_quiet_dashboard.dart:28"
+        },
+        "private_fixture_names": [
+          "_clock",
+          "_evidence",
+          "_snapshot",
+          "_resolve",
+          "_project",
+          "_signal",
+          "_dashboard",
+          "_pumpFixture"
+        ],
+        "main_local_shared_names": [
+          "preview",
+          "options"
+        ],
+        "hooks": {
+          "setUpAll": 130,
+          "tearDownAll": 131,
+          "setUp": 133,
+          "tearDown": 141
+        },
+        "mixed_rationale": {
+          "1044": "One looped declaration asserts retained preview.enabled/useCurrentSources and merged supportive cards, then mounts old ZyraQuietDashboard via _pumpFixture and asserts rendered sample. 52 options from six current enum values; do not split this registration."
+        },
+        "old_rationale": "Widget cases mount SeekerDashboardScreen or ZyraQuietDashboard and assert that old renderer/controller behavior; supportive model/preview values are fixtures. The line460 source contract directly checks old ZyraQuietDashboard release guards. 468 scenario and 649 revoke tests read fixture title as reference, without separately asserting preview behavior.",
+        "kept_rationale": "First14 cases directly assert retained shared supportive models/projection behavior;558 asserts supportivePreviewAllowed,572 directly asserts retained preview selection/fixture refusal. Models remain shared and preview library stays kept tooling; no named old declaration moved into planned libraries.",
+        "existing_skips": [],
+        "enum_counts": {
+          "SupportiveActionExample": 8,
+          "SupportiveStatusExample": 6,
+          "SupportiveChangeExample": 9,
+          "SupportiveEditorialExample": 8,
+          "SupportiveInsightExample": 11,
+          "SupportiveReflectionTopic": 10
+        }
+      }
+    },
+    {
+      "file": "SOURCE/test/zyra_truthful_failure_test.dart",
+      "sha256_before": "04b97cb0a048a9cbf6f5b8cb450237db5f44d2a3c2c238cb77892251609601be",
+      "sha256_after": "04b97cb0a048a9cbf6f5b8cb450237db5f44d2a3c2c238cb77892251609601be",
+      "declarations_before": 8,
+      "declarations_after": 8,
+      "runtime_cases": 8,
+      "categories": {
+        "PLANNED": 3,
+        "OLD ONLY": 5,
+        "MIXED": 0
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE (main-local hooks; preserve exact registration and reset order)",
+      "moved_cases": 0,
+      "cases": [
+        {
+          "name": "truthful persistence boundary an exception is a failure, never success",
+          "declaration_line": 19,
+          "classification": "PLANNED",
+          "dependency": "Retained services/zyra_truthful_write.dart; first two runZyraTruthfulWrite, last runZyraPauseWrite with retained exception mapping."
+        },
+        {
+          "name": "truthful persistence boundary a duplicate is success only where the caller declares it",
+          "declaration_line": 27,
+          "classification": "PLANNED",
+          "dependency": "Retained services/zyra_truthful_write.dart; first two runZyraTruthfulWrite, last runZyraPauseWrite with retained exception mapping."
+        },
+        {
+          "name": "truthful persistence boundary Pause maps named refusals and rethrows unknown failures",
+          "declaration_line": 36,
+          "classification": "PLANNED",
+          "dependency": "Retained services/zyra_truthful_write.dart; first two runZyraTruthfulWrite, last runZyraPauseWrite with retained exception mapping."
+        },
+        {
+          "name": "decision failure is visible and a failed retry stays honest",
+          "declaration_line": 58,
+          "classification": "OLD ONLY",
+          "dependency": "showZyraDecisionWriteFailure in old widgets/zyra_write_feedback.dart R14"
+        },
+        {
+          "name": "family-answer failure tells the user to submit again",
+          "declaration_line": 101,
+          "classification": "OLD ONLY",
+          "dependency": "showZyraFamilyAnswersWriteFailure in old widgets/zyra_write_feedback.dart R14"
+        },
+        {
+          "name": "a successful decision retry leaves no confirmation snackbar",
+          "declaration_line": 127,
+          "classification": "OLD ONLY",
+          "dependency": "showZyraDecisionWriteFailure in old widgets/zyra_write_feedback.dart R14"
+        },
+        {
+          "name": "developer decision previews never paint a bottom snackbar",
+          "declaration_line": 179,
+          "classification": "OLD ONLY",
+          "dependency": "Old showZyraDecisionWriteFailure suppression path; developer authorization is setup only"
+        },
+        {
+          "name": "unknown Pause failure keeps confirmation open with an error",
+          "declaration_line": 206,
+          "classification": "OLD ONLY",
+          "dependency": "showZyraPauseFailureTestSurface in old screens/journey/journey_flow_screen.dart R09"
+        }
+      ],
+      "fixture_and_dependency_review": {
+        "shared_fixture_names": [
+          "main() setUp at15",
+          "main() tearDown at16"
+        ],
+        "notes": [
+          "No retained service case reads developer authorization. zyra_truthful_write.dart imports only flutter/foundation; its supplied callbacks and exception constructors do not read DeveloperAccess. Thus the hooks are behaviorally needed by old UI cases only. However both hooks currently execute around every retained case too. Moving hooks to a sibling removes inherited retained-case setup; copying them duplicates setup; sharing them requires a new helper relationship. Explicit owner constraint preserves setUp order and prohibits all three. Keep whole under answered main-local/shared-setup pattern, no new question.",
+          "Private _PausedLimit and _LegacyPlanRefusal serve retained Pause mapping case only and are not themselves a shared fixture blocker.",
+          "No planned E1-E6 replacement for the two old UI libraries."
+        ]
+      }
+    },
+    {
+      "file": "SOURCE/test/zyra_unlock_recovery_test.dart",
+      "sha256_before": "b2537168b4fbd65759ed4e183a79c11e27bfed0d6b2d48581efe1985d9cb4359",
+      "sha256_after": "b2537168b4fbd65759ed4e183a79c11e27bfed0d6b2d48581efe1985d9cb4359",
+      "declarations_before": 19,
+      "declarations_after": 19,
+      "runtime_cases": 31,
+      "categories": {
+        "PLANNED": 23,
+        "OLD ONLY": 6,
+        "MIXED": 2
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "moved_cases": 0,
+      "cases": [
+        {
+          "name": "paid_single permanently grants Standard without a repeat debit",
+          "declaration_line": 117,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService load/isUnlocked/unlock contract."
+        },
+        {
+          "name": "paid_bundle permanently grants Standard without a repeat debit",
+          "declaration_line": 117,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService load/isUnlocked/unlock contract."
+        },
+        {
+          "name": "automatic_match permanently grants Standard without a repeat debit",
+          "declaration_line": 117,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService load/isUnlocked/unlock contract."
+        },
+        {
+          "name": "paid_plus_single permanently grants Standard without a repeat debit",
+          "declaration_line": 117,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService load/isUnlocked/unlock contract."
+        },
+        {
+          "name": "paid_plus_bundle permanently grants Standard without a repeat debit",
+          "declaration_line": 117,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService load/isUnlocked/unlock contract."
+        },
+        {
+          "name": "server Plus hold is an explicit unavailable outcome",
+          "declaration_line": 141,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraUnlockService unlock outcome."
+        },
+        {
+          "name": "uncertain acknowledgement {status: recovery_required, charged: false} requires read-only recovery",
+          "declaration_line": 156,
+          "classification": "PLANNED",
+          "dependency": "Retained service unknown ACK/debit coalescing."
+        },
+        {
+          "name": "uncertain acknowledgement {status: not_a_known_ack} requires read-only recovery",
+          "declaration_line": 156,
+          "classification": "PLANNED",
+          "dependency": "Retained service unknown ACK/debit coalescing."
+        },
+        {
+          "name": "uncertain acknowledgement {} requires read-only recovery",
+          "declaration_line": 156,
+          "classification": "PLANNED",
+          "dependency": "Retained service unknown ACK/debit coalescing."
+        },
+        {
+          "name": "transport loss requires recovery and never retries the debit",
+          "declaration_line": 176,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService behavior."
+        },
+        {
+          "name": "ordinary sample ids cannot manufacture local access",
+          "declaration_line": 199,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService behavior."
+        },
+        {
+          "name": "signed-out UUID cannot manufacture a live success",
+          "declaration_line": 212,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService behavior."
+        },
+        {
+          "name": "same-target in-flight attempts issue one RPC",
+          "declaration_line": 224,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService behavior."
+        },
+        {
+          "name": "late load cannot erase a confirmed permanent unlock",
+          "declaration_line": 242,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService behavior."
+        },
+        {
+          "name": "failed ledger read remains unknown rather than none left",
+          "declaration_line": 263,
+          "classification": "OLD ONLY",
+          "dependency": "Mounts old ProfileUnlockScreen and invokes old ZyraGoldActionPill; fake ledger/RPC observations assert that route."
+        },
+        {
+          "name": "a genuine empty ledger succeeds with zero, unlike a failed read",
+          "declaration_line": 355,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService.readBalances."
+        },
+        {
+          "name": "malformed ledger null is unknown, not zero",
+          "declaration_line": 389,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService.readBalances."
+        },
+        {
+          "name": "malformed ledger [{tier: paid_single, balance: -1}] is unknown, not zero",
+          "declaration_line": 389,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService.readBalances."
+        },
+        {
+          "name": "malformed ledger [{tier: paid_single, balance: 1.5}] is unknown, not zero",
+          "declaration_line": 389,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService.readBalances."
+        },
+        {
+          "name": "malformed ledger [{tier: paid_single, balance: 3}] is unknown, not zero",
+          "declaration_line": 389,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService.readBalances."
+        },
+        {
+          "name": "malformed ledger [{tier: unknown, balance: 3}] is unknown, not zero",
+          "declaration_line": 389,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService.readBalances."
+        },
+        {
+          "name": "malformed ledger [{tier: paid_single, balance: 1}, {tier: paid_single, balance: 2}] is unknown, not zero",
+          "declaration_line": 389,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraUnlockService.readBalances."
+        },
+        {
+          "name": "a newer same-owner load supersedes an older snapshot",
+          "declaration_line": 397,
+          "classification": "PLANNED",
+          "dependency": "Direct retained service and account-generation behavior."
+        },
+        {
+          "name": "same-owner generation reset rejects a late balance",
+          "declaration_line": 421,
+          "classification": "PLANNED",
+          "dependency": "Direct retained service and account-generation behavior."
+        },
+        {
+          "name": "permanent historical access is preserved without a new debit, full=false",
+          "declaration_line": 442,
+          "classification": "MIXED",
+          "dependency": "One lifecycle mounts old ProfileUnlockScreen, asserts score/expiry UI and directly asserts retained ZyraUnlockService.isUnlocked/unlock before and after account switch."
+        },
+        {
+          "name": "permanent historical access is preserved without a new debit, full=true",
+          "declaration_line": 442,
+          "classification": "MIXED",
+          "dependency": "One lifecycle mounts old ProfileUnlockScreen, asserts score/expiry UI and directly asserts retained ZyraUnlockService.isUnlocked/unlock before and after account switch."
+        },
+        {
+          "name": "late score and balance cannot publish after route disposal",
+          "declaration_line": 512,
+          "classification": "OLD ONLY",
+          "dependency": "Asserts old ProfileUnlockScreen route rendering/lifetime; services/session and HTTP are fixture setup for route assertions."
+        },
+        {
+          "name": "late Guardian, score and balance cannot publish to the next owner",
+          "declaration_line": 559,
+          "classification": "OLD ONLY",
+          "dependency": "Asserts old ProfileUnlockScreen route rendering/lifetime; services/session and HTTP are fixture setup for route assertions."
+        },
+        {
+          "name": "auth stream error is handled and withdraws route data",
+          "declaration_line": 610,
+          "classification": "OLD ONLY",
+          "dependency": "Asserts old ProfileUnlockScreen route rendering/lifetime; services/session and HTTP are fixture setup for route assertions."
+        },
+        {
+          "name": "covered full-product route rejects a retained read callback",
+          "declaration_line": 645,
+          "classification": "OLD ONLY",
+          "dependency": "Asserts old ProfileUnlockScreen route rendering/lifetime; services/session and HTTP are fixture setup for route assertions."
+        },
+        {
+          "name": "retained route withdraws old results on owner change",
+          "declaration_line": 695,
+          "classification": "OLD ONLY",
+          "dependency": "Asserts old ProfileUnlockScreen route rendering/lifetime; services/session and HTTP are fixture setup for route assertions."
+        }
+      ],
+      "fixture_and_dependency_review": {
+        "shared_fixture_names": [
+          "_owner",
+          "_otherOwner",
+          "_target",
+          "_profile",
+          "_session",
+          "main(): responder, requests, responseRequest, json, defaults",
+          "main() setUpAll/tearDownAll/setUp/tearDown"
+        ],
+        "notes": [
+          "ProfileUnlockScreen and ZyraGoldActionPill remain old R12/R13 declarations, no E1-E6 replacement.",
+          "2 historical cases additionally rule3 inseparable mixed; same old route and retained grant state are checked across one owner-change lifecycle."
+        ]
+      }
+    },
+    {
+      "file": "SOURCE/test/zyra_unlock_score_disclosure_test.dart",
+      "sha256_before": "4cfa748acba35b7b49a6d833251374385d4adbf9b398646f3386c1d37e2d9460",
+      "sha256_after": "4cfa748acba35b7b49a6d833251374385d4adbf9b398646f3386c1d37e2d9460",
+      "declarations_before": 12,
+      "declarations_after": 12,
+      "runtime_cases": 33,
+      "categories": {
+        "PLANNED": 21,
+        "OLD ONLY": 3,
+        "MIXED": 9
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "moved_cases": 0,
+      "cases": [
+        {
+          "name": "unowned target never requests a numeric score",
+          "declaration_line": 130,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraDiscoveryService.fetchMyScoreFor."
+        },
+        {
+          "name": "unknown ownership never requests a numeric score",
+          "declaration_line": 137,
+          "classification": "PLANNED",
+          "dependency": "Direct retained ZyraDiscoveryService.fetchMyScoreFor."
+        },
+        {
+          "name": "paid_single ownership is checked before the numeric endpoint",
+          "declaration_line": 145,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery/unlock ownership gate."
+        },
+        {
+          "name": "paid_bundle ownership is checked before the numeric endpoint",
+          "declaration_line": 145,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery/unlock ownership gate."
+        },
+        {
+          "name": "paid_plus_bundle ownership is checked before the numeric endpoint",
+          "declaration_line": 145,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery/unlock ownership gate."
+        },
+        {
+          "name": "malformed numeric result [] is withheld",
+          "declaration_line": 198,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery result validation; first score 77 in second generated name is the string value."
+        },
+        {
+          "name": "malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: 77}] is withheld",
+          "declaration_line": 198,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery result validation; first score 77 in second generated name is the string value."
+        },
+        {
+          "name": "malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: -1}] is withheld",
+          "declaration_line": 198,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery result validation; first score 77 in second generated name is the string value."
+        },
+        {
+          "name": "malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: 101}] is withheld",
+          "declaration_line": 198,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery result validation; first score 77 in second generated name is the string value."
+        },
+        {
+          "name": "malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004503, score: 77}, {candidate_id: 00000000-0000-4000-8000-000000004503, score: 88}] is withheld",
+          "declaration_line": 198,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery result validation; first score 77 in second generated name is the string value."
+        },
+        {
+          "name": "malformed numeric result [{score: 77}] is withheld",
+          "declaration_line": 198,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery result validation; first score 77 in second generated name is the string value."
+        },
+        {
+          "name": "malformed numeric result [{candidate_id: null, score: 77}] is withheld",
+          "declaration_line": 198,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery result validation; first score 77 in second generated name is the string value."
+        },
+        {
+          "name": "malformed numeric result [{candidate_id: 77, score: 77}] is withheld",
+          "declaration_line": 198,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery result validation; first score 77 in second generated name is the string value."
+        },
+        {
+          "name": "malformed numeric result [{candidate_id: not-a-uuid, score: 77}] is withheld",
+          "declaration_line": 198,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery result validation; first score 77 in second generated name is the string value."
+        },
+        {
+          "name": "malformed numeric result [{candidate_id: 00000000-0000-4000-8000-000000004502, score: 77}] is withheld",
+          "declaration_line": 198,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery result validation; first score 77 in second generated name is the string value."
+        },
+        {
+          "name": "candidate UUID comparison accepts matching normalized case",
+          "declaration_line": 216,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery normalized UUID gate."
+        },
+        {
+          "name": "late numeric response is withdrawn after owner change",
+          "declaration_line": 241,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery/account/unlock lifetime contracts."
+        },
+        {
+          "name": "late numeric response is withdrawn after generation change",
+          "declaration_line": 241,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery/account/unlock lifetime contracts."
+        },
+        {
+          "name": "late numeric response is withdrawn after ABA change",
+          "declaration_line": 241,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery/account/unlock lifetime contracts."
+        },
+        {
+          "name": "late numeric response is withdrawn after epoch restored change",
+          "declaration_line": 241,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery/account/unlock lifetime contracts."
+        },
+        {
+          "name": "sample and signed-out callers request no numeric data",
+          "declaration_line": 288,
+          "classification": "PLANNED",
+          "dependency": "Direct retained discovery signed-out/sample gate."
+        },
+        {
+          "name": "Journey flag and five credits are not numeric-read authority",
+          "declaration_line": 297,
+          "classification": "OLD ONLY",
+          "dependency": "Mounts old ProfileUnlockScreen; asserts its score UI and lack of traffic."
+        },
+        {
+          "name": "paid grant loads when initial full-cache hydration is absent",
+          "declaration_line": 317,
+          "classification": "MIXED",
+          "dependency": "Mounts old ProfileUnlockScreen and directly asserts retained ZyraUnlockService.loaded false before and after route hydrate; intertwined cache/route contract."
+        },
+        {
+          "name": "paid result checks both owner lists and rereads its saved score",
+          "declaration_line": 358,
+          "classification": "MIXED",
+          "dependency": "main-local testPaidResult helper mounts old ProfileUnlockScreen/quick-check flow then asserts planned ZyraDraftCompatibilityPresentation and ZyraCompatibilityPortrait actual result, identity privacy and navigation."
+        },
+        {
+          "name": "Q115 Profiles retry shows readiness and keeps Guardian text legible",
+          "declaration_line": 358,
+          "classification": "MIXED",
+          "dependency": "main-local testPaidResult helper mounts old ProfileUnlockScreen/quick-check flow then asserts planned ZyraDraftCompatibilityPresentation and ZyraCompatibilityPortrait actual result, identity privacy and navigation."
+        },
+        {
+          "name": "Q245 actual member Compatibility masks Guardian for retry_required identity",
+          "declaration_line": 358,
+          "classification": "MIXED",
+          "dependency": "main-local testPaidResult helper mounts old ProfileUnlockScreen/quick-check flow then asserts planned ZyraDraftCompatibilityPresentation and ZyraCompatibilityPortrait actual result, identity privacy and navigation."
+        },
+        {
+          "name": "Q245 actual member Compatibility masks Guardian for unknown identity",
+          "declaration_line": 358,
+          "classification": "MIXED",
+          "dependency": "main-local testPaidResult helper mounts old ProfileUnlockScreen/quick-check flow then asserts planned ZyraDraftCompatibilityPresentation and ZyraCompatibilityPortrait actual result, identity privacy and navigation."
+        },
+        {
+          "name": "Q245 actual member Compatibility masks Guardian for failure identity",
+          "declaration_line": 358,
+          "classification": "MIXED",
+          "dependency": "main-local testPaidResult helper mounts old ProfileUnlockScreen/quick-check flow then asserts planned ZyraDraftCompatibilityPresentation and ZyraCompatibilityPortrait actual result, identity privacy and navigation."
+        },
+        {
+          "name": "Q245 actual member Compatibility masks Guardian for late generation identity",
+          "declaration_line": 358,
+          "classification": "MIXED",
+          "dependency": "main-local testPaidResult helper mounts old ProfileUnlockScreen/quick-check flow then asserts planned ZyraDraftCompatibilityPresentation and ZyraCompatibilityPortrait actual result, identity privacy and navigation."
+        },
+        {
+          "name": "Q245 actual member Compatibility masks Guardian for late owner identity",
+          "declaration_line": 358,
+          "classification": "MIXED",
+          "dependency": "main-local testPaidResult helper mounts old ProfileUnlockScreen/quick-check flow then asserts planned ZyraDraftCompatibilityPresentation and ZyraCompatibilityPortrait actual result, identity privacy and navigation."
+        },
+        {
+          "name": "Q116 paid result check saves an unset sect light only after a tap and Done",
+          "declaration_line": 358,
+          "classification": "MIXED",
+          "dependency": "main-local testPaidResult helper mounts old ProfileUnlockScreen/quick-check flow then asserts planned ZyraDraftCompatibilityPresentation and ZyraCompatibilityPortrait actual result, identity privacy and navigation."
+        },
+        {
+          "name": "Q116 unavailable paid result has no score, bands or spend",
+          "declaration_line": 632,
+          "classification": "OLD ONLY",
+          "dependency": "Old ProfileUnlockScreen unavailable rendering and no-spend contract."
+        },
+        {
+          "name": "unknown grant can be checked using existing read-only recovery",
+          "declaration_line": 678,
+          "classification": "OLD ONLY",
+          "dependency": "Old ProfileUnlockScreen with old ZyraGoldActionPill callback checks access and score rendering."
+        }
+      ],
+      "fixture_and_dependency_review": {
+        "shared_fixture_names": [
+          "_owner",
+          "_otherOwner",
+          "_target",
+          "_profile",
+          "_session",
+          "main(): responder, requests, json, defaults, scoreReads, debits, testPaidResult",
+          "main() setUpAll/tearDownAll/setUp/tearDown"
+        ],
+        "notes": [
+          "8 testPaidResult cases emitted by one declaration at358: calls607/610/627 and five-case identity loop621; preserve helper registration.",
+          "Mixed cases stay inseparable rule3: old route lifetime/persisted result and planned result presentation are asserted by one flow. No E1-E6 replacement for old screen/pill."
+        ]
+      }
+    },
+    {
+      "file": "SOURCE/test/zyra_wordmark_colour_test.dart",
+      "sha256_before": "ea050f3470e8ab919518a71c0ae96db88b7d4fd988e2266d2225e283df2eeaf4",
+      "sha256_after": "ea050f3470e8ab919518a71c0ae96db88b7d4fd988e2266d2225e283df2eeaf4",
+      "declarations_before": 6,
+      "declarations_after": 6,
+      "runtime_cases": 13,
+      "categories": {
+        "PLANNED": 11,
+        "OLD ONLY": 2,
+        "MIXED": 0
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "moved_cases": 0,
+      "cases": [
+        {
+          "name": "production wordmark defaults to the approved splash gold",
+          "declaration_line": 34,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraText and ZyraColors theme contracts."
+        },
+        {
+          "name": "production wordmark preserves deliberate colour overrides",
+          "declaration_line": 49,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraText and ZyraColors theme contracts."
+        },
+        {
+          "name": "test-stub wordmark defaults to the approved splash gold",
+          "declaration_line": 34,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraText and ZyraColors theme contracts."
+        },
+        {
+          "name": "test-stub wordmark preserves deliberate colour overrides",
+          "declaration_line": 49,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraText and ZyraColors theme contracts."
+        },
+        {
+          "name": "a bundled test font alias retains the canonical wordmark colour",
+          "declaration_line": 63,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraText/ZyraColors contract."
+        },
+        {
+          "name": "ordinary headings and reading text keep their existing colours",
+          "declaration_line": 71,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraText/ZyraColors contract."
+        },
+        {
+          "name": "page recovery retains the gold wordmark",
+          "declaration_line": 80,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraFullScreenError and ZyraErrorKind content/theme."
+        },
+        {
+          "name": "offline recovery retains the gold wordmark",
+          "declaration_line": 80,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraFullScreenError and ZyraErrorKind content/theme."
+        },
+        {
+          "name": "serviceUnavailable recovery retains the gold wordmark",
+          "declaration_line": 80,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraFullScreenError and ZyraErrorKind content/theme."
+        },
+        {
+          "name": "sessionExpired recovery retains the gold wordmark",
+          "declaration_line": 80,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraFullScreenError and ZyraErrorKind content/theme."
+        },
+        {
+          "name": "previewAccess recovery retains the gold wordmark",
+          "declaration_line": 80,
+          "classification": "PLANNED",
+          "dependency": "Retained ZyraFullScreenError and ZyraErrorKind content/theme."
+        },
+        {
+          "name": "Seeker membership header is gold",
+          "declaration_line": 122,
+          "classification": "OLD ONLY",
+          "dependency": "Mounts old MembershipRequiredScreen R11 and asserts its header; theme is the asserted style source, not a standalone retained case."
+        },
+        {
+          "name": "Guardian membership header is gold",
+          "declaration_line": 122,
+          "classification": "OLD ONLY",
+          "dependency": "Mounts old MembershipRequiredScreen R11 and asserts its header; theme is the asserted style source, not a standalone retained case."
+        }
+      ],
+      "fixture_and_dependency_review": {
+        "shared_fixture_names": [
+          "main(): originalFontStubs, originalWordmarkFont, originalPalette",
+          "main() setUp at16 and tearDown at25"
+        ],
+        "notes": [
+          "5 ZyraErrorKind enum values,2 stubFonts values,2 guardian values;13 runtime cases from6 declarations."
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "declarations": 128,
+    "cases": 230,
+    "categories": {
+      "PLANNED": 118,
+      "OLD ONLY": 37,
+      "MIXED": 75
+    },
+    "moved": 0,
+    "split": 0,
+    "new_siblings": [],
+    "new_question": null
+  },
+  "no_E1_E6_repoint": "All named old declarations remain in original libraries; no mapped name has a new planned-library declaration requiring import changes",
+  "rule11_hooks": "Truthful auth reset hooks run around all8 cases; preserve inherited execution/order even though retained service cases do not read authorization. No setup copied, new helper relation, private exposure or hook removal."
+}

@@ -1,0 +1,111 @@
+{
+  "verdict": "PASS",
+  "run_id": 46932329166,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46932329166",
+  "commit": "71c0a109ee4170d7b7f34489039572e9e3e4d55e",
+  "event": "workflow_dispatch",
+  "workflow": "Existing zyra-ci.yml; bare workflow_dispatch has no inputs",
+  "mode": "full",
+  "required_jobs": [
+    {
+      "databaseId": 143644241849,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T17:12:11Z",
+      "completedAt": "2026-12-02T17:12:15Z"
+    },
+    {
+      "databaseId": 143644269298,
+      "name": "Flutter checks (shard 1)",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T17:12:17Z",
+      "completedAt": "2026-12-02T17:24:30Z"
+    },
+    {
+      "databaseId": 143644269338,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T17:12:17Z",
+      "completedAt": "2026-12-02T17:22:41Z"
+    },
+    {
+      "databaseId": 143644269341,
+      "name": "Flutter checks (shard 2)",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T17:12:17Z",
+      "completedAt": "2026-12-02T17:26:15Z"
+    }
+  ],
+  "shards": [
+    {
+      "job_id": 143644269338,
+      "shard": 0,
+      "mode": "full",
+      "passed": 3073,
+      "skipped": 140,
+      "failed": 0,
+      "conclusion": "success",
+      "startedAt": "2026-12-02T17:12:17Z",
+      "completedAt": "2026-12-02T17:22:41Z",
+      "log_sha256": "6c48a0e763e42eba11947013759af414873613132d92b40819c32217f9d1c390"
+    },
+    {
+      "job_id": 143644269298,
+      "shard": 1,
+      "mode": "full",
+      "passed": 2827,
+      "skipped": 41,
+      "failed": 0,
+      "conclusion": "success",
+      "startedAt": "2026-12-02T17:12:17Z",
+      "completedAt": "2026-12-02T17:24:30Z",
+      "log_sha256": "4b88862190c515288a9e4ec43d7b2263cf399eb3d09804fa669f7fd0b5b6c1ef"
+    },
+    {
+      "job_id": 143644269341,
+      "shard": 2,
+      "mode": "full",
+      "passed": 2476,
+      "skipped": 70,
+      "failed": 0,
+      "conclusion": "success",
+      "startedAt": "2026-12-02T17:12:17Z",
+      "completedAt": "2026-12-02T17:26:15Z",
+      "log_sha256": "ff75c0991b1dfa5d2864af8f5fda24a3fdfa840c08582ab810174745af5e0b22"
+    }
+  ],
+  "passed": 8376,
+  "skipped": 251,
+  "failed": 0,
+  "total": 8627,
+  "baseline_run": 46930407964,
+  "baseline_commit": "71c0a109ee4170d7b7f34489039572e9e3e4d55e",
+  "baseline_total": 8627,
+  "case_delta": 0,
+  "line178_baseline_run": 46914832353,
+  "line178_baseline_total": 8627,
+  "line178_case_delta": 0,
+  "suite_scope": {
+    "baseline_suites": 668,
+    "current_suites": 669,
+    "added": [
+      "SOURCE/test/zyra_one_app_release_tooling_contract_old_app_test.dart"
+    ],
+    "removed": [],
+    "same_opt_in_rendered_text_exclusions": 4
+  },
+  "optional_audits_required": false,
+  "failed_full_runs": 0,
+  "failed_connectivity_attempts": 1,
+  "log_access_error": {
+    "operation": "gh api repos/BLACK-UMBRELLA-GROUP/zyra/actions/jobs/143638662898/logs",
+    "observed_result": "nonzero subprocess exit; detailed stderr was not retained",
+    "attempts": 1,
+    "fallback": "Connected GitHub fetch_workflow_job_logs succeeded; no repeated successful log fetches"
+  },
+  "verified_at": "2026-12-02T17:26:35.232097+00:00"
+}

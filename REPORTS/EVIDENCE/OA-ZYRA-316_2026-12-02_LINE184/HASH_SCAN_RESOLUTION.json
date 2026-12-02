@@ -1,0 +1,42 @@
+{
+  "initial_flags": 7,
+  "all_generated_hashes_verified": true,
+  "resolution": "Path and SHA256 digest stored in separately labelled fields; no scanner exception or guard change",
+  "checks": [
+    {
+      "rule": "generic-api-key",
+      "line": 4,
+      "verified_computed_sha256": true
+    },
+    {
+      "rule": "generic-api-key",
+      "line": 5,
+      "verified_computed_sha256": true
+    },
+    {
+      "rule": "generic-api-key",
+      "line": 56,
+      "verified_computed_sha256": true
+    },
+    {
+      "rule": "generic-api-key",
+      "line": 114,
+      "verified_computed_sha256": true
+    },
+    {
+      "rule": "generic-api-key",
+      "line": 174,
+      "verified_computed_sha256": true
+    },
+    {
+      "rule": "generic-api-key",
+      "line": 257,
+      "verified_computed_sha256": true
+    },
+    {
+      "rule": "generic-api-key",
+      "line": 264,
+      "verified_computed_sha256": true
+    }
+  ]
+}

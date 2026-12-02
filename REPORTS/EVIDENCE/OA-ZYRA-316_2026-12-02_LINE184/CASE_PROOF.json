@@ -1,0 +1,92 @@
+{
+  "verdict": "PASS",
+  "command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json <exact7T18files>",
+  "baseline_exit": 0,
+  "final_exit": 0,
+  "baseline_pass": 229,
+  "final_pass": 229,
+  "baseline_skip": 1,
+  "final_skip": 1,
+  "failures": 0,
+  "case_total": 230,
+  "declarations_before": 128,
+  "declarations_after": 128,
+  "exact_normalized_file_name_line_outcome_skipReason_parity": true,
+  "exact_case_bodies_assertions_grouping_setup_and_helpers": "All7 original complete-file hashes exact; no edits at all, including guards, loop/helper registration and existing skip",
+  "per_file": {
+    "SOURCE/test/zyra_signup_runtime_test.dart": {
+      "before": {
+        "success": 42,
+        "skip": 1
+      },
+      "after": {
+        "success": 42,
+        "skip": 1
+      }
+    },
+    "SOURCE/test/zyra_startup_routing_test.dart": {
+      "before": {
+        "success": 17
+      },
+      "after": {
+        "success": 17
+      }
+    },
+    "SOURCE/test/zyra_supportive_dashboard_test.dart": {
+      "before": {
+        "success": 85
+      },
+      "after": {
+        "success": 85
+      }
+    },
+    "SOURCE/test/zyra_truthful_failure_test.dart": {
+      "before": {
+        "success": 8
+      },
+      "after": {
+        "success": 8
+      }
+    },
+    "SOURCE/test/zyra_unlock_recovery_test.dart": {
+      "before": {
+        "success": 31
+      },
+      "after": {
+        "success": 31
+      }
+    },
+    "SOURCE/test/zyra_unlock_score_disclosure_test.dart": {
+      "before": {
+        "success": 33
+      },
+      "after": {
+        "success": 33
+      }
+    },
+    "SOURCE/test/zyra_wordmark_colour_test.dart": {
+      "before": {
+        "success": 13
+      },
+      "after": {
+        "success": 13
+      }
+    }
+  },
+  "existing_skip": [
+    {
+      "file": "test/zyra_signup_runtime_test.dart",
+      "name": "enabled IDV fuse cannot be skipped by a failed profile lookup",
+      "outcome": "skip",
+      "line": 545,
+      "skipReason": null
+    }
+  ],
+  "log_hashes": {
+    "baseline.jsonl": "3786e0b4758727db076c2ed2462fdd837923e1e4259548c0a38993346d328541",
+    "baseline.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "final.jsonl": "586dd54c8eaff43b21af1ffc9ade1a9f3b0e82f5cb551c3380162f442e2c9bf2",
+    "final.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "preflight": "An additional successful focused preflight occurred while initial read-only hash snapshot finished; not used as required baseline. Required baseline above ran after snapshot completed; final followed classification verification."
+}

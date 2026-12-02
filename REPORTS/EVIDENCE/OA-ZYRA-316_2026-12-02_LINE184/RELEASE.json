@@ -1,0 +1,19 @@
+{
+  "accepted_source": "71c0a109ee4170d7b7f34489039572e9e3e4d55e",
+  "source_owner": "line184T18; all helpers read-only",
+  "source_required_checks": "GREEN46930407964",
+  "mandatory_manual_full": "GREEN46932329166",
+  "full_cases": 8627,
+  "slice_cases": 230,
+  "declarations": 128,
+  "moved_cases": 0,
+  "exceptions": "rule3startup; rule11other6; all7originals byte-identical",
+  "new_question": null,
+  "prior_Q264": "unrelated; existing ignored evidence preserved",
+  "evidence_commit": "this commit",
+  "release_condition": "Scoped evidence commit/push verified; exact accepted-source required gates already green. No separate evidence-only CI wait.",
+  "owned_index": "Only scoped new evidence paths staged; inherited entries exact",
+  "next_line_started": false,
+  "live": false,
+  "timestamp": "2026-12-02T17:27:01.717342+00:00"
+}

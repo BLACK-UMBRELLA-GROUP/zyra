@@ -1,0 +1,147 @@
+{
+  "review": "T18 independent evidence packet review before publication",
+  "reviewed_utc": "2026-12-02T17:19:34.145886+00:00",
+  "result": "PASS",
+  "scope": "Packet classification/preservation/parity review; hosted gates and final task-note substitution remain owner duties. No test run, source or repo writes by reviewer.",
+  "issues": [],
+  "groups": {
+    "production_lib": {
+      "before_files": 400,
+      "before_equals_verified": true,
+      "live_changed_existing": [],
+      "PASS": true
+    },
+    "source_workflows": {
+      "before_files": 2442,
+      "before_equals_verified": true,
+      "live_changed_existing": [],
+      "PASS": true
+    },
+    "scoped": {
+      "before_files": 7,
+      "before_equals_verified": true,
+      "live_changed_existing": [],
+      "PASS": true
+    },
+    "prior_receipts": {
+      "before_files": 27008,
+      "before_equals_verified": true,
+      "live_changed_existing": [],
+      "PASS": true
+    },
+    "ignored_build_evidence": {
+      "before_files": 15762,
+      "before_equals_verified": true,
+      "live_changed_existing": [],
+      "PASS": true
+    },
+    "golden_capture_images": {
+      "before_files": 11501,
+      "before_equals_verified": true,
+      "live_changed_existing": [],
+      "PASS": true
+    }
+  },
+  "index": {
+    "entries": 10068,
+    "before_equals_verified": true,
+    "live_equal_before": true
+  },
+  "preexisting_dirty": {
+    "paths": 809,
+    "before_equals_verified": true,
+    "live_changed_paths": []
+  },
+  "cases": {
+    "baseline_raw_matches_packet": true,
+    "final_raw_matches_packet": true,
+    "baseline_equals_final": true,
+    "baseline_done_success": true,
+    "final_done_success": true,
+    "total": 230,
+    "outcomes": {
+      "success": 229,
+      "skip": 1
+    },
+    "per_file": {
+      "test/zyra_signup_runtime_test.dart": 43,
+      "test/zyra_startup_routing_test.dart": 17,
+      "test/zyra_supportive_dashboard_test.dart": 85,
+      "test/zyra_truthful_failure_test.dart": 8,
+      "test/zyra_unlock_recovery_test.dart": 31,
+      "test/zyra_unlock_score_disclosure_test.dart": 33,
+      "test/zyra_wordmark_colour_test.dart": 13
+    },
+    "line_normalization": "Use Flutter root_line when present, preserving actual registration line; package:flutter_test widget wrapper line174 is not test declaration.",
+    "recorded_log_hashes_match": {
+      "baseline.jsonl": true,
+      "baseline.stderr": true,
+      "final.jsonl": true,
+      "final.stderr": true
+    }
+  },
+  "classification": {
+    "totals": {
+      "PLANNED": 118,
+      "OLD ONLY": 37,
+      "MIXED": 75
+    },
+    "decls": 128,
+    "annotated_case_total": 230,
+    "all_cases_exactly_classified": true,
+    "mismatches": [],
+    "zero_moves_and_siblings": true
+  },
+  "source_hash_format_and_scan": {
+    "production_lib": true,
+    "scoped_before": true,
+    "scoped_after": true,
+    "protected_support_hashes_match_before": true,
+    "all_fields_label_path_and_sha_separately": true,
+    "initial7generated_hash_flags_verified_in_owner_resolution": true,
+    "resolved_content_scan_zero": true,
+    "redaction_note": "Original scanner report is redacted. Reviewer verified all published file digests against snapshot and current bytes; original7value classification is recorded by owner resolution, not re-extracted from redacted fields."
+  },
+  "timing": {
+    "snapshot_completed_utc": "2026-12-02T17:09:58.315834+00:00",
+    "baseline_log_completed_utc": "2026-12-02T17:11:09.235164+00:00",
+    "final_log_completed_utc": "2026-12-02T17:13:05.978710+00:00",
+    "required_baseline_completed_after_snapshot": true,
+    "documented_initial_preflight_excluded": true,
+    "baseline_estimated_start_utc": "2026-12-02T17:10:56.308164+00:00",
+    "baseline_start_after_completed_snapshot": true,
+    "estimation_method": "Baseline output final mtime minus reporter elapsed done.time; confirms about58seconds between snapshot completion and baseline start."
+  },
+  "task_note": {
+    "bytes": 3563,
+    "under4KB": true,
+    "pending_placeholder_substitution": [
+      "PUSH_RUN",
+      "FULL_RUN",
+      "FULL_COUNTS",
+      "BASELINE_RUN",
+      "EVIDENCE_COMMIT"
+    ],
+    "accuracy": "Per-file counts, exceptions, zero movement, exact preservation and baseline chronology match. Hosted/count/commit placeholders intentionally pending; resolve before final publication."
+  },
+  "retention_proof": "All7 original file bytes exact. Startup7 mixed cases preserved under rule3; six other files kept whole under rule11. Truthful has main-local global auth hooks wrapping all8 registrations, even though3retained pure service cases do not themselves read authorization. Moving any case would drop or duplicate inherited hooks. Wordmark membership2cases share originalFontStubs/originalWordmarkFont/originalPalette and main hooks with11retained cases. Unlock suites share mutable synthetic HTTP responder/requests and private owner/session fixtures. No authorized safe independent move missed.",
+  "no_raw_source_or_compiled_copies": "Packet has JSON hash/inventory/count/classification/verification receipts only; source hash lists are labelled digest entries, no source copies.",
+  "hosted_gates_pending": true,
+  "publication_scope_note": "Owner reports scoped13file public check0 and content scan0. Inherited working queue contains1existing money flag on169; ownedrow211 only. Preserve inherited queue index and exclude whole mixed-staged queue from publication; final owner proof verifies unchanged inherited flag.",
+  "reviewer_usage_count_only": {
+    "session_id": "01a237ba-454c-7341-8c61-bb4397282d6a",
+    "checkpoint": {
+      "timestamp": "2026-12-02T17:19:39.092Z",
+      "total_token_usage": {
+        "input_tokens": 3828461,
+        "cached_input_tokens": 3607552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17021,
+        "reasoning_output_tokens": 4358,
+        "total_tokens": 3845482
+      }
+    },
+    "note": "Actual checkpoint; final turn continues to consume tokens."
+  },
+  "review_command_corrections": "Reviewer normalized two existing evidence schemas (line/declaration_line and category/classification) and Flutter root_line, then independently checked all230cases against raw JSON events. No evidence or source issue."
+}

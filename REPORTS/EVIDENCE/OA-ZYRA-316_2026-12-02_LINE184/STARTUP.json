@@ -1,0 +1,27 @@
+{
+  "line": 184,
+  "slice": "T18",
+  "brief": "DOC-ZYRA-0561",
+  "accepted_commit": "71c0a109ee4170d7b7f34489039572e9e3e4d55e",
+  "conversation": "new, started2026-12-02 17:07:32UK",
+  "prior183_release": "Published RELEASE.json and task note verified; explicit SOURCE and owned-index release",
+  "priority": "185,186,187 BUILT; actual dr01\u2013dr30 all present; only WAITING row184 at acceptance; no higher-priority ready design followup",
+  "disk_free_at_preflight": "27GiB, above15GB",
+  "owner": "fresh line184; helpers read-only, scratch files only",
+  "absolute_start_pack_tool": "/Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py",
+  "start_pack_bytes": 23215,
+  "named_reads": [
+    "LiveT18brief",
+    "line160T18map",
+    "Q254/Q261/Q262",
+    "all7tests and current dependencies",
+    "protected driver and existing CI/discovery",
+    "prior183release and line178full receipt"
+  ],
+  "read_deviations": "User-required lessons read whole; initial combined tool output truncated; relevant brief/rules re-read narrowly. Summary input corrected. Count parser corrected for Flutter helper root URL and reviewer schema before proof.",
+  "capture_opt_in": false,
+  "line_limit": "6hours/3failedfullruns/3connectivityfailures",
+  "failed_full_runs": 0,
+  "failed_connectivity_attempts": 1,
+  "log_access_route": "One gh job-log access error; connected GitHub log tool works; no failing test or repeated full run"
+}

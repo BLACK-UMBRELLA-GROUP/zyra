@@ -1,0 +1,159 @@
+{
+  "scope": "Independent final retention review only; no repo writes, git writes or test executions",
+  "result": "PASS",
+  "overall_release_gate": "Required exact-source hosted full checkpoint and source push-check verification remain owner responsibilities; this PASS approves retention/classification only.",
+  "brief": {
+    "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T18_BRIEF_2026-12-01.md",
+    "sha256": "6c2cc2b4989fc57c44b0accd7844f0d23be3acb21bb6c5574e065faf4acdc078",
+    "governing_rules": [
+      3,
+      11
+    ]
+  },
+  "hash_checks": {
+    "scoped": {
+      "files": 7,
+      "changed_or_missing": [],
+      "pass": true
+    },
+    "production_lib": {
+      "files": 400,
+      "changed_or_missing": [],
+      "pass": true
+    },
+    "source_workflows": {
+      "files": 2442,
+      "changed_or_missing": [],
+      "pass": true
+    }
+  },
+  "raw_declarations": {
+    "SOURCE/test/zyra_signup_runtime_test.dart": 36,
+    "SOURCE/test/zyra_startup_routing_test.dart": 13,
+    "SOURCE/test/zyra_supportive_dashboard_test.dart": 34,
+    "SOURCE/test/zyra_truthful_failure_test.dart": 8,
+    "SOURCE/test/zyra_unlock_recovery_test.dart": 19,
+    "SOURCE/test/zyra_unlock_score_disclosure_test.dart": 12,
+    "SOURCE/test/zyra_wordmark_colour_test.dart": 6
+  },
+  "declarations_total": 128,
+  "runtime_parity": {
+    "exact_file_name_line_outcome_skip_reason_parity": true,
+    "total_before": 230,
+    "total_after": 230,
+    "passed_each": 229,
+    "existing_skips_each": 1,
+    "per_file": {
+      "test/zyra_signup_runtime_test.dart": {
+        "total": 43,
+        "passed": 42,
+        "existing_skips": 1
+      },
+      "test/zyra_startup_routing_test.dart": {
+        "total": 17,
+        "passed": 17,
+        "existing_skips": 0
+      },
+      "test/zyra_supportive_dashboard_test.dart": {
+        "total": 85,
+        "passed": 85,
+        "existing_skips": 0
+      },
+      "test/zyra_truthful_failure_test.dart": {
+        "total": 8,
+        "passed": 8,
+        "existing_skips": 0
+      },
+      "test/zyra_unlock_recovery_test.dart": {
+        "total": 31,
+        "passed": 31,
+        "existing_skips": 0
+      },
+      "test/zyra_unlock_score_disclosure_test.dart": {
+        "total": 33,
+        "passed": 33,
+        "existing_skips": 0
+      },
+      "test/zyra_wordmark_colour_test.dart": {
+        "total": 13,
+        "passed": 13,
+        "existing_skips": 0
+      }
+    }
+  },
+  "retention_decisions": [
+    {
+      "file": "SOURCE/test/zyra_signup_runtime_test.dart",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "safe_moves": 0,
+      "why": "Old-only cases use shared private/main-local fixtures, state, registrations or hooks retained cases also execute. Rule11 requires the whole file byte-identical."
+    },
+    {
+      "file": "SOURCE/test/zyra_startup_routing_test.dart",
+      "disposition": "LEFT WHOLE - MIXED",
+      "safe_moves": 0,
+      "why": {
+        "262": "Configured ZyraApp first/arrival raster and real retained Splash progress, inactive pixel cover and lifecycle assertions interleave with ordinary HomeShell arrival and same-shell resume. Two runtime modes.",
+        "556": "One regression for denied Founder AuthGate: retained error/authorization denied plus no Founder card, no old HomeShell and no member HTTP traffic. The absence/traffic outcome belongs to one denied resolution; preserve whole.",
+        "389": "Retained timeout behavior independently ensures AppState.plan stays basic after a late subscription response, together with HomeShell route outcome. One delayed-response regression.",
+        "407": "Retained ZyraSessionRouter independently hydrates AppState name/gender and cached role, together with old HomeShell route. Keep one ordinary account-routing regression.",
+        "512": "Retained account/state ownership: late background decisions cannot erase replacement account saved choices; the old HomeShell route starts that background read. Preserve one old/new account lifetime.",
+        "588": "Retained AuthGate/ZyraFullScreenError service-unavailable recovery, fresh owner-bound read count and no DeveloperAccessScreen, together with restored/reopened HomeShell. One ordinary Retry regression, separate from556 denied-Founder regression."
+      }
+    },
+    {
+      "file": "SOURCE/test/zyra_supportive_dashboard_test.dart",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "safe_moves": 0,
+      "why": "Old-only cases use shared private/main-local fixtures, state, registrations or hooks retained cases also execute. Rule11 requires the whole file byte-identical."
+    },
+    {
+      "file": "SOURCE/test/zyra_truthful_failure_test.dart",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE (main-local hooks; preserve exact registration and reset order)",
+      "safe_moves": 0,
+      "why": "Main-local setUp/tearDown at15–16 reset the global developer authorization around every case. Retained pure write helpers do not read it, but preserving exact inherited setup execution and order prevents moving hooks, copying setup or introducing a new helper relationship. Keep under answered shared main-local setup exception, no new question."
+    },
+    {
+      "file": "SOURCE/test/zyra_unlock_recovery_test.dart",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "safe_moves": 0,
+      "why": "Shared mutable/private/main-local fixture state or helper registration reaches both retained and old-only cases. Rule11 requires preserving whole file."
+    },
+    {
+      "file": "SOURCE/test/zyra_unlock_score_disclosure_test.dart",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "safe_moves": 0,
+      "why": "Shared mutable/private/main-local fixture state or helper registration reaches both retained and old-only cases. Rule11 requires preserving whole file."
+    },
+    {
+      "file": "SOURCE/test/zyra_wordmark_colour_test.dart",
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "safe_moves": 0,
+      "why": "Shared mutable/private/main-local fixture state or helper registration reaches both retained and old-only cases. Rule11 requires preserving whole file."
+    }
+  ],
+  "startup_specific_review": {
+    "denied_founder_556": "One inseparable regression: same AuthGate denial asserts retained full-screen error and failed authorization, no Founder review card, no old HomeShell, no member requests both immediately and after16seconds. Removing/splitting an absence expectation changes that denied-resolution contract. Rule3 keep whole.",
+    "ordinary_retry_588": "Separately registered ordinary retry/reopening regression. Asserts retained service-unavailable error, actual fresh owner-bound reads, account hydration and developer denial together with restored old HomeShell. Keep intact; do not merge with denied-Founder regression.",
+    "capture_guard": "_capture = bool.fromEnvironment(ZYRA_LINE151_CAPTURE) at39; only root PNG write lines56–60 guarded by if(_capture). File hash unchanged; ordinary raster assertions remain in memory.",
+    "capture_guard_preserved": true
+  },
+  "skip_specific_review": "Only existing IDV fuse case at signup runtime545 skips unless ZYRA_IDV_ENFORCE_EXISTING_ACCOUNTS. Same source bytes and same ordinary skip outcome retained.",
+  "case_review_totals": {
+    "PLANNED": 118,
+    "OLD ONLY": 37,
+    "MIXED": 75
+  },
+  "new_siblings": [],
+  "safe_case_moves_missed": false,
+  "actionable_concerns": [],
+  "evidence_inputs": [
+    "BEFORE.json",
+    "review_a.json",
+    "review_b.json",
+    "baseline_cases.json",
+    "final_cases.json",
+    "current source seven files",
+    "live T18 brief"
+  ]
+}

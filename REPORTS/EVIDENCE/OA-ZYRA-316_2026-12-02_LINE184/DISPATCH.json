@@ -1,0 +1,9 @@
+{
+  "expected_sha": "71c0a109ee4170d7b7f34489039572e9e3e4d55e",
+  "ref_verified": "71c0a109ee4170d7b7f34489039572e9e3e4d55e",
+  "workflow": "zyra-ci.yml",
+  "inputs": null,
+  "ref": "main",
+  "dispatched_utc": "2026-12-02T17:12:08.350863+00:00",
+  "concurrency": "manual group differs from refs/heads/main; no cancellation of required push checks"
+}

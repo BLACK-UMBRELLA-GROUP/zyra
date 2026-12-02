@@ -1,0 +1,76 @@
+{
+  "groups": {
+    "production_lib": {
+      "files_before": 400,
+      "files_after": 400,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "before_manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5",
+      "after_manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5"
+    },
+    "source_workflows": {
+      "files_before": 2442,
+      "files_after": 2442,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "before_manifest_sha256": "f810c4aa62270bf860ac5b6cf37e28fdd979c4e1741ba0a2a5c2a4fa6f7e5ff1",
+      "after_manifest_sha256": "f810c4aa62270bf860ac5b6cf37e28fdd979c4e1741ba0a2a5c2a4fa6f7e5ff1"
+    },
+    "scoped": {
+      "files_before": 7,
+      "files_after": 7,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "before_manifest_sha256": "efe03aba2308afc103b84b79488149e1cfe8100a089c0bf5a49331e91453ce93",
+      "after_manifest_sha256": "efe03aba2308afc103b84b79488149e1cfe8100a089c0bf5a49331e91453ce93"
+    },
+    "prior_receipts": {
+      "files_before": 27008,
+      "files_after": 27008,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "before_manifest_sha256": "4bbcba48825e00125fd4f24536781b9b713efe3dbeb70c1bfad3c82bdd4f4f3c",
+      "after_manifest_sha256": "4bbcba48825e00125fd4f24536781b9b713efe3dbeb70c1bfad3c82bdd4f4f3c"
+    },
+    "ignored_build_evidence": {
+      "files_before": 15762,
+      "files_after": 15762,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "before_manifest_sha256": "0475783b4c7891299de84e938a1c9cd348bed920715acf75addab4fc12ac3279",
+      "after_manifest_sha256": "0475783b4c7891299de84e938a1c9cd348bed920715acf75addab4fc12ac3279"
+    },
+    "golden_capture_images": {
+      "files_before": 11501,
+      "files_after": 11501,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "before_manifest_sha256": "9dc4c849c209b558bbbc08fec0de251052b4d8ac27559a86379ef960f3c54a5b",
+      "after_manifest_sha256": "9dc4c849c209b558bbbc08fec0de251052b4d8ac27559a86379ef960f3c54a5b"
+    }
+  },
+  "inherited_index_entries": 10068,
+  "inherited_index_sha256": "a7cfc957d3d573ebb16c94f66f415389bfe42d5b4c305fb12f43346222f213c7",
+  "inherited_index_exact_equal": true,
+  "preexisting_dirty_paths": 809,
+  "preexisting_dirty_exact_equal": true,
+  "snapshots": "hashes only; no source or compiled build copies",
+  "selected_support_identity": "SOURCE/test/support, tooling, all tracked SOURCE and .github entries unchanged",
+  "capture_generation": false,
+  "prior_Q264": "T16 panel test excluded; existing ignored audit JSON unchanged",
+  "closure_dirty_verification": {
+    "preexisting_paths": 809,
+    "changed": [
+      "PRODUCT/APPROVED/BUILD_QUEUE.md"
+    ],
+    "authorized_change": "Only owner queue cells4/5; QUEUE_RECEIPT.json proves all other queue bytes exact",
+    "all_other_preexisting_dirty_paths_equal": true,
+    "inherited_index_still_exact_before_publication": true
+  }
+}

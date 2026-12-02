@@ -1,0 +1,9 @@
+{
+  "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+  "exit_code": 0,
+  "result": "Analyzing SOURCE...                                             \nNo issues found! (ran in 9.2s)\n",
+  "log_sha256": "c6f85eaf7d65eb2371dd627a2c24b6642b0c81b6eb8fc4933c3355ba5336faf3",
+  "protected_sdk": "3.44.2",
+  "pins": 5,
+  "direct_and_nested_exec_denial": "PASS"
+}
