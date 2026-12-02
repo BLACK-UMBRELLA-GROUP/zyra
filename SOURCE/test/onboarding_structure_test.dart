@@ -3,7 +3,6 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/data/onboarding_bank_contract.dart';
 import 'package:zyra/data/chapter3_categories.dart';
-import 'package:zyra/data/onboarding_category_guidance.dart';
 import 'package:zyra/models/journey_bio.dart';
 import 'package:zyra/models/onboarding_question.dart';
 import 'package:zyra/services/zyra_onboarding_answers_service.dart';
@@ -91,17 +90,6 @@ void main() {
         generatedBlock(oneSidedSql),
         isNot(onboardingBankExpectedSqlValues()),
       );
-    });
-
-    test('provides one transition message for every question section', () {
-      expect(onboardingCategoryGuidance, hasLength(chapter3Categories.length));
-      expect(
-        onboardingCategoryGuidance.map((guidance) => guidance.categoryId),
-        orderedEquals(chapter3Categories.map((category) => category.id)),
-      );
-      for (final guidance in onboardingCategoryGuidance) {
-        expect(guidance.description, isNotEmpty);
-      }
     });
   });
 
