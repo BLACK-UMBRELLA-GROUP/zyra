@@ -1,0 +1,13 @@
+{
+  "original_sha256": "fa29e09da8db66993941ef52bb421bb9ea922c47006251259d4a78521092fea9",
+  "parser_sha256": "65303598c9e71a024221b3abbe364204a205e2dd397e20f05a521fe8b92e4190",
+  "moved_widget_sections_sha256": "b41d0ce704c851109459d52c3bf848a1081bab383255f9fbfd50fe40a342239b",
+  "moved_helpers_sha256": "712200af230a6487694c29eacc6a4a5c8dac912e6b3363bbf98f67c4d5e46e88",
+  "parser_exact": true,
+  "group_setup_and_widget_sections_exact": true,
+  "helpers_exact": true,
+  "no_setup_shared_between_files": true,
+  "old_main_widget_section_bytes": 21488,
+  "old_helpers_bytes": 2588,
+  "parser_bytes": 773
+}

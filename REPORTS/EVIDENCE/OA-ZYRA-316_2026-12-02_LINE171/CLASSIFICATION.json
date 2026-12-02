@@ -1,0 +1,222 @@
+{
+  "authority": "DOC-ZYRA-0548; OA-ZYRA-316; Q254/Q261/Q262 answered2Dec08:40UTC; current rules3/10/11",
+  "common": "No copied setup, public renaming, new shared helper, split declaration, weakened assertion, skip or golden change; Q254/Q261/Q262 and current brief rules3/10/11 govern.",
+  "files": {
+    "guardian_one_page_designs_test.dart": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "reason": "Two inseparable confirmation cases assert the current planned showZyraGuardianManagementConfirm through the old SeekerGuardianPage action route. Old-only cases share main-local subject, Guardian fixtures and setUp/tearDown.",
+      "shared": [
+        "subject",
+        "mainGuardian",
+        "additionalGuardian",
+        "setUp",
+        "tearDown"
+      ],
+      "mixed_lines": [
+        1071,
+        1108
+      ],
+      "cases": 45,
+      "declarations": 15,
+      "classifications": {
+        "OLD ONLY": 43,
+        "MIXED": 2
+      },
+      "exact_cases_reference": "CASE_PROOF.json before records with classification and after_file",
+      "original_byte_identical": true
+    },
+    "guardian_preview_authority_test.dart": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "reason": "Retained scenario authority case and inseparable revocation integration share main-local scenario, livePerson, subject, page and setup with old SeekerWaliTab cases.",
+      "shared": [
+        "scenario",
+        "livePerson",
+        "subject",
+        "page",
+        "setUp"
+      ],
+      "mixed_lines": [
+        105
+      ],
+      "cases": 6,
+      "declarations": 6,
+      "classifications": {
+        "PLANNED": 1,
+        "OLD ONLY": 4,
+        "MIXED": 1
+      },
+      "exact_cases_reference": "CASE_PROOF.json before records with classification and after_file",
+      "original_byte_identical": true
+    },
+    "guardian_profile_membership_truth_test.dart": {
+      "disposition": "WHOLE FILE OLD ONLY",
+      "reason": "Every case mounts legacy WaliProfileScreen. Direct ZyraEntitlementService assertions stay along their original display route: map disposition OLD ONLY KEEP service/later server plan; no standalone planned case.",
+      "shared": [
+        "mount",
+        "flush",
+        "row",
+        "badge",
+        "answer",
+        "status",
+        "held",
+        "_session"
+      ],
+      "keep_service_assertions_preserved": true,
+      "cases": 10,
+      "declarations": 6,
+      "classifications": {
+        "OLD ONLY": 10
+      },
+      "exact_cases_reference": "CASE_PROOF.json before records with classification and after_file",
+      "original_byte_identical": true
+    },
+    "guardian_section_labels_test.dart": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "reason": "Two role-expanded cases integrate planned confirmation helper with legacy role/removal callbacks and unchanged DTO. The private page/mount, Guardian fixtures, geometry helpers and setup serve retained and old-only cases.",
+      "shared": [
+        "_page",
+        "_mount",
+        "_main",
+        "_additional",
+        "_history",
+        "_key",
+        "setUp"
+      ],
+      "mixed_lines": [
+        530
+      ],
+      "cases": 19,
+      "declarations": 8,
+      "classifications": {
+        "OLD ONLY": 17,
+        "MIXED": 2
+      },
+      "exact_cases_reference": "CASE_PROOF.json before records with classification and after_file",
+      "original_byte_identical": true
+    },
+    "guardian_seeker_workspace_test.dart": {
+      "disposition": "SEPARATED",
+      "reason": "Standalone GuardianAttemptSummary.fromRow parser requires no widget fixtures. Move five initial widget cases and whole existing synthetic workspace group, plus old-only helpers, unchanged to same-folder sibling.",
+      "sibling": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "moved_helpers": [
+        "_app",
+        "_entry",
+        "_summary",
+        "_stableEntry"
+      ],
+      "moved_group_helpers": [
+        "workspaceTest",
+        "view",
+        "subject",
+        "renderedButton",
+        "press"
+      ],
+      "shared_between_files": [],
+      "original_imports": [
+        "package:flutter_test/flutter_test.dart",
+        "package:zyra/services/zyra_wali_journey_service.dart"
+      ],
+      "cases": 17,
+      "declarations": 7,
+      "classifications": {
+        "OLD ONLY": 16,
+        "PLANNED": 1
+      },
+      "exact_cases_reference": "CASE_PROOF.json before records with classification and after_file",
+      "original_byte_identical": false
+    },
+    "guardian_settings_membership_truth_test.dart": {
+      "disposition": "WHOLE FILE OLD ONLY",
+      "reason": "All cases exercise old SettingsScreen directly or WaliProfileScreen to Settings. Preserve direct OLD ONLY KEEP entitlement service contract assertions along that route.",
+      "shared": [
+        "profile",
+        "openSettings",
+        "flush",
+        "value",
+        "replaceOwner",
+        "_session",
+        "_ObservedDisplay"
+      ],
+      "keep_service_assertions_preserved": true,
+      "cases": 17,
+      "declarations": 10,
+      "classifications": {
+        "OLD ONLY": 17
+      },
+      "exact_cases_reference": "CASE_PROOF.json before records with classification and after_file",
+      "original_byte_identical": true
+    },
+    "guardian_signup_first_photo_flow_test.dart": {
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "reason": "The old WaliOnboardingFlow integration asserts current E2 planned InitialIdentityCheckScreen and retained draft persistence/recovery. Old-only cases share private harnesses and main-local mutable repository/account/photo state with those inseparable cases. Current planned identity import already correct.",
+      "shared": [
+        "_mount",
+        "_primeLocalPhotoPaints",
+        "_tap",
+        "_canContinue",
+        "_photoCard",
+        "_liveDraft",
+        "_flushLocalWork",
+        "_readSavedDraft",
+        "_installLocalSession",
+        "_openDevPhoto",
+        "store",
+        "repository",
+        "cacheRoot",
+        "owner",
+        "signingFails",
+        "photoRequests",
+        "savedPhotoRows",
+        "installSavedPhotos"
+      ],
+      "mixed_lines": [
+        391,
+        515,
+        555,
+        712,
+        795,
+        893,
+        942
+      ],
+      "cases": 25,
+      "declarations": 19,
+      "classifications": {
+        "MIXED": 7,
+        "OLD ONLY": 18
+      },
+      "exact_cases_reference": "CASE_PROOF.json before records with classification and after_file",
+      "original_byte_identical": true
+    },
+    "guardian_signup_router_recovery_test.dart": {
+      "disposition": "RETAINED ENTRY WITH RULE3 MIXED EXCEPTIONS",
+      "reason": "Map616 expressly retains all ENTRY resolution/draft protection cases. Six runtime cases assert actual old route outcomes alongside retained router/marker/migration contracts; no old-only case. Screens are returned, not mounted; changing asserted route classes would change meaning.",
+      "shared": [
+        "resolve",
+        "markerKey",
+        "expectBothRead",
+        "expectUnhydrated",
+        "expectClosed",
+        "_session",
+        "_Store",
+        "_draft"
+      ],
+      "mixed_lines": [
+        222,
+        240,
+        284,
+        302,
+        429
+      ],
+      "cases": 31,
+      "declarations": 13,
+      "classifications": {
+        "MIXED": 6,
+        "PLANNED": 25
+      },
+      "exact_cases_reference": "CASE_PROOF.json before records with classification and after_file",
+      "original_byte_identical": true
+    }
+  },
+  "findings": "All disposition followups remain OA-ZYRA-316 R lines after route cutover. No new blocker or question.",
+  "outside_scope_handled": false
+}

@@ -1,0 +1,54 @@
+{
+  "full_run": {
+    "conclusion": "success",
+    "event": "push",
+    "headSha": "c2509df46a0b33f5e0bd6eaf6f62c53cab6e9461",
+    "status": "completed",
+    "workspace_blob_unchanged_since_full": true,
+    "workspace_sha256": "fa29e09da8db66993941ef52bb421bb9ea922c47006251259d4a78521092fea9"
+  },
+  "logs_summary": {
+    "run_id": 46863744747,
+    "jobs": [
+      {
+        "id": 143399980440,
+        "terminal": [
+          "2026-12-02T10:50:50.4324420Z No issues found! (ran in 31.2s)",
+          "2026-12-02T11:01:25.7375776Z 10:15 +2829 ~41: All tests passed!"
+        ]
+      },
+      {
+        "id": 143399980556,
+        "terminal": [
+          "2026-12-02T10:51:34.1640825Z No issues found! (ran in 24.8s)",
+          "2026-12-02T11:00:17.8446544Z 08:26 +2781 ~71: All tests passed!"
+        ]
+      },
+      {
+        "id": 143399980667,
+        "terminal": [
+          "2026-12-02T10:44:24.9989761Z No issues found! (ran in 26.0s)",
+          "2026-12-02T10:53:11.5217049Z 08:29 +2766 ~139: All tests passed!"
+        ]
+      }
+    ],
+    "workspace_visible": [
+      "Additional workspace receives authorised Journey context",
+      "Main summary preserves server row order and nullable end date",
+      "successful empty differs from unavailable",
+      "last-known rows stay visible and are labelled",
+      "embedded Seeker workspace uses the quiet full-page sections",
+      "synthetic workspace read and rendered-action lifetime (setUpAll)",
+      "synthetic workspace read and rendered-action lifetime same-person Main change ignores an older summary read",
+      "synthetic workspace read and rendered-action lifetime same-person source replacement reloads and rejects old rows",
+      "synthetic workspace read and rendered-action lifetime thrown first read ends loading and actual Retry recovers",
+      "synthetic workspace read and rendered-action lifetime current-source thrown refresh retains labelled rows and Retry",
+      "synthetic workspace read and rendered-action lifetime replacement source failure does not inherit old confirmed rows"
+    ],
+    "case_counts": null,
+    "pass": 8376,
+    "skip": 251,
+    "fail": 0,
+    "comparison": "Full run has all tests (8376 passing/251 skipped). T05 selected suite expects17 passing/0 skipped; totals differ by scope. Exact affected declaration/name/body/outcome parity measured locally. Historical affected source blob identical; historical console does not expose all case names."
+  }
+}

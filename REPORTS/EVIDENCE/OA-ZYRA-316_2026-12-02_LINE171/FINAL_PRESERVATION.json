@@ -1,0 +1,26 @@
+{
+  "protected": {
+    "checked": 4186,
+    "changed": []
+  },
+  "evidence": {
+    "checked": 26761,
+    "changed": []
+  },
+  "ignored_evidence": {
+    "checked": 4001,
+    "changed": []
+  },
+  "dirty": {
+    "checked": 747,
+    "changed": []
+  },
+  "foreign_index_preserved": true,
+  "foreign_staged_paths": 506,
+  "queue171_only_status_and_receipt": true,
+  "all_400_lib_files_exact": true,
+  "all_398_dart_lib_files_exact": true,
+  "all_3061_existing_test_pngs_exact": true,
+  "new_test_pngs": [],
+  "verified_utc": "2026-12-02T12:36:24Z"
+}

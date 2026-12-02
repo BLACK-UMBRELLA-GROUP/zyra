@@ -1,0 +1,21 @@
+{
+  "line": 171,
+  "slice": "T05",
+  "status": "BUILT",
+  "source_commit": "ccb899870418e8c8c4d7d35b02f0e9e19ee71f51",
+  "flutter": "3.44.2",
+  "mode": "test-only protected --no-pub; offline-ci hosted",
+  "timestamp_utc": "2026-12-02T12:35:47Z",
+  "local_cases": 170,
+  "local_fail": 0,
+  "local_skip": 0,
+  "required_source_run": 46881770465,
+  "selected_expected_cases": 17,
+  "production_lib_changed": false,
+  "live": false,
+  "question": null,
+  "publication": "Exact-source required gate verified; this evidence commit follows. Release hash/time in daily note.",
+  "hosted_selected_cases": 17,
+  "hosted_fail": 0,
+  "hosted_skip": 0
+}

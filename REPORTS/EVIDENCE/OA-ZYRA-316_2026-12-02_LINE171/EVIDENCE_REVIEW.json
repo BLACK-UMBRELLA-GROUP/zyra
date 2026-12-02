@@ -1,0 +1,19 @@
+{
+  "verdict": "PASS",
+  "reviewer": "classify_signup (Codex subagent; independent evidence audit)",
+  "case_records_matched_to_raw_runner": 340,
+  "all_84_declarations_have_runtime_coverage": true,
+  "classifications": {
+    "PLANNED": 27,
+    "OLD ONLY": 125,
+    "MIXED": 18
+  },
+  "fixture_names_match_source": true,
+  "findings": [],
+  "public": {
+    "owned_evidence_exit": 0,
+    "inherited_queue_hit": "money classification at169; same bytes as preexisting staged queue; neutral owned row only; full queue excluded from publication",
+    "inherited_hit_unchanged": true
+  },
+  "secret_scan_exit": 0
+}

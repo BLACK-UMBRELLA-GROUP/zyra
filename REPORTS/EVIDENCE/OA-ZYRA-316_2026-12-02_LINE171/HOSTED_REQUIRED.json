@@ -1,0 +1,142 @@
+{
+  "source_commit": "ccb899870418e8c8c4d7d35b02f0e9e19ee71f51",
+  "run_id": 46881770465,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46881770465",
+  "required_pass": true,
+  "required_jobs": [
+    {
+      "id": 143463192235,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143463475208,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "selected_tests": [
+    "test/guardian_seeker_workspace_old_app_test.dart",
+    "test/guardian_seeker_workspace_test.dart"
+  ],
+  "pass": 17,
+  "fail": 0,
+  "skip": 0,
+  "analyzer": "No issues found! (ran in 32.4s)",
+  "terminal": "00:02 +17: All tests passed!",
+  "console_visible_cases": [
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "Additional workspace receives authorised Journey context"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "Main summary preserves server row order and nullable end date"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "successful empty differs from unavailable"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "last-known rows stay visible and are labelled"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "embedded Seeker workspace uses the quiet full-page sections"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime same-person Main change ignores an older summary read"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime same-person source replacement reloads and rejects old rows"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime thrown first read ends loading and actual Retry recovers"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime current-source thrown refresh retains labelled rows and Retry"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime replacement source failure does not inherit old confirmed rows"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime link-epoch replacement reloads the same person"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime retained buttons cannot act for a replacement person binding"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime replacement withdraws rows and denies retained rendered actions"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime same-owner epoch withdraws rows and denies retained rendered actions"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime sign-out withdraws rows and denies retained rendered actions"
+    },
+    {
+      "file": "test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime disposed workspace ignores late rows and retained controls"
+    }
+  ],
+  "console_names_complete": false,
+  "console_names_visible": 16,
+  "expected_case_names": 17,
+  "comparison": "Matching local originals baseline17 -> retained1+sibling16 exact names/bodies/outcomes/skip states. Last comparable full green46863744747:8376PASS/251SKIP, source workspace blob identical. Historical full console exposes11/17names; present selected console exposes16/17names; parser completes during interleaved output. Different overall selection disclosed; no claim of whole-app parity.",
+  "manual_full_required": false,
+  "report_only_audits": "Existing full-text-audit jobs are report-only per workflow; not required source gates. Evidence push only after required jobs verified green.",
+  "logs_summary": [
+    {
+      "id": 143463192235,
+      "name": "Select Flutter tests",
+      "terminal": [],
+      "relevant": [
+        "Selected 2 tests by folder, import and source contract."
+      ]
+    },
+    {
+      "id": 143463475208,
+      "name": "Flutter checks (shard 0)",
+      "terminal": [
+        "2026-12-02T12:34:31.7241783Z No issues found! (ran in 32.4s)",
+        "2026-12-02T12:34:55.1420222Z 00:02 +17: All tests passed!"
+      ],
+      "relevant": [
+        "ZYRA_TESTS: [\"test/guardian_seeker_workspace_old_app_test.dart\",\"test/guardian_seeker_workspace_test.dart\"]",
+        "00:00 +0: loading /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+        "00:00 +0: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: Additional workspace receives authorised Journey context",
+        "00:00 +1: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: Additional workspace receives authorised Journey context",
+        "00:00 +2: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: Main summary preserves server row order and nullable end date",
+        "00:01 +3: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: successful empty differs from unavailable",
+        "00:01 +4: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: last-known rows stay visible and are labelled",
+        "00:01 +5: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: embedded Seeker workspace uses the quiet full-page sections",
+        "00:01 +6: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime (setUpAll)",
+        "00:01 +6: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime same-person Main change ignores an older summary read",
+        "00:01 +7: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime same-person source replacement reloads and rejects old rows",
+        "00:01 +8: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime thrown first read ends loading and actual Retry recovers",
+        "00:01 +9: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime current-source thrown refresh retains labelled rows and Retry",
+        "00:01 +10: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime replacement source failure does not inherit old confirmed rows",
+        "00:01 +11: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime link-epoch replacement reloads the same person",
+        "00:01 +12: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime retained buttons cannot act for a replacement person binding",
+        "00:01 +13: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime replacement withdraws rows and denies retained rendered actions",
+        "00:02 +14: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime same-owner epoch withdraws rows and denies retained rendered actions",
+        "00:02 +15: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime sign-out withdraws rows and denies retained rendered actions",
+        "00:02 +16: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime disposed workspace ignores late rows and retained controls",
+        "00:02 +17: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime (tearDownAll)"
+      ]
+    }
+  ]
+}

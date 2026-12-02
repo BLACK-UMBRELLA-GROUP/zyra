@@ -1,0 +1,5006 @@
+{
+  "before": [
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "ordinary launch/reset cannot enable Guardian fixtures",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 60,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_preview_authority_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "pending ordinary membership is not confirmed inactive",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 139,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_profile_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "ordinary member uses real roster despite default demo preference",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 78,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_preview_authority_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "503 membership read does not invent an inactive membership",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 157,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_profile_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 0 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "ordinary unavailable does not substitute fake Guardians",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 90,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_preview_authority_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "malformed membership read does not invent an inactive membership",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 157,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_profile_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 1 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "confirmed false still clears the ordinary paid membership display",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 179,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_profile_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 2 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "same-owner confirmed gain updates the mounted membership display",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 197,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_profile_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "revocation withdraws preview and stale local action callbacks",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 105,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_preview_authority_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 3 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "same-owner confirmed loss updates the mounted membership display",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 197,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_profile_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 0 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "late older request cannot overwrite a refreshed roster",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 133,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_preview_authority_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "account generation invalidates a pending member response",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 151,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_preview_authority_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "late paid reply is withdrawn for A-B",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 223,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_profile_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 1 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 2 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "confirmed paid display withdraws on A-B without remount",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 250,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_profile_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 3 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "late paid reply is withdrawn for A-B-A",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 223,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_profile_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 0 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "confirmed paid display withdraws on A-B-A without remount",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 250,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_profile_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 1 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 2 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 3 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 0 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 1 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 2 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 3 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 0 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 1 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 2 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 3 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 0 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main 0 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 1 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 2 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main 1 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 3 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main available permission headers and controls fit 320x568 at 2x text with bold false",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 417,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main 2 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main available permission headers and controls fit 320x568 at 2x text with bold true",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 417,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main 3 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main larger permission header remains aligned at 320x568 with 2x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 490,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main production failures fit 320x568 at 1.4x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 451,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main removes only requested captions and keeps recorded identity/date",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 506,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main production failures fit 320x568 at 2.0x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 451,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main loading and failure never claim pending empty Journeys",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 547,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional available permission headers and controls fit 320x568 at 2x text with bold false",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 417,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional available permission headers and controls fit 320x568 at 2x text with bold true",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 417,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional production failures fit 320x568 at 1.4x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 451,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional production failures fit 320x568 at 2.0x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 451,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main manage actions still require actual Confirm and respect Cancel",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 530,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional loading and failure never claim pending empty Journeys",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 547,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main unavailable Chat eligibility and Main required View survive caption cleanup",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 585,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "pending slots never write while a real Additional Journey remains independently writable",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 643,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "official Quiet sections page renders without retired content",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 715,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional 0 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main access stays visible and Manage stays quiet",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 785,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional 1 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "horizontal swipe changes Guardian and dots without a button",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 836,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional 2 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional 3 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional Guardian preview can show three active Journeys",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 883,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional larger permission header remains aligned at 320x568 with 2x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 490,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main Guardian shows all three named Journeys without scrolling",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 994,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional removes only requested captions and keeps recorded identity/date",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 506,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional Guardian Journey circles toggle in local preview",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1026,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional manage actions still require actual Confirm and respect Cancel",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 530,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main removal asks inline with Cancel and Confirm",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1071,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional unavailable Chat eligibility and Main required View survive caption cleanup",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 585,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "Additional workspace receives authorised Journey context",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 16,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Current Obligation remains for a real recorded waiting-review fixture",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 667,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "normal page still fits and pagination/nav clearance does not change",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 698,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "unrecorded or unsupported DTO metadata is never replaced with fake facts",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 719,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_section_labels_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "Main summary preserves server row order and nullable end date",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 46,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Make Main and removal use the same inline confirmation",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1108,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "successful empty differs from unavailable",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 102,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "preview Journey-history switch remains interactive",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1174,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "last-known rows stay visible and are labelled",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 139,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "past Journey summaries retains the switch without an info button",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1196,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_one_page_designs_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "embedded Seeker workspace uses the quiet full-page sections",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 164,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "pending Profile\u2192Settings remains Checking rather than inactive",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 185,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime same-person Main change ignores an older summary read",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime same-person source replacement reloads and rejects old rows",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "503 Profile\u2192Settings remains Unavailable",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 204,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime thrown first read ends loading and actual Retry recovers",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime current-source thrown refresh retains labelled rows and Retry",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "malformed Profile\u2192Settings remains Unavailable",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 204,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime replacement source failure does not inherit old confirmed rows",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "confirmed false Profile\u2192Settings retains canonical membership",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 221,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime link-epoch replacement reloads the same person",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "confirmed paid Profile\u2192Settings retains canonical membership",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 221,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime retained buttons cannot act for a replacement person binding",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime replacement withdraws rows and denies retained rendered actions",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "shared pending read resolves unavailable while Settings stays open",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 244,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime same-owner epoch withdraws rows and denies retained rendered actions",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime sign-out withdraws rows and denies retained rendered actions",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "shared pending read resolves paid while Settings stays open",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 244,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime disposed workspace ignores late rows and retained controls",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "summary parser keeps three-state dates and rejects malformed rows",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 662,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_seeker_workspace_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "same-owner confirmed gain updates mounted Settings",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 266,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "same-owner confirmed loss updates mounted Settings",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 266,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "mounted Settings withdraws paid display after A-B",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 294,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "late pending reply cannot restore Settings after A-B",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 307,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "Guardian marker re-enters setup with existing profile=false",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 222,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "Guardian marker re-enters setup with existing profile=true",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 222,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "legacy Guardian step four retains answers and membership at photo question",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 240,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "saved Guardian verification draft keeps owner and existing photo recovery",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 284,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "existing Seeker marker still selects its ordinary recovery flow",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 302,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.seeker malformed version marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "mounted Settings withdraws paid display after A-B-A",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 294,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.seeker malformed pending marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.seeker malformed extra field marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.seeker marker storage failure cannot open a cached Guardian shell",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 331,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.seeker marker cannot select an opposite-role saved draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 338,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.guardian malformed version marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.guardian malformed pending marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.guardian malformed extra field marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.guardian marker storage failure cannot open a cached Guardian shell",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 331,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.guardian marker cannot select an opposite-role saved draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 338,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "both pending roles conflict even with valid draft=false",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 351,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "both pending roles conflict even with valid draft=true",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 351,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "Guardian recovery cannot reuse a Seeker profile draft=false",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 366,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "Guardian recovery cannot reuse a Seeker profile draft=true",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 366,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "owner during ZyraSignupRole.seeker marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "epoch during ZyraSignupRole.seeker marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ABA during ZyraSignupRole.seeker marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "owner during ZyraSignupRole.guardian marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "epoch during ZyraSignupRole.guardian marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ABA during ZyraSignupRole.guardian marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "late pending reply cannot restore Settings after A-B-A",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 307,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "quiet retained Settings source withdraws after A-B",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 328,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "quiet retained Settings source withdraws after A-B-A",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 328,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "Settings source rebind withdraws and disposes its display subscription",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 365,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "held Profile reply is harmless after Settings and Profile dispose",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 458,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_settings_membership_truth_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian requires photo after relationship before membership",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 391,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian cancelled 0 cannot satisfy one photo",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 427,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian added 0 cannot satisfy one photo",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 427,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian added 2 cannot satisfy one photo",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 427,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian picker failure retries without automatic advance",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 452,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian busy picker blocks duplicate pick and advance",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 477,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "ordinary Guardian waits for private tokenless save confirmation",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 515,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "rejected Guardian photo save remains blocked and can retry",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 555,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "ordinary Guardian rejects photo outside own private Storage test.invalid/storage/v1/object/sign/profile-photos/other-owner/first.jpg",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 593,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "ordinary Guardian rejects photo outside own private Storage different.test.invalid/storage/v1/object/sign/profile-photos/guardian-signup-photo-owner/first.jpg",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 593,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "ordinary Guardian rejects photo outside own private Storage data URL",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 593,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian late picker ignores replaced owner",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 616,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian late picker ignores replaced account epoch",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 616,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian revoked preview ignores retained pick and late result",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 652,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "disposed Guardian ignores late picker progress and photo",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 688,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "legacy Guardian membership intent returns to required photo",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 712,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "unavailable restored Guardian photo cannot bypass question",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 759,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian recovers its saved first photo without choosing again",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 795,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian saved-photo failure blocks pick and advance until retry",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 840,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "six saved Guardian photos reuse main photo and forbid seventh pick",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 893,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "completed Guardian checkpoint waits for signing before identity",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 942,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "covered Guardian route denies its late picker result",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 987,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian busy photo cannot navigate back before picker closes",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1028,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian photo choose remains reachable at 1.0x on 320 phone",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1063,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian photo choose remains reachable at 2.0x on 320 phone",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1063,
+      "classification": "OLD ONLY",
+      "after_file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "profile failure cannot bypass protected Guardian marker recovery",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 402,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "profile failure cannot bypass protected Guardian draft recovery",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 402,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "profile failure cannot bypass protected Guardian malformed recovery",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 402,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "profile failure cannot bypass protected Guardian unavailable recovery",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 402,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "profile failure retains cached Guardian fallback after both markers prove empty",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 429,
+      "classification": "MIXED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "same-owner ABA during fallback Guardian marker read cannot open cached shell",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 440,
+      "classification": "PLANNED",
+      "after_file": "SOURCE/test/guardian_signup_router_recovery_test.dart"
+    }
+  ],
+  "after": [
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "ordinary launch/reset cannot enable Guardian fixtures",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 60
+    },
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "ordinary member uses real roster despite default demo preference",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 78
+    },
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "ordinary unavailable does not substitute fake Guardians",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 90
+    },
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "revocation withdraws preview and stale local action callbacks",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 105
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "pending ordinary membership is not confirmed inactive",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 139
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "503 membership read does not invent an inactive membership",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 157
+    },
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "late older request cannot overwrite a refreshed roster",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 133
+    },
+    {
+      "file": "SOURCE/test/guardian_preview_authority_test.dart",
+      "name": "account generation invalidates a pending member response",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 151
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "malformed membership read does not invent an inactive membership",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 157
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "confirmed false still clears the ordinary paid membership display",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 179
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "same-owner confirmed gain updates the mounted membership display",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 197
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "same-owner confirmed loss updates the mounted membership display",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 197
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "late paid reply is withdrawn for A-B",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 223
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "confirmed paid display withdraws on A-B without remount",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 250
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "late paid reply is withdrawn for A-B-A",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 223
+    },
+    {
+      "file": "SOURCE/test/guardian_profile_membership_truth_test.dart",
+      "name": "confirmed paid display withdraws on A-B-A without remount",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 250
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 0 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 1 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 2 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 3 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main 0 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 0 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 1 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main 1 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 2 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 3 active Journeys uses three rows on 320x568",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main 2 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 0 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main 3 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 1 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 2 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main larger permission header remains aligned at 320x568 with 2x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 490
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 3 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main removes only requested captions and keeps recorded identity/date",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 506
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 0 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 1 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_test.dart",
+      "name": "summary parser keeps three-state dates and rejects malformed rows",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 5
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 2 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 3 active Journeys uses three rows on 390x844",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 0 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 1 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 2 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main with 3 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 0 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 1 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main manage actions still require actual Confirm and respect Cancel",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 530
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 2 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional with 3 active Journeys uses three rows on 430x932",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Main unavailable Chat eligibility and Main required View survive caption cleanup",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 585
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main available permission headers and controls fit 320x568 at 2x text with bold false",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 417
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main available permission headers and controls fit 320x568 at 2x text with bold true",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 417
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional 0 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional 1 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main production failures fit 320x568 at 1.4x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 451
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional 2 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main production failures fit 320x568 at 2.0x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 451
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional 3 Journeys omits count and starts at the table header",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 390
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional larger permission header remains aligned at 320x568 with 2x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 490
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main loading and failure never claim pending empty Journeys",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 547
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional removes only requested captions and keeps recorded identity/date",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 506
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional available permission headers and controls fit 320x568 at 2x text with bold false",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 417
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional available permission headers and controls fit 320x568 at 2x text with bold true",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 417
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional production failures fit 320x568 at 1.4x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 451
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional production failures fit 320x568 at 2.0x text",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 451
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional manage actions still require actual Confirm and respect Cancel",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 530
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional loading and failure never claim pending empty Journeys",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 547
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Additional unavailable Chat eligibility and Main required View survive caption cleanup",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 585
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "Current Obligation remains for a real recorded waiting-review fixture",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 667
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "pending slots never write while a real Additional Journey remains independently writable",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 643
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "official Quiet sections page renders without retired content",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 715
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "normal page still fits and pagination/nav clearance does not change",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 698
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main access stays visible and Manage stays quiet",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 785
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "pending Profile\u2192Settings remains Checking rather than inactive",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 185
+    },
+    {
+      "file": "SOURCE/test/guardian_section_labels_test.dart",
+      "name": "unrecorded or unsupported DTO metadata is never replaced with fake facts",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 719
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "horizontal swipe changes Guardian and dots without a button",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 836
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "503 Profile\u2192Settings remains Unavailable",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 204
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional Guardian preview can show three active Journeys",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 883
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main Guardian shows all three named Journeys without scrolling",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 994
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "malformed Profile\u2192Settings remains Unavailable",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 204
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Additional Guardian Journey circles toggle in local preview",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1026
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "confirmed false Profile\u2192Settings retains canonical membership",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 221
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "confirmed paid Profile\u2192Settings retains canonical membership",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 221
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Main removal asks inline with Cancel and Confirm",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1071
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "shared pending read resolves unavailable while Settings stays open",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 244
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "shared pending read resolves paid while Settings stays open",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 244
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "Make Main and removal use the same inline confirmation",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1108
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "preview Journey-history switch remains interactive",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1174
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "same-owner confirmed gain updates mounted Settings",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 266
+    },
+    {
+      "file": "SOURCE/test/guardian_one_page_designs_test.dart",
+      "name": "past Journey summaries retains the switch without an info button",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1196
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "same-owner confirmed loss updates mounted Settings",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 266
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "mounted Settings withdraws paid display after A-B",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 294
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian requires photo after relationship before membership",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 391
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "Guardian marker re-enters setup with existing profile=false",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 222
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "Guardian marker re-enters setup with existing profile=true",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 222
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "legacy Guardian step four retains answers and membership at photo question",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 240
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "saved Guardian verification draft keeps owner and existing photo recovery",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 284
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "existing Seeker marker still selects its ordinary recovery flow",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 302
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.seeker malformed version marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.seeker malformed pending marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.seeker malformed extra field marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.seeker marker storage failure cannot open a cached Guardian shell",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 331
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.seeker marker cannot select an opposite-role saved draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 338
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.guardian malformed version marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "late pending reply cannot restore Settings after A-B",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 307
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.guardian malformed pending marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.guardian malformed extra field marker fails before selecting a valid Guardian draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 322
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.guardian marker storage failure cannot open a cached Guardian shell",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 331
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ZyraSignupRole.guardian marker cannot select an opposite-role saved draft",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 338
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "both pending roles conflict even with valid draft=false",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 351
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "both pending roles conflict even with valid draft=true",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 351
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "Guardian recovery cannot reuse a Seeker profile draft=false",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 366
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "Guardian recovery cannot reuse a Seeker profile draft=true",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 366
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "owner during ZyraSignupRole.seeker marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "epoch during ZyraSignupRole.seeker marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ABA during ZyraSignupRole.seeker marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "owner during ZyraSignupRole.guardian marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "epoch during ZyraSignupRole.guardian marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "ABA during ZyraSignupRole.guardian marker read rejects the stale route",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 381
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "mounted Settings withdraws paid display after A-B-A",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 294
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "late pending reply cannot restore Settings after A-B-A",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 307
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "quiet retained Settings source withdraws after A-B",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 328
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian cancelled 0 cannot satisfy one photo",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 427
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "quiet retained Settings source withdraws after A-B-A",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 328
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian added 0 cannot satisfy one photo",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 427
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "Settings source rebind withdraws and disposes its display subscription",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 365
+    },
+    {
+      "file": "SOURCE/test/guardian_settings_membership_truth_test.dart",
+      "name": "held Profile reply is harmless after Settings and Profile dispose",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 458
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian added 2 cannot satisfy one photo",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 427
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian picker failure retries without automatic advance",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 452
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian busy picker blocks duplicate pick and advance",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 477
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "ordinary Guardian waits for private tokenless save confirmation",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 515
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "rejected Guardian photo save remains blocked and can retry",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 555
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "ordinary Guardian rejects photo outside own private Storage test.invalid/storage/v1/object/sign/profile-photos/other-owner/first.jpg",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 593
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "ordinary Guardian rejects photo outside own private Storage different.test.invalid/storage/v1/object/sign/profile-photos/guardian-signup-photo-owner/first.jpg",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 593
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "ordinary Guardian rejects photo outside own private Storage data URL",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 593
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian late picker ignores replaced owner",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 616
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "Additional workspace receives authorised Journey context",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 16
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian late picker ignores replaced account epoch",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 616
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "Main summary preserves server row order and nullable end date",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 46
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian revoked preview ignores retained pick and late result",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 652
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "successful empty differs from unavailable",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 102
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "last-known rows stay visible and are labelled",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 139
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "embedded Seeker workspace uses the quiet full-page sections",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 164
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "disposed Guardian ignores late picker progress and photo",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 688
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime same-person Main change ignores an older summary read",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "legacy Guardian membership intent returns to required photo",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 712
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime same-person source replacement reloads and rejects old rows",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "unavailable restored Guardian photo cannot bypass question",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 759
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime thrown first read ends loading and actual Retry recovers",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian recovers its saved first photo without choosing again",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 795
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime current-source thrown refresh retains labelled rows and Retry",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime replacement source failure does not inherit old confirmed rows",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian saved-photo failure blocks pick and advance until retry",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 840
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime link-epoch replacement reloads the same person",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "six saved Guardian photos reuse main photo and forbid seventh pick",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 893
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "completed Guardian checkpoint waits for signing before identity",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 942
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime retained buttons cannot act for a replacement person binding",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime replacement withdraws rows and denies retained rendered actions",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "covered Guardian route denies its late picker result",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 987
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime same-owner epoch withdraws rows and denies retained rendered actions",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime sign-out withdraws rows and denies retained rendered actions",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+      "name": "synthetic workspace read and rendered-action lifetime disposed workspace ignores late rows and retained controls",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 216
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian busy photo cannot navigate back before picker closes",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1028
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian photo choose remains reachable at 1.0x on 320 phone",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1063
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "name": "Guardian photo choose remains reachable at 2.0x on 320 phone",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 1063
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "profile failure cannot bypass protected Guardian marker recovery",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 402
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "profile failure cannot bypass protected Guardian draft recovery",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 402
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "profile failure cannot bypass protected Guardian malformed recovery",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 402
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "profile failure cannot bypass protected Guardian unavailable recovery",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 402
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "profile failure retains cached Guardian fallback after both markers prove empty",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 429
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_router_recovery_test.dart",
+      "name": "same-owner ABA during fallback Guardian marker read cannot open cached shell",
+      "outcome": "success",
+      "skipped": false,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "declaration_line": 440
+    }
+  ],
+  "parity": true,
+  "exact_declaration_hash_multiset_parity": true,
+  "declarations_before": {
+    "SOURCE/test/guardian_one_page_designs_test.dart": [
+      {
+        "line": 381,
+        "sha256": "5032db6c9dacc7b3d51a26d1b768d76ae68707b53c8942e918184bc8e3305c57",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 417,
+        "sha256": "f8d5ae4a415a87a3202dda71baed5bb5c90aab0db4b60fa6b6f64a0f1b9d8222",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 451,
+        "sha256": "8a91efd4548edf630420dfeb05b307efb63bb674124f05eef9ad4d445c4210af",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 547,
+        "sha256": "160d74f0756f16f87be00d199d21fc307d57e1efabb35e702642082ed2ec03aa",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 643,
+        "sha256": "1c218b275461cc3310fdb48a8239d44ccb284288bd5dfcf37af2d4c1c1d78514",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 715,
+        "sha256": "731c7970186a85bec2673dc60219841c49f95a3b5ab3e7d578157f2e46b5166c",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 785,
+        "sha256": "fbe357f1316e24924005a96bb827000acaf5c906ee7f5d46ca946af531d6ef3a",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 836,
+        "sha256": "d4649013db7a39c0c6b7ab0d97035b4887215a9f1074e2aa81767c463f0ee93b",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 883,
+        "sha256": "126eb8a6c2066112bc1b05dab26bc58e0143aa4dd880922b87ca7b8869b6cdd4",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 994,
+        "sha256": "becc62b350cedadc58b48627389c2650665ad35ead29e7a451ae1e88ef20a815",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1026,
+        "sha256": "48dbf07916b9d939430ec8e96dccf38e377a1f14e4978a5c8c3d36d2b480e1f4",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1071,
+        "sha256": "1c662c84955bc8241c584675e43e600a8107de591b74fdd42d8a35999092fc09",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1108,
+        "sha256": "91c0580c4060d90ec76f9e73f585efddd27a1156962833c93d67cceab1f6921a",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1174,
+        "sha256": "604d6bba6a94cdbb1c66b825f92c2a88c0a0e97af4d8d0ef88e076ec0878b465",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1196,
+        "sha256": "df9fa74177382f8c29e6dcda6ed82a8e6a5618c1d96051677d820a55662eb79d",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_preview_authority_test.dart": [
+      {
+        "line": 60,
+        "sha256": "e818b369897d9a29577bed72216884c7e51456c2d8af0a2f80366fba12ff03f8",
+        "kind": "test"
+      },
+      {
+        "line": 78,
+        "sha256": "7f542ac8cfcd1900470cdd47b0d782e203999d7b76ee8558204bc3e07017ae82",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 90,
+        "sha256": "de802372997672693951d64bee60cabc3e9e985b8a4daab78e3de44a4d1bf9e2",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 105,
+        "sha256": "3f1ebb6cc69980cea2f3b354545db61dae7af3797b256077008bb0247fa4e6f7",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 133,
+        "sha256": "1744bf64a6aefe1149503c8bceb323e3ecc037f9f2d5c15caf05aa7886ff6e93",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 151,
+        "sha256": "cd522e9e9af4350d5c6b428504e6480064075b646008020117f0dedf181bf13c",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_profile_membership_truth_test.dart": [
+      {
+        "line": 139,
+        "sha256": "8be4f99f252e463b27d75ea8467e1186358f6b6b4ad0f5d9d2ba223b603c28ef",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 157,
+        "sha256": "d056dc291c4dd4b60658b3f5be4b5ba0dbbc09d985447535e71034772a73f24c",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 179,
+        "sha256": "df2497db5936f7a9a6d977a3b5bc149c522c646930385fac145e141a946f2d46",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 197,
+        "sha256": "8079e74f6ec8bbff3068509dec69a9dc46b62df92387db8d38c5ab47bff074e2",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 223,
+        "sha256": "cf697e59a7bfa20d94cee69f459f1f7e246d7a30e157de5d97e1e35bd8d02395",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 250,
+        "sha256": "1cc75ad16f8f6657e185073df7345b326e4e3ba598ba8b47f0ae36707b3bcef7",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_section_labels_test.dart": [
+      {
+        "line": 390,
+        "sha256": "c8ec4dc4440076fb73dece21e1244ca75c7e2eb8ac939d1428c90403cdf83689",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 490,
+        "sha256": "6624a49c007d60eccb0fd46012f72ca9c38c4a0e34912defb73c0ff4710b88d1",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 506,
+        "sha256": "ad92a6363e86703a64c932ac58262d1b9f43274738bee4e9eac689f13256760c",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 530,
+        "sha256": "cdb0c978177ad8a80b42a905ddbd88d94c16cbb7ce7d26e32b5f797fe5300967",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 585,
+        "sha256": "b9d643954932c93517258dbf8c11879e9a933c1fe00ee3ec3c497148653eea4f",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 667,
+        "sha256": "1ec32bb51d70be97d8fe6ba4b2221c3deae34f9a7dd771e34d752053632f709d",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 698,
+        "sha256": "da49c213e68eba6cf3db44ebe42a98537ccf109d78629bb14746d7defe4b4dc3",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 719,
+        "sha256": "05d2340640a8885a3a072f9c1c8fc69e5d425b3d6666658a52682e5f0914a133",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_seeker_workspace_test.dart": [
+      {
+        "line": 16,
+        "sha256": "1a8885b62546d84b0ce95ea38988d615d2729bcd8670aaa29ec06dfaba73973f",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 46,
+        "sha256": "e3fb081f9daf2628a788ccf9a5c7e311ffaae20ad8158af06895527f670ac1e3",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 102,
+        "sha256": "8ba42d6c13c0373eb333dbea38ad4c0dbef0532ddfadb53b84f52a40e3c57267",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 139,
+        "sha256": "a25943006bc8e6a6decddc281a9be91daaf2dd92a944a30e332ee9f214813a10",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 164,
+        "sha256": "55b071e59d880735f6ac35b898f77725b202bacae6259229d107847fbe2e6039",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 216,
+        "sha256": "4d165c9e129277e0978e2b2c3f67b46f9514ab0c8fa5cbadc66ee48705bb3566",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 662,
+        "sha256": "41f5bacdc36ea77e54c2e92052d3710f2fe39ffa99891759205dead2ac44953a",
+        "kind": "test"
+      }
+    ],
+    "SOURCE/test/guardian_settings_membership_truth_test.dart": [
+      {
+        "line": 185,
+        "sha256": "63d476f8f844138c3e19b8cbe8b79b3e425a155a3b50ad9a9045ecc55b8ad2f7",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 204,
+        "sha256": "09902565ac69997bca989910839916b99257ee2f1ca7cc357ddb84e62f4da5e6",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 221,
+        "sha256": "afa1b5f6eb3cf02b2f26dbc6611898e39ea6c4d3b0e14b95e65fa63f4b4e8eb7",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 244,
+        "sha256": "812a0e92f673489fb076a68c3d3147620b13cfde83317c0ba7231c97f77f1ab9",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 266,
+        "sha256": "09cdb5fb24b8b3e6af4fe34c4872961cd61ba8149edd3aa4642402686b7f7bb6",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 294,
+        "sha256": "c9cf0c13e246445d9f53612c4c9d0e3de690b6984da26c9eb16a642ab97166f0",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 307,
+        "sha256": "9e03afb06e0a78f5f2f208c17758fccf96c8a917ec5db037448b738d3882644f",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 328,
+        "sha256": "d80cdfb7b92958f0a8f9a3d21d473134742b8580fafe253705b0e6b7e4f52908",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 365,
+        "sha256": "1f1f7a28671fc8437cdf17796cc1489d56f6cd078ef48f8eccfa80040c84436f",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 458,
+        "sha256": "7aece0870305bfda2749a3a1eb38971350e1e6ac6fcf75313db8d7e2e196c6e4",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_signup_first_photo_flow_test.dart": [
+      {
+        "line": 391,
+        "sha256": "686c1c9b398126e1e005da9fcf9dc37c757d5dd952efc5eb887834098542107b",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 427,
+        "sha256": "859bd030add24c3f2a7f5cb7999f5bb3c5feeb80baa7ab3fabb38def8e8736fe",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 452,
+        "sha256": "d49c82ced5fcd24f936f33df8320ef5523b387af7ffb57bef8a17c0fcae4a0c4",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 477,
+        "sha256": "105dbb39116d279f672c265566115fc5bb7a900ba939b95d266c94ad5c650445",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 515,
+        "sha256": "086a88e942afbd3cd75446f8cc0d789a7a05f22d0211f5d666855653c1b178e4",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 555,
+        "sha256": "3bee3606e59c81236d9fca3bb4c9c023251b2eaa20f38e228cc8883bbc33bfa1",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 593,
+        "sha256": "248fc4cf8da2480640f57b09cfecc033eba4d2e21f00fcfb184f16c36bc07e3c",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 616,
+        "sha256": "f4e9512570e7055cc41604fc86d3539c24d27e3523b0d5e3754f0e65a64b81e8",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 652,
+        "sha256": "a1c2730e34b7292367966dc9b1159befa53ded16bdc1e1dc5cae67d977cea38d",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 688,
+        "sha256": "52ee80cefadf9e300a9a4338210b27ffff07be64552d22ff2b502f0a4d6fd8ba",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 712,
+        "sha256": "48ae25f7077bec0954ab9e93b20fdb5213393dcf28300c4f7d46bf420b01ecd0",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 759,
+        "sha256": "e81af5250c7c6d1ee854b8d375cb1602649b15ffa1cb872c40e9239210897bdc",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 795,
+        "sha256": "454dbe9a3973cba2778d201563e8b9be152cacd9223c81a52ab37554b1bd7f51",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 840,
+        "sha256": "bcb9eec8e7fdaf0b21609e3dae03acb55f42f9a5b7145ebd4a5cc3db0b563b8d",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 893,
+        "sha256": "d6fc0a5c57d781fbe18a5f199e5a75c217b61d0d673a6dc11aa6493b245a7f4f",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 942,
+        "sha256": "a306fd0f15389ef6b031b9b3f8228533ca3ca56f476e6f123396b6b7d621e28e",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 987,
+        "sha256": "4f79dfab04a75c2209c5be74381284681f4f21d6d8cf8383dfd7e4bbfa4902cd",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1028,
+        "sha256": "a9d251c0b15a89c0b4c2ee3f31091dde13356fabf889803ea0d6c20d24d22b10",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1063,
+        "sha256": "a7e331e40ac21d129e434c0c4fe9885fcf2b8e52f1078fbe66c8cbb27c5c3cb0",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_signup_router_recovery_test.dart": [
+      {
+        "line": 222,
+        "sha256": "787087f29a66ad18c1a435b64140203ce90dc8f251cdc2e47f661ee1ba2d73e2",
+        "kind": "test"
+      },
+      {
+        "line": 240,
+        "sha256": "35b93ac7dcc93738891c26644f118c3462de0d07953ce8118eba3b10ac9282bd",
+        "kind": "test"
+      },
+      {
+        "line": 284,
+        "sha256": "1a5e1a93650d00ddf42b408e89dc8ea816f5d96da9d0611bd9afd4cbec65a032",
+        "kind": "test"
+      },
+      {
+        "line": 302,
+        "sha256": "a9727162710985181a057025574e46269d11f6f863c5fd791587f580fb3972fe",
+        "kind": "test"
+      },
+      {
+        "line": 322,
+        "sha256": "a2ed86a7051619ddd1ec321f93ddfa58cf3e12e9ae6e8afb3fc10a91bc26d14b",
+        "kind": "test"
+      },
+      {
+        "line": 331,
+        "sha256": "bf68a0bdfa96532e91fcbc1638530049a1d89f9633eb3030cbc23e95ab7db8c4",
+        "kind": "test"
+      },
+      {
+        "line": 338,
+        "sha256": "b7c805f4b673b22a7e876b031f71b311ee179eb9f36f151d16749140e620a63c",
+        "kind": "test"
+      },
+      {
+        "line": 351,
+        "sha256": "795054d1143f23ccc0db8485c24c5d7b2563acdd372fd3275841b3cdc1326b98",
+        "kind": "test"
+      },
+      {
+        "line": 366,
+        "sha256": "444504faf60ab1345e9f2db99acd9caa9b3358336c21c92c4e2530697b0900f1",
+        "kind": "test"
+      },
+      {
+        "line": 381,
+        "sha256": "a1c0705f2ec69d0eb1f460669ff5fd59bd867aca1f78dae50af2a09af2d51f96",
+        "kind": "test"
+      },
+      {
+        "line": 402,
+        "sha256": "18d692d6302d94489d98d2b809ccdef02df35c8163ff829a7db6701ff70e4ec4",
+        "kind": "test"
+      },
+      {
+        "line": 429,
+        "sha256": "65d020805301eea135b024b2373ee4ab2eee13a58442712cee1c63af94c692cc",
+        "kind": "test"
+      },
+      {
+        "line": 440,
+        "sha256": "f81ac754d58dc3ba131a56592460156d5c4ee9cf609ea035d72f0d5556b520ac",
+        "kind": "test"
+      }
+    ]
+  },
+  "declarations_after": {
+    "SOURCE/test/guardian_one_page_designs_test.dart": [
+      {
+        "line": 381,
+        "sha256": "5032db6c9dacc7b3d51a26d1b768d76ae68707b53c8942e918184bc8e3305c57",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 417,
+        "sha256": "f8d5ae4a415a87a3202dda71baed5bb5c90aab0db4b60fa6b6f64a0f1b9d8222",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 451,
+        "sha256": "8a91efd4548edf630420dfeb05b307efb63bb674124f05eef9ad4d445c4210af",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 547,
+        "sha256": "160d74f0756f16f87be00d199d21fc307d57e1efabb35e702642082ed2ec03aa",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 643,
+        "sha256": "1c218b275461cc3310fdb48a8239d44ccb284288bd5dfcf37af2d4c1c1d78514",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 715,
+        "sha256": "731c7970186a85bec2673dc60219841c49f95a3b5ab3e7d578157f2e46b5166c",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 785,
+        "sha256": "fbe357f1316e24924005a96bb827000acaf5c906ee7f5d46ca946af531d6ef3a",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 836,
+        "sha256": "d4649013db7a39c0c6b7ab0d97035b4887215a9f1074e2aa81767c463f0ee93b",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 883,
+        "sha256": "126eb8a6c2066112bc1b05dab26bc58e0143aa4dd880922b87ca7b8869b6cdd4",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 994,
+        "sha256": "becc62b350cedadc58b48627389c2650665ad35ead29e7a451ae1e88ef20a815",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1026,
+        "sha256": "48dbf07916b9d939430ec8e96dccf38e377a1f14e4978a5c8c3d36d2b480e1f4",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1071,
+        "sha256": "1c662c84955bc8241c584675e43e600a8107de591b74fdd42d8a35999092fc09",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1108,
+        "sha256": "91c0580c4060d90ec76f9e73f585efddd27a1156962833c93d67cceab1f6921a",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1174,
+        "sha256": "604d6bba6a94cdbb1c66b825f92c2a88c0a0e97af4d8d0ef88e076ec0878b465",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1196,
+        "sha256": "df9fa74177382f8c29e6dcda6ed82a8e6a5618c1d96051677d820a55662eb79d",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_preview_authority_test.dart": [
+      {
+        "line": 60,
+        "sha256": "e818b369897d9a29577bed72216884c7e51456c2d8af0a2f80366fba12ff03f8",
+        "kind": "test"
+      },
+      {
+        "line": 78,
+        "sha256": "7f542ac8cfcd1900470cdd47b0d782e203999d7b76ee8558204bc3e07017ae82",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 90,
+        "sha256": "de802372997672693951d64bee60cabc3e9e985b8a4daab78e3de44a4d1bf9e2",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 105,
+        "sha256": "3f1ebb6cc69980cea2f3b354545db61dae7af3797b256077008bb0247fa4e6f7",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 133,
+        "sha256": "1744bf64a6aefe1149503c8bceb323e3ecc037f9f2d5c15caf05aa7886ff6e93",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 151,
+        "sha256": "cd522e9e9af4350d5c6b428504e6480064075b646008020117f0dedf181bf13c",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_profile_membership_truth_test.dart": [
+      {
+        "line": 139,
+        "sha256": "8be4f99f252e463b27d75ea8467e1186358f6b6b4ad0f5d9d2ba223b603c28ef",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 157,
+        "sha256": "d056dc291c4dd4b60658b3f5be4b5ba0dbbc09d985447535e71034772a73f24c",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 179,
+        "sha256": "df2497db5936f7a9a6d977a3b5bc149c522c646930385fac145e141a946f2d46",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 197,
+        "sha256": "8079e74f6ec8bbff3068509dec69a9dc46b62df92387db8d38c5ab47bff074e2",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 223,
+        "sha256": "cf697e59a7bfa20d94cee69f459f1f7e246d7a30e157de5d97e1e35bd8d02395",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 250,
+        "sha256": "1cc75ad16f8f6657e185073df7345b326e4e3ba598ba8b47f0ae36707b3bcef7",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_section_labels_test.dart": [
+      {
+        "line": 390,
+        "sha256": "c8ec4dc4440076fb73dece21e1244ca75c7e2eb8ac939d1428c90403cdf83689",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 490,
+        "sha256": "6624a49c007d60eccb0fd46012f72ca9c38c4a0e34912defb73c0ff4710b88d1",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 506,
+        "sha256": "ad92a6363e86703a64c932ac58262d1b9f43274738bee4e9eac689f13256760c",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 530,
+        "sha256": "cdb0c978177ad8a80b42a905ddbd88d94c16cbb7ce7d26e32b5f797fe5300967",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 585,
+        "sha256": "b9d643954932c93517258dbf8c11879e9a933c1fe00ee3ec3c497148653eea4f",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 667,
+        "sha256": "1ec32bb51d70be97d8fe6ba4b2221c3deae34f9a7dd771e34d752053632f709d",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 698,
+        "sha256": "da49c213e68eba6cf3db44ebe42a98537ccf109d78629bb14746d7defe4b4dc3",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 719,
+        "sha256": "05d2340640a8885a3a072f9c1c8fc69e5d425b3d6666658a52682e5f0914a133",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_seeker_workspace_test.dart": [
+      {
+        "line": 5,
+        "sha256": "41f5bacdc36ea77e54c2e92052d3710f2fe39ffa99891759205dead2ac44953a",
+        "kind": "test"
+      }
+    ],
+    "SOURCE/test/guardian_settings_membership_truth_test.dart": [
+      {
+        "line": 185,
+        "sha256": "63d476f8f844138c3e19b8cbe8b79b3e425a155a3b50ad9a9045ecc55b8ad2f7",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 204,
+        "sha256": "09902565ac69997bca989910839916b99257ee2f1ca7cc357ddb84e62f4da5e6",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 221,
+        "sha256": "afa1b5f6eb3cf02b2f26dbc6611898e39ea6c4d3b0e14b95e65fa63f4b4e8eb7",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 244,
+        "sha256": "812a0e92f673489fb076a68c3d3147620b13cfde83317c0ba7231c97f77f1ab9",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 266,
+        "sha256": "09cdb5fb24b8b3e6af4fe34c4872961cd61ba8149edd3aa4642402686b7f7bb6",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 294,
+        "sha256": "c9cf0c13e246445d9f53612c4c9d0e3de690b6984da26c9eb16a642ab97166f0",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 307,
+        "sha256": "9e03afb06e0a78f5f2f208c17758fccf96c8a917ec5db037448b738d3882644f",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 328,
+        "sha256": "d80cdfb7b92958f0a8f9a3d21d473134742b8580fafe253705b0e6b7e4f52908",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 365,
+        "sha256": "1f1f7a28671fc8437cdf17796cc1489d56f6cd078ef48f8eccfa80040c84436f",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 458,
+        "sha256": "7aece0870305bfda2749a3a1eb38971350e1e6ac6fcf75313db8d7e2e196c6e4",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_signup_first_photo_flow_test.dart": [
+      {
+        "line": 391,
+        "sha256": "686c1c9b398126e1e005da9fcf9dc37c757d5dd952efc5eb887834098542107b",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 427,
+        "sha256": "859bd030add24c3f2a7f5cb7999f5bb3c5feeb80baa7ab3fabb38def8e8736fe",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 452,
+        "sha256": "d49c82ced5fcd24f936f33df8320ef5523b387af7ffb57bef8a17c0fcae4a0c4",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 477,
+        "sha256": "105dbb39116d279f672c265566115fc5bb7a900ba939b95d266c94ad5c650445",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 515,
+        "sha256": "086a88e942afbd3cd75446f8cc0d789a7a05f22d0211f5d666855653c1b178e4",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 555,
+        "sha256": "3bee3606e59c81236d9fca3bb4c9c023251b2eaa20f38e228cc8883bbc33bfa1",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 593,
+        "sha256": "248fc4cf8da2480640f57b09cfecc033eba4d2e21f00fcfb184f16c36bc07e3c",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 616,
+        "sha256": "f4e9512570e7055cc41604fc86d3539c24d27e3523b0d5e3754f0e65a64b81e8",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 652,
+        "sha256": "a1c2730e34b7292367966dc9b1159befa53ded16bdc1e1dc5cae67d977cea38d",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 688,
+        "sha256": "52ee80cefadf9e300a9a4338210b27ffff07be64552d22ff2b502f0a4d6fd8ba",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 712,
+        "sha256": "48ae25f7077bec0954ab9e93b20fdb5213393dcf28300c4f7d46bf420b01ecd0",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 759,
+        "sha256": "e81af5250c7c6d1ee854b8d375cb1602649b15ffa1cb872c40e9239210897bdc",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 795,
+        "sha256": "454dbe9a3973cba2778d201563e8b9be152cacd9223c81a52ab37554b1bd7f51",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 840,
+        "sha256": "bcb9eec8e7fdaf0b21609e3dae03acb55f42f9a5b7145ebd4a5cc3db0b563b8d",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 893,
+        "sha256": "d6fc0a5c57d781fbe18a5f199e5a75c217b61d0d673a6dc11aa6493b245a7f4f",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 942,
+        "sha256": "a306fd0f15389ef6b031b9b3f8228533ca3ca56f476e6f123396b6b7d621e28e",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 987,
+        "sha256": "4f79dfab04a75c2209c5be74381284681f4f21d6d8cf8383dfd7e4bbfa4902cd",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1028,
+        "sha256": "a9d251c0b15a89c0b4c2ee3f31091dde13356fabf889803ea0d6c20d24d22b10",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 1063,
+        "sha256": "a7e331e40ac21d129e434c0c4fe9885fcf2b8e52f1078fbe66c8cbb27c5c3cb0",
+        "kind": "testWidgets"
+      }
+    ],
+    "SOURCE/test/guardian_signup_router_recovery_test.dart": [
+      {
+        "line": 222,
+        "sha256": "787087f29a66ad18c1a435b64140203ce90dc8f251cdc2e47f661ee1ba2d73e2",
+        "kind": "test"
+      },
+      {
+        "line": 240,
+        "sha256": "35b93ac7dcc93738891c26644f118c3462de0d07953ce8118eba3b10ac9282bd",
+        "kind": "test"
+      },
+      {
+        "line": 284,
+        "sha256": "1a5e1a93650d00ddf42b408e89dc8ea816f5d96da9d0611bd9afd4cbec65a032",
+        "kind": "test"
+      },
+      {
+        "line": 302,
+        "sha256": "a9727162710985181a057025574e46269d11f6f863c5fd791587f580fb3972fe",
+        "kind": "test"
+      },
+      {
+        "line": 322,
+        "sha256": "a2ed86a7051619ddd1ec321f93ddfa58cf3e12e9ae6e8afb3fc10a91bc26d14b",
+        "kind": "test"
+      },
+      {
+        "line": 331,
+        "sha256": "bf68a0bdfa96532e91fcbc1638530049a1d89f9633eb3030cbc23e95ab7db8c4",
+        "kind": "test"
+      },
+      {
+        "line": 338,
+        "sha256": "b7c805f4b673b22a7e876b031f71b311ee179eb9f36f151d16749140e620a63c",
+        "kind": "test"
+      },
+      {
+        "line": 351,
+        "sha256": "795054d1143f23ccc0db8485c24c5d7b2563acdd372fd3275841b3cdc1326b98",
+        "kind": "test"
+      },
+      {
+        "line": 366,
+        "sha256": "444504faf60ab1345e9f2db99acd9caa9b3358336c21c92c4e2530697b0900f1",
+        "kind": "test"
+      },
+      {
+        "line": 381,
+        "sha256": "a1c0705f2ec69d0eb1f460669ff5fd59bd867aca1f78dae50af2a09af2d51f96",
+        "kind": "test"
+      },
+      {
+        "line": 402,
+        "sha256": "18d692d6302d94489d98d2b809ccdef02df35c8163ff829a7db6701ff70e4ec4",
+        "kind": "test"
+      },
+      {
+        "line": 429,
+        "sha256": "65d020805301eea135b024b2373ee4ab2eee13a58442712cee1c63af94c692cc",
+        "kind": "test"
+      },
+      {
+        "line": 440,
+        "sha256": "f81ac754d58dc3ba131a56592460156d5c4ee9cf609ea035d72f0d5556b520ac",
+        "kind": "test"
+      }
+    ],
+    "SOURCE/test/guardian_seeker_workspace_old_app_test.dart": [
+      {
+        "line": 16,
+        "sha256": "1a8885b62546d84b0ce95ea38988d615d2729bcd8670aaa29ec06dfaba73973f",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 46,
+        "sha256": "e3fb081f9daf2628a788ccf9a5c7e311ffaae20ad8158af06895527f670ac1e3",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 102,
+        "sha256": "8ba42d6c13c0373eb333dbea38ad4c0dbef0532ddfadb53b84f52a40e3c57267",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 139,
+        "sha256": "a25943006bc8e6a6decddc281a9be91daaf2dd92a944a30e332ee9f214813a10",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 164,
+        "sha256": "55b071e59d880735f6ac35b898f77725b202bacae6259229d107847fbe2e6039",
+        "kind": "testWidgets"
+      },
+      {
+        "line": 216,
+        "sha256": "4d165c9e129277e0978e2b2c3f67b46f9514ab0c8fa5cbadc66ee48705bb3566",
+        "kind": "testWidgets"
+      }
+    ]
+  },
+  "unchanged_originals": {
+    "SOURCE/test/guardian_one_page_designs_test.dart": true,
+    "SOURCE/test/guardian_preview_authority_test.dart": true,
+    "SOURCE/test/guardian_profile_membership_truth_test.dart": true,
+    "SOURCE/test/guardian_section_labels_test.dart": true,
+    "SOURCE/test/guardian_seeker_workspace_test.dart": false,
+    "SOURCE/test/guardian_settings_membership_truth_test.dart": true,
+    "SOURCE/test/guardian_signup_first_photo_flow_test.dart": true,
+    "SOURCE/test/guardian_signup_router_recovery_test.dart": true
+  },
+  "runtime_before": 170,
+  "runtime_after": 170,
+  "declaration_count_before": 84,
+  "declaration_count_after": 84,
+  "counts_before": {
+    "SOURCE/test/guardian_preview_authority_test.dart": 6,
+    "SOURCE/test/guardian_profile_membership_truth_test.dart": 10,
+    "SOURCE/test/guardian_one_page_designs_test.dart": 45,
+    "SOURCE/test/guardian_section_labels_test.dart": 19,
+    "SOURCE/test/guardian_seeker_workspace_test.dart": 17,
+    "SOURCE/test/guardian_settings_membership_truth_test.dart": 17,
+    "SOURCE/test/guardian_signup_router_recovery_test.dart": 31,
+    "SOURCE/test/guardian_signup_first_photo_flow_test.dart": 25
+  },
+  "counts_after": {
+    "SOURCE/test/guardian_preview_authority_test.dart": 6,
+    "SOURCE/test/guardian_profile_membership_truth_test.dart": 10,
+    "SOURCE/test/guardian_one_page_designs_test.dart": 45,
+    "SOURCE/test/guardian_section_labels_test.dart": 19,
+    "SOURCE/test/guardian_seeker_workspace_test.dart": 1,
+    "SOURCE/test/guardian_settings_membership_truth_test.dart": 17,
+    "SOURCE/test/guardian_signup_first_photo_flow_test.dart": 25,
+    "SOURCE/test/guardian_signup_router_recovery_test.dart": 31,
+    "SOURCE/test/guardian_seeker_workspace_old_app_test.dart": 16
+  },
+  "classifications": {
+    "PLANNED": 27,
+    "OLD ONLY": 125,
+    "MIXED": 18
+  }
+}

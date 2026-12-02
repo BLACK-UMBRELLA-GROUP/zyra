@@ -1,0 +1,22 @@
+{
+  "verdict": "PASS",
+  "before_source_commit": true,
+  "reviewer": "classify_guardian_pages (Codex subagent; did not author implementation)",
+  "method": "Read-only git show accepted a640ea50 preimage directly in memory; compare exact parser/moved widget/group/setup/helper blocks and import identities; independently parse both reporter logs and inspect current source/selector.",
+  "declarations": [
+    84,
+    84
+  ],
+  "cases": [
+    170,
+    170
+  ],
+  "failure": 0,
+  "skip": 0,
+  "names_outcomes_metadata_multiset_equal": true,
+  "other_protected_paths_identical": 4186,
+  "private_fixture_boundary_preserved": true,
+  "manifest_change_required": false,
+  "findings": [],
+  "move_proof_reference": "MOVE_PROOF.json"
+}

@@ -1,0 +1,31 @@
+{
+  "protected": {
+    "checked": 4186,
+    "changed": [],
+    "manifest_sha256": "1b582f2100952680c9c26fe72080ad79a4e08342a9400d43c9a158e781790d9e"
+  },
+  "evidence": {
+    "checked": 26761,
+    "changed": [],
+    "manifest_sha256": "8c4e1c15bbd1d4472678b0f79f19023922494fac9b0d48543d27953440c939b9"
+  },
+  "ignored_evidence": {
+    "checked": 4001,
+    "changed": [],
+    "manifest_sha256": "fc1b97ee81d9a8543c49dc76addb0d2d08e190372d01dff99c6918010d9d745b"
+  },
+  "dirty": {
+    "checked": 748,
+    "changed": [],
+    "manifest_sha256": "07c8690d709a8cadbe2b21dedf203d10f0951692af553d4d0063569e9ba02ee6"
+  },
+  "index_entire_preserved_before_staging": true,
+  "timestamp": "2026-12-02T12:29:54Z",
+  "all_unchanged": true,
+  "working_queue171_reverse_proof": {
+    "only_owned_status_and_receipt_changed": true,
+    "preexisting_working_sha256": "5777d2a1b018dbc0223899265d2ed62f5c3577565d306b9b0ce838c64c395897",
+    "reverse_sha256": "5777d2a1b018dbc0223899265d2ed62f5c3577565d306b9b0ce838c64c395897",
+    "staged_queue_untouched": true
+  }
+}

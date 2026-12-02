@@ -1,0 +1,487 @@
+{
+  "line": 171,
+  "slice": "T05",
+  "document": "DOC-ZYRA-0548",
+  "oa": "OA-ZYRA-316",
+  "baseline": "a640ea508e0e4c37390168181f2fad9f763fc0dd",
+  "source_commit": "ccb899870418e8c8c4d7d35b02f0e9e19ee71f51",
+  "acceptance": "2026-12-02T12:25:52Z",
+  "start_pack_bytes": 24934,
+  "lessons_user_required_bytes": 27198,
+  "read_scope": "Named T05 map row + relevant inventory dependencies; brief; Q254/261/262; queue readiness/prior release; current8 tests/dependencies; driver/selector/workflow/code_size; handover standard. No broad map/register read.",
+  "preflight": {
+    "prior170_released": true,
+    "head_matches_delegation": true,
+    "priority185_186_187": "BUILT",
+    "later_priority_row": null,
+    "free_bytes": 16876437504
+  },
+  "local": {
+    "baseline": {
+      "command": [
+        "/Applications/ChatGPT.app/Contents/Resources/node",
+        "tooling/no_git_driver.mjs",
+        "flutter",
+        "test",
+        "--no-pub",
+        "--reporter",
+        "json",
+        "test/guardian_one_page_designs_test.dart",
+        "test/guardian_preview_authority_test.dart",
+        "test/guardian_profile_membership_truth_test.dart",
+        "test/guardian_section_labels_test.dart",
+        "test/guardian_seeker_workspace_test.dart",
+        "test/guardian_settings_membership_truth_test.dart",
+        "test/guardian_signup_first_photo_flow_test.dart",
+        "test/guardian_signup_router_recovery_test.dart"
+      ],
+      "exit_code": 0,
+      "seconds": 53.23962903022766
+    },
+    "final": {
+      "command": [
+        "/Applications/ChatGPT.app/Contents/Resources/node",
+        "tooling/no_git_driver.mjs",
+        "flutter",
+        "test",
+        "--no-pub",
+        "--reporter",
+        "json",
+        "test/guardian_one_page_designs_test.dart",
+        "test/guardian_preview_authority_test.dart",
+        "test/guardian_profile_membership_truth_test.dart",
+        "test/guardian_section_labels_test.dart",
+        "test/guardian_seeker_workspace_test.dart",
+        "test/guardian_settings_membership_truth_test.dart",
+        "test/guardian_signup_first_photo_flow_test.dart",
+        "test/guardian_signup_router_recovery_test.dart",
+        "test/guardian_seeker_workspace_old_app_test.dart"
+      ],
+      "exit_code": 0,
+      "seconds": 51.92299127578735
+    },
+    "analyze": {
+      "command": [
+        "/Applications/ChatGPT.app/Contents/Resources/node",
+        "tooling/no_git_driver.mjs",
+        "flutter",
+        "analyze",
+        "--no-pub"
+      ],
+      "exit_code": 0,
+      "seconds": 11.351866006851196
+    },
+    "runtime": [
+      170,
+      170
+    ],
+    "declarations": [
+      84,
+      84
+    ],
+    "skip": [
+      0,
+      0
+    ],
+    "fail": [
+      0,
+      0
+    ],
+    "exact_parity": true
+  },
+  "selector": {
+    "mode": "selected",
+    "tests": [
+      "test/guardian_seeker_workspace_old_app_test.dart",
+      "test/guardian_seeker_workspace_test.dart"
+    ]
+  },
+  "manual_full_required": false,
+  "manual_full_reason": "T05 is line171; no manifest/shard/scope/support/workflow change. Existing selector discovers original+sibling.",
+  "production_lib_changed": false,
+  "code_size_before": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,512 lines in 696 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "code_size_after": "| What | Size |\n|---|---|\n| All app code | 199,566 lines in 398 files |\n| Developer and preview code inside it | 81,851 lines in 116 files |\n| The Founder preview (planned app) | 46,398 lines in 51 files |\n| Test code | 280,517 lines in 697 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "public_checks": {
+    "A": "scoped input and outgoing source scans clear",
+    "B": "owned source/evidence0; inherited queue169 money hit byte-identical to preexisting staged queue and excluded from publication",
+    "C": "none",
+    "D": "none",
+    "E": "neutral wording",
+    "F": "none; app behavior/run instructions unchanged"
+  },
+  "classification_totals": {
+    "PLANNED": 27,
+    "OLD ONLY": 125,
+    "MIXED": 18
+  },
+  "moved": 16,
+  "new_question": null,
+  "live": false,
+  "failed_full_runs": 0,
+  "connectivity_failures": 0,
+  "raw_evidence": {
+    "analyze.log": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/analyze.log",
+      "bytes": 97,
+      "sha256": "712999e84f23b794fa64c533a625fe227a067d5e86b8be09e1e428a19a7f7f65"
+    },
+    "analyze.stderr": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/analyze.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "analyze_result.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/analyze_result.json",
+      "bytes": 209,
+      "sha256": "4f91c266bf180448a40303d5767f23c32d5b4a6cdc24c3dfe44faf8ca30a484e"
+    },
+    "baseline.jsonl": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/baseline.jsonl",
+      "bytes": 97455,
+      "sha256": "e128cf9429057b70900f45ca340cc535ad936d5a6e536d0daa0b283a31fb412b"
+    },
+    "baseline.stderr": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/baseline.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "baseline_cases.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/baseline_cases.json",
+      "bytes": 48393,
+      "sha256": "4eefa747a0208f1e8428484dbae7392fe19b72a7b0cba58e77d789804e07c332"
+    },
+    "baseline_result.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/baseline_result.json",
+      "bytes": 648,
+      "sha256": "4c3c6e3b81d0e15c5a782c812285746d969a826b962bc6821014351435fd3dfd"
+    },
+    "case_proof.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/case_proof.json",
+      "bytes": 158817,
+      "sha256": "92aff75d0861ae48af98963720e86b7b7968d2e9472b0ef5066138063f05c77a"
+    },
+    "ci_queue.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/ci_queue.json",
+      "bytes": 774,
+      "sha256": "9c3b61b51829e9774e20cfa880c56ae91aac6cd4cda9d86f6777983559462924"
+    },
+    "code_size_after.txt": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/code_size_after.txt",
+      "bytes": 400,
+      "sha256": "65f54b30e797d23d65a796bcbff5c222185fdfaced414da2a0caa2cca07f8db9"
+    },
+    "code_size_before.txt": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/code_size_before.txt",
+      "bytes": 400,
+      "sha256": "e80176a3d7249f7e95f898ea4a0fc1ce298db97ed7a5ce0447dae9e79004c088"
+    },
+    "final.jsonl": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/final.jsonl",
+      "bytes": 98339,
+      "sha256": "1bd32f8ac3fc80b07ba404516442c469955995c92136a2a80b90073ac770d8e0"
+    },
+    "final.stderr": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/final.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "final_result.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/final_result.json",
+      "bytes": 704,
+      "sha256": "4d23b9192f8804a0c3dc6a34144d2395143655bbc94d5b9b79f878e147bca6ce"
+    },
+    "full_run_metadata.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/full_run_metadata.json",
+      "bytes": 268,
+      "sha256": "7fd8c90b4c951a9545fc4b586646dfa9e7a4a8da0a17a7282f11355ca80e0664"
+    },
+    "hosted_baseline.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/hosted_baseline.json",
+      "bytes": 2061,
+      "sha256": "29fe6a3b89ead639fbc1ed9c313c6fc8024d898b14a2a50dde70b28338831589"
+    },
+    "intake.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/intake.json",
+      "bytes": 7600979,
+      "sha256": "5192a7f6307dc47c0ec68a794d1348eaea65026786f7eab4d3e20b10311d43c3"
+    },
+    "intake_index.bin": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/intake_index.bin",
+      "bytes": 1284678,
+      "sha256": "6f0449ff049bf1c32eb9b67cc6645f7b9f60653ea4affcfa7d18b8c1c3650334"
+    },
+    "intake_status.bin": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/intake_status.bin",
+      "bytes": 65275,
+      "sha256": "816303ee1c4839453b688da7d4c738b7445a09a86de191565192eaeade4de9b0"
+    },
+    "move_proof.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/move_proof.json",
+      "bytes": 608,
+      "sha256": "b2ea4056d52ef1ada989530587e882a25b4484aed9cca7b0ee7b8dc71b85566e"
+    },
+    "outgoing_source_secrets.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/outgoing_source_secrets.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "outgoing_source_secrets.log": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/outgoing_source_secrets.log",
+      "bytes": 177,
+      "sha256": "3187f6be5826376f1026afe396034837ac6ca1ea9b55f700c4a04cc7b9c5b158"
+    },
+    "preservation.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/preservation.json",
+      "bytes": 726,
+      "sha256": "67b158895cf1c3618ce5e622e7f6e1ad955d27966f2a20d9c230dc26037aea36"
+    },
+    "recent_runs.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/recent_runs.json",
+      "bytes": 834,
+      "sha256": "d89ccfa7ecd00e50b1646c5068b1c0d1156e9fa96bab0c903f4fd8172a29e843"
+    },
+    "source_commit.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/source_commit.json",
+      "bytes": 226,
+      "sha256": "ae1a3be52274545821e36be1c51bf0e077c52001a3ca7b555031e63e5e4607d3"
+    },
+    "source_public.log": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/source_public.log",
+      "bytes": 39,
+      "sha256": "9980bb2a131062b7fdcd7f74e716c29aad9f57994429eb4c9c2c481e336bc41a"
+    },
+    "source_public_results.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/source_public_results.json",
+      "bytes": 27,
+      "sha256": "495c391c56ca653591423336ccafd5a43bd94162e50fc7a149d4ba35d971877b"
+    },
+    "source_run.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/source_run.json",
+      "bytes": 194,
+      "sha256": "ff42795a20e833605b8375946663768e6f5deab661311fc84501b075c8cb084f"
+    },
+    "source_secrets.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/source_secrets.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "source_secrets.log": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/source_secrets.log",
+      "bytes": 146,
+      "sha256": "7994cab4d75e3d38a6b23a4a95c46d3ff8c5a90db0ab2078a0a3c79424b68bf1"
+    },
+    "source_selection.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/source_selection.json",
+      "bytes": 128,
+      "sha256": "4c0d418672ddd9a1af55cceb1ee9b7bbbfaeef4f3fc9561c0e96d7cd52f41bd7"
+    },
+    "source_selection.stderr": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/source_selection.stderr",
+      "bytes": 56,
+      "sha256": "10a7787c9f3f202c70151ae5df6ecc11087c20c42a8251eaef968be6f228ff59"
+    },
+    "start_pack.txt": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/start_pack.txt",
+      "bytes": 24934,
+      "sha256": "2c39df5a246e637afe9c7d2b1697806c21cd170a2b6d768056e39e98fcaf9bdc"
+    },
+    "supplemental_preservation.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/supplemental_preservation.json",
+      "bytes": 510,
+      "sha256": "99cfbc3c524b2468f5f4137b07a0291b8637b93e85f955bc647a2f9a58e7e125"
+    },
+    "usage_checkpoint.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/usage_checkpoint.json",
+      "bytes": 613,
+      "sha256": "8b19e7fc0a99cc1a262af3cb51ff710fa8abbeae07a3a0b5260f67cd074f4c7d"
+    },
+    "hosted_required.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/hosted_required.json",
+      "bytes": 9000,
+      "sha256": "6e21b9a74ef6d8f9e5da5369979bec9c5e31b28a9bc414140f512ea4cfdc3483"
+    },
+    "final_preservation.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/final_preservation.json",
+      "bytes": 544,
+      "sha256": "b3a8a2a27c93d15908962dc4bc7377e8f9c219eb9f72596b0c97711567105ff6"
+    },
+    "usage_checkpoint_final.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/usage_checkpoint_final.json",
+      "bytes": 613,
+      "sha256": "02a3f65b5570081927022d33f4fe2aaa34c8a87e2cb819bc9bea9bca8ec3b5e4"
+    },
+    "evidence_public_results.json": {
+      "local_path": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-171-t05/work/t05/evidence_public_results.json",
+      "bytes": 43,
+      "sha256": "6501d37d05c93ff70b91783b3d09209fcba1c81f8114762935d583f17ae9e8ed"
+    }
+  },
+  "root_count_only_checkpoint": {
+    "timestamp": "2026-12-02T12:36:10.872Z",
+    "info": {
+      "total_token_usage": {
+        "input_tokens": 6273376,
+        "cached_input_tokens": 6150016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 32166,
+        "reasoning_output_tokens": 9730,
+        "total_tokens": 6305542
+      },
+      "last_token_usage": {
+        "input_tokens": 156197,
+        "cached_input_tokens": 155904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1316,
+        "reasoning_output_tokens": 516,
+        "total_tokens": 157513
+      },
+      "last_usage_includes_reasoning": true,
+      "model_context_window": 475000
+    }
+  },
+  "hosted": {
+    "source_commit": "ccb899870418e8c8c4d7d35b02f0e9e19ee71f51",
+    "run_id": 46881770465,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46881770465",
+    "required_pass": true,
+    "required_jobs": [
+      {
+        "id": 143463192235,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143463475208,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "selected_tests": [
+      "test/guardian_seeker_workspace_old_app_test.dart",
+      "test/guardian_seeker_workspace_test.dart"
+    ],
+    "pass": 17,
+    "fail": 0,
+    "skip": 0,
+    "analyzer": "No issues found! (ran in 32.4s)",
+    "terminal": "00:02 +17: All tests passed!",
+    "console_visible_cases": [
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "Additional workspace receives authorised Journey context"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "Main summary preserves server row order and nullable end date"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "successful empty differs from unavailable"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "last-known rows stay visible and are labelled"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "embedded Seeker workspace uses the quiet full-page sections"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime same-person Main change ignores an older summary read"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime same-person source replacement reloads and rejects old rows"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime thrown first read ends loading and actual Retry recovers"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime current-source thrown refresh retains labelled rows and Retry"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime replacement source failure does not inherit old confirmed rows"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime link-epoch replacement reloads the same person"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime retained buttons cannot act for a replacement person binding"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime replacement withdraws rows and denies retained rendered actions"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime same-owner epoch withdraws rows and denies retained rendered actions"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime sign-out withdraws rows and denies retained rendered actions"
+      },
+      {
+        "file": "test/guardian_seeker_workspace_old_app_test.dart",
+        "name": "synthetic workspace read and rendered-action lifetime disposed workspace ignores late rows and retained controls"
+      }
+    ],
+    "console_names_complete": false,
+    "console_names_visible": 16,
+    "expected_case_names": 17,
+    "comparison": "Matching local originals baseline17 -> retained1+sibling16 exact names/bodies/outcomes/skip states. Last comparable full green46863744747:8376PASS/251SKIP, source workspace blob identical. Historical full console exposes11/17names; present selected console exposes16/17names; parser completes during interleaved output. Different overall selection disclosed; no claim of whole-app parity.",
+    "manual_full_required": false,
+    "report_only_audits": "Existing full-text-audit jobs are report-only per workflow; not required source gates. Evidence push only after required jobs verified green.",
+    "logs_summary": [
+      {
+        "id": 143463192235,
+        "name": "Select Flutter tests",
+        "terminal": [],
+        "relevant": [
+          "Selected 2 tests by folder, import and source contract."
+        ]
+      },
+      {
+        "id": 143463475208,
+        "name": "Flutter checks (shard 0)",
+        "terminal": [
+          "2026-12-02T12:34:31.7241783Z No issues found! (ran in 32.4s)",
+          "2026-12-02T12:34:55.1420222Z 00:02 +17: All tests passed!"
+        ],
+        "relevant": [
+          "ZYRA_TESTS: [\"test/guardian_seeker_workspace_old_app_test.dart\",\"test/guardian_seeker_workspace_test.dart\"]",
+          "00:00 +0: loading /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart",
+          "00:00 +0: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: Additional workspace receives authorised Journey context",
+          "00:00 +1: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: Additional workspace receives authorised Journey context",
+          "00:00 +2: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: Main summary preserves server row order and nullable end date",
+          "00:01 +3: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: successful empty differs from unavailable",
+          "00:01 +4: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: last-known rows stay visible and are labelled",
+          "00:01 +5: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: embedded Seeker workspace uses the quiet full-page sections",
+          "00:01 +6: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime (setUpAll)",
+          "00:01 +6: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime same-person Main change ignores an older summary read",
+          "00:01 +7: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime same-person source replacement reloads and rejects old rows",
+          "00:01 +8: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime thrown first read ends loading and actual Retry recovers",
+          "00:01 +9: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime current-source thrown refresh retains labelled rows and Retry",
+          "00:01 +10: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime replacement source failure does not inherit old confirmed rows",
+          "00:01 +11: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime link-epoch replacement reloads the same person",
+          "00:01 +12: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime retained buttons cannot act for a replacement person binding",
+          "00:01 +13: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime replacement withdraws rows and denies retained rendered actions",
+          "00:02 +14: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime same-owner epoch withdraws rows and denies retained rendered actions",
+          "00:02 +15: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime sign-out withdraws rows and denies retained rendered actions",
+          "00:02 +16: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime disposed workspace ignores late rows and retained controls",
+          "00:02 +17: /home/runner/work/zyra/zyra/SOURCE/test/guardian_seeker_workspace_old_app_test.dart: synthetic workspace read and rendered-action lifetime (tearDownAll)"
+        ]
+      }
+    ]
+  },
+  "status": "BUILT",
+  "evidence_review": "EVIDENCE_REVIEW.json PASS",
+  "hosted_required_source_gate_preserved_before_evidence_push": true
+}
