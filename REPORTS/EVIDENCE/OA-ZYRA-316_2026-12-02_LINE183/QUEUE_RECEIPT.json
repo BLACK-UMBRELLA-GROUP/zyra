@@ -1,0 +1,19 @@
+{
+  "line": 183,
+  "status_before": "WAITING",
+  "status_after": "BUILT",
+  "only_owner_cells_changed": [
+    4,
+    5
+  ],
+  "note_cell_unchanged": true,
+  "other_queue_bytes_equal": true,
+  "before_sha256": "79a8f51378c36c025cae8edc8493f5ef5422dba642e27bfb92f033740d109712",
+  "after_sha256": "7ea3cf1a4b452e00908f50a20c35f5f5839b55486216de8573a7b2deba09522b",
+  "working_only": true,
+  "publication": "Inherited mixed-staged queue excluded; owner status/built-on cells evidenced here. Exact inherited staging retained.",
+  "source_commit": "06a2b4c7cf9cfba276a24f1ad64d92a44634660b",
+  "next_line_started": false,
+  "question": null,
+  "live": false
+}

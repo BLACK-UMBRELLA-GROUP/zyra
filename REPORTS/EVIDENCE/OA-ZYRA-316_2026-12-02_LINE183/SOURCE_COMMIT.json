@@ -1,0 +1,22 @@
+{
+  "sha": "06a2b4c7cf9cfba276a24f1ad64d92a44634660b",
+  "parent": "ca9180746e2ae1f14cc0c37f3e18a9b787b41992",
+  "paths": [
+    "SOURCE/test/zyra_one_app_release_tooling_contract_old_app_test.dart",
+    "SOURCE/test/zyra_one_app_release_tooling_contract_test.dart"
+  ],
+  "foreign_index_preserved": true,
+  "public_source_check_exit": 0,
+  "content_secret_check_exit": 0,
+  "outgoing_secret_scan_exit": 0,
+  "selection": {
+    "mode": "selected",
+    "tests": [
+      "test/zyra_one_app_release_tooling_contract_old_app_test.dart",
+      "test/zyra_one_app_release_tooling_contract_test.dart"
+    ]
+  },
+  "selector_reason": "Selected 2 tests by folder, import and source contract.",
+  "manual_full_required": false,
+  "manual_full_reason": "No manifest/shard/scope/support/workflow changed; T17 is not line172/178/184"
+}

@@ -1,0 +1,77 @@
+{
+  "exact_file_mapping_name_outcome_multiset_equal": true,
+  "per_file": {
+    "SOURCE/test/zyra_my_zyra_permanent_navigation_test.dart": {
+      "declarations_before": 8,
+      "declarations_after": 8,
+      "runtime_before": 8,
+      "runtime_after": 8
+    },
+    "SOURCE/test/zyra_observability_funnel_wiring_test.dart": {
+      "declarations_before": 3,
+      "declarations_after": 3,
+      "runtime_before": 3,
+      "runtime_after": 3
+    },
+    "SOURCE/test/zyra_one_app_release_tooling_contract_test.dart": {
+      "declarations_before": 13,
+      "declarations_after": 10,
+      "runtime_before": 13,
+      "runtime_after": 10
+    },
+    "SOURCE/test/zyra_one_upgrade_page_test.dart": {
+      "declarations_before": 7,
+      "declarations_after": 7,
+      "runtime_before": 9,
+      "runtime_after": 9
+    },
+    "SOURCE/test/zyra_personal_hide_privacy_test.dart": {
+      "declarations_before": 5,
+      "declarations_after": 5,
+      "runtime_before": 6,
+      "runtime_after": 6
+    },
+    "SOURCE/test/zyra_quiet_dashboard_activity_preview_test.dart": {
+      "declarations_before": 8,
+      "declarations_after": 8,
+      "runtime_before": 11,
+      "runtime_after": 11
+    },
+    "SOURCE/test/zyra_quiet_dashboard_test.dart": {
+      "declarations_before": 18,
+      "declarations_after": 18,
+      "runtime_before": 27,
+      "runtime_after": 27
+    },
+    "SOURCE/test/zyra_request_page_titles_test.dart": {
+      "declarations_before": 2,
+      "declarations_after": 2,
+      "runtime_before": 15,
+      "runtime_after": 15
+    },
+    "SOURCE/test/zyra_one_app_release_tooling_contract_old_app_test.dart": {
+      "declarations_before": 0,
+      "declarations_after": 3,
+      "runtime_before": 0,
+      "runtime_after": 3
+    }
+  },
+  "before": {
+    "passed": 92,
+    "skipped": 0,
+    "failed": 0
+  },
+  "after": {
+    "passed": 92,
+    "skipped": 0,
+    "failed": 0
+  },
+  "declarations_before_after": [
+    64,
+    64
+  ],
+  "existing_skips_preserved": true,
+  "grouping_setup_harness_goldens_preserved": true,
+  "case_line_offsets_changed_only_in_cut_contract_file": true,
+  "runtime_count_source": "protected flutter json reporter; hidden loader/hooks excluded by testDone.hidden, dynamic loops counted from emitted cases"
+}

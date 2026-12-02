@@ -1,0 +1,41 @@
+{
+  "root": {
+    "thread_id": "01a237a8-61b6-7da2-a5f5-2d77e699fa5a",
+    "timestamp": "2026-12-02T16:53:46.960Z",
+    "usage": {
+      "input_tokens": 2940763,
+      "cached_input_tokens": 2838016,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 14551,
+      "reasoning_output_tokens": 3903,
+      "total_tokens": 2955314
+    }
+  },
+  "helpers": [
+    {
+      "thread_id": "01a237a8-e3ab-7db3-ab87-d7344d72a821",
+      "timestamp": "2026-12-02T16:56:11.030Z",
+      "usage": {
+        "input_tokens": 1772198,
+        "cached_input_tokens": 1703936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5360,
+        "reasoning_output_tokens": 1256,
+        "total_tokens": 1777558
+      }
+    },
+    {
+      "thread_id": "01a237a8-f4d4-7412-9fe0-1df9cd8afe5e",
+      "timestamp": "2026-12-02T16:53:33.201Z",
+      "usage": {
+        "input_tokens": 1063315,
+        "cached_input_tokens": 1024384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3359,
+        "reasoning_output_tokens": 622,
+        "total_tokens": 1066674
+      }
+    }
+  ],
+  "scope": "Count-only checkpoints from own known sessions; no transcript kept; final turn adds usage after checkpoint"
+}

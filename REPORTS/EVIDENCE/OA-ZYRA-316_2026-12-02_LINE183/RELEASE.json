@@ -1,0 +1,22 @@
+{
+  "source_commit": "06a2b4c7cf9cfba276a24f1ad64d92a44634660b",
+  "source_required_checks": "GREEN",
+  "hosted_run": 46929531124,
+  "source_owner": "line183 T17 only; read-only helpers",
+  "index_release": "No owned source paths staged; inherited entries exact excluding owned committed paths; scoped evidence publication checked separately",
+  "foreign_index_sha256": "b535edd70be67dbc2e1be47fb8910731f01b70e8efa8368f3506dd1804a03c82",
+  "source_lib_no_byte_changes": true,
+  "case_total": 92,
+  "declarations": 64,
+  "old_cases_moved": 3,
+  "approved_exceptions": {
+    "whole_old_only_files": 3,
+    "shared_private_fixture_files": 3,
+    "mixed_cases": 2
+  },
+  "new_question": null,
+  "prior_Q264": "Unrelated T16 ignored-audit issue untouched; its test not run",
+  "next_line_started": false,
+  "release_condition": "Exact-source gate green and verified scoped evidence commit/push; no evidence-only CI wait",
+  "timestamp": "2026-12-02T16:58:33.620100+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "commit": "06a2b4c7cf9cfba276a24f1ad64d92a44634660b",
+  "accepted_baseline": "ca9180746e2ae1f14cc0c37f3e18a9b787b41992",
+  "flutter_version": "3.44.2",
+  "mode": "protected offline focused tests; no app build",
+  "timestamp": "2026-12-02T16:54:05.660235+00:00",
+  "scope": "T17 DOC-ZYRA-0560 OA-ZYRA-316",
+  "live": false
+}

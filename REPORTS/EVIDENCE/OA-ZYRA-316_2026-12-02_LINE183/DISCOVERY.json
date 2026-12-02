@@ -1,0 +1,21 @@
+{
+  "changed_source_files": [
+    "SOURCE/test/zyra_one_app_release_tooling_contract_test.dart",
+    "SOURCE/test/zyra_one_app_release_tooling_contract_old_app_test.dart"
+  ],
+  "manifests_shards_scope_test_support_workflows_touched": [],
+  "actual_selection": {
+    "mode": "selected",
+    "tests": [
+      "test/zyra_one_app_release_tooling_contract_old_app_test.dart",
+      "test/zyra_one_app_release_tooling_contract_test.dart"
+    ]
+  },
+  "recursive_shard_discovery": "Existing _test.dart enumeration includes sibling once tracked",
+  "other_tests_import_originals": false,
+  "existing_references": "line185 capture driver hashes titles original only; FAILURE_DECISIONS names retained title cases; no update needed",
+  "manual_full_required": false,
+  "manual_full_rule": "Only manifest/shard/scope/test-support/workflow changes or line172/178/184; none applies",
+  "S44": "No new whole-app gate or workflow code",
+  "side_effect_review": "No unconditional evidence writer; upgrade _capture guard remains empty and baselineSetUp(evidenceRoot:null) unchanged; no T16 panel test run"
+}

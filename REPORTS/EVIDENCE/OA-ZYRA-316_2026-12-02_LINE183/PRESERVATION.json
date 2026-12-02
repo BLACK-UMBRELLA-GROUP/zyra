@@ -1,0 +1,74 @@
+{
+  "groups": {
+    "production_lib": {
+      "files_before": 400,
+      "files_after": 400,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "before_manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5",
+      "after_manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5"
+    },
+    "source_workflows": {
+      "files_before": 4202,
+      "files_after": 4203,
+      "changed_existing_paths": [
+        "SOURCE/test/zyra_one_app_release_tooling_contract_test.dart"
+      ],
+      "added_paths": [
+        "SOURCE/test/zyra_one_app_release_tooling_contract_old_app_test.dart"
+      ],
+      "exact_existing_bytes_equal": false,
+      "before_manifest_sha256": "02511c31f9b18fb73476f46628ce97ebc00d63c5f90a2e3130cccf4cff87c1a3",
+      "after_manifest_sha256": "177785bf3448e0095c1d5a2ac35ed4d2c1877e2dd0f8d178b4c55ce09aa812c1"
+    },
+    "scoped": {
+      "files_before": 8,
+      "files_after": 8,
+      "changed_existing_paths": [
+        "SOURCE/test/zyra_one_app_release_tooling_contract_test.dart"
+      ],
+      "added_paths": [],
+      "exact_existing_bytes_equal": false,
+      "before_manifest_sha256": "995918fa1ffcd14dc52a6b8e000222efaeaf4acc77851b95802f2e09fe92f3d1",
+      "after_manifest_sha256": "622b6ff3ac082be660cbe9c10efeca76a0a1bd56761a79491291dec246142ff5"
+    },
+    "prior_receipts": {
+      "files_before": 26976,
+      "files_after": 26976,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "before_manifest_sha256": "4dbf054466264e561bbf2996419648e5894580a555adccc42a8f3abbd45a8f69",
+      "after_manifest_sha256": "4dbf054466264e561bbf2996419648e5894580a555adccc42a8f3abbd45a8f69"
+    },
+    "ignored_build_evidence": {
+      "files_before": 16321,
+      "files_after": 16321,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "before_manifest_sha256": "68681f86fbb055a58484cb8af700cb3a29254fa37049a2d02cd36acbdf601381",
+      "after_manifest_sha256": "68681f86fbb055a58484cb8af700cb3a29254fa37049a2d02cd36acbdf601381"
+    },
+    "golden_capture_images": {
+      "files_before": 11439,
+      "files_after": 11439,
+      "changed_existing_paths": [],
+      "added_paths": [],
+      "exact_existing_bytes_equal": true,
+      "before_manifest_sha256": "e341a3a8229603c23777281f8f86b7048b3040d9413383f9d9239841c3ac459b",
+      "after_manifest_sha256": "e341a3a8229603c23777281f8f86b7048b3040d9413383f9d9239841c3ac459b"
+    }
+  },
+  "foreign_index_entries": 10047,
+  "foreign_index_sha256": "d4f7b5e5984194398b3248f9400c2d928560c0b51a0e2bd2891192d7347d301a",
+  "foreign_index_exact_equal": true,
+  "preexisting_dirty_files": 656,
+  "changed_preexisting_dirty_paths": [],
+  "seven_unmodified_originals_exact": true,
+  "snapshots": "hash manifests only; no source or compiled build copies",
+  "test_support_identity": "Existing support/harness/helpers and workflows included in source_workflows hashes",
+  "capture_generation": false,
+  "ignored_audit_json_preserved": true
+}

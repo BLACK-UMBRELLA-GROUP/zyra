@@ -1,0 +1,15 @@
+{
+  "A": "source/evidence content and outgoing range scans exit0; post-source push range scan exit0",
+  "B": "source/evidence public checks0hits; own queue cells0hits, inherited mixed queue excluded from publication",
+  "C": "none",
+  "D": "none",
+  "E": "neutral",
+  "F": "none",
+  "independent_source_review": "PASS before source commit and publication",
+  "exact_paths_only": true,
+  "evidence_public_files_checked": 19,
+  "evidence_public_check_exit": 0,
+  "queue_public_check_exit": 1,
+  "queue_hits": "inherited existing findings only; owner cells change status/built-on only; not swept",
+  "evidence_secret_scan_exit": 0
+}

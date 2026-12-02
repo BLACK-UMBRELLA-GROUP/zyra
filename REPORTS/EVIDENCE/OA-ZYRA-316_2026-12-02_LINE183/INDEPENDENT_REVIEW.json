@@ -1,0 +1,30 @@
+{
+  "reviewer": "read-only review_contract agent; separate review_cases agent checked other four files",
+  "verdict": "PASS",
+  "before_source_publication": true,
+  "verified": [
+    "exact original HEAD minus three declaration blocks and following separators",
+    "each moved block occurs once byte-identical in sibling and in original order",
+    "13 original declarations => 10+3; total slice64",
+    "_dartFiles unchanged and retained only in original",
+    "all seven other originals exact",
+    "rule3 mixed assertions and rule11 fixture exceptions preserved",
+    "recursive CI discovery includes tracked sibling; no list edits"
+  ],
+  "actionable_findings": [],
+  "final_evidence_review": {
+    "reviewer": "review_cases, read-only",
+    "verdict": "PASS",
+    "checks": [
+      "actual reporter cases match classification and parity proof",
+      "P29/M2/O61;3moved/58old-retained;64declarations/92cases",
+      "original/sibling exact moved block hashes rechecked against accepted ca918074",
+      "seven other originals exact",
+      "source commit exactly two authorized tests",
+      "no manual-full trigger",
+      "size deltas and scoped preservation coherent",
+      "note3688bytes; hosted proof honestly pending at review"
+    ],
+    "actionable_findings": []
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "checked_source_commit": "06a2b4c7cf9cfba276a24f1ad64d92a44634660b",
+  "run_id": 46929531124,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46929531124",
+  "required_jobs": [
+    {
+      "id": 143634660998,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 143634969336,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "hosted_log_summary": [
+    "2026-12-02T16:57:01.0888496Z   ZYRA_TEST_MODE: selected",
+    "2026-12-02T16:57:01.0888922Z   ZYRA_TESTS: [\"test/zyra_one_app_release_tooling_contract_old_app_test.dart\",\"test/zyra_one_app_release_tooling_contract_test.dart\"]",
+    "2026-12-02T16:57:09.4493440Z 00:00 +0: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_test.dart: an email domain is absent from the developer authorization gate",
+    "2026-12-02T16:57:09.4665385Z 00:00 +1: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_old_app_test.dart: TestFlight developer surfaces use capability, not build mode",
+    "2026-12-02T16:57:09.4730381Z 00:00 +2: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_old_app_test.dart: TestFlight developer surfaces use capability, not build mode",
+    "2026-12-02T16:57:09.4764924Z 00:00 +3: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_test.dart: every onboarding preview leaf fails closed on capability loss",
+    "2026-12-02T16:57:09.4805738Z 00:00 +4: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_old_app_test.dart: legacy live-account Journey jump controls and client helpers are absent",
+    "2026-12-02T16:57:09.4824490Z 00:00 +5: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_old_app_test.dart: legacy live-account Journey jump controls and client helpers are absent",
+    "2026-12-02T16:57:09.4833534Z 00:00 +6: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_test.dart: privileged developer services never trust build mode",
+    "2026-12-02T16:57:09.4853001Z 00:00 +7: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_old_app_test.dart: Guardian shell removes its developer listener after claim loss",
+    "2026-12-02T16:57:09.4863134Z 00:00 +8: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_test.dart: real release error handling remains a build-mode concern",
+    "2026-12-02T16:57:09.4958080Z 00:00 +9: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_test.dart: ordinary product UI cannot add its own app-variant fork",
+    "2026-12-02T16:57:09.5737776Z 00:00 +10: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_test.dart: unsupported native identity has no backend or Welcome escape",
+    "2026-12-02T16:57:09.5758516Z 00:00 +11: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_test.dart: retired Developer Access entries and destinations have no source route",
+    "2026-12-02T16:57:09.5773078Z 00:00 +12: /home/runner/work/zyra/zyra/SOURCE/test/zyra_one_app_release_tooling_contract_test.dart: demo ZYRA Codes require both Founder authority and preview isolation",
+    "2026-12-02T16:57:09.5875768Z 00:00 +13: All tests passed!"
+  ],
+  "last_green_full_comparison": {
+    "run_id": 46914832353,
+    "source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+    "logs": [
+      {
+        "job": 143581391212,
+        "bytes": 641954,
+        "lines": [
+          "2026-12-02T15:32:02.2441297Z   ZYRA_TEST_MODE: full",
+          "2026-12-02T15:40:37.9773904Z 08:18 +2812 ~139: All tests passed!"
+        ]
+      },
+      {
+        "job": 143581391259,
+        "bytes": 589939,
+        "lines": [
+          "2026-12-02T15:32:16.2876111Z   ZYRA_TEST_MODE: full",
+          "2026-12-02T15:41:11.8997222Z 08:39 +2704 ~71: All tests passed!"
+        ]
+      },
+      {
+        "job": 143581391285,
+        "bytes": 600757,
+        "lines": [
+          "2026-12-02T15:33:08.1498253Z   ZYRA_TEST_MODE: full",
+          "2026-12-02T15:44:59.6225703Z 11:29 +2860 ~41: All tests passed!"
+        ]
+      }
+    ],
+    "totals": {
+      "passed": 8376,
+      "skipped": 251,
+      "failed": 0,
+      "total": 8627
+    },
+    "accepted_SOURCE_github_equal_checked_source": true
+  },
+  "selection_comparison": "Current required push selects only original contract and new sibling:13 cases. Last comparable accepted-source full run is8627 cases in668ordinary suites; scopes differ. The sibling is new, so no prior hosted identical two-file selection exists. Normalized baseline original13 -> current10+3 exactly by case names/bodies/outcomes; selected-scope delta0. Full total is context, not a claim of a new full run.",
+  "totals": {
+    "passed": 13,
+    "skipped": 0,
+    "failed": 0,
+    "total": 13
+  },
+  "manual_full_required": false,
+  "manual_full_reason": "No manifest/shard/scope/test-support/workflow changes and not line172/178/184",
+  "S44_preserved": true,
+  "evidence_push_gate": "Do not await separate evidence-only CI; publish after exact-source required checks green. Report-only raster jobs are not this source gate."
+}

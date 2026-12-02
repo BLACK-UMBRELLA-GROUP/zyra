@@ -1,0 +1,17 @@
+{
+  "line": 183,
+  "slice": "T17",
+  "accepted_commit": "ca9180746e2ae1f14cc0c37f3e18a9b787b41992",
+  "accepted_utc": "2026-12-02T16:50:20.169774+00:00",
+  "prior182_release": "Explicit delegation, published task note and ca918074 verified; SOURCE and owned index released",
+  "higher_priority_design": "185/186/187 BUILT; dr01-dr30 actual files present; no higher-priority ready WAITING design followup",
+  "disk_free_bytes": 28777332736,
+  "owner": "fresh line183 owner; helpers read-only",
+  "brief": "DOC-ZYRA-0560",
+  "start_pack_bytes": 23735,
+  "start_pack_absolute_tool": "/Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py",
+  "named_reads": "live brief; map T17 section; Q254/Q261/Q262; all eight current tests and dependency libraries; protected tooling and CI discovery; prior182 release",
+  "deviations": "User-required lessons read whole; initial summary rejected then corrected; initial combined output truncated, relevant brief/rules re-read narrowly",
+  "capture_generation": false,
+  "environment_capture_define_present": []
+}

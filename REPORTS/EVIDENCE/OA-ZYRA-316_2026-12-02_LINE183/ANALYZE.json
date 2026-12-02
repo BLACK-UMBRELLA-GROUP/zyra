@@ -1,0 +1,10 @@
+{
+  "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+  "exit": 0,
+  "output": "Analyzing SOURCE...                                             \nNo issues found! (ran in 9.4s)\n",
+  "baseline_test_command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json <eight originals>",
+  "final_test_command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json <eight originals and sibling>",
+  "baseline_test_exit": 0,
+  "final_test_exit": 0,
+  "no_dart_defines_or_update_goldens": true
+}

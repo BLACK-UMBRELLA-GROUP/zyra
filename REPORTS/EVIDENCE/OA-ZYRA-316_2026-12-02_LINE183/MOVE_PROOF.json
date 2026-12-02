@@ -1,0 +1,31 @@
+{
+  "ranges_before": [
+    [
+      24,
+      37
+    ],
+    [
+      48,
+      59
+    ],
+    [
+      167,
+      189
+    ]
+  ],
+  "case_blocks_sha256": [
+    "4885af73b22a1725a589df894d7d0857d2743bab4ea695a153b0d5aaa22f90a9",
+    "64550d3b7b4e5f6602a64c97ba97cb4219215797f46a81b881275fc08c390cd4",
+    "c1e9656bdf5868bde3ee078dbb60b1dad6f62ca09565d9377d8d111fcb243539"
+  ],
+  "exact_block_bytes_present_in_sibling": true,
+  "retained_bytes_preserved_in_original": true,
+  "fixture_or_hook_copied": false,
+  "new_imports": [
+    "dart:io",
+    "package:flutter_test/flutter_test.dart"
+  ],
+  "declarations_before": 13,
+  "declarations_original_after": 10,
+  "declarations_sibling_after": 3
+}
