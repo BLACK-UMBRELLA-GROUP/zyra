@@ -1,0 +1,21 @@
+{
+  "A": {
+    "owned_content_scan": "gitleaks dir <T08 evidence> --redact",
+    "content_exit": 0,
+    "content_findings": 0,
+    "precommit_outgoing_command": "gitleaks detect --source . --log-opts=origin/main..HEAD --redact",
+    "precommit_outgoing_exit": 0,
+    "precommit_outgoing_scope": "No outgoing commits yet; final actual outgoing scan is mandatory after the scoped evidence commit and before push, with receipt in daily note",
+    "initial_hash_map_matches": "Five generic matches were file digests beside token-related source filenames, not credentials. Reformatting each as path/sha256 made the final content scan clear; no allowlist/suppression."
+  },
+  "B": {
+    "owned_evidence_hits": 0,
+    "queue_hit": "Inherited row142 money-word match, unchanged and excluded from publication; reviewed existing queue text, not new task content",
+    "queue_only_authored_row": 174
+  },
+  "C": "none - no roadmap completion",
+  "D": "none - no version change",
+  "E": "neutral community wording",
+  "F": "none - no behavior or run-instruction change",
+  "timestamp_utc": "2026-12-02T13:59:03.556718+00:00"
+}

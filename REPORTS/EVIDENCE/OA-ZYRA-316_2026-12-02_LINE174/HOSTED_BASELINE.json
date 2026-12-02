@@ -1,0 +1,179 @@
+{
+  "run_id": 46887352404,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46887352404",
+  "commit": "3deee2e5c202b4a5eaeeb16972ed94db824f5196",
+  "event": "workflow_dispatch",
+  "mode": "full",
+  "full_pass": 8376,
+  "full_skip": 251,
+  "full_total": 8627,
+  "shards": [
+    {
+      "shard": 0,
+      "job_id": 143482021729,
+      "passed": 2694,
+      "skipped": 71
+    },
+    {
+      "shard": 1,
+      "job_id": 143482021802,
+      "passed": 2884,
+      "skipped": 139
+    },
+    {
+      "shard": 2,
+      "job_id": 143482021818,
+      "passed": 2798,
+      "skipped": 41
+    }
+  ],
+  "T08_runtime_cases": 85,
+  "T08_case_delta": 0,
+  "T08_existing_skip_delta": 0,
+  "all_scoped_transitive_sources_equal": true,
+  "progress_name_mentions": 57,
+  "not_observed_names": [
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "Guardian initial overview exposes the account exit but migration preview does not",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "Guardian questions expose the exit outside developer preview",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "Seeker developer preview suppresses the account exit",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "pre-profile Seeker introduction exposes the account exit",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "pre-profile Seeker questions expose the account exit",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "role selection exposes the account exit",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "mid-section re-entry resumes the first unsaved valid question",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "protected preview can finish later without a persistence write",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "animatedDownArrow Guardian identity and transition CTAs reach code",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma shows complete stories before one tap and final arrow",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "tap-through story has a down-arrow section handoff",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "finish later ignores a duplicate navigation request",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "post-IDV offers two explicit choices even with arrow controls",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result cannot mutate a replaced same-ID epoch",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result cannot mutate a replacement account",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result is ignored after its form disposal",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "Guardian gender keeps both standalone cards and explicit next",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "guided compatibility retains multi values",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "guided compatibility retains single values",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "an existing longer name loads without being shortened",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "an existing longer name loads without being shortened",
+      "occurrence": 2
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "compact enlarged name input stays usable with the keyboard",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "editing reports the raw given name without changing the value",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "empty name remains empty and validation belongs to the flow",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "first name caps edits at 30 and counts from five left",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "last-name input has its own key and family-name autofill",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "name input is centred Poppins with a gold unfilled underline",
+      "occurrence": 1
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "surname caps edits at 40 and counts from five left",
+      "occurrence": 1
+    }
+  ],
+  "scope_difference": "Prior hosted run is full8627, including the unchanged T08 scope. This no-source-change T08 has local85-case before/after proof and no new selected hosted run. Progress logs enumerate only57of85 case occurrences; no complete hosted named enumeration is claimed.",
+  "log_extract_sha256": "35cdf898bdfb32bbfb5c7af68c60444a624dd820aa8bddc48e251fec71f280d4"
+}

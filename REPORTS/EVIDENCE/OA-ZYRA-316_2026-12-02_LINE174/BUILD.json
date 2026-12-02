@@ -1,0 +1,12 @@
+{
+  "line": 174,
+  "slice": "T08",
+  "status": "BUILT",
+  "source_commit": "17e5fee7a1fec3c2e74baccc33545fda99230b14",
+  "accepted_head": "11f5bc16aaabd68a2ac4440a21de35f1b24efd4d",
+  "source_tree": "659a2048a29e860b6c79e3435d67acb7bcf1e898",
+  "framework_version": "3.44.2",
+  "build_mode": "protected test-only classification; no code changes",
+  "timestamp_utc": "2026-12-02T13:56:23.690620+00:00",
+  "live": false
+}

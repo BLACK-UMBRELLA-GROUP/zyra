@@ -1,0 +1,12 @@
+{
+  "root_count_only_checkpoint": {
+    "input_tokens": 3125715,
+    "cached_input_tokens": 3001088,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 16891,
+    "reasoning_output_tokens": 3963,
+    "total_tokens": 3142606
+  },
+  "helpers": "Three read-only helpers; separate usage not included in root checkpoint",
+  "timestamp_utc": "2026-12-02T13:57:11.841488+00:00"
+}

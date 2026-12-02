@@ -1,0 +1,50 @@
+{
+  "protected": {
+    "checked": 4197,
+    "changed": [],
+    "manifest_sha256": "4f70258b942aacf50ee8cf3e74cd2a9cde7cbff5e016ff8a684d5c211f8b6237"
+  },
+  "prior_evidence": {
+    "checked": 26809,
+    "changed": [],
+    "manifest_sha256": "18059d459792c4f9556e5c86b5a2e32be0b5ba3fbc1c0ee240d11948396c3dac"
+  },
+  "source_build_evidence": {
+    "checked": 17639,
+    "changed": [],
+    "manifest_sha256": "e23211a25a4b9c495a204838782ab92e7fffc19c7c0bca5b5c794d47b147788f"
+  },
+  "foreign_dirty": {
+    "checked": 771,
+    "changed": [],
+    "manifest_sha256": "db940cbf3c3cb5855c901457d9a4268ffe1782791e7effefbb245ddab0535aad"
+  },
+  "queue174_receipt": {
+    "before_sha256": "f3373875b327e396316a9d2a65717acbbf6bb6dd484f482bd07b34bddc0c56a9",
+    "after_sha256": "04c87490d9c349d7490ef88099cf3299c812e7f85e8677efd544c6cbe716fa39",
+    "only_row174_changed": true,
+    "all_other_bytes_exact": true,
+    "preexisting_staged_queue_excluded_from_publication": true
+  },
+  "preexisting_index_preserved": true,
+  "preexisting_index_sha256": "34e0999a8276036ef4049999f2094d37b8a1ac4163514dd8af1f0ff2f5bf4326",
+  "preexisting_cached_path_count": 506,
+  "all_lib_bytes_unchanged": {
+    "files": 400,
+    "dart_files": 398,
+    "new_files": 0
+  },
+  "golden_capture": {
+    "checked": 11628,
+    "changed": [],
+    "manifest_sha256": "8811cff4deb75fad21b92116ba1d7a5b55914000da6de6c26d9578b6caaecf48",
+    "new_test_build_pngs": [],
+    "coverage": "All preexisting captured/golden PNGs and prior-evidence JPEG/WebP files; bundled compiled-app JPEG assets are outside the evidence snapshot."
+  },
+  "ignored_prior_evidence": {
+    "checked": 38723,
+    "coverage": "Every path is included in the unchanged prior_evidence/source_build_evidence hash manifests",
+    "manifest_sha256": "446a17e2aa60e34ea997b04d0732eafbeef4b3fe9d5dfe0a57a0fc8ad31eb184"
+  },
+  "checked_utc": "2026-12-02T13:58:12.739348+00:00"
+}

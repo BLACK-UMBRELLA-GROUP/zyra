@@ -1,0 +1,129 @@
+{
+  "mode": "Inherited exact SOURCE gate; no source publication in T08",
+  "run_id": 46893881926,
+  "commit": "17e5fee7a1fec3c2e74baccc33545fda99230b14",
+  "accepted_head": "11f5bc16aaabd68a2ac4440a21de35f1b24efd4d",
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46893881926",
+  "tree_identity": {
+    "SOURCE": {
+      "17e5fee7a1fec3c2e74baccc33545fda99230b14": "659a2048a29e860b6c79e3435d67acb7bcf1e898",
+      "11f5bc16aaabd68a2ac4440a21de35f1b24efd4d": "659a2048a29e860b6c79e3435d67acb7bcf1e898"
+    },
+    ".github": {
+      "17e5fee7a1fec3c2e74baccc33545fda99230b14": "593cc8ae0e28426530bd8838bb45343f1a3f7403",
+      "11f5bc16aaabd68a2ac4440a21de35f1b24efd4d": "593cc8ae0e28426530bd8838bb45343f1a3f7403"
+    }
+  },
+  "required_jobs": [
+    {
+      "id": 143505734130,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Select affected tests or full suite shards",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": 143506038060,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    }
+  ],
+  "source_gate_pass": 36,
+  "source_gate_skip": 0,
+  "source_gate_fail": 0,
+  "T08_hosted_selected_run": false,
+  "source_gate_scope": "T07 source push selected36 cases across eight changed originals/siblings. Its required jobs are green; the later evidence push cancelled remaining report-only audits after required jobs finished.",
+  "current_head_evidence_run": 46895356044,
+  "wait_for_evidence_only_CI": false,
+  "manual_full_required": false,
+  "required_job_status_rechecked_via_github_connector_utc": "2026-12-02T13:59:39.066218+00:00",
+  "current_required_job_status": "both completed/success"
+}

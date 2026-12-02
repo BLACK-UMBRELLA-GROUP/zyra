@@ -1,0 +1,34 @@
+{
+  "reviewer": "/root/review",
+  "decision": "PASS - final evidence ready for scoped publication",
+  "findings": [],
+  "verified": {
+    "raw_baseline_final_cases": 85,
+    "pass": 85,
+    "fail": 0,
+    "skip": 0,
+    "declarations": 62,
+    "planned": 22,
+    "old_only": 52,
+    "mixed": 11,
+    "unchanged_original_files": 8,
+    "task_note_bytes": 3506,
+    "unchanged_transitive_dependencies": 411,
+    "protected_hashes": 4197,
+    "prior_evidence_hashes": 26809,
+    "build_evidence_hashes": 17639,
+    "foreign_file_hashes": 771,
+    "foreign_status_entries_including_renames_and_deletions": 810,
+    "preexisting_staged_entries": 506,
+    "queue_only_row174_changed": true,
+    "inherited_exact_source_gate_disclosed": true,
+    "hosted85_case_run_not_claimed": true,
+    "no_manual_full_trigger": true,
+    "later_R_line_rehosting_required": true
+  },
+  "limitations": [
+    "Reviewer independently parsed raw local reporter data, checked hashes and existing receipts; did not rerun SDK/scanners/hosted jobs.",
+    "Parent owns actual post-commit outgoing scan, scoped push, daily publication receipt and final release verification. No evidence-only CI wait."
+  ],
+  "timestamp_utc": "2026-12-02T14:01:21.912563+00:00"
+}

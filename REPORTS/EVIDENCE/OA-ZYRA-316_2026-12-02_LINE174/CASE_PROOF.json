@@ -1,0 +1,2240 @@
+{
+  "baseline": [
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "Guardian initial overview exposes the account exit but migration preview does not",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "Guardian questions expose the exit outside developer preview",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "Seeker developer preview suppresses the account exit",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "pre-profile Seeker introduction exposes the account exit",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "pre-profile Seeker questions expose the account exit",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "role selection exposes the account exit",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "both stage-intro actions keep original keys in arrow mode",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "checkpoint arrow repeats its bounce while waiting",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "compact enlarged disabled arrow stays visible, safe, inert",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "enabled arrow gives one finite gentle pulse and advances once",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "gold arrow is shared presentation with an explicit comparator",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "missing callback stays inert even when validation says active",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "reduced motion removes bounce without disabling the action",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "standard disabled arrow stays visible, safe, inert",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "Bio saves preserve compatibility and confirm the returned owner",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 240,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "Values restore failure offers retry without an empty replacement",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "Values waits for each answer save, retains a failed answer and retries once",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "a checkpoint captures detached answers and rejects a late account change",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 282,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "a genuine empty draft differs from a failed restore",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 180,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "a late restore cannot publish data after an account switch",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 218,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "finish later saves only the partial draft and cannot bypass IDV",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "mid-section re-entry resumes the first unsaved valid question",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "no initialized client cannot claim a saved Bio or Values checkpoint",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 155,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "protected preview can finish later without a persistence write",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "the wrong principal cannot read or write another setup",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 199,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "animatedDownArrow Guardian identity and transition CTAs reach code",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "animatedDownArrow Seeker handoff CTA reaches profile chapter",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "compact large-text downward story remains readable",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "complete opening pages advance once with a final section arrow",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "continueButton Guardian identity and transition CTAs reach code",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "continueButton Seeker handoff CTA reaches profile chapter",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma animatedDownArrow Guardian: entry to validated question",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma animatedDownArrow Seeker: entry to validated question",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma continueButton Guardian: entry to validated question",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma continueButton Seeker: entry to validated question",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma shows complete stories before one tap and final arrow",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "switching advance style mid-question retains entered data and validation",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "tap-through story has a down-arrow section handoff",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "an intentionally empty optional Bio retains its reviewed checkpoint",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 273,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "an unreadable saved setup cannot start a replacement chapter",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "compact reduced-motion setup retains choices and direct entry",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "continue setup ignores a duplicate navigation request",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "finish later enters My ZYRA and one resume opens the saved journey",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "finish later ignores a duplicate navigation request",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "new Seeker completes essentials before the profile roadmap",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "post-IDV offers two explicit choices even with arrow controls",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "profile resume requires saved answers, preferences, location and photos",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 214,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved bio checkpoint opens its matching handoff",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved compatibility checkpoint opens its matching handoff",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved partial row resumes Bio when actual profile is complete",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved partial row resumes profile when actual questions are unfinished",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved profile checkpoint opens its matching handoff",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved review checkpoint opens its matching handoff",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "the first unfinished checkpoint is selected without redoing essentials",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 136,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB dialog restores the saved selection",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result cannot mutate a replaced same-ID epoch",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result cannot mutate a replacement account",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result is denied after preview revocation",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result is ignored after its form disposal",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian older recovery keeps picker bounds and answer",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker DOB dialog restores the saved selection",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker DOB result cannot mutate a replaced same-ID epoch",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker DOB result cannot mutate a replacement account",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker DOB result is denied after preview revocation",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker DOB result is ignored after its form disposal",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker older recovery keeps picker bounds and answer",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "Guardian gender keeps both standalone cards and explicit next",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "Seeker gender keeps both standalone cards and explicit next",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "guided compatibility retains multi values",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "guided compatibility retains single values",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "profile editor default does not inherit onboarding cards",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "an existing longer name loads without being shortened",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "an existing longer name loads without being shortened",
+      "occurrence": 2,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "compact enlarged name input stays usable with the keyboard",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "editing reports the raw given name without changing the value",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "empty name remains empty and validation belongs to the flow",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "first name caps edits at 30 and counts from five left",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "guardian preserves unchanged longer recovered names",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "guardian requires both public names before advancing",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "keyboard Done dismisses focus without advancing the page",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "last-name input has its own key and family-name autofill",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "name input is centred Poppins with a gold unfilled underline",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "seeker preserves unchanged longer recovered names",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "seeker requires both public names before advancing",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "surname caps edits at 40 and counts from five left",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    }
+  ],
+  "final": [
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "Guardian initial overview exposes the account exit but migration preview does not",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "Guardian questions expose the exit outside developer preview",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "Seeker developer preview suppresses the account exit",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "pre-profile Seeker introduction exposes the account exit",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "pre-profile Seeker questions expose the account exit",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "name": "role selection exposes the account exit",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "both stage-intro actions keep original keys in arrow mode",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "checkpoint arrow repeats its bounce while waiting",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "compact enlarged disabled arrow stays visible, safe, inert",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "enabled arrow gives one finite gentle pulse and advances once",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "gold arrow is shared presentation with an explicit comparator",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "missing callback stays inert even when validation says active",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "reduced motion removes bounce without disabling the action",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "name": "standard disabled arrow stays visible, safe, inert",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "Bio saves preserve compatibility and confirm the returned owner",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 240,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "Values restore failure offers retry without an empty replacement",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "Values waits for each answer save, retains a failed answer and retries once",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "a checkpoint captures detached answers and rejects a late account change",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 282,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "a genuine empty draft differs from a failed restore",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 180,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "a late restore cannot publish data after an account switch",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 218,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "finish later saves only the partial draft and cannot bypass IDV",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "mid-section re-entry resumes the first unsaved valid question",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "no initialized client cannot claim a saved Bio or Values checkpoint",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 155,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "protected preview can finish later without a persistence write",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "name": "the wrong principal cannot read or write another setup",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 199,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "animatedDownArrow Guardian identity and transition CTAs reach code",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "animatedDownArrow Seeker handoff CTA reaches profile chapter",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "compact large-text downward story remains readable",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "complete opening pages advance once with a final section arrow",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "continueButton Guardian identity and transition CTAs reach code",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "continueButton Seeker handoff CTA reaches profile chapter",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma animatedDownArrow Guardian: entry to validated question",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma animatedDownArrow Seeker: entry to validated question",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma continueButton Guardian: entry to validated question",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma continueButton Seeker: entry to validated question",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "luma shows complete stories before one tap and final arrow",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "switching advance style mid-question retains entered data and validation",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "name": "tap-through story has a down-arrow section handoff",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "an intentionally empty optional Bio retains its reviewed checkpoint",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 273,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "an unreadable saved setup cannot start a replacement chapter",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "compact reduced-motion setup retains choices and direct entry",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "continue setup ignores a duplicate navigation request",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "finish later enters My ZYRA and one resume opens the saved journey",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "finish later ignores a duplicate navigation request",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "new Seeker completes essentials before the profile roadmap",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "post-IDV offers two explicit choices even with arrow controls",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "profile resume requires saved answers, preferences, location and photos",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 214,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved bio checkpoint opens its matching handoff",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved compatibility checkpoint opens its matching handoff",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved partial row resumes Bio when actual profile is complete",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved partial row resumes profile when actual questions are unfinished",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved profile checkpoint opens its matching handoff",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "saved review checkpoint opens its matching handoff",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "name": "the first unfinished checkpoint is selected without redoing essentials",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 136,
+      "column": 3
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB dialog restores the saved selection",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result cannot mutate a replaced same-ID epoch",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result cannot mutate a replacement account",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result is denied after preview revocation",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian DOB result is ignored after its form disposal",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "guardian older recovery keeps picker bounds and answer",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker DOB dialog restores the saved selection",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker DOB result cannot mutate a replaced same-ID epoch",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker DOB result cannot mutate a replacement account",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker DOB result is denied after preview revocation",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker DOB result is ignored after its form disposal",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "name": "seeker older recovery keeps picker bounds and answer",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "Guardian gender keeps both standalone cards and explicit next",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "Seeker gender keeps both standalone cards and explicit next",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "guided compatibility retains multi values",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "guided compatibility retains single values",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "name": "profile editor default does not inherit onboarding cards",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "an existing longer name loads without being shortened",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "an existing longer name loads without being shortened",
+      "occurrence": 2,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "compact enlarged name input stays usable with the keyboard",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "editing reports the raw given name without changing the value",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "empty name remains empty and validation belongs to the flow",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "first name caps edits at 30 and counts from five left",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "guardian preserves unchanged longer recovered names",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "guardian requires both public names before advancing",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "keyboard Done dismisses focus without advancing the page",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "last-name input has its own key and family-name autofill",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "name input is centred Poppins with a gold unfilled underline",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "seeker preserves unchanged longer recovered names",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "seeker requires both public names before advancing",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "name": "surname caps edits at 40 and counts from five left",
+      "occurrence": 1,
+      "metadata": {
+        "skip": false,
+        "skipReason": null
+      },
+      "result": "success",
+      "skipped": false,
+      "line": 174,
+      "column": 5
+    }
+  ],
+  "exact_case_name_occurrence_metadata_outcome_parity": true,
+  "whole_file_identity_proves_names_bodies_assertions_groups_setup_and_loop_domains": true,
+  "declarations_before": 62,
+  "declarations_after": 62,
+  "runtime_before": 85,
+  "runtime_after": 85,
+  "pass_before": 85,
+  "pass_after": 85,
+  "fail_before": 0,
+  "fail_after": 0,
+  "skip_before": 0,
+  "skip_after": 0,
+  "baseline_ms": 10863,
+  "final_ms": 9778,
+  "commands": [
+    "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json <eight originals>"
+  ],
+  "raw_log_sha256": {
+    "baseline.jsonl": "741a24ccfbcce3df1a2d8dbdcba0d5f8c13ba547c02424efa0dfe5784d86b8fb",
+    "baseline.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "final.jsonl": "c451b87ec6cb5d4cef0db2f5038f14add7c7382ad5d7e4c22d820b5a5f3fd5a4",
+    "final.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "duplicate_name": "onboarding_name_field_test.dart has two loop-generated cases named an existing longer name loads without being shortened; both occurrences retained"
+}

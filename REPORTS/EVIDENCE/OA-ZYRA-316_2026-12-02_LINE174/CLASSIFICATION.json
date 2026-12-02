@@ -1,0 +1,1603 @@
+{
+  "line": 174,
+  "slice": "T08",
+  "brief": "DOC-ZYRA-0551",
+  "action": "No source or test changes; all eight files remain byte-identical under approved exceptions",
+  "declarations": 62,
+  "runtime_cases": 85,
+  "classification_totals": {
+    "OLD ONLY": 52,
+    "PLANNED": 22,
+    "MIXED": 11
+  },
+  "moved_cases": 0,
+  "new_siblings": [],
+  "mixed_split": 0,
+  "files": [
+    {
+      "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+      "declarations": 6,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rule": 11,
+      "shared": [
+        "main-local accountId",
+        "main-local show",
+        "setUp",
+        "tearDown"
+      ],
+      "reason": "Old hosts and retained RoleSelectionScreen share show/accountId and the existing repository/developer-access/font hooks.",
+      "runtime_cases": 6,
+      "classifications": {
+        "OLD ONLY": 5,
+        "PLANNED": 1
+      },
+      "bytes": 5357,
+      "lines": 166,
+      "before_sha256": "3b23ae76d8f505c9489f98d77771e05b0360e367783560e9a86118c5d46c5024",
+      "after_sha256": "3b23ae76d8f505c9489f98d77771e05b0360e367783560e9a86118c5d46c5024",
+      "cases": [
+        {
+          "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+          "name": "Guardian initial overview exposes the account exit but migration preview does not",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "OnboardingFlow / GuardianOnboardingOverviewScreen / WaliOnboardingFlow account exit",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+          "name": "Guardian questions expose the exit outside developer preview",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "OnboardingFlow / GuardianOnboardingOverviewScreen / WaliOnboardingFlow account exit",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+          "name": "Seeker developer preview suppresses the account exit",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "OnboardingFlow / GuardianOnboardingOverviewScreen / WaliOnboardingFlow account exit",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+          "name": "pre-profile Seeker introduction exposes the account exit",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "OnboardingFlow / GuardianOnboardingOverviewScreen / WaliOnboardingFlow account exit",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+          "name": "pre-profile Seeker questions expose the account exit",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "OnboardingFlow / GuardianOnboardingOverviewScreen / WaliOnboardingFlow account exit",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_account_exit_surface_test.dart",
+          "name": "role selection exposes the account exit",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "RoleSelectionScreen",
+          "disposition": "retained byte-identical"
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+      "declarations": 7,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rule": 11,
+      "shared": [
+        "_arrow",
+        "main-local font-stub setUp",
+        "main-local font-stub tearDown"
+      ],
+      "reason": "The old stage-intro case and retained shared arrow/scaffold cases need the same private key and font hooks.",
+      "runtime_cases": 8,
+      "classifications": {
+        "OLD ONLY": 1,
+        "PLANNED": 7
+      },
+      "bytes": 9958,
+      "lines": 302,
+      "before_sha256": "f0df1eb7d916a15fdb14dd911a402974124808a4e0192b1ac3532d0215d367b1",
+      "after_sha256": "f0df1eb7d916a15fdb14dd911a402974124808a4e0192b1ac3532d0215d367b1",
+      "cases": [
+        {
+          "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+          "name": "both stage-intro actions keep original keys in arrow mode",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "OnboardingStageIntroScreen / SeekerOnboardingStage",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+          "name": "checkpoint arrow repeats its bounce while waiting",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "shared OnboardingScaffold / ZyraOnboardingArrowAction / ZyraOnboardingArrowScope",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+          "name": "compact enlarged disabled arrow stays visible, safe, inert",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "shared OnboardingScaffold / ZyraOnboardingArrowAction / ZyraOnboardingArrowScope",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+          "name": "enabled arrow gives one finite gentle pulse and advances once",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "shared OnboardingScaffold / ZyraOnboardingArrowAction / ZyraOnboardingArrowScope",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+          "name": "gold arrow is shared presentation with an explicit comparator",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "shared OnboardingScaffold / ZyraOnboardingArrowAction / ZyraOnboardingArrowScope",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+          "name": "missing callback stays inert even when validation says active",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "shared OnboardingScaffold / ZyraOnboardingArrowAction / ZyraOnboardingArrowScope",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+          "name": "reduced motion removes bounce without disabling the action",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "shared OnboardingScaffold / ZyraOnboardingArrowAction / ZyraOnboardingArrowScope",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_arrow_action_widget_test.dart",
+          "name": "standard disabled arrow stays visible, safe, inert",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "shared OnboardingScaffold / ZyraOnboardingArrowAction / ZyraOnboardingArrowScope",
+          "disposition": "retained byte-identical"
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "declarations": 11,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rule": 11,
+      "shared": [
+        "_userA",
+        "_userB",
+        "_savedRow",
+        "_failRead",
+        "_failWrite",
+        "_writeReplyOwner",
+        "_readWait",
+        "_writeWait",
+        "_reads",
+        "_writes",
+        "_lastPayload",
+        "_setSession",
+        "_jsonResponse",
+        "Completer<void>.completeIfPending extension",
+        "Supabase MockClient setUpAll",
+        "setUp",
+        "tearDown",
+        "tearDownAll"
+      ],
+      "reason": "Direct retained answers-service cases and old Values widget cases share mutable HTTP fixture state, counters, completion helpers and hooks.",
+      "runtime_cases": 11,
+      "classifications": {
+        "PLANNED": 6,
+        "OLD ONLY": 5
+      },
+      "bytes": 16016,
+      "lines": 486,
+      "before_sha256": "6a0d7443d742fc3cdaa734541d756d70d049d5c1159b02d7f0d99081dd6ec79e",
+      "after_sha256": "6a0d7443d742fc3cdaa734541d756d70d049d5c1159b02d7f0d99081dd6ec79e",
+      "cases": [
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "Bio saves preserve compatibility and confirm the returned owner",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 240,
+          "column": 3,
+          "classification": "PLANNED",
+          "target": "direct ZyraOnboardingAnswersService persistence/ownership behavior retained by planned Bio and Edit Profile",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "Values restore failure offers retry without an empty replacement",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "ValuesPreferencesFlow; finish-later cases include old HomeShell effect/rejection",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "Values waits for each answer save, retains a failed answer and retries once",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "ValuesPreferencesFlow; finish-later cases include old HomeShell effect/rejection",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "a checkpoint captures detached answers and rejects a late account change",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 282,
+          "column": 3,
+          "classification": "PLANNED",
+          "target": "direct ZyraOnboardingAnswersService persistence/ownership behavior retained by planned Bio and Edit Profile",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "a genuine empty draft differs from a failed restore",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 180,
+          "column": 3,
+          "classification": "PLANNED",
+          "target": "direct ZyraOnboardingAnswersService persistence/ownership behavior retained by planned Bio and Edit Profile",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "a late restore cannot publish data after an account switch",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 218,
+          "column": 3,
+          "classification": "PLANNED",
+          "target": "direct ZyraOnboardingAnswersService persistence/ownership behavior retained by planned Bio and Edit Profile",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "finish later saves only the partial draft and cannot bypass IDV",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "ValuesPreferencesFlow; finish-later cases include old HomeShell effect/rejection",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "mid-section re-entry resumes the first unsaved valid question",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "ValuesPreferencesFlow; finish-later cases include old HomeShell effect/rejection",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "no initialized client cannot claim a saved Bio or Values checkpoint",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 155,
+          "column": 3,
+          "classification": "PLANNED",
+          "target": "direct ZyraOnboardingAnswersService persistence/ownership behavior retained by planned Bio and Edit Profile",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "protected preview can finish later without a persistence write",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "ValuesPreferencesFlow; finish-later cases include old HomeShell effect/rejection",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+          "name": "the wrong principal cannot read or write another setup",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 199,
+          "column": 3,
+          "classification": "PLANNED",
+          "target": "direct ZyraOnboardingAnswersService persistence/ownership behavior retained by planned Bio and Edit Profile",
+          "disposition": "retained byte-identical"
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "declarations": 8,
+      "disposition": "LEFT WHOLE - INSEPARABLE MIXED CASES",
+      "rule": 3,
+      "shared": [
+        "_mount",
+        "_reachFirstQuestion",
+        "_expectAction",
+        "_advance",
+        "_store",
+        "_networkRequests",
+        "_ownerReads",
+        "setUpAll",
+        "setUp",
+        "tearDown"
+      ],
+      "reason": "Nine end-to-end cases assert retained Welcome/story/Role and old form/overview routes together; handoff cases also assert moved planned Identity or Code. Splitting would change the scenario or add declarations.",
+      "runtime_cases": 13,
+      "classifications": {
+        "MIXED": 9,
+        "PLANNED": 4
+      },
+      "bytes": 26946,
+      "lines": 756,
+      "before_sha256": "32848dc34b4b34f67d2b32f6383e436325ec088b501c87cd371c188ae22b9b75",
+      "after_sha256": "32848dc34b4b34f67d2b32f6383e436325ec088b501c87cd371c188ae22b9b75",
+      "cases": [
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "animatedDownArrow Guardian identity and transition CTAs reach code",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "retained Welcome/story/RoleSelection route through old forms/overviews; handoffs include moved planned Identity and Code",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "animatedDownArrow Seeker handoff CTA reaches profile chapter",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "retained Welcome/story/RoleSelection route through old forms/overviews; handoffs include moved planned Identity and Code",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "compact large-text downward story remains readable",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "retained Welcome opening-story presentation",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "complete opening pages advance once with a final section arrow",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "retained Welcome opening-story presentation",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "continueButton Guardian identity and transition CTAs reach code",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "retained Welcome/story/RoleSelection route through old forms/overviews; handoffs include moved planned Identity and Code",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "continueButton Seeker handoff CTA reaches profile chapter",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "retained Welcome/story/RoleSelection route through old forms/overviews; handoffs include moved planned Identity and Code",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "luma animatedDownArrow Guardian: entry to validated question",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "retained Welcome/story/RoleSelection route through old forms/overviews; handoffs include moved planned Identity and Code",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "luma animatedDownArrow Seeker: entry to validated question",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "retained Welcome/story/RoleSelection route through old forms/overviews; handoffs include moved planned Identity and Code",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "luma continueButton Guardian: entry to validated question",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "retained Welcome/story/RoleSelection route through old forms/overviews; handoffs include moved planned Identity and Code",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "luma continueButton Seeker: entry to validated question",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "retained Welcome/story/RoleSelection route through old forms/overviews; handoffs include moved planned Identity and Code",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "luma shows complete stories before one tap and final arrow",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "retained Welcome opening-story presentation",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "switching advance style mid-question retains entered data and validation",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "retained Welcome/story/RoleSelection route through old forms/overviews; handoffs include moved planned Identity and Code",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+          "name": "tap-through story has a down-arrow section handoff",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "retained Welcome opening-story presentation",
+          "disposition": "retained byte-identical"
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/onboarding_current_journey_test.dart",
+      "declarations": 11,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rule": 11,
+      "shared": [
+        "_mountJourney",
+        "_tapAction",
+        "_expectEssentialsQuestion",
+        "_JourneyRouteAudit",
+        "setUp",
+        "tearDown",
+        "one saved-checkpoint loop declaration"
+      ],
+      "reason": "Old cases share private helpers with mixed retained cases. The saved-checkpoint loop emits three old-only cases and one inseparable old-overview-to-planned-Bio case; it must remain a single declaration.",
+      "runtime_cases": 16,
+      "classifications": {
+        "PLANNED": 1,
+        "OLD ONLY": 13,
+        "MIXED": 2
+      },
+      "bytes": 22557,
+      "lines": 643,
+      "before_sha256": "4c91cab5cafd5583927422949b98251b19cf91d6a5eeab9882a1d7f9322e3c2d",
+      "after_sha256": "4c91cab5cafd5583927422949b98251b19cf91d6a5eeab9882a1d7f9322e3c2d",
+      "cases": [
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "an intentionally empty optional Bio retains its reviewed checkpoint",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 273,
+          "column": 3,
+          "classification": "PLANNED",
+          "target": "JourneyBio model",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "an unreadable saved setup cannot start a replacement chapter",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "compact reduced-motion setup retains choices and direct entry",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "continue setup ignores a duplicate navigation request",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "finish later enters My ZYRA and one resume opens the saved journey",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "finish later ignores a duplicate navigation request",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "new Seeker completes essentials before the profile roadmap",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "old essentials and post-IDV overview with moved planned InitialIdentityCheckScreen",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "post-IDV offers two explicit choices even with arrow controls",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "profile resume requires saved answers, preferences, location and photos",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 214,
+          "column": 3,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "saved bio checkpoint opens its matching handoff",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "MIXED",
+          "target": "old SeekerOnboardingOverviewScreen/OnboardingStageIntroScreen handoff to moved planned BioOnboardingFlow",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "saved compatibility checkpoint opens its matching handoff",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "saved partial row resumes Bio when actual profile is complete",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "saved partial row resumes profile when actual questions are unfinished",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "saved profile checkpoint opens its matching handoff",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "saved review checkpoint opens its matching handoff",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_current_journey_test.dart",
+          "name": "the first unfinished checkpoint is selected without redoing essentials",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 136,
+          "column": 3,
+          "classification": "OLD ONLY",
+          "target": "old SeekerSetupCheckpoint / seekerProfileSectionComplete / old form, overview and route targets",
+          "disposition": "retained byte-identical"
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "declarations": 6,
+      "disposition": "WHOLE FILE OLD ONLY",
+      "rule": 10,
+      "shared": [
+        "_ownerId",
+        "main-local store",
+        "main-local owner",
+        "dateLabel",
+        "showDob",
+        "openDob",
+        "acceptDob",
+        "setUp",
+        "tearDown",
+        "existing FakeSignupStore import",
+        "existing queue44_signup_flow_driver import"
+      ],
+      "reason": "Every role iteration tests the old OnboardingFlow/WaliOnboardingFlow DOB callback and guard. FakeSignupStore.operations observes the old form behavior, rather than directly testing retained repository logic.",
+      "runtime_cases": 12,
+      "classifications": {
+        "OLD ONLY": 12
+      },
+      "bytes": 7638,
+      "lines": 223,
+      "before_sha256": "b2008bfc93999a36837373ed51d4e988ef9b5422e9060a8fd1bf8fa6e9019038",
+      "after_sha256": "b2008bfc93999a36837373ed51d4e988ef9b5422e9060a8fd1bf8fa6e9019038",
+      "cases": [
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "guardian DOB dialog restores the saved selection",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "guardian DOB result cannot mutate a replaced same-ID epoch",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "guardian DOB result cannot mutate a replacement account",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "guardian DOB result is denied after preview revocation",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "guardian DOB result is ignored after its form disposal",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "guardian older recovery keeps picker bounds and answer",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "seeker DOB dialog restores the saved selection",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "seeker DOB result cannot mutate a replaced same-ID epoch",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "seeker DOB result cannot mutate a replacement account",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "seeker DOB result is denied after preview revocation",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "seeker DOB result is ignored after its form disposal",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+          "name": "seeker older recovery keeps picker bounds and answer",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow DOB behavior",
+          "disposition": "retained byte-identical"
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+      "declarations": 3,
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "rule": 11,
+      "shared": [
+        "main-local setUp",
+        "main-local tearDown",
+        "existing FakeSignupStore import"
+      ],
+      "reason": "Old gender-loop and retained GenericSelectQuestionScreen cases share repository/font setup registered inside main. No existing callable registration helper exists; copying hooks or adding a wrapper is unauthorized.",
+      "runtime_cases": 5,
+      "classifications": {
+        "OLD ONLY": 2,
+        "PLANNED": 3
+      },
+      "bytes": 7009,
+      "lines": 201,
+      "before_sha256": "f5691f25b64ef3115192a5d160109245eaf4245ccef3f311ff821fdd7ea03d0e",
+      "after_sha256": "f5691f25b64ef3115192a5d160109245eaf4245ccef3f311ff821fdd7ea03d0e",
+      "cases": [
+        {
+          "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+          "name": "Guardian gender keeps both standalone cards and explicit next",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow gender behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+          "name": "Seeker gender keeps both standalone cards and explicit next",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old OnboardingFlow / WaliOnboardingFlow gender behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+          "name": "guided compatibility retains multi values",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "retained GenericSelectQuestionScreen",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+          "name": "guided compatibility retains single values",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "retained GenericSelectQuestionScreen",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_guided_choices_test.dart",
+          "name": "profile editor default does not inherit onboarding cards",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "PLANNED",
+          "target": "retained GenericSelectQuestionScreen",
+          "disposition": "retained byte-identical"
+        }
+      ]
+    },
+    {
+      "file": "SOURCE/test/onboarding_name_field_test.dart",
+      "declarations": 10,
+      "disposition": "WHOLE FILE OLD ONLY",
+      "rule": 10,
+      "shared": [
+        "_fieldKey",
+        "_lastNameFieldKey",
+        "_question",
+        "main-local controller",
+        "main-local repository",
+        "setUp",
+        "tearDown",
+        "existing FakeSignupStore import"
+      ],
+      "reason": "All cases target old ZyraOnboardingNameField or old OnboardingFlow/WaliOnboardingFlow. Shared scaffold and repository readback observe the old input behavior.",
+      "runtime_cases": 14,
+      "classifications": {
+        "OLD ONLY": 14
+      },
+      "bytes": 16029,
+      "lines": 452,
+      "before_sha256": "eba23e7d24b6d2cb9b72954712d3f799e0cbe7b63a7a85b09ddd1d1133b6beb9",
+      "after_sha256": "eba23e7d24b6d2cb9b72954712d3f799e0cbe7b63a7a85b09ddd1d1133b6beb9",
+      "cases": [
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "an existing longer name loads without being shortened",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "an existing longer name loads without being shortened",
+          "occurrence": 2,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "compact enlarged name input stays usable with the keyboard",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "editing reports the raw given name without changing the value",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "empty name remains empty and validation belongs to the flow",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "first name caps edits at 30 and counts from five left",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "guardian preserves unchanged longer recovered names",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "guardian requires both public names before advancing",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "keyboard Done dismisses focus without advancing the page",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "last-name input has its own key and family-name autofill",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "name input is centred Poppins with a gold unfilled underline",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "seeker preserves unchanged longer recovered names",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "seeker requires both public names before advancing",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        },
+        {
+          "file": "SOURCE/test/onboarding_name_field_test.dart",
+          "name": "surname caps edits at 40 and counts from five left",
+          "occurrence": 1,
+          "metadata": {
+            "skip": false,
+            "skipReason": null
+          },
+          "result": "success",
+          "skipped": false,
+          "line": 174,
+          "column": 5,
+          "classification": "OLD ONLY",
+          "target": "old ZyraOnboardingNameField / OnboardingFlow / WaliOnboardingFlow input behavior",
+          "disposition": "retained byte-identical"
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "later_retirement_requirement": "OA-ZYRA-316 / line160 inventory explicitly requires retaining and rehosting recovered long-name, DOB picker bounds, account-epoch, disposal and revoked-callback behavior when the old form hosts are replaced in R01/R05/R13; WHOLE FILE OLD ONLY does not authorize dropping those checks."
+}

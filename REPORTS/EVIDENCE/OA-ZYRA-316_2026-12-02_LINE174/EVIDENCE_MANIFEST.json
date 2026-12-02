@@ -1,0 +1,81 @@
+{
+  "line": 174,
+  "files": [
+    {
+      "path": "BUILD.json",
+      "bytes": 420,
+      "sha256": "fa412478c06a9fac1e344975fab1910808a14750bdb66ff94ae6ce1c47ac932c"
+    },
+    {
+      "path": "CASE_PROOF.json",
+      "bytes": 59642,
+      "sha256": "abb413597536b2b20d64a6dd7cf2535e2943bdedeed9e19712b4f6001e818ad0"
+    },
+    {
+      "path": "CHECKS.json",
+      "bytes": 1310,
+      "sha256": "0985252b193e97b5f8a69fed17e0d7ce78b6e0f4950cac3789a2900fe52aa4c6"
+    },
+    {
+      "path": "CLASSIFICATION.json",
+      "bytes": 58558,
+      "sha256": "c299245d24b213d154c748700878c1973be67c142716cfb5812510a977c994f7"
+    },
+    {
+      "path": "DISCOVERY.json",
+      "bytes": 65025,
+      "sha256": "a3250a217b45ff915639e0ce1ef1e6104185854adfab0c2beb034269fa7195e4"
+    },
+    {
+      "path": "EVIDENCE_REVIEW.json",
+      "bytes": 1233,
+      "sha256": "787eab42798c067109c0078296c62258edd51abc1bd00428a1eee7e7669b51d6"
+    },
+    {
+      "path": "HOSTED_BASELINE.json",
+      "bytes": 6052,
+      "sha256": "32094d81cc5d9155ee57c6b0770d7ebdec8947cda7cb37520747f9dea7381ccd"
+    },
+    {
+      "path": "HOSTED_REQUIRED.json",
+      "bytes": 4015,
+      "sha256": "f310d911c92f7759dd8b32a18e29db435b4ceb81f31664411376e0cfde122a98"
+    },
+    {
+      "path": "INDEPENDENT_REVIEW.json",
+      "bytes": 1025,
+      "sha256": "609763efa85884a6e957a5ef2b1e07f9bff8a7a41d8244bc434bbf2e93b52c79"
+    },
+    {
+      "path": "PRESERVATION.json",
+      "bytes": 1903,
+      "sha256": "51d41b77a2fa0c63725512249270b088c1e96a2addcf30ab33f5d5960ec046c0"
+    },
+    {
+      "path": "PUBLIC_CHECKS.json",
+      "bytes": 1115,
+      "sha256": "80da70145cd080fd445e7ec8da834bcfb91602db87e9f7d8c03dcef54800c5b4"
+    },
+    {
+      "path": "QUEUE_RECEIPT.json",
+      "bytes": 474,
+      "sha256": "de0c0dd4df58d4b6bc32fc83f2d63cc24880eef29476b7f080c52edda48172be"
+    },
+    {
+      "path": "STARTUP_READS.json",
+      "bytes": 715,
+      "sha256": "3c92ea5dda0d46bdfe59be4d8052ec498ef3ecaf0cc9bd7d8215d7725af26a03"
+    },
+    {
+      "path": "TASK_NOTE_2026-12-02.md",
+      "bytes": 3506,
+      "sha256": "20c8c5fec6900803410cd27c1dfd933f09335b5661e4ec7066bf052af8ea5a9c"
+    },
+    {
+      "path": "USAGE_CHECKPOINT.json",
+      "bytes": 378,
+      "sha256": "65e5722442d97f72cf7400c597152beb8284ec574e97fa9ff5f181b4f390f5a8"
+    }
+  ],
+  "note": "Manifest excludes itself; final actual outgoing/push/release receipt appended to the dated daily report."
+}
