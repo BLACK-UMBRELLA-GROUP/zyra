@@ -1,0 +1,17 @@
+{
+  "oa": "OA-ZYRA-422",
+  "files_scanned": 6,
+  "fable_exit": 1,
+  "hit_kinds": {
+    "money": 15
+  },
+  "review": "Source-only held patch and4newapp/test files; hits are inherited locked member copy or Dart positional-field/code expressions, already reviewed in PUBLIC_SOURCE_REVIEW_FINAL.json. No private document or new app wording.",
+  "secret_dir_exit": 0,
+  "A": "Directory scan0; mandatory committed-range scan follows before push.",
+  "B": "Public app code/test changes only; no configs/keys/compiled products/source trees in evidence.",
+  "C": "none",
+  "D": "none",
+  "E": "Neutralnewprose; existing membercopy retained.",
+  "F": "ActiveREADME restored; candidateREADME diff preserved in patch.",
+  "active_local": "Analyzerclean;8originalexactMac casesPASS aftercontent-onlyrestoration."
+}
