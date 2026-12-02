@@ -1,0 +1,10 @@
+{
+  "oa": "OA-ZYRA-422",
+  "checked_at": "2026-12-02T01:26:40.130136+00:00",
+  "independently_reviewed_images": 26,
+  "image_hash_mismatches": [],
+  "final_capture_source_matches_held_candidate_205": true,
+  "source_and_master_hashes_unchanged_during_capture": true,
+  "post_review_source_change": "Guardian role-detail page sides20/gap12 outside the13capturedpages; all26reviewedimagebytes remainidentical.",
+  "active_app": "Restored baseline; reviewed images represent the archivedcandidate, not active app atbedbe9c6."
+}

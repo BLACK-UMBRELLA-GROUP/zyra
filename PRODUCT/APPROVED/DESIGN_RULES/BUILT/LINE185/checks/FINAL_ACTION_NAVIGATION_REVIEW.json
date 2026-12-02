@@ -1,0 +1,1361 @@
+{
+  "schema_version": 1,
+  "review_id": "FINAL_ACTION_NAVIGATION_REVIEW_LINE185_OA_ZYRA_422",
+  "reviewed_at_utc": "2026-12-02T00:12:51.974302+00:00",
+  "reviewer": "confirm_endpoint_audit independent read-only source/test preservation pass",
+  "result": "No introduced action, navigation, authority or test-preservation defect found in this pass. Q257(5) remains held; Q259 is answered.",
+  "scope": {
+    "manifest": "build/line185/changed_paths.json",
+    "candidate_paths": 200,
+    "test_or_support_dart_paths": 96,
+    "modified_tracked_lib_test_paths": 196,
+    "tracked_paths_missing_from_manifest": [],
+    "candidate_non_dart_paths": []
+  },
+  "test_preservation": {
+    "HEAD": {
+      "case_declarations": 987,
+      "skip_arguments": 1,
+      "golden_calls": 6
+    },
+    "candidate": {
+      "case_declarations": 1012,
+      "skip_arguments": 1,
+      "golden_calls": 6
+    },
+    "new_skip_arguments": 0,
+    "removed_case_declaration_paths": [],
+    "golden_call_count_retained": true,
+    "golden_binary_refreshes": 0,
+    "notes": [
+      "Counts are declarations, not expanded parameterized runtime case totals.",
+      "Meaningful added cases cover keyboard/haptic/stale-dot action, semantic text jobs, code-glyph fitting and design-rule captures. Existing cases remain.",
+      "The earlier message saying sole golden call was shorthand for view_request; the complete candidate retains all six existing golden calls."
+    ],
+    "per_file": [
+      {
+        "path": "test/browse_options_menu_test.dart",
+        "HEAD": {
+          "case_declarations": 26,
+          "skip_arguments": 0,
+          "golden_calls": 1
+        },
+        "candidate": {
+          "case_declarations": 26,
+          "skip_arguments": 0,
+          "golden_calls": 1
+        }
+      },
+      {
+        "path": "test/browse_screen_invitation_frame_test.dart",
+        "HEAD": {
+          "case_declarations": 9,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 9,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/draft_journey_end_presentation_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/family_circle_preview_authority_test.dart",
+        "HEAD": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/family_messaging_foundation_test.dart",
+        "HEAD": {
+          "case_declarations": 12,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 12,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/filters_lock10_accessibility_test.dart",
+        "HEAD": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/filters_lock10_v7_test.dart",
+        "HEAD": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/floating_nav_confirmation_layout_test.dart",
+        "HEAD": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/full_screen_error_test.dart",
+        "HEAD": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/global_app_surface_test.dart",
+        "HEAD": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/guardian_card_interaction_test.dart",
+        "HEAD": {
+          "case_declarations": 41,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 41,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/guardian_circle_close_integration_test.dart",
+        "HEAD": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/guardian_circle_discussion_bubble_test.dart",
+        "HEAD": {
+          "case_declarations": 56,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 56,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/guardian_circle_picker_styles_test.dart",
+        "HEAD": {
+          "case_declarations": 15,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 15,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/guardian_circle_topic_options_test.dart",
+        "HEAD": {
+          "case_declarations": 40,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 40,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/guardian_dashboard_greeting_test.dart",
+        "HEAD": {
+          "case_declarations": 34,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 34,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/guardian_focus_dashboard_test.dart",
+        "HEAD": {
+          "case_declarations": 9,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 9,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/guardian_info_lock3_test.dart",
+        "HEAD": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/help_support_preview_reuse_test.dart",
+        "HEAD": {
+          "case_declarations": 9,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 9,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/journey_options_v3_layout_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/journey_peer_guardians_presentation_test.dart",
+        "HEAD": {
+          "case_declarations": 14,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 14,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/journey_ui_round_identity_fit_test.dart",
+        "HEAD": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/line121_signup_preview_widget_test.dart",
+        "HEAD": {
+          "case_declarations": 13,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 13,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/line126_filter_segments_fit_test.dart",
+        "HEAD": {
+          "case_declarations": 3,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 3,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/line146_q241_disclosure_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/line149_accepted_integration_test.dart",
+        "HEAD": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/line156_shared_style_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/local_code_page_lock9_test.dart",
+        "HEAD": {
+          "case_declarations": 15,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 17,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/lock15_quick_access_and_swipe_test.dart",
+        "HEAD": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/lock33_other_names_test.dart",
+        "HEAD": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/lock33_profile_names_test.dart",
+        "HEAD": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/membership_wallet_visual_test.dart",
+        "HEAD": {
+          "case_declarations": 16,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 16,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/menu_sheet_sizing_test.dart",
+        "HEAD": {
+          "case_declarations": 3,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 3,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/one_journey_current_presentation_test.dart",
+        "HEAD": {
+          "case_declarations": 16,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 16,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/one_journey_ended_card_test.dart",
+        "HEAD": {
+          "case_declarations": 18,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 18,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/one_journey_guardian_agreement_flow_test.dart",
+        "HEAD": {
+          "case_declarations": 7,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 7,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/one_journey_monthly_capacity_widget_test.dart",
+        "HEAD": {
+          "case_declarations": 15,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 15,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/one_journey_portrait_card_layout_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 1
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 1
+        }
+      },
+      {
+        "path": "test/one_journey_theme_actions_test.dart",
+        "HEAD": {
+          "case_declarations": 11,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 11,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/popup_style_consistency_test.dart",
+        "HEAD": {
+          "case_declarations": 7,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 7,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/profile_photo_aperture_test.dart",
+        "HEAD": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/profile_tab_monogram_contract_test.dart",
+        "HEAD": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/request_shell_titles_circle_test.dart",
+        "HEAD": {
+          "case_declarations": 13,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 13,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/requests_guardians_lock2_shell_test.dart",
+        "HEAD": {
+          "case_declarations": 13,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 13,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/support/lock52_card_navigation_driver.dart",
+        "HEAD": {
+          "case_declarations": 0,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 0,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/support/zyra_natural_scroll_expectation.dart",
+        "HEAD": {
+          "case_declarations": 0,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 0,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/timeline_introductions_truth_test.dart",
+        "HEAD": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/view_request_draft_widget_test.dart",
+        "HEAD": {
+          "case_declarations": 76,
+          "skip_arguments": 0,
+          "golden_calls": 1
+        },
+        "candidate": {
+          "case_declarations": 76,
+          "skip_arguments": 0,
+          "golden_calls": 1
+        }
+      },
+      {
+        "path": "test/visual/baseline_capture_support.dart",
+        "HEAD": {
+          "case_declarations": 0,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 0,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/compatibility_loop_capture_test.dart",
+        "HEAD": {
+          "case_declarations": 1,
+          "skip_arguments": 1,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 1,
+          "skip_arguments": 1,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/guardian_dashboard_profile_card_visual_test.dart",
+        "HEAD": {
+          "case_declarations": 2,
+          "skip_arguments": 0,
+          "golden_calls": 2
+        },
+        "candidate": {
+          "case_declarations": 2,
+          "skip_arguments": 0,
+          "golden_calls": 2
+        }
+      },
+      {
+        "path": "test/visual/line103_circle_unread_and_mute_test.dart",
+        "HEAD": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/line114_card_surface_visual_test.dart",
+        "HEAD": {
+          "case_declarations": 3,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 3,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/line144_help_safety_audit_test.dart",
+        "HEAD": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/line146_limits_capture_test.dart",
+        "HEAD": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/line148_lock50_rebase_proof_test.dart",
+        "HEAD": {
+          "case_declarations": 3,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 3,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/line151_phone_batch_capture_test.dart",
+        "HEAD": {
+          "case_declarations": 2,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 2,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/line185_design_rules_capture_test.dart",
+        "HEAD": {
+          "case_declarations": 0,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 16,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/line81_compatibility_topics_test.dart",
+        "HEAD": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/line81_profiles_swipe_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/line82_swipe_edges_test.dart",
+        "HEAD": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/line88_guardian_compatibility_test.dart",
+        "HEAD": {
+          "case_declarations": 11,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 11,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/lock10_filters_capture_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/lock10_v7fix_capture_test.dart",
+        "HEAD": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/lock11_location_capture_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/lock13_journey_tab_test.dart",
+        "HEAD": {
+          "case_declarations": 17,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 17,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/lock14_ivory_capture_test.dart",
+        "HEAD": {
+          "case_declarations": 3,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 3,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/lock15_focus_capture_test.dart",
+        "HEAD": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/lock22_safety_advice_v6_capture_test.dart",
+        "HEAD": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/lock22_v3_empty_states_test.dart",
+        "HEAD": {
+          "case_declarations": 2,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 2,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/lock24_tab_spacing_test.dart",
+        "HEAD": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 1,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/zyra_compatibility_choices_visual_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/visual/zyra_draft_compatibility_reveal_visual_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_browse_gallery_design_test.dart",
+        "HEAD": {
+          "case_declarations": 7,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 7,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_browse_photo_renderer_test.dart",
+        "HEAD": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 6,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_clearer_text_label_fit_test.dart",
+        "HEAD": {
+          "case_declarations": 2,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 2,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_clearer_text_profile_fact_fit_test.dart",
+        "HEAD": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 5,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_clearer_text_theme_test.dart",
+        "HEAD": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 9,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_code_capture_lifetime_test.dart",
+        "HEAD": {
+          "case_declarations": 24,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 24,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_compatibility_design_choices_test.dart",
+        "HEAD": {
+          "case_declarations": 7,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 7,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_developer_panel_entry_test.dart",
+        "HEAD": {
+          "case_declarations": 48,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 48,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_draft_browse_utility_presentation_test.dart",
+        "HEAD": {
+          "case_declarations": 12,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 12,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_draft_compatibility_presentation_test.dart",
+        "HEAD": {
+          "case_declarations": 12,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 12,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_draft_compatibility_route_test.dart",
+        "HEAD": {
+          "case_declarations": 15,
+          "skip_arguments": 0,
+          "golden_calls": 1
+        },
+        "candidate": {
+          "case_declarations": 15,
+          "skip_arguments": 0,
+          "golden_calls": 1
+        }
+      },
+      {
+        "path": "test/zyra_draft_compatibility_score_designs_test.dart",
+        "HEAD": {
+          "case_declarations": 17,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 19,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_draft_journey_bio_presentation_test.dart",
+        "HEAD": {
+          "case_declarations": 12,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 12,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_invitation_outline_test.dart",
+        "HEAD": {
+          "case_declarations": 11,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 11,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_ivory_lock14_test.dart",
+        "HEAD": {
+          "case_declarations": 7,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 7,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_membership_choices_test.dart",
+        "HEAD": {
+          "case_declarations": 20,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 20,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_one_upgrade_fit_test.dart",
+        "HEAD": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_photo_text_fade_test.dart",
+        "HEAD": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 4,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_request_activity_presentation_test.dart",
+        "HEAD": {
+          "case_declarations": 19,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 19,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_request_capacity_choice_test.dart",
+        "HEAD": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 8,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_request_page_titles_test.dart",
+        "HEAD": {
+          "case_declarations": 2,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 2,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_subscription_wallet_preview_test.dart",
+        "HEAD": {
+          "case_declarations": 33,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 33,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      },
+      {
+        "path": "test/zyra_unlock_score_disclosure_test.dart",
+        "HEAD": {
+          "case_declarations": 12,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        },
+        "candidate": {
+          "case_declarations": 12,
+          "skip_arguments": 0,
+          "golden_calls": 0
+        }
+      }
+    ]
+  },
+  "focused_assertion_review": [
+    {
+      "paths": [
+        "test/journey_options_v3_layout_test.dart",
+        "test/visual/lock13_journey_tab_test.dart",
+        "test/journey_ui_round_identity_fit_test.dart"
+      ],
+      "finding": "Full-name and button wrapping migrations retain complete copy, no ellipsis/crop, measured glyph bounds and real callback assertions."
+    },
+    {
+      "paths": [
+        "test/support/zyra_natural_scroll_expectation.dart",
+        "test/visual/lock22_safety_advice_v6_capture_test.dart",
+        "test/visual/lock24_tab_spacing_test.dart"
+      ],
+      "finding": "Obsolete fixed scroll offsets are replaced by content-plus-padding minus viewport invariants; actual reading lines remain reachable."
+    },
+    {
+      "paths": [
+        "test/zyra_draft_compatibility_score_designs_test.dart",
+        "test/filters_lock10_accessibility_test.dart",
+        "test/guardian_info_lock3_test.dart"
+      ],
+      "finding": "Only obsolete arrow geometry assertions are removed. Dot navigation retains semantics, pointer, haptic, keyboard, stale-action and route-lifetime coverage."
+    },
+    {
+      "paths": [
+        "test/view_request_draft_widget_test.dart",
+        "test/family_circle_preview_authority_test.dart",
+        "test/family_messaging_foundation_test.dart",
+        "test/local_code_page_lock9_test.dart"
+      ],
+      "finding": "Real noninteractive photo/receipt/input targets and production 23/17 fixtures retain current-positive and revoked-negative authority assertions."
+    }
+  ],
+  "basic_requests_full_hold": {
+    "question": "257(5)",
+    "current_status": "OPEN; Founder ending choice remains pending",
+    "source": "lib/dev/zyra_limits_preview.dart",
+    "current_action_lines": [
+      259,
+      268
+    ],
+    "HEAD_action_construction": "_LimitButton(\n                label: 'See sent requests',\n                onPressed: onSent,\n                primary: true,\n              ),\n              if (basic) ...[\n                const SizedBox(height: 10),\n                _LimitButton(label: 'See Seeker One', onPressed: onUpgrade),\n              ],\n              const SizedBox(height: 8),\n              _LimitButton(label: 'Not now', onPressed: onDismiss, quiet: true),",
+    "candidate_action_construction": "_LimitButton(\n                label: 'See sent requests',\n                onPressed: onSent,\n                primary: true,\n              ),\n              if (basic) ...[\n                const SizedBox(height: 10),\n                _LimitButton(label: 'See Seeker One', onPressed: onUpgrade),\n              ],\n              const SizedBox(height: 8),\n              _LimitButton(label: 'Not now', onPressed: onDismiss, quiet: true),",
+    "whitespace_normalized_identical": true,
+    "normalized_action_sha256": "cf139f80661f717cd0132e50d7bed2bccdbf42cf82215830d04a7034e0f95f86",
+    "retained_order": [
+      "See sent requests -> onSent",
+      "if basic: See Seeker One -> onUpgrade",
+      "Not now -> onDismiss"
+    ],
+    "qualification": "Shared typography/button styling changed under LOCK52; the held action composition, ordering and callback authority remain unchanged."
+  },
+  "question_alignment": {
+    "259": "ANSWERED at 23:34 UK on 1 December: full-page card heads use Title28. Current Guardian-info source uses ZyraText.title().",
+    "257(5)": "OPEN in QUESTIONS.md and brief. No choice was inferred."
+  },
+  "evidence_followup": {
+    "path": "build/line185/CODE_REVIEW.json",
+    "lines": [
+      138,
+      140
+    ],
+    "finding": "The older review evidence still lists Q259 as open/held; refresh it to the answered Title28 decision before final handover."
+  },
+  "validation_limitations": [
+    "This review ran no Flutter, analyzer or runtime tests. Root coordinates validation.",
+    "No source or test edits were made during this preservation pass. The requested review JSON is the only written artifact.",
+    "This is code-review evidence, not a design MATCH or Founder approval."
+  ],
+  "snapshot": {
+    "HEAD": "6112b675749841cdd8086c6ed3a6403be60515a7",
+    "manifest_sha256": "da8a3059daf6543a6dec78f2b33e1a33e79b12329b720565c0e2261d88a14c52"
+  }
+}

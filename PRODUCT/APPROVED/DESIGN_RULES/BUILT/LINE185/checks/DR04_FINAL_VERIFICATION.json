@@ -1,0 +1,20 @@
+[
+  {
+    "step": "analyze",
+    "exit": 0,
+    "log": "build/line185_analyze_DR04_FINAL.log",
+    "finished_at": "2026-12-02T00:47:11.135510+00:00"
+  },
+  {
+    "step": "related31",
+    "exit": 0,
+    "log": "build/line185_dr04_related.log",
+    "finished_at": "2026-12-02T00:48:57.868111+00:00"
+  },
+  {
+    "step": "captures29",
+    "exit": 0,
+    "log": "build/line185_capture_DR04_FINAL.log",
+    "finished_at": "2026-12-02T00:49:50.089125+00:00"
+  }
+]

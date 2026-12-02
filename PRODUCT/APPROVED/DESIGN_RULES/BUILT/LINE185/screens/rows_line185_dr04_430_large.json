@@ -1,0 +1,16 @@
+[
+  {
+    "role": "Seeker",
+    "area": "design_rules",
+    "page": "dr04_buttons__request_card_open",
+    "state": "line185",
+    "reached": "Actual offline Founder route with shared locked text/surface rules.",
+    "file": "dr04_buttons__request_card_open__large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "requests"
+    ],
+    "tab": 2
+  }
+]

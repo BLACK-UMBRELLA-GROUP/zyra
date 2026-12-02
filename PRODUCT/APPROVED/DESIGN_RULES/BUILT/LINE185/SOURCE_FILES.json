@@ -1,0 +1,1661 @@
+{
+  "oa": "OA-ZYRA-422",
+  "status": "PARKED CANDIDATE TARGETS",
+  "source_count": 205,
+  "lib_count": 105,
+  "test_support_count": 100,
+  "files": [
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_discussion_archive.dart",
+      "base_sha256": "3bc180c89fb81a0876f4cbed12415a1f614c914aa2b3a7b460eeedefb4bfa0bd",
+      "candidate_sha256": "dea4afc517afdf286500f70b31cccb4f8b1d8066d017fc0fe7fe374a155cb579",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "base_sha256": "70084dc46778ad4f6af7b28aaef8278e30f6ecaf927abb42dfbe6f863734bc47",
+      "candidate_sha256": "0e8cb14a1e5f1d9e69ba0d7ba8ca8ea4931c308e8e8386f0cd5d79f3c69c4e12",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_compatibility_artwork.dart",
+      "base_sha256": "060e7d115da8c3ad42b158b49ed701b318df08fb7768d4f648ab8b0fd8b3187a",
+      "candidate_sha256": "f0e71c6ff00d4b45353eb2d361a4e43fbdd65fd8a944d86cc3014cb99ed77987",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_browse_utility_presentation.dart",
+      "base_sha256": "1913cf2d27487156e6ab20265f229b635c4a07cf422d47a58be6d36a3692842b",
+      "candidate_sha256": "07a790261f4c128b490ad34e28ba38a304150d5108538070176f8f3885e678c8",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart",
+      "base_sha256": "569f231941e923403d21e72edbce7feb9b12515fd62aecd924c6a0bd330a408e",
+      "candidate_sha256": "b71e24716010f1ed290b078054b88cce42afb2c5180a5221f60efabfec39969b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_score_designs.dart",
+      "base_sha256": "e7697682900c949a5fbc1fe65dd7f955bd2913f4ed4b25a8f43abb1d262511cd",
+      "candidate_sha256": "3ad766bf3162a48bb1c0826af427bee11c84ad2efd51720a97d6b94dfb4a9351",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "base_sha256": "f0a4584c0fd968c8a783ed8d6abb67a6bf22ef5d7240c03ab4e0910e5965b001",
+      "candidate_sha256": "46dd44ff1e6785ad40d604dab6726eba0721a068855d5a49ca4d99ae13f91e44",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_journey_bio_presentation.dart",
+      "base_sha256": "e0eab70495b2f4c9cbe34828b6eafa2bfa5abf110c4dfb266d8492316e419e28",
+      "candidate_sha256": "fa8924a67a52b9b670ad68e9b9bfd845b57593dc6f21b8418268967309638b64",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_local_code_page.dart",
+      "base_sha256": "c95321affc94dd44ec1ea748e4ffd1569f3e079d9806e8bf817b758cde66de1e",
+      "candidate_sha256": "1b90da93043d0f01d0cabbc3ea65c5aecc55574d9ee9b493704eda45fafaeb46",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_safety_advice_presentation.dart",
+      "base_sha256": "4ce598c3e75cf48ec4084a2bd8bae550da17efec5db797958a0545af736dbd58",
+      "candidate_sha256": "532b605a5f9e2d1bd898a7ff97a87a438011fa261b7c6a373b8a06c673dc0cd9",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_timeline_presentation.dart",
+      "base_sha256": "11028d42608526c03cc9f479103e21b0e5c0633a0c3b91da93ed3482d31f2400",
+      "candidate_sha256": "dc0801f93d4640b2cb1712bf031986784d55d64f120402e8b7f75eb39db0e0e2",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_email_settings_preview.dart",
+      "base_sha256": "9269024c921f1d16a04020fab0dfa711b5706df2da3afc511cfbb233817dc020",
+      "candidate_sha256": "5fb7c45ba900fa8ce5aff2447cea3cf66858d4b439d088b4bc7586cf209f09eb",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_first_tour_overlay.dart",
+      "base_sha256": "1abcf721e8b2040c5749152f76aebbcbb5e84af2b2e1957244183c10f8210448",
+      "candidate_sha256": "bff4bf2258b3e1daf9206f2e8fb2b714f50cd6b50138819588698d270d7394cf",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_full_profile_preview.dart",
+      "base_sha256": "d3611dcdb2782f2e89fc55ce6c6cbce028c1e4466c63ec157ecaad0b8b8c4b60",
+      "candidate_sha256": "6dae483575cc071dc03d28e3320d23ecfe3679adf51139636c2d2c733a70f0dc",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_before_pay_preview.dart",
+      "base_sha256": "1c1fa971c0bae9b1e9724e1fc261855dbab10669248ce7b23de34f2221673bd6",
+      "candidate_sha256": "c0e0202deff9cc2af4d9be96177a26a9faa89a2a2846d6212840c97305ef3a98",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_circle_topic_options.dart",
+      "base_sha256": "a3b8afe76a2278327edbd8c92547804e06ca9b43a00a6c2a49932d5ad8b43a23",
+      "candidate_sha256": "4fdf44325c8782e72ef7ea428710049d338c7d9bf80cc9025f4796cc2594900a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_guardian_history_presentation.dart",
+      "base_sha256": "743346b9a5d84f0ba3314d46af79681f2e471d79f03258042b59a660c0653d04",
+      "candidate_sha256": "91159bd81f7abe666d3c81035de3e5ea5166df33cf069d53a0796c0e022a9897",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_help_safety_preview.dart",
+      "base_sha256": "91a1a52c80316646f9ced3e0cec3b16df7bfa02a5ccab1dc11c47d5acfa8a186",
+      "candidate_sha256": "8e091a1125162c0c141b72e3b3fedf896969709aab76b7ba5a8b7c588291024c",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_journey_peer_guardians_presentation.dart",
+      "base_sha256": "bdcc505c3f20a70474e8d09d3584502a23a5f92f0d7ecb2b2d089a00550ba439",
+      "candidate_sha256": "db2a9f8de0473e5d0962c9d06927576ddf858c9e02201ce8c101eaab416623c4",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_legal_reader_preview.dart",
+      "base_sha256": "86a9db4cf3a6a0969df68dd0deaa629b9a5fd1a211c21b4923fc0437a6bad659",
+      "candidate_sha256": "3566b68f575eff80fb3038e636818607356d80640ca0260372e8d40b7fb4a1a7",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_limits_preview.dart",
+      "base_sha256": "7a4b7a750d50c247b5ce2aa73660bb03fb10eafcfb182474c18ad57cdd2d20c9",
+      "candidate_sha256": "1d561de5464556805ef0c524dd83555ab84554aad053cb209ca2f450771746d4",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_membership_preview.dart",
+      "base_sha256": "b681ee0d6b01f59fda8233dd89646ec9b6d57e4dade6a1c79c11205eec300914",
+      "candidate_sha256": "756d8f35b8f6dd16a7f7a83b67342c8cf7e2593502b0ef5032d0fd016745b267",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_offers_preview.dart",
+      "base_sha256": "33304145cc07cf77a994b7f6dd4f28655b647c6230e86496ef608be53226a961",
+      "candidate_sha256": "7d3f00c33e54c4d2a1bcb3bfdf20b22c0e52fac251204a17f3825c2ae311ca65",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart",
+      "base_sha256": "5afea32b8b31b94ac6886b3946cb69bb162616e05d71a80680d1b1716f72551e",
+      "candidate_sha256": "83da3215c65cce2e57cf5efd519eafd26279deda0a9236cfbed87edaaa26e61f",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_browse_designs.dart",
+      "base_sha256": "b43cbaebcc96a16467e316b66679dbb96c15045f8b5dd158dd48b4dddc331e36",
+      "candidate_sha256": "e0ab0c9182a8ceacbc72ee15ba8876bffa8f230e450f15eb1b7b9050d5f6d72d",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_card_content.dart",
+      "base_sha256": "ebc552ceec31eb8cdde13c35de40697bb70c338fc58cc82797849ca7136d1d21",
+      "candidate_sha256": "7cbf5b11c4472c1a34632fdb7c4b7c403fe58baf6eeae762214a2cebb37bdd4b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_circle_topics_state.dart",
+      "base_sha256": "c86ad611f4059a969e052d536d9db5820f58cd0b300dba08d0d9d9401f6d32a3",
+      "candidate_sha256": "2615caa3dd6fb0168363f7843396da507418bae3f8dd5e3393caea8bc526022e",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "base_sha256": "8d35af355a8a0e38a5e6ee5c28e0e3983e49ea8eb952aaec92539736eba2f4ca",
+      "candidate_sha256": "bf36f0eaa42432e76914071b4f00a41620375b23d1f57711ca4217493cf7b4f2",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_discovery_presentation.dart",
+      "base_sha256": "643ad452f6624bf45b0af6f14b5d90e1a3fb5a6481c7dec162ae1b92a71a9f3f",
+      "candidate_sha256": "b0f8f74f51b360063e30ba52ce4de6634bcab662f3b75f4016ad8a26d3c6f6b8",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_filters_presentation.dart",
+      "base_sha256": "a6c899fa503aa91481ed92da2eabf99f995505048423f610a68bc4e0d8d64056",
+      "candidate_sha256": "c827c595709b4e30fab509d2ab00849e9fc1d85e23b37ba119f3d6514db522e1",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_action.dart",
+      "base_sha256": "bae1222fd1c2fbb58f9b214d88876db91d0ce2d76fbfac6312cbda14006f0de8",
+      "candidate_sha256": "a2fd8a0aaae998c534d61f7f8e3a6a2021afe01422406cc26b433ff20f4fc393",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart",
+      "base_sha256": "580c1593da3e080b1543f50b92a6f26446e16f678dc603c67547b2283ecc473c",
+      "candidate_sha256": "79a1efd2be5dc740d89cac806befd29b500d9da1b7f0d9cf4227ae9b1dfb09d9",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "base_sha256": "7a5189f3c69b07cb2880db8b73beece12e4e0513d27c8a21b25ad522da6564cb",
+      "candidate_sha256": "440a9c22c986bfd5ce9f207ec34c7ff90abeaa22a1f42fd602153a6f3a06fc25",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_info_presentation.dart",
+      "base_sha256": "af852736992f54f69c91ea101a90f846fbe50eef8557170c7c02fc41baa192f6",
+      "candidate_sha256": "261fd2413c440059fc9e93140432f51c72e1eda8def9674616343ba548e9323a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seeker.dart",
+      "base_sha256": "c3cb34695d1101dde705d053b6d15bbbbf41b064b851ae799e49e90e9949b9e8",
+      "candidate_sha256": "4087bd97e7ea42eef69d50e68d50ba43d587a6c02fa1224fe88289ce00dcbb42",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "base_sha256": "dd9768da2eee3628c7c08f78715f54ec3f29f6d1bd0916c0912306b33742f588",
+      "candidate_sha256": "7d61a6d36dc06b1905e3b6f89e0fb59726b86d8b264973ba42e305397c85c87b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "base_sha256": "08424a4a8645deaaff66a0002f1537638bee7063f3ca51016f7fa4973cb12b04",
+      "candidate_sha256": "e156068cd1f9e94b5dd876899d561f9aeded6cdd8a237d442bd18e8003dbd32d",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_journey_presentation.dart",
+      "base_sha256": "6ed762589e65b807c5970cea98cd65ee53b04c866c3c45ddc0c4683ef7a30ff2",
+      "candidate_sha256": "4ddd8a917611587ebb1a0e8d8eed911dc54caa70e519847afc8e98cd70c47e95",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_location_sheet.dart",
+      "base_sha256": "6b2131fe68a409603b651904db487f535aa7189542e873785c46549943a58ad9",
+      "candidate_sha256": "2c085e8ff4199aa769a25ada6fdad503075ea11f23e783611f8fdd17d345e94a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_monogram_presentation.dart",
+      "base_sha256": "f8a3e173d72d3dff25fe1f5523e9be76b087319b6e83d2aab117ebcba0b41e87",
+      "candidate_sha256": "f3740a508dc8f61f15ea11cee68d68bbbbd9f842fed11b274b1ed90a9721b6ef",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_options.dart",
+      "base_sha256": "50ddabc5c47e7f4b1fdc971af0eebab6545bd3ecdaee805b946f9caa9b630de8",
+      "candidate_sha256": "c6e58cd53b0d627d340f3a39921cec14e9b5d85bf2f35926e358e0022cfe9038",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_options_page.dart",
+      "base_sha256": "3af2f62f27b983659f410f2d22b35240a2fd6602d8a8bcf7b37531dc25bad25a",
+      "candidate_sha256": "3344e969c5f632fa6f4987e76e40d839167ec9a900de443bc486b2a64a8d2272",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_phone_access.dart",
+      "base_sha256": "304d2c4586cc9d45cb19e33ff7e72bd772df9cf9088bb67d535f3b9d20e7715a",
+      "candidate_sha256": "2511c5317a61111d4277010ec57523adbf7eb6072152f1f6723f614730d6f497",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_settings_details.dart",
+      "base_sha256": "f3988daf0040467bbae0502a110d174c60911c55c6f06d614164d106915753b7",
+      "candidate_sha256": "f09fef0e2b3601c7a7abdb27e70e9d38b4b08c39eb1695750efa779d58c436fd",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_switch_signup_preview.dart",
+      "base_sha256": "30f5c2c9061115a25dfea15d8ccea203274c2ed50b3988b44afad7ad1c74cc7b",
+      "candidate_sha256": "dee8f0909338bbce8b020a31935f64d0e882fb5b97fd64712cd9e22354205731",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "base_sha256": "745d084b1a481fd052fc45018ce5d176b029c2f8c4db3cd708ffd083a1a5482e",
+      "candidate_sha256": "45ade99d6296bce949126f168f4b03deac47317ebb506847fcf47a24677cb2cf",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_pause_private_preview.dart",
+      "base_sha256": "986d17f5679975bd7d20653a60b75e57bd06a9269f6385c39bdcae1a92e51eba",
+      "candidate_sha256": "ff4935450e310c61a6d5026e186e5010d62922f065e83a655d7b0c6329a65d37",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_bio_onboarding_flow.dart",
+      "base_sha256": "09ea36c9c17c21dc1536b2823682de623ed9bc5d2f415dea74a3334f4dae0a7b",
+      "candidate_sha256": "a5ee17b2050c8a406488e80949847741d23bc98ea2f5bc52a4ff53f07d40ab44",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "base_sha256": "e70d74559b86f27659bdfff65673c303abc5d3b80c257286663589e1a431da0d",
+      "candidate_sha256": "276a3bee5780e8cd971a9870d9c66d628611445bcba0a9f16ac6b6a7186ff065",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart",
+      "base_sha256": "9f3062c245e5fcf54ac46cb6a13f0c1531a2fed76c98079b8e21e83aea321bbe",
+      "candidate_sha256": "c79f115afeb03ef0e4573b3580669460d55eac855fe7cfe5f6c00b69ac2b16a0",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "base_sha256": "3b27e532feaed44165346375e866f4dc218bde2b148a7e36d3ef8ab5d2cad914",
+      "candidate_sha256": "31779661e5d3805815ad4856762dad623c6986dfac8f591e9922359c94b62708",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_help_support_screen.dart",
+      "base_sha256": "39d38c45b4e72f4fc5161304d91d9ccdbd27e664ba04b3e748a5ed6dfb409816",
+      "candidate_sha256": "3a014c3f5cc5fa2eac285eec5dcc73511fd08287e1832973f7f49b3cb761b45f",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_identity_verification_screen.dart",
+      "base_sha256": "33a1c655e7dfdcf7186c2f296a197812d3faf83ab3dc6dfbecb25420d3739624",
+      "candidate_sha256": "f5ac7fd0c8eb73b658a78f33ac8ad6a3bd15115e537203de1014a0dbb9b8ffff",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_my_profile_preview_screen.dart",
+      "base_sha256": "f85abce7a6edc7efba1804028d0129c67f9e74150b0a91e39e9cd599c99dbc7f",
+      "candidate_sha256": "85edfdfa9515b1a6ceed60ce2ffed2facbfab9ed412beeef69a21b8f6e37474c",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_seeker_guardian_designs.dart",
+      "base_sha256": "0af82db13336fe059a7cc415adaf31784428a8eab05764396f9d58f62d1b18ca",
+      "candidate_sha256": "2db590234f4dd60e9c2afc4f4fac2aac6eb1af57a37449fb6f2a892a09cc6304",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_zyra_code_screen.dart",
+      "base_sha256": "c7eedb13dd4320455f25c89116d02cd8b1a8881bafd7a8c5884cf729d10a043e",
+      "candidate_sha256": "8864312717d52c5ebcac11074cfba7075753d66698aee395748580f059cd9af8",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_zyra_one_upgrade_page.dart",
+      "base_sha256": "0a72b0a0609daefa4f6d576f794cef39dae600e857da3ec165b8a817c98ccf09",
+      "candidate_sha256": "ebd26e7acef34b9cefb9f280cc637e1bcee7de29764a449c932eb0aa9c79b81a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_zyra_sample_activity.dart",
+      "base_sha256": "313f946336c83b503c4e3d1661120616165aedc914123bf24a60b70769c882d9",
+      "candidate_sha256": "ea9e577d601bd6433a64a1fe50a5531744b4cb07aae9b11aedd16aba30d4059a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_privacy_security_preview.dart",
+      "base_sha256": "431d4954825a97cede6b42998fb85cc1321d25f59601174983d31e5ba3e124a1",
+      "candidate_sha256": "ea3ea9e5cefed9c2d8089665b2a8a28bc11534513466f7c6ed8333ba99b26525",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_profile_small_pages_preview.dart",
+      "base_sha256": "21db5ed79ea4e03691ec3a66328b0504416bed02e6766a1bfd0dd6dd480928ed",
+      "candidate_sha256": "e50582da050ee00b40caacc64083c76055114706627f1af6bf38f8727280e381",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_request_activity_presentation.dart",
+      "base_sha256": "cdd46b86da537172324098cdf36715f523a836a7d3552fa0c52e787e779b330f",
+      "candidate_sha256": "b4e143e153b7d583a92f21974d1308aaafc02654da01440f37f1147c2cb9e273",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_request_capacity_choice.dart",
+      "base_sha256": "d08aef0bb582991153dd2c4bd08de88b1df71bcf5984a2b73243ed8c98f0f15d",
+      "candidate_sha256": "523ec1b5f8a25882ed9c370decabff56ba0263c8d562e300046824f4c25b8cb5",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preferences_preview.dart",
+      "base_sha256": "54d1835d85d8ac6dba25e909fdd458df6a179db2ad25e6cefa556ece828389ea",
+      "candidate_sha256": "14947a76861f24f0f52a454fceffaabee52837708cff4e13935c6ddf0a4aa36b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "base_sha256": "6696692a3a18d526b68e87264f90c6edbd8f0810d0da7f0ae2b05c47d5f82bbd",
+      "candidate_sha256": "ac43a89d77240732b88df34b63d44e5745a116e1b4b22d1b3ec2b452dd9f795b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_subscription_wallet_preview.dart",
+      "base_sha256": "807a92e83b3b294843cb37344bc63da0c9ab4ec2a75abbc8ff4bc098542ec5fc",
+      "candidate_sha256": "8ff0ea8a9ec76bbf071525fd6717b0483583bed367a73266d7f1dd49086e1f25",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/main.dart",
+      "base_sha256": "c3852b4e0ced84d6d03dca552fa47c3e3b96f1ec2dd7766194a2fe58e2d82ed3",
+      "candidate_sha256": "16ebbfe556b0f86cd03bbb8219ee97c8587ff6f5eafaf14880be126cc9ba84cb",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/screens/journey/journey_flow_screen.dart",
+      "base_sha256": "e4033490c0b82049239badec78d58f3296b1eb241a305556a2f5901940d153e3",
+      "candidate_sha256": "d8bdcb4518e34b718139e8a6a60072c6292ca1b1493fce8a720b76cfd0cb182a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_gn_shared.dart",
+      "base_sha256": "8d6e10be33c5a3104bd33e49a545125da8497c4327621752dd59953ff671d428",
+      "candidate_sha256": "365e447453cfa012f6ef93ea473f6bb0e216fa1d39f057a0c118426c67f7178a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_seekers_screen.dart",
+      "base_sha256": "0ba738c3719cdf428eb7eb5cb3252fb008b5e7e5c9d0d3ddd03a07d3a82ef569",
+      "candidate_sha256": "fcb0bf42a3aa8a2c3e96cc210d1c207e95b65a48b3813ffe1e8252a058181477",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_button_style.dart",
+      "base_sha256": "c64cd21a60f4a26ac50e9dc1bf3f1195adcf1250b1b612ce0f1f2452db6a1af4",
+      "candidate_sha256": "8f4add57834fdcd744c36e3c0416f0dd760ca8e239f6ea6836d8f14563e013e6",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_card_metrics.dart",
+      "base_sha256": "cb27e3d7341cbc20907d7d20999821bbb4b98a78715ae86dedd6b80168a55928",
+      "candidate_sha256": "61c62f5d461db60e071d1d50c714577975c2d14b87d4e8fb3aa4b465165d13b1",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_colors.dart",
+      "base_sha256": "174dd7e58b1f59da7ce681f2c219380797859c6846be13f728697c449669419b",
+      "candidate_sha256": "7f09e45e1c3ad5254e3d3f121942ef3f1b988bd0e044ad0fc2f769d022c58fd6",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_text.dart",
+      "base_sha256": "82ef4dfb41692b624ea8674b7cf369a3b7aa4fd511d7334f5de943eeab77c5e4",
+      "candidate_sha256": "588eb20532a1fbbf1bd3bb37b3f52d64d8fb5f3d62dfce4080707707a2038b78",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/floating_nav_bar.dart",
+      "base_sha256": "d9f8bdc0c338068492743e6878394520264cee72093c41225bb96a164aaf225d",
+      "candidate_sha256": "ffc9a44963074861453382a939dfcd5a7f2af673bb934bec1c871b8fe1d79cfe",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/onboarding_scaffold.dart",
+      "base_sha256": "2cf1c1cfe1d6684de6902051de3baf1591c1b5fb4faca838167d6de639243af3",
+      "candidate_sha256": "34f18e4c91ab0d9b4caba1792261e561bf3efc321bb3b80ec4f076cda1807263",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/searchable_list_picker.dart",
+      "base_sha256": "e239411da7050ef1e33e2bd683eb0f0472638beef1526a148e8044ca5fde33e2",
+      "candidate_sha256": "20e0565df3a1603660f9abf524455c49d1c05c9cb30a3c8b6f30bfd2aafd1524",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_account_switch_sheet.dart",
+      "base_sha256": "9abbb6ae88d0c4fe0d3f02b15aa432c70605ebba2282734e96747c1dc4cf6596",
+      "candidate_sha256": "d3c71f5d8b42e061859fd72d8d25dacb7d30e6a05949afbc786e10d1931bbb67",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_browse_designs.dart",
+      "base_sha256": "84ed97268388cf98a72360e1fa793057b4e4e301b0644accba167f62abca0925",
+      "candidate_sha256": "55cb26bc23d46002a4cb768109e7e79a27e3a4b4be76e999ff9ac9ed384bb63f",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_compatibility_area_row.dart",
+      "base_sha256": "c7e2da7e8cf21805e1c0b26b78aa6deaa8f76975dabd788034d565f3c8708c68",
+      "candidate_sha256": "fc3e8603f8b042c735b0babea3561115c97a204189ede23fc7d4a34ace945d84",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_confirm_sheet.dart",
+      "base_sha256": "f8709b3539b42eff886af269e22b7eb642aec68e8786e7c465de5faa055e6ac4",
+      "candidate_sha256": "1f2cd3de9c2e09179c67ec01e9abfd02198fdc29f0666ef497130310648e76df",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_edit_profile_presentation.dart",
+      "base_sha256": "d01a5c36d38761d27258ed6a4f1ea55c36c28cef7e654422a116351b67c61def",
+      "candidate_sha256": "4626079fd90ce8dc83ed0f75b24b45d1158cb305d80b5da3b7b0e680846009f9",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_floating_surface.dart",
+      "base_sha256": "38871ac067a62dbe07941bd197fb31be336b6a7626241defed7fd3ed9e75e3f3",
+      "candidate_sha256": "a407a71ed91e2cc7b6888ae18b7bef295b065a69131a84bf4376f8df6d492b96",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_focus_dashboard.dart",
+      "base_sha256": "811d6bcc13b1a7b150776327d0ace9dca96aa6264be64cdf2ddf91ade9bf4642",
+      "candidate_sha256": "a0b63fa064f107e1e2af94d4d292611d7b1e06b7ae85e71c67b4b3522131b01d",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_full_screen_error.dart",
+      "base_sha256": "01a31958c0f1c2cac576143ec538c6f4a333041a83b051e384856cc3ae0bb90c",
+      "candidate_sha256": "ecd58a764c348483d7d6498908b143e0bf8378c17360e658f48bf0edcc89413c",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_full_screen_profile_gallery.dart",
+      "base_sha256": "1a719d17a1161c33a43178cb7c2ee60f4b9717f7f087e9b70dc2c9d5208baf8c",
+      "candidate_sha256": "d23cdbae1a3c7c097a6e16764d0f8cfd81910f306ef276c17f8e61249e034ce7",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_glass_dialog.dart",
+      "base_sha256": "dbb870492294b5d5986e923e02274e4ea5edf5114bbc5bdb86703ef057d90b31",
+      "candidate_sha256": "2f8890e805cf29f25a17e7073a6c9d40db21d7cfc234e2350f61b5c7fd8bd340",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_guardian_add_card.dart",
+      "base_sha256": "1cbfa8c6726a43c43c90a864398c6a179b9a814fc7b1d7b56e3b78d23c77ff60",
+      "candidate_sha256": "7a656687f3b153e760d805d46a5fca245437cc307c5d3ddd4916a49c3b818a46",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_guardian_dashboard_profile_card.dart",
+      "base_sha256": "dd075e278c3e93f7d797cc955e71a15082f55b5e6b7d693fad283ee336e35c08",
+      "candidate_sha256": "c398da3ec1351d40846eee3ad31f343172d8d2a44a4f8d52787654f5a44c98c0",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_help_support_page.dart",
+      "base_sha256": "1fddef12b47c24d5acf0524fdc43c91b194de8aa3062521576294d0c91175a40",
+      "candidate_sha256": "1a9323ab36aca559533ee5498919c5fe8327667047f8ddbdd11e47a722fe0367",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_info_row.dart",
+      "base_sha256": "fef1a1adc176fc861c27d1a08266792ba0702ea00e8ea3eea8d1a6ccee5130a5",
+      "candidate_sha256": "dafd1ade022d5b79860e22f9e99c246f7eb755565daba10cddecacc41867e496",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_invitation_outline.dart",
+      "base_sha256": "98f80255ef943df19bbc446c216fc0b148987f75269f4c3551ebe8120aa5fb57",
+      "candidate_sha256": "ea7d7bbbd8e3a8b030f8c6a0c9047f31bc1704e0a605ca9cc836690aa6846e40",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_known_person_code_content.dart",
+      "base_sha256": "cea886ba516c9d998825eed3f445a801cc1aaaaf8db697a8137e788ed0006aa9",
+      "candidate_sha256": "c0b762e9adfbbd838867f525ddcdfddf46c05697c847dc17c1dee33964041d8e",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_membership_choices.dart",
+      "base_sha256": "4f8d358a0a73304994fa54fe79897adfead3aebf34794f764ea81713881b9382",
+      "candidate_sha256": "8f0d7ed9cc9b510c7fd2f7959ea38946e24446b8117907310217bcc85c5c6ff9",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_menu_sheet.dart",
+      "base_sha256": "5c2ed316e0d026c80822577e0800c85d96736c25af8dbdc520043737b94d2c15",
+      "candidate_sha256": "aa4638a5358e466ad115928bb1ca261b208da5d519d9e4ddc7775bfb89360148",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_message_receipt.dart",
+      "base_sha256": "53d6cb0f3a57ae5b1108526d7730ce8f992fa0524d3865f14479ec0c20538cd2",
+      "candidate_sha256": "06e5a59de835ec0ec74d2e2039895568e645531bfeec6364a7fc798fe849e3c2",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_account_exit.dart",
+      "base_sha256": "fbf423fed8f88e2d9567fa2b310b00f3df99d407069270e33c0761bfc7489985",
+      "candidate_sha256": "f7bac7355a1f49618d74c21434e4082ac2323c0f2f5e70ce760a3f0318a1805b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_onboarding_direction_style.dart",
+      "base_sha256": "1fa7bc5b0695a4e4bf43004141d7bfab1397f70eb561bf72f5adb6e289e8b6cd",
+      "candidate_sha256": "00627e3689e5d30bac11f1efa88cc67a2c4090f699c852cbe64c52e0b84088e6",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_photo_rules_card.dart",
+      "base_sha256": "3a1257c12cead3df4191903ad99ed5db853eb14e98287a9c41c2ca5ff69e92e1",
+      "candidate_sha256": "3b9c50c26c53c07fdc3e62bcc05b2f5b9f7d7f9582d5923524aa306ae807d7e6",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_content_sheet.dart",
+      "base_sha256": null,
+      "candidate_sha256": "cae5203bf12476f00fcf39715ef540ee1e048ca7dbc9ac132bdefa75d3e4fb91",
+      "new": true,
+      "held_path": "SOURCE/build/held/LINE185/new_files/SOURCE/lib/widgets/zyra_profile_content_sheet.dart",
+      "storage": "SOURCE/build/held/LINE185/new_files/SOURCE/lib/widgets/zyra_profile_content_sheet.dart",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_details_page.dart",
+      "base_sha256": "36cae194ceb7f83ff3046415ac478faaa8a916cecdf37e18a9fe0b7c5618f4f2",
+      "candidate_sha256": "2c550afc5f0f6690f05cfb2053b3727bd011377c790141ec92fd6aca11170dff",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profile_name_block.dart",
+      "base_sha256": "91dccf3f6b328df7ec5e84c0f995fee07ba9f8743e6f8f8a45bc06bdd3214609",
+      "candidate_sha256": "ba6f6bf99fe4a5636533f8d0245d4e2deac7328c7666e8b4438ac4b1fb32e8ab",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_profiles_components.dart",
+      "base_sha256": "f7f2c10ba420bc296f589046afb669bb4c88882db67ac46dd9e1e1963e6f9676",
+      "candidate_sha256": "fc63f126faee8b7527d4eb8b4d2ed702d30348268e515fae7f448623b8aeaca1",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_purchase_fine_print.dart",
+      "base_sha256": "554d48aed674cc0ec3f46477253f8dd23d8299de3ca9a80d1f5a378a94a2c120",
+      "candidate_sha256": "6450806f515305fbb066516da1e3894da73c656acd37ecaf8480465e156f33a2",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_request_tab_pill.dart",
+      "base_sha256": "6cfd29f426a6c0280dcb770239e555ae1aa6caf08bc7cad83315f466a413e179",
+      "candidate_sha256": "18dd5dfb0f84ce990410499ed40cc5bbc83e8ab8d6b6ac0e60fc3ee415729d23",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_state_widgets.dart",
+      "base_sha256": "111d791cacdb1c23dfdd754ec3c7e1205c13d5f6ec419583661f14aed05d45b2",
+      "candidate_sha256": "531da2ecf96c52fc7009886e20114bab9635843d7e0c9e204f9e98cacef72314",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/browse_options_menu_test.dart",
+      "base_sha256": "ee86c181ef9f3157caae9b1b38af2c76834b90de77b6a8c09736c30433594be4",
+      "candidate_sha256": "572e745b48596e6e31f34ccae7927fd872718bace388156021f90aeb80dc15ed",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/browse_screen_invitation_frame_test.dart",
+      "base_sha256": "bc293cc674b1bd35da4694d4daee63b5eb7e15838547ab8b2d381caf77a9e764",
+      "candidate_sha256": "09fc285820bdc05631fa0d9c13b52c30ee98d05e046125be70231cade2a1c09e",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/draft_journey_end_presentation_test.dart",
+      "base_sha256": "46f0290ac46eb9ee7f9aeca193cc98900e66147f96f5a6e3929dc40fe717525f",
+      "candidate_sha256": "6e61d016949054f1ece54efdf298ca12f2b7e349a30c2ac855673d46678cb9d0",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/family_circle_preview_authority_test.dart",
+      "base_sha256": "6b934b5008cebbf7c24404adc3b45e3ccff4e77a62451352230b41c36661149a",
+      "candidate_sha256": "c1addbe10d9272fe01fce4599524315b0d766857fd26e0564841a40755a53666",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/family_messaging_foundation_test.dart",
+      "base_sha256": "a45046b7f7fcc340951398d8532a708170f583c56da3409eb7ebb4716b4c2625",
+      "candidate_sha256": "38f8436f2c784fcd5cc029144305f85f4525e9f42d250073ba4d0449b546b0e3",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/filters_lock10_accessibility_test.dart",
+      "base_sha256": "8402f931824967bf0068654c191d84ebd101037d01c06d09b11b310d9e5b22b3",
+      "candidate_sha256": "bcb9d0b1834bfa94aab327b519ce1480520fa1d825db277f3338d79ccb979ebd",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/filters_lock10_v7_test.dart",
+      "base_sha256": "7c1f65ce81b8dfa26f558db2e6f12cac49c7816048330828d58d5265a8e685a5",
+      "candidate_sha256": "36864b414309621c890e9d3fbf030a5bdcb80ae013e45003fa06d600de4b7bc6",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/floating_nav_confirmation_layout_test.dart",
+      "base_sha256": "80233745b0a55c7fde7045da1de9f226e35bc523fd683a01fa182550ee5193f5",
+      "candidate_sha256": "547c95146a048b20da510297e2ea2b3d22bc3f25aac43c26a4bf512356c6845b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/full_screen_error_test.dart",
+      "base_sha256": "b0abb6fc379dc6327b66dba4c7f373ec2e3a7f1e7629b5a5be04af680cf7569d",
+      "candidate_sha256": "5eb1ed9a21dea423b3d720e5edaffa2fdcddeae047a4ab4599413a4b7bdb08f0",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/global_app_surface_test.dart",
+      "base_sha256": "7e1180e8642e5f082de1e0878a158f2f7708f0879a0ea7500a36fe360addf34e",
+      "candidate_sha256": "731ec149e8a6f8843d16ed08f3934e6afd6eba778b944ec0af486d60e7cbc59a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/guardian_card_interaction_test.dart",
+      "base_sha256": "1f0a60461344c440455ccf501f6ed5d5a55afc284724c33e15dcb8409983187e",
+      "candidate_sha256": "5ef54be4d74b0b4a1db14e3c3c721b34b99908be68bcb17ffa3dccbf025e8cb8",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/guardian_circle_close_integration_test.dart",
+      "base_sha256": "bc4d707e4121e2776b7a989961c389fd63be83cab322a85a98e1a8afefdcd6cc",
+      "candidate_sha256": "b99e7922da102dbdfa159f29519c5268c2920b3ebdd3fdad4fb5eb0052d329f4",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/guardian_circle_discussion_bubble_test.dart",
+      "base_sha256": "0564a2955bae7ebbc38119f1ac5bea8b1d7cce1d480d1a86c9a7ed58399bc3eb",
+      "candidate_sha256": "e9852272b3b6f25eb3657710d728abf402fe401b898d5395493f5904c86813de",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/guardian_circle_picker_styles_test.dart",
+      "base_sha256": "e238bd90efc01423cd5f5ead88484111a446400b0d926c8bb7a33b3e08ccacaa",
+      "candidate_sha256": "3d9ab278929f92e588a40557f3246f1dc109a58b060b6bda516a27d58fc1d018",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/guardian_circle_topic_options_test.dart",
+      "base_sha256": "375a044437255fff1bf449998191eaaf0a82d430f74e4301ab52ab8cba9dbd9c",
+      "candidate_sha256": "9c62e273d86eea3a617cd74c1c0770dabd0990191f9bad5b0ca2df8d8896104e",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/guardian_dashboard_greeting_test.dart",
+      "base_sha256": "9c171f5e87559e447decfdd5ac12bf1b93bb224fc4aeea66ec0a0fe8c2577f68",
+      "candidate_sha256": "d741f4bded357bc4a59a5edbcbe5bb8b315fb9c4c1b34475850d9c9aa697ee52",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/guardian_focus_dashboard_test.dart",
+      "base_sha256": "3957d3b07d004365790821068c7bd86b40574f1ef4a565ca13ab3a5d56bf7ecc",
+      "candidate_sha256": "319d3eed24574b324cdc0bdf9fa077dd834cfd5a2760fe4dd3f1fdb1794cc2bf",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/guardian_info_lock3_test.dart",
+      "base_sha256": "e939fcde6e69858a030778ab8d9e62c4342a59a6f51bab791d813c6113cafd47",
+      "candidate_sha256": "12a31863b6abc452b2ea092477d3121954866c7daff888938f19d6788043c962",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/help_support_preview_reuse_test.dart",
+      "base_sha256": "1d49146f9f37ad7bffd0e80d7c8a2ceaeb54c88d3008f71318b281a1eeb2ef96",
+      "candidate_sha256": "9b267be11577b8f2132ee29c49304490d87d370692f4f41bff7a4e6ebd72153f",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/inline_invitation_presentation_test.dart",
+      "base_sha256": "50bdfcdff1653fcd3c9cd754b5a0dfdedaeb9190759a15a125ee2b4fbf4237e5",
+      "candidate_sha256": "0df28b69d6a23fb0a115a87d967cc686d1533887a49d4141a1e031f4750f93e8",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/journey_options_v3_layout_test.dart",
+      "base_sha256": "04f742418386b73da055e7112e9cd3d27327bc2b73ce68a25f1e358f8b0e13fd",
+      "candidate_sha256": "d45b323b7d6192fc0c35542faf27dc5145ef31b8512797d9cf08795c127d7f54",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/journey_peer_guardians_presentation_test.dart",
+      "base_sha256": "0120138323a1b52e81e927b13451d120a3090398fd88a05745804c2017b8ee5f",
+      "candidate_sha256": "59c6b6747ac0163d57974209a4ef583d73c22afbf87cb5694cb70a8a527e4792",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/journey_ui_round_identity_fit_test.dart",
+      "base_sha256": "93256d733d5e5d956ffa7264852a06a825eae5fba9f59011525cf72283651fa9",
+      "candidate_sha256": "fcf10f55057796f9bea56608a8ba33430aaf18c919a160547be3b4a9ea7d5d1c",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/line121_signup_preview_widget_test.dart",
+      "base_sha256": "0551109a9c47e1c99010c5a0048e28bf0a2a23f2f0b6b639ccaae0f41681c973",
+      "candidate_sha256": "0554c0f60bdeabf79e28ffcd87743cbe703931ac7915a67009bc257a787bb567",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/line126_filter_segments_fit_test.dart",
+      "base_sha256": "097c80d3950ec533564661749b6fdbd643d0743009c0d6b8d46e32faaab0731e",
+      "candidate_sha256": "ef06378843afa909cefc8c8d378bb1e41d8cfb0e8621b0e25bddd056d407e893",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/line146_q241_disclosure_test.dart",
+      "base_sha256": "2dbb8b60b6edf4dba2f4de9ec7713693a71c877257516a1c070aa3484d4ca88d",
+      "candidate_sha256": "b239195c7a18ec88b189a149e19c7f135e6c72eab4aaa3aad5ff6fdc9cf464ce",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/line149_accepted_integration_test.dart",
+      "base_sha256": "9835ba1d2c699280033a4e355e0a291494c90ef2d8ea0952a049da5d9f0c6a5d",
+      "candidate_sha256": "0a39588cc7b9e67e23467df6014a01edc0079de56185be2f440d2b7083b7a044",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/line156_shared_style_test.dart",
+      "base_sha256": "8bc0b5bf8dc090a91054fd88ebc2be5525e510fba82bb07aa9450ed92e6bfbb9",
+      "candidate_sha256": "3410ac8f8db6a526c27f40dbb774ccdea523edbb9334218bfd74c910c8cae3fd",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/local_code_page_lock9_test.dart",
+      "base_sha256": "092e57fa206f0287bf7e25a1457d6ed56c83d0ef91021796062ddf65362c2f7d",
+      "candidate_sha256": "411b1a2f2ea949474258054e6f0a641effaf2fee4ee7e8157ef45baa540c00b5",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/lock15_quick_access_and_swipe_test.dart",
+      "base_sha256": "6c5507cb472344d66bff57690a7f274da1f34836136d4c4567565b61b86bd67a",
+      "candidate_sha256": "ba561c2f37e201234342703aee4b79753e38f28326c46d65d33e2151ed0d2628",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/lock33_other_names_test.dart",
+      "base_sha256": "63e858f340f42886184899c51438b25dfa083aedab137fe09fd577b94159acdc",
+      "candidate_sha256": "1bc7934b9d37ed5f27e407896c70c20b1e561ac19ffcaece8fe378a68e8b5e0b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/lock33_profile_names_test.dart",
+      "base_sha256": "32881d1488a816e8d1b38a33925c0aac96970b74cd21153c59fd72f4d4315235",
+      "candidate_sha256": "2b533e04a009e565bd7275100cda213bf16a20f575608405eeab0303fde5cf15",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/membership_wallet_visual_test.dart",
+      "base_sha256": "59054e952c485c6045acb403a019dacf493370f51f2cc3d3f20d29484bd7e56c",
+      "candidate_sha256": "571f7733a8245cc20916bd099a26bf95324ccce8044482e530a4f3cc2d7f86a7",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/menu_sheet_sizing_test.dart",
+      "base_sha256": "47e3ef86ec33abfcc2d273aefaa09cc2c1852136dbff3f90d0422a8378e7a4f6",
+      "candidate_sha256": "3eb62558452d2da18f521b5b6ed22a4ce689b1f892fbf8016ebf991eb294095a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/one_journey_current_presentation_test.dart",
+      "base_sha256": "a57a26bdb7866787c4e89136a25e24e6d52e9c5cfe2a683544cac67afa18e00e",
+      "candidate_sha256": "e40a7366cd5ab323d407a486b7d0568e5d9048c08b3740b5e9a96fc8f798a0fb",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/one_journey_ended_card_test.dart",
+      "base_sha256": "c3b1ccb7e344bd12d411e0359f403461bb54712ddd1ce0a09d2fb2618794e8ee",
+      "candidate_sha256": "474536a61ce009a4f243a1de3edc533a515cd70a4fc7c064390a8a61e593b847",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/one_journey_guardian_agreement_flow_test.dart",
+      "base_sha256": "0ebae19dc75401babff358956bd6f8e03bce1233c6be5342436b7804e33c1150",
+      "candidate_sha256": "1e24e1a7921c20ed27b4a6017c43cec2062e4754981c77c15baddc0447b96b08",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/one_journey_monthly_capacity_widget_test.dart",
+      "base_sha256": "9a895c15f093b40a621c17f60da67e56a758e7e7739c3e05d7bd070006f8b980",
+      "candidate_sha256": "a9ff0372915cdb3957363d981cbebe691bc5df026e522806c3777bb8c8088f03",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/one_journey_portrait_card_layout_test.dart",
+      "base_sha256": "3a7c20c9058fbf395c3b2c63476a6f6989db33da4d4d245d6ab5afe91b5e9c2e",
+      "candidate_sha256": "eeac642be029222ee47fcc6604fcadf0d5986881c6a846788bfd3adfd5dac25d",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/one_journey_theme_actions_test.dart",
+      "base_sha256": "27316887bb169453440b1edc71da85c1153a7763c3236568666c57687d5f33e4",
+      "candidate_sha256": "6f538c473b9027a7336ab5ffab06cd07178ff155f8a7102983bae6aebab0c83d",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/popup_style_consistency_test.dart",
+      "base_sha256": "005a2ccdf8909507fcd4b1deed80354e4f2bd7cf85b6bbcfdb0aadcec65ca587",
+      "candidate_sha256": "0e66d403419de7769f25c9ce0582ab4c179373130529621ffb2f1841ea458ed4",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/profile_photo_aperture_test.dart",
+      "base_sha256": "7c8ff8a732a17adcbde3831a7e4aac9c58258a8d1b933e6a497d75c76b0369f1",
+      "candidate_sha256": "0c348c378e9d58f9598d6c7de36880a4f01dca4b2669cb85cb5fd3ed14e7f952",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/profile_tab_monogram_contract_test.dart",
+      "base_sha256": "6b3b45ab8df8f6b38a8932fdbc78edcdc647e8c408e17cb364913d062c04960c",
+      "candidate_sha256": "36b180421f15aa3a0351c80514617d8877b1283b867e453db0f376349df49500",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/request_shell_titles_circle_test.dart",
+      "base_sha256": "1eabd5bc8c736769158701ae13b4071550dc9ba1a0f4c897868546fc27e33029",
+      "candidate_sha256": "d6eff2f09a51ff8d34df5024b0d7e8f593f540005bf29b38bb31881c788c0a8a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/requests_guardians_lock2_shell_test.dart",
+      "base_sha256": "b641daa1676009ea492925c6800039c28e83fb473c201c5f045d2f04bd3913a6",
+      "candidate_sha256": "d1dd556debae5855886e4dec7626682233f9baae0013e6de426648b181afc6b2",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/support/lock52_card_navigation_driver.dart",
+      "base_sha256": null,
+      "candidate_sha256": "ecac8e554ccccf2c0671d864bacd77a8b1487225fe9992b3e98d83a72a3f9c61",
+      "new": true,
+      "held_path": "SOURCE/build/held/LINE185/new_files/SOURCE/test/support/lock52_card_navigation_driver.dart",
+      "storage": "SOURCE/build/held/LINE185/new_files/SOURCE/test/support/lock52_card_navigation_driver.dart",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/support/zyra_natural_scroll_expectation.dart",
+      "base_sha256": null,
+      "candidate_sha256": "f08d581ec7c8b4266c16c262ce77c1bbed1e7e0aa665974ab3d40d763e0a2c56",
+      "new": true,
+      "held_path": "SOURCE/build/held/LINE185/new_files/SOURCE/test/support/zyra_natural_scroll_expectation.dart",
+      "storage": "SOURCE/build/held/LINE185/new_files/SOURCE/test/support/zyra_natural_scroll_expectation.dart",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/timeline_introductions_truth_test.dart",
+      "base_sha256": "7c1b48bfd891e57853a69d368b586fd017650462affba80b6bcb75ff9973323f",
+      "candidate_sha256": "780ca1410d3b6ac87fbcccae92fe1105f5e7e6ba8923e4e63cf03b02931b7818",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/view_request_draft_widget_test.dart",
+      "base_sha256": "8390ff7e0720d98a0c174c1a2f75213db31ccba323212a731c1884e00ff947a5",
+      "candidate_sha256": "5e54df25bfd851c5714251e248a7644c0cb9d296b6baea8627f3c086227251e2",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/baseline_capture_support.dart",
+      "base_sha256": "747a19e3b654b6ab3664c73f3a24a6069944ed2b109f455d3724fcc779b2f582",
+      "candidate_sha256": "58b37a42ed1aea319cc08b25b8e5162a24a8141b69a170c91c4779bfd8c5ec8b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/compatibility_loop_capture_test.dart",
+      "base_sha256": "c22bbcaa32737155607d6465e2c986c9b35640539b9a8432a1c60af482ff02eb",
+      "candidate_sha256": "7a0472cb217e68d96c9d1d2768cf1a3ad46a6755ea2184b4d4c31a66d0d0ffd0",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/guardian_dashboard_profile_card_visual_test.dart",
+      "base_sha256": "bf02dba12174e119c7090b74578a9ca6e86040e1bb98269b9a58f4d0f9423828",
+      "candidate_sha256": "8ae1734c5be2883ae8a906886be944a55f071b5bc6163778f9dffcbe342c8b49",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line103_circle_unread_and_mute_test.dart",
+      "base_sha256": "8dfe8a65c1a5135ad78bb85480cc0d0738a001ab3a48df52e56eedba1b58f0d7",
+      "candidate_sha256": "2503368cb2290d8596d7a3d6f0cdd789e7d1953e536fe1fc13d55e5d58782e33",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line114_card_surface_visual_test.dart",
+      "base_sha256": "9fe434d7bd7f2e6d89adc382999d1259a76cd2b3d57e761f67674036f2df3f5d",
+      "candidate_sha256": "c76834c6a9525e88587e44c17aa4d742d663aec52ecbaa85e94389eefdfed985",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line144_help_safety_audit_test.dart",
+      "base_sha256": "1e595e80d151cdeafb137e958248d6a64e3afe028b4540f4f1e07e40dec8d696",
+      "candidate_sha256": "4d69fb8c572b3e8f0cbce49ddb1c13263adf851620c5036477814e403f01dba7",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line146_limits_capture_test.dart",
+      "base_sha256": "9f1f0f046f6b267d1541727b698c2c05eb758d7ffbf27a24c8abc6caec987b5e",
+      "candidate_sha256": "e1f2cb58f334c24f3b2920521dc3fb98d0307f0d103c0b17f251bdcf65770a35",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line148_lock50_rebase_proof_test.dart",
+      "base_sha256": "cd6ba6b6b6c4fe0b5c1011e8447f5b7ff2082130c4fd3a3bdc0a0eb4446947d6",
+      "candidate_sha256": "4327a67bfcda9c4f273fbd4b1ab3ce94c2db1da7ccb907214debdf26ab3c609d",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line151_phone_batch_capture_test.dart",
+      "base_sha256": "203536b7f2e17a6e1347730a60d0e49999e158dbe5838c488625d0a6ae653906",
+      "candidate_sha256": "29514b9a462dae7bbeade422cd3dff836341ecb0d4a81673b0a06fc0f6f83d1c",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line185_design_rules_capture_test.dart",
+      "base_sha256": null,
+      "candidate_sha256": "2f0d0a8accf6c8d127f27cbcc6cbe588e2f8db2aad0f8eeb663c41cee4022804",
+      "new": true,
+      "held_path": "SOURCE/build/held/LINE185/new_files/SOURCE/test/visual/line185_design_rules_capture_test.dart",
+      "storage": "SOURCE/build/held/LINE185/new_files/SOURCE/test/visual/line185_design_rules_capture_test.dart",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line81_compatibility_topics_test.dart",
+      "base_sha256": "5160009ee2bcbadebc69a4c8deb0e08a6131359d34445be9e51fe0f70f0af3fa",
+      "candidate_sha256": "800e9bfc3c030faf1a3ceec1593fc61f9edfb9a9d1505d9a90fa3d21d5888598",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line81_profiles_swipe_test.dart",
+      "base_sha256": "f4301e9338d348f05028d22452016d8cb6dd9be15d69df75f550a7cb476a5c39",
+      "candidate_sha256": "dc6005322675436a4059717826379a5859f21e80d54fdd2c0f60bafbf795c853",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line82_swipe_edges_test.dart",
+      "base_sha256": "3244d17ebc5fd1194b1efbc3c95e792cbf8ce531b39daccfc8c9cb85fead4810",
+      "candidate_sha256": "42a6d60ec60128477512d1ae57cdbc6baf8a4f9ba9c53eb3c224e7fb62b3897a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/line88_guardian_compatibility_test.dart",
+      "base_sha256": "9b1c59b09b9176d9b00d215517e29c4319c6b92a666d0dc0fb04f199a6e99ef9",
+      "candidate_sha256": "0e636f6000730b1dc2e001b994ac3081d789d2970dadedffcc81695c4dc1b3a9",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock10_filters_capture_test.dart",
+      "base_sha256": "7689c5629a34fd667e2abb3a8406efbd0937178c4210a44ad4b392a64dc2c151",
+      "candidate_sha256": "7500b7c85d3f071f056d0482c4360f094efa9d892b9d44d306ccab5f513239d2",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock10_v7fix_capture_test.dart",
+      "base_sha256": "65d17a720d8f45df0d931ca025c3bd048fc03164cec4db666c1349327bb7ebed",
+      "candidate_sha256": "6dcdbc312b021eb8815bfcb929e99d70fe44939bfa220c68c3563826c140677e",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock11_location_capture_test.dart",
+      "base_sha256": "375ef184854bf2e239300b662058059b9c85ce6c8a60308ee5469418eb63cef7",
+      "candidate_sha256": "c32123a62202fd74d58782ad463a99ff73502a22b9bef9d6f51e7c1d1dc59b4c",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock13_journey_tab_test.dart",
+      "base_sha256": "e33627d0cc906e445bd09ba11f0d11f0aaf3d2af369aca19cdcdc6d2364ce56b",
+      "candidate_sha256": "4a4f8032213f84bdfea608f43a02c519d509fdfd4f17a8867ee5c80f5520d94d",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock14_ivory_capture_test.dart",
+      "base_sha256": "58f70e1c17e23675cedf77924ea885f39f2aa6bcfb74792478f2967df46589b6",
+      "candidate_sha256": "25c30877bb9cec0404fd140c59644c1583cf3a71cbd0861d96b985ed4fb09b7a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock15_focus_capture_test.dart",
+      "base_sha256": "69883184c9179394eff33ca60df90bb5e73181879f75d601e6fcc1d1d044498c",
+      "candidate_sha256": "f9bc867f0358e9789bf4359fd90f960737c3eec806fd721cb7bf5e8592d4ff4b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "base_sha256": "26b8f8a69ba24c8017aa3869a11ad325a005e8472a01de109b5f379e3d199c45",
+      "candidate_sha256": "756e520f0c3fbc313a6d08be21ab400e026d4d6827643d819a970943a9f1b684",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock22_safety_advice_v6_capture_test.dart",
+      "base_sha256": "fc606e2d5d29d09f8f18c6fd6b616e4107cb3844ab0644e533397edff002317b",
+      "candidate_sha256": "82941eb558d44ee28bc7a669dd36dd2c13f10a45d1e3a2210ce9d506596b7cbc",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock22_v3_empty_states_test.dart",
+      "base_sha256": "d3ec1d57081b7e487c719008b5a34b17d1757320982d50a206cb515621b51d49",
+      "candidate_sha256": "822dbe2b36354d1ee7550577306def9d8c4d0a9ec61c6ea16f012aa87dc9aba0",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock24_tab_spacing_test.dart",
+      "base_sha256": "5f39c2f26e907512c2cc649a6153878b4f4da2b963249aea6d631ba4d5fd38a7",
+      "candidate_sha256": "36f296083b4e8738def598448049da7995c516d801e84076eebb3d94efe3e2cc",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_v9_network_monogram_test.dart",
+      "base_sha256": "95a930e2003f0a870de8b265e3a19001404541104862999131feb993a468b6df",
+      "candidate_sha256": "fff4e14a1bab8aa143831743bc079a82c48af4939097a29fc891d6ef792f2eb7",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/zyra_compatibility_choices_visual_test.dart",
+      "base_sha256": "d6ec584f1c21c278b54db7ad3c553bc0f019893cda108fff251dd90f8e02d8de",
+      "candidate_sha256": "744eac364612acbe38a4ce24669dbb1c67708f7cadf7c811622cd763ac771f96",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/visual/zyra_draft_compatibility_reveal_visual_test.dart",
+      "base_sha256": "9765c23929b4ef363c145cc0caf6ac079be1df5d45d73684d09995cec279ed4f",
+      "candidate_sha256": "f30e319df0cbd3fa80d3d9f17fe28888252f2fa9075aa5cd26861e0cba3a45a7",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_browse_gallery_design_test.dart",
+      "base_sha256": "34dfa0a14e33478e4d9c9126c5202daae0b6c186efe417f81dcab3a2859a9bd4",
+      "candidate_sha256": "2cf2a41064ea37ac7ab0f47d5db18de8a0c8e099953c4c7d0b46ce107327247b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_browse_photo_renderer_test.dart",
+      "base_sha256": "ff6766a5daade4a43c6a080fe6a33738d6eac91c1f860a52700b3652a0abc926",
+      "candidate_sha256": "b7e93a22393279348c6e54af918180966eb32c983082deb0059580dd9e716545",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_label_fit_test.dart",
+      "base_sha256": "8d59e94ec5e23db29881791a9c29a75150b001e71b858fa2cbb6f3db4ca94c85",
+      "candidate_sha256": "c18ca04a6de85747ba82e6a208564dd009a46d33019a707c0bfd0ddd01ab68f3",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_profile_fact_fit_test.dart",
+      "base_sha256": "b9e1e6b8dfb6577aabf1defe2f5f3c2f5d7731eb925902d3a5175fa1fde056f3",
+      "candidate_sha256": "57f27c29a9538e11dc7e29c19cf58619fc4de7d52bee82227cdb84fb4e0af3c0",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_clearer_text_theme_test.dart",
+      "base_sha256": "f738b1b34fd892351427d0858f6914472c98b15cb9d9f26879cda5ad9f88028b",
+      "candidate_sha256": "1298bc4c8c6a7af97ae61599a860b63c97c1746ba1c0c4ab547883fa751530aa",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_code_capture_lifetime_test.dart",
+      "base_sha256": "a256d1bc273e473cf323b037aec25d79d4034a64e34773af5794bdff51a47b45",
+      "candidate_sha256": "243eb1b7561e7f2dfd6660d6cfa4c06fa52be05ad0939b14a3f286656e3c84d6",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_compatibility_design_choices_test.dart",
+      "base_sha256": "dcaae6c3e7fd8b0914f4cd33043bec9f91fb481c3ff4f01c5b2186a7bdb2a10f",
+      "candidate_sha256": "0f26ad39fb0ce89588d89e51736b46a07f043bb1b380eca00393027713fc3c3a",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_developer_panel_entry_test.dart",
+      "base_sha256": "a02cc4ee419bac2250700b1d724ed0fe255ae7103d634b2c7ab9d3422c83aae4",
+      "candidate_sha256": "e12461863a8d0e722362fe298b2627ed995a557e54621b02074fdb1d15a7f198",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_browse_utility_presentation_test.dart",
+      "base_sha256": "26a8b6d56c7fc8028760d6fad0e7d4836accc0959c063d476b79840124e4dd07",
+      "candidate_sha256": "f0c7c5ec617ac07bc0b6b1246c24ecb4bfc6cab02b1bf43df1fd2a41d82e4385",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_presentation_test.dart",
+      "base_sha256": "6482e99334744b0c40b159fef9da9ee32183907412bcd3e221a0fcee191f96ce",
+      "candidate_sha256": "162080921cfb4c70f575fcdb9736d89833e3b19333f12aa4f39d0412e0e22968",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_route_test.dart",
+      "base_sha256": "22ae2cc71b3f31fed77b8c1fe8b08d79a9acb840878420d96b8e2115a3a24c9d",
+      "candidate_sha256": "b76dc869848449424b24461ea2ac3b54e3af21b5f15200545df22afe8abd6438",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_compatibility_score_designs_test.dart",
+      "base_sha256": "c2d4f4cf816063f2c79a5268908c9308419d8c9bf5f109dfde3d8de4d2939b3a",
+      "candidate_sha256": "ea47a26e2eb4daf99812bfeeed4cf6a97e4bfff6ad215bc94cbc9d458d723dbe",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_draft_journey_bio_presentation_test.dart",
+      "base_sha256": "52a8ef87a85b68361d9b1beed500109e0ca7b46c88928eea2594a9973cf86662",
+      "candidate_sha256": "fa8038f2d1bb7da8f65d214f0f8f7e4e5b557a130882f4593ee3781b9ac5db67",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_invitation_outline_test.dart",
+      "base_sha256": "3f2369b1f6770dcf24a31bf55a634c82f1bdfa763945ff3a9b4d1e0438f32908",
+      "candidate_sha256": "cb207eb0a455a18c92863ae8bba25e89d5a2fd171c595fddc97b76fb82c55d70",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_ivory_lock14_test.dart",
+      "base_sha256": "16de42ae3343f22210a9a5d6a833bfe753f6644ad42d25c00499d2f68d8a7e8c",
+      "candidate_sha256": "8c19525e418ef23209bd143bcacf4297033885d3d784207c782dfd4275f8b864",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_membership_choices_test.dart",
+      "base_sha256": "0b32fcdf1b866cd7e75ce74a28bc4cecb4e3fd9edf341cfd23e834b62373c518",
+      "candidate_sha256": "1ae77319f98accf5dc0f0d7d3b623cef7e1f0a5353f1f6042e61eabe2fe3e9ef",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_one_upgrade_fit_test.dart",
+      "base_sha256": "afffa981be8ed28e2f712f0228e1a521cb2a156071ecaae5a2c2a83cb65b38a1",
+      "candidate_sha256": "bd929f46219711ce33d2c00d3a89b21ba10a3439a7bd88a09d1a0d4cbd1c5459",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_photo_text_fade_test.dart",
+      "base_sha256": "a74e8671de62e23a322ea5cee1c9dbe023f790d8a0a850bb630f9b158003b0d4",
+      "candidate_sha256": "122400435089902c9e21487db9aba88f2cc9511ecbe9588ae6b86edb2e68c03b",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_profile_details_first_test.dart",
+      "base_sha256": "63048245a0203ae08c2d34158a4e60d063d51d7690f6501e3dc381ade6bb7e35",
+      "candidate_sha256": "9b9b8e0688c889f15cc05863c04c40c2b9c971d2b5ad3199cbe0230936c89e94",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_request_activity_presentation_test.dart",
+      "base_sha256": "c21748917f2f06fd223b62f8ef4908a996a234a59f7d9b8f1369e08111666cb3",
+      "candidate_sha256": "f8cd28479aa71cc1c57b20bd8bdecaccf90be8e4c1ae5bd0505e8b702f5064db",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_request_capacity_choice_test.dart",
+      "base_sha256": "c09224d851b53c313733fa5f2eaa8367f441e3cb104a80d5574358a4588a68a4",
+      "candidate_sha256": "1927d88692d3ca4667e28c6bc0d93ad68bcbdc00c0a1312156b92e36ba1406c0",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_request_page_titles_test.dart",
+      "base_sha256": "537aa29452daa253cd9572ed2a6390023ca31a41a1fec408814dca3b81c10d15",
+      "candidate_sha256": "9cddcdd43751e0a2365e5ab44de0fc77f354df34b508d93faffbfa0ae2705cd8",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_subscription_wallet_preview_test.dart",
+      "base_sha256": "e5a201d0ed42645641445af36c49a97e2b1083e64bcae2d862d5cd020f7397d5",
+      "candidate_sha256": "b9ace168f989bebcf111c9f1617db52d178ce04c5061deecf0cc20ee8f9b0670",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "SOURCE/test/zyra_unlock_score_disclosure_test.dart",
+      "base_sha256": "09d0e0bfb4d4245b3531386e71a3220e59db516887c1a680a89ee3876d7ce9c5",
+      "candidate_sha256": "4cfa748acba35b7b49a6d833251374385d4adbf9b398646f3386c1d37e2d9460",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "LOCK52 shared presentation or focused test/support target; inactive until authorized resume."
+    },
+    {
+      "path": "README.md",
+      "base_sha256": "ddc4a9cde2624c99ba2d84e1b2fc3862f53733fbeb2ef764e5f5e3522d7fdc04",
+      "candidate_sha256": "e5d615f15c074f91623e065e426cad426b884100a5cfba449f20dd4432f43f85",
+      "new": false,
+      "storage": "SOURCE/build/held/LINE185/CANDIDATE.patch",
+      "purpose": "Candidate README"
+    }
+  ]
+}

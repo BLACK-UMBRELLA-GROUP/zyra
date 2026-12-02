@@ -1,0 +1,13 @@
+{
+  "commit": "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
+  "files": [
+    "SOURCE/build/held/LINE185/CANDIDATE.patch",
+    "SOURCE/build/held/LINE185/PARK_MANIFEST.json",
+    "SOURCE/build/held/LINE185/PUBLIC_CHECKS.json",
+    "SOURCE/build/held/LINE185/new_files/SOURCE/lib/widgets/zyra_profile_content_sheet.dart",
+    "SOURCE/build/held/LINE185/new_files/SOURCE/test/support/lock52_card_navigation_driver.dart",
+    "SOURCE/build/held/LINE185/new_files/SOURCE/test/support/zyra_natural_scroll_expectation.dart",
+    "SOURCE/build/held/LINE185/new_files/SOURCE/test/visual/line185_design_rules_capture_test.dart"
+  ],
+  "active_source_base": "6112b675749841cdd8086c6ed3a6403be60515a7"
+}

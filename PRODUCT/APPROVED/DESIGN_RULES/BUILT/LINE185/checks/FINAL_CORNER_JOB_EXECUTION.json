@@ -1,0 +1,66 @@
+{
+  "source_files": [
+    {
+      "path": "lib/dev/zyra_draft_journey_bio_presentation.dart",
+      "replacements": 2
+    },
+    {
+      "path": "lib/dev/zyra_draft_timeline_presentation.dart",
+      "replacements": 2
+    },
+    {
+      "path": "lib/dev/zyra_membership_preview.dart",
+      "replacements": 2
+    },
+    {
+      "path": "lib/widgets/zyra_message_receipt.dart",
+      "replacements": 1
+    },
+    {
+      "path": "lib/widgets/zyra_full_screen_profile_gallery.dart",
+      "replacements": 1
+    },
+    {
+      "path": "lib/dev/zyra_draft_local_code_page.dart",
+      "replacements": 1
+    },
+    {
+      "path": "lib/widgets/zyra_glass_dialog.dart",
+      "replacements": 3
+    },
+    {
+      "path": "lib/widgets/zyra_state_widgets.dart",
+      "replacements": 2
+    }
+  ],
+  "retained_exceptions": [
+    "Actual action/menu sheets retain previous corners (\u00a78)",
+    "Glass dialog outerpadding24 retained; radiusonly",
+    "Chatbubble asymmetric tails/artwork/progress/nav/roundpill shapes unchanged"
+  ],
+  "tests_changed": [],
+  "final_inner_jobs": [
+    {
+      "path": "lib/dev/zyra_guardian_circle_topic_options.dart",
+      "replacements": 6
+    },
+    {
+      "path": "lib/dev/zyra_signup_preview.dart",
+      "replacements": 3
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_concept_shell.dart",
+      "replacements": 1
+    },
+    {
+      "path": "lib/dev/zyra_draft_journey_bio_presentation.dart",
+      "replacements": 2
+    }
+  ],
+  "bio_thumbnail_basis": "\u00a74 explicitly includes JourneyBio floating surfaces: inline88\u00d7108portrait outerFloatingSurface and matchingclip20; notthemainphoto-card22.",
+  "delegated_final_inner_jobs": [
+    "lib/dev/zyra_planned_family_messaging_screens.dart",
+    "lib/dev/zyra_subscription_wallet_preview.dart",
+    "lib/dev/zyra_planned_help_support_screen.dart"
+  ]
+}

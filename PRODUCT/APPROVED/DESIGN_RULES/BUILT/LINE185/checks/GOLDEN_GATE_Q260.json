@@ -1,0 +1,35 @@
+{
+  "oa": "OA-ZYRA-422",
+  "question": 260,
+  "baseline_head": "6112b675749841cdd8086c6ed3a6403be60515a7",
+  "baseline_command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter expanded test/visual/zyra_visual_regression_test.dart --plain-name \"Round 2 LOCK master g1\"",
+  "baseline_result": {
+    "pass": 8,
+    "fail": 0
+  },
+  "candidate_focused": {
+    "files": 342,
+    "pass": 5030,
+    "existing_skip": 239,
+    "fail": 2
+  },
+  "delta_percent": {
+    "g11": 67.91,
+    "g12": 68.01
+  },
+  "conclusion": "Both exact goldens pass pre-task source; candidate changes their presentation. No refresh, new skip or threshold change is authorized without current master comparison.",
+  "source_publish": "Active candidate NOT published; completechangesparked inheldarchivecommitbedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
+  "diagnostic_correction": "A temporary runtime probe and exact RGBA comparison prove both headers intact and identical. Earlier image-preview reading of a missing identity was wrong; no source header fix is needed.",
+  "header_proof": "GOLDEN_HEADER_RGBA_PROOF.json",
+  "current_isolated_result": {
+    "pass": 6,
+    "fail": 2
+  },
+  "final_candidate_comparison": {
+    "pass": 6,
+    "fail": 2,
+    "g11_percent": 68.18,
+    "g12_percent": 68.22,
+    "source": "CANDIDATE_FINAL_VERIFICATION afterrole-detail20/12spacing correction"
+  }
+}

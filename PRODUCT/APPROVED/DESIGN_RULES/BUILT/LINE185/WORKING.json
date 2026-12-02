@@ -1,0 +1,314 @@
+{
+  "taken_at": "2026-12-01T22:11:56.928268+00:00",
+  "head": "6112b675749841cdd8086c6ed3a6403be60515a7",
+  "masters": [
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr01_sheet__privacy_data.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "a0c45f70333b79e9b1cd7c75153e351f3f287fe296a1f4860d0fc670d5f87838"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr02_full__notifications_emails.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "f24aac6ea71a54cc6aa475b6ed56da77c3517b947bdd39b37e20656c6cdfad86"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr03_buttons__journey_options.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "2cc73f5ce0a79fd93c12741163659f9fa7d14140d7c02106e234b7d80dede181"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr04_buttons__request_card_open.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "4a9d8f044cdab19a0b69664a006d1eb9319b4f5bdc1068d16a515fc70ff99850"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr05_error__offline.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "7f6160fca6b668369870796fba31c9994f8cf51f2a3687032c07bf3b96ec6df0"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr06_text__compatibility_page1.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "09341ba3f3790cab301898b2756df86ad12f918b0c82304d04ce1642bdd4ab68"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr07_text__settings.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "d09143ed6eecba2eed2c8eb4cb92110a3c30c1c51e7d8df197496bdc59077035"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr08_tabs__journey_requests.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "13d598f577e2ee56f1b41bad9af732c1604eb6cb42b7111ea1a61420a2d67180"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr09_tabs__guardian_circle.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "bec01781a767c25e283fae1eafe42d3e5050fd372b1f949e79ae35e568c4f153"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr10_filters__show_profiles.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "55c5534b27aff9d04b88b6a214436a377996aeaf145f7142614665b15c26db5c"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr11_what_guardians_can_do.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "d1ed7237e944b8a99dd77662f3c6e5c7700c90588215bffe5c0c980dbca14765"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr12_sheet__confirm_hide.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "c6f64c0092b20986c5e7e6c5d93c7fb81ba7c410c305cb731ceeab616edef1fd"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr13_sheet__requests_full.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "61750448a9bc5c61bc437170419dea9ed6dafcbcdaa23511ef52bf97258367e8"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr14_guardian_tab__main_one_journey.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "de1936d3f03f212a9ab6f17fcbed8bdd73809299b26af40bb078527c5f6fba41"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr15_guardian_tab__main_three_journeys.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "6bac2dd6f826dfaafe5faeb3f07c1179f13ec3288bca3616958d2fa3f7a371aa"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr16_guardian_tab__add_card.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "03f0456f82e91dc290c1b1d8ae0c36814c3e86684cd61251c6209fde5489558c"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr17_seekers_tab__guardian_one.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "8c1a2b985f07a80e69cbd3e581a36391a1ec392c13492973fcc31113084c8ee2"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr18_seekers_tab__guardian_basic.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "d9ae3d974c212d50fb52f4ca80ec8e39628fc643aaec8a80f1943ae3ea52dd8d"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr19_my_zyra__seeker_one.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "d6f248a0a0023587df5263e308617e8b70ed3b25eea725139bd93924499c3128"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr20_my_zyra__seeker_basic.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "d2f0c7e19d6482a84a251256af11865ac15403f3a7dae26b5d481873dd2e04b0"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr21_signup__name.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "2dd495488819df2547a32b34e0838bfce154ea7f0849216ba1b017800394ed30"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr22_signup__gender.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "fc7a132cfd51bf8440ec4d4a939c4f46abbf7c84783d67e7557f731391ccc2e2"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr23_signup__welcome.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "1e245655b1c46db784612a5cf216277b1d0d21f38e1e9aa21bad2600a28c35ce"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr24_signup__cant_sign_in.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "6bf51082b68fbba160d1064a2a50ef0691c539130fef6cc6207c2b40acd4df6a"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr25_guardian__ended_journeys.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "b99dea4c98dd704c630eb800c87630577b102587ed09133a1c973d82e8e7aaa8"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr26_journey__no_journey.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "64b72bbffb0768aa23703a9f8ee515ff6b6ac922f6e78f4bf1ec818724500620"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr27_partner_preferences__main.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "6ddc2c28f2b79202f433951358024548fb6b4808b7f536cea9a153dc38860664"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr28_partner_preferences__area.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "00896cdc70caa4ca0784374467a782684fe67b0cbcb2dd7b704430b5a876644e"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr29_edit_profile__top.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "b63b2ea47a21383f9632a78eea13f96e2ab4083c330a4cc0c490da3e2b921f31"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr30_edit_profile__bottom.png",
+      "size": [
+        1290,
+        2796
+      ],
+      "sha256": "45be6fe1f3bbcf9871768b6fd3761024b465f62a045ab41bd1d6450a7c103758"
+    }
+  ],
+  "prototype": {
+    "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/BUSINESS/ZYRA/PROTOTYPE/ARCHIVE/ZYRA_PROTOTYPE_2026-12-01_V476.html",
+    "sha256": "c2ba0030d2d0d6032f85a2e0e8f1d9ed1eae676e492cf5278f0f138140d06a1e"
+  },
+  "start_pack_bytes": 21521,
+  "source_owner_since": "2026-12-01T22:11:56.928268+00:00",
+  "line": 185,
+  "oa": "OA-ZYRA-422",
+  "status": "QUESTION \u2014 candidate parked; active baseline restored",
+  "max_hours": 6,
+  "full_gate_failures": 0,
+  "questions": [
+    257,
+    260
+  ],
+  "phase": "Source released; final evidence commit/publication coordination",
+  "updated_at": "2026-12-02T01:11:06.484292+00:00",
+  "source_owner_active": false,
+  "source_released": true,
+  "latest_completed_runs": [
+    {
+      "files": 329,
+      "pass": 4457,
+      "existing_skip": 239,
+      "fail": 302,
+      "source_unchanged": true
+    },
+    {
+      "files": 74,
+      "pass": 1489,
+      "fail": 60,
+      "source_unchanged": true
+    },
+    {
+      "files": 22,
+      "remaining_failures": 5,
+      "remaining_failed_files": 2,
+      "source_unchanged": true
+    },
+    {
+      "files": 329,
+      "pass": 4775,
+      "existing_skip": 239,
+      "fail": 10,
+      "source_unchanged": true,
+      "subsequent_action": "Strict opacity/naturalextent assertions migrated; Q259/Label/corner jobs corrected; final342namedfilesrunning."
+    }
+  ],
+  "held_design_items": [
+    "Q257(5)",
+    "Q260"
+  ],
+  "commits": [
+    "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96"
+  ],
+  "source_released_at": "2026-12-02T01:11:06.484292+00:00",
+  "parked_candidate": "SOURCE/build/held/LINE185/PARK_MANIFEST.json",
+  "active_source_base": "6112b675749841cdd8086c6ed3a6403be60515a7",
+  "archive_ci": {
+    "run": 46785012583,
+    "status": "cancelled aftersubsequentqueuepushes",
+    "candidate_activation_approved": false
+  },
+  "verified_active_baseline_ci": {
+    "commit": "6112b675749841cdd8086c6ed3a6403be60515a7",
+    "run": 46756582900,
+    "required_shards": "3PASS"
+  }
+}

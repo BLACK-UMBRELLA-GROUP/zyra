@@ -1,0 +1,20 @@
+{
+  "oa": "OA-ZYRA-422",
+  "status": "Final candidate fixes preserved in held patch; no active app changes",
+  "changes_after_static_review": [
+    {
+      "path": "SOURCE/lib/dev/zyra_request_activity_presentation.dart",
+      "change": "Nonquiet46/13actions adopt shareddefaultfill/edge/shadow; pairedDecline becomes normalpill; enabledAcceptGold retained perexactmasterpixels; disabledlabelInk. Existing controller/canInteract/invoke/haptic/keys retained.",
+      "test": "Existingrequestactivity semanticscase additionallyassertsenabled/disabledlockedchrome;31relatedfiles684PASS/3existingskip."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_seeker.dart",
+      "change": "Sides22\u219220; between-cardgap16\u219212 andmatchingfreeheightformula. Head-top/84portrait/name24/authorityunchanged.",
+      "test": "5directconsumerfiles78PASS; finalexactg11/g12selection6PASS/2blockedMacreferenceFAIL."
+    }
+  ],
+  "g11_g12": "Headeridentity pixels areunchanged; currentMasterfiles predateLOCK52; finalreference mismatches68.18%/68.22% remainunwaived underQ260.",
+  "cases": "1027originaldeclarations retained plus25; skip1\u21921;goldencalls7\u21927.",
+  "goldens_refreshed": 0,
+  "candidate_hosted_ci": "notrun; sourcewasparked instead of activating failingreferencegate."
+}

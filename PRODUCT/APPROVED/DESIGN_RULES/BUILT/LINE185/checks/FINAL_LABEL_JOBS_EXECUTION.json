@@ -1,0 +1,46 @@
+{
+  "source_files": [
+    "lib/dev/zyra_draft_browse_utility_presentation.dart",
+    "lib/dev/zyra_draft_safety_advice_presentation.dart",
+    "lib/dev/zyra_draft_timeline_presentation.dart",
+    "lib/dev/zyra_one_journey_account_presentation.dart",
+    "lib/dev/zyra_one_journey_guardian_cards.dart",
+    "lib/dev/zyra_one_journey_guardian_seeker.dart",
+    "lib/dev/zyra_one_journey_guardian_seekers.dart",
+    "lib/dev/zyra_one_journey_monogram_presentation.dart",
+    "lib/dev/zyra_one_journey_options_page.dart",
+    "lib/dev/zyra_planned_compatibility_editors.dart",
+    "lib/dev/zyra_signup_preview.dart",
+    "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+    "lib/widgets/zyra_account_switch_sheet.dart",
+    "lib/dev/zyra_offers_preview.dart",
+    "lib/dev/zyra_planned_zyra_one_upgrade_page.dart"
+  ],
+  "style_expressions": 23,
+  "test_files": [
+    "test/guardian_card_interaction_test.dart"
+  ],
+  "test_change": "Exact shared Label tracking assertion1.2\u21921; all rolecolor/font/contrast/action/geometry assertions preserved",
+  "delegated_files": [
+    "lib/dev/zyra_first_tour_overlay.dart",
+    "lib/dev/zyra_one_journey_guardian_tabs.dart",
+    "lib/widgets/zyra_focus_dashboard.dart"
+  ],
+  "edited_source_sha256": {
+    "lib/dev/zyra_draft_browse_utility_presentation.dart": "07a790261f4c128b490ad34e28ba38a304150d5108538070176f8f3885e678c8",
+    "lib/dev/zyra_draft_safety_advice_presentation.dart": "532b605a5f9e2d1bd898a7ff97a87a438011fa261b7c6a373b8a06c673dc0cd9",
+    "lib/dev/zyra_draft_timeline_presentation.dart": "d5d7bce7f167ad50b3e709c541a3c46ee46fa175f53d6937e6ef5a259a24f807",
+    "lib/dev/zyra_one_journey_account_presentation.dart": "f95470316a152aaaf1784655171b9c6accb2ea2da356d644af86c86ab3a1f760",
+    "lib/dev/zyra_one_journey_guardian_cards.dart": "89fcd8b26f3374611fd4a12f8b5fa5ff194d7261f73614d3aadde030c3f4d33d",
+    "lib/dev/zyra_one_journey_guardian_seeker.dart": "b16ce82f08f94cd36cebb8c13d704940d0524cf9d8ce9620b73c929a9c20ad6c",
+    "lib/dev/zyra_one_journey_guardian_seekers.dart": "7d61a6d36dc06b1905e3b6f89e0fb59726b86d8b264973ba42e305397c85c87b",
+    "lib/dev/zyra_one_journey_monogram_presentation.dart": "f3740a508dc8f61f15ea11cee68d68bbbbd9f842fed11b274b1ed90a9721b6ef",
+    "lib/dev/zyra_one_journey_options_page.dart": "3344e969c5f632fa6f4987e76e40d839167ec9a900de443bc486b2a64a8d2272",
+    "lib/dev/zyra_planned_compatibility_editors.dart": "56102502296e792355628fb326c82dfa5ad74272a3cc3294b854eee5fdb82551",
+    "lib/dev/zyra_signup_preview.dart": "a494576360bd1de8e4ff7afc8ce1a77416dacfefbadf1b3a615569f3cb3c4ee6",
+    "lib/dev/zyra_one_journey_switch_signup_preview.dart": "7c6420d73b061b84bfd222e881a63dc9c4bf85276a072597b735844c25c8c80e",
+    "lib/widgets/zyra_account_switch_sheet.dart": "645d57e60980bd3b0e85cbb1ae0106acccb13d9dc2ee257b51885855b88bbfb3",
+    "lib/dev/zyra_offers_preview.dart": "033a31e95b0bd54b0b7e03b8cc763fc97d1e5f4f30a50d620f66f66173b519d3",
+    "lib/dev/zyra_planned_zyra_one_upgrade_page.dart": "319d329974de6f9a1a1e5c70841654607636358742a439e4788aead6dfafa160"
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "role": "Seeker",
+    "area": "design_rules",
+    "page": "dr02_full__notifications_emails",
+    "state": "line185",
+    "reached": "Actual offline Founder route with shared locked text/surface rules.",
+    "file": "dr02_full__notifications_emails__large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings",
+      "account_action"
+    ],
+    "tab": 4
+  }
+]

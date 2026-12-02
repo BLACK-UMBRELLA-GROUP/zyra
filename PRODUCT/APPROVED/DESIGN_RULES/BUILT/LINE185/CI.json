@@ -1,0 +1,174 @@
+{
+  "oa": "OA-ZYRA-422",
+  "candidate_ci": "NOT RUN; candidate2exactMacreferencechecksFAIL underQ260 and wasnotactivated.",
+  "active_at_archive": "ActiveSOURCE/README equals6112b675; held7filesoutsideactivepackageinputs.",
+  "base": {
+    "commit": "6112b675749841cdd8086c6ed3a6403be60515a7",
+    "run": 46756582900,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46756582900",
+    "conclusion": "success",
+    "required": [
+      {
+        "databaseId": 143034527373,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "databaseId": 143034901141,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "databaseId": 143034901163,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "databaseId": 143034901176,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "archive": {
+    "commit": "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
+    "run": 46785012583,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46785012583",
+    "conclusion": "cancelled",
+    "required": [
+      {
+        "databaseId": 143132625715,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "databaseId": 143132845611,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "databaseId": 143132845671,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "databaseId": 143132845689,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      }
+    ],
+    "reason": "SubsequentT02queue commits920028f9/dfee6321 replacedthemainworkflow; no canceledshard is representedasPASS.",
+    "report_only_jobs": [
+      {
+        "name": "Full text audit (large-375-4)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "name": "Full text audit (normal-430-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (large-430-3)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "name": "Full text audit (normal-375-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (normal-375-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (normal-430-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (large-430-1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (normal-375-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (large-430-4)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (large-430-5)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "name": "Full text audit (normal-430-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (large-375-1)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "name": "Full text audit (normal-430-5)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (normal-375-5)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (large-430-2)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "name": "Full text audit (normal-375-1)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "name": "Full text audit (large-375-3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (normal-430-1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (large-375-2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Full text audit (strict union proof)",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ]
+  },
+  "latest_other_queue_head_observed": "dfee63217106f926e6f99cb70adbf6bd892e6fc0",
+  "scope": "OtherqueueSource/testing workbelongsitsowner; thislinechangesnoactiveappcode."
+}

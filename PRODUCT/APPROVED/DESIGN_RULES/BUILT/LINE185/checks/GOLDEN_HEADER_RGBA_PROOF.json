@@ -1,0 +1,36 @@
+[
+  {
+    "fixture": "g11_seeker__adam_main",
+    "header_rgba_identical": true,
+    "approved_avatar_center_rgba": [
+      234,
+      223,
+      200,
+      255
+    ],
+    "candidate_avatar_center_rgba": [
+      234,
+      223,
+      200,
+      255
+    ],
+    "total_rgba_different_pixels": 272150
+  },
+  {
+    "fixture": "g12_seeker__yusuf_additional",
+    "header_rgba_identical": true,
+    "approved_avatar_center_rgba": [
+      234,
+      223,
+      200,
+      255
+    ],
+    "candidate_avatar_center_rgba": [
+      234,
+      223,
+      200,
+      255
+    ],
+    "total_rgba_different_pixels": 272576
+  }
+]

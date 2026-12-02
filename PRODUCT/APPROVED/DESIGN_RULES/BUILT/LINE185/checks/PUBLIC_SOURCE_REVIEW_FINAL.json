@@ -1,0 +1,57 @@
+{
+  "command": "python3 fable_public_check.py <all205 SOURCE paths + README + owned question/queue working files>",
+  "exit": 1,
+  "files": 208,
+  "hits": 206,
+  "inherited_unchanged_lines": 199,
+  "inherited_matched_expressions": 202,
+  "unresolved": [],
+  "review": "All source/README matched expressions are inherited. Four register app-price hits belong to other existing rows and are excluded from owned commits; initial foreign index is preserved. No secret finding.",
+  "foreign_register_rows_reviewed": [
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 238,
+      "kind": "money",
+      "inherited_matched_expressions": false,
+      "unchanged_line": false,
+      "line_sha256": "90634bd0bbfd557458923952d85793e24befe7f76d31b5d58933665d6c26d0d1",
+      "register_row": 205,
+      "same_as_preexisting_staged_line": false,
+      "classification": "Existing public app sample/offer terms in a foreign-owned register row; this task changed Q255-Q257/Q259 and queue185 only. Not included in either owned commit."
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 240,
+      "kind": "money",
+      "inherited_matched_expressions": false,
+      "unchanged_line": false,
+      "line_sha256": "f45060326987b65043e66a8740f367b3ce3a6ccff057a7f2faee2d94ccae7459",
+      "register_row": 207,
+      "same_as_preexisting_staged_line": false,
+      "classification": "Existing public app sample/offer terms in a foreign-owned register row; this task changed Q255-Q257/Q259 and queue185 only. Not included in either owned commit."
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "line": 244,
+      "kind": "money",
+      "inherited_matched_expressions": false,
+      "unchanged_line": false,
+      "line_sha256": "d6e3ff7969b598bfe588ebc6195cb41288c659adc8eea30e47213cd108566efe",
+      "register_row": 211,
+      "same_as_preexisting_staged_line": false,
+      "classification": "Existing public app sample/offer terms in a foreign-owned register row; this task changed Q255-Q257/Q259 and queue185 only. Not included in either owned commit."
+    },
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "line": 169,
+      "kind": "money",
+      "inherited_matched_expressions": false,
+      "unchanged_line": false,
+      "line_sha256": "2ed72c4d09429e75f88da743b4398c2d4af8d3f24bf9f0d886d6904488a23cd1",
+      "register_row": 142,
+      "same_as_preexisting_staged_line": true,
+      "classification": "Existing public app sample/offer terms in a foreign-owned register row; this task changed Q255-Q257/Q259 and queue185 only. Not included in either owned commit."
+    }
+  ],
+  "unresolved_owned_hits": []
+}

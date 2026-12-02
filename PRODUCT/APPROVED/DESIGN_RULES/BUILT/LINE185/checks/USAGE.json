@@ -1,0 +1,14 @@
+{
+  "scope": "Actual own-chat cumulative count-only token event snapshot; includes cached input; no cost estimate.",
+  "thread_id": "01a233a8-c228-7953-bb99-9ad3dbbffc78",
+  "session_started": "2026-12-01T22:10:27.644Z",
+  "captured_at": "2026-12-02T01:19:51.703776+00:00",
+  "usage": {
+    "input_tokens": 187426043,
+    "cached_input_tokens": 186274688,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 476067,
+    "reasoning_output_tokens": 321803,
+    "total_tokens": 187902110
+  }
+}

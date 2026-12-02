@@ -1,0 +1,32 @@
+{
+  "oa": "OA-ZYRA-422",
+  "commit_sha": "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
+  "commit_content": "Held archive containing the tested candidate patch and4newfiles; active app at this commit equals6112b675. Candidate was rendered beforeparking and never committed as active app source.",
+  "active_base_commit_sha": "6112b675749841cdd8086c6ed3a6403be60515a7",
+  "candidate_source_snapshot_sha256": "4363561f9c7e9d5a85972c409b5588823ddbf3adef313beb9cdddfecc1dac96a",
+  "candidate_source_paths": 205,
+  "flutter_version": "3.44.2 stable (pinned protected driver)",
+  "build_mode": "Flutter widget-test raster, offline Founder preview; no native app build",
+  "timestamp": "2026-12-02T01:03:29.213303+00:00",
+  "recorded_at": "2026-12-02T01:17:48.697414+00:00",
+  "capture_command": "node tooling/no_git_driver.mjs flutter test --no-pub --dart-define=ZYRA_LINE185_CAPTURE=true test/visual/line185_design_rules_capture_test.dart",
+  "viewport": {
+    "logical": [
+      430,
+      932
+    ],
+    "dpr": 3,
+    "scales": [
+      1,
+      1.3529411764705883
+    ]
+  },
+  "source_hashes_unchanged_during_capture": true,
+  "master_hashes_unchanged_during_capture": true,
+  "goldens_refreshed": 0,
+  "live": false,
+  "candidate_source_logical_digest": "8cfca83fde7c6f5af77cf48009b709e010c283f021cbfdbd9cd5583c9f0d23e8",
+  "candidate_source_logical_digest_encoding": "SHA256 of sorted source path + NUL byte + fileSHA256 + newline, repeated for all205candidatepaths at capture.",
+  "candidate_source_snapshot_file": "checks/CANDIDATE_FINAL_SOURCE_HASHES.json",
+  "candidate_source_snapshot_digest_encoding": "SHA256 of the exact UTF-8 bytes of candidate_source_snapshot_file; public record-array encoding retains all205before/afterpath/digestpairs."
+}

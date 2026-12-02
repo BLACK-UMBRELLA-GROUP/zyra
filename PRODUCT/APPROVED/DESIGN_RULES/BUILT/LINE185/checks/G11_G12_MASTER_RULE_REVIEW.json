@@ -1,0 +1,93 @@
+{
+  "review_id": "OA-ZYRA-422_G11_G12_MASTER_RULE_REVIEW",
+  "reviewed_at_utc": "2026-12-02T00:58:36.683322+00:00",
+  "scope": "Read-only current feature masters, existing Mac test references, frozen source and current written LOCK52; no Flutter or source/golden edits.",
+  "result": "No identity crop or viewport regression. Current feature masters are older references, not refreshed LOCK52 masters. Large exact-pixel difference includes shared card-surface/shadow and textjob changes.",
+  "masters": [
+    {
+      "name": "g11_seeker__adam_main",
+      "feature_master": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g11_seeker__adam_main.png",
+      "feature_master_sha256": "960758f0dbc7e8981c0a062513a146c3a733872de2865b3f72868574690c8d78",
+      "feature_master_mtime_utc": "2026-10-31T10:43:09.217487+00:00",
+      "feature_master_dimensions": [
+        1290,
+        2796
+      ],
+      "test_reference": "test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "test_reference_sha256": "e1a59daed7da48adb6b08c250f6bf656f736a9196a44b19aaf3e7456bedd4118",
+      "current_test_image_sha256": "dd3801283c8bb5b4f80aa74515ea574de508d973817911e5bd2121916ec394e6"
+    },
+    {
+      "name": "g12_seeker__yusuf_additional",
+      "feature_master": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/GUARDIAN_TABS/MASTERS/g12_seeker__yusuf_additional.png",
+      "feature_master_sha256": "18ba3115a06cfb57c0fa71a3e9aa4fc270f55111d10816d8563e3365402ca1d0",
+      "feature_master_mtime_utc": "2026-10-31T10:43:09.940747+00:00",
+      "feature_master_dimensions": [
+        1290,
+        2796
+      ],
+      "test_reference": "test/visual/approved/queue75/g12_seeker__yusuf_additional.png",
+      "test_reference_sha256": "3e7428f7f5e9e10fb7cc5e8d10239fb82e9a152a348ce743b888bdd125e7c5b8",
+      "current_test_image_sha256": "1b395fc001d62ff60539335170397c1a57a11ca48aff809baf571b1062011955"
+    }
+  ],
+  "identity_proof": "Root measured avatar173,134\u2013257,218 andnamey230\u2013264; allRGBA inavatar+nameregionx165\u2013268/y130\u2013267 byteidentical currentandreferenceforbothfixtures, alpha255. Independent wholeidentityRGB proof agrees.",
+  "written_rule_basis": [
+    {
+      "authority": "DESIGN_RULES_SPEC_CURRENT_VERSION_V3 \u00a73",
+      "source": "guardian_seeker.dart111/120/124/126/130",
+      "difference": "Row values13 rather than older14."
+    },
+    {
+      "authority": "DESIGN_RULES \u00a74b/Q257(1)",
+      "source": "zyra_colors.dart229\u2013246 and guardian_seeker.dart48\u201359",
+      "difference": "Cardrgba250,245,236,.85, Softedge.06, sharedCardshadowFlutter14.72/.06; this changes broad interior/shadow pixels."
+    },
+    {
+      "authority": "DESIGN_RULES \u00a73/\u00a75",
+      "source": "guardian_seeker.dart248",
+      "difference": "Goldpersonstatus usesLabel11with1tracking; mutedrowlabels usecurrentGrey."
+    },
+    {
+      "authority": "GUARDIAN_SEEKERS_V3 \u00a72 rolepage",
+      "source": "guardian_seeker.dart216\u2013250",
+      "difference": "Retain84portrait/name24; this is the role detailpage, not a full-pagecard-with-dots Title28 job."
+    },
+    {
+      "authority": "DESIGN_RULES \u00a714 finalparagraph",
+      "difference": "Existing feature masters may differ by sharedrules until re-rendered; no new g11/g12drmaster exists."
+    }
+  ],
+  "retained_scope": [
+    "Main Alwaysshared reflects existingPF12, not a new style decision.",
+    "GuardianCircle removal/newrolepage behavior belongs to later line186; no actionlayout/guard changes requested here.",
+    "CurrentfeatureMaster g11 still has older Notshared and existingCircle row; do not use it to reverse alreadyapproved sourcebehavior."
+  ],
+  "golden_governance": "The writtenrule may allow a recorded designcomparison difference. This review does not approve, generate or replace a master or approvedMacgolden. Preserve exact oldbaseline while Q260 or the existing namedapproval workflow decides the reference migration.",
+  "minimal_recommendation": "Noheader/viewport/scrollfix. Rootappliesonlyacceptedpageedge20/intercardgap12withsameheightformula. Preservehistoricalbaselineandre-runchecks; awaitrecordeddesignerbasisunderQ260forcurrentMaster/comparisonapproval. No tolerance change.",
+  "status": "NO_IDENTITY_REGRESSION_Q260_CURRENT_REFERENCE_BASIS_HELD",
+  "root_accepted_token_corrections": [
+    {
+      "source": "lib/dev/zyra_one_journey_guardian_seeker.dart",
+      "lines": [
+        267,
+        280
+      ],
+      "current": "Pagehorizontalpadding22",
+      "locked": "20 by\u00a74"
+    },
+    {
+      "source": "lib/dev/zyra_one_journey_guardian_seeker.dart",
+      "lines": [
+        273,
+        290,
+        300
+      ],
+      "current": "Gapbetweenaccess/targetcards16 and normalheightformula subtract16",
+      "locked": "Gap12 by\u00a74b; formula must use same12"
+    }
+  ],
+  "root_accepted_token_corrections_status": "Root applying exactpageedge20 andintercardgap12; preservehead-to-card20/top75/avatar84/name24/guards/disclosure. No further source change recommended.",
+  "identity_proof_path": "build/line185/GOLDEN_HEADER_RGBA_PROOF.json",
+  "reference_status": "Q260 remains OPEN: missing current-rule g11/g12referencebasis. Existing31Octfeaturemasters plus\u00a714sharedrulepermission do not authorize the agent to regenerateorapproveMaster/Golden. Exactcomparisonholdremains afterfinitepageedge/gaptokencorrections."
+}

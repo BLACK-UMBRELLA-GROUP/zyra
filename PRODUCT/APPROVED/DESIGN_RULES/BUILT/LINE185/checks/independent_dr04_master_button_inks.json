@@ -1,0 +1,98 @@
+{
+  "master_sha256": "4a9d8f044cdab19a0b69664a006d1eb9319b4f5bdc1068d16a515fc70ff99850",
+  "measurements": [
+    {
+      "label": "Decline",
+      "rect_px": [
+        200,
+        1140,
+        580,
+        1220
+      ],
+      "dominant_dark_colours": [
+        {
+          "hex": "#2B2420",
+          "count": 871
+        },
+        {
+          "hex": "#5E5854",
+          "count": 59
+        },
+        {
+          "hex": "#918C87",
+          "count": 58
+        },
+        {
+          "hex": "#88827D",
+          "count": 30
+        },
+        {
+          "hex": "#544E49",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "label": "Accept request",
+      "rect_px": [
+        720,
+        1140,
+        1150,
+        1220
+      ],
+      "dominant_dark_colours": [
+        {
+          "hex": "#845F24",
+          "count": 1690
+        },
+        {
+          "hex": "#A08355",
+          "count": 65
+        },
+        {
+          "hex": "#B19870",
+          "count": 39
+        },
+        {
+          "hex": "#856026",
+          "count": 34
+        },
+        {
+          "hex": "#A78C61",
+          "count": 21
+        }
+      ]
+    },
+    {
+      "label": "View profile",
+      "rect_px": [
+        550,
+        970,
+        950,
+        1040
+      ],
+      "dominant_dark_colours": [
+        {
+          "hex": "#2B2420",
+          "count": 1298
+        },
+        {
+          "hex": "#918C87",
+          "count": 56
+        },
+        {
+          "hex": "#5E5854",
+          "count": 34
+        },
+        {
+          "hex": "#88827D",
+          "count": 32
+        },
+        {
+          "hex": "#655F5A",
+          "count": 22
+        }
+      ]
+    }
+  ]
+}

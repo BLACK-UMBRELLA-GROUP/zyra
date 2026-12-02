@@ -1,0 +1,7 @@
+{
+  "oa": "OA-ZYRA-422",
+  "before": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,597 lines in 683 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "candidate": "| What | Size |\n|---|---|\n| All app code | 198,779 lines in 398 files |\n| Developer and preview code inside it | 81,110 lines in 116 files |\n| The Founder preview (planned app) | 45,935 lines in 51 files |\n| Test code | 278,836 lines in 686 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "scope": "Read-only blueprint tool. Image total includes ignored diagnostic PNGs;157trackedgoldens remainunchanged/0refreshed.",
+  "active_after_park": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,597 lines in 683 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n"
+}

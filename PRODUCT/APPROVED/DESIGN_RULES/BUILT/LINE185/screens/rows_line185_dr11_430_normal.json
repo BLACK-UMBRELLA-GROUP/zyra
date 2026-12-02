@@ -1,0 +1,16 @@
+[
+  {
+    "role": "Seeker",
+    "area": "design_rules",
+    "page": "dr11_what_guardians_can_do",
+    "state": "line185",
+    "reached": "Actual offline Founder route with shared locked text/surface rules.",
+    "file": "dr11_what_guardians_can_do.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "guardian_info"
+    ],
+    "tab": 4
+  }
+]

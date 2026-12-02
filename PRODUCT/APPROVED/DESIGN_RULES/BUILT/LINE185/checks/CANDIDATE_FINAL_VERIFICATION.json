@@ -1,0 +1,26 @@
+[
+  {
+    "step": "analyze",
+    "exit": 0,
+    "log": "build/line185_analyze_CANDIDATE_FINAL.log",
+    "finished_at": "2026-12-02T01:02:16.194223+00:00"
+  },
+  {
+    "step": "guardian_consumers5",
+    "exit": 0,
+    "log": "build/line185_guardian_detail_final.log",
+    "finished_at": "2026-12-02T01:02:32.441084+00:00"
+  },
+  {
+    "step": "g11_g12_comparison",
+    "exit": 1,
+    "log": "build/line185_g11_g12_FINAL.log",
+    "finished_at": "2026-12-02T01:02:38.228148+00:00"
+  },
+  {
+    "step": "captures29",
+    "exit": 0,
+    "log": "build/line185_capture_CANDIDATE_FINAL.log",
+    "finished_at": "2026-12-02T01:03:29.213303+00:00"
+  }
+]

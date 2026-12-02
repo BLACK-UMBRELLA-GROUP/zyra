@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "review_id": "FINAL_SPEC_CODE_REVIEW_LINE185_OA_ZYRA_422",
+  "oa": "OA-ZYRA-422",
+  "queue_line": 185,
+  "reviewed_at_utc": "2026-12-02T00:26:31.494690+00:00",
+  "status": "FINAL_FORMATTED_SOURCE_STATIC_REVIEW_COMPLETE_ROOT_RUNTIME_GATES_RUNNING",
+  "scope": {
+    "manifest": "build/line185/changed_paths.json",
+    "manifest_count": 205,
+    "current_actual_source_test_paths": 205,
+    "source_paths": 105,
+    "test_support_paths": 100,
+    "manifest_missing_paths": [],
+    "planned_member_entry": "lib/dev/zyra_one_journey_concept_shell.dart",
+    "restricted_planned_member_paths": 180,
+    "method": "Reconcile every candidate path plus the bounded local dev/widgets/theme import graph. Inspect job meaning, literal/conditional/dynamic/default styles, actual callers, surfaces, shared buttons and retained action ownership; exclude retired and nonmember developer/email presentations."
+  },
+  "authority": {
+    "design_rules": "PRODUCT/APPROVED/DESIGN_RULES/RECORD/DESIGN_RULES_SPEC_CURRENT_VERSION_V3.md",
+    "build_brief": "PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_APP_WIDE.md",
+    "question_259": "ANSWERED 2026-12-01 23:34 Europe/London: full-page card heads Title28 light; not held.",
+    "question_257": "Parts1\u20134 ANSWERED; only part5 Basic Requests full ending remains OPEN.",
+    "lock": "LOCK52; exact V476 archive reviewed earlier, sha256 c2ba0030d2d0d6032f85a2e0e8f1d9ed1eae676e492cf5278f0f138140d06a1e"
+  },
+  "resolved_material_findings": [
+    {
+      "id": "OA-ZYRA-422/Q259/card-name-jobs",
+      "status": "SOURCE_FIXED_ROOT_TESTS_PENDING",
+      "paths": [
+        "lib/dev/zyra_one_journey_guardian_info_presentation.dart",
+        "lib/dev/zyra_one_journey_tab.dart",
+        "lib/widgets/zyra_profile_details_page.dart",
+        "lib/dev/zyra_journey_peer_guardians_presentation.dart"
+      ],
+      "result": "Guide, Journey render and measurement, Profile render and measurement including compact headers, and the peer Guardian pager identity use Title28. Guardian and Seekers full-page names already28light. Smaller list/card names and Journey options header24 remain their separately specified jobs."
+    },
+    {
+      "id": "OA-ZYRA-422/locked-row-values",
+      "status": "SOURCE_FIXED",
+      "path": "lib/widgets/zyra_edit_profile_presentation.dart",
+      "result": "Name, Date of birth and Gender locked right-side values use Helper13; row labels remain Main14 and lock glyph14 is unchanged."
+    },
+    {
+      "id": "OA-ZYRA-422/label-job-consistency",
+      "status": "SOURCE_FIXED_ROOT_TESTS_PENDING",
+      "source_files": [
+        "lib/dev/zyra_draft_browse_utility_presentation.dart",
+        "lib/dev/zyra_draft_safety_advice_presentation.dart",
+        "lib/dev/zyra_draft_timeline_presentation.dart",
+        "lib/dev/zyra_one_journey_account_presentation.dart",
+        "lib/dev/zyra_one_journey_guardian_cards.dart",
+        "lib/dev/zyra_one_journey_guardian_seeker.dart",
+        "lib/dev/zyra_one_journey_guardian_seekers.dart",
+        "lib/dev/zyra_one_journey_monogram_presentation.dart",
+        "lib/dev/zyra_one_journey_options_page.dart",
+        "lib/dev/zyra_planned_compatibility_editors.dart",
+        "lib/dev/zyra_signup_preview.dart",
+        "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+        "lib/widgets/zyra_account_switch_sheet.dart",
+        "lib/dev/zyra_offers_preview.dart",
+        "lib/dev/zyra_planned_zyra_one_upgrade_page.dart",
+        "lib/dev/zyra_first_tour_overlay.dart",
+        "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "lib/widgets/zyra_focus_dashboard.dart"
+      ],
+      "style_expressions": 27,
+      "result": "Genuine section and context captions use Grey Label11/1. Person membership/role/current-stage statuses preserve Gold; NEW retains Ink for contrast. Q255 OVERALL/UNREAD and Q257 current Filters choice remain Gold. No text, callback, guard, layout or order changed.",
+      "test": "guardian_card_interaction_test exact role tracking1.2\u21921; existing Gold11 and strict4.5 contrast assertions preserved."
+    },
+    {
+      "id": "OA-ZYRA-422/shared-corners",
+      "status": "AUTHORIZED_15_COMPONENT_BATCH_SOURCE_FIXED_ROOT_TESTS_PENDING",
+      "direct_source_files": [
+        {
+          "path": "lib/dev/zyra_draft_journey_bio_presentation.dart",
+          "replacements": 2
+        },
+        {
+          "path": "lib/dev/zyra_draft_timeline_presentation.dart",
+          "replacements": 2
+        },
+        {
+          "path": "lib/dev/zyra_membership_preview.dart",
+          "replacements": 2
+        },
+        {
+          "path": "lib/widgets/zyra_message_receipt.dart",
+          "replacements": 1
+        },
+        {
+          "path": "lib/widgets/zyra_full_screen_profile_gallery.dart",
+          "replacements": 1
+        },
+        {
+          "path": "lib/dev/zyra_draft_local_code_page.dart",
+          "replacements": 1
+        },
+        {
+          "path": "lib/widgets/zyra_glass_dialog.dart",
+          "replacements": 3
+        },
+        {
+          "path": "lib/widgets/zyra_state_widgets.dart",
+          "replacements": 2
+        }
+      ],
+      "delegated_files": [
+        "lib/dev/zyra_one_journey_guardian_tabs.dart",
+        "lib/dev/zyra_one_journey_location_sheet.dart",
+        "lib/dev/zyra_planned_compatibility_editors.dart",
+        "lib/dev/zyra_planned_help_support_screen.dart",
+        "lib/dev/zyra_one_journey_settings_details.dart",
+        "lib/dev/zyra_request_activity_presentation.dart"
+      ],
+      "result": "Use named20floating,26request/readers-content-sheet,22photo and16tile metrics in the approved finite component list. Root separately fixed QuickCheck20 and Connections request26/gap12. Actual action/menu sheets and thumbnail artwork retained as instructed."
+    },
+    {
+      "id": "OA-ZYRA-422/final-inner-corner-jobs",
+      "status": "SOURCE_FIXED_FORMATTED_ROOT_TESTS_RUNNING",
+      "paths": [
+        "lib/dev/zyra_planned_family_messaging_screens.dart",
+        "lib/dev/zyra_subscription_wallet_preview.dart",
+        "lib/dev/zyra_guardian_circle_topic_options.dart",
+        "lib/dev/zyra_signup_preview.dart",
+        "lib/dev/zyra_one_journey_concept_shell.dart",
+        "lib/dev/zyra_planned_help_support_screen.dart",
+        "lib/dev/zyra_draft_journey_bio_presentation.dart"
+      ],
+      "result": "Embedded message context and selected-context composerframe12; wallet availabilityfloating20; topicsearch12/options16; signupinput12; read-only familyanswer12; Helpquery12. Bio inlineportrait outerFloatingSurface+matchingclip20: \u00a74 explicitly includes JourneyBio floating surfaces; it is notthemainProfilesphotocard22."
+    }
+  ],
+  "retained_exceptions": [
+    "Logo; initials and numeric circles; count badges; glyphs and Arabic greeting; protected developer/email previews; Apple/Google54/16; small centered actions; photo-name75% fit; LabelFit10..13 only at normal text and13 at Larger Text.",
+    "Actual action/menu sheets are unchanged under \u00a78 and the brief: full-profile options, Guardian ChatOptions and topic action picker keep previous shape. Readers content sheet26 is distinct from an action menu.",
+    "Filters distance switch; round pills; retained navigation; asymmetric chat-bubble tails; handles/progress and decorative artwork remain unchanged.",
+    "Physical text dots in onboarding_top_bar use the app Poppins font. Material.more_horiz icon glyphs remain icons.",
+    "Only retired ink literals left in bounded graph are readingColor migration comparators, not painted styles.",
+    "Glass dialog outerpadding24 retained because it is floating-dialog framing, not a proven page edge; only radius20 changed. Actual action/menu sheets retained existing shape per \u00a78."
+  ],
+  "basic_requests_full_hold": {
+    "question": "Q257(5)",
+    "status": "OPEN_ONLY_THIS_ENDING",
+    "source": "lib/dev/zyra_limits_preview.dart",
+    "preserved": [
+      "See sent requests\u2192onSent",
+      "ifBasic See Seeker One\u2192onUpgrade",
+      "Not now\u2192onDismiss"
+    ],
+    "action_construction_normalized_identical_to_HEAD": true,
+    "proof": "build/line185/FINAL_ACTION_NAVIGATION_REVIEW.json",
+    "no_choice_inferred_from_dr13b": true
+  },
+  "action_lifecycle_access_review": {
+    "result": "No additional introduced authority, navigation, cached-account exposure or dismissal-guard defect found in reviewed candidate.",
+    "evidence": [
+      "Profile backdrop cache compares accountid/generation/role/verifiedLifetime/sampleepoch/presetepoch; mismatch builds current own profile. Cached backdrop excludes pointer, focus and semantics.",
+      "Dismissal checks current route, account session, owned confirm, location, browse/Journey option and capacity guards.",
+      "Short sheets use natural body height and keyboard maximum; Advanced and other full-page jobs remain full pages.",
+      "Confirm destructive flag preserves default destructive guards; nonremoval callbacks explicitly nondestructive. Shared tab migrations retain selection/captured action guards/haptics/lifetime."
+    ],
+    "limitations": "Static review; runtime/capture validation is root coordinated."
+  },
+  "test_preservation": {
+    "proof": "build/line185/FINAL_SPEC_TEST_CASE_PRESERVATION.json",
+    "declaration_counts": {
+      "HEAD": {
+        "case_declarations": 1027,
+        "skip_arguments": 1,
+        "golden_calls": 7
+      },
+      "candidate": {
+        "case_declarations": 1052,
+        "skip_arguments": 1,
+        "golden_calls": 7
+      }
+    },
+    "per_file_case_removals": [],
+    "new_skips": 0,
+    "notes": [
+      "Declaration counts are not expanded runtime case totals. Existing matrix cases/raw2.0 inputs remain; fixtures use actual23/17 application cap and assert17\u219223.",
+      "Obsolete no-scroll constants replaced independent content+padding\u2212viewport invariants with whole-line/action reachability; no magic larger thresholds.",
+      "Exact disabled pixel blend/sample block remains byte-identical to HEAD; edge tolerance2/interior1 and300\u00d752 fixture retained.",
+      "Original157 approved golden binaries unchanged; no golden refresh."
+    ],
+    "disabled_pixels_proof": "build/line185/DISABLED_PIXEL_ASSERTIONS_PRESERVED.json",
+    "goldens_proof": "build/line185/original_goldens_proof.json"
+  },
+  "master_comparison_differences": {
+    "overall_verdict": "NOT_PIXEL_MATCH; do not describe all13 masters as visually identical.",
+    "answer_governed": [
+      {
+        "master": "dr06",
+        "label": "OVERALL COMPATIBILITY",
+        "actual_master": "Grey #6E6257",
+        "source": "Gold #845F24",
+        "authority": "Q255"
+      },
+      {
+        "master": "dr09",
+        "label": "UNREAD MESSAGES",
+        "actual_master": "Grey #6E6257",
+        "source": "Gold #845F24",
+        "authority": "Q255"
+      },
+      {
+        "master": "dr10",
+        "label": "ANY AGE (18+)",
+        "actual_master": "Grey #6E6257",
+        "source": "Gold #845F24",
+        "authority": "Q257(4)"
+      }
+    ],
+    "allowed_written_size_differences": [
+      "dr05 reference Helper13 vs master11",
+      "dr07 summary valuesHelper13 vs master14"
+    ],
+    "current_dr05_section": "WHAT YOU CAN TRY actual currentmasterGrey; sourceGrey conforms. Brief historical wording masterGold is not a pixel observation.",
+    "Q259": "dr10/dr11 Title28 is the answered sourcejob; final source captures must be refreshed after all last job corrections.",
+    "initial_review_corrections": "Initial wide-preview header and missing-dot suspicions were withdrawn after direct PNG measurement; no unresolved header/dots question remains. Q256 same baseline approved; dr11 has fourdots."
+  },
+  "stale_evidence_to_refresh_or_mark_superseded": [
+    {
+      "path": "build/line185/SPEC_REVIEW.json",
+      "claim": "Q259 held; old130path scope"
+    },
+    {
+      "path": "build/line185/FINAL_STATIC_AUDIT.json",
+      "claim": "Guide34 held underQ259"
+    },
+    {
+      "path": "build/line185/CODE_REVIEW.json",
+      "claim": "Q259 held; old302fail intermediate runtime status"
+    }
+  ],
+  "validation": {
+    "review_ran_flutter": false,
+    "root_previous329": "Completed00:19:29UTC with sourceunchanged:true; remaining failures were obsolete approvededge asserts and a natural menu extent check. This predates the final Q259/Label/corner changes.",
+    "final_analyzer_and_selected_tests": "ROOT_RUNNING sequential protected analyzer then342namedtestfiles; no passclaimedbythisreview",
+    "normal_and_max_captures": "ROOT_RUNNING after342:29capturechecks; final13normal/max outputrequiresfinalreview",
+    "public_and_hosted_gates": "PENDING_ROOT; not claimed passed here",
+    "git_mutations_by_reviewer": false,
+    "phone_server_part2_layout_actions": false,
+    "source_review_after_protected_format": true
+  },
+  "source_snapshot_sha256": "36701234a289bf4ec7319233efbf2f542765ab9b687523184fdc89fd3e8605b6",
+  "final_handover_qualification": "Independent approved items may be verified and committed by root; Basic ending remains held and answer-governed master color differences remain explicit OA-ZYRA-422 actions. No Founder approval or visual MATCH is inferred from this review.",
+  "remaining_material_findings": [],
+  "source_snapshot_definition": "SHA256 of ordered manifest path + NUL + fileSHA256 + newline for all205formattedcandidatepaths",
+  "manifest_sha256": "8c693bec3851fea29113692226f46329d92b9c8b64b8bffca62aba67b8b667a4",
+  "specific_reviewed_job_hashes": {
+    "lib/theme/zyra_text.dart": "588eb20532a1fbbf1bd3bb37b3f52d64d8fb5f3d62dfce4080707707a2038b78",
+    "lib/dev/zyra_limits_preview.dart": "1d561de5464556805ef0c524dd83555ab84554aad053cb209ca2f450771746d4",
+    "lib/dev/zyra_one_journey_tab.dart": "45ade99d6296bce949126f168f4b03deac47317ebb506847fcf47a24677cb2cf",
+    "lib/widgets/zyra_profile_details_page.dart": "2c550afc5f0f6690f05cfb2053b3727bd011377c790141ec92fd6aca11170dff",
+    "lib/dev/zyra_journey_peer_guardians_presentation.dart": "db2a9f8de0473e5d0962c9d06927576ddf858c9e02201ce8c101eaab416623c4",
+    "lib/widgets/zyra_profile_content_sheet.dart": "cae5203bf12476f00fcf39715ef540ee1e048ca7dbc9ac132bdefa75d3e4fb91"
+  }
+}

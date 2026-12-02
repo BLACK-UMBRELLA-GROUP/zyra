@@ -1,0 +1,33 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line185_design_rules_capture_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: nested Profile sheets restore their original parent backdrop
+00:01 +1: dr01 Privacy content sheet and dismissal normal
+00:05 +2: dr02 Notifications and emails full page normal
+00:07 +3: dr03 Journey options real navigation normal
+00:10 +4: dr04 Open received request card normal
+00:12 +5: dr05 Actual offline error and working action normal
+00:14 +6: dr06 Revealed Compatibility score normal
+00:17 +7: dr07 Actual Settings rows normal
+00:19 +8: dr08 Journey request tabs preserve endpoints normal
+00:21 +9: dr09 Guardian Circle real tabs and composer normal
+00:24 +10: dr10 Filters Show profiles real endpoint normal
+00:26 +11: dr11 Guardian guide Manage endpoint normal
+00:28 +12: dr12 Hide confirmation keeps profile normal
+00:31 +13: dr13 Actual Requests full guard preserves sent route normal
+00:34 +14: dr01 Privacy content sheet and dismissal maximum
+00:36 +15: dr02 Notifications and emails full page maximum
+00:37 +16: dr03 Journey options real navigation maximum
+00:37 +17: dr04 Open received request card maximum
+00:38 +18: dr05 Actual offline error and working action maximum
+00:39 +19: dr06 Revealed Compatibility score maximum
+00:40 +20: dr07 Actual Settings rows maximum
+00:40 +21: dr08 Journey request tabs preserve endpoints maximum
+00:41 +22: dr09 Guardian Circle real tabs and composer maximum
+00:41 +23: dr10 Filters Show profiles real endpoint maximum
+00:42 +24: dr11 Guardian guide Manage endpoint maximum
+00:43 +25: dr12 Hide confirmation keeps profile maximum
+00:45 +26: dr13 Actual Requests full guard preserves sent route maximum
+00:46 +27: 375 maximum Privacy sheet scroll and Circle keyboard remain reachable
+00:47 +28: production MaterialApp builder caps platform accessibility scaling
+00:47 +29: (tearDownAll)
+00:47 +29: All tests passed!

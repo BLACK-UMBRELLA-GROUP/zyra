@@ -1,0 +1,137 @@
+{
+  "method": "Pure PNG original-pixel exact RGB frequency inside label rectangles; RGB max<180.",
+  "results": [
+    {
+      "master": "dr05_error__offline.png",
+      "label": "WHAT YOU CAN TRY",
+      "rect_px": [
+        60,
+        1030,
+        750,
+        1080
+      ],
+      "sha256": "c02c867bf0eeeca216358b79325b016c0e1c52d8fed636f5cb3e57bdf13fe4b1",
+      "most_common_dark_rgb": [
+        {
+          "hex": "#6e6257",
+          "count": 1308
+        },
+        {
+          "hex": "#afa69c",
+          "count": 49
+        },
+        {
+          "hex": "#9e948a",
+          "count": 30
+        },
+        {
+          "hex": "#94897f",
+          "count": 30
+        },
+        {
+          "hex": "#887d72",
+          "count": 23
+        }
+      ]
+    },
+    {
+      "master": "dr06_text__compatibility_page1.png",
+      "label": "OVERALL COMPATIBILITY",
+      "rect_px": [
+        350,
+        1080,
+        950,
+        1140
+      ],
+      "sha256": "a2934fa72cca35ad16e6ec5edf874cc08929b91fd7e3ec274c0a50c36cad7111",
+      "most_common_dark_rgb": [
+        {
+          "hex": "#6e6257",
+          "count": 1722
+        },
+        {
+          "hex": "#b1a79e",
+          "count": 108
+        },
+        {
+          "hex": "#948a7f",
+          "count": 94
+        },
+        {
+          "hex": "#887d73",
+          "count": 41
+        },
+        {
+          "hex": "#73675d",
+          "count": 34
+        }
+      ]
+    },
+    {
+      "master": "dr09_tabs__guardian_circle.png",
+      "label": "UNREAD MESSAGES",
+      "rect_px": [
+        350,
+        2130,
+        950,
+        2190
+      ],
+      "sha256": "a7caf9d1f4256f4be3fac79a8bc4bdbda5af427ec2e3e524d79262bd71143387",
+      "most_common_dark_rgb": [
+        {
+          "hex": "#6e6257",
+          "count": 1491
+        },
+        {
+          "hex": "#aca397",
+          "count": 107
+        },
+        {
+          "hex": "#73685c",
+          "count": 50
+        },
+        {
+          "hex": "#877b70",
+          "count": 45
+        },
+        {
+          "hex": "#92877c",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "master": "dr10_filters__show_profiles.png",
+      "label": "ANY AGE (18+)",
+      "rect_px": [
+        480,
+        1380,
+        820,
+        1430
+      ],
+      "sha256": "d0a1481d140f333dfc2fd47c14cfb57c1f0aee3c38352409813ef5a6eee459f6",
+      "most_common_dark_rgb": [
+        {
+          "hex": "#6e6257",
+          "count": 978
+        },
+        {
+          "hex": "#ada499",
+          "count": 53
+        },
+        {
+          "hex": "#73685c",
+          "count": 28
+        },
+        {
+          "hex": "#8c8276",
+          "count": 27
+        },
+        {
+          "hex": "#7d7167",
+          "count": 23
+        }
+      ]
+    }
+  ]
+}

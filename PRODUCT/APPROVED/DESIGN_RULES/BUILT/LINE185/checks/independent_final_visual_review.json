@@ -1,0 +1,898 @@
+{
+  "review": "Independent final visual review",
+  "queue_line": 185,
+  "action": "OA-ZYRA-422",
+  "updated_at_utc": "2026-12-02T00:51:07.570458+00:00",
+  "status": "COMPLETE_SCOPED_VISUAL_PASS_WITH_DOCUMENTED_DIFFERENCES",
+  "scope": "LOCK52 sections1\u20138;13normal+13maximum original build images against13 original masters. No source/test/git/register writes.",
+  "source_capture_manifest_sha256": "627941c2bd9839f40cee587224d26d1efdc0135ae20dee8f90ba8f114ce10cef",
+  "capture_source_fence": {
+    "path_count": 205,
+    "unchanged_during_capture": true,
+    "master_count": 13,
+    "masters_unchanged_during_capture": true,
+    "independently_rehashed_current_source_mismatches": [],
+    "independently_rehashed_current_master_mismatches": [],
+    "master_hash_changes_since_preparation": [],
+    "screens_changed_after_dr04_fix": [
+      "dr04_buttons__request_card_open__large.png",
+      "dr04_buttons__request_card_open.png"
+    ],
+    "unchanged_previous_original_image_inspections_retained": 24,
+    "refreshed_dr04_original_images_inspected": 2
+  },
+  "numeric_findings": {
+    "logical_viewport": [
+      430,
+      932
+    ],
+    "pixels": [
+      1290,
+      2796
+    ],
+    "device_pixel_ratio": 3,
+    "normal_scale": 1,
+    "maximum_scale": 1.3529411764705883,
+    "normal_header_baseline_pt": 101.5999584197998,
+    "normal_header_target_pt": 101.7,
+    "error_pt": -0.1000415802002,
+    "tolerance_pt": 1,
+    "normal_title_size": 28,
+    "normal_title_weight": 300,
+    "maximum_header_baseline_pt": 110.9881820678711,
+    "Guide_inner_title28": true,
+    "Filters_inner_title28": true,
+    "reported_text_audits": 26,
+    "reported_text_audit_failures": 0,
+    "observed_max_line_overflows": 0
+  },
+  "holds": [
+    "Q257(5): Basic Requests full ending retains two source actions pending Founder."
+  ],
+  "defects": [
+    {
+      "id": "OA-ZYRA-422/dr04-button-chrome",
+      "status": "fixed_and_both_recaptures_independently_reviewed",
+      "source": "lib/dev/zyra_request_activity_presentation.dart:388",
+      "finding": "Local request action containers omit Card surface/shadow; paired Decline quiet:true removes its pill chrome. Masterdr04 uses shadowed pills.",
+      "affected_captures": [
+        "dr04_buttons__request_card_open.png",
+        "dr04_buttons__request_card_open__large.png"
+      ],
+      "required": "Use shared button decoration without changing existing guarded callbacks; rerun focused checks and inspect both refreshed captures.",
+      "resolution": "Shared ZyraButtonStyle.decoration applied to nonquiet action containers; paired Decline is nonquiet; the original controller/canInteract guarded invocation, action key and haptic wrapper remain. Normal and maximum originals show the restored button chrome.",
+      "verification": "DR04_FINAL_VERIFICATION.json: analyzerexit0,related31exit0,captures29exit0; finished2026-12-02T00:49:50.089125UTC."
+    }
+  ],
+  "global_limits": [
+    "No full pixel MATCH is claimed for any page. Exact comparison remains DIFFERENT for every normal capture.",
+    "Manual PASS means inspected in-scope geometry/text is sound subject to documented differences, not Founder design approval.",
+    "Visible frames do not prove offscreen content reachability. Capture tests exercise real tabs/endpoints/guards, read separately from still-image observations.",
+    "Retained small-text minimumweight400 and measured contrast fallbacks account for some darker/heavier native text.",
+    "Gold status exceptions are governed by answeredQ255/Q257 even though current master pixels show Grey."
+  ],
+  "pages": [
+    {
+      "page": "dr01_sheet__privacy_data",
+      "master_sha256": "a0c45f70333b79e9b1cd7c75153e351f3f287fe296a1f4860d0fc670d5f87838",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr01_sheet__privacy_data.png",
+          "sha256": "0aa01f6796d17ed93421c5346ea95ea59c8b754b1d2275d1ca245c61b0f70e07",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr01_sheet__privacy_data__large.png",
+          "sha256": "76f7020044d3caeca06d14831f2ec6e1ffde4cf533c8c02011d1313b3992d891",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr01_sheet__privacy_data.png",
+        "build": "build/line185/screens/dr01_sheet__privacy_data.png",
+        "comparison": "build/line185/comparisons/dr01_sheet__privacy_data__master_left_build_right.png",
+        "different_pixels": 3176680,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.8807377094631311,
+        "maximum_channel_difference": 213.0,
+        "mean_squared_channel_difference": 772.4095527525479,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Build opens Privacy & data over Settings; master backdrop is Profile. Native caller retained.",
+        "Sheet has native row dividers/chevrons and a Main14 footer, so content height/top differs from master. Both remain content-height sheets rather than full pages.",
+        "Privacy & data title Small title20/light; READ/YOUR DATA Label11/Grey; rows Main14."
+      ],
+      "classifications": [
+        "retained_native_caller",
+        "job_style_override",
+        "native_layout_difference"
+      ],
+      "maximum_text_observation": "All sheet rows and the footer are visible; footer wraps onto two lines. Background Settings is occluded by the modal, intentionally. No clipped active-sheet text observed.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr02_full__notifications_emails",
+      "master_sha256": "f24aac6ea71a54cc6aa475b6ed56da77c3517b947bdd39b37e20656c6cdfad86",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr02_full__notifications_emails.png",
+          "sha256": "ce6f0a653eb4dd413debe11a142d8bdc612bfa91cf6b6988ac2b979c1c2aff6d",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr02_full__notifications_emails__large.png",
+          "sha256": "a47bf8cac26c2c1dd766634d7a4f3a0fbe852fcd096e39247520856a9504e0b9",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr02_full__notifications_emails.png",
+        "build": "build/line185/screens/dr02_full__notifications_emails.png",
+        "comparison": "build/line185/comparisons/dr02_full__notifications_emails__master_left_build_right.png",
+        "different_pixels": 3326623,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.9223095562874982,
+        "maximum_channel_difference": 210.0,
+        "mean_squared_channel_difference": 830.5178751344667,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Cards and switches follow the same phone/email grouping as the master; native switch/icon, stroke, font weight and row spacing differ.",
+        "Detail lines12, row values13, body14 and section labels11 are chosen by job, so the email card/footnote ends higher than in the master."
+      ],
+      "classifications": [
+        "job_style_override",
+        "native_layout_difference",
+        "native_control_rendering"
+      ],
+      "maximum_text_observation": "Title wraps onto two lines and phone rows expand. The email section continues below the captured viewport; visible text is uncut within its layout, but this still alone cannot prove the lower settings are reachable.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr03_buttons__journey_options",
+      "master_sha256": "2cc73f5ce0a79fd93c12741163659f9fa7d14140d7c02106e234b7d80dede181",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr03_buttons__journey_options.png",
+          "sha256": "9df5662439cff2103ea4c3312eeafade21e27dd9c0247df8d4c1c86834cfb862",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr03_buttons__journey_options__large.png",
+          "sha256": "46fa898426897e7a4e63b96adaeaecaec342fa78f92d5d0468d9017f4b778ef6",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr03_buttons__journey_options.png",
+        "build": "build/line185/screens/dr03_buttons__journey_options.png",
+        "comparison": "build/line185/comparisons/dr03_buttons__journey_options__master_left_build_right.png",
+        "different_pixels": 2963102,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.8215229951980126,
+        "maximum_channel_difference": 211.0,
+        "mean_squared_channel_difference": 438.05362602721493,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Build fixture is Stage1 Salam exchange; master Stage4 Faith & Values. Sample state differs.",
+        "Native Timeline/Report/navigation glyphs, separator insets, card row heights and bottom-nav placement differ. Continue Journey retains normal main-button geometry.",
+        "Sara name uses Big line24, subline Helper13, stage Label11. Small text has the retained minimum400 weight."
+      ],
+      "classifications": [
+        "sample_state",
+        "retained_native_navigation",
+        "job_style_override",
+        "native_layout_difference"
+      ],
+      "maximum_text_observation": "Name, stage, metadata, all option rows and Continue Journey are visible. Original PNG has navigation icon pixels at y2581\u20132632; navigation was not judged from the compressed overview. No clipped text observed.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr04_buttons__request_card_open",
+      "master_sha256": "4a9d8f044cdab19a0b69664a006d1eb9319b4f5bdc1068d16a515fc70ff99850",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr04_buttons__request_card_open.png",
+          "sha256": "e06d840c0e3357cfeb64cf1ba5b271bb354d55a884b230aa330015e819d743e0",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr04_buttons__request_card_open__large.png",
+          "sha256": "02421ee5b46cb51e4d31f251c6f3ca92d2182ac55ccc7079bd4845489bc6d4b2",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr04_buttons__request_card_open.png",
+        "build": "build/line185/screens/dr04_buttons__request_card_open.png",
+        "comparison": "build/line185/comparisons/dr04_buttons__request_card_open__master_left_build_right.png",
+        "different_pixels": 2700511,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.7487193776269533,
+        "maximum_channel_difference": 211.0,
+        "mean_squared_channel_difference": 431.13008020871456,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Request status is Journey request instead of master Suggested by Amira\u2019s Guardian; sample fixture differs.",
+        "Request name uses Small title20 (master larger name); the request-list card-title job is distinct from Q259 full-page card headlines. Under-name text and card actions use13.",
+        "Fixed and re-inspected: View profile, Decline and Accept request now have shared button fill, gold70 edge and Card shadow. Decline remains Ink#2B2420 and Accept remains Gold#845F24, matching exact master label inks.",
+        "Remaining chrome difference is rule-governed: the shared default gold70 edge appears on Decline as well as other actions, while the master Decline has a softer edge. Native card height, action spacing, glyphs and text weight differ. No full pixel MATCH is claimed."
+      ],
+      "classifications": [
+        "sample_state",
+        "job_style_override",
+        "answered_Q257_button_edges_shadow",
+        "native_layout_difference",
+        "fixed_source_defect"
+      ],
+      "maximum_text_observation": "Refreshed maximum original PNG inspected after fix: identity stacks, three action pills are visible with fill/edges/shadow and all labels fit without clipping. Guarded source callbacks, semantics keys and haptic wrappers remain in the read source.",
+      "full_pixel_match": false,
+      "recapture_reviewed_after_fix": true
+    },
+    {
+      "page": "dr05_error__offline",
+      "master_sha256": "c02c867bf0eeeca216358b79325b016c0e1c52d8fed636f5cb3e57bdf13fe4b1",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr05_error__offline.png",
+          "sha256": "cee4b1558c4c1f42bd0eb44168171e3a40498281cbd1c375769e7a84f3b2f9f3",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr05_error__offline__large.png",
+          "sha256": "fa87ed861f21a3b16f9e8752dc508063f3d8405fa1c1c4113b0b8d2e91dc9c29",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr05_error__offline.png",
+        "build": "build/line185/screens/dr05_error__offline.png",
+        "comparison": "build/line185/comparisons/dr05_error__offline__master_left_build_right.png",
+        "different_pixels": 3431692,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.9514400416985506,
+        "maximum_channel_difference": 211.0,
+        "mean_squared_channel_difference": 623.2309401720065,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "WHAT YOU CAN TRY is Grey11; current master original is also exactly #6E6257 (earlier prose described gold).",
+        "Reference is Helper13 and reads REFERENCE: ZS-48213 rather than the master reference fixture; retry12s versus13s and no prototype Demo link.",
+        "Native logo treatment, connection glyph, help-row wrapping and vertical distribution differ. Main Try again is visibly active rather than muted."
+      ],
+      "classifications": [
+        "answered_Q255_Q257",
+        "sample_state",
+        "retained_native_content",
+        "native_layout_difference"
+      ],
+      "maximum_text_observation": "Title/subline and help rows wrap; Try again, Contact support and reference all remain visible. No clipped text observed.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr06_text__compatibility_page1",
+      "master_sha256": "a2934fa72cca35ad16e6ec5edf874cc08929b91fd7e3ec274c0a50c36cad7111",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr06_text__compatibility_page1.png",
+          "sha256": "567a91d31715560c44a95893d8b0df4d655af52635bbae65dab05409ebcb69dc",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr06_text__compatibility_page1__large.png",
+          "sha256": "8d5f10bc6c8d15e67e8be83b3657d20ba30dbc17b4499479cb4c9708f95d46c7",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr06_text__compatibility_page1.png",
+        "build": "build/line185/screens/dr06_text__compatibility_page1.png",
+        "comparison": "build/line185/comparisons/dr06_text__compatibility_page1__master_left_build_right.png",
+        "different_pixels": 3456714,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.9583774162424726,
+        "maximum_channel_difference": 211.0,
+        "mean_squared_channel_difference": 930.4884189484424,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "OVERALL COMPATIBILITY is Gold #845F24 by answered role/status rule; current master pixels are Grey #6E6257. This is an explicit answer-governed difference.",
+        "You and Sara uses Big line24; main/secondary Guardian rows and summary values use14/13. Native token strokes, inner corners, text weight and vertical distribution differ.",
+        "Dots only are present; there are no pager arrows."
+      ],
+      "classifications": [
+        "answered_Q255_Q257",
+        "job_style_override",
+        "native_layout_difference"
+      ],
+      "maximum_text_observation": "Guardian rows and strongest-area rows remain visible. Long area labels wrap alongside Strong pills without overlap or clipping in the observed frame.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr07_text__settings",
+      "master_sha256": "4ab901beaa2bf66c56c4fc9e74b595ef702afe964c11adcf9f3a658681f78781",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr07_text__settings.png",
+          "sha256": "3071b3c69a510ce2139ec4001c671c82930b4e0ac18851a09f9dad028cda4c3d",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr07_text__settings__large.png",
+          "sha256": "68c3aa8f3cecdfb7a7e8370f242671c9ab1b7066316fa81883e688408027a505",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr07_text__settings.png",
+        "build": "build/line185/screens/dr07_text__settings.png",
+        "comparison": "build/line185/comparisons/dr07_text__settings__master_left_build_right.png",
+        "different_pixels": 3499850,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.9703369154162647,
+        "maximum_channel_difference": 210.0,
+        "mean_squared_channel_difference": 650.3718750346563,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Summary labels and values are13 (master summary values14 allowed by Q255/Q257).",
+        "Native cards use current floating-card corner/token jobs; row spacing, separators, shadow strength and end positions differ from master. Section labels remain Grey11."
+      ],
+      "classifications": [
+        "answered_Q255_Q257",
+        "job_style_override",
+        "native_layout_difference"
+      ],
+      "maximum_text_observation": "Sign-in & security wraps and account/privacy rows expand. Notifications & Haptics begins at the bottom; its rows continue below the capture. No clipped visible row text, but this still alone does not prove offscreen reachability.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr08_tabs__journey_requests",
+      "master_sha256": "13d598f577e2ee56f1b41bad9af732c1604eb6cb42b7111ea1a61420a2d67180",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr08_tabs__journey_requests.png",
+          "sha256": "4739ac932b10ba40ba85ba938d91e0500b3b1fe4eb6b3d05a447e5053f765b09",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr08_tabs__journey_requests__large.png",
+          "sha256": "5a27d3e468a05b0263c32ad6dfcd0d6f596c852a0891e841058e7e81719c18e3",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr08_tabs__journey_requests.png",
+        "build": "build/line185/screens/dr08_tabs__journey_requests.png",
+        "comparison": "build/line185/comparisons/dr08_tabs__journey_requests__master_left_build_right.png",
+        "different_pixels": 2655050,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.7361152698761243,
+        "maximum_channel_difference": 211.0,
+        "mean_squared_channel_difference": 266.3460248444622,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Tabs are shared42/text13 and selected Received is ivory/gold-edge, unselected tabs Grey. Native row starts/spacings differ slightly.",
+        "Collapsed request name is Small title20 and native status is Journey request versus the master suggestion fixture. Native nav glyphs are retained."
+      ],
+      "classifications": [
+        "sample_state",
+        "job_style_override",
+        "retained_native_navigation",
+        "native_layout_difference"
+      ],
+      "maximum_text_observation": "The identity changes from a row into a stacked layout, with all labels and navigation visible. No clipped text observed.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr09_tabs__guardian_circle",
+      "master_sha256": "a7caf9d1f4256f4be3fac79a8bc4bdbda5af427ec2e3e524d79262bd71143387",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr09_tabs__guardian_circle.png",
+          "sha256": "835e1543d4ddae9b8ae8a2f703a9e152c969d67632a77d2d20eec4a35a388553",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr09_tabs__guardian_circle__large.png",
+          "sha256": "5d89031c4c8e10545ff50d91c938f43fef03a1e4193a0d05b49972d331557126",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr09_tabs__guardian_circle.png",
+        "build": "build/line185/screens/dr09_tabs__guardian_circle.png",
+        "comparison": "build/line185/comparisons/dr09_tabs__guardian_circle__master_left_build_right.png",
+        "different_pixels": 2658434,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.7370534872630891,
+        "maximum_channel_difference": 211.0,
+        "mean_squared_channel_difference": 731.7184728183119,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Native fixture shows two messages and12 OCT; master shows five, topic tags, a Past3 badge, Today and an unread marker. These sample-state elements are absent from this capture.",
+        "Chat uses14, under-name helper13, time detail12, tabs13. Native composer, send glyph and bubble spacing differ.",
+        "Current master UNREAD MESSAGES pixels are Grey; answered status exception allows Gold. That marker is not present in the captured build fixture, so no visual match is claimed for it."
+      ],
+      "classifications": [
+        "sample_state",
+        "job_style_override",
+        "native_layout_difference",
+        "unobserved_unread_state"
+      ],
+      "maximum_text_observation": "Visible bubbles, sender name and composer remain readable; incoming bubble widens and text wraps. No clipped text observed in the captured frame.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr10_filters__show_profiles",
+      "master_sha256": "d0a1481d140f333dfc2fd47c14cfb57c1f0aee3c38352409813ef5a6eee459f6",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr10_filters__show_profiles.png",
+          "sha256": "0ccaedacca63e197b8cb25f101675ffb3cc5476960591a7585038735e18a8ccc",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr10_filters__show_profiles__large.png",
+          "sha256": "00afb0a7cb7c8423351c3145608e1b2cdbb72221df89e4ffc0acf48df2cfa092",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr10_filters__show_profiles.png",
+        "build": "build/line185/screens/dr10_filters__show_profiles.png",
+        "comparison": "build/line185/comparisons/dr10_filters__show_profiles__master_left_build_right.png",
+        "different_pixels": 3049922,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.8455939270940768,
+        "maximum_channel_difference": 211.0,
+        "mean_squared_channel_difference": 280.38888479943665,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Age is Title28/light per answered Q259; ANY AGE (18+) is Gold by answer although master pixels are Grey.",
+        "Preference link uses dark Gold #5C4319 through measured contrast fallback. Native switch chrome/shadow and small spacing differ.",
+        "Four dot indicators and one Show profiles action are present; no pager arrows."
+      ],
+      "classifications": [
+        "answered_Q259",
+        "answered_Q255_Q257",
+        "measured_contrast_fallback",
+        "native_layout_difference"
+      ],
+      "maximum_text_observation": "Age switches stack vertically and preference link wraps; Show profiles remains visible. No overlap or clipped text observed.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr11_what_guardians_can_do",
+      "master_sha256": "d1ed7237e944b8a99dd77662f3c6e5c7700c90588215bffe5c0c980dbca14765",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr11_what_guardians_can_do.png",
+          "sha256": "a4c57098d38526d55924a38b3252ff203538dfda77e1f5ba1fd077a9562deb13",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr11_what_guardians_can_do__large.png",
+          "sha256": "4fcefb439f9504b58bb381d9b0122baf67a30800c0b8d761d47564d6b3e5dac7",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr11_what_guardians_can_do.png",
+        "build": "build/line185/screens/dr11_what_guardians_can_do.png",
+        "comparison": "build/line185/comparisons/dr11_what_guardians_can_do__master_left_build_right.png",
+        "different_pixels": 3506540,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.9721917246121259,
+        "maximum_channel_difference": 210.0,
+        "mean_squared_channel_difference": 720.1508910154041,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Your Main Guardian is Title28/light following answered Q259 (34 was retired before this final capture).",
+        "Four indicators are present. Body rows use Main14 Ink through ZyraText.mainText(); current master rows are Grey. Native card surface/corner/separator spacing differs.",
+        "One Manage your Guardians action remains and there are no pager arrows."
+      ],
+      "classifications": [
+        "answered_Q259",
+        "job_style_override",
+        "native_layout_difference"
+      ],
+      "maximum_text_observation": "Page title and inner title wrap; all four explanatory rows and Manage your Guardians are visible without clipping.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr12_sheet__confirm_hide",
+      "master_sha256": "49311b3ace2c129aa357a28087fd3101baa41fd22023d4c40692e79c89728ba4",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr12_sheet__confirm_hide.png",
+          "sha256": "b4c0ef50ed5fd2d0262fbba669b500014c8f8497e72e771b64d21ff430fce985",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr12_sheet__confirm_hide__large.png",
+          "sha256": "1b78e8a4f26eae09fbd4040291a40e5d0141032a3930c6bfb92346620d41942d",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr12_sheet__confirm_hide.png",
+        "build": "build/line185/screens/dr12_sheet__confirm_hide.png",
+        "comparison": "build/line185/comparisons/dr12_sheet__confirm_hide__master_left_build_right.png",
+        "different_pixels": 2500053,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.6931421964933293,
+        "maximum_channel_difference": 212.0,
+        "mean_squared_channel_difference": 549.5574563191049,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Build backdrop has three profile indicators versus master four and uses the current native profile card state.",
+        "Hide sheet title20/light and explanation13/Grey; text wraps differently and sheet top differs. One red-outline52/14 Hide profile followed by quiet Keep profile is present.",
+        "Original-pixel measurement confirms red #AC453E border spans y2370\u20132525 in both normal and maximum captures, exactly156px=52pt."
+      ],
+      "classifications": [
+        "sample_state",
+        "job_style_override",
+        "native_layout_difference"
+      ],
+      "maximum_text_observation": "Explanation grows to four lines. Hide profile and Keep profile remain visible. No clipped active-sheet text observed.",
+      "full_pixel_match": false
+    },
+    {
+      "page": "dr13_sheet__requests_full",
+      "master_sha256": "61750448a9bc5c61bc437170419dea9ed6dafcbcdaa23511ef52bf97258367e8",
+      "master_manually_viewed_as_original_single_image": true,
+      "captures": [
+        {
+          "path": "build/line185/screens/dr13_sheet__requests_full.png",
+          "sha256": "c2661eeb711129f79d51380935c689f1a27164a9b5ea27bdc4d8a1a21a74a6fd",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.0,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            101.59996
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        },
+        {
+          "path": "build/line185/screens/dr13_sheet__requests_full__large.png",
+          "sha256": "2374f05bc2d3b4f0d8633c8e1ce22a7905cc1353dde87af45ca91d8b52f28baa",
+          "pixel_size": [
+            1290,
+            2796
+          ],
+          "scale": 1.3529411764705883,
+          "manually_viewed_as_original_single_image": true,
+          "header_baselines_pt": [
+            110.98818
+          ],
+          "reported_text_audit_failures": [],
+          "reported_max_line_overflows": []
+        }
+      ],
+      "exact_pixel_comparison": {
+        "master": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr13_sheet__requests_full.png",
+        "build": "build/line185/screens/dr13_sheet__requests_full.png",
+        "comparison": "build/line185/comparisons/dr13_sheet__requests_full__master_left_build_right.png",
+        "different_pixels": 2600944,
+        "pixel_count": 3606840,
+        "different_pixel_fraction": 0.7211143272227213,
+        "maximum_channel_difference": 211.0,
+        "mean_squared_channel_difference": 738.0949633890053,
+        "pixel_result": "DIFFERENT",
+        "threshold": "exact pixels; no tolerance changed"
+      },
+      "scoped_result": "PASS_INSPECTED_GEOMETRY_WITH_DOCUMENTED_DIFFERENCES",
+      "normal_differences": [
+        "Build requests-full guard opens over Profiles; master is over Journey requests Sent. Native caller/guard is retained, not recreated for the image.",
+        "Icon shape, text wrapping, sheet top and Card shadow differ. Title20/light, helper13 and one52/14 See sent requests plus quiet Not now are present.",
+        "Basic Requests full ending is outside this comparison and remains held under Q257(5)."
+      ],
+      "classifications": [
+        "retained_native_caller",
+        "retained_capacity_guard",
+        "job_style_override",
+        "native_layout_difference",
+        "held_basic_variant"
+      ],
+      "maximum_text_observation": "Title and three-line explanation plus both ending actions remain visible without clipping.",
+      "full_pixel_match": false
+    }
+  ],
+  "locked_inputs": [
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_APP_WIDE.md",
+      "sha256": "9618a9924337312332879a94acebe6387b107bc7cc2cac27f63d60bf3f3e5d8e"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/RECORD/DESIGN_RULES_SPEC_CURRENT_VERSION_V3.md",
+      "sha256": "400cfc54e96fa22fa1dd1308da66bde2aa8d7fbb08c699b20a2d4151d23cd92f"
+    }
+  ],
+  "golden_scope": "No golden approval or refresh is part of this review. Owner is investigating Q260 old Mac goldens separately; no conclusion on them is made here.",
+  "open_source_defects_in_inspected_scope": []
+}

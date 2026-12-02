@@ -1,0 +1,14 @@
+[
+  {
+    "step": "analyze",
+    "exit": 0,
+    "log": "build/line185_analyze_FROZEN_FINAL.log",
+    "finished_at": "2026-12-02T00:27:08.405543+00:00"
+  },
+  {
+    "step": "focused342",
+    "exit": 1,
+    "log": "build/line185_focused_FROZEN_FINAL.log",
+    "finished_at": "2026-12-02T00:36:37.267497+00:00"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "path": "test/line156_shared_style_test.dart",
+  "pixel_assertion_region_byte_identical_to_HEAD": true,
+  "current_pixel_region_sha256": "2a94c535d1c3fbc202c12915bca493210f6491ee995d01d6385de361ce7e5190",
+  "baseline_pixel_region_sha256": "2a94c535d1c3fbc202c12915bca493210f6491ee995d01d6385de361ce7e5190",
+  "current_full_file_sha256": "3410ac8f8db6a526c27f40dbb774ccdea523edbb9334218bfd74c910c8cae3fd",
+  "edge_pixel_tolerance": 2,
+  "interior_pixel_tolerance": 1,
+  "test_fixture_size": [
+    300,
+    52
+  ],
+  "statement": "Agent made no post-batch edits to this file. Earlier approved token assertions .7/.35 remain. Pixel samples, expected blend equation and tolerances are unchanged."
+}
