@@ -1,0 +1,884 @@
+{
+  "cases": [
+    {
+      "file": "SOURCE/test/timeline_introductions_truth_test.dart",
+      "name": "Guardian Circle send preserves newer draft typed while pending",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/timeline_introductions_truth_test.dart",
+      "name": "failed Timeline never claims there is no story and retries to empty truth",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/timeline_introductions_truth_test.dart",
+      "name": "failed introductions load shows retry rather than empty and recovers",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/timeline_introductions_truth_test.dart",
+      "name": "failed introductions refresh retains confirmed rows and attribution",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/timeline_introductions_truth_test.dart",
+      "name": "signed-out Timeline and introduction reads are unavailable",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/timeline_introductions_truth_test.dart",
+      "name": "throwing Timeline load exits its spinner with a retry",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "name": "Guardian Settings Haptics remains reachable at Size(375.0, 667.0) with Larger Text and no developer doors",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "name": "Guardian Settings Haptics remains reachable at Size(430.0, 932.0) with Larger Text and no developer doors",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "name": "Seeker Settings Haptics remains reachable at Size(375.0, 667.0) with Larger Text and no developer doors",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "name": "Seeker Settings Haptics remains reachable at Size(430.0, 932.0) with Larger Text and no developer doors",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "name": "member Haptics retains stop order and dispatches the selected value",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "name": "member Haptics touch geometry and actions survive rail removal",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "name": "production routes reject every retired developer door",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "name": "removed doors leave no eye hit target or developer semantics",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "name": "retired Actions selection exposes no icon, marker or semantics",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "name": "retired Gold selection cannot produce a rail marker or eye",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "ABA closes an open route and refuses stale actions",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "ABA refuses a captured stale launcher callback",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Back and Next replay visited profiles within the deck",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Basic accepted request reserves its place; readiness is mutual and deliberate",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Basic draft-guardian-hassan has view but no chat including forged local writes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Basic draft-guardian-yusuf has view but no chat including forged local writes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Basic upgrade Apple preview notice leaves plan visible",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Browse Back respects one and two profile filtered decks",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Browse Back retained callback cannot move two profiles in one frame",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Browse filters Apply, Back and Clear preserve public sample boundaries",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Browse is view-only; requests are deliberate, not automatic likes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Browse shares current navigation, full fake names and offline photos",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Browse swipes move exactly one eligible profile",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Connections shows only the current Journey; activity belongs to My ZYRA",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Current bounded invitation double taps use only current delegates",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Current photo cycling leaves inline invitation state untouched",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Current photo taps cycle the filtered Browse without expanding at reduce=false",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Current photo taps cycle the filtered Browse without expanding at reduce=true",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Current vertical pulls remain in bounded Browse without expanding",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Founder Add a Guardian retains its code page through rotation",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Guardian Seekers ignores optional Gold and keeps the local roster",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Guardian gate and all eight stages remain meaningful",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Guardian permission choices stay linked and chat needs view",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Guardian plus reuses the Code page while Guardian-role invitations stay held and Circle stays working",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Guardian role has no Seeker request or acceptance actions",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Hide preserves request counts and item attention while My ZYRA clears its tab badge",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Introductions accessible custom Back returns to My ZYRA with its captured Back return",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Introductions accessible dismiss returns to My ZYRA with its captured Back return",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Introductions accessible system Back returns to My ZYRA with its captured Back return",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Journey title and locked empty state remain nav-safe 1.0",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Journey title and locked empty state remain nav-safe 1.4",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Journey title and locked empty state remain nav-safe 2.0",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Next after Back replays the viewed profile before new profiles",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Requests Sent profile Back returns one level with its selected tab reduce=false",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Requests Sent profile Back returns one level with its selected tab reduce=true",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Requests downward scroll below the reading origin does not close reduce=false",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Requests downward scroll below the reading origin does not close reduce=true",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Requests has three swipe pages and Introductions has Received/Past separately compact200 reduce=false",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Requests has three swipe pages and Introductions has Received/Past separately compact200 reduce=true",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Requests has three swipe pages and Introductions has Received/Past separately standard reduce=false",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Requests has three swipe pages and Introductions has Received/Past separately standard reduce=true",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Retained Current photo tap cannot affect a changed invitation or route",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "Salam comes first and both compatibility choices are required",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "account generation closes an open route and refuses stale actions",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "account generation refuses a captured stale launcher callback",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "actions expose labelled current-app targets and tokens",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "applying and clearing filters retains seen Browse profiles",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "blocked active Journey retains capacity but has redacted safe End action",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "blocked received request keeps its record but hides identity",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "blocked sent request keeps its record but hides identity",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "busy launcher cannot open its draft",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "cancellation and decline do not create a Journey",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "compact 200% Browse identity clears neutral controls",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "compact 320\u00d7568 at scale 1.0 stays scroll reachable",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "compact 320\u00d7568 at scale 1.4 stays scroll reachable",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "compact 320\u00d7568 at scale 2.0 stays scroll reachable",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "concept_sign_out turns off the entire concept from a nested page",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "covered concept cannot act behind a newer real route",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "current Portrait survives tabs and local reset without global preference writes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "direct stale-generation route refuses even authorized account",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "draft_close turns off the entire concept from a nested page",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "fictional block excludes Browse but retains ended archive without stale writes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "fictional hide excludes Browse but retains ended archive without stale writes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "fresh Back is disabled and never exposes an unviewed profile",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "fresh inactive Requests card actions cannot act behind another tab",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "fresh whole-app real-font candidates are not approval_compact140_final",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "fresh whole-app real-font candidates are not approval_compact200_final",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "fresh whole-app real-font candidates are not approval_standard_final",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "hidden controls keep one animation dropdown and no Browse designs",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "local notification dispatcher routes requests to My ZYRA and focus to Journey",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "local reset clears seen Browse profiles without sending",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "locked card addressed options keep both Journeys read-only compact140",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "locked card addressed options keep both Journeys read-only compact200",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "locked card addressed options keep both Journeys read-only standard",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "locked card compatibility follows both reveal choices without computing a score",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "locked card dismissed compatibility handlers refuse after role ABA and preserve a fresh addressed page",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "locked card dismissed guardians handlers refuse after role ABA and preserve a fresh addressed page",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "locked card open compatibility inline options refuse revoked authorization intent",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "locked card open guardians inline options refuse revoked authorization intent",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "onBeforeOpen account drift refuses route construction",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "ordinary launcher is absent and direct ordinary route refuses",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "own Profile Preview has visible and accessible Back; Ended archive lives only in My ZYRA",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "pending sign-out closes the concept and captured actions refuse",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "pending-open authorization ABA does not readmit lazy route",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "preview exposes no Pause; End stays deliberate, retains history and reset is draft-only",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "protected launcher opens and Close returns to current app",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "received requests follow the same mutual preparation",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "removing the actual Main Guardian revokes all local linked context and stale loaders",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "retained Close cannot pop a newer route or act after disposal",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "retained filter slider cannot write after an editing-session ABA",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "revocation closes an open route and refuses stale actions",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "revocation refuses a captured stale launcher callback",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "sent invitation stays in Browse after each other eligible profile is seen",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "shared account widgets and My ZYRA keep sample destinations local",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "simplified My ZYRA is one guarded information page compact140",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "simplified My ZYRA is one guarded information page compact200",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "simplified My ZYRA is one guarded information page standard",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "simplified My ZYRA retained navigation refuses account generation",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "simplified My ZYRA retained navigation refuses page ABA",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "simplified My ZYRA retained navigation refuses role ABA",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "stale Guardian grants refuse after end",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "stale Guardian grants refuse after navigation",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "stale Guardian grants refuse after stage progress",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "stale request segments and single-page Dashboard routes refuse navigation ABA",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "system Back first leaves a local page, not the concept route",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "the admitted Guardian invite confirmation cancels only Omar",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "whole-app portraitCard compact140 neutral Browse keeps decisions deliberate",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "whole-app portraitCard compact200 neutral Browse keeps decisions deliberate",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "whole-app portraitCard standard neutral Browse keeps decisions deliberate",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "name": "whole-app preview performs no HTTP or real member/preference changes",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/app_gold_preview_visual_test.dart",
+      "name": "guardian_dashboard ignores retired Gold selection with real fonts compact140",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/app_gold_preview_visual_test.dart",
+      "name": "guardian_dashboard ignores retired Gold selection with real fonts standard",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/app_gold_preview_visual_test.dart",
+      "name": "guardian_settings ignores retired Gold selection with real fonts compact140",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/app_gold_preview_visual_test.dart",
+      "name": "guardian_settings ignores retired Gold selection with real fonts standard",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/app_gold_preview_visual_test.dart",
+      "name": "seeker_dashboard ignores retired Gold selection with real fonts compact140",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/app_gold_preview_visual_test.dart",
+      "name": "seeker_dashboard ignores retired Gold selection with real fonts standard",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/app_gold_preview_visual_test.dart",
+      "name": "seeker_settings ignores retired Gold selection with real fonts compact140",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/app_gold_preview_visual_test.dart",
+      "name": "seeker_settings ignores retired Gold selection with real fonts standard",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/compatibility_plus_demo_visual_test.dart",
+      "name": "small-text-130 Plus control and result remain readable",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/compatibility_plus_demo_visual_test.dart",
+      "name": "standard Plus control and result remain readable",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "name": "Luma role-choice cards candidate-only review",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "name": "Luma welcome and Guided Paths selected motion stills",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "name": "continuous Luma flow real-font compact_140",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "name": "continuous Luma flow real-font standard",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "name": "main splash lockup compact",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "name": "main splash lockup standard",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "name": "provider entry real-font defaults exclude developer account selectors",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "name": "role-choice guidedPaths compact_140",
+      "outcome": "success",
+      "skipped": false
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "name": "role-choice guidedPaths standard",
+      "outcome": "success",
+      "skipped": false
+    }
+  ],
+  "passed": 145,
+  "failed": 0,
+  "skipped": 0,
+  "hidden_event_count": 16,
+  "hidden_event_types": "loading/setUpAll/tearDownAll, excluded from test-case totals",
+  "jsonl_sha256": "eed64804e0dcf9df980d47a78a51e1219319656c0c440dc07caa2479edb57d84",
+  "stderr_bytes": 0,
+  "runtime_ms": 29595,
+  "command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json <six scoped executable test files>",
+  "capture_flags_enabled": false
+}

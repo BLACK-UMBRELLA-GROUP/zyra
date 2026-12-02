@@ -1,0 +1,309 @@
+{
+  "helpers": [
+    {
+      "path": "SOURCE/test/support/queue44_signup_flow_driver.dart",
+      "sha256": "dd422cf23537824452c9c50603706884c485ed79c160197b7649fa9f6c3290ca",
+      "lines": 227,
+      "direct_importers": [
+        "SOURCE/test/deferred_onboarding_preview_safety_old_app_test.dart",
+        "SOURCE/test/deferred_onboarding_preview_safety_test.dart",
+        "SOURCE/test/dev_signup_process_test.dart",
+        "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+        "SOURCE/test/initial_identity_check_screen_test.dart",
+        "SOURCE/test/onboarding_cta_coverage_test.dart",
+        "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+        "SOURCE/test/onboarding_progress_consistency_test.dart",
+        "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+        "SOURCE/test/signup_first_photo_flow_test.dart",
+        "SOURCE/test/signup_membership_choice_test.dart",
+        "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart",
+        "SOURCE/test/visual/signup_capture_support.dart",
+        "SOURCE/test/visual/signup_first_photo_visual_test.dart",
+        "SOURCE/test/wali_onboarding_gender_test.dart"
+      ],
+      "direct_importer_count": 15,
+      "public_apis": {
+        "advanceSignupQuestionFromCode": {
+          "usage_files": [
+            "SOURCE/test/dev_signup_process_test.dart",
+            "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+            "SOURCE/test/onboarding_cta_coverage_test.dart",
+            "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+            "SOURCE/test/onboarding_progress_consistency_test.dart",
+            "SOURCE/test/signup_first_photo_flow_test.dart",
+            "SOURCE/test/signup_membership_choice_test.dart",
+            "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart",
+            "SOURCE/test/visual/signup_capture_support.dart",
+            "SOURCE/test/visual/signup_first_photo_visual_test.dart",
+            "SOURCE/test/wali_onboarding_gender_test.dart"
+          ]
+        },
+        "verifiedIdentityFixtureCallback": {
+          "usage_files": [
+            "SOURCE/test/dev_signup_process_test.dart"
+          ]
+        },
+        "verifyIdentityFromCode": {
+          "usage_files": [
+            "SOURCE/test/dev_signup_process_test.dart",
+            "SOURCE/test/initial_identity_check_screen_test.dart",
+            "SOURCE/test/onboarding_cta_coverage_test.dart",
+            "SOURCE/test/visual/signup_capture_support.dart"
+          ]
+        },
+        "deferredOnboardingContinueFixtureCallback": {
+          "usage_files": [
+            "SOURCE/test/deferred_onboarding_preview_safety_old_app_test.dart",
+            "SOURCE/test/deferred_onboarding_preview_safety_test.dart",
+            "SOURCE/test/onboarding_stage_handoff_owner_test.dart"
+          ]
+        }
+      },
+      "test_declarations": 0,
+      "classification": {
+        "advanceSignupQuestionFromCode": "MIXED: private photo fixture drives OnboardingFlow/WaliOnboardingFlow plus old first-photo card; shared OnboardingScaffold Continue and choice callbacks prove real questions, APIs inseparable",
+        "deferredOnboardingContinueFixtureCallback": "MIXED: old R03 stage/category/consent and R06 transition/private boundary branches share function with shared OnboardingScaffold Continue; current T02 original+old sibling and T09 callers retain exact API",
+        "verifiedIdentityFixtureCallback": "PLANNED: InitialIdentityCheckScreen is declared in lib/dev/zyra_planned_identity_verification_screen.dart:84 and imported from current library",
+        "verifyIdentityFromCode": "PLANNED: invokes verifiedIdentityFixtureCallback and retains identity absence proof"
+      },
+      "disposition": "LEFT WHOLE - INSEPARABLE MIXED EXPORTS; no OLD ONLY export; old imports stay under rules3-4. Private _installPhotoFixture/_photo/_pixel/_fixtureEntry belong to mixed public advance function."
+    },
+    {
+      "path": "SOURCE/test/support/zyra_rendered_text_contrast.dart",
+      "sha256": "ca7025b3a6ae8777596d8f6abe39492e9f5537865ac7b3d3b2a563805db5ad6a",
+      "lines": 1790,
+      "direct_importers": [
+        "SOURCE/test/line139_underlined_text_audit_test.dart",
+        "SOURCE/test/line147_family_introduction_test.dart",
+        "SOURCE/test/line147_q227_test.dart",
+        "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+        "SOURCE/test/visual/line134_privacy_security_capture_test.dart",
+        "SOURCE/test/visual/line136_membership_capture_test.dart",
+        "SOURCE/test/visual/line137_help_support_capture_test.dart",
+        "SOURCE/test/visual/line138_pause_private_capture_test.dart",
+        "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+        "SOURCE/test/visual/line140_profile_small_pages_capture_test.dart",
+        "SOURCE/test/visual/line142_offers_preview_test.dart",
+        "SOURCE/test/visual/line146_limits_capture_test.dart",
+        "SOURCE/test/visual/line148_account_recovery_capture_test.dart",
+        "SOURCE/test/visual/line148_lock50_rebase_proof_test.dart",
+        "SOURCE/test/visual/line149_legal_reader_capture_test.dart",
+        "SOURCE/test/visual/line151_phone_batch_capture_test.dart",
+        "SOURCE/test/visual/line151_store_capture_test.dart",
+        "SOURCE/test/visual/line156_text_audit.dart",
+        "SOURCE/test/visual/line185_design_rules_capture_test.dart",
+        "SOURCE/test/visual/line186_preferences_edit_test.dart",
+        "SOURCE/test/zyra_developer_panel_entry_test.dart",
+        "SOURCE/test/zyra_photo_text_fade_test.dart",
+        "SOURCE/test/zyra_rendered_text_audit_controls_test.dart"
+      ],
+      "direct_importer_count": 23,
+      "public_apis": {
+        "ZyraRenderedTextAudit": {
+          "usage_files": [
+            "SOURCE/test/zyra_rendered_text_audit_controls_test.dart"
+          ]
+        },
+        "auditZyraRenderedText": {
+          "usage_files": [
+            "SOURCE/test/line139_underlined_text_audit_test.dart",
+            "SOURCE/test/line147_family_introduction_test.dart",
+            "SOURCE/test/line147_q227_test.dart",
+            "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+            "SOURCE/test/visual/line134_privacy_security_capture_test.dart",
+            "SOURCE/test/visual/line136_membership_capture_test.dart",
+            "SOURCE/test/visual/line137_help_support_capture_test.dart",
+            "SOURCE/test/visual/line138_pause_private_capture_test.dart",
+            "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+            "SOURCE/test/visual/line140_profile_small_pages_capture_test.dart",
+            "SOURCE/test/visual/line142_offers_preview_test.dart",
+            "SOURCE/test/visual/line146_limits_capture_test.dart",
+            "SOURCE/test/visual/line148_account_recovery_capture_test.dart",
+            "SOURCE/test/visual/line148_lock50_rebase_proof_test.dart",
+            "SOURCE/test/visual/line149_legal_reader_capture_test.dart",
+            "SOURCE/test/visual/line151_phone_batch_capture_test.dart",
+            "SOURCE/test/visual/line151_store_capture_test.dart",
+            "SOURCE/test/visual/line156_text_audit.dart",
+            "SOURCE/test/visual/line185_design_rules_capture_test.dart",
+            "SOURCE/test/visual/line186_preferences_edit_test.dart",
+            "SOURCE/test/zyra_developer_panel_entry_test.dart",
+            "SOURCE/test/zyra_photo_text_fade_test.dart",
+            "SOURCE/test/zyra_rendered_text_audit_controls_test.dart"
+          ]
+        }
+      },
+      "test_declarations": 0,
+      "classification": {
+        "ZyraRenderedTextAudit": "PLANNED/SHARED result and cache representation",
+        "auditZyraRenderedText": "MIXED SHARED: calls private _audit raster walk for every caller, containing ZyraFadeEdges maskFor handling"
+      },
+      "disposition": "LEFT WHOLE - INSEPARABLE MIXED EXPORT; ZyraFadeEdges import solely in private _audit.maskFor ancestor recognition. Preserve direct ShaderMask restriction, top/bottom geometry, mask exemptions, 255/0 transmission and all contrast thresholds.",
+      "fade_locations": {
+        "import": 14,
+        "private_audit": 1079,
+        "mask_for": 1103,
+        "old_type": 1109,
+        "ancestor_recognition": 1114,
+        "mask_geometry": 1120,
+        "exemption": 1338,
+        "transmission_guard": 1458
+      }
+    }
+  ],
+  "unchanged_importer_identity": [
+    {
+      "file": "SOURCE/test/deferred_onboarding_preview_safety_old_app_test.dart",
+      "sha256": "208349972e436fb04a752f7a3220561fa75b764ab6b26b81ec4abaa3d1d77cd5"
+    },
+    {
+      "file": "SOURCE/test/deferred_onboarding_preview_safety_test.dart",
+      "sha256": "584e1cc2b184aedb059313ab0c058e052d3d55d0e0956fc8f6888c40392c003a"
+    },
+    {
+      "file": "SOURCE/test/dev_signup_process_test.dart",
+      "sha256": "bfb1ede9a40f9ce70a1b9c6af8d4c80dad2a5e79b9d11ea847f83807b36fba80"
+    },
+    {
+      "file": "SOURCE/test/guardian_signup_first_photo_flow_test.dart",
+      "sha256": "e54e51e135bd99b14defae13d76f8e78e7f452ac4dbdca4c05c4dad9b54e97ce"
+    },
+    {
+      "file": "SOURCE/test/initial_identity_check_screen_test.dart",
+      "sha256": "9bd1def54beb612d496c151d5fb17644841d200cf0481825e0754ac3f54db462"
+    },
+    {
+      "file": "SOURCE/test/onboarding_cta_coverage_test.dart",
+      "sha256": "32848dc34b4b34f67d2b32f6383e436325ec088b501c87cd371c188ae22b9b75"
+    },
+    {
+      "file": "SOURCE/test/onboarding_dob_lifecycle_test.dart",
+      "sha256": "b2008bfc93999a36837373ed51d4e988ef9b5422e9060a8fd1bf8fa6e9019038"
+    },
+    {
+      "file": "SOURCE/test/onboarding_progress_consistency_test.dart",
+      "sha256": "b4dad90a52fa9a4b8d8dbac02e4a32b9f9e9d0fa2c5d2b454831f188e2f7c480"
+    },
+    {
+      "file": "SOURCE/test/onboarding_stage_handoff_owner_test.dart",
+      "sha256": "7045c795bb8d63879fc3eb91bee35e7ff83225a18d8d4bd197cb67b1286cb17d"
+    },
+    {
+      "file": "SOURCE/test/signup_first_photo_flow_test.dart",
+      "sha256": "3835d969088c93ccf3d2161170edbbacd0a5b2b70940573e92008533d210ba23"
+    },
+    {
+      "file": "SOURCE/test/signup_membership_choice_test.dart",
+      "sha256": "d3ab39290b120f5c6ecc6846fbfc38c3b91e28c3be47a63179e85379aa0e2d6e"
+    },
+    {
+      "file": "SOURCE/test/visual/guardian_signup_first_photo_visual_test.dart",
+      "sha256": "c671f3652c6138f36332a76c64130ab18bbba0a5866b4c618960015daef32906"
+    },
+    {
+      "file": "SOURCE/test/visual/signup_capture_support.dart",
+      "sha256": "9cccad94c4adbd7c24cf5dd78a5718ac1a85e077f641ce7b46945ee8b36a7b4b"
+    },
+    {
+      "file": "SOURCE/test/visual/signup_first_photo_visual_test.dart",
+      "sha256": "bfbf45bf82b00642a1f4e7e211f7e0faa0d22c24c2d1238be81ac8019af1737f"
+    },
+    {
+      "file": "SOURCE/test/wali_onboarding_gender_test.dart",
+      "sha256": "4422c99052a6fcce7600bbee57df971779b79ba86ffb506de46fed8fd809e509"
+    },
+    {
+      "file": "SOURCE/test/line139_underlined_text_audit_test.dart",
+      "sha256": "37358fb2686ae1d1f96fa01cf2fed409919730cfbbc9cc0ac2dc115a8d91cb73"
+    },
+    {
+      "file": "SOURCE/test/line147_family_introduction_test.dart",
+      "sha256": "4fe0ffa33f8f22f7dee70b59f4b7cf244127ed1d0620acd1fc71f6e293598626"
+    },
+    {
+      "file": "SOURCE/test/line147_q227_test.dart",
+      "sha256": "abafee39755d7e709624f329fb90c924c84452489b423e9716cf5c3fc83fe615"
+    },
+    {
+      "file": "SOURCE/test/support/zyra_clearer_text_corpus.dart",
+      "sha256": "8f6a18ea773788fb4ac9ab3c314ba2440c35430a2fbeac875a8a0168cb00f54c"
+    },
+    {
+      "file": "SOURCE/test/visual/line134_privacy_security_capture_test.dart",
+      "sha256": "9a77e2f02440eddafeed2e760b1e46ea1e364ef09c09af98b7a5632af9ed2b52"
+    },
+    {
+      "file": "SOURCE/test/visual/line136_membership_capture_test.dart",
+      "sha256": "1d142c76e1ee84df1f2dfdfc8a98fc4ca1c5d4fc9245733e5a9d0b3d97559940"
+    },
+    {
+      "file": "SOURCE/test/visual/line137_help_support_capture_test.dart",
+      "sha256": "8d1086c58ca3c7c5ddbee313311803ca77c234dbef5a0cf3ae9d310d2b5b1075"
+    },
+    {
+      "file": "SOURCE/test/visual/line138_pause_private_capture_test.dart",
+      "sha256": "689778d5dc36dd257f147196ed86040fb6b4d0537ef990d48c07438f382a5805"
+    },
+    {
+      "file": "SOURCE/test/visual/line139_edit_profile_capture_test.dart",
+      "sha256": "e0aba63921cf2a5fe9e0416058a148d3e798a753433f0126f1386983dd44299b"
+    },
+    {
+      "file": "SOURCE/test/visual/line140_profile_small_pages_capture_test.dart",
+      "sha256": "c12f3ed7e937e2c0cd20d694ecb7b837b339b4fe577c1dc8956b860b3264d9ae"
+    },
+    {
+      "file": "SOURCE/test/visual/line142_offers_preview_test.dart",
+      "sha256": "c49fa50ebc493d15bd93e7d448ef4d3c4a512575d7202fec41bd92aea03bd74f"
+    },
+    {
+      "file": "SOURCE/test/visual/line146_limits_capture_test.dart",
+      "sha256": "e1f2cb58f334c24f3b2920521dc3fb98d0307f0d103c0b17f251bdcf65770a35"
+    },
+    {
+      "file": "SOURCE/test/visual/line148_account_recovery_capture_test.dart",
+      "sha256": "8ee4ffe227ac9716ca5922eea53563f30059113099324f5bf5a30dc0c442df2a"
+    },
+    {
+      "file": "SOURCE/test/visual/line148_lock50_rebase_proof_test.dart",
+      "sha256": "4327a67bfcda9c4f273fbd4b1ab3ce94c2db1da7ccb907214debdf26ab3c609d"
+    },
+    {
+      "file": "SOURCE/test/visual/line149_legal_reader_capture_test.dart",
+      "sha256": "f9c7fd3b65ab0b9efd38d498ce38d3a4cebe2706fc1582a44c72d9688fd62d16"
+    },
+    {
+      "file": "SOURCE/test/visual/line151_phone_batch_capture_test.dart",
+      "sha256": "29514b9a462dae7bbeade422cd3dff836341ecb0d4a81673b0a06fc0f6f83d1c"
+    },
+    {
+      "file": "SOURCE/test/visual/line151_store_capture_test.dart",
+      "sha256": "3bc03100f0b5dcc8ab0e07047e23e2202b3e6696ec41c5027bc6d9696d471872"
+    },
+    {
+      "file": "SOURCE/test/visual/line156_text_audit.dart",
+      "sha256": "f368fde09e355fd35cb2d8329e1a50645985006145fbef6bc6c7a15f8a68b581"
+    },
+    {
+      "file": "SOURCE/test/visual/line185_design_rules_capture_test.dart",
+      "sha256": "8cb0e18580d39301f7868f09e65b58d8cb1690a04108ddd18cc68b40899ea502"
+    },
+    {
+      "file": "SOURCE/test/visual/line186_preferences_edit_test.dart",
+      "sha256": "7b799a3a6ec50eba8424a077848cddcc634455581f7adbbf98b963d5589a1235"
+    },
+    {
+      "file": "SOURCE/test/zyra_developer_panel_entry_test.dart",
+      "sha256": "e12461863a8d0e722362fe298b2627ed995a557e54621b02074fdb1d15a7f198"
+    },
+    {
+      "file": "SOURCE/test/zyra_photo_text_fade_test.dart",
+      "sha256": "122400435089902c9e21487db9aba88f2cc9511ecbe9588ae6b86edb2e68c03b"
+    },
+    {
+      "file": "SOURCE/test/zyra_rendered_text_audit_controls_test.dart",
+      "sha256": "927fd45bff7ded7184addb97ebf9853c1cc8ceb0e726705b94d2011bd6861508"
+    }
+  ],
+  "helper_files_have_no_main_or_test_registrations": true,
+  "validation": "Both helper APIs and every importer byte hash preserved; protected whole SOURCE analyzer resolves helpers/callers. Helpers are not executable test suites. No importer rerun added as a new whole-app local gate."
+}

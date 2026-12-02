@@ -1,0 +1,24 @@
+{
+  "line": 179,
+  "brief": "DOC-ZYRA-0556 / PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T13_BRIEF_2026-12-01.md",
+  "map": "REPORTS/CURRENT/ZYRA_OLD_APP_REMOVAL_MAP_2026-12-01_V1.md T13 section only",
+  "authority": "Shakeel GO delegated from coordinator; current brief rules3/10/11 and Q254/Q261/Q262",
+  "start_pack_command": "python3 /Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/SYSTEM/TOOLS/start_pack.py ZYRA ZYRA/PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T13_BRIEF_2026-12-01.md",
+  "start_pack_bytes": 23974,
+  "user_mandated_lessons_bytes": 27198,
+  "source_accepted_utc": "2026-12-02T15:54:34.676762+00:00",
+  "prior178_explicit_release_verified": true,
+  "accepted_head": "598e50fc1e3bb650ab7a6bd7af8e0ebe956b95e2",
+  "source_clean": true,
+  "design185_187": "BUILT",
+  "dr01_dr30_present": true,
+  "higher_priority_ready_waiting_rows": [],
+  "available_bytes": 30031253504,
+  "read_scope": "Brief, eight files and their actual mounted/asserted dependencies, current importers, T13 map, governance, driver, code_size, existing workflow/selector/sharder and prior exact-source hosted receipts",
+  "startup_command_correction": "An initial prior receipt lookup used PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE178; corrected to queue-named REPORTS/EVIDENCE path; no work skipped",
+  "conversation_created_utc": "2026-12-02T15:53:11.407Z",
+  "startup_command_corrections": [
+    "Prior receipt path corrected from an absent PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE178 to queue-named REPORTS/EVIDENCE",
+    "Record script creation first used repo cwd rather than chat workspace; command corrected once, no source/staging files touched and no work skipped"
+  ]
+}

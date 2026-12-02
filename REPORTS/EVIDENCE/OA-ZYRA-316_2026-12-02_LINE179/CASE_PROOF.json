@@ -1,0 +1,86 @@
+{
+  "per_file": [
+    {
+      "file": "SOURCE/test/timeline_introductions_truth_test.dart",
+      "before": 6,
+      "after": 6,
+      "classification": {
+        "PLANNED": 2,
+        "OLD ONLY": 3,
+        "MIXED": 1
+      },
+      "declarations_before_after": 6,
+      "exact_names_outcomes_equal": true
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "before": 10,
+      "after": 10,
+      "classification": {
+        "PLANNED": 3,
+        "OLD ONLY": 4,
+        "MIXED": 3
+      },
+      "declarations_before_after": 7,
+      "exact_names_outcomes_equal": true
+    },
+    {
+      "file": "SOURCE/test/visual/app_gold_preview_visual_test.dart",
+      "before": 8,
+      "after": 8,
+      "classification": {
+        "PLANNED": 0,
+        "OLD ONLY": 0,
+        "MIXED": 8
+      },
+      "declarations_before_after": 1,
+      "exact_names_outcomes_equal": true
+    },
+    {
+      "file": "SOURCE/test/visual/compatibility_plus_demo_visual_test.dart",
+      "before": 2,
+      "after": 2,
+      "classification": {
+        "PLANNED": 0,
+        "OLD ONLY": 0,
+        "MIXED": 2
+      },
+      "declarations_before_after": 1,
+      "exact_names_outcomes_equal": true
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "before": 9,
+      "after": 9,
+      "classification": {
+        "PLANNED": 8,
+        "OLD ONLY": 0,
+        "MIXED": 1
+      },
+      "declarations_before_after": 6,
+      "exact_names_outcomes_equal": true
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "before": 110,
+      "after": 110,
+      "classification": {
+        "PLANNED": 107,
+        "OLD ONLY": 0,
+        "MIXED": 3
+      },
+      "declarations_before_after": 76,
+      "exact_names_outcomes_equal": true
+    }
+  ],
+  "total_before_after": 145,
+  "declarations_before_after": 97,
+  "pass_fail_skip_before_after": [
+    145,
+    0,
+    0
+  ],
+  "exact_all_case_names_outcomes_equal": true,
+  "function_body_assertion_group_fixture_setup_skip_goldens_identity": "All8files byte-identical; runtime registration and outcomes matched from independent before/final JSON runs. Parameterized loops checked explicitly. No replacement assertions.",
+  "no_new_capture_images": "No capture flags enabled; existing image and receipt hashes exact; new image list checked in final preservation review"
+}

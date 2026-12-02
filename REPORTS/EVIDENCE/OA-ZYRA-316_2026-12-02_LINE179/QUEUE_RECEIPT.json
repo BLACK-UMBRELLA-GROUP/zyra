@@ -1,0 +1,19 @@
+{
+  "line": 179,
+  "status_before": "WAITING",
+  "status_after": "BUILT",
+  "only_owner_cells_changed": [
+    4,
+    5
+  ],
+  "note_cell_unchanged": true,
+  "other_queue_bytes_equal_to_latest_preedit": true,
+  "other_rows_sha256": "e161ef66229bf5cb4f7b204bc00c439be0d0afb8ad9ffea2a16e61691c8782dc",
+  "latest_preedit_sha256": "729e27e2a61dffe8329256b26527de12c5c942a796fcce2d5e059b181a46c3af",
+  "queue_working_only": true,
+  "publication": "Queue excluded from scoped commit because it carries inherited mixed staging; owned status/built-on cells evidenced here",
+  "accepted_commit": "598e50fc1e3bb650ab7a6bd7af8e0ebe956b95e2",
+  "checked_source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+  "new_question": null,
+  "live": false
+}

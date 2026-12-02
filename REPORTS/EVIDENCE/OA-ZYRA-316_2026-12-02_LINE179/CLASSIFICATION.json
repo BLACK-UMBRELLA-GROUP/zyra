@@ -1,0 +1,1878 @@
+{
+  "line": 179,
+  "slice": "T13",
+  "files": [
+    {
+      "file": "SOURCE/test/timeline_introductions_truth_test.dart",
+      "sha256": "780ca1410d3b6ac87fbcccae92fe1105f5e7e6ba8923e4e63cf03b02931b7818",
+      "textual_declarations": 6,
+      "runtime_case_count": 6,
+      "counts": {
+        "PLANNED": 2,
+        "OLD ONLY": 3,
+        "MIXED": 1
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "shared_private_fixture": [
+        "main-local setUpAll (Supabase init/MockClient)",
+        "tearDownAll (Supabase.dispose)",
+        "main-local setUp/tearDown (ZyraText, ZyraDeveloperAccess, AppState)",
+        "_person old-only"
+      ],
+      "cases": [
+        {
+          "name": "signed-out Timeline and introduction reads are unavailable",
+          "classification": "PLANNED",
+          "dependency": "ZyraMatchService.fetchTimelineResult and ZyraGuardianSuggestionService.fetchPendingResult; service availability without legacy mount"
+        },
+        {
+          "name": "failed Timeline never claims there is no story and retries to empty truth",
+          "classification": "OLD ONLY",
+          "dependency": "JourneyTimelineScreen mounted; failure/retry empty truth"
+        },
+        {
+          "name": "throwing Timeline load exits its spinner with a retry",
+          "classification": "OLD ONLY",
+          "dependency": "JourneyTimelineScreen mounted; throwing-load error recovery"
+        },
+        {
+          "name": "failed introductions load shows retry rather than empty and recovers",
+          "classification": "OLD ONLY",
+          "dependency": "ConnectionsScreen with ZyraConnectionsSectionController.introductions; old UI load/retry"
+        },
+        {
+          "name": "failed introductions refresh retains confirmed rows and attribution",
+          "classification": "MIXED",
+          "dependency": "Old ConnectionsScreen with ZyraConnectionsSectionController renders and retains confirmed introduction rows; direct assertions of retained SHARED AppState.instance.suggestedBy at SOURCE lines 175 and 190 additionally preserve attribution state before/after failed refresh.",
+          "classification_rationale": "Literal brief rule 1: one case asserts old UI rows/error handling and the retained AppState attribution contract. The old screen transports attribution into shared state, but direct retained-state assertions make MIXED the conservative classification. Keep body whole under rule 3; file also stays byte-identical under rule 11 for its other old-only cases sharing main-local fixtures."
+        },
+        {
+          "name": "Guardian Circle send preserves newer draft typed while pending",
+          "classification": "PLANNED",
+          "dependency": "ZyraGuardianCircleScreen in dev/zyra_planned_family_messaging_screens.dart"
+        }
+      ],
+      "existing_skips": [],
+      "capture_flags": [],
+      "no_capture_default": true
+    },
+    {
+      "file": "SOURCE/test/two_door_dev_controls_test.dart",
+      "sha256": "216b887197a291f96b833c97f281455548ec6168686a495ebb08e435c478396d",
+      "textual_declarations": 7,
+      "runtime_case_count": 10,
+      "counts": {
+        "PLANNED": 3,
+        "OLD ONLY": 4,
+        "MIXED": 3
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "shared_private_fixture": [
+        "_mount (default old SettingsScreen; also mounts planned child overrides)",
+        "_door",
+        "_withinRail",
+        "_expectNoDoors",
+        "_RetiredDoor",
+        "_twoDoors",
+        "main-local setUp/tearDown (ZyraText/ZyraAccountState/ZyraAppGoldStyle)"
+      ],
+      "cases": [
+        {
+          "name": "production routes reject every retired developer door",
+          "classification": "MIXED",
+          "dependency": "retained ZyraApp route denial on default old SettingsScreen host; asserts Settings title"
+        },
+        {
+          "name": "member Haptics touch geometry and actions survive rail removal",
+          "classification": "PLANNED",
+          "dependency": "shared ZyraHapticsSetting via existing settingsHapticsTestPage child override; no SettingsScreen mount"
+        },
+        {
+          "name": "removed doors leave no eye hit target or developer semantics",
+          "classification": "PLANNED",
+          "dependency": "shared ZyraHapticsSetting via existing settingsHapticsTestPage child override; no SettingsScreen mount"
+        },
+        {
+          "name": "retired Actions selection exposes no icon, marker or semantics",
+          "classification": "MIXED",
+          "dependency": "retained rail removal proof on default old SettingsScreen host; Settings title"
+        },
+        {
+          "name": "retired Gold selection cannot produce a rail marker or eye",
+          "classification": "MIXED",
+          "dependency": "retained ZyraAppGoldStyle selection refusal and rail absence on default old SettingsScreen host"
+        },
+        {
+          "name": "member Haptics retains stop order and dispatches the selected value",
+          "classification": "PLANNED",
+          "dependency": "shared ZyraHapticsSetting via existing settingsHapticsTestPage child override; no SettingsScreen mount"
+        },
+        {
+          "name": "Seeker Settings Haptics remains reachable at Size(375.0, 667.0) with Larger Text and no developer doors",
+          "classification": "OLD ONLY",
+          "dependency": "SettingsScreen mounted for role and size; Haptics geometry/hit target in old screen"
+        },
+        {
+          "name": "Seeker Settings Haptics remains reachable at Size(430.0, 932.0) with Larger Text and no developer doors",
+          "classification": "OLD ONLY",
+          "dependency": "SettingsScreen mounted for role and size; Haptics geometry/hit target in old screen"
+        },
+        {
+          "name": "Guardian Settings Haptics remains reachable at Size(375.0, 667.0) with Larger Text and no developer doors",
+          "classification": "OLD ONLY",
+          "dependency": "SettingsScreen mounted for role and size; Haptics geometry/hit target in old screen"
+        },
+        {
+          "name": "Guardian Settings Haptics remains reachable at Size(430.0, 932.0) with Larger Text and no developer doors",
+          "classification": "OLD ONLY",
+          "dependency": "SettingsScreen mounted for role and size; Haptics geometry/hit target in old screen"
+        }
+      ],
+      "existing_skips": [],
+      "capture_flags": [],
+      "no_capture_default": true
+    },
+    {
+      "file": "SOURCE/test/visual/app_gold_preview_visual_test.dart",
+      "sha256": "12333d11eb7f96438de8f6ae3f761248fea553d63d18645687eec632d1abac3c",
+      "textual_declarations": 1,
+      "runtime_case_count": 8,
+      "counts": {
+        "PLANNED": 0,
+        "OLD ONLY": 0,
+        "MIXED": 8
+      },
+      "disposition": "LEFT WHOLE - INSEPARABLE MIXED (rule 3/5)",
+      "shared_private_fixture": [
+        "_subject",
+        "_dashboard",
+        "_pixels",
+        "_candidate",
+        "_select",
+        "main-local setup"
+      ],
+      "cases": [
+        {
+          "name": "seeker_settings ignores retired Gold selection with real fonts standard",
+          "classification": "MIXED",
+          "dependency": "SettingsScreen old host plus retained ZyraAppGoldStyle refusal/ZyraAppGoldRenderer reduced motion, element identity and identical raw pixels before/after selection"
+        },
+        {
+          "name": "guardian_settings ignores retired Gold selection with real fonts standard",
+          "classification": "MIXED",
+          "dependency": "SettingsScreen old host plus retained ZyraAppGoldStyle refusal/ZyraAppGoldRenderer reduced motion, element identity and identical raw pixels before/after selection"
+        },
+        {
+          "name": "seeker_dashboard ignores retired Gold selection with real fonts standard",
+          "classification": "MIXED",
+          "dependency": "SeekerDashboardScreen old host plus retained ZyraAppGoldStyle refusal/ZyraAppGoldRenderer reduced motion, element identity and identical raw pixels before/after selection"
+        },
+        {
+          "name": "guardian_dashboard ignores retired Gold selection with real fonts standard",
+          "classification": "MIXED",
+          "dependency": "WaliDashboardScreen old host plus retained ZyraAppGoldStyle refusal/ZyraAppGoldRenderer reduced motion, element identity and identical raw pixels before/after selection"
+        },
+        {
+          "name": "seeker_settings ignores retired Gold selection with real fonts compact140",
+          "classification": "MIXED",
+          "dependency": "SettingsScreen old host plus retained ZyraAppGoldStyle refusal/ZyraAppGoldRenderer reduced motion, element identity and identical raw pixels before/after selection"
+        },
+        {
+          "name": "guardian_settings ignores retired Gold selection with real fonts compact140",
+          "classification": "MIXED",
+          "dependency": "SettingsScreen old host plus retained ZyraAppGoldStyle refusal/ZyraAppGoldRenderer reduced motion, element identity and identical raw pixels before/after selection"
+        },
+        {
+          "name": "seeker_dashboard ignores retired Gold selection with real fonts compact140",
+          "classification": "MIXED",
+          "dependency": "SeekerDashboardScreen old host plus retained ZyraAppGoldStyle refusal/ZyraAppGoldRenderer reduced motion, element identity and identical raw pixels before/after selection"
+        },
+        {
+          "name": "guardian_dashboard ignores retired Gold selection with real fonts compact140",
+          "classification": "MIXED",
+          "dependency": "WaliDashboardScreen old host plus retained ZyraAppGoldStyle refusal/ZyraAppGoldRenderer reduced motion, element identity and identical raw pixels before/after selection"
+        }
+      ],
+      "existing_skips": [],
+      "capture_flags": [
+        "ZYRA_APP_GOLD_CAPTURE"
+      ],
+      "no_capture_default": true
+    },
+    {
+      "file": "SOURCE/test/visual/compatibility_plus_demo_visual_test.dart",
+      "sha256": "1e6caa4f28373d5628033bf601397001a9a552a53b12f665b7ba1a31f9ad4338",
+      "textual_declarations": 1,
+      "runtime_case_count": 2,
+      "counts": {
+        "PLANNED": 0,
+        "OLD ONLY": 0,
+        "MIXED": 2
+      },
+      "disposition": "LEFT WHOLE - INSEPARABLE MIXED (rule 3/5)",
+      "shared_private_fixture": [
+        "_profile",
+        "_font",
+        "main-local captures and setup"
+      ],
+      "cases": [
+        {
+          "name": "standard Plus control and result remain readable",
+          "classification": "MIXED",
+          "dependency": "old ProfileUnlockScreen action leads to retained ZyraCompatibilityDemo result/notice/Guardian and ZyraUnlockService tier refusal"
+        },
+        {
+          "name": "small-text-130 Plus control and result remain readable",
+          "classification": "MIXED",
+          "dependency": "old ProfileUnlockScreen action leads to retained ZyraCompatibilityDemo result/notice/Guardian and ZyraUnlockService tier refusal"
+        }
+      ],
+      "existing_skips": [],
+      "capture_flags": [
+        "ZYRA_COMPATIBILITY_CAPTURE_CANDIDATES"
+      ],
+      "no_capture_default": true
+    },
+    {
+      "file": "SOURCE/test/visual/continuous_onboarding_visual_test.dart",
+      "sha256": "9eb54aa53f353745dde9c12633938daad06a6362083a763ffa6b2748140c16c8",
+      "textual_declarations": 6,
+      "runtime_case_count": 9,
+      "counts": {
+        "PLANNED": 8,
+        "OLD ONLY": 0,
+        "MIXED": 1
+      },
+      "disposition": "LEFT WHOLE - INSEPARABLE MIXED (rule 3/5)",
+      "shared_private_fixture": [
+        "_mount",
+        "_candidate",
+        "_checkEdgeToEdge",
+        "_noopOnboardingContinue",
+        "main-local setup"
+      ],
+      "cases": [
+        {
+          "name": "provider entry real-font defaults exclude developer account selectors",
+          "classification": "PLANNED",
+          "dependency": "ENTRY WelcomeScreen via Queue44WelcomeFixture"
+        },
+        {
+          "name": "main splash lockup standard",
+          "classification": "PLANNED",
+          "dependency": "ENTRY SplashScreen"
+        },
+        {
+          "name": "main splash lockup compact",
+          "classification": "PLANNED",
+          "dependency": "ENTRY SplashScreen"
+        },
+        {
+          "name": "continuous Luma flow real-font standard",
+          "classification": "PLANNED",
+          "dependency": "SignupFlowFixture -> Queue44WelcomeFixture/OnboardingIntroductionFixture -> ENTRY RoleSelectionScreen"
+        },
+        {
+          "name": "continuous Luma flow real-font compact_140",
+          "classification": "PLANNED",
+          "dependency": "SignupFlowFixture -> Queue44WelcomeFixture/OnboardingIntroductionFixture -> ENTRY RoleSelectionScreen"
+        },
+        {
+          "name": "Luma role-choice cards candidate-only review",
+          "classification": "PLANNED",
+          "dependency": "ENTRY RoleSelectionScreen"
+        },
+        {
+          "name": "Luma welcome and Guided Paths selected motion stills",
+          "classification": "MIXED",
+          "dependency": "old OnboardingStageIntroScreen(buildProfile) followed in same body by ENTRY RoleSelectionScreen; splitting adds a declaration/name"
+        },
+        {
+          "name": "role-choice guidedPaths standard",
+          "classification": "PLANNED",
+          "dependency": "ENTRY RoleSelectionScreen and test-only ZyraRoleChoiceDesign.guidedPaths"
+        },
+        {
+          "name": "role-choice guidedPaths compact_140",
+          "classification": "PLANNED",
+          "dependency": "ENTRY RoleSelectionScreen and test-only ZyraRoleChoiceDesign.guidedPaths"
+        }
+      ],
+      "existing_skips": [],
+      "capture_flags": [
+        "ZYRA_CONTINUOUS_ONBOARDING_CAPTURE_CANDIDATES",
+        "ZYRA_ROLE_CHOICE_CAPTURE_CANDIDATES",
+        "ZYRA_ONBOARDING_MOTION_CAPTURE_CANDIDATES"
+      ],
+      "no_capture_default": true
+    },
+    {
+      "file": "SOURCE/test/view_request_draft_widget_test.dart",
+      "sha256": "a50fe199c67d0a1d1892d1393f6efb80ef668c2e4bf97cccf61a817bea164d0e",
+      "textual_declarations": 76,
+      "runtime_case_count": 110,
+      "counts": {
+        "PLANNED": 107,
+        "OLD ONLY": 0,
+        "MIXED": 3
+      },
+      "disposition": "LEFT WHOLE - INSEPARABLE MIXED (rules3/5)",
+      "cases": [
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "ABA closes an open route and refuses stale actions",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "ABA refuses a captured stale launcher callback",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Back and Next replay visited profiles within the deck",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Basic accepted request reserves its place; readiness is mutual and deliberate",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Basic draft-guardian-hassan has view but no chat including forged local writes",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Basic draft-guardian-yusuf has view but no chat including forged local writes",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Basic upgrade Apple preview notice leaves plan visible",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Browse Back respects one and two profile filtered decks",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Browse Back retained callback cannot move two profiles in one frame",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Browse filters Apply, Back and Clear preserve public sample boundaries",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Browse is view-only; requests are deliberate, not automatic likes",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Browse shares current navigation, full fake names and offline photos",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Browse swipes move exactly one eligible profile",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Connections shows only the current Journey; activity belongs to My ZYRA",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Current bounded invitation double taps use only current delegates",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Current photo cycling leaves inline invitation state untouched",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Current photo taps cycle the filtered Browse without expanding at reduce=false",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Current photo taps cycle the filtered Browse without expanding at reduce=true",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Current vertical pulls remain in bounded Browse without expanding",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Founder Add a Guardian retains its code page through rotation",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Guardian Seekers ignores optional Gold and keeps the local roster",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Guardian gate and all eight stages remain meaningful",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Guardian permission choices stay linked and chat needs view",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Guardian plus reuses the Code page while Guardian-role invitations stay held and Circle stays working",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Guardian role has no Seeker request or acceptance actions",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Hide preserves request counts and item attention while My ZYRA clears its tab badge",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Introductions accessible custom Back returns to My ZYRA with its captured Back return",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Introductions accessible dismiss returns to My ZYRA with its captured Back return",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Introductions accessible system Back returns to My ZYRA with its captured Back return",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Journey title and locked empty state remain nav-safe 1.0",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Journey title and locked empty state remain nav-safe 1.4",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Journey title and locked empty state remain nav-safe 2.0",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Next after Back replays the viewed profile before new profiles",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Requests Sent profile Back returns one level with its selected tab reduce=false",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Requests Sent profile Back returns one level with its selected tab reduce=true",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Requests downward scroll below the reading origin does not close reduce=false",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Requests downward scroll below the reading origin does not close reduce=true",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Requests has three swipe pages and Introductions has Received/Past separately compact200 reduce=false",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Requests has three swipe pages and Introductions has Received/Past separately compact200 reduce=true",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Requests has three swipe pages and Introductions has Received/Past separately standard reduce=false",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Requests has three swipe pages and Introductions has Received/Past separately standard reduce=true",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Retained Current photo tap cannot affect a changed invitation or route",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "Salam comes first and both compatibility choices are required",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "account generation closes an open route and refuses stale actions",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "account generation refuses a captured stale launcher callback",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "actions expose labelled current-app targets and tokens",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "applying and clearing filters retains seen Browse profiles",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "blocked active Journey retains capacity but has redacted safe End action",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "blocked received request keeps its record but hides identity",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "blocked sent request keeps its record but hides identity",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "busy launcher cannot open its draft",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "cancellation and decline do not create a Journey",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "compact 200% Browse identity clears neutral controls",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "compact 320\u00d7568 at scale 1.0 stays scroll reachable",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "compact 320\u00d7568 at scale 1.4 stays scroll reachable",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "compact 320\u00d7568 at scale 2.0 stays scroll reachable",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "concept_sign_out turns off the entire concept from a nested page",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "covered concept cannot act behind a newer real route",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "current Portrait survives tabs and local reset without global preference writes",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "direct stale-generation route refuses even authorized account",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "draft_close turns off the entire concept from a nested page",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "fictional block excludes Browse but retains ended archive without stale writes",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "fictional hide excludes Browse but retains ended archive without stale writes",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "fresh Back is disabled and never exposes an unviewed profile",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "fresh inactive Requests card actions cannot act behind another tab",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "fresh whole-app real-font candidates are not approval_compact140_final",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "fresh whole-app real-font candidates are not approval_compact200_final",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "fresh whole-app real-font candidates are not approval_standard_final",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "hidden controls keep one animation dropdown and no Browse designs",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "local notification dispatcher routes requests to My ZYRA and focus to Journey",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "local reset clears seen Browse profiles without sending",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "locked card addressed options keep both Journeys read-only compact140",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "MIXED",
+          "dependency": "Single old type assertion is absence proof in planned peer Guardian route; keep exact combined case at line2765, viewport emitted names standard/compact140/compact200, old assertion at2893. All other imports are planned/current shared libraries; all cases mount founder preview or its planned shell. No OLD ONLY case."
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "locked card addressed options keep both Journeys read-only compact200",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "MIXED",
+          "dependency": "Single old type assertion is absence proof in planned peer Guardian route; keep exact combined case at line2765, viewport emitted names standard/compact140/compact200, old assertion at2893. All other imports are planned/current shared libraries; all cases mount founder preview or its planned shell. No OLD ONLY case."
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "locked card addressed options keep both Journeys read-only standard",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "MIXED",
+          "dependency": "Single old type assertion is absence proof in planned peer Guardian route; keep exact combined case at line2765, viewport emitted names standard/compact140/compact200, old assertion at2893. All other imports are planned/current shared libraries; all cases mount founder preview or its planned shell. No OLD ONLY case."
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "locked card compatibility follows both reveal choices without computing a score",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "locked card dismissed compatibility handlers refuse after role ABA and preserve a fresh addressed page",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "locked card dismissed guardians handlers refuse after role ABA and preserve a fresh addressed page",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "locked card open compatibility inline options refuse revoked authorization intent",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "locked card open guardians inline options refuse revoked authorization intent",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "onBeforeOpen account drift refuses route construction",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "ordinary launcher is absent and direct ordinary route refuses",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "own Profile Preview has visible and accessible Back; Ended archive lives only in My ZYRA",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "pending sign-out closes the concept and captured actions refuse",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "pending-open authorization ABA does not readmit lazy route",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "preview exposes no Pause; End stays deliberate, retains history and reset is draft-only",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "protected launcher opens and Close returns to current app",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "received requests follow the same mutual preparation",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "removing the actual Main Guardian revokes all local linked context and stale loaders",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "retained Close cannot pop a newer route or act after disposal",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "retained filter slider cannot write after an editing-session ABA",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "revocation closes an open route and refuses stale actions",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "revocation refuses a captured stale launcher callback",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "sent invitation stays in Browse after each other eligible profile is seen",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "shared account widgets and My ZYRA keep sample destinations local",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "simplified My ZYRA is one guarded information page compact140",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "simplified My ZYRA is one guarded information page compact200",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "simplified My ZYRA is one guarded information page standard",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "simplified My ZYRA retained navigation refuses account generation",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "simplified My ZYRA retained navigation refuses page ABA",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "simplified My ZYRA retained navigation refuses role ABA",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "stale Guardian grants refuse after end",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "stale Guardian grants refuse after navigation",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "stale Guardian grants refuse after stage progress",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "stale request segments and single-page Dashboard routes refuse navigation ABA",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "system Back first leaves a local page, not the concept route",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "the admitted Guardian invite confirmation cancels only Omar",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "whole-app portraitCard compact140 neutral Browse keeps decisions deliberate",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "whole-app portraitCard compact200 neutral Browse keeps decisions deliberate",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "whole-app portraitCard standard neutral Browse keeps decisions deliberate",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        },
+        {
+          "file": "SOURCE/test/view_request_draft_widget_test.dart",
+          "name": "whole-app preview performs no HTTP or real member/preference changes",
+          "outcome": "success",
+          "skipped": false,
+          "classification": "PLANNED",
+          "dependency": "Current planned founder preview/shell and shared contracts; exact declarations and loops inventory accompanies this record"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "declarations": 97,
+    "runtime_cases": 145,
+    "classifications": {
+      "PLANNED": 120,
+      "OLD ONLY": 7,
+      "MIXED": 18
+    },
+    "moved": 0,
+    "split": 0,
+    "siblings": [],
+    "whole_file_old_only": 0,
+    "left_whole_shared_private_fixture": [
+      "timeline_introductions_truth_test.dart",
+      "two_door_dev_controls_test.dart"
+    ],
+    "new_question": null
+  },
+  "rule11": "Old-only cases share main-local fixtures/hooks with retained cases; no new fixture/public private names/copies authorized",
+  "classification_review": "Timeline failed introductions refresh is conservatively MIXED under rule1 because it directly asserts retained AppState.suggestedBy; old-host-only reading is subordinate",
+  "view_request_declaration_inventory": [
+    {
+      "line": 1374,
+      "name_expression": "'Browse filters Apply, Back and Clear preserve public sample boundaries'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "32ba873909a462aec740705d714e00b131d9badaf0880aad2ac037a7970d7073",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 1424,
+      "name_expression": "'retained filter slider cannot write after an editing-session ABA'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "c6dcdf32a2e2290df3802e9699f56fdec3657797cd7974c5ca16df9b13620036",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 1447,
+      "name_expression": "'hidden controls keep one animation dropdown and no Browse designs'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "552a5fd6b8fbe48c56fec1c1e3dea2f6b092119c4854c9940c5c6897ceb4224a",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 1484,
+      "name_expression": "'Journey title and locked empty state remain nav-safe ${viewport.scale}'",
+      "loops": [
+        "for (final viewport in const [\n    (size: Size(390, 844), scale: 1.0),\n    (size: Size(320, 568), scale: 1.4),\n    (size: Size(320, 568), scale: 2.0),\n  ])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "b06fc11286d1d32afc5bc4dedfe722dfc8dbe44585e320205b74c85fbd9dcf7a",
+      "runtime_cases_expected": 3
+    },
+    {
+      "line": 1528,
+      "name_expression": "'Basic $guardian has view but no chat including forged local writes'",
+      "loops": [
+        "for (final guardian in [_hassan, _yusuf])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "19fced5b904468e94aff430e2752500b18ebbf149c4df3d6f53d7b327dec133b",
+      "runtime_cases_expected": 2
+    },
+    {
+      "line": 1595,
+      "name_expression": "'fictional $action excludes Browse but retains ended archive without stale writes'",
+      "loops": [
+        "for (final action in ['hide', 'block'])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "ea2a72aadb1b3aea309717e38856b2b585ba91be8c5c8acf70b7940812a4173c",
+      "runtime_cases_expected": 2
+    },
+    {
+      "line": 1683,
+      "name_expression": "'blocked ${sent ? 'sent' : 'received'} request keeps its record but hides identity'",
+      "loops": [
+        "for (final sent in [false, true])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "9fec0d008987b542a0445452c008da8a4b9bff20a29002a2ebd93274cdbfb905",
+      "runtime_cases_expected": 2
+    },
+    {
+      "line": 1778,
+      "name_expression": "'Hide preserves request counts and item attention while My ZYRA clears its tab badge'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "06a4257bff36780b9fafd15ad986939527f7351d96cd9c8ea79f030658bdd9a2",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 1839,
+      "name_expression": "'Basic upgrade Apple preview notice leaves plan visible'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "77f649086b547d45a8cb2edd9ac54afdff27b5d19e6dc5dbd887be2882f15a48",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 1862,
+      "name_expression": "'blocked active Journey retains capacity but has redacted safe End action'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "2797057cfa5a3a10e51c4ac90bff6e9d5fed9afc71d28d090eca5d543953fa4e",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 1918,
+      "name_expression": "'whole-app ${design.name} ${viewport.suffix} neutral Browse keeps decisions deliberate'",
+      "loops": [
+        "for (final viewport in const [\n    (size: Size(390, 844), scale: 1.0, suffix: 'standard'),\n    (size: Size(320, 568), scale: 1.4, suffix: 'compact140'),\n    (size: Size(320, 568), scale: 2.0, suffix: 'compact200'),\n  ])",
+        "for (final design in _visibleBrowseDesigns)"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "fcf95e2f4f1a0572b1ee3f6d6cc20c6839dd8a740a6650dd60e5d2b36868d68c",
+      "runtime_cases_expected": 3
+    },
+    {
+      "line": 1997,
+      "name_expression": "'current Portrait survives tabs and local reset without global preference writes'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "e1188bbe5318733705900b5e878958a855a9e473677f5a64b59a083bd7ad5871",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 2052,
+      "name_expression": "'stale request segments and single-page Dashboard routes refuse navigation ABA'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "80fb6c15d52c6925749d263c0bf57558d2663a4ed0fd3a901d827f9d2a6cbb24",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 2084,
+      "name_expression": "'Requests has three swipe pages and Introductions has Received/Past separately ${viewport.suffix} reduce=$reduce'",
+      "loops": [
+        "for (final viewport in const [\n    (size: Size(390, 844), scale: 1.0, suffix: 'standard'),\n    (size: Size(320, 568), scale: 2.0, suffix: 'compact200'),\n  ])",
+        "for (final reduce in [false, true])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "1d5f7bbd6d1d8360121baac12f561303f0eeb1d1bfc351af705fb7b78f793e97",
+      "runtime_cases_expected": 4
+    },
+    {
+      "line": 2314,
+      "name_expression": "'Requests downward scroll below the reading origin does not close reduce=$reduce'",
+      "loops": [
+        "for (final reduce in [false, true])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "24c7ed4aa3b60ebc7cf8e6d6521c84ee8103656f548824a289026a20b93ff0e3",
+      "runtime_cases_expected": 2
+    },
+    {
+      "line": 2378,
+      "name_expression": "'Requests Sent profile Back returns one level with its selected tab reduce=$reduce'",
+      "loops": [
+        "for (final reduce in [false, true])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "9014ab7c0e004aab718036a25be0d4bc02d4fc342e098f4ba6d4fdbd09bd9968",
+      "runtime_cases_expected": 2
+    },
+    {
+      "line": 2437,
+      "name_expression": "'Introductions accessible $action returns to My ZYRA with its captured Back return'",
+      "loops": [
+        "for (final action in ['dismiss', 'custom Back', 'system Back'])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "5a9f846840ab9b8060f329aa7b731cab823de6383cd0347f5e12bfbc1c5d1a74",
+      "runtime_cases_expected": 3
+    },
+    {
+      "line": 2506,
+      "name_expression": "'fresh inactive Requests card actions cannot act behind another tab'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "77e1155eced0390ad430312e68267765ad2dec904430732fb8436ca30875ad76",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 2593,
+      "name_expression": "'local notification dispatcher routes requests to My ZYRA and focus to Journey'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "7dcc66136eceae1f4042ce40fe3acd6179f39b25a84ce51b0ea47e86b80a6928",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 2630,
+      "name_expression": "'simplified My ZYRA is one guarded information page ${viewport.suffix}'",
+      "loops": [
+        "for (final viewport in const [\n    (size: Size(390, 844), scale: 1.0, suffix: 'standard'),\n    (size: Size(320, 568), scale: 1.4, suffix: 'compact140'),\n    (size: Size(320, 568), scale: 2.0, suffix: 'compact200'),\n  ])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "5cc79dd75fe11d5d421a4bd7b662500339611fcd562c4c437b076bf760101423",
+      "runtime_cases_expected": 3
+    },
+    {
+      "line": 2718,
+      "name_expression": "'simplified My ZYRA retained navigation refuses $change'",
+      "loops": [
+        "for (final change in ['page ABA', 'role ABA', 'account generation'])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "dce2d9d11ecc345e7705ccefb56cbc635d9d6327bd2d83070642b87af26c5113",
+      "runtime_cases_expected": 3
+    },
+    {
+      "line": 2765,
+      "name_expression": "'locked card addressed options keep both Journeys read-only ${viewport.suffix}'",
+      "loops": [
+        "for (final viewport in const [\n    (size: Size(390, 844), scale: 1.0, suffix: 'standard'),\n    (size: Size(320, 568), scale: 1.4, suffix: 'compact140'),\n    (size: Size(320, 568), scale: 2.0, suffix: 'compact200'),\n  ])"
+      ],
+      "classification": "MIXED",
+      "body_sha256": "bc8302c2d72ad2e75d1783bc587727334b22392313fc40bb07eb2e05d0c8a4a9",
+      "runtime_cases_expected": 3
+    },
+    {
+      "line": 2950,
+      "name_expression": "'locked card compatibility follows both reveal choices without computing a score'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "16790f80aef720d9c37986e2ad81204ce3ffac9d9aa7f3bfc4956b5aa2fe5fc7",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3015,
+      "name_expression": "'locked card dismissed ${choice.name} handlers refuse after role ABA and preserve a fresh addressed page'",
+      "loops": [
+        "for (final choice in [\n    ZyraConceptJourneyOption.compatibility,\n    ZyraConceptJourneyOption.guardians,\n  ])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "9190c4a2c8e01327a553d023f51f97d3b7473be713e98cf87ed084236234b92e",
+      "runtime_cases_expected": 2
+    },
+    {
+      "line": 3071,
+      "name_expression": "'locked card open ${choice.name} inline options refuse revoked authorization intent'",
+      "loops": [
+        "for (final choice in [\n    ZyraConceptJourneyOption.compatibility,\n    ZyraConceptJourneyOption.guardians,\n  ])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "4b43597ac1d6030f56f9acf5b512692f6054492970064f654075287f54a19c85",
+      "runtime_cases_expected": 2
+    },
+    {
+      "line": 3103,
+      "name_expression": "'ordinary launcher is absent and direct ordinary route refuses'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "da52dd019e0cf602ff5faac87302f0614c2ef80219f13b4906a51dc3d7533cd3",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3118,
+      "name_expression": "'busy launcher cannot open its draft'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "9745b90f398e8df148474069a62d3c62e22ce79adb91c9edd38b4709901742c4",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3132,
+      "name_expression": "'protected launcher opens and Close returns to current app'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "93ff10eff16ef9cab4455e2c867c868d0b1117dc2cb1600366ca1409cc123e39",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3153,
+      "name_expression": "'$exit turns off the entire concept from a nested page'",
+      "loops": [
+        "for (final exit in ['draft_close', 'concept_sign_out'])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "76a3b7c35f96cbd9795b43cb5081195d62503748afa04803fd212542d3236faa",
+      "runtime_cases_expected": 2
+    },
+    {
+      "line": 3180,
+      "name_expression": "'$change refuses a captured stale launcher callback'",
+      "loops": [
+        "for (final change in ['revocation', 'ABA', 'account generation'])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "cfcb5999c2a9892fc21e6230ff5632b90556e59a2eb962b8172861c36567c7d2",
+      "runtime_cases_expected": 3
+    },
+    {
+      "line": 3209,
+      "name_expression": "'$change closes an open route and refuses stale actions'",
+      "loops": [
+        "for (final change in ['revocation', 'ABA', 'account generation'])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "f00fee42d29b4cff30241ba9b469564ea9a336ea6c63bf6ee1e49806cd49491e",
+      "runtime_cases_expected": 3
+    },
+    {
+      "line": 3235,
+      "name_expression": "'system Back first leaves a local page, not the concept route'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "4e95dc186b6ffcef30b2ebc223265f322240d6389d503fdb3f1879403569d65b",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3256,
+      "name_expression": "'onBeforeOpen account drift refuses route construction'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "f035c899386c8274bad40cb5b8002181624523df8ba1592215ef101c9c99a271",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3272,
+      "name_expression": "'pending-open authorization ABA does not readmit lazy route'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "d834597cca4ac069a3d996c04277cd5600b0223533439ae1c35d2217f551c609",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3296,
+      "name_expression": "'retained Close cannot pop a newer route or act after disposal'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "3be11c55ca636ac6b6eb53504173f626769ead93dcf7e6ebb26bed213f50c2fc",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3326,
+      "name_expression": "'direct stale-generation route refuses even authorized account'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "e0db817adca8345527231428d4abd0e8a80ca3262beeffadf36afb0e0ce5e331",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3337,
+      "name_expression": "'covered concept cannot act behind a newer real route'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "1024c689ae4cdd4307a987fc9d22e8b566f4e71c5c9de9193614de5103357c8b",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3368,
+      "name_expression": "'pending sign-out closes the concept and captured actions refuse'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "90d612bed1d82e44ec73dc5b060cc150d7bb6bc4e6cf25088ecf516436dfc37b",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3386,
+      "name_expression": "'Browse shares current navigation, full fake names and offline photos'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "d088b3880696264430560139f3f743dfb3fca404c71e00b86fff38f9591da01d",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3481,
+      "name_expression": "'Current photo taps cycle the filtered Browse without expanding at reduce=$reduce'",
+      "loops": [
+        "for (final reduce in [false, true])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "d0c8cdc7449961bbc090c68d366beb9c7e478a486713222b4e742ccb25c1ebc7",
+      "runtime_cases_expected": 2
+    },
+    {
+      "line": 3543,
+      "name_expression": "'Current vertical pulls remain in bounded Browse without expanding'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "ed93afc98470795b23a493c36d8d8d1ebe146b6cff1a9ed96af0e869749b3fe0",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3569,
+      "name_expression": "'Current photo cycling leaves inline invitation state untouched'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "23ed723894f8141ed7b58bc07f8addcdfd768d99b7349e09ae71a1440beed672",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3613,
+      "name_expression": "'Retained Current photo tap cannot affect a changed invitation or route'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "48565c913c3dae5f19af67e53bd8933d80ed7ac9b514422121e633f0061812c0",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3649,
+      "name_expression": "'Current bounded invitation double taps use only current delegates'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "963059aea755e778584262e688d5bdf3a287cedd94b8cd96efd409e1f264eb51",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3684,
+      "name_expression": "'Browse swipes move exactly one eligible profile'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "06297e21074a3750ae565b39d25310912acd5930f9ee47ee81ef5fe3488c38ef",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3719,
+      "name_expression": "'sent invitation stays in Browse after each other eligible profile is seen'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "298a1db355fa989337fb9693ff6bdd8d4ec8cc071a7fa8ab04f4533e0679bda6",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3769,
+      "name_expression": "'Next after Back replays the viewed profile before new profiles'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "a06d2bd160888dcb27775d4cb5466430d127237b2b4bb730f9023696866bea5c",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3791,
+      "name_expression": "'fresh Back is disabled and never exposes an unviewed profile'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "404a04595bd95958f4688efec385987f45712aac754d54ada895d1038fc15c97",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3817,
+      "name_expression": "'Back and Next replay visited profiles within the deck'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "27e062c974db7909f713353a68222fef4d842049c5b03e3e2a2f790ae0d52846",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3852,
+      "name_expression": "'applying and clearing filters retains seen Browse profiles'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "9dfc53e721e7904ab64925110155b7f37d2dec7a4d1b6fd41658d9622af57e56",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3872,
+      "name_expression": "'local reset clears seen Browse profiles without sending'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "8b191509754f5c6d08d8b683d64aa033dcbafe3083c86ed490a67a3e816f3ed0",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3891,
+      "name_expression": "'Browse Back retained callback cannot move two profiles in one frame'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "172eeba8b7d98694deb49d2930d02eef2097feb157f956b6d3b33a932f2fea66",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3914,
+      "name_expression": "'Browse Back respects one and two profile filtered decks'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "68d9591afb462ae9050da4ae3ffa4c281f01c48dfd8063c59277af8cd0452a0c",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 3943,
+      "name_expression": "'Connections shows only the current Journey; activity belongs to My ZYRA'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "dfc0c310dcbcd6d6a52e9bfc93bcf10b2ad2de988376a87ba507bf5471329d53",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4000,
+      "name_expression": "'shared account widgets and My ZYRA keep sample destinations local'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "552d5cd06ab9d279a75a31abe75e910604108c104e450a07df8c9ac0d1f1323a",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4034,
+      "name_expression": "'Browse is view-only; requests are deliberate, not automatic likes'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "d178d78c9f4eab14a0d05d0b65bad9d07f359583a63a9762b8c364206fbaf529",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4067,
+      "name_expression": "'Basic accepted request reserves its place; readiness is mutual and deliberate'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "07b7456015dca59602d3c57df1c04f0ed41d63f8dd2ec3c8fb89f8c8130d01d1",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4107,
+      "name_expression": "'received requests follow the same mutual preparation'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "ba79f11cb56c5fd17bbb779a9171d369296406c3b7b463f4f2ce9cf65ea25c39",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4121,
+      "name_expression": "'cancellation and decline do not create a Journey'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "8758be2c377b1c3de7560c2aa289041999e6439d8d025b235e1668816dd3aa8e",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4138,
+      "name_expression": "'Salam comes first and both compatibility choices are required'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "4bfe70fd207726c88643b87f0720f4d1183326e9472a35bb948526039e97184d",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4171,
+      "name_expression": "'Guardian gate and all eight stages remain meaningful'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "27af2fd45d8279139d2445e07a953294b71017dbc082a27a050b7bf34da5241b",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4229,
+      "name_expression": "'preview exposes no Pause; End stays deliberate, retains history and reset is draft-only'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "6247d39b0386e88777cff4f37b49f56c5f8436b2e78066b4149ce9c6b5ec3d9d",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4281,
+      "name_expression": "'whole-app preview performs no HTTP or real member/preference changes'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "76d06062ae7b9f5bef158a16579797e020a5bd0f5b6cfcedb142fd04c84f32de",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4413,
+      "name_expression": "'the admitted Guardian invite confirmation cancels only Omar'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "62fc468763cf07abcc7e7e652948ec6214909eca8f43f2a9e64ff46ef434747b",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4434,
+      "name_expression": "'Founder Add a Guardian retains its code page through rotation'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "6e1f0969866e7b58ffb42da40b77585922c53c1b200c2659c2b6af817df631f7",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4488,
+      "name_expression": "'Guardian plus reuses the Code page while Guardian-role invitations stay held and Circle stays working'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "51f8789c9c39a5f65e3cf05a8de1060dd8b9633c47ad69f44e706d7807c4a3b9",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4571,
+      "name_expression": "'own Profile Preview has visible and accessible Back; Ended archive lives only in My ZYRA'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "67c7c1293806ce358870ffe59c1a9eea7b8f888e2ca063570a1bc83ff39d8067",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4723,
+      "name_expression": "'Guardian role has no Seeker request or acceptance actions'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "3751b513f3b704b11ee6c96a92e9076074f8d7936eaf8931e533dbc429ee493a",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4744,
+      "name_expression": "'removing the actual Main Guardian revokes all local linked context and stale loaders'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "0c9bb1f96f60cfd2f786b1111a1b1c99a8af70a14ed30440a451efb8b90d6bb5",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4808,
+      "name_expression": "'Guardian Seekers ignores optional Gold and keeps the local roster'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "20054e731f3d664e8c964835c5fdd1c93c0d3fcf7e0e7a2768773b2f843e3d18",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4836,
+      "name_expression": "'Guardian permission choices stay linked and chat needs view'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "6f1a9bf76fb7d744992183b1442f6a655fa67c038f7067730b86dce9dd37c7c2",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 4865,
+      "name_expression": "'stale Guardian grants refuse after $change'",
+      "loops": [
+        "for (final change in ['navigation', 'stage progress', 'end'])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "727f2c3f24edd438c516d686e2709b199cf61b840c0377aaf76d51f8d647c2d7",
+      "runtime_cases_expected": 3
+    },
+    {
+      "line": 4911,
+      "name_expression": "'compact 320\u00d7568 at scale $scale stays scroll reachable'",
+      "loops": [
+        "for (final scale in [1.0, 1.4, 2.0])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "763cd20f583ba4e59b1a357461c4d7ec8189c7f435a0f098aef7c806c5cbb3eb",
+      "runtime_cases_expected": 3
+    },
+    {
+      "line": 4967,
+      "name_expression": "'actions expose labelled current-app targets and tokens'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "8b99d93150939dd1f220f28ff5696f3d3c9a8029776767645cd0d0550fa31b96",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 5002,
+      "name_expression": "'compact 200% Browse identity clears neutral controls'",
+      "loops": [],
+      "classification": "PLANNED",
+      "body_sha256": "e06f094eca3bacdd64569ca8924b74f5e87e893549f00e844566ab7426c8d71b",
+      "runtime_cases_expected": 1
+    },
+    {
+      "line": 5072,
+      "name_expression": "'fresh whole-app real-font candidates are not approval${viewport.suffix}'",
+      "loops": [
+        "for (final viewport in const [\n    (size: Size(390, 844), scale: 1.0, suffix: '_standard_final'),\n    (size: Size(320, 568), scale: 1.4, suffix: '_compact140_final'),\n    (size: Size(320, 568), scale: 2.0, suffix: '_compact200_final'),\n  ])"
+      ],
+      "classification": "PLANNED",
+      "body_sha256": "5a4a34a6ac835af5c0c6d92f29b4ece6f68665dbeb197aea60e6b6669f34d5fe",
+      "runtime_cases_expected": 3
+    }
+  ]
+}

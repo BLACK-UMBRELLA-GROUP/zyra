@@ -1,0 +1,56 @@
+{
+  "checkpoint_utc": "2026-12-02T16:02:22.235121+00:00",
+  "count_only": true,
+  "threads": [
+    {
+      "thread": "01a23775-b7e2-73f1-8a6d-d4cca0c53f21",
+      "counts": {
+        "input_tokens": 4120531,
+        "cached_input_tokens": 4021248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 23398,
+        "reasoning_output_tokens": 5881,
+        "total_tokens": 4143929
+      },
+      "timestamp": "2026-12-02T16:02:08.255Z"
+    },
+    {
+      "thread": "01a23776-4c8d-7143-9bac-95524b9b9399",
+      "counts": {
+        "input_tokens": 998069,
+        "cached_input_tokens": 958976,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5694,
+        "reasoning_output_tokens": 1394,
+        "total_tokens": 1003763
+      },
+      "timestamp": "2026-12-02T15:55:44.343Z"
+    },
+    {
+      "thread": "01a23776-6137-7661-a221-e7ed95dd34e3",
+      "counts": {
+        "input_tokens": 1074364,
+        "cached_input_tokens": 1040896,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4669,
+        "reasoning_output_tokens": 369,
+        "total_tokens": 1079033
+      },
+      "timestamp": "2026-12-02T15:58:01.605Z"
+    },
+    {
+      "thread": "01a23777-a738-7b51-b96d-6520b11ad1af",
+      "counts": {
+        "input_tokens": 3512887,
+        "cached_input_tokens": 3454464,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9592,
+        "reasoning_output_tokens": 1864,
+        "total_tokens": 3522479
+      },
+      "timestamp": "2026-12-02T16:01:56.996Z"
+    }
+  ],
+  "total_tokens": 9749204,
+  "note": "Actual latest counters before publication; no conversation content retained"
+}

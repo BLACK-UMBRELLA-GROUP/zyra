@@ -1,0 +1,27 @@
+{
+  "line": 179,
+  "sha256": {
+    "ANALYZE.json": "aec5723da3a2f430913c8f709931b7785deca638010c61df99d47e85689d0867",
+    "BASELINE_CASES.json": "78dda01d582b1b1eeeea66a1a1d80c4e53cffa0ed2c0aba387e4fcc46f6797cb",
+    "BUILD.json": "50ef546716e4e4bf81f75a7b7ea130d0ae16378646db4b22a2f599944e5d7072",
+    "CASE_PROOF.json": "554fee5f27406af50692b89551ff3ad57e7f4c9655ecaaf30acac6adaa1ec393",
+    "CLASSIFICATION.json": "b4e1abb592efd38c804326d3b3fa5a7dc9c65cca65e3c72c6796cc81cdc3f892",
+    "CODE_SIZE.json": "868378f31903eecca4d46ee8e1375e545021cdc3c91bf8d609390791f809493c",
+    "DISCOVERY.json": "69bdacaad5373816b96c6070816b8a1cc6ad53bc946e92819ff70abfe9da07d8",
+    "EVIDENCE_REVIEW.json": "d02f19813929a6ec2e775b89e740797d091b549bd52c9af31c065d7284c8f214",
+    "FINAL_CASES.json": "bee778398f8169c477d7fac64bd8c2f3702d87ddc70654b8877bf0d3092b0733",
+    "HELPER_AUDIT.json": "84fee7fb566a6de62aeca988d6b834ff088bc00f2cb10e53c32fc2f843439565",
+    "HOSTED_REQUIRED.json": "47a28d20d8a03ff50f592c1be8998f7d21d96c6f48b7fb9f68211d35dec7d476",
+    "INDEPENDENT_REVIEW.json": "18ae6f2531ea75eea9b0afc349d3ec95798470327bbfc0380c3a6c8cce8959a0",
+    "PRESERVATION.json": "5b3fd571aa62aa31b4fc193e1b6045e0a7b7d82078d97972a58cbf81764ddfcb",
+    "PUBLIC_CHECKS.json": "af255bec25510a1e4029f0e870dc7336fcace92d9b0cebd6ea1813fc9164c36a",
+    "QUEUE_RECEIPT.json": "44ec2ed12bced76cc442189fe593f962a5ad460955c746ca7ba45755a8e6a0aa",
+    "STARTUP.json": "c82451839b74c1db1fe6c36271f0734cce1c1de927ad29fccae279fb3c6f7f29",
+    "TASK_NOTE_2026-12-02.md": "d9b69c45edcf0c954e044d707ae7210fd9c450b2485604a2e9023cd1c9449cf0",
+    "USAGE_CHECKPOINT.json": "f1d7157e4aa079b531e4c7783ca8c0f80b09a5e1c8bb45cee34d67e287f0cc1a"
+  },
+  "source_files_changed": [],
+  "siblings": [],
+  "questions": [],
+  "publication_scope": "Only these scoped evidence files; inherited mixed queue staging excluded"
+}

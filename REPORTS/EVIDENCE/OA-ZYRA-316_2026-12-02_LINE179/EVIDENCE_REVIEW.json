@@ -1,0 +1,111 @@
+{
+  "line": 179,
+  "slice": "T13",
+  "verdict": "PASS - final evidence and unchanged source reviewed before publication",
+  "reviewed_utc": "2026-12-02T16:01:47.236091+00:00",
+  "review_mode": "Independent read-only; no repository mutations, no git mutations, no test runs; writes only this work JSON",
+  "findings": [],
+  "resolved_findings": [
+    {
+      "id": "T13-REVIEW-01",
+      "resolution": "CLASSIFICATION timeline refresh correctly MIXED for direct retained AppState.suggestedBy assertions; final P120/O7/M18. Seven old-only cases remain under rule11. No source change or new question."
+    }
+  ],
+  "counts": {
+    "declarations": 97,
+    "runtime_cases": 145,
+    "PLANNED": 120,
+    "OLD ONLY": 7,
+    "MIXED": 18,
+    "moved": 0,
+    "splits": 0,
+    "new_siblings": 0,
+    "new_questions": 0,
+    "pass_fail_skip_before_after": [
+      145,
+      0,
+      0
+    ]
+  },
+  "verified": {
+    "raw_baseline_final_case_tuples_exact": true,
+    "evidence_baseline_final_case_lists_exact": true,
+    "classification_case_names_match145_runtime_cases": true,
+    "focused_file_counts": [
+      6,
+      10,
+      110,
+      8,
+      2,
+      9
+    ],
+    "six_suite_baseline_final_runs_protected_no_pub": true,
+    "analyzer_clean": true,
+    "source_workflow2441_hashes_exact": true,
+    "production_lib400_hashes_exact": true,
+    "eight_scope_file_hashes_exact": true,
+    "prior_receipts26901_hashes_exact": true,
+    "build_evidence16787_hashes_exact": true,
+    "golden_capture_images7056_hashes_exact": true,
+    "new_image_paths": [],
+    "unrelated_dirty825paths_preserved": true,
+    "complete9971index_entries_exact": true,
+    "queue179_only_status_and_built_on_changed": [
+      4,
+      5
+    ],
+    "queue179_note_exact_to_acceptance": true,
+    "queue_other_rows_hash_exact_to_receipt": true,
+    "queue_excluded_from_publication": true,
+    "task_note_bytes": 3493,
+    "helper_current_direct_importer_counts": [
+      15,
+      23
+    ],
+    "support_API_private_raster_masks_thresholds_Continue_identity": true,
+    "code_size_before_after_exact": true,
+    "SOURCE_tree_f6ee9392_equals_598e50fc": "e66b08dbc423031e3f459a4be1669f54f235f918",
+    "workflow_tree_f6ee9392_equals_598e50fc": "593cc8ae0e28426530bd8838bb45343f1a3f7403",
+    "source_workflow_worktree_clean": true,
+    "scope_lists_edits_required": false,
+    "S44_preserved": true
+  },
+  "hosted": {
+    "required_source_push": 46913429463,
+    "required_jobs_green": 4,
+    "source_commit": "f6ee9392db8a94247784b8e4224319b046442222",
+    "accepted_evidence_head": "598e50fc1e3bb650ab7a6bd7af8e0ebe956b95e2",
+    "exact_source_workflow_trees_verified": true,
+    "passed": 8376,
+    "existing_skipped": 251,
+    "failed": 0,
+    "total": 8627,
+    "latest_manual_full_green": 46914832353,
+    "latest_manual_total": 8627,
+    "earlier_line172_full_green": 46887352404,
+    "total_delta": 0,
+    "selection": "668 ordinary suites same latest full green;660 atline172 plus8earlier T siblings; same4opt-in raster drivers excluded",
+    "T13_manual_dispatch_required": false,
+    "evidence_only_completion_is_gate": false,
+    "source_gate_completed_before_evidence_publication": true
+  },
+  "public_review": "PUBLIC_CHECKS records0scoped secret findings and0authored public-material hits. Inherited queue row142 money-keyword remains byte-identical and is excluded from commit. Full outgoing commit-range secret scan remains the authorized post-commit/pre-push publication check, followed by scoped push and release. No evidence-only CI wait.",
+  "reviewed_evidence_sha256": {
+    "ANALYZE.json": "aec5723da3a2f430913c8f709931b7785deca638010c61df99d47e85689d0867",
+    "BASELINE_CASES.json": "78dda01d582b1b1eeeea66a1a1d80c4e53cffa0ed2c0aba387e4fcc46f6797cb",
+    "BUILD.json": "50ef546716e4e4bf81f75a7b7ea130d0ae16378646db4b22a2f599944e5d7072",
+    "CASE_PROOF.json": "554fee5f27406af50692b89551ff3ad57e7f4c9655ecaaf30acac6adaa1ec393",
+    "CLASSIFICATION.json": "b4e1abb592efd38c804326d3b3fa5a7dc9c65cca65e3c72c6796cc81cdc3f892",
+    "CODE_SIZE.json": "868378f31903eecca4d46ee8e1375e545021cdc3c91bf8d609390791f809493c",
+    "DISCOVERY.json": "69bdacaad5373816b96c6070816b8a1cc6ad53bc946e92819ff70abfe9da07d8",
+    "FINAL_CASES.json": "bee778398f8169c477d7fac64bd8c2f3702d87ddc70654b8877bf0d3092b0733",
+    "HELPER_AUDIT.json": "84fee7fb566a6de62aeca988d6b834ff088bc00f2cb10e53c32fc2f843439565",
+    "HOSTED_REQUIRED.json": "47a28d20d8a03ff50f592c1be8998f7d21d96c6f48b7fb9f68211d35dec7d476",
+    "PRESERVATION.json": "5b3fd571aa62aa31b4fc193e1b6045e0a7b7d82078d97972a58cbf81764ddfcb",
+    "PUBLIC_CHECKS.json": "af255bec25510a1e4029f0e870dc7336fcace92d9b0cebd6ea1813fc9164c36a",
+    "QUEUE_RECEIPT.json": "44ec2ed12bced76cc442189fe593f962a5ad460955c746ca7ba45755a8e6a0aa",
+    "STARTUP.json": "c82451839b74c1db1fe6c36271f0734cce1c1de927ad29fccae279fb3c6f7f29",
+    "TASK_NOTE_2026-12-02.md": "d9b69c45edcf0c954e044d707ae7210fd9c450b2485604a2e9023cd1c9449cf0",
+    "USAGE_CHECKPOINT.json": "48caadca52dc45122b62d88004000abe88156558e7e552b12203e8a4c559c1d3"
+  }
+}

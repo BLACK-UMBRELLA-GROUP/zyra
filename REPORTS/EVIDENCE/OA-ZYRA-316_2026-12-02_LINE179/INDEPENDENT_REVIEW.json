@@ -1,0 +1,64 @@
+{
+  "line": 179,
+  "slice": "T13",
+  "verdict": "PASS - source classification and no-change scope; final evidence review pending",
+  "reviewed_utc": "2026-12-02T15:56:43.085331+00:00",
+  "review_mode": "Independent read-only review; no repo mutations or test execution",
+  "findings": [
+    {
+      "id": "T13-REVIEW-01",
+      "status": "RESOLVED IN OWNER PLAN",
+      "file": "SOURCE/test/timeline_introductions_truth_test.dart",
+      "case": "failed introductions refresh retains confirmed rows and attribution",
+      "reason": "Direct AppState.suggestedBy assertions test a retained SHARED class (map line159/source method608); conservatively MIXED per literal rule1 even though ConnectionsScreen is the only publisher for this fixture. No code movement authorized; entire file stays rule11. Owner accepted MIXED; final evidence must carry P120/O7/M18."
+    }
+  ],
+  "counts": {
+    "declarations": 97,
+    "runtime_cases": 145,
+    "PLANNED": 120,
+    "OLD ONLY": 7,
+    "MIXED": 18,
+    "moved": 0,
+    "split": 0,
+    "new_siblings": 0,
+    "existing_skips": 0,
+    "baseline_passed": 145
+  },
+  "dispositions": {
+    "timeline_introductions_truth_test.dart": "LEFT WHOLE - SHARED PRIVATE FIXTURE; main-local setUpAll/tearDownAll, Supabase MockClient, setUp/tearDown; two planned + three old + one mixed",
+    "two_door_dev_controls_test.dart": "LEFT WHOLE - SHARED PRIVATE FIXTURE; _mount/_door/_withinRail/_expectNoDoors/_RetiredDoor/_twoDoors and local setup; three planned/four old/three mixed",
+    "view_request_draft_widget_test.dart": "107 planned and3 inseparable mixed; SeekerGuardianPage absent at2893 is asserted alongside mounted planned ZyraJourneyPeerGuardiansPresentation. Keep case whole rules3/5.",
+    "app_gold_preview_visual_test.dart": "8 mixed: direct retained Gold refusal/renderer/pixel checks on old Settings and Dashboard hosts. rules3/5.",
+    "compatibility_plus_demo_visual_test.dart": "2 mixed: old ProfileUnlockScreen to planned compatibility-demo result and retained service proof. rules3/5.",
+    "continuous_onboarding_visual_test.dart": "8 planned/entry +1 mixed: old OnboardingStageIntroScreen and ENTRY RoleSelectionScreen in one unchanged declaration. rules3/5.",
+    "support/queue44_signup_flow_driver.dart": "4 exported functions:2 mixed dispatchers and2 planned identity functions. No old-only export; same private photo fixture/actual Continue paths. rules3/4.",
+    "support/zyra_rendered_text_contrast.dart": "public audit entry/type retained. Only ZyraFadeEdges use inside shared private _audit raster walk and local maskFor; no old-only export. Preserve mask/threshold, rules3/4."
+  },
+  "verified": {
+    "scoped_source_workflow_production_hashes_unchanged": true,
+    "entire_index_entry_hash_unchanged": true,
+    "source_and_workflow_git_status_clean": true,
+    "baseline_runtime_files_counts_and_small_case_names_match": true,
+    "expected_view_declaration_loop_count": 110,
+    "no_eligible_case_or_export_move": true,
+    "no_capture_flags_enabled": true,
+    "capture_writers_default_false": true,
+    "no_discovery_list_updates_needed": true,
+    "helper_direct_importers": {
+      "queue44_signup_flow_driver.dart": 15,
+      "zyra_rendered_text_contrast.dart": 23
+    },
+    "SOURCE_tree_f6ee9392_and_598e50fc": "e66b08dbc423031e3f459a4be1669f54f235f918",
+    ".github_tree_f6ee9392_and_598e50fc": "593cc8ae0e28426530bd8838bb45343f1a3f7403",
+    "source_workflow_diff_f6ee9392_to_HEAD_empty": true,
+    "final145_runtime_names_outcomes_exact": true,
+    "protected_analyzer_clean": true
+  },
+  "hosted_review": "Existing required push46913429463 and manual46914832353 on f6ee9392 are both green with8627cases in prior verified receipts. Exact SOURCE/.github trees match HEAD598e50fc. No T13 source change and no rule3 manual checkpoint trigger. Do not gate release on separate evidence-only CI; existing required source gate completed before evidence publication.",
+  "pending": [
+    "Final preservation/evidence artifacts (runtime145 exact and analyzer clean now independently verified)",
+    "final authored evidence public checks, working queue owned-cell proof, task note<4096bytes",
+    "independent final evidence review before commit/push"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "groups": {
+    "source_workflows": {
+      "files": 2441,
+      "changed_existing_paths": [],
+      "before_manifest_sha256": "d49093a97d1781bcdfeb095fcf7dc3de30677931ae14f2d24e70bcc74f9dba0a",
+      "exact_existing_bytes_equal": true
+    },
+    "production_lib": {
+      "files": 400,
+      "changed_existing_paths": [],
+      "before_manifest_sha256": "07c945b732349bbd09fd6ee205f4cb64d0f8b31ff9c808603c95dbb5cd3effb5",
+      "exact_existing_bytes_equal": true
+    },
+    "scoped": {
+      "files": 8,
+      "changed_existing_paths": [],
+      "before_manifest_sha256": "bbb91d69f51975b2b021dc642fccfe7a2ae73a6119c35655e93a768f6e1cfc75",
+      "exact_existing_bytes_equal": true
+    },
+    "prior_receipts": {
+      "files": 26901,
+      "changed_existing_paths": [],
+      "before_manifest_sha256": "2220948474758d166930d76f0340eb0e8cccbdca6ad35499d49fd5e36d47b786",
+      "exact_existing_bytes_equal": true
+    },
+    "build_evidence": {
+      "files": 16787,
+      "changed_existing_paths": [],
+      "before_manifest_sha256": "320211dbe9d90d622328ac5eb3678ab12832ba34c36f8b49812041ed1dc39150",
+      "exact_existing_bytes_equal": true
+    },
+    "golden_capture_images": {
+      "files": 7056,
+      "changed_existing_paths": [],
+      "before_manifest_sha256": "264b2c29b139c60e989cf4d500e56b7df56be1e06af2fac785f2232d6e343237",
+      "exact_existing_bytes_equal": true
+    }
+  },
+  "foreign_index_entries": 9971,
+  "foreign_index_sha256": "6e291838f21904507a18528ba5005a1a9a09e70719ff36bcce5b4f8643a25119",
+  "foreign_index_exact_equal": true,
+  "preexisting_dirty_paths": 825,
+  "changed_preexisting_dirty_paths": [],
+  "all_eight_files_byte_identical": true,
+  "no_source_or_workflow_changes": true,
+  "snapshots": "Hash manifests retained in owner work/; no source/evidence file copies made",
+  "timestamp_utc": "2026-12-02T15:59:05.392481+00:00",
+  "new_golden_or_capture_paths": [],
+  "image_set_exact_equal": true,
+  "queue_exception": "PRESERVATION hashes taken before the later authorized owner179status/built-on update. QUEUE_RECEIPT proves all other bytes preserved; index entry left intact."
+}

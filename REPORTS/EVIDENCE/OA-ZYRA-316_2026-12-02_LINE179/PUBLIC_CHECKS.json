@@ -1,0 +1,12 @@
+{
+  "A": {
+    "scoped_content_findings": 0,
+    "outgoing_scan": "gitleaks detect --source . --log-opts=origin/main..HEAD --redact after evidence commit and before push; final exact receipt in daily report"
+  },
+  "B": "No private evidence material. fable_public_check found0authored evidence hits. Working queue has1inherited money keyword at physical line169/row142; byte-unchanged outside179 by queue receipt, excluded from commit. No source/test names or data rewritten.",
+  "C": "none - no ROADMAP row",
+  "D": "none - no version change",
+  "E": "Neutral authored wording",
+  "F": "none - behavior/run instructions unchanged",
+  "publication_scope": "Only line179 evidence; mixed staged queue stays uncommitted and all foreign staging remains intact"
+}
