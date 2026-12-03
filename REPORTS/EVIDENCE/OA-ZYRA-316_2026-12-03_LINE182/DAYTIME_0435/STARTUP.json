@@ -1,0 +1,12 @@
+{
+  "work": "SOURCE/build/line182_daytime_20261203T043551Z",
+  "started_utc": "2026-12-03T04:35:56.742151+00:00",
+  "baseline_commit": "22e4236990b4b4b4f1301c406012dac0161b30b0",
+  "preserved_repo_files": 10321,
+  "index_sha256": "a18e80abb0aa3accc62e4c0ab8fae15587d316a19523537bd18ea10a1a3572d8",
+  "audit_copy": "SOURCE/build/line155/audit_before_182_daytime_20261203T043551Z_before",
+  "audit_files": 25,
+  "start_pack_bytes": 24761,
+  "source_owner": "fresh daytime line182 owner; old01a2396c not resumed",
+  "authority": "delegated Founder daytime GO; Q265 fresh attempt; Q264 copy route"
+}

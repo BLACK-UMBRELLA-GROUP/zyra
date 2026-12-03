@@ -1,0 +1,16 @@
+{
+  "A": {
+    "content_secret_scan": "gitleaks detect --no-git --source <owned evidence> --redact",
+    "exit_code": 0,
+    "findings": [],
+    "outgoing_commit_range": "Required after scoped commit and before push; publication receipt records final result"
+  },
+  "B": "15owned evidence files checked by fable_public_check.py:0hits; technical proof reviewed; no private material",
+  "C": "none: no roadmap row completed",
+  "D": "none: no app version change",
+  "E": "neutral wording; public checker0hits",
+  "F": "none: no app behaviour or run-route change",
+  "fable_checker_exit": 0,
+  "fable_log_sha256": "4839dfeeb41422fe1e8cb139f58937c1783598de8848a93de5bd8eb90a90b140",
+  "timestamp": "2026-12-03T04:42:19.135841+00:00"
+}

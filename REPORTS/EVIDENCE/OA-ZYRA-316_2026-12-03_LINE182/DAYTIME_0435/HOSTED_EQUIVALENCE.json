@@ -1,0 +1,83 @@
+{
+  "authority": "DOC-ZYRA-0559; Q254; fresh daytime replay has no source/workflow changes",
+  "checked_source_commit": "71c0a109ee4170d7b7f34489039572e9e3e4d55e",
+  "accepted_commit": "22e4236990b4b4b4f1301c406012dac0161b30b0",
+  "SOURCE_tree": "ed4a765d168008ebea07d2e808c42bd724432536",
+  "github_tree": "593cc8ae0e28426530bd8838bb45343f1a3f7403",
+  "diff_SOURCE_github_README_empty": true,
+  "connector_reverified": true,
+  "push": {
+    "run_id": 46930407964,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46930407964",
+    "jobs": [
+      {
+        "id": 143637817213,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143638662898,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143638662939,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143638663258,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "manual_full": {
+    "run_id": 46932329166,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46932329166",
+    "jobs": [
+      {
+        "id": 143644241849,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143644269298,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143644269338,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143644269341,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "totals": {
+    "passed": 8376,
+    "skipped": 251,
+    "failed": 0,
+    "total": 8627,
+    "delta": 0
+  },
+  "scope": "669 ordinary suites; four pre-existing opt-in raster drivers excluded. T16 local scope is211 cases, separate from this hosted full total.",
+  "source_receipts": [
+    "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE184/HOSTED_REQUIRED.json",
+    "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE184/HOSTED_FULL.json"
+  ],
+  "manual_full_trigger": false,
+  "evidence_only_publication": "Verifiable identical source/workflow equivalence; no additional whole-suite gate or evidence-only CI wait"
+}

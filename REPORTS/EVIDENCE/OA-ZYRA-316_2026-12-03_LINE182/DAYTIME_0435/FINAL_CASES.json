@@ -1,0 +1,1479 @@
+[
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Add a Guardian shares a link and copies the plain code",
+    "line": 398,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Add a Seeker shares a link and copies the plain code",
+    "line": 398,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Add offers an exact manual older invite and checks only on tap",
+    "line": 691,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Add offers generic older entry only for a manual empty reply",
+    "line": 731,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Add only maps the exact check limit signal",
+    "line": 631,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Add rechecks its lookup before dispatch after start telemetry",
+    "line": 810,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Add tab change retires lookup without clearing its retry",
+    "line": 771,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Guardian signup takes a pending link and checks it once",
+    "line": 543,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Scan does not offer the manual older invite flow",
+    "line": 833,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Scan drops an ACK from an earlier account generation",
+    "line": 933,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Scan ignores old lookup after cover and retry",
+    "line": 852,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Scan ignores old lookup after edit and retry",
+    "line": 852,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Scan ignores old lookup after inactive and retry",
+    "line": 852,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Scan ignores old lookup after timeout and retry",
+    "line": 852,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Scan only maps the exact check limit signal",
+    "line": 631,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "Scan shows the checked card or the current error",
+    "line": 496,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "a checked link opens its found card without another check",
+    "line": 435,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "an own-code result keeps the code and current unavailable copy",
+    "line": 525,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "current-owner accept ACK reloads real rendered caller",
+    "line": 999,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "current-owner accept rejection preserves error and allows retry",
+    "line": 1223,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "current-owner cancel ACK reloads real rendered caller",
+    "line": 999,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "current-owner cancel rejection preserves error and allows retry",
+    "line": 1223,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "current-owner decline ACK reloads real rendered caller",
+    "line": 999,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "current-owner decline rejection preserves error and allows retry",
+    "line": 1223,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "delayed Code reads cannot render after A-B",
+    "line": 1069,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "delayed Code reads cannot render after A-B-A",
+    "line": 1069,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "dismissed relationship sheet releases local action for retry",
+    "line": 1302,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "disposed accept caller cannot reload or link after ACK",
+    "line": 1052,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "disposed cancel caller cannot reload or link after ACK",
+    "line": 1052,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "disposed decline caller cannot reload or link after ACK",
+    "line": 1052,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "late accept ACK cannot publish after A-B",
+    "line": 1026,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "late accept ACK cannot publish after A-B-A",
+    "line": 1026,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "late cancel ACK cannot publish after A-B",
+    "line": 1026,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "late cancel ACK cannot publish after A-B-A",
+    "line": 1026,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "late decline ACK cannot publish after A-B",
+    "line": 1026,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "late decline ACK cannot publish after A-B-A",
+    "line": 1026,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "older service-triggered refresh cannot overwrite latest rows/code",
+    "line": 1153,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "ordinary Add a Seeker requires relationship and sends one request",
+    "line": 959,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "production read defaults retain not-ready refusal",
+    "line": 985,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "rapid public Accept taps start only one relationship request",
+    "line": 1270,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "rapid public cancel taps dispatch at most one RPC",
+    "line": 1132,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "rapid public decline taps dispatch at most one RPC",
+    "line": 1132,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "relationship choice cannot dispatch old request after A-B",
+    "line": 1101,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "relationship choice cannot dispatch old request after A-B-A",
+    "line": 1101,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "retained public accept refuses stale displayed owner A-B",
+    "line": 1187,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "retained public accept refuses stale displayed owner A-B-A",
+    "line": 1187,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "retained public cancel refuses stale displayed owner A-B",
+    "line": 1187,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "retained public cancel refuses stale displayed owner A-B-A",
+    "line": 1187,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "retained public decline refuses stale displayed owner A-B",
+    "line": 1187,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "retained public decline refuses stale displayed owner A-B-A",
+    "line": 1187,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_code_caller_lifetime_test.dart",
+    "name": "rotation requires confirmation and publishes through a stale refresh and pause",
+    "line": 593,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "Guardian uses only existing role catalog, not Seeker samples",
+    "line": 405,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "Insights retains 24 content choices and no design comparisons",
+    "line": 190,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "Now has 40 content choices including resume request and no design group",
+    "line": 80,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "Seeker current-data swipe controls options without a tab jump",
+    "line": 469,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "Updates choices retain the existing truthful source states",
+    "line": 174,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "all Insights and reflection choices dispatch without changing tab",
+    "line": 232,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "all existing Now card choices dispatch to their exact owners",
+    "line": 120,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "current data preserves the actual tab when preview is activated",
+    "line": 265,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "equivalent aliases remain selected only while their state is current",
+    "line": 342,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "fresh Guardian Dashboard stays blank until data is chosen",
+    "line": 517,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "fresh developer My ZYRA stays blank until a dropdown option is chosen",
+    "line": 288,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "host-provided fixture choices act only through code without dropdowns",
+    "line": 443,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "recent changes contains exactly the three existing change cards",
+    "line": 149,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_dashboard_page_options_test.dart",
+    "name": "revoked authority and release mode cannot create sample state",
+    "line": 379,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Guardian Basic fixture entry refuses a newly revoked Founder claim",
+    "line": 561,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Guardian Basic stays a local sample on gender change",
+    "line": 357,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Guardian code fixture entry survives disposal of its initiating child during fresh authorization",
+    "line": 624,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Guardian fixture entry refuses a newly revoked Founder claim",
+    "line": 561,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Guardian member Settings route returns without signout or reset",
+    "line": 271,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Onboarding fixture entry refuses a newly revoked Founder claim",
+    "line": 561,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Onboarding opens full Welcome then real Guardian setup",
+    "line": 398,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Onboarding opens full Welcome then real Seeker setup",
+    "line": 398,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Seeker Basic fixture entry refuses a newly revoked Founder claim",
+    "line": 561,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Seeker Basic stays a local sample on gender change",
+    "line": 357,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Seeker code fixture entry survives disposal of its initiating child during fresh authorization",
+    "line": 624,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Seeker fixture entry refuses a newly revoked Founder claim",
+    "line": 561,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess Seeker member Settings route returns without signout or reset",
+    "line": 271,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess guardian signup membership is a guarded local sample",
+    "line": 160,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess main local female Guardian preview opens its shell",
+    "line": 325,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess main local female Seeker preview opens its shell",
+    "line": 325,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess main local male Guardian preview opens its shell",
+    "line": 325,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess main local male Seeker preview opens its shell",
+    "line": 325,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess planned member navigation has five destinations without access pills at 320.0 width and 1.5 text scale",
+    "line": 225,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess planned member navigation has five destinations without access pills at 390.0 width and 1.0 text scale",
+    "line": 225,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_access_test.dart",
+    "name": "ZyraDeveloperAccess seeker signup membership is a guarded local sample",
+    "line": 160,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "App Lock teardown restores choices only after same-session proof",
+    "line": 1182,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "Clear discards conversation samples and restores colliding native history",
+    "line": 785,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "Guardian role has no title affordance even with the pinned claim",
+    "line": 933,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LINE155 B 375 @1.0 fit and text",
+    "line": 2800,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LINE155 B 375 @1.3 fit and text",
+    "line": 2800,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LINE155 B 430 @1.0 fit and text",
+    "line": 2800,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LINE155 B 430 @1.3 fit and text",
+    "line": 2800,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LINE155 B exact Continue and options follow current person only",
+    "line": 2893,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LINE155 B keeps One capacity and free Browse; Basic 0/1",
+    "line": 2859,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LINE155 has no layout selector in any role or after Clear",
+    "line": 2938,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 2 V4 sample archive keeps shell navigation and revokes on Clear",
+    "line": 975,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 34 Guardian pause keeps its own About text on resume",
+    "line": 2320,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 34 Guardian verification keeps the selected role",
+    "line": 2289,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 34 Start sign-up is local and paused accounts are gated",
+    "line": 1720,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 34 female setup uses applicable 325 and preserves the choice on resume",
+    "line": 2067,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 34 preset unfinished state can be switched off explicitly",
+    "line": 2349,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 34 progress long press freshly admits Developer",
+    "line": 1990,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 34 resumed setup preserves the selected identity and biography",
+    "line": 2241,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 34 setup resumes the saved step and completion clears the gate",
+    "line": 2018,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 34 unfinished setup also blocks an eligible Journey restart",
+    "line": 2118,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 34 unfinished setup blocks an ordinary Journey request",
+    "line": 2094,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 36 Guardian first entry visits every page once and Replay returns to Settings",
+    "line": 1474,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 36 Seeker first entry visits every page once and Replay returns to Settings",
+    "line": 1474,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 36 a completed tour callback cannot advance the same index in Replay",
+    "line": 1655,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 36 completed first signup clears old sample Journeys before its mandatory tour",
+    "line": 1608,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 36 retired owner cannot advance a captured tour callback",
+    "line": 1699,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 49 Guardian Network sends a sample and Received replies stay fixed",
+    "line": 624,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 49 an Additional Guardian sends for Main approval before a reply",
+    "line": 673,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK 49 shares a sample introduction into Main and opens its full profile",
+    "line": 565,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK44 paused Founder bridge blocks developer sends until manual unpause",
+    "line": 425,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK50 actual Guardian Apple backup retains its signup provider and rejects stale actions",
+    "line": 1844,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK50 actual Guardian Google backup retains its signup provider and rejects stale actions",
+    "line": 1844,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK50 actual Seeker Apple backup retains its signup provider and rejects stale actions",
+    "line": 1844,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "LOCK50 actual Seeker Google backup retains its signup provider and rejects stale actions",
+    "line": 1844,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "Q245 actual unverified Profiles Compatibility preserves privacy before and after reveal",
+    "line": 1774,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "SIGN_UP V2 Unverified withdraws a Guardian profile but can browse Network",
+    "line": 2176,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "a token event alone never publishes panel authority",
+    "line": 1404,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "account change before refresh starts retires the captured session",
+    "line": 1459,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "all My ZYRA presets include LOCK 34 setup continuation where required",
+    "line": 511,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "claim denial empties choices even after same-session reproof",
+    "line": 1286,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "every inactivity email returns to My ZYRA with the correct kept or removed history",
+    "line": 473,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "explicit refresh denies missing claim",
+    "line": 1433,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "explicit refresh denies replayed session",
+    "line": 1433,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "explicit refresh denies stale session",
+    "line": 1433,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "explicit refresh denies wrong JWT claim",
+    "line": 1433,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "explicit refresh denies wrong claim",
+    "line": 1433,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "explicit refresh denies wrong issuer",
+    "line": 1433,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "explicit refresh denies wrong principal",
+    "line": 1433,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "explicit refresh denies wrong session",
+    "line": 1433,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "missing membership uses local Seeker One and Clear returns to it",
+    "line": 539,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "offstage and covered title callbacks cannot open the panel",
+    "line": 886,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "ordinary Seeker title opens the Basic panel after explicit refresh",
+    "line": 827,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "other Seeker with claim has no Developer UI",
+    "line": 1368,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "owned nested title admits current editor and rejects covered callbacks",
+    "line": 730,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "panel proof and View as preserve unselected native request state",
+    "line": 707,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "pinned Seeker without claim has no Developer UI",
+    "line": 1368,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "same-account SDK session replacement while locked wipes choices",
+    "line": 1310,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "sample Journey requests title opens after a delayed refresh",
+    "line": 1030,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "sample Journey title opens after a delayed refresh",
+    "line": 1030,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "sample requests lose access on title refresh timeout until explicit reproof",
+    "line": 1095,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "sample requests lose access when the old proof expires during refresh",
+    "line": 1095,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "sign-out from App Lock wipes choices even after same-session proof",
+    "line": 1310,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "sign-out intent clears the overlay and removes only its sheet",
+    "line": 945,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "temporary refresh error suspends choices until explicit reproof",
+    "line": 1249,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "unlock waits for a retired refresh then reproofs once",
+    "line": 1216,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_panel_entry_test.dart",
+    "name": "wrong actual project is rejected with no refresh",
+    "line": 1444,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "Ended actions stay local and Clear reveals the real archive",
+    "line": 708,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "Guardian keeps ordinary access and sample actions stay local",
+    "line": 524,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "LOCK44 pause blocks every outgoing sample writer and preserves waiting state",
+    "line": 155,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "LOCK44 sample send policy fails closed and retires on owner replacement",
+    "line": 193,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "Q171 Everything preserves gate-only setup and permits cancellation",
+    "line": 209,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "Q173 Clear restores baseline before selecting the approved local default",
+    "line": 228,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "Q173 an unauthorized clear cannot establish a sample default",
+    "line": 269,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "Q174 Guardian Basic retires and rejects every own-account notice",
+    "line": 285,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "Q174 Guardian One retires and rejects every own-account notice",
+    "line": 285,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "a full real plan offers no fictional replacement choice",
+    "line": 401,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "a sample fills a known spare place and only samples can be replaced",
+    "line": 415,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "additive Ended keeps archive retry and ordinary rows",
+    "line": 477,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "expired restart uses its Past date, skips cancellation and resets on Begin",
+    "line": 779,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "full capacity needs explicit choice and acceptance reserves one place",
+    "line": 628,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "independent controls preserve explicit zero and signed-in real data",
+    "line": 344,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "ordinary My ZYRA projects sample counts and Needs you",
+    "line": 931,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "preview request and cancellation share the Sent and Past records",
+    "line": 306,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "requests perform Accept, Decline, Cancel and grouped Past offline",
+    "line": 650,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "restart requires Seeker One, known free places and a recent archive",
+    "line": 745,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "sample Introductions open a read-only profile offline",
+    "line": 850,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "sample full profile opens compatibility and hides across lists",
+    "line": 881,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "signed out, stale or unverified plan cannot accept a sample request",
+    "line": 610,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "unfinished setup blocks sample sending and accepting until cleared",
+    "line": 323,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_developer_samples_test.dart",
+    "name": "unknown real occupancy is never treated as a spare place",
+    "line": 463,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_feedback_account_lifetime_test.dart",
+    "name": "account change during platform lookup never sends the old draft",
+    "line": 100,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_feedback_account_lifetime_test.dart",
+    "name": "account replacement withdraws a retained draft and controls",
+    "line": 216,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_feedback_account_lifetime_test.dart",
+    "name": "late success is discarded after a different account signs in",
+    "line": 124,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_feedback_account_lifetime_test.dart",
+    "name": "late success is discarded after same-account generation changes",
+    "line": 144,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_feedback_account_lifetime_test.dart",
+    "name": "normal submit preserves payload and original caller",
+    "line": 173,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_feedback_account_lifetime_test.dart",
+    "name": "old successful send cannot thank a replacement account",
+    "line": 254,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_feedback_account_lifetime_test.dart",
+    "name": "ordinary send still displays thanks for its unchanged owner",
+    "line": 281,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_feedback_account_lifetime_test.dart",
+    "name": "pending sign-out refuses dispatch despite retained SDK session",
+    "line": 163,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_feedback_account_lifetime_test.dart",
+    "name": "retained Send callback cannot submit into the next account",
+    "line": 235,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "Additional Guardian denies all Journey preview setters and reveals no Journey rows",
+    "line": 181,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "Guardian Insights excludes Now-only legacy Journey and roster choices",
+    "line": 353,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "Guardian grouped menu opens on narrow large-text screens",
+    "line": 411,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "Home and second Preview retain their own existing tools",
+    "line": 376,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "Main Journey choices retain slot caps, canonical stages and review prerequisite",
+    "line": 210,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "Network role, scene and reset operate the existing GNContext without granting production authority",
+    "line": 239,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "Seekers named values use existing bounded counts and preserve received-invite denial",
+    "line": 135,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "a menu opened before a role change cannot restore Main access",
+    "line": 395,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "dashboard Actions separates every category without nested panels",
+    "line": 75,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "network Actions separates every category without nested panels",
+    "line": 75,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "notifications Actions separates every category without nested panels",
+    "line": 75,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "ordinary members receive no Guardian developer panel",
+    "line": 431,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "profile Actions separates every category without nested panels",
+    "line": 75,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_guardian_page_options_test.dart",
+    "name": "seekers Actions separates every category without nested panels",
+    "line": 75,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "Founder can refresh and sign out but cannot change Auth identity",
+    "line": 245,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "Founder data operations never reach the underlying transport",
+    "line": 163,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "body arriving after preview begins never reaches the consumer",
+    "line": 119,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "both SDK initializers install the guard and only guarded chat uses Realtime",
+    "line": 336,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "latch blocks a switched personal token; old Founder token stays denied",
+    "line": 191,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "late member response is discarded after an account boundary",
+    "line": 95,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "logout and account replacement deny newly dispatched old tokens",
+    "line": 68,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "ordinary member auth passes through outside preview",
+    "line": 285,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "preview denial remains a typed PostgREST error, not a null crash",
+    "line": 25,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "preview profile values do not replace cached real identity",
+    "line": 305,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "same-account response is not discarded by repeated preview exit",
+    "line": 144,
+    "result": "success",
+    "skipped": false
+  },
+  {
+    "file": "zyra_internal_preview_client_test.dart",
+    "name": "unknown tokens and another host cannot forward data",
+    "line": 216,
+    "result": "success",
+    "skipped": false
+  }
+]

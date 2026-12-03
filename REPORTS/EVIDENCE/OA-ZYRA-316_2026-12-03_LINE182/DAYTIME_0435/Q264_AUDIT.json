@@ -1,0 +1,379 @@
+{
+  "authority": "Q264 answer2Dec19:46UTC",
+  "prior_event": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE182/IGNORED_AUDIT_SIDE_EFFECT.json",
+  "runs": [
+    {
+      "run": "before",
+      "preserved_before": "SOURCE/build/line155/audit_before_182_daytime_20261203T043551Z_before",
+      "compared_after": "SOURCE/build/line155/audit_before_182_daytime_20261203T043551Z_after",
+      "changed_count": 22,
+      "changes": [
+        {
+          "file": "j02_sara_375_10.json",
+          "before_sha256": "8f346e2203e4fa665bb3bd07be7a049f25365ffa39716caa36957065238d2bca",
+          "after_sha256": "6b816343cfb530118aaf69ef40d09dce179528b795d2ee6ea346b8c45398d7d6",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j02_sara_375_13.json",
+          "before_sha256": "9f5caa81e949e340999e864af4ca28bdfdc3cc597f141e38d32410fbe129e416",
+          "after_sha256": "77074b0659d872675d6b00879308961bc1c6d9f383dd23897c936f215925cf47",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j02_sara_430_10.json",
+          "before_sha256": "34eff9608d4b13f23eaddaf94cb63c62effd17fca4a539120398b83b4ac8e3cb",
+          "after_sha256": "1ebe1c4284fc8c0099be4981891f093d8d5e17a9b34e2ebdd83d1ac08b3d0ffc",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j02_sara_430_13.json",
+          "before_sha256": "efa28cdb9a70b3689dff27105eaad202cc0dc5e24f4a53fa2b201d566edeea39",
+          "after_sha256": "bbbd88920c3fdd651b2508c2ed4ca985554491d1a3467d7653c92fac5323aef9",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j03_aisha_375_10.json",
+          "before_sha256": "2e7e560b6d0727648a8d46e7ebda4e7306ba8b7f24c78acac16ef303e30dd76a",
+          "after_sha256": "eca762155858a7f4a0eee949b3d64b4c8eb0d12b6b6fb514d2cb70e5f3deb822",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j03_aisha_375_13.json",
+          "before_sha256": "ea2dbd1d3be72b8c622dd5b5f7de77de1ddc2d82f102380d157ffa68de178066",
+          "after_sha256": "cd72f94573f90207da45b6c4ceb2278ac8a5f8e439e1f1c17a9cce2befd0506d",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j03_aisha_430_10.json",
+          "before_sha256": "76d1c7817fde02f28de904514a9d59002a024c06997d99b8a2fd45b767f46fb9",
+          "after_sha256": "2737cabc96f8d1acb0ada30f19fe4e92dda5187ebe8baa2e0074c73c15772a14",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j03_aisha_430_13.json",
+          "before_sha256": "1dc09e3ad363240d4c70d21e923a7cf9065d3ff262adaab4acc8ec357cc2ac60",
+          "after_sha256": "ea38addea5d8e186e4aee0b42d233650d9f989e27799dc4cebb0705ad0e193ee",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j04_free_375_10.json",
+          "before_sha256": "ddf3293519cb1433c28281d6b2b76cae0ad17befacd797e5f5706f450e2b6164",
+          "after_sha256": "a0d41ed255a5dba70053f40e3374cde5f653e0bb494cd1326d84e64501590d27",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j04_free_375_13.json",
+          "before_sha256": "8e4795dad81ac24b53024355063fe8fdbf9ab96f734748d225fa4883fa2f714f",
+          "after_sha256": "c9c5aae913b902818c2d5a2576e605dfcc0b6b6da6a9b9a728cc2d57788f35d2",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j04_free_430_10.json",
+          "before_sha256": "3325fc2419524e8d4a133bcb5d5457f5ce3dbc68d29f9f56d5bb2ad02ded526d",
+          "after_sha256": "9911cbb91b5a74d0eb3e6818a1c1c41edbaf68768a925a638ba52288336cedc7",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j04_free_430_13.json",
+          "before_sha256": "b57d4555979f02222710684ea98fddfa1ab5274d59e2ab1f7bab055d1244adf1",
+          "after_sha256": "c27ba75bf223f6a0d8e6a6bd340b75b561e57340de210272ee74dad7bd454f42",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j05_maryam_375_10.json",
+          "before_sha256": "496a3470170aebe427535d66db9fb93ea0d2d4b746fe174e400f776612939d0c",
+          "after_sha256": "37d1b7d779e31dc35311ac1eba8d4fccc7d9aee9904ea54459038879c4e12ad3",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j05_maryam_375_13.json",
+          "before_sha256": "aaa98ba9cf727793275979f2cbe05525ca8abb618feacd203d4e8c81b4cc12af",
+          "after_sha256": "e82e8e93f991b7c63a8d582944104dea07e32fcdf53d9a4a3607dd3a8bff62de",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j05_maryam_430_10.json",
+          "before_sha256": "e62a06dc86ea77a938c3eddc82c15f3b9714266458ea24e3a5585a01b18a5967",
+          "after_sha256": "fe07c4c1a946a7d241579a771623a3e716c3416d29105eb9c107839ec2b3073c",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j05_maryam_430_13.json",
+          "before_sha256": "754001dbf82928b20dc3660be95918344dffe3eff808f149796e2050d908b4dc",
+          "after_sha256": "259aa15a1ce8acdaa5e484ecfdbe850ee254e624fb1580d8aad3c70c1e2a85d0",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_375_10.json",
+          "before_sha256": "ed68473c00d38bc0a0ea8f1fbbcc3c54af539bc0ca282c400ea94ccacc651862",
+          "after_sha256": "712d77e74d3b1cadad2c1739a16e832b2c36ab0dd864909c42ce8b5e9598d7ed",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_375_13.json",
+          "before_sha256": "cefc57376a2da1455d9a036b4d8cccabd7f2886141cd77517034679509ddb806",
+          "after_sha256": "657454fe6abc53731a42de221b4125ffaff064aefcdada241fd64dbbff51c076",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_375_13_actions.json",
+          "before_sha256": "20325ac2e1f997595dc69d1e54b105fda2ee3ba2181d7551803804b851c3dcf6",
+          "after_sha256": "b711ad038317db3374fc7dc1646b41b343c14526e6eebb9b90ed2d4a37255855",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_375_13_plans.json",
+          "before_sha256": "dcf7b7ec0f1585bbc5a483e4edfca09712b3d83760a7c99b911e66ead0d3c9fa",
+          "after_sha256": "6ed4fd41ea37fc51cda316ba52819b797a952e3353908356818bc373a969920b",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_430_10.json",
+          "before_sha256": "4418941b52b6a064eb25673a7fa28c0994c18563e50f2707eb925c52ce56e4fb",
+          "after_sha256": "b53f6ecad9ce81ef1ee2222f83846437c17ebcfe323525adddc4bc1504770e34",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_430_13.json",
+          "before_sha256": "0370753ab6236eb08c1dfe2833462a4a9158c9f4734f3ab79be51fd0f78f89bb",
+          "after_sha256": "7d99537ceedf031378f7afffd4f216971ed32ba9374ca26a16520aa54ed7f101",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "run": "after",
+      "preserved_before": "SOURCE/build/line155/audit_before_182_daytime_20261203T043551Z_after",
+      "compared_after": "SOURCE/build/line155/audit",
+      "changed_count": 22,
+      "changes": [
+        {
+          "file": "j02_sara_375_10.json",
+          "before_sha256": "6b816343cfb530118aaf69ef40d09dce179528b795d2ee6ea346b8c45398d7d6",
+          "after_sha256": "63fdae6f4c294a448b1de6f453e74ad4daff91d8b5f56f7cd51732bae551dcc3",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j02_sara_375_13.json",
+          "before_sha256": "77074b0659d872675d6b00879308961bc1c6d9f383dd23897c936f215925cf47",
+          "after_sha256": "1ec2c54d997a3716caa749660db709eef07c75b46a7e81fecb8f082ae9996b1f",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j02_sara_430_10.json",
+          "before_sha256": "1ebe1c4284fc8c0099be4981891f093d8d5e17a9b34e2ebdd83d1ac08b3d0ffc",
+          "after_sha256": "ed72f83f751339029bc6874e19a584706fe6db8ed7248a1e2c167b91d16461db",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j02_sara_430_13.json",
+          "before_sha256": "bbbd88920c3fdd651b2508c2ed4ca985554491d1a3467d7653c92fac5323aef9",
+          "after_sha256": "a63c95e1a6a9804fe78a5513baf5400fba7c12fd6e61dea5604151d0eb054738",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j03_aisha_375_10.json",
+          "before_sha256": "eca762155858a7f4a0eee949b3d64b4c8eb0d12b6b6fb514d2cb70e5f3deb822",
+          "after_sha256": "ad1e00b5e6de333b2f6c2043880952212c99923a8e35e4fccb73fd809489ecde",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j03_aisha_375_13.json",
+          "before_sha256": "cd72f94573f90207da45b6c4ceb2278ac8a5f8e439e1f1c17a9cce2befd0506d",
+          "after_sha256": "5ba31a214e2c810d636489c895e8ec6a402c70e54adc468f15c1321dbf673e2a",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j03_aisha_430_10.json",
+          "before_sha256": "2737cabc96f8d1acb0ada30f19fe4e92dda5187ebe8baa2e0074c73c15772a14",
+          "after_sha256": "ed25f3be8cff4bde8a3495270b5011650f7a5860a30d89ba8a5b5629a5346227",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j03_aisha_430_13.json",
+          "before_sha256": "ea38addea5d8e186e4aee0b42d233650d9f989e27799dc4cebb0705ad0e193ee",
+          "after_sha256": "edaefd158243de41aba04ea7e1bd424c12d5f6ceb6098a76b3e0877471ba522b",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j04_free_375_10.json",
+          "before_sha256": "a0d41ed255a5dba70053f40e3374cde5f653e0bb494cd1326d84e64501590d27",
+          "after_sha256": "75b8449e7e010e287375e0d7c8ce94d7ba264ef1e1908aa12b19a93a0514085e",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j04_free_375_13.json",
+          "before_sha256": "c9c5aae913b902818c2d5a2576e605dfcc0b6b6da6a9b9a728cc2d57788f35d2",
+          "after_sha256": "92fb2680f1fe7fbf709e29b8b8c74e2216786680dfae25d55913b1facd4e6b50",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j04_free_430_10.json",
+          "before_sha256": "9911cbb91b5a74d0eb3e6818a1c1c41edbaf68768a925a638ba52288336cedc7",
+          "after_sha256": "c85a4df75fd0efc0cc9c7376a04948ddc473b683c0fa94ef9c8a58bb362d3fb1",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j04_free_430_13.json",
+          "before_sha256": "c27ba75bf223f6a0d8e6a6bd340b75b561e57340de210272ee74dad7bd454f42",
+          "after_sha256": "357afb80be70f74ba168f3cde354125c550955c02b467f2c4ca4cdabb5d7ed6d",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j05_maryam_375_10.json",
+          "before_sha256": "37d1b7d779e31dc35311ac1eba8d4fccc7d9aee9904ea54459038879c4e12ad3",
+          "after_sha256": "eb172e8f5314716ca6dcf5b9fa44d4cfb471f82f9e859e52c7b72af230eceaf8",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j05_maryam_375_13.json",
+          "before_sha256": "e82e8e93f991b7c63a8d582944104dea07e32fcdf53d9a4a3607dd3a8bff62de",
+          "after_sha256": "a295f93049b6b4d01dc7a5615cbffbb105b9ad1988860891220b74e58f5fe725",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j05_maryam_430_10.json",
+          "before_sha256": "fe07c4c1a946a7d241579a771623a3e716c3416d29105eb9c107839ec2b3073c",
+          "after_sha256": "e91f7c629400aba4a79955264aa27a48a3d864830fed95613cdfa6dc14c3ff9a",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j05_maryam_430_13.json",
+          "before_sha256": "259aa15a1ce8acdaa5e484ecfdbe850ee254e624fb1580d8aad3c70c1e2a85d0",
+          "after_sha256": "f7d72296c30aed7e13b29214726051970269e4ac872448551bf7c494419dd8e2",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_375_10.json",
+          "before_sha256": "712d77e74d3b1cadad2c1739a16e832b2c36ab0dd864909c42ce8b5e9598d7ed",
+          "after_sha256": "7e1a5bae352bb3ebf02a4790830ac797c90dfb4f7f01a547b1aa46a5a8332f96",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_375_13.json",
+          "before_sha256": "657454fe6abc53731a42de221b4125ffaff064aefcdada241fd64dbbff51c076",
+          "after_sha256": "fe5e83a7ad8214eea0e6e347e6723211ce388059c7992dbeeb2584afa558c93d",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_375_13_actions.json",
+          "before_sha256": "b711ad038317db3374fc7dc1646b41b343c14526e6eebb9b90ed2d4a37255855",
+          "after_sha256": "1c16feb5cc44fcdf8e9d301afdb95e11b2d9e68db9fac9d0eafc161e5e5ffd88",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_375_13_plans.json",
+          "before_sha256": "6ed4fd41ea37fc51cda316ba52819b797a952e3353908356818bc373a969920b",
+          "after_sha256": "84a69c2cce314bfe736921cb9e9f9176195e07c6725fbd57deb9fd311295ac57",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_430_10.json",
+          "before_sha256": "b53f6ecad9ce81ef1ee2222f83846437c17ebcfe323525adddc4bc1504770e34",
+          "after_sha256": "7b7712ee5d33cd2bd662337c287fbb30350a84de1f39ed5aee1d22a85567ec98",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        },
+        {
+          "file": "j07_basic_430_13.json",
+          "before_sha256": "7d99537ceedf031378f7afffd4f216971ed32ba9374ca26a16520aa54ed7f101",
+          "after_sha256": "601fe9b98a86851d803e05264d07ed77db0599b82371ed414738ef64ce9d88e7",
+          "changed_fields": [
+            "/raster_readiness/render_identity_geometry_sha256"
+          ]
+        }
+      ]
+    }
+  ],
+  "only_run_specific_digest_changed": true,
+  "all_folders_retained": true,
+  "restored_or_fabricated_old_bytes": false,
+  "capture_generation": false,
+  "published_line155_and_screens_unchanged": 85
+}

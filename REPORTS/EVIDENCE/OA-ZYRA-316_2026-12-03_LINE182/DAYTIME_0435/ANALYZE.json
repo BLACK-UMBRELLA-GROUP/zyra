@@ -1,0 +1,7 @@
+{
+  "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+  "exit_code": 0,
+  "result": "Analyzing SOURCE...                                             \nNo issues found! (ran in 22.6s)",
+  "stderr": "",
+  "log_sha256": "b71af897bb86528a371152855468c2dd80825baffac0d4fe82d00677d18e652d"
+}

@@ -1,0 +1,123 @@
+{
+  "line": 182,
+  "authority": "DOC-ZYRA-0559 rules3/11; Q254/Q261/Q262",
+  "declarations": 151,
+  "cases_before": 211,
+  "cases_after": 211,
+  "passed_before": 211,
+  "passed_after": 211,
+  "skipped": 0,
+  "failed": 0,
+  "exact_file_name_line_outcome_parity": true,
+  "all_eight_byte_identical": true,
+  "moved": 0,
+  "split": 0,
+  "new_siblings": [],
+  "manifests_support_workflow_changes": [],
+  "classification_source": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-02_LINE182/CLASSIFICATION.json",
+  "files": [
+    {
+      "file": "SOURCE/test/zyra_code_caller_lifetime_test.dart",
+      "declarations": 27,
+      "runtime_cases": 51,
+      "counts": {
+        "PLANNED": 40,
+        "MIXED": 2,
+        "OLD ONLY": 9
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE (rule 11); two rule 3 MIXED cases retained",
+      "sha256": "5c020bbd2d022256881117ee5a2689349ebfd9914a4835559f4a357b6dd6d05c"
+    },
+    {
+      "file": "SOURCE/test/zyra_dashboard_page_options_test.dart",
+      "declarations": 14,
+      "runtime_cases": 14,
+      "counts": {
+        "PLANNED": 11,
+        "MIXED": 3,
+        "OLD ONLY": 0
+      },
+      "disposition": "LEFT WHOLE - MIXED (rule 3)",
+      "sha256": "ac3e852879bc2386ee930725f441914e08ff0cd1ee451b616ec7254d5b15fbd7"
+    },
+    {
+      "file": "SOURCE/test/zyra_feedback_account_lifetime_test.dart",
+      "declarations": 9,
+      "runtime_cases": 9,
+      "counts": {
+        "PLANNED": 5,
+        "MIXED": 0,
+        "OLD ONLY": 4
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE (rule 11)",
+      "sha256": "23ef712b7316c636361793dbaa36e8200486c50bcd5f72cdf4036620520cc263"
+    },
+    {
+      "file": "SOURCE/test/zyra_developer_access_test.dart",
+      "declarations": 8,
+      "runtime_cases": 21,
+      "counts": {
+        "PLANNED": 10,
+        "ENTRY": 0,
+        "MIXED": 11,
+        "OLD ONLY": 0
+      },
+      "disposition": "LEFT WHOLE - MIXED (rule 3); no OLD ONLY case",
+      "sha256": "4cb905d73a354848841e25561ec65d0a24c1013bcb9cb29d03f62c60fc044fe2"
+    },
+    {
+      "file": "SOURCE/test/zyra_developer_panel_entry_test.dart",
+      "declarations": 48,
+      "runtime_cases": 66,
+      "counts": {
+        "PLANNED": 61,
+        "ENTRY": 0,
+        "MIXED": 5,
+        "OLD ONLY": 0
+      },
+      "disposition": "LEFT WHOLE - MIXED (rule 3); no OLD ONLY case",
+      "sha256": "e12461863a8d0e722362fe298b2627ed995a557e54621b02074fdb1d15a7f198"
+    },
+    {
+      "file": "SOURCE/test/zyra_developer_samples_test.dart",
+      "declarations": 23,
+      "runtime_cases": 24,
+      "counts": {
+        "PLANNED": 20,
+        "MIXED": 2,
+        "OLD ONLY": 2
+      },
+      "disposition": "LEFT WHOLE - SHARED PRIVATE FIXTURE",
+      "sha256": "6f7227c3ca63f21dd2bfbf5249843d52fbf6e5c2eab194d9a69b7bd9bd18a5ad"
+    },
+    {
+      "file": "SOURCE/test/zyra_guardian_page_options_test.dart",
+      "declarations": 10,
+      "runtime_cases": 14,
+      "counts": {
+        "PLANNED": 13,
+        "MIXED": 1,
+        "OLD ONLY": 0
+      },
+      "disposition": "LEFT WHOLE - MIXED",
+      "sha256": "3b299c13f85157a65c9ed4c58996a688c9e0696881fbae6277c15852d8c3249f"
+    },
+    {
+      "file": "SOURCE/test/zyra_internal_preview_client_test.dart",
+      "declarations": 12,
+      "runtime_cases": 12,
+      "counts": {
+        "PLANNED": 11,
+        "MIXED": 1,
+        "OLD ONLY": 0
+      },
+      "disposition": "LEFT WHOLE - MIXED TEXT CONTRACT; NO OLD IMPORT",
+      "sha256": "368b5aab77d6e218276263f223dc32c588f8610311bd0cbfb4d4c3dcc4968542"
+    }
+  ],
+  "raw_logs_ignored": "SOURCE/build/line182_daytime_20261203T043551Z",
+  "raw_sha256": {
+    "before.jsonl": "c66d734a9733e5aa048e355217c9b483e6b4909e8e5fccf01cb222a535f1a4d7",
+    "after.jsonl": "39a1595bc492512f35fd253d66df419d53e3547c0a48fa39d36bafa4cde4cd5b"
+  }
+}

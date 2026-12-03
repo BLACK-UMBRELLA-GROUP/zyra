@@ -1,0 +1,51 @@
+{
+  "authority": [
+    "Fresh daytime Shakeel GO",
+    "DOC-ZYRA-0559",
+    "OA-ZYRA-316",
+    "DR-ZYRA-274",
+    "Q254",
+    "Q261",
+    "Q262",
+    "Q264",
+    "Q265"
+  ],
+  "work_scope": "Line182 only; all8 current originals retained byte-identical under rules3/11",
+  "start_pack_bytes": 24761,
+  "named_reads": [
+    "Live T16 brief",
+    "Queue header and exact182-187rows",
+    "Q254/Q264/Q265",
+    "Prior T16 classification and preservation records",
+    "Protected driver and code_size.py",
+    "ZYRA rules and handover standard",
+    "Independent reviewer: all8tests and dependencies",
+    "Line184 hosted required/full proof"
+  ],
+  "starting_conditions": "main HEAD=origin/main22e4236990b4b4b4f1301c406012dac0161b30b0; SOURCE/.github/README clean;28GiBfree;183-187BUILT; no next line",
+  "commands": {
+    "focused_before_and_after": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json test/zyra_code_caller_lifetime_test.dart test/zyra_dashboard_page_options_test.dart test/zyra_developer_access_test.dart test/zyra_developer_panel_entry_test.dart test/zyra_developer_samples_test.dart test/zyra_feedback_account_lifetime_test.dart test/zyra_guardian_page_options_test.dart test/zyra_internal_preview_client_test.dart",
+    "analyzer": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "size_before_after": "python3 SYSTEM/tools/blueprint/code_size.py"
+  },
+  "results": "Both focused commands exit0;211PASS/0SKIP/0FAIL each; analyzer exit0/no issues; code size identical",
+  "unchanged": [
+    "SOURCE/lib",
+    "8testfiles/allnames/bodies/fixtures/assertions",
+    "test/support",
+    "goldens",
+    "SDK/tooling",
+    "manifests/shards/scope/workflow",
+    "README",
+    "Founder answers",
+    "prior failed owner artifacts"
+  ],
+  "audit_copies_verified_byte_exact": true,
+  "migrations": "none",
+  "device_observation": "none; no UI change",
+  "mock_vs_live": "Existing offline fixtures only; Live:no",
+  "known_findings": "Prior classification written refusal remains at R10/C0; Q264 expected generated output handled; no new gap",
+  "startup_deviation": "User-required whole short lessons page read before startup. Initial running-summary argument shape corrected. Broad initial git status output truncated; later reads scoped. Exporter missing optional prior sha256 field corrected; no proof published before fix.",
+  "next_step": "None in this owner; later R/C0 work stays with its named queue owners",
+  "publication": "Pending independently reviewed scoped evidence commit; no next line"
+}

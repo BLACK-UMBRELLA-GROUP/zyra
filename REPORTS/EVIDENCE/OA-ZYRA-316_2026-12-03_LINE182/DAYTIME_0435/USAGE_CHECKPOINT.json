@@ -1,0 +1,16 @@
+{
+  "root": {
+    "thread_id": "01a23a2f-0e27-7040-85de-06af6f6a3589",
+    "timestamp": "2026-12-03T04:40:51.056Z",
+    "usage": {
+      "input_tokens": 3305812,
+      "cached_input_tokens": 3203840,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 17624,
+      "reasoning_output_tokens": 4622,
+      "total_tokens": 3323436
+    }
+  },
+  "helper": "Actual own-agent counts unavailable through its provided count-only tools; excluded from totals",
+  "scope": "Actual count-only checkpoint; no transcript retained. Later turns add usage."
+}

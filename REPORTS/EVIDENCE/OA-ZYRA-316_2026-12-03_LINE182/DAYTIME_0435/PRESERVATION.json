@@ -1,0 +1,18 @@
+{
+  "preexisting_repo_files": 10321,
+  "changed_preexisting_repo_paths": [],
+  "foreign_index_sha256": "a18e80abb0aa3accc62e4c0ab8fae15587d316a19523537bd18ea10a1a3572d8",
+  "foreign_index_entries": 10092,
+  "foreign_index_exact": true,
+  "retained_PRODUCT_and_REPORTS_files": 29417,
+  "retained_snapshot_scope": "Post-first-replay/pre-second-replay snapshot, plus initial10321file repo snapshot and unchanged test write-path inspection",
+  "changed_retained_paths": [],
+  "line155_published_and_screens": 85,
+  "line155_changes": [],
+  "all3061test_PNGs_match_prior_3Dec_baseline": true,
+  "source_lib_workflow_support_and_eight_tests_unchanged": true,
+  "audit_exceptions": "Only22 ignored run-specific digests per run, Q264_AUDIT.json",
+  "snapshots": "Hash manifests only; no copied source or compiled app",
+  "owned_index_paths": [],
+  "SOURCE_release": "Pending publication; recorded final in PUBLICATION.json"
+}

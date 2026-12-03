@@ -1,0 +1,11 @@
+{
+  "line": 182,
+  "slice": "T16",
+  "status": "verification passed; publication pending",
+  "commit_sha": "22e4236990b4b4b4f1301c406012dac0161b30b0",
+  "checked_hosted_source": "71c0a109ee4170d7b7f34489039572e9e3e4d55e",
+  "flutter_version": "3.44.2",
+  "build_mode": "existing unchanged protected focused tests; no app build",
+  "timestamp": "2026-12-03T04:41:10.017834+00:00",
+  "live": false
+}
