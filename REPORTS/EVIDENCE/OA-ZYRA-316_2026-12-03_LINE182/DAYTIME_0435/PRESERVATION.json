@@ -14,5 +14,5 @@
   "audit_exceptions": "Only22 ignored run-specific digests per run, Q264_AUDIT.json",
   "snapshots": "Hash manifests only; no copied source or compiled app",
   "owned_index_paths": [],
-  "SOURCE_release": "Pending publication; recorded final in PUBLICATION.json"
+  "SOURCE_release": "Released after verified proof publication at2026-12-03T04:43:56.639286+00:00; no owned staged differences at this checkpoint. Final handover staging is evidence only."
 }

@@ -1,6 +1,6 @@
 # ZYRA line182 daytime — 3 Dec 2026
 
-Verification passed; scoped publication pending. OA-ZYRA-316 / DOC-ZYRA-0559. This local report stays inside ZYRA as instructed; the receiver may carry this task note into its daily report.
+BUILT. Proof commit `af178ba795dc041baa4717f2c96068d20f5b9419` is pushed to origin/main. OA-ZYRA-316 / DOC-ZYRA-0559. This local report stays inside ZYRA as instructed; the receiver may carry this task note into its daily report.
 
 The fresh GO attempt used the unchanged protected driver normally. No actual permission prompt or escalation occurred. The failed overnight owner/request stayed closed; Q265's answer was preserved. Both required focused runs passed211cases with exact names and outcomes, zero skips/failures,151declarations. Analyzer clean. All8testfiles, app, support, workflows and README unchanged. Approved rules3/11 require the files to stay whole. No app build or live change.
 
@@ -10,4 +10,4 @@ Hosted proof: green push46930407964 and full46932329166 at71c0a109, exact SOURCE
 
 Start-pack24,761bytes. User-required whole short lessons page read; other named reads and command corrections recorded in TRACE.json. Actual root count-only checkpoint in USAGE_CHECKPOINT.json; helper count unavailable, not estimated. One read-only helper reviewed case classifications and proof. No new questions, next-line work, migration or device observation.
 
-Task note under4KB: TASK_NOTE_2026-12-03.md. Commit and release receipt:PUBLICATION.json when verified. Public checks A-F:PUBLIC_CHECKS.json. Working queue182 closes only after verified publication; foreign staging/register work stays with its owners. Live:no.
+Task note under4KB: TASK_NOTE_2026-12-03.md. Commit and release receipt:PUBLICATION.json. SOURCE released after proof publication; owned staging clear at that checkpoint. Public checks A-F:PUBLIC_CHECKS.json. Working queue182 is BUILT after verified publication; foreign staging/register work stays with its owners. Live:no.

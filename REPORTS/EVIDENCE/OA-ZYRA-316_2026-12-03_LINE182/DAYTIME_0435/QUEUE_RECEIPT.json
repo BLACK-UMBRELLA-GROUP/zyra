@@ -1,0 +1,18 @@
+{
+  "line": 182,
+  "status": "BUILT",
+  "date": "2026-12-03",
+  "task_note": "REPORTS/EVIDENCE/OA-ZYRA-316_2026-12-03_LINE182/DAYTIME_0435/TASK_NOTE_2026-12-03.md",
+  "proof_commit": "af178ba795dc041baa4717f2c96068d20f5b9419",
+  "working_queue_only": true,
+  "only_fields_changed": [
+    "Status",
+    "Built on/task-note date and proof reference"
+  ],
+  "Founder_note_unchanged": true,
+  "other_queue_rows_unchanged": true,
+  "old_row_sha256": "a2b4531e5460e8bc842631026f865c972509c0dc31619d34130e663fc44798e6",
+  "new_row_sha256": "8c7b7ca6b2f1dd0a0b48c3f8fd7150c59d5feeec98bad97d2cbcced9d34c7d3e",
+  "queue_excluded_from_scoped_commit": "Preserves inherited mixed working/staged queue content for its owner/sweep",
+  "timestamp": "2026-12-03T04:43:56.639286+00:00"
+}

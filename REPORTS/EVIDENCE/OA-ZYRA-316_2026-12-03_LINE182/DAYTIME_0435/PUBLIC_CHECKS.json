@@ -3,14 +3,24 @@
     "content_secret_scan": "gitleaks detect --no-git --source <owned evidence> --redact",
     "exit_code": 0,
     "findings": [],
-    "outgoing_commit_range": "Required after scoped commit and before push; publication receipt records final result"
+    "outgoing_commit_range": {
+      "command": "gitleaks detect --source . --log-opts=\"origin/main..HEAD\" --redact",
+      "scanned_range": "22e4236990b4b4b4f1301c406012dac0161b30b0..af178ba795dc041baa4717f2c96068d20f5b9419",
+      "exit_code": 0,
+      "findings": []
+    }
   },
-  "B": "15owned evidence files checked by fable_public_check.py:0hits; technical proof reviewed; no private material",
+  "B": "19owned proof/handover files:0hits. Working queue has one inherited money hit at line169; exact inverse of row182 edit matches initial queue hash, proving hit pre-existed. Row182 alone scans0hits. Foreign queue excluded from publication.",
   "C": "none: no roadmap row completed",
   "D": "none: no app version change",
   "E": "neutral wording; public checker0hits",
   "F": "none: no app behaviour or run-route change",
   "fable_checker_exit": 0,
   "fable_log_sha256": "4839dfeeb41422fe1e8cb139f58937c1783598de8848a93de5bd8eb90a90b140",
-  "timestamp": "2026-12-03T04:42:19.135841+00:00"
+  "timestamp": "2026-12-03T04:42:19.135841+00:00",
+  "working_queue_written_refusal": "Preserve unrelated queue text and staged content as instructed; no authority in line182 to change inherited line169. OA-ZYRA-316 scope.",
+  "final_content_secret_scan": {
+    "exit_code": 0,
+    "findings": []
+  }
 }
