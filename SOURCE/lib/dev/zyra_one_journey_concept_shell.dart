@@ -52,6 +52,9 @@ import '../models/journey_bio.dart';
 import '../widgets/zyra_edit_profile_presentation.dart';
 import 'zyra_planned_compatibility_editors.dart';
 import 'zyra_one_journey_filters_presentation.dart';
+import 'zyra_one_journey_inside_page.dart';
+import 'zyra_one_journey_inside_state.dart';
+import 'zyra_one_journey_inside_content.dart';
 import 'zyra_one_journey_location.dart';
 import 'zyra_one_journey_location_sheet.dart';
 import 'zyra_planned_edit_photos_screen.dart';
@@ -323,6 +326,387 @@ class ZyraOneJourneyConceptShell extends StatefulWidget {
 class _ZyraOneJourneyConceptShellState
     extends State<ZyraOneJourneyConceptShell> {
   late ViewRequestDraftModel _model;
+  final _insideJourneys =
+      <(ViewRequestDraftModel, String, int), ZyraJourneyInsideState>{};
+  final _insideMessages =
+      <(ViewRequestDraftModel, String, int), List<ZyraInsideMessage>>{};
+  final _insideSeen = <(ViewRequestDraftModel, String, int)>{};
+  final _insideEntered = <(ViewRequestDraftModel, String, int)>{};
+  int _insideSimulationEpoch = 0;
+  final _restoredInside = <String, ZyraJourneyInsideSnapshot>{};
+
+  (ViewRequestDraftModel, String, int) _insideKey(String id) =>
+      (_model, id, _model.attemptRevisionFor(id) ?? -1);
+  ZyraJourneyInsideState? _existingInside(String id) =>
+      _insideJourneys[_insideKey(id)];
+  ZyraJourneyInsideState _insideFor(DraftProfile person) {
+    final key = _insideKey(person.id);
+    return _insideJourneys.putIfAbsent(key, () {
+      final owner = _model;
+      bool current() =>
+          mounted &&
+          _allowed &&
+          !_guardianRole &&
+          identical(owner, _model) &&
+          owner.attemptRevisionFor(person.id) == key.$3 &&
+          owner.stateFor(person.id) == DraftJourneyState.active &&
+          !owner.isBlocked(person.id);
+      final saved = _restoredInside.remove('${person.id}:${key.$3}');
+      if (saved != null && saved.peerId == person.id) {
+        return ZyraJourneyInsideState.fromSnapshot(
+          snapshot: saved,
+          canAct: current,
+          hasOwnMainGuardian: () => owner.ownMainGuardianPresent,
+          hasPeerMainGuardian: () =>
+              owner.peerMainGuardianPresentFor(person.id),
+          clock: widget.previewClock,
+          canSimulate: () => current() && _developerBridge?.canPresent == true,
+        );
+      }
+      return ZyraJourneyInsideState(
+        peerId: person.id,
+        peerName: person.firstName,
+        canAct: current,
+        hasOwnMainGuardian: () => owner.ownMainGuardianPresent,
+        hasPeerMainGuardian: () => owner.peerMainGuardianPresentFor(person.id),
+        clock: widget.previewClock,
+        canSimulate: () => current() && _developerBridge?.canPresent == true,
+        initialStage: owner.stageFor(person.id)?.order ?? 1,
+        initialBio: owner.isBioStepOpen(person.id),
+        initialSentSalam: owner.hasSentSalam(person.id),
+        initialPeerSentSalam: owner.peerHasSentSalam(person.id),
+        initialCompatibilityChosen: owner.hasChosenCompatibilityReveal(
+          person.id,
+        ),
+        initialPeerCompatibilityChosen: owner.peerHasChosenCompatibilityReveal(
+          person.id,
+        ),
+        initialBioShared: owner.hasChosenBioReveal(person.id),
+        initialPeerBioShared: owner.peerHasChosenBioReveal(person.id),
+        initialBioContinued: owner.hasChosenBioContinue(person.id),
+        initialPeerBioContinued: owner.peerHasChosenBioContinue(person.id),
+      );
+    });
+  }
+
+  // Reflect completed locked events through the established local model APIs.
+  // This never sets an arbitrary stage or grants a disclosure from a card.
+  void _syncInside(DraftProfile person, ZyraJourneyInsideState inside) {
+    final id = person.id;
+    if (!inside.active ||
+        inside.onHold ||
+        !identical(_existingInside(id), inside)) {
+      return;
+    }
+    if (inside.sentSalam || inside.stage > 1) _model.sendSalam(id);
+    if (inside.peerSentSalam || inside.stage > 1) _model.simulatePeerSalam(id);
+    void advance() {
+      _model.chooseStageContinue(id);
+      _model.simulatePeerStageContinue(id);
+      _model.advanceStage(id);
+    }
+
+    if ((_model.stageFor(id)?.order ?? 0) == 1 && inside.stage > 1) advance();
+    if (inside.stage >= 2) {
+      if (inside.compatibilityChosen || inside.bio || inside.stage > 2) {
+        _model.chooseCompatibilityReveal(id);
+      }
+      if (inside.peerCompatibilityChosen || inside.bio || inside.stage > 2) {
+        _model.simulatePeerCompatibilityReveal(id);
+      }
+      if ((inside.bio || inside.stage > 2) &&
+          _model.stageFor(id)?.order == 2 &&
+          !_model.isBioStepOpen(id)) {
+        _model.chooseStageContinue(id);
+        _model.simulatePeerStageContinue(id);
+        _model.beginBioStep(id);
+      }
+      if (_model.isBioStepOpen(id)) {
+        if (inside.bioShared || inside.stage > 2) _model.chooseBioReveal(id);
+        if (inside.peerBioShared || inside.stage > 2) {
+          _model.simulatePeerBioReveal(id);
+        }
+        if (inside.bioContinued || inside.stage > 2) {
+          _model.chooseBioContinue(id);
+        }
+        if (inside.peerBioContinued || inside.stage > 2) {
+          _model.simulatePeerBioContinue(id);
+        }
+        if (inside.stage > 2) _model.completeBioStep(id);
+      }
+    }
+    while ((_model.stageFor(id)?.order ?? 8) < inside.stage) {
+      final before = _model.stageFor(id)?.order;
+      advance();
+      if (_model.stageFor(id)?.order == before) break;
+    }
+  }
+
+  Widget _insideJourney(DraftProfile person) {
+    final inside = _insideFor(person);
+    final key = _insideKey(person.id);
+    final route = _routeStamp;
+    final fresh = _accountFreshGuard();
+    bool current() =>
+        fresh() &&
+        inside.active &&
+        _page == 'journey' &&
+        _personId == person.id &&
+        _routeStamp == route &&
+        (ModalRoute.of(context)?.isCurrent ?? true);
+    final first = inside.stage == 1 && _insideEntered.add(key);
+    final own = _conceptGuardianPeople
+        .where((g) => inside.ownMainPresent || g.id != _conceptMainGuardianId)
+        .toList();
+    final ownMain = own.where((p) => p.isMain).firstOrNull;
+    void changed() {
+      if (current()) _act(() => _syncInside(person, inside));
+    }
+
+    bool sameAttempt() =>
+        mounted &&
+        !_guardianRole &&
+        identical(_model, key.$1) &&
+        _model.attemptRevisionFor(person.id) == key.$3 &&
+        _personId == person.id &&
+        _page == 'journey' &&
+        _model.stateFor(person.id) == DraftJourneyState.active &&
+        !_model.isBlocked(person.id);
+    Future<void> makeMain() async {
+      if (!current() || inside.ownMainPresent || own.isEmpty) return;
+      final target = own.first;
+      bool eligible() =>
+          sameAttempt() &&
+          !_model.ownMainGuardianPresent &&
+          _conceptGuardianPeople.any((p) => p.id == target.id);
+      final approved = await _confirmConceptAction(
+        title: 'Make ${target.firstName} your Main Guardian?',
+        body:
+            'Your Main Guardian always sees your Journeys and your Journey requests. Your Journey with ${person.firstName} continues as soon as you confirm.',
+        primaryLabel: 'Make Main',
+        secondaryLabel: 'Cancel',
+        destructive: false,
+        sheetKey: const ValueKey('inside_make_main_confirm'),
+        peerIds: [person.id],
+        canCommit: eligible,
+      );
+      if (!approved || !eligible()) return;
+      final sensitiveOwner = _accountFreshGuard();
+      if (!await _confirmSensitiveAction() ||
+          !sensitiveOwner() ||
+          !eligible()) {
+        return;
+      }
+      _act(() {
+        _conceptMainGuardianId = target.id;
+        _model.setOwnMainGuardianPresent(true);
+      });
+    }
+
+    return ZyraOneJourneyInsidePage(
+      key: ValueKey(('inside', person.id, key.$3)),
+      state: inside,
+      canInteract: current,
+      canPresentOwnedSheet: () =>
+          sameAttempt() && (widget.canActInOwnedDialog?.call() ?? _allowed),
+      canPresentOwnedConfirm: () =>
+          sameAttempt() &&
+          _ownedConfirmRoute?.isCurrent == true &&
+          (widget.canActInOwnedDialog?.call() ?? _allowed),
+      onChanged: changed,
+      onLeave: _bound(() {
+        if (current()) {
+          _syncInside(person, inside);
+          _journeyTabIndex = _tabJourneys
+              .indexWhere((p) => p.id == person.id)
+              .clamp(0, _model.capacity - 1);
+          _back();
+        }
+      }),
+      onOptions: _bound(() {
+        if (current()) _open('journey_options', person: person.id);
+      }),
+      onCompatibility: _bound(() {
+        if (current()) _open('journey_compatibility', person: person.id);
+      }),
+      onBio: _bound(() {
+        if (current()) _open('bio', person: person.id);
+      }),
+      onMakeMain: makeMain,
+      onInvite: _bound(() {
+        if (current()) _tabTo(3);
+      }),
+      ownMainName: ownMain?.firstName ?? 'Hassan',
+      peerMainName: 'Y. ${person.surname}',
+      ownPhoto: const AssetImage(
+        'assets/dev/one_journey_photos/seeker_self.jpg',
+      ),
+      peerPhoto: AssetImage(
+        'assets/dev/one_journey_photos/${ZyraOneJourneySamplePhotos.seeds[draftProfiles.indexOf(person)].first}.jpg',
+      ),
+      ownCompatibilityUnlocked: _compatibilityAccess.isUnlocked(person.id),
+      compatibilityScore:
+          _compatibilityAccess.resultFor(person.id)?.overallScore ??
+          ZyraDraftCompatibilityPreview(person.id, balance: 0).overallScore,
+      arabicOnly: Localizations.localeOf(context).languageCode == 'ar',
+      ownOne: _seekerMembership == 'Seeker One',
+      peerOne: person.seekerOne,
+      ownGuardians: [
+        for (final g in own)
+          ZyraInsideGuardian(
+            name: '${g.firstName} Khan',
+            relationship: g.relationshipLabel ?? 'Guardian',
+            isMain: g.isMain,
+            canRead:
+                g.isMain ||
+                _model.sampleGuardianAccessFor(g.id, person.id).view,
+          ),
+      ],
+      peerGuardians: [
+        for (final entry in [
+          ('Y.', 'Father'),
+          ('K.', 'Mother'),
+          ('O.', 'Brother'),
+        ])
+          ZyraInsideGuardian(
+            name: '${entry.$1} ${person.surname}',
+            relationship: entry.$2,
+            isMain: entry.$1 == 'Y.',
+          ),
+      ],
+      messages: List.unmodifiable(_insideMessages[key] ?? const []),
+      conversationSeen: _insideSeen.contains(key),
+      showTitle: first,
+      onSend: (value) {
+        if (!current() ||
+            inside.onHold ||
+            inside.stage != 8 ||
+            !_model.conversationOpen(person.id)) {
+          return;
+        }
+        _act(() {
+          _insideMessages
+              .putIfAbsent(key, () => [])
+              .add(
+                ZyraInsideMessage(
+                  text: value,
+                  mine: true,
+                  time: TimeOfDay.fromDateTime(_previewNow).format(context),
+                ),
+              );
+          _messages.putIfAbsent(person.id, () => []).add(value);
+          _insideSeen.remove(key);
+        });
+      },
+    );
+  }
+
+  void _simulateInsideJourney(ZyraJourneySimulation action) {
+    if (!_allowed || _guardianRole || _developerBridge?.canPresent != true) {
+      return;
+    }
+    final selected = _developerSamples.activeRows
+        ?.where((r) => r.id == _developerSamples.selectedJourneyId)
+        .firstOrNull
+        ?.person;
+    final person = selected ?? _person;
+    if (person == null || _model.isBlocked(person.id)) return;
+    if (_model.stateFor(person.id) == DraftJourneyState.preparing) {
+      if (action == ZyraJourneySimulation.peerStep) {
+        _model.simulatePeerReady(person.id);
+        if (_model.isReady(person.id) && _model.peerIsReady(person.id)) {
+          _journey(person.id);
+          _beginWithGuardianAgreement(person);
+        }
+      }
+      return;
+    }
+    if (_model.stateFor(person.id) != DraftJourneyState.active) return;
+    final inside = _insideFor(person);
+    final key = _insideKey(person.id);
+    switch (action) {
+      case ZyraJourneySimulation.aishaJourney:
+        return;
+      case ZyraJourneySimulation.peerStep:
+        if (inside.stage == 1) {
+          inside.simulatePeerSalam();
+        } else if (inside.stage == 2) {
+          inside.bio
+              ? inside.bioShared && inside.peerBioShared
+                    ? inside.simulatePeerBioContinue()
+                    : inside.simulatePeerBioShare()
+              : inside.simulatePeerReveal();
+        } else if (inside.stage == 3) {
+          inside.simulateFamilySalam(ownFamily: !inside.ownFamilyReplied);
+        } else if (inside.isQuestionStage) {
+          inside.simulatePeerSeal(
+            answers: ZyraInsideContent.questions(
+              inside.stage,
+            ).map((q) => q.peerSample).toList(),
+          );
+        }
+      case ZyraJourneySimulation.fillAnswers:
+        if (inside.questionMode == ZyraJourneyQuestionMode.intro) {
+          inside.beginQuestions();
+        }
+        if (inside.questionMode == ZyraJourneyQuestionMode.writing) {
+          while (inside.questionMode == ZyraJourneyQuestionMode.writing) {
+            inside.answerQuestion(
+              ZyraInsideContent.questions(
+                inside.stage,
+              )[inside.questionIndex].mySample,
+            );
+            if (!inside.nextQuestion()) break;
+          }
+        }
+      case ZyraJourneySimulation.ownMainSeal:
+        inside.simulateOwnMainSeal(
+          answers: ZyraInsideContent.familyResponses
+              .map((q) => q.peerSample)
+              .toList(),
+        );
+      case ZyraJourneySimulation.peerMainSeal:
+        inside.simulatePeerMainSeal(
+          answers: ZyraInsideContent.familyResponses
+              .map((q) => q.mySample)
+              .toList(),
+        );
+      case ZyraJourneySimulation.peerClose:
+        inside.simulatePeerCloseChapter();
+      case ZyraJourneySimulation.bothContinue:
+        inside.simulateFamilyReviewChoice(ownFamily: true, pause: false);
+        inside.simulateFamilyReviewChoice(ownFamily: false, pause: false);
+      case ZyraJourneySimulation.pause:
+        inside.simulateFamilyReviewChoice(ownFamily: true, pause: true);
+      case ZyraJourneySimulation.reopen:
+        inside.simulateReopenFamilyReview();
+      case ZyraJourneySimulation.pass48Hours:
+        inside.simulate48HoursPassed();
+      case ZyraJourneySimulation.ownMainLeaves:
+        _model.setOwnMainGuardianPresent(false);
+      case ZyraJourneySimulation.peerMainLeaves:
+        _model.setPeerMainGuardianPresent(false, id: person.id);
+      case ZyraJourneySimulation.restoreMains:
+        _model.setOwnMainGuardianPresent(true);
+        _model.setPeerMainGuardianPresent(true, id: person.id);
+        inside.tick();
+      case ZyraJourneySimulation.peerReply:
+        if (inside.stage == 8 && !inside.onHold) {
+          _insideMessages
+              .putIfAbsent(key, () => [])
+              .add(
+                ZyraInsideMessage(
+                  text: 'Wa alaikum assalaam. I am glad we got here.',
+                  mine: false,
+                  time: TimeOfDay.fromDateTime(_previewNow).format(context),
+                ),
+              );
+          _insideSeen.add(key);
+        }
+    }
+    _syncInside(person, inside);
+  }
+
   ZyraDeveloperPreviewBridge? _developerBridge;
   final _developerSamples = ZyraDeveloperSamples.instance;
   ViewRequestDraftSnapshot? _developerBaseline;
@@ -905,6 +1289,7 @@ class _ZyraOneJourneyConceptShellState
       samples.preset,
       samples.profileSmallPage,
       samples.profileSmallPageEpoch,
+      samples.insideSimulationEpoch,
       samples.notice,
       samples.offers,
       bridge.journeyNavigationEpoch,
@@ -1010,11 +1395,19 @@ class _ZyraOneJourneyConceptShellState
             ?.where((r) => r.id == samples.selectedJourneyId)
             .firstOrNull;
         if (selected != null) {
-          _pages
-            ..clear()
-            ..add('journey');
+          _pages.clear();
+          if (_guardianRole ||
+              _model.stateFor(selected.person.id) !=
+                  DraftJourneyState.preparing) {
+            _pages.add('journey');
+          }
           _tab = 1;
           _personId = selected.person.id;
+          if (!_guardianRole) {
+            _journeyTabIndex = _tabJourneys
+                .indexWhere((p) => p.id == selected.person.id)
+                .clamp(0, _model.capacity - 1);
+          }
           _guardianJourneyId = selected.person.id;
           _guardianJourneyAttemptRevision = _model.attemptRevisionFor(
             selected.person.id,
@@ -1112,6 +1505,13 @@ class _ZyraOneJourneyConceptShellState
       if (samples.unverified && _signupProtectedPage) {
         _pages.clear();
         _tab = 0;
+      }
+      if (_insideSimulationEpoch != samples.insideSimulationEpoch) {
+        _insideSimulationEpoch = samples.insideSimulationEpoch;
+        if (samples.takeInsideSimulation(_insideSimulationEpoch)
+            case final action?) {
+          _simulateInsideJourney(action);
+        }
       }
       _uiRevision++;
       _expandedJourneyOptionsId = null;
@@ -1656,12 +2056,44 @@ class _ZyraOneJourneyConceptShellState
 
   bool _canViewJourneyBio(String? id) =>
       _canAddressJourneyDisclosure(id) &&
-      (_model.canViewJourneyBio(id!) || _compatibilityAccess.isUnlocked(id));
+      (_model.canViewJourneyBio(id!) ||
+          _insideBioOpen(id) ||
+          _compatibilityAccess.isUnlocked(id));
 
   bool _canViewJourneyCompatibility(String? id) =>
       _canAddressJourneyDisclosure(id) &&
       (_model.canViewJourneyCompatibility(id!) ||
+          _insideCompatibilityOpen(id) ||
           _compatibilityAccess.isUnlocked(id));
+
+  // DR-ZYRA-446 makes the destination available at its stage; the reader
+  // continues to enforce the independent mutual disclosure decision.
+  bool _canOpenJourneyBio(String? id) =>
+      _canViewJourneyBio(id) ||
+      (_canAddressJourneyDisclosure(id) &&
+          _model.canParticipateInJourney(id!) &&
+          (_model.isBioStepOpen(id) || (_model.stageFor(id)?.order ?? 0) > 2));
+  bool _canOpenJourneyCompatibility(String? id) =>
+      _canViewJourneyCompatibility(id) ||
+      (_canAddressJourneyDisclosure(id) &&
+          _model.canParticipateInJourney(id!) &&
+          (_model.stageFor(id)?.order ?? 0) >= 2);
+
+  bool _insideBioOpen(String id) {
+    final inside = _existingInside(id);
+    return inside?.active == true &&
+        !inside!.onHold &&
+        (inside.bio || inside.stage > 2) &&
+        _model.bioRevealed(id);
+  }
+
+  bool _insideCompatibilityOpen(String id) {
+    final inside = _existingInside(id);
+    return inside?.active == true &&
+        !inside!.onHold &&
+        inside.stage >= 2 &&
+        _model.compatibilityRevealed(id);
+  }
 
   bool get _endedHistoryRoot =>
       !_guardianRole &&
@@ -2010,6 +2442,27 @@ class _ZyraOneJourneyConceptShellState
       };
 
   void _restoreCheckpoint(ZyraPreviewNavigationCheckpoint saved) {
+    if (saved.guardian == _guardianRole && !_guardianRole) {
+      for (final entry in saved.insideJourneys.entries) {
+        final snapshot = entry.value;
+        if (entry.key ==
+                '${snapshot.peerId}:${_model.attemptRevisionFor(snapshot.peerId)}' &&
+            _model.stateFor(snapshot.peerId) == DraftJourneyState.active &&
+            !_model.isBlocked(snapshot.peerId)) {
+          _restoredInside[entry.key] = snapshot;
+          final conversation = saved.insideConversations[entry.key];
+          final key = _insideKey(snapshot.peerId);
+          if (conversation != null) {
+            if (conversation.entered) _insideEntered.add(key);
+            if (conversation.seen) _insideSeen.add(key);
+            _insideMessages[key] = [
+              for (final m in conversation.messages)
+                ZyraInsideMessage(text: m.text, mine: m.mine, time: m.time),
+            ];
+          }
+        }
+      }
+    }
     _pendingMainUnreadOnEntry = null;
     _guardianCompatibilityTarget = null;
     _guardianJourneyAttemptRevision = null;
@@ -2352,12 +2805,21 @@ class _ZyraOneJourneyConceptShellState
           !(page == 'journey' && _canAddressEndedJourney(_personId))) {
         break;
       }
+      if (!_guardianRole &&
+          page == 'journey' &&
+          _model.stateFor(_personId!) == DraftJourneyState.preparing) {
+        _tab = 1;
+        _journeyTabIndex = _tabJourneys
+            .indexWhere((p) => p.id == _personId)
+            .clamp(0, _model.capacity - 1);
+        break;
+      }
       // A remembered page is not a disclosure grant. The detached model must
       // still prove this person's completed step and independent consent.
-      if (page == 'bio' && !_canViewJourneyBio(_personId)) break;
+      if (page == 'bio' && !_canOpenJourneyBio(_personId)) break;
       if (page == 'timeline' && !_canViewTimeline(_personId)) break;
       if (page == 'journey_compatibility' &&
-          !_canViewJourneyCompatibility(_personId)) {
+          !_canOpenJourneyCompatibility(_personId)) {
         break;
       }
       _pages.add(page);
@@ -2389,6 +2851,27 @@ class _ZyraOneJourneyConceptShellState
     return ZyraPreviewNavigationCheckpoint(
       guardian: _guardianRole,
       model: _model.snapshot(),
+      insideJourneys: {
+        ..._restoredInside,
+        for (final entry in _insideJourneys.entries)
+          if (entry.value.active)
+            '${entry.key.$2}:${entry.key.$3}': entry.value.snapshot(),
+      },
+      insideConversations: {
+        for (final key in _insideEntered)
+          if (identical(key.$1, _model) &&
+              !_guardianRole &&
+              _model.attemptRevisionFor(key.$2) == key.$3)
+            '${key.$2}:${key.$3}': ZyraInsideConversationSnapshot(
+              entered: true,
+              seen: _insideSeen.contains(key),
+              messages: [
+                for (final m
+                    in _insideMessages[key] ?? const <ZyraInsideMessage>[])
+                  (text: m.text, mine: m.mine, time: m.time),
+              ],
+            ),
+      },
       tab: _tab,
       pages: _pages,
       personId: _personId,
@@ -2685,9 +3168,9 @@ class _ZyraOneJourneyConceptShellState
       final id = person ?? _personId;
       if (!_canAddressJourneyDisclosure(id)) return;
       person = id;
-      if (page == 'bio' && !_canViewJourneyBio(id)) target = 'bio_locked';
+      if (page == 'bio' && !_canOpenJourneyBio(id)) target = 'bio_locked';
       if (page == 'journey_compatibility' &&
-          !_canViewJourneyCompatibility(id)) {
+          !_canOpenJourneyCompatibility(id)) {
         target = 'journey_compatibility_locked';
       }
     }
@@ -2961,7 +3444,21 @@ class _ZyraOneJourneyConceptShellState
     _notice = success ? null : 'This is no longer available. Nothing changed.';
   }
 
-  void _journey(String id) => _open('journey', person: id);
+  void _journey(String id) {
+    if (!_allowed) return;
+    if (!_guardianRole && _model.stateFor(id) == DraftJourneyState.preparing) {
+      _move(() {
+        _tab = 1;
+        _pages.clear();
+        _personId = id;
+        _journeyTabIndex = _tabJourneys
+            .indexWhere((p) => p.id == id)
+            .clamp(0, _model.capacity - 1);
+      });
+      return;
+    }
+    _open('journey', person: id);
+  }
 
   bool _fixtureIsCurrent() =>
       _allowed &&
@@ -3175,6 +3672,9 @@ class _ZyraOneJourneyConceptShellState
 
   @override
   void dispose() {
+    for (final inside in _insideJourneys.values) {
+      inside.dispose();
+    }
     _profilePrivacy.removeListener(_accountChanged);
     _profilePrivacy.dispose();
     _firstTourStore.close();
@@ -3330,7 +3830,13 @@ class _ZyraOneJourneyConceptShellState
     final onCircle = _page == 'guardian_circle';
     final onJourneyOptions = _page == 'journey_options';
     if (onJourneyOptions) {
-      _retainedJourneyOptions = _journeyOptionsPage();
+      final coveredByOwnedConfirm =
+          _retainedJourneyOptions != null &&
+          _ownedConfirmRoute?.isCurrent == true &&
+          widget.canActInOwnedDialog?.call() == true;
+      if (!coveredByOwnedConfirm) {
+        _retainedJourneyOptions = _journeyOptionsPage();
+      }
     } else if (!_pages.contains('journey_options')) {
       _retainedJourneyOptions = null;
     }
@@ -4699,6 +5205,39 @@ class _ZyraOneJourneyConceptShellState
 
   String _journeyNextStep(DraftProfile person) {
     final id = person.id;
+    final inside = _existingInside(id);
+    if (inside != null && inside.active) {
+      if (inside.onHold) {
+        return inside.ownMainPresent
+            ? 'Waiting for ${person.firstName}’s Main Guardian'
+            : 'Add your Main Guardian';
+      }
+      if (inside.isQuestionStage &&
+          inside.questionMode == ZyraJourneyQuestionMode.familyReview) {
+        return inside.familyPaused
+            ? 'Family Review paused'
+            : inside.reviewComplete
+            ? '${ZyraInsideContent.nextStageName(inside.stage)} is next'
+            : 'Family Review · ${inside.hoursLeft} hours left';
+      }
+      if (inside.isQuestionStage) {
+        return inside.sealed && !inside.answersOpened
+            ? inside.stage == 7
+                  ? 'Waiting for everyone'
+                  : 'Waiting for ${person.firstName}'
+            : inside.answersOpened
+            ? 'Read your answers together'
+            : 'Your turn: answer ${inside.title}';
+      }
+      if (inside.stage == 8) return 'Your turn: open the conversation';
+      if (inside.stage == 3) {
+        return inside.guardianWaitComplete
+            ? 'Faith & Values is next'
+            : inside.guardianSalamSent
+            ? 'Guardians’ Salam · up to 48 hours'
+            : 'Send Salam to ${person.firstName}’s Guardians';
+      }
+    }
     if (_model.isBlocked(id)) return 'User not found';
     if (!_model.ownMainGuardianPresent) {
       return 'Your turn: add your Main Guardian';
@@ -4789,6 +5328,18 @@ class _ZyraOneJourneyConceptShellState
                 : _model.stageFor(p.id)?.label ??
                       _stateLabel(_model.stateFor(p.id)!),
             nextStep: _journeyNextStep(p),
+            actionLabel: _model.stateFor(p.id) == DraftJourneyState.preparing
+                ? !_model.ownMainGuardianPresent
+                      ? 'Add your Main Guardian'
+                      : _model.isReady(p.id) && !_model.peerIsReady(p.id)
+                      ? 'Waiting for ${p.firstName} to begin Journey'
+                      : 'Begin Journey'
+                : 'Continue Journey',
+            actionEnabled:
+                !_model.ownMainGuardianPresent ||
+                _model.stateFor(p.id) != DraftJourneyState.preparing ||
+                !_model.isReady(p.id) ||
+                _model.peerIsReady(p.id),
             unavailable: _model.isBlocked(p.id),
             photo: _photos == null || _model.isBlocked(p.id)
                 ? null
@@ -4810,7 +5361,20 @@ class _ZyraOneJourneyConceptShellState
         }
       }),
       onContinue: () => dispatch(() {
-        if (person != null && !_model.isBlocked(person.id)) _journey(person.id);
+        if (person == null || _model.isBlocked(person.id)) return;
+        if (_model.stateFor(person.id) == DraftJourneyState.preparing) {
+          if (!_model.ownMainGuardianPresent) {
+            _tabTo(3);
+            return;
+          }
+          _act(() => _model.markReady(person.id));
+          if (_model.peerIsReady(person.id)) {
+            _journey(person.id);
+            _beginWithGuardianAgreement(person);
+          }
+        } else {
+          _journey(person.id);
+        }
       }),
       onOptions: () => dispatch(() {
         if (person != null && !_model.isBlocked(person.id)) {
@@ -4868,8 +5432,8 @@ class _ZyraOneJourneyConceptShellState
         inline: true,
         lockedPage: true,
         canEnd: true,
-        canViewBio: _canViewJourneyBio(person.id),
-        canViewCompatibility: _canViewJourneyCompatibility(person.id),
+        canViewBio: _canOpenJourneyBio(person.id),
+        canViewCompatibility: _canOpenJourneyCompatibility(person.id),
         onSelected: (choice) =>
             dispatch(() => _selectJourneyOption(person, choice)),
         onCancel: () {},
@@ -5845,7 +6409,9 @@ class _ZyraOneJourneyConceptShellState
       return _journeyDisclosureLocked(bio: false);
     }
     final result = _compatibilityAccess.resultFor(person.id);
-    if (result == null && _seekerMembership == 'Seeker One') {
+    if (result == null &&
+        _seekerMembership == 'Seeker One' &&
+        !_insideCompatibilityOpen(person.id)) {
       return _pageScroll([
         _heading('Compatibility score', ''),
         _card([
@@ -6359,6 +6925,9 @@ class _ZyraOneJourneyConceptShellState
     }
     final stage = _model.stageFor(p.id);
     final state = _model.stateFor(p.id);
+    if (state == DraftJourneyState.active && !_guardianRole) {
+      return _insideJourney(p);
+    }
     if (_model.isBioStepOpen(p.id) && _model.canParticipateInJourney(p.id)) {
       return _journeyBioStep(p);
     }
@@ -6455,10 +7024,18 @@ class _ZyraOneJourneyConceptShellState
                 const SizedBox(height: 16),
                 _title('Messages'),
                 _body('No real conversation is loaded.', small: true),
-                for (final message in _messages[person.id] ?? <String>[])
-                  _body('You · $message'),
-                if ((_messages[person.id] ?? <String>[]).isEmpty)
-                  _body('No messages in this archive.', small: true),
+                if ((_insideMessages[_insideKey(person.id)] ?? const [])
+                    .isNotEmpty)
+                  for (final message in _insideMessages[_insideKey(person.id)]!)
+                    _body(
+                      '${message.mine ? 'You' : person.firstName} · ${message.text}',
+                    )
+                else ...[
+                  for (final message in _messages[person.id] ?? <String>[])
+                    _body('You · $message'),
+                  if ((_messages[person.id] ?? <String>[]).isEmpty)
+                    _body('No messages in this archive.', small: true),
+                ],
               ],
             ),
           ),
@@ -7003,6 +7580,9 @@ class _ZyraOneJourneyConceptShellState
           ),
         ),
       );
+      if (_model.stateFor(person.id) == DraftJourneyState.active) {
+        _journey(person.id);
+      }
       return;
     }
     _move(() {
@@ -7077,6 +7657,7 @@ class _ZyraOneJourneyConceptShellState
               }
               _paidGuardianAgreement = null;
               _pages.removeLast();
+              if (_pages.lastOrNull != 'journey') _pages.add('journey');
               _notice = null;
             });
           },
@@ -10813,6 +11394,7 @@ class _ZyraOneJourneyConceptShellState
     required String primaryLabel,
     required String secondaryLabel,
     required bool Function() canCommit,
+    bool destructive = true,
     String? personName,
     List<String> peerIds = const [],
     IconData icon = Icons.info_outline,
@@ -10840,6 +11422,7 @@ class _ZyraOneJourneyConceptShellState
         primaryLabel: primaryLabel,
         secondaryLabel: secondaryLabel,
         personName: personName,
+        destructive: destructive,
         icon: icon,
         sheetKey: sheetKey,
         primaryKey: primaryKey,
@@ -12226,7 +12809,8 @@ class _ZyraOneJourneyConceptShellState
       _personId == ownerId &&
       switch (page) {
         'bio' =>
-          _canViewJourneyBio(ownerId) && _model.canViewJourneyBio(ownerId),
+          _canViewJourneyBio(ownerId) &&
+              (_model.canViewJourneyBio(ownerId) || _insideBioOpen(ownerId)),
         'ended_bio' => _canViewEndedBio(ownerId),
         'journey' =>
           _canAddressJourneyDisclosure(ownerId) &&
@@ -12315,7 +12899,7 @@ class _ZyraOneJourneyConceptShellState
     if (!_canViewJourneyBio(person.id)) {
       return _journeyDisclosureLocked(bio: true);
     }
-    if (!_model.canViewJourneyBio(person.id)) {
+    if (!_model.canViewJourneyBio(person.id) && !_insideBioOpen(person.id)) {
       // Earlier paid/profile access opens the destination, never another
       // person's private Bio or the independent mutual-sharing choice.
       return _pageScroll([

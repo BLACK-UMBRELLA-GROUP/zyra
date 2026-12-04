@@ -8,6 +8,13 @@ Phone batch 4 page updates align the Guardian and Seekers cards, keep Circle acc
 
 The Founder preview uses the shared grey caps label for Overall Compatibility and each Filters current choice. Locked SEEKER ONE tags and the Guardian Circle unread marker stay gold.
 
+The Founder preview opens a full-screen Seeker Journey from the Journey card.
+It follows the eight locked stages, with mutual Salam, Compatibility and Bio choices,
+sealed question answers, Family Review and a conversation that names its readers.
+A missing Main Guardian holds progress while End remains available. Other people's
+steps can be simulated only in the protected Developer panel. This uses local
+sample data; no server connection or phone delivery is included.
+
 Welcome offers Apple and Google sign-in, with Apple first on iPhone and Google first on Android. Recovery email entry and setup have been removed from the app.
 
 In the Founder preview, the first entry after sample sign-up opens the mandatory

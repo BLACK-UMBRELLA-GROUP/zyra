@@ -8,9 +8,20 @@ import 'zyra_limits_preview.dart' show ZyraPreviewBrowseSnapshot;
 import 'zyra_subscription_wallet_draft.dart' show ZyraWalletReadiness;
 import 'zyra_one_journey_guardian_tabs.dart' show ZyraGuardianTabsSnapshot;
 import 'zyra_view_request_draft_model.dart';
+import 'zyra_one_journey_inside_state.dart';
 import 'zyra_guardian_family_preview.dart';
 import 'zyra_guardian_circle_preview.dart';
 import '../services/zyra_family_messaging_service.dart' show ZyraFamilyMessage;
+
+class ZyraInsideConversationSnapshot {
+  ZyraInsideConversationSnapshot({
+    required this.entered,
+    required this.seen,
+    required Iterable<({String text, bool mine, String time})> messages,
+  }) : messages = List.unmodifiable(messages);
+  final bool entered, seen;
+  final List<({String text, bool mine, String time})> messages;
+}
 
 /// Measures the first real background departure, not the authorization wait.
 /// Inactive-only system sheets do not start the reset interval.
@@ -48,8 +59,9 @@ class ZyraPreviewAwayWindow {
   }
 }
 
-/// A detached fixed-fixture checkpoint. No text drafts, photos/URLs, widgets,
-/// controllers, callbacks, pending operations or real disclosure grants.
+/// A detached fixed-fixture checkpoint. Fictional Journey progress can include
+/// answer drafts and messages. No photos/URLs, widgets, controllers, callbacks,
+/// pending operations, live member data or real disclosure grants.
 class ZyraPreviewNavigationCheckpoint {
   ZyraPreviewNavigationCheckpoint({
     required this.guardian,
@@ -102,7 +114,11 @@ class ZyraPreviewNavigationCheckpoint {
     this.compatibilityRevealed = false,
     this.accountDestination,
     this.settingsDetail,
+    Map<String, ZyraJourneyInsideSnapshot> insideJourneys = const {},
+    Map<String, ZyraInsideConversationSnapshot> insideConversations = const {},
   }) : journeyPlaceIndex = journeyPlaceIndex.clamp(0, 2),
+       insideJourneys = Map.unmodifiable(insideJourneys),
+       insideConversations = Map.unmodifiable(insideConversations),
        myZyraConsumedFocusTokens = Set.unmodifiable(
          myZyraConsumedFocusTokens.take(64),
        ),
@@ -141,6 +157,9 @@ class ZyraPreviewNavigationCheckpoint {
        networkSent = Set.unmodifiable(networkSent.take(64));
 
   final bool guardian;
+  // Detached sample progress only. The host checks role and attempt anew.
+  final Map<String, ZyraJourneyInsideSnapshot> insideJourneys;
+  final Map<String, ZyraInsideConversationSnapshot> insideConversations;
   final ZyraWalletReadiness seekerReadiness;
   final ZyraGuardianTabsSnapshot guardianTabs;
   final ViewRequestDraftSnapshot model;

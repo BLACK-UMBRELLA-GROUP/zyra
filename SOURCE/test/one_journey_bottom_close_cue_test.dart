@@ -14,6 +14,7 @@ import 'package:zyra/dev/zyra_circle_topics_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_request_activity_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_journey_presentation.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_options_page.dart';
 import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
@@ -552,7 +553,7 @@ void main() {
     final state = tester.state(circle);
     await _press(tester, 'circle_topics_topic_$_sara');
     await _press(tester, 'circle_topics_view_journey');
-    expect(find.byType(ZyraConceptJourneyPresentation), findsOneWidget);
+    expect(find.byType(ZyraOneJourneyInsidePage), findsOneWidget);
     _oneBack(tester);
     final firstBack = captureZyraAccessibleBack(tester);
     await _returnHeader(tester);
@@ -639,60 +640,47 @@ void main() {
       await _press(tester, 'draft_disclosure_continue_$_sara');
       expect(owner.latest.pages, ['journey_options', 'bio_locked', 'journey']);
       expect(_key('draft_bio_locked_$_sara'), findsNothing);
-      final journey = tester.widget<ZyraConceptJourneyPresentation>(
-        find.byType(ZyraConceptJourneyPresentation),
-      );
-      expect(journey.stage.value, 'salam_exchange');
+      final scene = find.byType(ZyraOneJourneyInsidePage);
+      final journey = tester.widget<ZyraOneJourneyInsidePage>(scene);
+      expect(journey.state.stage, 1);
       expect(
-        tester
-            .widget<PageView>(_key('concept_current_journey_pages'))
-            .controller!
-            .page,
-        closeTo(0, .01),
+        find.descendant(of: scene, matching: find.byType(PageView)),
+        findsNothing,
       );
-      expect(_key('concept_journey_arrival_body'), findsOneWidget);
-      final title = find.text('Let’s begin');
+      final title = find.text('Begin with Salam.');
       expect(title, findsOneWidget);
       await Scrollable.ensureVisible(tester.element(title), alignment: .5);
       await tester.pumpAndSettle();
       _expectNoException(tester);
-      final body = _key('concept_journey_arrival_body');
+      final body = _key('inside_journey_scene');
       final bodyBounds = tester.getRect(body);
       final titleBounds = tester.getRect(title);
       expect(titleBounds.top, greaterThanOrEqualTo(bodyBounds.top));
       expect(titleBounds.bottom, lessThanOrEqualTo(bodyBounds.bottom));
       final scrollable = tester.state<ScrollableState>(
-        find.descendant(of: body, matching: find.byType(Scrollable)).first,
+        find.ancestor(of: title, matching: find.byType(Scrollable)).first,
       );
       final titleOffset = scrollable.position.pixels;
       await _capture(tester, 'compact_salam_arrival');
       expect(title.hitTestable(), findsOneWidget);
       expect(_key('draft_journey_bio_about'), findsNothing);
       _oneBack(tester);
-      // In the compact natural reader, title and next-stage control remain
-      // independently reachable by scrolling; no tiny clipped reading window.
-      final continueCue = _key('concept_journey_arrival_continue');
-      expect(
-        find.descendant(of: body, matching: continueCue),
-        findsOneWidget,
-        reason: 'Compact reading and Continue must share the natural reader.',
-      );
-      await Scrollable.ensureVisible(tester.element(continueCue), alignment: 1);
-      await tester.pumpAndSettle();
-      _expectNoException(tester);
+      // The locked scene keeps its main action fixed below the middle reader.
+      final continueCue = _key('inside_primary');
+      expect(continueCue, findsOneWidget);
+      expect(find.descendant(of: body, matching: continueCue), findsOneWidget);
       expect(continueCue.hitTestable(), findsOneWidget);
-      final downCue = tester.getRect(_key('concept_journey_arrival_continue'));
+      final downCue = tester.getRect(continueCue);
       expect(downCue.top, greaterThanOrEqualTo(bodyBounds.top));
       expect(downCue.bottom, lessThanOrEqualTo(bodyBounds.bottom));
       expect(_key('zyra_back_header_space'), findsNothing);
-      expect(scrollable.position.pixels, greaterThan(titleOffset + 20));
+      expect(journey.state.sentSalam, isFalse);
+      expect(journey.state.peerSentSalam, isFalse);
       await _capture(tester, 'compact_salam_continue');
+      scrollable.position.jumpTo(scrollable.position.maxScrollExtent);
+      await tester.pumpAndSettle();
       final startingOffset = scrollable.position.pixels;
-      expect(
-        startingOffset,
-        greaterThan(scrollable.position.minScrollExtent + .5),
-        reason: 'This regression must begin inside the scrolled arrival body.',
-      );
+      expect(startingOffset, greaterThanOrEqualTo(titleOffset));
       await tester.timedDragFrom(
         Offset(bodyBounds.left + 20, bodyBounds.center.dy),
         const Offset(0, 60),
@@ -708,12 +696,10 @@ void main() {
         'salam_exchange',
       );
       expect(
-        tester
-            .widget<PageView>(_key('concept_current_journey_pages'))
-            .controller!
-            .page,
-        closeTo(0, .01),
+        tester.widget<ZyraOneJourneyInsidePage>(scene).state,
+        same(journey.state),
       );
+      expect(journey.state.stage, 1);
       expect(scrollable.position.pixels, lessThanOrEqualTo(startingOffset));
       _oneBack(tester);
       await _returnHeader(tester);

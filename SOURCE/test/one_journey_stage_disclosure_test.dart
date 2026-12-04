@@ -13,7 +13,7 @@ import 'package:zyra/dev/zyra_draft_compatibility_presentation.dart';
 import 'package:zyra/dev/zyra_full_profile_preview.dart';
 import 'package:zyra/dev/zyra_draft_journey_bio_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
-import 'package:zyra/dev/zyra_one_journey_journey_presentation.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_options.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
@@ -193,23 +193,6 @@ Future<void> _tap(WidgetTester tester, String id) async {
   await _flush(tester);
 }
 
-Future<void> _local(WidgetTester tester, String id) async {
-  final pages = _key('concept_current_journey_pages');
-  if (pages.evaluate().isNotEmpty) {
-    final stage = tester
-        .widget<ZyraConceptJourneyPresentation>(
-          find.byType(ZyraConceptJourneyPresentation),
-        )
-        .stage;
-    final pager = tester.widget<PageView>(pages).controller!;
-    if (pager.page! <= stage.order - 1) {
-      await tester.drag(pages, Offset(0, -tester.getSize(pages).height * .8));
-      await _flush(tester);
-    }
-  }
-  await _tap(tester, id);
-}
-
 void _expectNoBioContent() {
   expect(find.byType(ZyraDraftJourneyBioPresentation), findsNothing);
   expect(_key('draft_journey_bio_about'), findsNothing);
@@ -361,35 +344,46 @@ void main() {
       _readyCompatibility(model);
       final owner = _Owner();
       await owner.mount(tester, _seed(model, pages: ['journey']));
-      await _local(tester, 'draft_stage_next_$_sara');
-      expect(_key('draft_journey_bio_step_$_sara'), findsOneWidget);
+      await _tap(tester, 'inside_primary');
+      expect(
+        tester
+            .widget<ZyraOneJourneyInsidePage>(
+              find.byType(ZyraOneJourneyInsidePage),
+            )
+            .state
+            .bio,
+        isTrue,
+      );
       expect(owner.model.stageFor(_sara)?.value, 'compatibility_reveal');
       expect(owner.model.hasCompletedCompatibilityStep(_sara), isTrue);
       expect(owner.model.canViewJourneyCompatibility(_sara), isTrue);
       _expectNoBioContent();
-      await _tap(tester, 'draft_bio_reveal_$_sara');
+      await _tap(tester, 'inside_primary');
       expect(owner.model.hasChosenBioReveal(_sara), isTrue);
       expect(owner.model.peerHasChosenBioReveal(_sara), isFalse);
       _expectNoBioContent();
-      await _tap(tester, 'draft_back');
-      await _tap(tester, 'draft_peer_bio_reveal_$_sara');
+      // The other person's event is a detached fixture update, never an own action.
+      final shared = owner.model;
+      expect(shared.simulatePeerBioReveal(_sara), isTrue);
+      await owner.mount(tester, _seed(shared, pages: ['journey']));
       expect(owner.model.bioRevealed(_sara), isTrue);
       expect(owner.model.canViewJourneyBio(_sara), isFalse);
-      await _tap(tester, 'draft_back');
+      await _tap(tester, 'inside_bio');
       _expectSharedBio(tester, _sara);
       await _capture(tester, 'bio_step_mutually_shared');
-      await _tap(tester, 'draft_bio_continue_$_sara');
+      await returnZyraPreviewPage(tester);
+      await _flush(tester);
+      await _tap(tester, 'inside_primary');
       expect(owner.model.hasChosenBioContinue(_sara), isTrue);
       expect(owner.model.peerHasChosenBioContinue(_sara), isFalse);
       expect(owner.model.canViewJourneyBio(_sara), isFalse);
-      expect(find.text('Waiting for Sara to continue.'), findsOneWidget);
-      await _tap(tester, 'draft_back');
-      await _tap(tester, 'draft_peer_bio_ready_$_sara');
-      await _tap(tester, 'draft_back');
-      await _tap(tester, 'draft_bio_continue_$_sara');
+      expect(find.text('Waiting for Sara to continue'), findsOneWidget);
+      final continued = owner.model;
+      expect(continued.simulatePeerBioContinue(_sara), isTrue);
+      await owner.mount(tester, _seed(continued, pages: ['journey']));
+      await _tap(tester, 'inside_primary');
       expect(owner.model.stageFor(_sara)?.value, 'wali_gate');
       expect(owner.model.canViewJourneyBio(_sara), isTrue);
-      expect(_key('draft_journey_bio_step_$_sara'), findsNothing);
       // A fresh owner restores the completed reader, not the substep controls.
       await owner.mount(tester, _seed(owner.model, pages: ['bio']));
       _expectSharedBio(tester, _sara);
@@ -429,7 +423,18 @@ void main() {
           if (partial != 'Bio shared but unfinished') 'journey_compatibility',
         ]) {
           await owner.mount(tester, _seed(model, pages: [page]));
-          expect(owner.latest.pages, isEmpty);
+          final reached =
+              page == 'journey_compatibility' ||
+              partial == 'Bio shared but unfinished';
+          expect(owner.latest.pages, reached ? [page] : isEmpty);
+          if (reached) {
+            expect(
+              _key(
+                'draft_${page == 'bio' ? 'bio' : 'journey_compatibility'}_locked_$_sara',
+              ),
+              findsOneWidget,
+            );
+          }
           _expectNoBioContent();
           _expectNoCompatibilityContent();
           expect(owner.latest.model.progress, model.snapshot().progress);
@@ -439,7 +444,7 @@ void main() {
   }
 
   testWidgets(
-    'an unfinished shared Bio may resume its in-stage view but not its menu reader',
+    'mutually shared unfinished Bio opens only its addressed reader before Continue',
     (tester) async {
       final model = _active();
       _openBio(model);
@@ -447,16 +452,21 @@ void main() {
       expect(model.simulatePeerBioReveal(_sara), isTrue);
       final owner = _Owner();
       await owner.mount(tester, _seed(model, pages: ['journey']));
-      _expectSharedBio(tester, _sara);
-      expect(_key('draft_journey_bio_step_$_sara'), findsOneWidget);
+      expect(find.text('Your Journey Bios are open.'), findsOneWidget);
       expect(owner.model.canViewJourneyBio(_sara), isFalse);
-      await owner.mount(tester, _seed(owner.model));
-      await _tap(tester, 'draft_journey_options_$_sara');
-      expect(_key('draft_options_bio_locked_$_sara'), findsOneWidget);
+      await _tap(tester, 'inside_bio');
+      _expectSharedBio(tester, _sara);
+      expect(owner.model.hasChosenBioContinue(_sara), isFalse);
+      expect(owner.model.peerHasChosenBioContinue(_sara), isFalse);
+      await returnZyraPreviewPage(tester);
+      await _flush(tester);
+      await _tap(tester, 'inside_options');
+      expect(_key('draft_options_bio_locked_$_sara'), findsNothing);
       expect(_key('draft_options_compatibility_locked_$_sara'), findsNothing);
       await _tap(tester, 'draft_options_bio_$_sara');
-      expect(_key('draft_bio_locked_$_sara'), findsOneWidget);
-      _expectNoBioContent();
+      _expectSharedBio(tester, _sara);
+      expect(owner.model.hasChosenBioContinue(_sara), isFalse);
+      expect(owner.model.hasChosenBioContinue(_aisha), isFalse);
     },
   );
 
@@ -592,9 +602,9 @@ void main() {
         size: const Size(320, 568),
         textScale: 2,
       );
-      _expectSharedBio(tester, _sara);
-      final step = _key('draft_journey_bio_step_$_sara');
-      expect(MediaQuery.textScalerOf(tester.element(step)).scale(1), 2);
+      expect(find.text('Your Journey Bios are open.'), findsOneWidget);
+      final step = _key('inside_journey_scene');
+      expect(MediaQuery.textScalerOf(tester.element(step)).scale(17), 23);
       final scrollable = find.descendant(
         of: step,
         matching: find.byType(Scrollable),
@@ -608,7 +618,7 @@ void main() {
       );
       await _flush(tester);
       expect(state.position.pixels, greaterThan(0));
-      await _tap(tester, 'draft_bio_continue_$_sara');
+      await _tap(tester, 'inside_primary');
       expect(owner.model.hasChosenBioContinue(_sara), isTrue);
       expect(owner.model.peerHasChosenBioContinue(_sara), isFalse);
       expect(owner.model.canViewJourneyBio(_sara), isFalse);
@@ -629,9 +639,9 @@ void main() {
       }
       final owner = _Owner();
       await owner.mount(tester, _seed(model, pages: ['journey']));
-      final button = _key('draft_bio_${action}_$_sara');
+      final button = _key('inside_primary');
       expect(button, findsOneWidget);
-      final savedHandler = tester.widget<OutlinedButton>(button).onPressed;
+      final savedHandler = tester.widget<FilledButton>(button).onPressed;
       expect(savedHandler, isNotNull);
       final invokeSaved = savedHandler!;
       final before = owner.latest;

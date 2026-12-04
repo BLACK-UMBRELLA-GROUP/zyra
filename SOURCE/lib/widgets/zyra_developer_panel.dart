@@ -247,6 +247,30 @@ class _DeveloperPanelState extends State<_DeveloperPanel> {
         onChanged: (index) =>
             _previewAction(() => actions.onStage(stages[index].value)),
       ),
+      if (preview.viewAs?.guardian != true &&
+          selectedIndex >= 0 &&
+          actions.onJourneySimulation != null) ...[
+        const _SectionLabel('JOURNEY SIMULATION'),
+        Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            for (final action in ZyraJourneySimulation.values)
+              OutlinedButton(
+                key: ValueKey('developer_inside_${action.name}'),
+                onPressed: !preview.canActivate
+                    ? null
+                    : () => _previewAction(
+                        () => actions.onJourneySimulation!((
+                          attemptId: journeys[selectedIndex].id,
+                          action: action,
+                        )),
+                      ),
+                child: Text(action.label, style: ZyraText.helper()),
+              ),
+          ],
+        ),
+      ],
     ];
   }
 

@@ -826,6 +826,24 @@ class _ZyraDeveloperPanelHostState extends State<ZyraDeveloperPanelHost>
         visibilityListenable: _samples,
         isVisible: visibleSheet,
         previewActions: ZyraDeveloperPreviewActions(
+          onJourneySimulation: preview((
+            ({String attemptId, ZyraJourneySimulation action}) request,
+          ) {
+            if (_samples.selectedJourneyId != request.attemptId ||
+                !(_samples.activeRows?.any((r) => r.id == request.attemptId) ??
+                    false)) {
+              return;
+            }
+            final action = request.action;
+            if (action == ZyraJourneySimulation.aishaJourney) {
+              owner?._bridge._requestJourney(_samples.startSeekerInsideJourney);
+            } else {
+              _samples.simulateInsideJourney(
+                action,
+                attemptId: request.attemptId,
+              );
+            }
+          }),
           onViewAs: allowed(_samples.setViewAs),
           onStartSignup: () {
             if (currentSheet() && _activatePreview() && owner != null) {

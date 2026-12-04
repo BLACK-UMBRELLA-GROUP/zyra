@@ -7,7 +7,7 @@ import 'package:zyra/dev/zyra_one_journey_account_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_discovery_presentation.dart';
-import 'package:zyra/dev/zyra_one_journey_journey_presentation.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_options.dart';
 import 'package:zyra/dev/zyra_one_journey_options_page.dart';
 import 'package:zyra/dev/zyra_one_journey_tab.dart';
@@ -229,15 +229,13 @@ Future<void> _openOneJourney(
     tester,
     fromOptions ? 'draft_journey_$_sara' : 'journey_tab_continue',
   );
-  expect(find.byType(ZyraConceptJourneyPresentation), findsOneWidget);
+  expect(find.byType(ZyraOneJourneyInsidePage), findsOneWidget);
   expect(
     tester
-        .widget<ZyraConceptJourneyPresentation>(
-          find.byType(ZyraConceptJourneyPresentation),
-        )
-        .stage
-        .value,
-    'salam_exchange',
+        .widget<ZyraOneJourneyInsidePage>(find.byType(ZyraOneJourneyInsidePage))
+        .state
+        .stage,
+    1,
   );
 }
 
@@ -470,7 +468,7 @@ void main() {
   // QUESTIONS Q31: Back restores the immediate selected place or Options.
   for (final fromOptions in [false, true]) {
     _case(
-      'Journey body retains vertical stage traversal; Back returns one route fromOptions=$fromOptions',
+      'LOCK 53 middle scrolling never advances stages; Back returns one route fromOptions=$fromOptions',
       (tester) async {
         await _mount(tester, reduce: false, seedJourney: true);
         final shell = find.byType(ZyraOneJourneyConceptShell);
@@ -482,39 +480,45 @@ void main() {
         final originalOptions = fromOptions ? tester.element(options) : null;
         await _openOneJourney(tester, fromOptions: fromOptions);
         _oneMemberBack();
-        final pages = _key('concept_current_journey_pages');
+        final scene = find.byType(ZyraOneJourneyInsidePage);
+        final state = tester.widget<ZyraOneJourneyInsidePage>(scene).state;
+        final middle = find
+            .ancestor(
+              of: find.text('Begin with Salam.'),
+              matching: find.byType(Scrollable),
+            )
+            .first;
+        expect(
+          find.descendant(of: scene, matching: find.byType(PageView)),
+          findsNothing,
+        );
         await tester.timedDrag(
-          pages,
-          Offset(0, -tester.getSize(pages).height * .8),
+          middle,
+          Offset(0, -tester.getSize(middle).height * .8),
           const Duration(milliseconds: 650),
         );
         await tester.pumpAndSettle();
         expect(
-          tester.widget<PageView>(pages).controller!.page,
-          closeTo(1, .01),
+          tester.widget<ZyraOneJourneyInsidePage>(scene).state,
+          same(state),
         );
+        expect(state.stage, 1);
+        expect(state.sentSalam, isFalse);
         await tester.timedDrag(
-          pages,
-          Offset(0, tester.getSize(pages).height * .75),
+          middle,
+          Offset(0, tester.getSize(middle).height * .75),
           const Duration(milliseconds: 650),
         );
         await tester.pumpAndSettle();
-        expect(find.byType(ZyraConceptJourneyPresentation), findsOneWidget);
+        expect(scene, findsOneWidget);
         expect(
-          tester.widget<PageView>(pages).controller!.page,
-          closeTo(0, .01),
+          tester.widget<ZyraOneJourneyInsidePage>(scene).state,
+          same(state),
         );
-        expect(
-          tester
-              .widget<ZyraConceptJourneyPresentation>(
-                find.byType(ZyraConceptJourneyPresentation),
-              )
-              .stage
-              .value,
-          'salam_exchange',
-        );
+        expect(state.stage, 1);
+        expect(state.sentSalam, isFalse);
         await _returnHeader(tester);
-        expect(find.byType(ZyraConceptJourneyPresentation), findsNothing);
+        expect(find.byType(ZyraOneJourneyInsidePage), findsNothing);
         if (fromOptions) {
           expect(find.byType(ZyraOneJourneyOptionsPage), findsOneWidget);
           expect(_key('draft_journey_$_sara'), findsOneWidget);
@@ -548,16 +552,17 @@ void main() {
   ) async {
     await _mount(tester, seedJourney: true);
     await _openOneJourney(tester, fromOptions: true);
-    final reader = find.byType(ZyraConceptJourneyPresentation);
-    final parent = tester.state(reader);
-    await _tap(tester, 'concept_journey_menu');
-    expect(tester.state(reader), same(parent));
+    final reader = find.byType(ZyraOneJourneyInsidePage);
+    final parent = tester.widget<ZyraOneJourneyInsidePage>(reader).state;
+    await _tap(tester, 'inside_options');
     expect(find.byType(ZyraConceptJourneyOptions), findsOneWidget);
+    // LOCK 53's menu is a pushed page. Its real End confirmation owns the
+    // modal rebuild/Cancel contract; Cancel returns only to that Options page.
+    await _tap(tester, 'draft_options_end_$_sara');
+    expect(_key('draft_journey_action_$_sara'), findsOneWidget);
     final scopeBeforeResize = tester.widget(
       find.byKey(_scope, skipOffstage: false),
     );
-    // Rebuild the parent while the modal flag is true. Closing Cancel must
-    // not leave a stale build-time disabled scope after that flag is cleared.
     tester.view.physicalSize = const Size(393, 880);
     tester.element(find.byType(ZyraOneJourneyConceptShell)).markNeedsBuild();
     await tester.pumpAndSettle();
@@ -565,19 +570,17 @@ void main() {
       tester.widget(find.byKey(_scope, skipOffstage: false)),
       isNot(same(scopeBeforeResize)),
     );
-    expect(find.byType(ZyraConceptJourneyOptions), findsOneWidget);
     await _pullFrom(tester, const Offset(30, 65));
+    expect(_key('draft_journey_action_$_sara'), findsOneWidget);
     expect(find.byType(ZyraConceptJourneyOptions), findsOneWidget);
-    expect(find.byType(ZyraConceptJourneyPresentation), findsOneWidget);
-    final cancel = find.descendant(
-      of: find.byType(ZyraConceptJourneyOptions),
-      matching: find.widgetWithText(OutlinedButton, 'Cancel'),
-    );
-    await _tapFinder(tester, cancel);
-    expect(find.byType(ZyraConceptJourneyOptions), findsNothing);
-    expect(tester.state(reader), same(parent));
+    await _tap(tester, 'draft_cancel_journey_action_$_sara');
+    expect(_key('draft_journey_action_$_sara'), findsNothing);
+    expect(find.byType(ZyraOneJourneyOptionsPage), findsOneWidget);
     await _returnHeader(tester);
-    expect(find.byType(ZyraConceptJourneyPresentation), findsNothing);
+    expect(reader, findsOneWidget);
+    expect(tester.widget<ZyraOneJourneyInsidePage>(reader).state, same(parent));
+    await _returnHeader(tester);
+    expect(reader, findsNothing);
     expect(find.byType(ZyraOneJourneyOptionsPage), findsOneWidget);
     await _returnHeader(tester);
     expect(find.byKey(_scope), findsNothing);

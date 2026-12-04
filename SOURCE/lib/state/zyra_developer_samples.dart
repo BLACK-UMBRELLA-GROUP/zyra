@@ -131,6 +131,40 @@ class ZyraDeveloperSamples extends ChangeNotifier {
   ZyraDeveloperSamples._();
 
   static final instance = ZyraDeveloperSamples._();
+  int _insideSimulationEpoch = 0;
+  ZyraJourneySimulation? _insideSimulation;
+  int get insideSimulationEpoch => _insideSimulationEpoch;
+  ZyraJourneySimulation? get insideSimulation => _insideSimulation;
+  void startSeekerInsideJourney() {
+    if (!isAuthorized || viewAs?.guardian == true || capacity < 1) return;
+    _overridesActive = true;
+    _active = [_journey(_person('aisha'), stage: 'salam_exchange')];
+    _selectedJourneyId = _active!.single.id;
+    _changed();
+  }
+
+  ZyraJourneySimulation? takeInsideSimulation(int epoch) {
+    if (!isAuthorized || epoch != _insideSimulationEpoch) return null;
+    final value = _insideSimulation;
+    _insideSimulation = null;
+    return value;
+  }
+
+  void simulateInsideJourney(
+    ZyraJourneySimulation value, {
+    required String attemptId,
+  }) {
+    if (!isAuthorized ||
+        !hasSamples ||
+        viewAs?.guardian == true ||
+        selectedJourneyId != attemptId ||
+        !(activeRows?.any((r) => r.id == attemptId) ?? false)) {
+      return;
+    }
+    _insideSimulation = value;
+    _insideSimulationEpoch++;
+    notifyListeners();
+  }
 
   static final _people = {
     for (final person in draftProfiles) person.id: person,
@@ -404,6 +438,8 @@ class ZyraDeveloperSamples extends ChangeNotifier {
 
   void _reset() {
     _resetSelections();
+    _insideSimulation = null;
+    ++_insideSimulationEpoch;
     _cancelTimeRuleTimer();
     _journeyStarts.clear();
     _removedEnded.clear();

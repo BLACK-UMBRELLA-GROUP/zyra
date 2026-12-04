@@ -24,6 +24,7 @@ import 'package:zyra/dev/zyra_draft_compatibility_access_store.dart';
 import 'package:zyra/dev/zyra_family_introduction_preview.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_tab.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_pause_private_preview.dart';
 import 'package:zyra/dev/zyra_first_tour_overlay.dart';
 import 'package:zyra/dev/zyra_first_tour_steps.dart';
@@ -417,9 +418,18 @@ void main() {
     );
     await tap(tester, _key('dev_stage_$stage'));
     await tap(tester, _key('dev_done'));
-    final arrival = _key('concept_journey_arrival_continue');
-    if (arrival.evaluate().isNotEmpty) await tap(tester, arrival);
-    expect(_key('concept_message'), findsOneWidget);
+    // LOCK 53 enters the current full-screen scene directly.
+    expect(find.byType(ZyraOneJourneyInsidePage), findsOneWidget);
+    expect(
+      tester
+          .widget<ZyraOneJourneyInsidePage>(
+            find.byType(ZyraOneJourneyInsidePage),
+          )
+          .state
+          .stage,
+      8,
+    );
+    expect(_key('inside_message'), findsOneWidget);
   }
 
   testWidgets(
@@ -802,22 +812,27 @@ void main() {
       // working model; the native fixture and archive remain untouched.
       expect(native.stateFor('draft-sara'), DraftJourneyState.ended);
       expect(native.snapshot().endedAttempts, original.endedAttempts);
-      await tester.ensureVisible(_key('concept_message'));
-      await tester.enterText(_key('concept_message'), 'line123 sample marker');
-      await tap(tester, _key('concept_send_message'));
-      expect(find.text('You · line123 sample marker'), findsOneWidget);
-      await tester.enterText(_key('concept_message'), 'line123 unsent marker');
+      await tester.ensureVisible(_key('inside_message'));
+      await tester.enterText(_key('inside_message'), 'line123 sample marker');
+      await tap(tester, _key('inside_send'));
+      expect(find.text('line123 sample marker'), findsOneWidget);
+      await tester.enterText(_key('inside_message'), 'line123 unsent marker');
+      // The locked scene has no page title; leave to the real Journey card
+      // before opening its existing admitted Developer title.
+      await tap(tester, _key('inside_leave'));
       await tap(tester, _key('dev_page_title'));
       await tap(tester, _key('dev_clear'));
       await tap(tester, _key('dev_done'));
       expect(ZyraDeveloperSamples.instance.hasSamples, isFalse);
+      expect(native.stateFor('draft-sara'), DraftJourneyState.ended);
+      expect(native.snapshot().endedAttempts, original.endedAttempts);
       await previewTab(tester, 1);
       expect(find.text('No Journey yet'), findsOneWidget);
       await tap(tester, _key('dev_page_title'));
       await openSampleConversation(tester);
-      expect(find.text('You · line123 sample marker'), findsNothing);
+      expect(find.text('line123 sample marker'), findsNothing);
       expect(
-        tester.widget<TextField>(_key('concept_message')).controller!.text,
+        tester.widget<TextField>(_key('inside_message')).controller!.text,
         isEmpty,
       );
       await dispose(tester);
@@ -1039,16 +1054,27 @@ void main() {
 
         if (requests) {
           await openSampleRequests(tester);
+        } else {
+          expect(find.byType(ZyraOneJourneyInsidePage), findsOneWidget);
+          await tap(tester, _key('inside_leave'));
+          final places = tester.widget<ZyraOneJourneyTab>(
+            find.byType(ZyraOneJourneyTab),
+          );
+          expect(
+            places.journeys[places.index].id,
+            samples.activeRows!.single.person.id,
+          );
         }
 
-        final title = find.text(
-          requests
-              ? 'Journey requests'
-              : 'Journey with ${samples.activeRows!.single.person.firstName}',
-        );
+        final title = requests
+            ? find.text('Journey requests')
+            : find.descendant(
+                of: _key('dev_page_title'),
+                matching: find.text('Journey'),
+              );
         final sampleContent = requests
             ? _key('sample-request-true-draft-amira-header')
-            : _key('concept_journey_${samples.activeRows!.single.person.id}');
+            : _key('journey_tab_card');
         expect(title, findsOneWidget);
         expect(sampleContent, findsOneWidget);
 

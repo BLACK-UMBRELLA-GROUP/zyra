@@ -12,7 +12,7 @@ import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_one_journey_card_content.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_request_activity_presentation.dart';
-import 'package:zyra/dev/zyra_one_journey_journey_presentation.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_options.dart';
 import 'package:zyra/dev/zyra_one_journey_options_page.dart';
 import 'package:zyra/dev/zyra_one_journey_tab.dart';
@@ -271,19 +271,7 @@ void _expectCardChooserAbsent() {
 }
 
 Future<void> _pressLocalJourneyControl(WidgetTester tester, String id) async {
-  final pages = _key('concept_current_journey_pages');
-  if (pages.evaluate().isNotEmpty) {
-    final stage = tester
-        .widget<ZyraConceptJourneyPresentation>(
-          find.byType(ZyraConceptJourneyPresentation),
-        )
-        .stage;
-    final pager = tester.widget<PageView>(pages).controller!;
-    if (pager.page! <= stage.order - 1) {
-      await tester.drag(pages, Offset(0, -tester.getSize(pages).height * .8));
-      await tester.pumpAndSettle();
-    }
-  }
+  // Explicit peer updates stay in the detached canonical fixture model.
   await _press(tester, id);
 }
 
@@ -474,12 +462,12 @@ void main() {
         _expectJourneys(tester, count);
         for (final person in _journeyPeople.take(count)) {
           await _openJourney(tester, person.id);
-          final journey = tester.widget<ZyraConceptJourneyPresentation>(
-            find.byType(ZyraConceptJourneyPresentation),
+          final journey = tester.widget<ZyraOneJourneyInsidePage>(
+            find.byType(ZyraOneJourneyInsidePage),
           );
-          expect(journey.firstName, person.name);
-          expect(journey.stage.order, 1);
-          expect(_key('concept_journey_${person.id}'), findsOneWidget);
+          expect(journey.state.peerName, person.name);
+          expect(journey.state.stage, 1);
+          expect(_key('inside_journey_scene'), findsOneWidget);
           await returnZyraPreviewPage(tester);
           _expectJourneys(tester, count);
           final places = _places(tester);
@@ -703,7 +691,7 @@ void main() {
           _expectJourneys(tester, count);
           for (final person in _journeyPeople.take(count)) {
             await _openJourney(tester, person.id);
-            expect(_key('concept_journey_${person.id}'), findsOneWidget);
+            expect(_key('inside_journey_scene'), findsOneWidget);
             await _nav(tester, 1);
             _expectJourneys(tester, count);
           }
@@ -723,15 +711,13 @@ void main() {
     final owner = zyraShellFixtureFor(tester);
     final before = owner.latest!.model;
     await _openJourney(tester, 'draft-sara');
-    await _press(tester, 'concept_journey_arrival_continue');
-    await _press(tester, 'draft_salam_draft-sara');
+    await _press(tester, 'inside_primary');
     await _nav(tester, 1);
     final sara = owner.latest!.model;
     expect(sara.progress['draft-sara'], isNot(before.progress['draft-sara']));
     expect(sara.progress['draft-aisha'], before.progress['draft-aisha']);
     expect(sara.progress['draft-maryam'], before.progress['draft-maryam']);
     await _openJourney(tester, 'draft-aisha');
-    await _press(tester, 'concept_journey_arrival_continue');
     await _pressLocalJourneyControl(tester, 'draft_peer_salam_draft-aisha');
     await _nav(tester, 1);
     final aisha = owner.latest!.model;
@@ -739,12 +725,8 @@ void main() {
     expect(aisha.progress['draft-sara'], sara.progress['draft-sara']);
     expect(aisha.progress['draft-maryam'], sara.progress['draft-maryam']);
     await _openJourney(tester, 'draft-sara');
-    await _press(tester, 'concept_journey_arrival_continue');
     expect(_key('draft_salam_draft-sara'), findsNothing);
-    expect(
-      find.text("We'll let you know when Sara returns it."),
-      findsOneWidget,
-    );
+    expect(find.text('Your Salam is with Sara.'), findsOneWidget);
   });
 
   // QUESTIONS Q29: use the LOCK 19 access side for the three real attempts.
@@ -862,8 +844,7 @@ void main() {
     await _mount(tester);
     await _scenario(tester, 3);
     await _openJourney(tester, 'draft-sara');
-    await _press(tester, 'concept_journey_arrival_continue');
-    await _press(tester, 'draft_salam_draft-sara');
+    await _press(tester, 'inside_primary');
     await _nav(tester, 1);
     final owner = zyraShellFixtureFor(tester);
     final before = owner.latest!.model.progress;
@@ -881,7 +862,6 @@ void main() {
     _expectJourneys(tester, 3);
     expect(owner.latest!.model.progress, before);
     await _openJourney(tester, 'draft-sara');
-    await _press(tester, 'concept_journey_arrival_continue');
     expect(_key('draft_salam_draft-sara'), findsNothing);
   });
 
@@ -897,13 +877,14 @@ void main() {
         _expectJourneys(tester, count);
         for (final person in _journeyPeople.take(count)) {
           await _openJourney(tester, person.id);
-          expect(_key('concept_journey_${person.id}'), findsOneWidget);
+          expect(_key('inside_journey_scene'), findsOneWidget);
           expect(
             tester
-                .widget<ZyraConceptJourneyPresentation>(
-                  find.byType(ZyraConceptJourneyPresentation),
+                .widget<ZyraOneJourneyInsidePage>(
+                  find.byType(ZyraOneJourneyInsidePage),
                 )
-                .firstName,
+                .state
+                .peerName,
             person.name,
           );
           await _nav(tester, 1);
@@ -949,23 +930,30 @@ void main() {
       await _mount(tester);
       await _scenario(tester, 1);
       await _openJourney(tester, 'draft-sara');
-      await _press(tester, 'concept_journey_arrival_continue');
-      await _press(tester, 'draft_salam_draft-sara');
-      for (final control in [
-        'draft_peer_salam_draft-sara',
-        'draft_stage_ready_draft-sara',
-        'draft_stage_peer_ready_draft-sara',
-        'draft_stage_next_draft-sara',
-      ]) {
-        await _pressLocalJourneyControl(tester, control);
-      }
+      await _press(tester, 'inside_primary');
+      await _nav(tester, 1);
+      final fixture = zyraShellFixtureFor(tester);
+      expect(
+        fixture.changeModel(() {
+          expect(
+            fixture.model.setPreviewJourneyStage(
+              'draft-sara',
+              'compatibility_reveal',
+            ),
+            isTrue,
+          );
+        }),
+        isTrue,
+      );
+      await tester.pumpAndSettle();
+      await _openJourney(tester, 'draft-sara');
       expect(
         tester
-            .widget<ZyraConceptJourneyPresentation>(
-              find.byType(ZyraConceptJourneyPresentation),
+            .widget<ZyraOneJourneyInsidePage>(
+              find.byType(ZyraOneJourneyInsidePage),
             )
-            .stage
-            .order,
+            .state
+            .stage,
         2,
       );
       expect(_key('draft_pause_draft-sara'), findsNothing);
@@ -998,16 +986,15 @@ void main() {
       await _openJourney(tester, 'draft-sara');
       expect(
         tester
-            .widget<ZyraConceptJourneyPresentation>(
-              find.byType(ZyraConceptJourneyPresentation),
+            .widget<ZyraOneJourneyInsidePage>(
+              find.byType(ZyraOneJourneyInsidePage),
             )
-            .stage
-            .order,
+            .state
+            .stage,
         2,
       );
-      final pages = _key('concept_current_journey_pages');
-      await tester.drag(pages, Offset(0, -tester.getSize(pages).height * .8));
-      await tester.pumpAndSettle();
+      expect(_key('concept_current_journey_pages'), findsNothing);
+      expect(_key('inside_journey_scene'), findsOneWidget);
       expect(find.text('Pause requested.'), findsNothing);
       expect(_key('draft_agree_pause_draft-sara'), findsNothing);
       expect(_key('draft_pause_draft-sara'), findsNothing);
@@ -1017,10 +1004,14 @@ void main() {
       // Preparation retains its actual two-person readiness page. The
       // initialized first stage was checked on the retained metadata above;
       // no active Journey presenter or private chapter opens prematurely.
-      expect(find.byType(ZyraConceptJourneyPresentation), findsNothing);
-      expect(find.text('Journey with Amira'), findsOneWidget);
-      expect(find.text('Choose to begin, together.'), findsOneWidget);
-      expect(_key('draft_ready_draft-amira'), findsOneWidget);
+      expect(find.byType(ZyraOneJourneyInsidePage), findsNothing);
+      final waiting = _places(tester);
+      expect(waiting.journeys[waiting.index].id, 'draft-amira');
+      expect(
+        waiting.journeys[waiting.index].actionLabel,
+        'Waiting for Amira to begin Journey',
+      );
+      expect(waiting.journeys[waiting.index].actionEnabled, isFalse);
       expect(snapshot(), previousPreferences);
       expect(app.name, 'Unchanged member');
       expect(app.surnameLine, 'Unchanged surname');

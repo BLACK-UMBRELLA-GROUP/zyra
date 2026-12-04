@@ -42,6 +42,8 @@ class ZyraJourneyTabCard {
     this.age,
     this.location,
     this.seekerOne = false,
+    this.actionLabel = 'Continue Journey',
+    this.actionEnabled = true,
   });
 
   final String id, firstName, details, stageLabel, nextStep;
@@ -51,6 +53,8 @@ class ZyraJourneyTabCard {
   final String? fullName, location;
   final int? age;
   final bool seekerOne;
+  final String actionLabel;
+  final bool actionEnabled;
 
   String get displayName =>
       fullName?.trim().isNotEmpty == true ? fullName!.trim() : firstName;
@@ -366,13 +370,15 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
   Widget _continueButton(ZyraJourneyTabCard card, bool Function() current) =>
       zyraProfilesPill(
         key: const ValueKey('journey_tab_continue'),
-        label: 'Continue Journey',
+        label: card.actionLabel,
         minimumHeight: 52,
         primary: true,
         defaultAppearance: true,
-        onTap: () {
-          if (current()) widget.onContinue();
-        },
+        onTap: !card.actionEnabled
+            ? null
+            : () {
+                if (current()) widget.onContinue();
+              },
       );
 
   Widget _unavailable(

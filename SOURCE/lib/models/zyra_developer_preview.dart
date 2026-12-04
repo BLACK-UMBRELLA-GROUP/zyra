@@ -89,6 +89,7 @@ class ZyraDeveloperPreviewActions {
     this.onRetentionMode,
     this.onEid,
     this.onRamadan,
+    this.onJourneySimulation,
   });
 
   final ValueChanged<ZyraDeveloperViewAs> onViewAs;
@@ -102,4 +103,27 @@ class ZyraDeveloperPreviewActions {
   final ValueChanged<ZyraRetentionMode>? onRetentionMode;
   final ValueChanged<ZyraPreviewEid>? onEid;
   final ValueChanged<bool>? onRamadan;
+  final ValueChanged<({String attemptId, ZyraJourneySimulation action})>?
+  onJourneySimulation;
+}
+
+// LOCK 53's prototype controls, confined to the admitted Developer panel.
+enum ZyraJourneySimulation {
+  aishaJourney('Seeker Journey with Aisha'),
+  peerStep('Other person finishes this step'),
+  fillAnswers('Fill sample answers'),
+  ownMainSeal('Your Main Guardian seals'),
+  peerMainSeal('Their Main Guardian seals'),
+  peerClose('Other person closes the chapter'),
+  bothContinue('Both families continue'),
+  pause('A Main Guardian pauses'),
+  reopen('Reopen the review'),
+  pass48Hours('48 hours pass'),
+  ownMainLeaves('Your Main Guardian leaves'),
+  peerMainLeaves('Their Main Guardian leaves'),
+  restoreMains('Restore Main Guardians'),
+  peerReply('Other person replies');
+
+  const ZyraJourneySimulation(this.label);
+  final String label;
 }

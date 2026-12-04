@@ -19,9 +19,10 @@ import 'package:zyra/dev/zyra_one_journey_account_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_action.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_cards.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
-import 'package:zyra/dev/zyra_one_journey_journey_presentation.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_phone_access.dart';
 import 'package:zyra/dev/zyra_one_journey_sample_photos.dart';
+import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_request_activity_presentation.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
@@ -42,8 +43,15 @@ final _photoCoverage = <Map<String, Object?>>[];
 
 void _recordPhotos(BaselineHarness h) {
   final preparedAssets = <String>{};
-  for (final image in h.tester.widgetList<Image>(find.byType(Image))) {
-    ImageProvider provider = image.image;
+  for (ImageProvider provider in [
+    ...h.tester
+        .widgetList<Image>(find.byType(Image))
+        .map((image) => image.image),
+    ...h.tester
+        .widgetList<CircleAvatar>(find.byType(CircleAvatar))
+        .map((avatar) => avatar.backgroundImage)
+        .whereType<ImageProvider>(),
+  ]) {
     if (provider is ResizeImage) provider = provider.imageProvider;
     if (provider is MemoryImage) {
       final source = 'data:image/jpeg;base64,${base64Encode(provider.bytes)}';
@@ -407,10 +415,11 @@ void _registerSeekerBasic() {
       final model = _basicStage(index);
       final h = await _basicRoute(tester, 'journey', model: model);
       h.assertPage('journey');
-      final presenter = tester.widget<ZyraConceptJourneyPresentation>(
-        find.byType(ZyraConceptJourneyPresentation),
+      final presenter = tester.widget<ZyraOneJourneyInsidePage>(
+        find.byType(ZyraOneJourneyInsidePage),
       );
-      expect(presenter.stage.value, model.stageFor(_sara)!.value);
+      expect(presenter.state.stage, model.stageFor(_sara)!.order);
+      expect(presenter.state.peerId, _sara);
       await _readAll(h);
     });
   }
@@ -607,15 +616,61 @@ void _registerSeekerBasic() {
     const id = 'draft-amira';
     final model = ReceivedRequestFixture(capacity: 1, clock: _clock);
     expect(model.acceptReceived(id), isTrue);
-    expect(model.markReady(id), isTrue);
     expect(model.simulatePeerReady(id), isTrue);
-    final h = await _basicRoute(tester, 'journey', model: model, personId: id);
-    await _tap(h, 'draft_begin_$id');
+    final progress = model.snapshot().progress;
+    final h = await _basicRoute(
+      tester,
+      'journey',
+      model: model,
+      personId: id,
+      pages: const [],
+    );
+    final tab = tester.widget<ZyraOneJourneyTab>(
+      find.byType(ZyraOneJourneyTab),
+    );
+    expect(tab.journeys[tab.index].id, id);
+    expect(tab.journeys[tab.index].actionLabel, 'Begin Journey');
+    expect(h.latest.model.states[id], DraftJourneyState.preparing);
+    expect(h.latest.model.progress[id]!.ready, isFalse);
+    expect(h.latest.model.progress[id]!.peerReady, isTrue);
+    expect(h.latest.model.progress, progress);
+    expect(find.byType(ZyraOneJourneyInsidePage), findsNothing);
+    expect(find.text('Choose to begin'), findsNothing);
+    expect(
+      h.latest.model.requiredPaidGuardianAccess.contains(
+        'draft-guardian-yusuf|$id',
+      ),
+      isFalse,
+    );
+    await _tap(h, 'journey_tab_continue');
     h.assertPage('guardian_access_agreement');
     expect(_key('draft_guardian_access_agreement'), findsOneWidget);
     expect(find.text('Agree and begin'), findsOneWidget);
     expect(h.latest.model.capacity, 1);
     expect(h.latest.model.states[id], DraftJourneyState.preparing);
+    expect(h.latest.model.progress[id]!.ready, isTrue);
+    expect(
+      h.latest.model.requiredPaidGuardianAccess.contains(
+        'draft-guardian-yusuf|$id',
+      ),
+      isFalse,
+    );
     await _readAll(h);
+    await _tap(h, 'draft_agree_guardian_access_$id');
+    h.assertPage('journey');
+    final scene = tester.widget<ZyraOneJourneyInsidePage>(
+      find.byType(ZyraOneJourneyInsidePage),
+    );
+    expect(h.latest.model.states[id], DraftJourneyState.active);
+    expect(
+      h.latest.model.requiredPaidGuardianAccess.contains(
+        'draft-guardian-yusuf|$id',
+      ),
+      isTrue,
+    );
+    expect(scene.state.peerId, id);
+    expect(scene.state.stage, 1);
+    expect(scene.state.sentSalam, isFalse);
+    expect(scene.state.peerSentSalam, isFalse);
   });
 }

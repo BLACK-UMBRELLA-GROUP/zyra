@@ -18,6 +18,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/dev/dev_discovery_directions.dart';
 import 'package:zyra/dev/zyra_concept_preview_boundary.dart';
 import 'package:zyra/dev/zyra_draft_timeline_presentation.dart';
+import 'package:zyra/dev/zyra_draft_compatibility_presentation.dart';
 import 'package:zyra/dev/zyra_full_profile_preview.dart';
 import 'package:zyra/dev/zyra_membership_preview.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
@@ -25,7 +26,8 @@ import 'package:zyra/dev/zyra_one_journey_guardian_cards.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
 import 'package:zyra/dev/zyra_one_journey_discovery_presentation.dart';
 import 'package:zyra/dev/zyra_request_activity_presentation.dart';
-import 'package:zyra/dev/zyra_one_journey_journey_presentation.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_state.dart';
 import 'package:zyra/dev/zyra_one_journey_options.dart';
 import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_subscription_wallet_draft.dart';
@@ -348,7 +350,63 @@ Future<void> _mount(
   expect(failure, isNull);
 }
 
+ZyraOneJourneyInsidePage _insidePage(WidgetTester tester) => tester
+    .widget<ZyraOneJourneyInsidePage>(find.byType(ZyraOneJourneyInsidePage));
+
+void _expectInside(WidgetTester tester, [String id = _fixture]) {
+  expect(find.byType(ZyraOneJourneyInsidePage), findsOneWidget);
+  expect(_insidePage(tester).state.peerId, id);
+  expect(find.byType(ZyraShellNavigation), findsNothing);
+  expect(_key('concept_current_journey_pages'), findsNothing);
+}
+
+Future<void> _seedInsideStage(
+  WidgetTester tester,
+  String stage, {
+  bool bothRevealed = false,
+}) async {
+  await _nav(tester, 1);
+  final fixture = zyraShellFixtureFor(tester);
+  expect(
+    fixture.changeModel(() {
+      expect(fixture.model.setPreviewJourneyStage(_fixture, stage), isTrue);
+      if (bothRevealed) {
+        expect(fixture.model.chooseCompatibilityReveal(_fixture), isTrue);
+        expect(fixture.model.simulatePeerCompatibilityReveal(_fixture), isTrue);
+      }
+    }),
+    isTrue,
+  );
+  await tester.pumpAndSettle();
+  await _press(tester, 'draft_journey_$_fixture');
+  _expectInside(tester);
+}
+
 Future<void> _press(WidgetTester tester, String id) async {
+  if (id.startsWith('draft_end_') && !id.startsWith('draft_ended_')) {
+    final subject = id.substring('draft_end_'.length);
+    if (find.byType(ZyraOneJourneyInsidePage).evaluate().isNotEmpty) {
+      expect(_insidePage(tester).state.peerId, subject);
+      await _press(tester, 'inside_options');
+    } else if (find.byType(ZyraOneJourneyOptionsPage).evaluate().isEmpty) {
+      await _nav(tester, 1);
+      await _press(tester, 'draft_journey_options_$subject');
+    }
+    await _press(tester, 'draft_options_end_$subject');
+    return;
+  }
+  if (find.byType(ZyraOneJourneyInsidePage).evaluate().isNotEmpty) {
+    final subject = _insidePage(tester).state.peerId;
+    if (id == 'draft_salam_$subject' || id == 'draft_reveal_$subject') {
+      await _press(tester, 'inside_primary');
+      return;
+    }
+    if (id == 'concept_journey_menu') {
+      await _press(tester, 'inside_options');
+      return;
+    }
+  }
+
   if (await swipeProfileForControlKey(tester, id)) return;
   // LOCK 13 V3 (JOURNEY_TAB/MASTERS/j01–j07,j10–j12): one
   // visible place, a real Continue pill and a pushed options page.
@@ -481,42 +539,6 @@ Future<void> _press(WidgetTester tester, String id) async {
       await tester.pumpAndSettle();
     }
   }
-  // The current Journey frame starts with its real arrival page. Advancing to
-  // actions is an actual down-cue tap, never a PageController state injection.
-  if (_key('concept_current_journey_pages').evaluate().isNotEmpty &&
-      id != 'concept_journey_arrival_continue' &&
-      (id.startsWith('draft_stage_') ||
-          id.startsWith('draft_salam_') ||
-          id.startsWith('draft_peer_salam_') ||
-          id.startsWith('draft_reveal_') ||
-          id.startsWith('draft_peer_reveal_') ||
-          id.startsWith('draft_pause_') ||
-          id.startsWith('draft_agree_pause_') ||
-          id.startsWith('draft_end_') ||
-          id == 'concept_stage_guardians' ||
-          id == 'concept_send_message') &&
-      tester
-              .widget<PageView>(_key('concept_current_journey_pages'))
-              .controller!
-              .page! <=
-          tester
-                  .widget<ZyraConceptJourneyPresentation>(
-                    find.byType(ZyraConceptJourneyPresentation),
-                  )
-                  .stage
-                  .order -
-              1) {
-    // A compact arrival can now read naturally in its own scrollable. Use
-    // the actual existing Continue cue, as above, rather than assuming one
-    // physical drag skips all of that text and advances the parent pager.
-    final continueCue = _key('concept_journey_arrival_continue');
-    expect(continueCue, findsOneWidget);
-    await Scrollable.ensureVisible(tester.element(continueCue), alignment: 1);
-    await tester.pumpAndSettle();
-    expect(continueCue.hitTestable(), findsOneWidget);
-    await tester.tap(continueCue);
-    await tester.pumpAndSettle();
-  }
   if (target.evaluate().isEmpty) {
     final scrollKey =
         id.startsWith('my-zyra-route-') || id.startsWith('concept-my-')
@@ -537,7 +559,7 @@ Future<void> _press(WidgetTester tester, String id) async {
     target,
     findsOneWidget,
     reason:
-        'Target $id; stage=${find.byType(ZyraConceptJourneyPresentation).evaluate().isEmpty ? "none" : tester.widget<ZyraConceptJourneyPresentation>(find.byType(ZyraConceptJourneyPresentation)).stage.value}; page=${_key("concept_current_journey_pages").evaluate().isEmpty ? "none" : tester.widget<PageView>(_key("concept_current_journey_pages")).controller?.page}',
+        'Target $id; stage=${find.byType(ZyraOneJourneyInsidePage).evaluate().isEmpty ? "none" : _insidePage(tester).state.title}; page=${_key("concept_current_journey_pages").evaluate().isEmpty ? "none" : tester.widget<PageView>(_key("concept_current_journey_pages")).controller?.page}',
   );
   if (id == 'concept_journey_arrival_continue') {
     expect(target.hitTestable(), findsOneWidget);
@@ -1060,45 +1082,42 @@ Future<void> _cancelJourneyOptions(WidgetTester tester) async {
 }
 
 Future<void> _advanceStage(WidgetTester tester) async {
-  await _press(tester, 'draft_stage_ready_$_fixture');
-  await _press(tester, 'draft_stage_peer_ready_$_fixture');
-  await _press(tester, 'draft_stage_next_$_fixture');
+  final fixture = zyraShellFixtureFor(tester);
+  expect(
+    fixture.changeModel(() {
+      expect(fixture.model.chooseStageContinue(_fixture), isTrue);
+      expect(fixture.model.simulatePeerStageContinue(_fixture), isTrue);
+      expect(
+        fixture.model.stageFor(_fixture)?.order == 2
+            ? fixture.model.beginBioStep(_fixture)
+            : fixture.model.advanceStage(_fixture),
+        isTrue,
+      );
+    }),
+    isTrue,
+  );
+  await tester.pumpAndSettle();
 }
 
 Future<void> _completeBioStep(WidgetTester tester) async {
-  expect(_key('draft_journey_bio_step_$_fixture'), findsOneWidget);
-  expect(_key('draft_journey_bio_about'), findsNothing);
-  expect(_key('draft_bio_continue_$_fixture'), findsNothing);
-  expect(find.textContaining('Guardian Gate'), findsNothing);
-  await _press(tester, 'draft_bio_reveal_$_fixture');
-  expect(_key('draft_journey_bio_about'), findsNothing);
-  expect(_key('draft_bio_continue_$_fixture'), findsNothing);
-  await _press(tester, 'draft_rules');
-  // Removed controls expose no disabled-widget contract. Exercise the
-  // fixture's invalid early readiness and prove it cannot advance the model.
-  final beforeEarlyReady = zyraShellFixtureFor(tester).model.snapshot();
-  await _press(tester, 'draft_peer_bio_ready_$_fixture');
-  await tester.pumpAndSettle();
+  final fixture = zyraShellFixtureFor(tester);
   expect(
-    zyraShellFixtureFor(tester).model.snapshot().progress,
-    beforeEarlyReady.progress,
+    fixture.changeModel(() {
+      final model = fixture.model;
+      expect(model.isBioStepOpen(_fixture), isTrue);
+      expect(model.simulatePeerBioContinue(_fixture), isFalse);
+      expect(model.chooseBioReveal(_fixture), isTrue);
+      expect(model.simulatePeerBioReveal(_fixture), isTrue);
+      expect(model.canViewJourneyBio(_fixture), isFalse);
+      expect(model.chooseBioContinue(_fixture), isTrue);
+      expect(model.canViewJourneyBio(_fixture), isFalse);
+      expect(model.simulatePeerBioContinue(_fixture), isTrue);
+      expect(model.completeBioStep(_fixture), isTrue);
+      expect(model.canViewJourneyBio(_fixture), isTrue);
+    }),
+    isTrue,
   );
-  await _press(tester, 'draft_peer_bio_reveal_$_fixture');
-  await _press(tester, 'draft_back');
-  expect(_key('draft_journey_bio_step_$_fixture'), findsOneWidget);
-  expect(_key('draft_journey_bio_about'), findsOneWidget);
-  expect(_key('draft_bio_reveal_$_fixture'), findsNothing);
-  expect(find.textContaining('Guardian Gate'), findsNothing);
-  await _press(tester, 'draft_bio_continue_$_fixture');
-  expect(find.text('Waiting for Sara to continue.'), findsOneWidget);
-  expect(_action(tester, 'draft_bio_continue_$_fixture'), isNull);
-  await _press(tester, 'draft_rules');
-  await _press(tester, 'draft_peer_bio_ready_$_fixture');
-  await _press(tester, 'draft_back');
-  expect(_key('draft_journey_bio_step_$_fixture'), findsOneWidget);
-  await _press(tester, 'draft_bio_continue_$_fixture');
-  expect(_key('draft_journey_bio_step_$_fixture'), findsNothing);
-  expect(find.textContaining('Guardian Gate'), findsWidgets);
+  await tester.pumpAndSettle();
 }
 
 class _NoNetwork extends HttpOverrides {
@@ -2563,7 +2582,7 @@ void main() {
                 find.byType(ZyraOneJourneyBrowsePresentation),
                 findsNothing,
               );
-              expect(find.byType(ZyraConceptJourneyPresentation), findsNothing);
+              expect(find.byType(ZyraOneJourneyInsidePage), findsNothing);
               expect(_key('draft_safety_block'), findsNothing);
               expect(find.text('Request declined.'), findsNothing);
               expect(find.text('Request cancelled.'), findsNothing);
@@ -2614,8 +2633,8 @@ void main() {
         await _fillJourney(tester);
         await openDispatcher();
         await _press(tester, 'concept_updates_connections');
-        expect(find.byType(ZyraConceptJourneyPresentation), findsOneWidget);
-        expect(find.text('Journey with Sara'), findsOneWidget);
+        expect(find.byType(ZyraOneJourneyInsidePage), findsOneWidget);
+        _expectInside(tester);
         expect(tester.takeException(), isNull);
       }, network);
       expect(network.attempts, 0);
@@ -2682,7 +2701,7 @@ void main() {
           expect(find.text('Your Journey with Aisha'), findsNothing);
           await _nav(tester, 1);
           await _press(tester, 'draft_journey_draft-aisha');
-          expect(find.text('Journey with Aisha'), findsOneWidget);
+          _expectInside(tester, 'draft-aisha');
           expect(_key('draft_pause_draft-aisha'), findsNothing);
           await _nav(tester, 2);
           await _press(tester, 'draft_rules');
@@ -2828,16 +2847,16 @@ void main() {
               cardLockin: true,
             );
             await _press(tester, 'draft_disclosure_continue_${person.id}');
-            expect(find.byType(ZyraConceptJourneyPresentation), findsOneWidget);
-            expect(find.text('Journey with ${person.name}'), findsOneWidget);
+            expect(find.byType(ZyraOneJourneyInsidePage), findsOneWidget);
+            _expectInside(tester, person.id);
             expect(
               tester
-                  .widget<ZyraConceptJourneyPresentation>(
-                    find.byType(ZyraConceptJourneyPresentation),
+                  .widget<ZyraOneJourneyInsidePage>(
+                    find.byType(ZyraOneJourneyInsidePage),
                   )
-                  .stage
-                  .value,
-              'salam_exchange',
+                  .state
+                  .stage,
+              1,
             );
             // Opening the locked explanation did not seal Salam or advance.
             await _returnPage(tester);
@@ -2957,7 +2976,8 @@ void main() {
         await _press(tester, 'draft_salam_$_fixture');
         await _press(tester, 'draft_peer_salam_$_fixture');
         await _advanceStage(tester);
-        await _press(tester, 'draft_reveal_$_fixture');
+        await _seedInsideStage(tester, 'compatibility_reveal');
+        await _press(tester, 'inside_primary');
         final model = zyraShellFixtureFor(tester).model;
         expect(model.hasChosenCompatibilityReveal(_fixture), isTrue);
         expect(model.compatibilityRevealed(_fixture), isFalse);
@@ -2969,11 +2989,21 @@ void main() {
                 find.byType(ZyraConceptJourneyOptions),
               )
               .canViewCompatibility,
-          isFalse,
+          isTrue,
         );
         await _press(tester, 'draft_options_compatibility_$_fixture');
         expect(_compatibilityResult(_fixture), findsNothing);
         expect(find.text('Your result stays private'), findsOneWidget);
+        expect(
+          _key('draft_journey_compatibility_locked_$_fixture'),
+          findsOneWidget,
+        );
+        expect(
+          find.text(
+            'Complete Compatibility Reveal together to view your result.',
+          ),
+          findsOneWidget,
+        );
         expect(find.textContaining('%'), findsNothing);
         await returnZyraPreviewPage(tester);
         await _press(tester, 'draft_journey_$_fixture');
@@ -2990,15 +3020,12 @@ void main() {
         expect(completedMenu.canViewBio, isTrue);
         await _press(tester, 'draft_options_compatibility_$_fixture');
         expect(find.text('Compatibility score'), findsOneWidget);
-        expect(find.text('Your result'), findsOneWidget);
-        expect(
-          find.text(
-            'You both chose to reveal. Your result is not available yet.',
-          ),
-          findsOneWidget,
+        final reader = tester.widget<ZyraDraftCompatibilityPresentation>(
+          find.byType(ZyraDraftCompatibilityPresentation),
         );
-        expect(_compatibilityResult(_fixture), findsNothing);
-        expect(find.textContaining('%'), findsNothing);
+        expect(reader.personName, 'Sara');
+        expect(reader.revealed, isTrue);
+        expect(find.text('${reader.overallScore}%'), findsOneWidget);
         expect(_key('draft_reveal_$_fixture'), findsNothing);
         expect(_key('draft_peer_reveal_$_fixture'), findsNothing);
         expect(_key('draft_disclosure_continue_$_fixture'), findsNothing);
@@ -3983,16 +4010,11 @@ void main() {
       await _press(tester, 'draft_requests_1');
       expect(_selector(tester, _requestLabels).selectedIndex, 1);
       await _fillJourney(tester);
-      expect(find.byType(ZyraConceptJourneyPresentation), findsOneWidget);
-      expect(
-        tester
-            .widget<PageView>(_key('concept_current_journey_pages'))
-            .scrollDirection,
-        Axis.vertical,
-      );
-      expect(find.text('Journey with Sara'), findsOneWidget);
-      await _press(tester, 'concept_journey_arrival_continue');
-      expect(_key('draft_salam_$_fixture'), findsOneWidget);
+      expect(find.byType(ZyraOneJourneyInsidePage), findsOneWidget);
+      _expectInside(tester);
+      expect(_insidePage(tester).state.stage, 1);
+      _expectInside(tester);
+      expect(_key('inside_primary'), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
   );
@@ -4080,7 +4102,11 @@ void main() {
       expect(_action(tester, 'draft_begin_$_fixture'), isNotNull);
       await _press(tester, 'draft_begin_$_fixture');
       await _press(tester, 'draft_agree_guardian_access_$_fixture');
-      expect(find.textContaining('Salam Exchange'), findsWidgets);
+      _expectInside(
+        tester,
+        zyraShellFixtureFor(tester).latest!.personId ?? _fixture,
+      );
+      expect(_insidePage(tester).state.stage, 1);
       expect(_key('draft_reveal_$_fixture'), findsNothing);
       await _nav(tester, 0);
       expect(_key('draft_profile_draft-amira'), findsNothing);
@@ -4100,7 +4126,7 @@ void main() {
       );
       await _nav(tester, 1);
       await _press(tester, 'draft_journey_$_fixture');
-      expect(find.text('Journey with Sara'), findsOneWidget);
+      _expectInside(tester);
     },
   );
 
@@ -4115,7 +4141,11 @@ void main() {
     await _press(tester, 'draft_peer_ready_draft-amira');
     await _press(tester, 'draft_begin_draft-amira');
     await _press(tester, 'draft_agree_guardian_access_draft-amira');
-    expect(find.textContaining('Salam Exchange'), findsWidgets);
+    _expectInside(
+      tester,
+      zyraShellFixtureFor(tester).latest!.personId ?? _fixture,
+    );
+    expect(_insidePage(tester).state.stage, 1);
   });
 
   testWidgets('cancellation and decline do not create a Journey', (
@@ -4140,31 +4170,40 @@ void main() {
   ) async {
     await _mount(tester);
     await _fillJourney(tester);
-    expect(find.textContaining('Salam Exchange'), findsWidgets);
-    await _press(tester, 'draft_salam_$_fixture');
-    expect(_action(tester, 'draft_stage_next_$_fixture'), isNull);
-    await _press(tester, 'draft_peer_salam_$_fixture');
-    await _press(tester, 'draft_stage_ready_$_fixture');
-    expect(_action(tester, 'draft_stage_next_$_fixture'), isNull);
-    await _press(tester, 'draft_stage_peer_ready_$_fixture');
-    await _press(tester, 'draft_stage_next_$_fixture');
-    expect(find.textContaining('Compatibility Reveal'), findsWidgets);
-    await _press(tester, 'draft_reveal_$_fixture');
-    expect(find.text('You both chose to reveal.'), findsNothing);
-    await _press(tester, 'draft_peer_reveal_$_fixture');
-    expect(find.text('You both chose to reveal.'), findsOneWidget);
+    _expectInside(tester);
+    expect(_insidePage(tester).state.stage, 1);
+    await _press(tester, 'inside_primary');
     expect(
-      find.textContaining(
-        'There is not enough between you yet to work out a figure.',
-      ),
+      tester.widget<FilledButton>(_key('inside_primary')).onPressed,
+      isNull,
+    );
+    final fixture = zyraShellFixtureFor(tester);
+    expect(fixture.model.salamComplete(_fixture), isFalse);
+    await _press(tester, 'draft_peer_salam_$_fixture');
+    expect(fixture.model.salamComplete(_fixture), isTrue);
+    await _advanceStage(tester);
+    expect(fixture.model.stageFor(_fixture)?.value, 'compatibility_reveal');
+    await _seedInsideStage(tester, 'compatibility_reveal');
+    await _press(tester, 'inside_primary');
+    expect(fixture.model.hasChosenCompatibilityReveal(_fixture), isTrue);
+    expect(fixture.model.compatibilityRevealed(_fixture), isFalse);
+    expect(
+      tester.widget<FilledButton>(_key('inside_primary')).onPressed,
+      isNull,
+    );
+    await _press(tester, 'draft_peer_reveal_$_fixture');
+    expect(fixture.model.compatibilityRevealed(_fixture), isTrue);
+    // Render the mutually chosen fictional result through a fresh current fixture.
+    await _seedInsideStage(tester, 'compatibility_reveal', bothRevealed: true);
+    expect(find.text('You and Sara'), findsOneWidget);
+    expect(
+      find.text('${_insidePage(tester).compatibilityScore}%'),
       findsOneWidget,
     );
-    expect(find.text('—'), findsOneWidget);
-    await _press(tester, 'draft_stage_ready_$_fixture');
-    await _press(tester, 'draft_stage_peer_ready_$_fixture');
-    await _press(tester, 'draft_stage_next_$_fixture');
+    await _press(tester, 'inside_primary');
+    expect(_insidePage(tester).state.bio, isTrue);
     await _completeBioStep(tester);
-    expect(find.textContaining('Guardian Gate'), findsWidgets);
+    expect(fixture.model.stageFor(_fixture)?.value, 'wali_gate');
   });
 
   // Q35: manage Main from the LOCK 19 Guardian card menu.
@@ -4173,55 +4212,62 @@ void main() {
   ) async {
     await _mount(tester);
     await _fillJourney(tester);
-    await _press(tester, 'draft_salam_$_fixture');
-    await _press(tester, 'draft_peer_salam_$_fixture');
-    await _advanceStage(tester);
-    await _press(tester, 'draft_reveal_$_fixture');
-    await _press(tester, 'draft_peer_reveal_$_fixture');
-    await _advanceStage(tester);
-    await _completeBioStep(tester);
-    await _press(tester, 'concept_stage_guardians');
+    await _seedInsideStage(tester, 'wali_gate');
+    await _nav(tester, 3);
     await _confirmGuardianMain(tester, remove: true);
     await _nav(tester, 1);
     await _press(tester, 'draft_journey_$_fixture');
-    await _press(tester, 'draft_stage_ready_$_fixture');
-    await _press(tester, 'draft_stage_peer_ready_$_fixture');
-    expect(_action(tester, 'draft_stage_next_$_fixture'), isNull);
-    await _press(tester, 'concept_missing_main');
+    expect(_insidePage(tester).state.onHold, isTrue);
+    expect(_insidePage(tester).state.sendGuardianSalam(), isFalse);
+    expect(_insidePage(tester).state.continueStage(), isFalse);
+    await _nav(tester, 3);
     await _confirmGuardianMain(tester, remove: false);
-    await _nav(tester, 1);
-    await _press(tester, 'draft_journey_$_fixture');
-    await _advanceStage(tester);
+    final fixture = zyraShellFixtureFor(tester);
     for (final stage in ZyraJourneyStages.all.skip(3)) {
-      expect(find.textContaining(stage.label), findsWidgets);
+      await _seedInsideStage(tester, stage.value);
+      expect(_insidePage(tester).state.stage, stage.order);
+      expect(_insidePage(tester).state.onHold, isFalse);
       if (stage.value != 'conversation') {
-        expect(_key('concept_message'), findsNothing);
-        await _advanceStage(tester);
+        expect(_key('inside_message'), findsNothing);
+        await _press(tester, 'inside_primary');
+        expect(
+          _insidePage(tester).state.questionMode,
+          ZyraJourneyQuestionMode.writing,
+        );
+        final question = _key('inside_answer_${stage.order}_0');
+        expect(question, findsOneWidget);
+        await tester.enterText(question, 'A local sample answer');
+        await tester.pumpAndSettle();
+        expect(
+          _insidePage(tester).state.answers.first,
+          'A local sample answer',
+        );
       }
     }
-    expect(_key('draft_stage_next_$_fixture'), findsNothing);
-    await _press(tester, 'concept_journey_arrival_continue');
-    await tester.ensureVisible(_key('concept_message'));
-    await tester.enterText(_key('concept_message'), 'A local sample greeting');
-    await _press(tester, 'concept_send_message');
+    await tester.enterText(_key('inside_message'), 'A local sample greeting');
+    await _press(tester, 'inside_send');
     expect(find.textContaining('A local sample greeting'), findsOneWidget);
     await tester.enterText(
-      _key('concept_message'),
+      _key('inside_message'),
       'Must not send after ending',
     );
-    final staleSend = _callback(tester, 'concept_send_message');
+    final staleSend = _callback(tester, 'inside_send');
     expect(_key('draft_pause_$_fixture'), findsNothing);
     await _press(tester, 'draft_end_$_fixture');
     await _press(tester, 'draft_confirm_end_$_fixture');
     staleSend();
     await tester.pumpAndSettle();
-    expect(find.text('You · Must not send after ending'), findsNothing);
-    expect(_key('concept_send_message'), findsNothing);
-    staleSend();
+    expect(fixture.model.stateFor(_fixture), DraftJourneyState.ended);
+    expect(_key('inside_send'), findsNothing);
+    expect(find.textContaining('Must not send after ending'), findsNothing);
+    await returnZyraPreviewPage(tester);
     await tester.pumpAndSettle();
-    expect(_key('concept_message'), findsNothing);
     expect(_key('concept_archive_$_fixture'), findsOneWidget);
     expect(find.text('You · A local sample greeting'), findsOneWidget);
+    staleSend();
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Must not send after ending'), findsNothing);
+    expect(_key('inside_message'), findsNothing);
     expect(_key('concept_journey_menu'), findsNothing);
     expect(tester.takeException(), isNull);
   });
@@ -4231,35 +4277,39 @@ void main() {
     (tester) async {
       await _mount(tester);
       await _fillJourney(tester);
-      await _press(tester, 'concept_journey_arrival_continue');
+      _expectInside(tester);
       expect(_key('draft_pause_$_fixture'), findsNothing);
       expect(_key('draft_agree_pause_$_fixture'), findsNothing);
       expect(_key('draft_resume_$_fixture'), findsNothing);
-      final detail = _key('concept_journey_$_fixture');
-      final parent = tester.element(detail);
-      await _press(tester, 'concept_journey_menu');
+      final state = _insidePage(tester).state;
+      await _press(tester, 'inside_options');
       expect(_key('draft_options_pause_$_fixture'), findsNothing);
       expect(find.text('Request Pause'), findsNothing);
       await _captureCandidate(
         tester,
         'simplified_journey_options_no_pause_standard',
       );
-      // Q39 (R1): dismiss the menu, then cancel End on its mounted detail.
-      final cancelMenu = find.widgetWithText(OutlinedButton, 'Cancel');
-      expect(cancelMenu, findsOneWidget);
-      await Scrollable.ensureVisible(tester.element(cancelMenu), alignment: .5);
-      await tester.pumpAndSettle();
-      expect(cancelMenu.hitTestable(), findsOneWidget);
-      await tester.tap(cancelMenu);
-      await tester.pumpAndSettle();
-      expect(find.byType(ZyraConceptJourneyOptions), findsNothing);
-      expect(tester.element(detail), same(parent));
-      await _press(tester, 'draft_end_$_fixture');
+      await _returnPage(tester);
+      expect(_insidePage(tester).state, same(state));
+      await _press(tester, 'inside_options');
+      final detail = find.byType(ZyraOneJourneyOptionsPage);
+      final parent = tester.element(detail);
+      await _press(tester, 'draft_options_end_$_fixture');
       final retainedDuringEnd = parent.mounted;
+      expect(
+        retainedDuringEnd,
+        isTrue,
+        reason: 'Options remains mounted beneath End',
+      );
       await _press(tester, 'draft_cancel_journey_action_$_fixture');
       final returnedToSameParent = identical(tester.element(detail), parent);
+      expect(
+        returnedToSameParent,
+        isTrue,
+        reason: 'Cancel restores the same Options Element',
+      );
       expect(_key('draft_pause_$_fixture'), findsNothing);
-      await _press(tester, 'draft_end_$_fixture');
+      await _press(tester, 'draft_options_end_$_fixture');
       await _press(tester, 'draft_confirm_end_$_fixture');
       expect(_key('draft_resume_$_fixture'), findsNothing);
       await _nav(tester, 0);
@@ -4669,8 +4719,7 @@ void main() {
           expect(_key('draft_pause_$_fixture'), findsNothing);
           await _press(tester, 'draft_end_$_fixture');
           await _press(tester, 'draft_confirm_end_$_fixture');
-          await returnZyraPreviewPage(tester);
-          await _tapRootNav(tester, 'Profile');
+          await _nav(tester, 4);
           expect(_key('concept_past_journeys'), findsNothing);
           expect(find.text('Past Journeys'), findsNothing);
           await _openEnded(tester);
