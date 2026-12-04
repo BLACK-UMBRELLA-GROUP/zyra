@@ -6,6 +6,7 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import '../support/received_request_fixture.dart';
 import 'package:zyra/dev/zyra_circle_topics_presentation.dart';
 import 'package:zyra/dev/zyra_my_zyra_activity_preview.dart';
+import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/widgets/floating_nav_bar.dart';
 import 'package:zyra/widgets/zyra_browse_designs.dart';
@@ -51,6 +52,15 @@ ViewRequestDraftModel _stage(int index) {
   return model;
 }
 
+void _assertPreparingCard(BaselineHarness h) {
+  expect(h.latest.pages, isEmpty);
+  expect(h.latest.tab, 1);
+  final tab = h.tester.widget<ZyraOneJourneyTab>(
+    find.byType(ZyraOneJourneyTab),
+  );
+  expect(tab.journeys[tab.index].id, _sara);
+}
+
 Future<void> _safe(
   BaselineHarness h,
   String area,
@@ -66,7 +76,12 @@ Future<void> _safe(
     model: model,
     requestsTab: requestsTab,
   );
-  h.assertPage(page);
+  if (page == 'journey' &&
+      model.stateFor(_sara) == DraftJourneyState.preparing) {
+    _assertPreparingCard(h);
+  } else {
+    h.assertPage(page);
+  }
   await h.capture(
     area,
     page,
@@ -477,7 +492,8 @@ void main() {
         ..markReady(_sara)
         ..simulatePeerReady(_sara);
       await h.mount(tab: 1, pages: ['journey'], model: preparing);
-      await h.tap('draft_begin_$_sara');
+      _assertPreparingCard(h);
+      await h.tap('journey_tab_continue');
       h.assertPage('guardian_access_agreement');
       await h.capture(
         'journey',
