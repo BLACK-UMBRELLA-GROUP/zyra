@@ -1,0 +1,19 @@
+{
+  "A": {
+    "working_source": "PASS;15 frozen candidate files, gitleaks stdin0; candidate source subsequently parked",
+    "working_evidence": "PASS; text evidence gitleaks stdin0",
+    "outgoing_gate": "gitleaks detect --source . --log-opts=origin/main..HEAD --redact=100; run on local evidence commit before push. Exact stdout receipt remains SOURCE/build/line189/OUTGOING_A.log. Push must not run if nonzero."
+  },
+  "B": {
+    "text_evidence": "PASS;116 final text files,0 hits. All final text including review, correction and manifest is scanned before staging.",
+    "images": "10143 raw-byte false hits from119 valid PNGs. PNG_PUBLIC_REVIEW.json verifiesCRC and nontext chunks, no text/EXIF; independent semantic review is VISUAL_REVIEW.json.",
+    "candidate_source": "All whole-file hits reviewed Dart record fields or UI spacing; WORKING_PUBLIC_REVIEW.json",
+    "mixed_registers": "QUESTIONS/queue were scanned; inherited content left untouched except owned row changes, omitted from scoped commit. Own row JSON is clean. Written refusal: inherited register cleanup belongs to main chat/Fable, outside this189 owner."
+  },
+  "C": "none; no completed roadmap row",
+  "D": "none; version/package files unchanged",
+  "E": "neutral task evidence; locked app copy preserved",
+  "F": "none; accepted app SOURCE/README unchanged; candidate is held",
+  "scope": "Only PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189; no source, mixed register or foreign index paths may enter this commit",
+  "after_push_gate": "Repeat A on prior remote tip..HEAD and verify remote/current branch identity; keep SOURCE released."
+}

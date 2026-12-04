@@ -1,0 +1,16 @@
+{
+  "status": "QUESTION; held candidate only",
+  "line": 189,
+  "brief": "DOC-ZYRA-0589",
+  "lock": "LOCK53 part2",
+  "oa": "OA-ZYRA-428",
+  "question": 266,
+  "commit_sha": "e1616206da6fc5efbf7b8f2e1125674db8cbb02f",
+  "source_commit_sha": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+  "candidate_content_sha256": "cc31d1f9aaaa3cf00479c2c6525fbc9cb3376d0ca33b21626b7409d22cafeac1",
+  "flutter_version": "3.44.2",
+  "build_mode": "protected Flutter widget-test rendering; software; no native app build",
+  "timestamp_utc": "2026-12-04T21:04:25.767929+00:00",
+  "live": false,
+  "source_released": true
+}

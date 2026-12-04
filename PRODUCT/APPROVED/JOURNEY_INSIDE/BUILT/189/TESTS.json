@@ -1,0 +1,51 @@
+{
+  "source_digest": "cc31d1f9aaaa3cf00479c2c6525fbc9cb3376d0ca33b21626b7409d22cafeac1",
+  "receipts": [
+    {
+      "scope": "full analyzer",
+      "work_log": "SOURCE/build/line189/ANALYZE_FROZEN.log",
+      "sha256": "3938edd828919dbf957fa6501dab6b9a582f21e43ef15c0dfc5e257fd23d425b",
+      "result": "PASS",
+      "last_counts": null,
+      "failed_tests": []
+    },
+    {
+      "scope": "22 independent/affected files",
+      "work_log": "SOURCE/build/line189/INDEPENDENT_FROZEN.log",
+      "sha256": "c0b3c85cbf9fd01bbba77af64a4a9e7119b512c2b5a5908f2b1111c93f01eba0",
+      "result": "PASS",
+      "last_counts": "00:30 +460: All tests passed!",
+      "failed_tests": []
+    },
+    {
+      "scope": "unchanged protected reader contract",
+      "work_log": "SOURCE/build/line189/READER_CONTRACT_FROZEN.log",
+      "sha256": "52a054443df043d01e4d05616dd17192b80a0083052f65ca9a8bbf1f32d10ef6",
+      "result": "BLOCKED CONTRACT",
+      "last_counts": "00:03 +12 -9: Some tests failed.",
+      "failed_tests": [
+        "Guardian Basic locked areas through Journey at 430x932",
+        "Guardian One reads both pages for the selected Journey at 430x932",
+        "Guardian Basic locked areas through Journey at 375x667",
+        "Guardian One reads both pages for the selected Journey at 375x667",
+        "Additional Guardian View must be current and attempt scoped",
+        "Reader CTA expires on plan, role, account and linked Seeker changes",
+        "Unrecognized Guardian plans do not admit a result",
+        "Restoration cannot revive a reader or substitute a newer attempt",
+        "A linked Seeker Circle opens its exact current Journey"
+      ]
+    },
+    {
+      "scope": "Guardian captures and true fit",
+      "work_log": "SOURCE/build/line189/captures-reviewed.log",
+      "sha256": "d7e60e137acc630545af43ada682cd268ac33545854eb44e7af67c6ab6c90294",
+      "result": "PASS",
+      "last_counts": "01:10 +4: All tests passed!",
+      "failed_tests": []
+    }
+  ],
+  "protected_cases_weakened": false,
+  "new_skips": 0,
+  "golden_refreshes": 0,
+  "reader_followup": "Q266(4); active Compatibility/Bio entry conflicts new watcher-only scene. Past summary cases remain unchanged and pass."
+}

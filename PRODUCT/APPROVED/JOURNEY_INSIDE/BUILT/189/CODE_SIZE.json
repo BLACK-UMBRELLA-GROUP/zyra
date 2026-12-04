@@ -1,0 +1,29 @@
+{
+  "baseline_source": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+  "before": {
+    "all_app": 203657,
+    "dev_preview": 85840,
+    "founder_preview": 50368,
+    "test": 283165
+  },
+  "held_candidate": {
+    "all_app": 205425,
+    "dev_preview": 87608,
+    "founder_preview": 52103,
+    "test": 284782
+  },
+  "goldens": {
+    "count": 3061,
+    "mb": 335,
+    "changed": false
+  },
+  "raw_after": "| What | Size |\n|---|---|\n| All app code | 205,425 lines in 402 files |\n| Developer and preview code inside it | 87,608 lines in 120 files |\n| The Founder preview (planned app) | 52,103 lines in 55 files |\n| Test code | 284,782 lines in 716 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n",
+  "method": "Unchanged tracker. Before is released188 receipt and initially clean SOURCE; candidate measured before parking. Published source will stay baseline.",
+  "released_after_park": {
+    "all_app": 203657,
+    "dev_preview": 85840,
+    "founder_preview": 50368,
+    "test": 283165
+  },
+  "raw_after_park": "| What | Size |\n|---|---|\n| All app code | 203,657 lines in 401 files |\n| Developer and preview code inside it | 85,840 lines in 119 files |\n| The Founder preview (planned app) | 50,368 lines in 54 files |\n| Test code | 283,165 lines in 712 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n"
+}

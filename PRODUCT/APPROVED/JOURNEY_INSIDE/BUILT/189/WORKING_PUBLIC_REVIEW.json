@@ -1,0 +1,487 @@
+{
+  "result": "reviewed false positives only",
+  "files_checked": 15,
+  "matches": 80,
+  "findings": [
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 371,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 378,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 380,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 525,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 526,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 563,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 633,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 634,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 635,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 2937,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 2937,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 2941,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 2942,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 2943,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 2943,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 2944,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 2944,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3097,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3098,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3099,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3698,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 9898,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 9900,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 9901,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 9942,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 9991,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 9992,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 9993,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11407,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11412,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11413,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11435,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11453,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 12856,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 12857,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1639,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1639,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1663,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1664,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1668,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1669,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1672,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1672,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 2472,
+      "category": "money",
+      "basis": "UI spacing property"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+      "line": 635,
+      "category": "money",
+      "basis": "UI spacing property"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+      "line": 1863,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+      "line": 1863,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 891,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 897,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 906,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 912,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1031,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1032,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1043,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1044,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1053,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1054,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 1923,
+      "category": "money",
+      "basis": "UI spacing property"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 2195,
+      "category": "money",
+      "basis": "UI spacing property"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 2610,
+      "category": "money",
+      "basis": "UI spacing property"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 2645,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 2649,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 2656,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 959,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 1454,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 1922,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 2372,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 2478,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 252,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 255,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 256,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 258,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 259,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 267,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 293,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 301,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 302,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 332,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 334,
+      "category": "money",
+      "basis": "Dart record field"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 340,
+      "category": "money",
+      "basis": "Dart record field"
+    }
+  ]
+}

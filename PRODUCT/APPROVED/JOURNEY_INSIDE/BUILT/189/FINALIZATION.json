@@ -1,0 +1,25 @@
+{
+  "timestamp_utc": "2026-12-04T21:11:29.844662+00:00",
+  "oa": "OA-ZYRA-428",
+  "review": "EVIDENCE_REVIEW.json",
+  "review_sha256": "30d45db5ca135dca8ba4370601a3656c5829dea0fcedfc77bab3679f0e5b860b",
+  "EVIDENCE-01": {
+    "status": "CORRECTED",
+    "action": "Task note states working scans recorded and outgoing A required on local evidence commit before push.",
+    "task_note_sha256": "d84550aefc4f6e99d3fde92ad17f5b1bea736dcc5c269743a2e7fddd76eb5b82"
+  },
+  "manifest": "Refreshed after review copy and correction; excludes only itself.",
+  "final_text_scan": "116 text files; required zero before staging.",
+  "outgoing_A": "Required on local evidence commit before push; this precommit snapshot does not claim a pass.",
+  "source": "PARKED / RELEASED; Q266 five holds remain OPEN.",
+  "A_digest_false_hits": {
+    "status": "RESOLVED",
+    "action": "Two generic-rule matches were the SHA256 of the empty working scan receipt. Renamed that receipt to WORKING_A.json; no credential or raster change. Final zero scan still required before staging.",
+    "oa": "OA-ZYRA-428"
+  },
+  "Q266_heading": {
+    "status": "CORRECTED",
+    "action": "Owned row names five total holds: three initial choices plus reader-entry and ended-history conflicts. Only this owned working-register row changed.",
+    "oa": "OA-ZYRA-428"
+  }
+}

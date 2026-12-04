@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-04T21:01:22.754861+00:00",
+  "baseline_commit": "e1616206da6fc5efbf7b8f2e1125674db8cbb02f",
+  "files": {
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "db01f07e9a66a2298fccc0a9ec41ea4ab8eda476334acb7d4e675fbd84a2ad82",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart": "07d71dcf40e629a80c5bfb7633461a14e1ff08b50c8a128f3739e686730071db",
+    "SOURCE/lib/dev/zyra_one_journey_inside_guardian.dart": "86707ff4ef25898f943ddd71b389a7557dbdb50252a4d0a3c6e5bfd2ab4de545",
+    "SOURCE/lib/dev/zyra_one_journey_inside_page.dart": "9e69288b87677da601a6dc6c734de04f158a6602238b10d925020396c632e998",
+    "SOURCE/lib/dev/zyra_one_journey_inside_state.dart": "bf8356139c3307dd7b55c357ddf4e70294a8d6b2115a3edbc4b5251633b3efb3",
+    "SOURCE/lib/dev/zyra_one_journey_tab.dart": "50a24362a72ccca3b15e035229adfd85ec5723608d31585b7820125cd2cff644",
+    "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart": "199dd493b3d085bf49be48a356ef9739552487a875df0a5147a283bd0898ed2e",
+    "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart": "66c19302984e5334efd9b1a921867f210ddd1e782ca7236c4eacf7a198b68dd6",
+    "SOURCE/lib/dev/zyra_view_request_draft_model.dart": "fcd7596ad6c053a4feb76eda3debe31d368aad3fa0c8eb87866fd731e1786f92",
+    "SOURCE/test/guardian_journey_ended_test.dart": "adfc5cb8faa03605c97e9b9fda9924a23e79696b4fe3d92ab5a0f9bd5fb414c2",
+    "SOURCE/test/guardian_journey_inside_host_test.dart": "a2231515c42316b7d69bf4d3d5b5597952000df4490c3b43d1a2df7b482c66f7",
+    "SOURCE/test/guardian_journey_inside_state_test.dart": "91f305b6c217d9cf613246e64c0765d94d09cd95e4e73d2a8acd553df87bf818",
+    "SOURCE/test/visual/line104_own_photo_test.dart": "c805f6d13b952b2d7656240d8516cf2d1c0062642a01e564299d516b2e43fc4e",
+    "SOURCE/test/visual/line189_guardian_journey_capture_test.dart": "866e8705f2912168d88a4f77b6b91e9af663a6d96f93d867ccb5b178f9f9c920",
+    "SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart": "80669a26ca671c2ee01f175fef7acd79545d81e366e057ed4d34d556809c9ff3"
+  },
+  "candidate_sha256": "cc31d1f9aaaa3cf00479c2c6525fbc9cb3376d0ca33b21626b7409d22cafeac1"
+}

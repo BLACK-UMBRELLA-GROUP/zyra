@@ -1,0 +1,29 @@
+{
+  "start_pack_bytes": 24763,
+  "conversation": "new; started20:21London; SOURCE taken20:22:41UTC",
+  "inputs": [
+    {
+      "path": "PRODUCT/APPROVED/JOURNEY_INSIDE/BRIEFS/BUILD_BRIEF_2026-12-03_GUARDIAN_JOURNEY_INSIDE.md",
+      "bytes": 7455,
+      "sha256": "bb9cd48c61e3dc5ac9bd02f911c97f0e7fe8c023e5e4e4dee2467284b7be89cd"
+    },
+    {
+      "path": "PRODUCT/APPROVED/JOURNEY_INSIDE/RECORD/JOURNEY_INSIDE_SPEC_CURRENT_VERSION_V1.md",
+      "bytes": 13098,
+      "sha256": "d35e67bd40fd4f371f5b98a1b589ab8de374481c344d8b9d459efc59dfcb61b5"
+    },
+    {
+      "path": "PRODUCT/APPROVED/JOURNEY_INSIDE/RECORD/LOCK_RECORD.md",
+      "bytes": 1363,
+      "sha256": "5b963c65be34a307c947600a87b377c4f64d0fa7ab3c2fde36e2e177e87b8d44"
+    },
+    {
+      "path": "BLACK UMBRELLA GROUP/BUSINESS/ZYRA/PROTOTYPE/ARCHIVE/ZYRA_PROTOTYPE_2026-12-03_V518.html",
+      "bytes": 864629,
+      "sha256": "366e5294972b281de2662e028f2cf6da8302ce8f8dab59ed54c3908edf532c2f"
+    }
+  ],
+  "masters": "25 gj masters pinned in CAPTURE_MANIFEST.json, every one1290x2796",
+  "decisions": "Newest scoped3\u20134Dec ZYRA notes and QUESTIONS rechecked; Q266 remains OPEN.",
+  "actual_usage_counts": "Unavailable from native task metadata; no estimates or unrelated chat content read."
+}

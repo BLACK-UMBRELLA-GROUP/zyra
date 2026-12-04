@@ -1,0 +1,8 @@
+{
+  "candidate": "NOT RUN; uncommitted held source was never pushed",
+  "required_candidate_gate": "Exact final source Select Flutter tests plus assigned Flutter checks shards still required after Q266 is answered; existing selectors/workflows untouched.",
+  "released_baseline_source": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+  "baseline_proof": "../188/CI.json",
+  "baseline_required_jobs": "Recorded successful on exact released source; preserved unchanged",
+  "evidence_publication_ci": "No candidate source in evidence publication; monitor this scoped proof commit separately."
+}

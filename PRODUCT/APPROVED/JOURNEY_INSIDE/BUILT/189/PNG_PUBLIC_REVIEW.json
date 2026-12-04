@@ -1,0 +1,1385 @@
+{
+  "binary_scanner_hits": 10143,
+  "review": "False positives in compressed PNG bytes; no textual/EXIF chunks. Ancillary sBIT/sRGB only encode color/bit-depth. CRCs verified; pixels unchanged.",
+  "valid_pngs": [
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj25_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "cf484d55317cdc63db16462a55dde2ef4d58b56ca8e7e149dde8145ca26d0edf"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj16_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "992c2b0a770e91968e66e356f120d3ce3bf00246d89d334f418215f3404e7445"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj04_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "80e68ffa2e6de86e3a7cdef77bf42eb176adcd59866e1aca8c6d5b0a54391054"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj13_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "96370ad89973923453993c9e0158892d99327bc62e254043cf8b80d34b1581c8"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj20_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "33f80620643b3b65f975d200cbfce85626aeac40adef57b09d9abb768380c031"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj01_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "8160373eae4e9cd8e3fb3093cb98e0b7ee937c983461d0e7be43852ebfc1a356"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj09_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "c72eafe9f14c426bb05b1ab27d0c1b30ce710b2a604588994ad05fcb17c34d03"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj18_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "ee9c5d662e086d01e6beb029b5409988d7d33ca362595bcaca47bbb66548e7a6"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj15_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "3883edb40a13fc185ce72058ce52f0ecfc5e5fda15d2722f21de8abba19819fc"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj07_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "7347e5238d73b74e2c1b1c909d9d8488a5ad06f91c930427f3140d49d3015f55"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj10_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "7a37359f86c1dc78d97f4f0c31172cbf795fe5f7fd06bcfbe2e16d14a2b7037b"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj23_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "994b7c91d00b4c2c01d4afdf50c7432bcfcfb6dc183927597d751cafcb79c5cf"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj02_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "def0a0f7726a2f39039d8c08ae2c814960a5306dd264c27a123264c8e592dfe2"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj19_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "a9a5eae0a337c31aa493df52ef2e37653ddf99c10561a45199020fcfd3f8f410"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj03_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "b57fa8efa9c791cc76513de35a4a89f76d6c57e38830b78d6fce7301fdf43602"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj22_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "378c03e479b94d32bfea1093a239eef097f0a15b5580c87c6d0c4e14b0379b7b"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj11_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "2d19b7191517029b4eb8ec6b1ba55bd68a4323dfb858963d0df8eebaf871fa7e"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj06_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "6b2c14040ffe568bed33807a3be0b4b65309855358b6c12b7dd31ce5ceafdd1e"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj14_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "8eca2e0a45886993319819f1798f34c3bc845190e0299396d579641cbc5171b8"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj21_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "e0951fde646f44d54f2d5fe88451b0c708d067d6ac87c72aadc291bea5e79741"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj12_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "8bc262f03276e7f281a49ed5f4bc58b283af719e5c7de16adb015e82c5ba7df0"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj05_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "6888911582213873abb360a82726a18a5563235497c55f22a1da56ad6b6c06ef"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj17_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "dd8aec40820903b6bb09d9dd838035dd08a736074e48bbae44888382c73c68b5"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj24_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "473cc2b49b07d47d9b72ce9e5507c5e71f2efc3535f178b6818b36a87cc6f39f"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/comparisons/gj08_master_left_candidate_right.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "09be1e06d109487eb5978c4c2e8b42b1abcc19be27ecb5b5ffce5e657e7103d4"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj10_building__reader_430_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "e1ffd1f6c68bc4d2227e0a90101c315fbae3c99c682add52bd7b100e4ba6f14b"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj10_building__reader_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "1abc835505d993cbe361f1249e304f19df1eaa9191ebdd29fd39193cde3045ba"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj20_who_can_see_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "c175736e605ab1e9018f453efa288b5266942a64265625704ffacad1c768d8d0"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj01_journeys__card_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "60c0a1ebe627dbdd73445877a2703ff1a496998a644b62666f571020de1ec134"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj11_family_review_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "9f049823960833ed7fe4891e4d60e3a30aef3893384c6c5b3da41d578ddc771e"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj17_family_compatibility__sealed_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "4f147d5567602776647122e5dcb0ebd8bc9d2693068a5b86abc4c361e8ce484e"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj06_meet__reply_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "ff9820e1c665229b3d4e6575f973a889b85381bf41fdeeb39492bf53b1e461d0"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj21_ended_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "fae8b19526d8dc370ad993becee6018adf28ebc303d4d0d83744ac740d165b51"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj24_not_shared_430_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "64611a9e0e14959e4ca879a5a5778d6362db07d73f9b809d2e08af6738b26d23"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj02_salam__begin_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "60fa0d266f38fe37cbefd46e169d01d4a3800a741975649a167fed44de49fb6c"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj21_ended_375_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "b05f3bd3b43c61263c5b529c0de6a8fe913d01ce5126a2f6fba856c6a7651954"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj20_who_can_see_375_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "b90a44238b2a004da0c8bf2264d1ee83b324243c295b9931bef0622ce0a60d67"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj11_family_review_375_normal_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "b5b98ea6ea3f0c51a898ca8a8b336d94901b7fb0c80ba63d30f00cbca43da8c5"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj03_salam__exchanged_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "e0f6f4df24d9eec0532a7f4fd0c8c2e53f81bfa0bf35f22e7620a8df10d368f6"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj06_meet__reply_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "ec693b5b992752aeace13dd41a1a9e852b33e097ed4707b5dbc5106de829f628"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj12_family_review__continued_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "b80f77dc99e80e069eff3c5cdbb07b800bcbd3f77d4574bd9aafbb67903f1d91"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj19_options_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "3ef652d742a00932c4a6d1ca4d398c746fefb5e5947c8a8d79938c9af5da2681"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj18_open_conversation_375_normal_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "e515fb925044518b17aff8bae6a029f66d87e88cf165d01a640402b267a95334"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj16_family_compatibility__review_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "505297abea1418697fea3c87b3896ff3cf9aa82b71b329b5997a4469c5793f1f"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj22_additional__review_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "c824da5146888987769de314bd58bdab4d79e4786065a35fa67c2b943143ce89"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj06_meet__reply_430_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "693e62ab7c4c4fd34a991ddc42f5baee5f210b944b2f90a0021c7765d25ebbbe"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj25_basic_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "adf17d183aa559a42c241619bfd511e4fe723bbc89ded001c11f6c4a3a0e7994"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj18_open_conversation_375_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "ee0718cb32d112a002991a2059942b58cdb761e5d4c954aa37abdeb7c4a30432"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj24_not_shared_375_normal_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "6fe6eb05e9148150259549ca118975f12c8fbad5e12e01b1b34f3c43b651a753"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj06_meet__reply_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "10da4553d076ef97e4210fef31277dce24ecdc1c6a3ef4c11f67be2a7da3433f"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj01_journeys__card_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "21ea0f81ad510c1febb0881f513dc3cc6ed46950012d59e2b484dfd204575489"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj11_family_review_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "e213ed8cdb2ab832b991a7900373a39ebc221dffe43a997947d3abd63296468c"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj25_basic_375_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "0394cc9a9c6ce88795540b49439d6771e2d09484dd99a7c997633c24eaa59bfb"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj09_building__open_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "bce7a986b67939c87001527dd6371f892b13ae336ad6e9e33142fc54e1cf702c"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj05_bio__open_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "054db1f84ad7ddf167100634892cdaa82450770efaef8a42f403c53c137eb8c6"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj16_family_compatibility__review_430_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "505297abea1418697fea3c87b3896ff3cf9aa82b71b329b5997a4469c5793f1f"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj23_chat_off_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "d481f16cda18bf30f837bceb49ec031acd4092bd0fac60f3a26b04e75e732651"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj15_family_compatibility__question_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "90b8774877157c65d77c6cc17a8d477b959802e350e776723e09278ac4797eec"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj11_family_review_375_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "812f4771b92875147d39bffc130874fc86e47f39acca7bfef2256ee482244342"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj24_not_shared_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "0f640d2de5a34c6a06af1deee472f15351460febfb67d980621613b6e986b682"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj11_family_review_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "4bb30ed295375dd44fd00ae890c96bb861657d3f1870ab9589832e62d943fa29"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj07_meet__salam_sent_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "a67706fd05f6532ade98926d3f2e988259047710e0c6b618035a78a99cd90d29"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj16_family_compatibility__review_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "8fb1cb74ddb4cd95739ebfb997208bfc7bfe7a479cf6f288aa536ed4003d446a"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj01_journeys__card_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "a35ca94a645b0bf9eb7285264c83bafbce43abfa8b7b69abdc517feab1b4a1bb"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj13_family_review__paused_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "8dd02fb4b2ef26edf6df7e2faaa9d3b5187a0a691018a8b908640392e4829257"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj18_open_conversation_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "e515fb925044518b17aff8bae6a029f66d87e88cf165d01a640402b267a95334"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj16_family_compatibility__review_375_normal_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "8fb1cb74ddb4cd95739ebfb997208bfc7bfe7a479cf6f288aa536ed4003d446a"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj16_family_compatibility__review_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "e71457594b197eee8a169b80f9a41ec0d7f49d6832d7763b7afb8a507e3e56c5"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj25_basic_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "9b1eb0c2816af2f11486709c28a80fa346837203b2c233b3219f04f518418f2b"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj11_family_review_430_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "97acaa3c312d0bf4b6d8a3a316b47e08da1c2044e17520be2f811cf7aeb2ee3f"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj16_family_compatibility__review_375_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "c2eef0223cd2e53e4b33fa9a1f38744c5815c9a828e371c3105457f12f7dd35e"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj25_basic_430_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "ee340c269c074b7afa6d26bda1bc29843c8599bac2e5b3cd8e17bdc953186edc"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj20_who_can_see_375_normal_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "3644aa5826ae33009f4c8ca7499fa84e092cfb5e7071e51dc0903e09adb7e1f9"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj10_building__reader_375_normal_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "192a8355a5d66aede68bcc5191cd63bbd58492af8aa1373ba463fde4f774ce69"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj22_additional__review_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "580063c49f89fab14d0ba685d344a4adafb396e3772ede23421f861640d0641f"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj06_meet__reply_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "d29f6b65d731ecac24747436e39a34e9014c9271edd3e05891756573616a7e78"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj19_options_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "ba1e0a65f2b9a6213420db455bb78d18f409bf88340e4f193b4d34c7ea1025b2"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj20_who_can_see_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "f6651155af04658952926254efd66b13e420e5576d176a22a2ee81304424b084"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj24_not_shared_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "64611a9e0e14959e4ca879a5a5778d6362db07d73f9b809d2e08af6738b26d23"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj23_chat_off_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "c4939ff4f7a72382e67617746f13ace2d11d94e89ac08d6dc3575a661a141f83"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj21_ended_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "c2f8884952c3458573f7ee9d2e93e39010c00f5d5c8e1d9a3719efe5c87c7e24"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj25_basic_375_normal_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "adf17d183aa559a42c241619bfd511e4fe723bbc89ded001c11f6c4a3a0e7994"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj21_ended_375_normal_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "dfc85532ffba15155b31c2880df5de2a205fc0e6d22c3a93ce25931b676c39ba"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj08_building__writing_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "1e53ef7356a987e8311c545af4f8b5d672e5ddbb60df1f6572d954502ee692d8"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj18_open_conversation_430_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "4d627fb5d436bb6d5a784114686cd6fc6ab5957ac15e2a9cf03d44e33cc201a6"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj18_open_conversation_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "4d627fb5d436bb6d5a784114686cd6fc6ab5957ac15e2a9cf03d44e33cc201a6"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj15_family_compatibility__question_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "3f46b3e7cd2ad858f95d0b68dd1ea0edfb86c96de4c9fe09ad3d5ceca6d67a4c"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj25_basic_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "f232e54e3c622b08c328292c0086e0e9cff871687642722d146921d554107b60"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj19_options_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "56e2f2ff1145d28733d03b8d100613d3114da66bbdda48334afef6f72d14c929"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj22_additional__review_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "e72240527da4ab2df476d4e9bf8607b56531bfbf9880cba7835228455cfe85f3"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj21_ended_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "305518a4dc8565b5165425c697ffa1adc327249cf82071c14cbbc590c7698147"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj10_building__reader_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "192a8355a5d66aede68bcc5191cd63bbd58492af8aa1373ba463fde4f774ce69"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj10_building__reader_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "e1ffd1f6c68bc4d2227e0a90101c315fbae3c99c682add52bd7b100e4ba6f14b"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj20_who_can_see_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "3644aa5826ae33009f4c8ca7499fa84e092cfb5e7071e51dc0903e09adb7e1f9"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj14_family_compatibility__intro_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "ee18afb1ffc53a767219198627741849e61c5f8a3a419338d44bcf66e353619e"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj06_meet__reply_375_normal_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "4103d723707cde8ad5b137ddeedb697f08decd02761968be08ef8cd3f4d48d0c"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj04_compatibility__revealed_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "8055492cb775c07990f729f7f2a5d277409e1fe5d8f6dd6f66b3eb2e4b5334b8"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj20_who_can_see_430_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "f6651155af04658952926254efd66b13e420e5576d176a22a2ee81304424b084"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj21_ended_430_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "c2f8884952c3458573f7ee9d2e93e39010c00f5d5c8e1d9a3719efe5c87c7e24"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj18_open_conversation_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "24c832eae9788db0f0e4599c8ea63ce5c1dedae79b7adf97d8ef13e15571d146"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj24_not_shared_375_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "1fd4c73ec85e023d5c075e6d46820621d59f7fb5e31cd820860ac760526c3d2e"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj20_who_can_see_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "18b46b3416b78c316980516511086c08fb4c9a5aeec96aeb4df440f604710a94"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj24_not_shared_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "ee52c5f2604a25406898fb49737bfed859831748396c15a9583cbf52a2298b4b"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj23_chat_off_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "8978013e63b9fbf28b59d6e7e5faa3ed34cd931c60d04d35bfa686e28252364c"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj01_journeys__card_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "05c8f452a61b8b4d1fb1836b89d9e4616dfce9bcdfe930dad6a3538ec7bd7dda"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj11_family_review_375_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "0466e46b131d775b08c841c6085b9153ae435a56f5b81129bd12ce38a65de948"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj24_not_shared_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "4788a1c3223b03922f429c29327fb5d9473cca71e4071c8ba750df0c2d0e9200"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj10_building__reader_375_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "f0a22291accffe72ccb4a38bf5b94fdbfdff79fb9b57f708fe855fbb76c691bb"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj21_ended_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "d715c54ecf1a94c555fe7ef4b65b8a09e57f63a07eea5c04bdd52582ef7717ac"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj16_family_compatibility__review_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "b44dbf737e530f5efac54c6159a4bdb8bca8634ac657d55a65ac06addbe50009"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj06_meet__reply_375_cap_scrolled.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "dc11368457e5088aad709f1c6a442a7cb8e4886cdf76a0985453989ccba07a54"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj23_chat_off_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "59179802b67f35a0eeca411760758fcb434b7f23b7a0be7e90cb749d51573967"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj15_family_compatibility__question_430_normal.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "48d5e04c434bdddaa64a1c41ae79ad688c19dde37e80cbae2c199f488340ca2b"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj18_open_conversation_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "a5663eede75c3a90775cdb99672e57b532f91903af2ec3ec5b625ec3b065ab03"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj19_options_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "1ea099115b540827eb92ef17c5d89812cfaf6fa145b5740a6109bf32e5259583"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj15_family_compatibility__question_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "75e9f29e6facb81dbf17655f9bbb25bdcd0bdc0f1b07967c4ec2e19cf11ad5c1"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj25_basic_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "ee340c269c074b7afa6d26bda1bc29843c8599bac2e5b3cd8e17bdc953186edc"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj22_additional__review_430_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "b7c49451370d7d09e27b443d032311160ccda34809351a1522b404fb1df3b8e6"
+    },
+    {
+      "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/screens/gj10_building__reader_375_cap.png",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "sBIT",
+        "sRGB"
+      ],
+      "text_or_exif_chunks": false,
+      "sha256": "51fedca5aa34825c5836ba63ad5463e8ec771a0f5aff340c7ab3d5a8e3af7ef0"
+    }
+  ],
+  "semantic_review": "25 current normal images independently compared with approved masters;19 supplemental images reviewed;94 total fixtures are fictional locked Guardian preview states."
+}

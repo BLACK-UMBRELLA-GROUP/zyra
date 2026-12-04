@@ -1,0 +1,1202 @@
+{
+  "reviewer": "guardian_spec_audit",
+  "reviewed_at_utc": "2026-12-04T21:01:14.652225+00:00",
+  "scope": "Final hash-pinned visual snapshot for all 25 normal 430x932 at 3x captures against all 25 individually inspected locked gj masters. Eleven changed normals were individually re-opened after the stable recapture; fourteen SHA-identical captures retain prior individual inspection. The final frozen addendum re-opens gj17 and all three gj18 scrolled variants, and adds nine individually inspected 375 cap scrolled captures. Eight initial supplemental cap captures retain prior inspection. This is evidence review, not design or publication approval, and does not claim every one of the 94 PNGs was visually inspected.",
+  "mode": "Plain local PNG view_image inspection and read-only source review. This helper did not run Flutter, tests, SDKs or git mutations and made no tracked edits.",
+  "prior_review": {
+    "path": "SOURCE/build/line189/VISUAL_REVIEW_INDEPENDENT.json",
+    "sha256": "66ccf023f9bfe61fa3892406793fbd5b8d96c00ad1b8f6c44f0a622a03b9071e",
+    "preserved": true
+  },
+  "normal_changed_indices": [
+    3,
+    10,
+    15,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    25
+  ],
+  "common_differences": [
+    "Build has a full rectangular application canvas; masters include rounded mock-phone corners.",
+    "Shared application fonts, icons, stroke weights, safe areas, 20pt side spacing, shadows and line wrapping differ from fixed browser masters.",
+    "Sara uses the shared portrait placeholder hue rather than the master green stand-in.",
+    "The shared top options control is a bounded round button; the prototype has bare dots.",
+    "No capture is claimed to be an exact pixel MATCH. These differences are recorded, not approved by this helper."
+  ],
+  "captures": [
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj01_journeys_tab__card.png",
+      "capture": "SOURCE/build/line189/screens/gj01_journeys__card_430_normal.png",
+      "capture_sha256": "05c8f452a61b8b4d1fb1836b89d9e4616dfce9bcdfe930dad6a3538ec7bd7dda",
+      "master_sha256": "f1fc575ac112414673749f7bba2d71e30334863547660e02162a108d1e66b644",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Shared app header chooser is outlined; master chooser is filled/raised. Card/tiles/nav positions and icons differ."
+      ],
+      "prior_capture_sha256": "05c8f452a61b8b4d1fb1836b89d9e4616dfce9bcdfe930dad6a3538ec7bd7dda",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj02_salam.png",
+      "capture": "SOURCE/build/line189/screens/gj02_salam__begin_430_normal.png",
+      "capture_sha256": "60fa0d266f38fe37cbefd46e169d01d4a3800a741975649a167fed44de49fb6c",
+      "master_sha256": "19d9969fc5341de980743b5d6c4667c828e1f7e861986472ea60a60c261116dd",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Headline wraps after with in build versus after Sara in master. Shared portrait treatment differs."
+      ],
+      "prior_capture_sha256": "60fa0d266f38fe37cbefd46e169d01d4a3800a741975649a167fed44de49fb6c",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj03_salam__exchanged.png",
+      "capture": "SOURCE/build/line189/screens/gj03_salam__exchanged_430_normal.png",
+      "capture_sha256": "e0f6f4df24d9eec0532a7f4fd0c8c2e53f81bfa0bf35f22e7620a8df10d368f6",
+      "master_sha256": "469e87cb37fb22e4088169049a323f53539a9fdd61e0af364d5003e63e39a46c",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Arabic is now readable on one line using the existing Geeza in-memory test loader. Glyph style and line/bubble metrics differ from the master. The prior tofu defect is absent."
+      ],
+      "prior_capture_sha256": "ae77c8bfff15c6e8bfc4e6b6dd62ab5c82b71fadd3b7cfc8b90661883611cbd7",
+      "review_method": "Individually re-opened after stable recapture; compared with previously individually inspected unchanged master.",
+      "changed_since_prior_review": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj04_compatibility__revealed.png",
+      "capture": "SOURCE/build/line189/screens/gj04_compatibility__revealed_430_normal.png",
+      "capture_sha256": "8055492cb775c07990f729f7f2a5d277409e1fe5d8f6dd6f66b3eb2e4b5334b8",
+      "master_sha256": "3d608aa991e065009b52cd0bd4cf68ff2e6416fbbb253e5bba39ade4b685c9c3",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "OVERALL COMPATIBILITY uses shared secondary ink versus master gold; portrait/ring geometry and panel metrics differ."
+      ],
+      "prior_capture_sha256": "8055492cb775c07990f729f7f2a5d277409e1fe5d8f6dd6f66b3eb2e4b5334b8",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj05_bio__open.png",
+      "capture": "SOURCE/build/line189/screens/gj05_bio__open_430_normal.png",
+      "capture_sha256": "054db1f84ad7ddf167100634892cdaa82450770efaef8a42f403c53c137eb8c6",
+      "master_sha256": "6f1c56f5a808bb2d598df75f66942de9195dfbe794daea42a1142c4502b7c504",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Journey Bio quote wraps to four lines versus five in master. Caption uses secondary ink versus gold."
+      ],
+      "prior_capture_sha256": "054db1f84ad7ddf167100634892cdaa82450770efaef8a42f403c53c137eb8c6",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj06_meet__send_salam_back.png",
+      "capture": "SOURCE/build/line189/screens/gj06_meet__reply_430_normal.png",
+      "capture_sha256": "ec693b5b992752aeace13dd41a1a9e852b33e097ed4707b5dbc5106de829f628",
+      "master_sha256": "85a66b299b3dd4e256d45109156fbda30cf92f9e620137529d08bc1bdc064db2",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Own Guardians show first names Hassan/Yusuf rather than master Hassan Khan/Yusuf Khan. Helper and Guardian panels wrap differently and occupy more height."
+      ],
+      "prior_capture_sha256": "ec693b5b992752aeace13dd41a1a9e852b33e097ed4707b5dbc5106de829f628",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj07_meet__salam_sent.png",
+      "capture": "SOURCE/build/line189/screens/gj07_meet__salam_sent_430_normal.png",
+      "capture_sha256": "a67706fd05f6532ade98926d3f2e988259047710e0c6b618035a78a99cd90d29",
+      "master_sha256": "da420612245ea7f047dd3b0d11de5996a01a8e2bce770ba1722c914407232518",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Own Guardians show first names rather than surnames in master; panels and Salam-back chip metrics differ."
+      ],
+      "prior_capture_sha256": "a67706fd05f6532ade98926d3f2e988259047710e0c6b618035a78a99cd90d29",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj08_answers__writing.png",
+      "capture": "SOURCE/build/line189/screens/gj08_building__writing_430_normal.png",
+      "capture_sha256": "1e53ef7356a987e8311c545af4f8b5d672e5ddbb60df1f6572d954502ee692d8",
+      "master_sha256": "40d71a5feb1aadfd9052f189b9b8e0f18fb0a2883974efcf3045e07673470a8d",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Shared outline shield and list icons differ from master filled glyphs; panel and footer metrics differ."
+      ],
+      "prior_capture_sha256": "1e53ef7356a987e8311c545af4f8b5d672e5ddbb60df1f6572d954502ee692d8",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj09_answers__open.png",
+      "capture": "SOURCE/build/line189/screens/gj09_building__open_430_normal.png",
+      "capture_sha256": "bce7a986b67939c87001527dd6371f892b13ae336ad6e9e33142fc54e1cf702c",
+      "master_sha256": "85fa9a8c36dbd9edb5d8b06766308daa774668a8a14ea7fc4158bbca5bfa9175",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Same opened content; common shared rendering differences remain."
+      ],
+      "prior_capture_sha256": "bce7a986b67939c87001527dd6371f892b13ae336ad6e9e33142fc54e1cf702c",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj10_answers__reader.png",
+      "capture": "SOURCE/build/line189/screens/gj10_building__reader_430_normal.png",
+      "capture_sha256": "1abc835505d993cbe361f1249e304f19df1eaa9191ebdd29fd39193cde3045ba",
+      "master_sha256": "62fdca8d0a62000d8fd87da5ddbf4c053d5b3c88d5a82d289861f520b91b7208",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Reader content is now top-aligned beneath the stage bar; the earlier large gap is absent. Shared question wrapping, answer-panel height and spacing still differ from the master."
+      ],
+      "prior_capture_sha256": "1adb0f7da691a6d495d0e9d45939d1d134f59373004786100b1044fc0ded6e8a",
+      "review_method": "Individually re-opened after stable recapture; compared with previously individually inspected unchanged master.",
+      "changed_since_prior_review": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj11_family_review.png",
+      "capture": "SOURCE/build/line189/screens/gj11_family_review_430_normal.png",
+      "capture_sha256": "4bb30ed295375dd44fd00ae890c96bb861657d3f1870ab9589832e62d943fa29",
+      "master_sha256": "248d4cf06838887ed85a8095f5fcf0358d1f52dd94d259e055915beb191f4df9",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Guardian role/status rows wrap to two lines instead of master single lines, changing panel height/position."
+      ],
+      "prior_capture_sha256": "4bb30ed295375dd44fd00ae890c96bb861657d3f1870ab9589832e62d943fa29",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj12_family_review__continued.png",
+      "capture": "SOURCE/build/line189/screens/gj12_family_review__continued_430_normal.png",
+      "capture_sha256": "b80f77dc99e80e069eff3c5cdbb07b800bcbd3f77d4574bd9aafbb67903f1d91",
+      "master_sha256": "08171ac554220a2786df0134bc46488a4e816ad534e8bde2c07fc49bfd3073f6",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Guardian role/status rows wrap to two lines instead of master single lines; helper and panel positions differ."
+      ],
+      "prior_capture_sha256": "b80f77dc99e80e069eff3c5cdbb07b800bcbd3f77d4574bd9aafbb67903f1d91",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj13_family_review__paused.png",
+      "capture": "SOURCE/build/line189/screens/gj13_family_review__paused_430_normal.png",
+      "capture_sha256": "8dd02fb4b2ef26edf6df7e2faaa9d3b5187a0a691018a8b908640392e4829257",
+      "master_sha256": "ef8980e810dcb19293a1782e6c3a8041616c5839ae828ffada12174c6e862174",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Own Main Guardian role wraps to two lines; paused panel and helper positions differ."
+      ],
+      "prior_capture_sha256": "8dd02fb4b2ef26edf6df7e2faaa9d3b5187a0a691018a8b908640392e4829257",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj14_family_compatibility__intro.png",
+      "capture": "SOURCE/build/line189/screens/gj14_family_compatibility__intro_430_normal.png",
+      "capture_sha256": "ee18afb1ffc53a767219198627741849e61c5f8a3a419338d44bcf66e353619e",
+      "master_sha256": "444270791d8811b630b4c70f69bd1f62a601821ea3386f96a79a87d72c027e44",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Same introductory copy; shared font/icon/panel metrics differ."
+      ],
+      "prior_capture_sha256": "ee18afb1ffc53a767219198627741849e61c5f8a3a419338d44bcf66e353619e",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj15_family_compatibility__question.png",
+      "capture": "SOURCE/build/line189/screens/gj15_family_compatibility__question_430_normal.png",
+      "capture_sha256": "48d5e04c434bdddaa64a1c41ae79ad688c19dde37e80cbae2c199f488340ca2b",
+      "master_sha256": "1dd4068a0ba5afc0e71b58f5c816c82ab3a94ba6dd58d5a8fa360b30541bb1a6",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "The light-gold answer field now fills the middle question area like the master. Question wrapping and shared field/button metrics differ."
+      ],
+      "prior_capture_sha256": "ec4af22654c88a92c67956f1b06160c8ef781467558ad6939257cfd21c15a72a",
+      "review_method": "Individually re-opened after stable recapture; compared with previously individually inspected unchanged master.",
+      "changed_since_prior_review": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj16_family_compatibility__review_answers.png",
+      "capture": "SOURCE/build/line189/screens/gj16_family_compatibility__review_430_normal.png",
+      "capture_sha256": "b44dbf737e530f5efac54c6159a4bdb8bca8634ac657d55a65ac06addbe50009",
+      "master_sha256": "eb55296056b626c25def46cfc71c9ba8681b663889eaa4e531dd4784f4aaa901",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Shared review rows show single-line ellipsis with different truncation/vertical positions; pending shared numeral correction must be re-reviewed after recapture."
+      ],
+      "prior_capture_sha256": "b44dbf737e530f5efac54c6159a4bdb8bca8634ac657d55a65ac06addbe50009",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj17_family_compatibility__sealed.png",
+      "capture": "SOURCE/build/line189/screens/gj17_family_compatibility__sealed_430_normal.png",
+      "capture_sha256": "4f147d5567602776647122e5dcb0ebd8bc9d2693068a5b86abc4c361e8ce484e",
+      "master_sha256": "0128a80949fb2e2968a855ba859512a9e5e93fdf858db3cba6b62cf33362aefa",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "The disabled action reads Waiting for everyone. The peer row suffix · Sara’s Main Guardian and person icons for Adam/Sara are now visible. The peer Main Guardian label wraps to two lines versus one in the master; statuses are positioned nearer the center than the master right edge. Shared outlined icons, panel metrics and spacing still differ."
+      ],
+      "prior_capture_sha256": "51fa08d97ec5e7bacc73563dc44490062e0eba83b4acc0eb9b25fbd5a0642c39",
+      "review_method": "Individually re-opened again after the frozen final recapture, alongside the unchanged locked master. Current PNG already had this SHA in the previous receipt; this addendum corrects stale visual prose, not image bytes.",
+      "changed_since_prior_review": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj18_open_conversation__chat.png",
+      "capture": "SOURCE/build/line189/screens/gj18_open_conversation_430_normal.png",
+      "capture_sha256": "24c832eae9788db0f0e4599c8ea63ce5c1dedae79b7adf97d8ef13e15571d146",
+      "master_sha256": "74107678102730e3d283d7b3f7dffd2911d0d53bf993a8d6c3796547a7280a5f",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Rounded access chip, gold-bordered input and circular send button are now present. Chip shield sits at the far left and chevron at the far right rather than adjacent to the centered text as in the master. Message/composer spacing differs; role footer omits the master shield icon."
+      ],
+      "prior_capture_sha256": "370d4641984985def7828206c3bdad3c629c5dd3e1c14993b7606c2efbd4b61d",
+      "review_method": "Individually re-opened after stable recapture; compared with previously individually inspected unchanged master.",
+      "changed_since_prior_review": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj19_options.png",
+      "capture": "SOURCE/build/line189/screens/gj19_options_430_normal.png",
+      "capture_sha256": "ba1e0a65f2b9a6213420db455bb78d18f409bf88340e4f193b4d34c7ea1025b2",
+      "master_sha256": "900c5706d9961c77fef7a2a1e7765b01f6d3c28f059395f156e808b474416ec3",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Grouped option panel, icons and chevrons are present. Circle icon is a chat bubble rather than the master group icon. Master row separators are not visibly rendered; shared panel metrics differ."
+      ],
+      "prior_capture_sha256": "6a9aa14425fdd0b0e74a0fa322f9237aa74b7ed4346011e86a57dea63bb08f20",
+      "review_method": "Individually re-opened after stable recapture; compared with previously individually inspected unchanged master.",
+      "changed_since_prior_review": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj20_who_can_see.png",
+      "capture": "SOURCE/build/line189/screens/gj20_who_can_see_430_normal.png",
+      "capture_sha256": "c175736e605ab1e9018f453efa288b5266942a64265625704ffacad1c768d8d0",
+      "master_sha256": "d913b8b923b16d9af8310fb1188ee4625a7f7b9d957464bc9a98c0ea560c909c",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Disclosure text now reads Main Guardians always can. Other Guardians can when Adam or Sara allow them. The previously added leading The is absent. Shared sheet, row, monogram and spacing metrics differ."
+      ],
+      "prior_capture_sha256": "bf8271132ef7a80edddeca76c1124a4d6b71e15b0052e27ad16057f8885ae62d",
+      "review_method": "Individually re-opened after stable recapture; compared with previously individually inspected unchanged master.",
+      "changed_since_prior_review": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj21_journey_ended.png",
+      "capture": "SOURCE/build/line189/screens/gj21_ended_430_normal.png",
+      "capture_sha256": "305518a4dc8565b5165425c697ffa1adc327249cf82071c14cbbc590c7698147",
+      "master_sha256": "a6c72c43160037e9fa983eafd8f0e0d2a51ec5d873f879486c2e2b4fce5d6dc8",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Summary values align towards left/centre instead of master right edge. Heading wraps differently. Footer uses shield instead of master lock."
+      ],
+      "prior_capture_sha256": "305518a4dc8565b5165425c697ffa1adc327249cf82071c14cbbc590c7698147",
+      "review_method": "Prior individually inspected normal PNG unchanged by SHA-256; master hash rechecked.",
+      "changed_since_prior_review": false
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj22_additional__family_review.png",
+      "capture": "SOURCE/build/line189/screens/gj22_additional__review_430_normal.png",
+      "capture_sha256": "c824da5146888987769de314bd58bdab4d79e4786065a35fa67c2b943143ce89",
+      "master_sha256": "695df2413868499fb743ca72978c37d52163c9c79ebec685802da7c75e7e227f",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "The view-only role footer is now correct. Main Guardian role/status rows wrap to two lines instead of the master single-line rows; panel and vertical placement differ."
+      ],
+      "prior_capture_sha256": "c66193ae08ff8cc3f316ec9d31f5acd2f855ef77a2d76df6042d9ee9a6834a48",
+      "review_method": "Individually re-opened after stable recapture; compared with previously individually inspected unchanged master.",
+      "changed_since_prior_review": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj23_additional__conversation_view_only.png",
+      "capture": "SOURCE/build/line189/screens/gj23_chat_off_430_normal.png",
+      "capture_sha256": "59179802b67f35a0eeca411760758fcb434b7f23b7a0be7e90cb749d51573967",
+      "master_sha256": "8d5bc2621ed2964d31273f118c0e9902c29413021e743b78c0f73a86abd7c5bb",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Rounded read-only access chip is now present with the correct Chat-off content. Chip icon placement, text wrapping and message spacing differ from the master."
+      ],
+      "prior_capture_sha256": "d50a4bee8aac00d1a87847b048ecf3c0d728f0a99401755e4041bf4e972f51ff",
+      "review_method": "Individually re-opened after stable recapture; compared with previously individually inspected unchanged master.",
+      "changed_since_prior_review": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj24_journeys_tab__not_shared.png",
+      "capture": "SOURCE/build/line189/screens/gj24_not_shared_430_normal.png",
+      "capture_sha256": "4788a1c3223b03922f429c29327fb5d9473cca71e4071c8ba750df0c2d0e9200",
+      "master_sha256": "c392d40a1d2e4f55cf102a4b431b4a70f20b2fab09dbc94d8ddd7b9c23935218",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "The capture now shows Guardian · Not shared, eight empty progress segments and the disabled not-shared action. Shared header/card/chooser/tiles/nav metrics differ from the master."
+      ],
+      "prior_capture_sha256": "8a6297e155803990a8098ab563e21f67a8acb28d274e7e3de93e8fe560b1e1c7",
+      "review_method": "Individually re-opened after stable recapture; compared with previously individually inspected unchanged master.",
+      "changed_since_prior_review": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj25_basic__conversation_read_only.png",
+      "capture": "SOURCE/build/line189/screens/gj25_basic_430_normal.png",
+      "capture_sha256": "9b1eb0c2816af2f11486709c28a80fa346837203b2c233b3219f04f518418f2b",
+      "master_sha256": "35591e3467216e9fcc5455b2a6ea79cb94a493ee95ce4ff5aa5e9f6a51b2273d",
+      "capture_pixels": [
+        1290,
+        2796
+      ],
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "result": "DIFFERENCES",
+      "differences": [
+        "Rounded read-only access chip is now present with the correct Basic disclosure. Chip icon placement, text wrapping and shared message/composer-panel spacing differ from the master."
+      ],
+      "prior_capture_sha256": "93338de06b0dfcbbc9db343245972a5c30b23b781e1cf7acefd324abd36d3671",
+      "review_method": "Individually re-opened after stable recapture; compared with previously individually inspected unchanged master.",
+      "changed_since_prior_review": true
+    }
+  ],
+  "supplemental_inspected": [
+    {
+      "capture": "SOURCE/build/line189/screens/gj06_meet__reply_375_cap.png",
+      "sha256": "10da4553d076ef97e4210fef31277dce24ecdc1c6a3ef4c11f67be2a7da3433f",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Prior individual inspection retained because SHA-256 is unchanged."
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj11_family_review_375_cap.png",
+      "sha256": "9f049823960833ed7fe4891e4d60e3a30aef3893384c6c5b3da41d578ddc771e",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Prior individual inspection retained because SHA-256 is unchanged."
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj15_family_compatibility__question_375_cap.png",
+      "sha256": "3f46b3e7cd2ad858f95d0b68dd1ea0edfb86c96de4c9fe09ad3d5ceca6d67a4c",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected after stable recapture."
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj16_family_compatibility__review_375_cap.png",
+      "sha256": "e71457594b197eee8a169b80f9a41ec0d7f49d6832d7763b7afb8a507e3e56c5",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected after stable recapture."
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj16_family_compatibility__review_430_cap.png",
+      "sha256": "505297abea1418697fea3c87b3896ff3cf9aa82b71b329b5997a4469c5793f1f",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "review_method": "Individually visually inspected after stable recapture."
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj18_open_conversation_375_cap.png",
+      "sha256": "a5663eede75c3a90775cdb99672e57b532f91903af2ec3ec5b625ec3b065ab03",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected after stable recapture."
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj20_who_can_see_375_cap.png",
+      "sha256": "18b46b3416b78c316980516511086c08fb4c9a5aeec96aeb4df440f604710a94",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected after stable recapture."
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj24_not_shared_375_cap.png",
+      "sha256": "ee52c5f2604a25406898fb49737bfed859831748396c15a9583cbf52a2298b4b",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected after stable recapture."
+    }
+  ],
+  "supplemental_observations": [
+    "gj15 375 cap: question, answer field, counter, previous/next and role footer fit the initial viewport; no visible glyph or overflow defect.",
+    "gj16 375 and 430 cap: numerals fit their circles, topic labels wrap and previews ellipsize. Initial plus 375 cap scrolled PNGs now expose all four rows, including rows 3 and 4; fixed Seal button remains visible.",
+    "gj06 375 cap scrolled: peer Guardian panel and its final Brother row are readable; Salam-back action and role footer remain visible.",
+    "gj10 375 cap scrolled: both complete question-1 answer panels are visible with previous/next and Guardian-read-only footer.",
+    "gj11 375 cap scrolled: both review status rows and Read their answers entry are exposed; Pause/Continue and footer remain visible. Role labels wrap more than the master.",
+    "gj18 375 cap starts at the newest conversation end; the final scrolled PNG now exposes the complete first Adam message and its time while access chip, composer/send and footer remain visible. The earlier no-movement evidence issue is resolved for this current hash. The 375 normal and 430 cap variants already fit the full transcript; their scrolled PNGs remain byte-identical to initial captures and are not evidence of movement being needed.",
+    "gj20 375 cap initial plus scrolled PNGs expose the full five-Guardian disclosure and the Done button.",
+    "gj21 375 cap scrolled exposes Reason, Journey dates and Reached rows, with fixed Back to Journeys and footer. This presentation fixture is visual evidence; actual entry authority was separately reviewed in the source/test addendum.",
+    "gj24 375 cap scrolled exposes NEXT STEP and the entire disabled Not shared with you action above bottom navigation. The capture test also asserts it is disabled and within the physical viewport.",
+    "gj25 375 cap scrolled exposes the complete first Adam message and Basic read-only writing disclosure.",
+    "The parent-owned capture log reports four passing configurations and the directory contains 94 PNGs: 25 normal, 42 supplemental fit and 27 scrolled fit. This helper visually inspected the 25 normal, eight named initial supplemental and eleven named scrolled supplemental PNGs listed in this receipt; other supplemental PNGs are hash-inventoried only."
+  ],
+  "capture_log": {
+    "path": "SOURCE/build/line189/captures-reviewed.log",
+    "sha256": "d7e60e137acc630545af43ada682cd268ac33545854eb44e7af67c6ab6c90294",
+    "execution": "Read only; parent-owned run. Observed four passing configurations; no tests executed by this helper."
+  },
+  "authority_review": {
+    "held_inputs": "Q266 now explicitly holds five parts: Guardian My ZYRA Salam item, Guardian title-card timing, non-Main Stage7 family-answer attribution, Compatibility/Bio full-reader entry reconciliation, and rich ended/My ZYRA disclosure versus prior Past-summary rules. Empty Guardian conversation is separately deferred. No design or approval inferred.",
+    "compatibility_bio": "DR447 authorizes admitted Guardians to see score and Journey Bio, and the brief asks to preserve known interactions. Locked gj04/gj05, fixed gx and scoped written spec do not provide explicit full-reader entry affordances. Old active line88_guardian_compatibility_test cases depend on visible Compatibility score/Bio rows that the candidate removes. Hidden ring/quote taps or selector-only text have no explicit locked authority. Those protected failures remain material and require main-chat reconciliation; do not silently weaken tests or invent entry design.",
+    "publication": "No source publication while held inputs and protected-reader reconciliation remain unresolved.",
+    "past_summary": "GUARDIAN_RULES V5 §5 preserves per-person Past-summary consent and other-person first name plus dates only; active Guardians separately see how an active Journey ended with safety concern redacted. The candidate restores original static summary rows. Rich ending is limited to the same locally proved admitted open active attempt ending; proof is not checkpointed and is revoked on leaving that scene."
+  },
+  "independent_source_review": {
+    "files_sha256": {
+      "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "db01f07e9a66a2298fccc0a9ec41ea4ab8eda476334acb7d4e675fbd84a2ad82",
+      "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart": "07d71dcf40e629a80c5bfb7633461a14e1ff08b50c8a128f3739e686730071db",
+      "SOURCE/lib/dev/zyra_one_journey_inside_guardian.dart": "86707ff4ef25898f943ddd71b389a7557dbdb50252a4d0a3c6e5bfd2ab4de545",
+      "SOURCE/lib/dev/zyra_one_journey_inside_page.dart": "9e69288b87677da601a6dc6c734de04f158a6602238b10d925020396c632e998",
+      "SOURCE/lib/dev/zyra_one_journey_inside_state.dart": "bf8356139c3307dd7b55c357ddf4e70294a8d6b2115a3edbc4b5251633b3efb3",
+      "SOURCE/lib/dev/zyra_one_journey_tab.dart": "50a24362a72ccca3b15e035229adfd85ec5723608d31585b7820125cd2cff644",
+      "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart": "199dd493b3d085bf49be48a356ef9739552487a875df0a5147a283bd0898ed2e",
+      "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart": "66c19302984e5334efd9b1a921867f210ddd1e782ca7236c4eacf7a198b68dd6",
+      "SOURCE/lib/dev/zyra_view_request_draft_model.dart": "fcd7596ad6c053a4feb76eda3debe31d368aad3fa0c8eb87866fd731e1786f92",
+      "SOURCE/test/guardian_journey_ended_test.dart": "adfc5cb8faa03605c97e9b9fda9924a23e79696b4fe3d92ab5a0f9bd5fb414c2",
+      "SOURCE/test/guardian_journey_inside_host_test.dart": "a2231515c42316b7d69bf4d3d5b5597952000df4490c3b43d1a2df7b482c66f7",
+      "SOURCE/test/guardian_journey_inside_state_test.dart": "91f305b6c217d9cf613246e64c0765d94d09cd95e4e73d2a8acd553df87bf818",
+      "SOURCE/test/visual/line104_own_photo_test.dart": "c805f6d13b952b2d7656240d8516cf2d1c0062642a01e564299d516b2e43fc4e",
+      "SOURCE/test/visual/line189_guardian_journey_capture_test.dart": "866e8705f2912168d88a4f77b6b91e9af663a6d96f93d867ccb5b178f9f9c920",
+      "SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart": "80669a26ca671c2ee01f175fef7acd79545d81e366e057ed4d34d556809c9ff3"
+    },
+    "checked": "Per-attempt state and message ownership, canonical author projection on role switches, snapshot restoration, current View and actual role checks, Guardian answer separation, read-only ended admission and reason redaction, reader route/cursor revocation, own photo/crop contract, Circle one-shot topic ownership, not-shared card state and exact fixed-gx card copy. Final bounded addendum also reviews central ending-origin proof revocation, static history rows, checkpoint mismatch sample gate, new guardian_journey_ended_test.dart and updated protected fixture-backed role-mismatch test.",
+    "result": "The addendum identified a stale ending-origin proof reopening path through the physical My ZYRA Adam chip. Parent fixed it centrally in _act; current source and meaningful regression test were read. No remaining concrete access or state-ownership bug was identified in the frozen candidate. This is bounded source review, not a security guarantee or independent test execution.",
+    "remaining_material_risks": [
+      "Protected prior Compatibility/Bio full-reader entry behavior remains removed without reconciled locked design authority; its old active route failures remain explicit/unbuilt.",
+      "Q266 has five unresolved parts and prevents complete line189 handover. The rich ended My ZYRA entry/disclosure conflict is held; no new history-row tap is present.",
+      "Exact master rendering differences remain documented per image; no pixel-identical result is claimed."
+    ],
+    "card_copy_recheck": "Current _guardianInsideNext now returns Waiting for peer after seal, Answers open · read them after opening, and no repeated Main answer prompt after seal. Card stage label returns to the underlying stage when Family Review completes."
+  },
+  "supplemental_scrolled_inspected": [
+    {
+      "capture": "SOURCE/build/line189/screens/gj06_meet__reply_375_cap_scrolled.png",
+      "sha256": "dc11368457e5088aad709f1c6a442a7cb8e4886cdf76a0985453989ccba07a54",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": false
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj10_building__reader_375_cap_scrolled.png",
+      "sha256": "f0a22291accffe72ccb4a38bf5b94fdbfdff79fb9b57f708fe855fbb76c691bb",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": false
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj11_family_review_375_cap_scrolled.png",
+      "sha256": "812f4771b92875147d39bffc130874fc86e47f39acca7bfef2256ee482244342",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": false
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj16_family_compatibility__review_375_cap_scrolled.png",
+      "sha256": "c2eef0223cd2e53e4b33fa9a1f38744c5815c9a828e371c3105457f12f7dd35e",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": false
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj18_open_conversation_375_cap_scrolled.png",
+      "sha256": "ee0718cb32d112a002991a2059942b58cdb761e5d4c954aa37abdeb7c4a30432",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": false
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj18_open_conversation_375_normal_scrolled.png",
+      "sha256": "e515fb925044518b17aff8bae6a029f66d87e88cf165d01a640402b267a95334",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": true
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj18_open_conversation_430_cap_scrolled.png",
+      "sha256": "4d627fb5d436bb6d5a784114686cd6fc6ab5957ac15e2a9cf03d44e33cc201a6",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": true
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj20_who_can_see_375_cap_scrolled.png",
+      "sha256": "b90a44238b2a004da0c8bf2264d1ee83b324243c295b9931bef0622ce0a60d67",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": false
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj21_ended_375_cap_scrolled.png",
+      "sha256": "b05f3bd3b43c61263c5b529c0de6a8fe913d01ce5126a2f6fba856c6a7651954",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": false
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj24_not_shared_375_cap_scrolled.png",
+      "sha256": "1fd4c73ec85e023d5c075e6d46820621d59f7fb5e31cd820860ac760526c3d2e",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": false
+    },
+    {
+      "capture": "SOURCE/build/line189/screens/gj25_basic_375_cap_scrolled.png",
+      "sha256": "0394cc9a9c6ce88795540b49439d6771e2d09484dd99a7c997633c24eaa59bfb",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "review_method": "Individually visually inspected in final frozen addendum.",
+      "same_bytes_as_initial": false
+    }
+  ],
+  "final_addendum": {
+    "previous_receipt_sha256": "4fed5aa0fe86480c92f38065bbbad7cc17e3807d28556e193476786993e7fcd4",
+    "reviewed_at_utc": "2026-12-04T21:01:14.652225+00:00",
+    "frozen_manifest": {
+      "path": "SOURCE/build/line189/FROZEN.json",
+      "sha256": "c2d0b2e72fa361c7bf1fc33460276565c178f1edb266f98b8788d119c9128176",
+      "candidate_sha256": "cc31d1f9aaaa3cf00479c2c6525fbc9cb3376d0ca33b21626b7409d22cafeac1",
+      "all_frozen_file_hashes_rechecked": true
+    },
+    "gj17_previous_stale_prose": [
+      "The disabled action now reads Waiting for everyone, as in the master. This captured snapshot still omits the peer row suffix · Sara’s Main Guardian and shows shield icons for Adam/Sara where the master has person icons. The source subsequently includes the suffix and person icons; these source corrections are not proven by this PNG."
+    ],
+    "gj17_correction": "Fresh visual reinspection proves the suffix/person icons in the current hash; earlier prose lagged the concurrently recaptured bytes. Previous receipt SHA is retained above.",
+    "ending_origin_review": {
+      "finding": "An ever-opened proof persisted after leaving and allowed rich ending re-entry through My ZYRA Adam chip.",
+      "resolution": "Current _act clears all opened proofs and ended target when role/page leaves Guardian scene, and prunes changed model/id/attempt keys while on it. This closes the reported reopening path. Proof is not checkpointed. Static history rows have no tap wrapper.",
+      "validation_read": "guardian_journey_ended_test.dart exercises actual open→end, safety-reason redaction, read-only state, stale leave rejection, physical My ZYRA Adam-chip denial, static history tap denial and restored route denial."
+    },
+    "sample_gate_review": "_guardianReviewSample suppresses eager card state and synthetic initialReview after a mismatched-role checkpoint. Protected fixture-backed Stage4 private Seeker answer test proves no manufactured Guardian review/opened/private content.",
+    "negative_run_observed": {
+      "path": "SOURCE/build/line189/guardian-negative-final.log",
+      "sha256": "f7ec7ef4e681296293898074291f33729e57db6f8577d68bb3d73f10a3ee5e8a",
+      "reported_result": "18 passed; parent-owned execution only."
+    },
+    "conversation_scroll_review": "Vertical scroll selector and first-message viewport bounds were read. All three current gj18 scrolled PNGs re-opened; first Adam message fully visible. 375 cap has different bytes and shows the start; normal375 and cap430 already fit and remain identical to their initial images.",
+    "capture_inventory_count": 94,
+    "capture_inventory_sha256": "318c8dca616316117b3d421aef5b95ed6439b60aecdda671af061858d9b71c9d",
+    "capture_inventory": [
+      {
+        "path": "SOURCE/build/line189/screens/gj01_journeys__card_375_cap.png",
+        "sha256": "21ea0f81ad510c1febb0881f513dc3cc6ed46950012d59e2b484dfd204575489"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj01_journeys__card_375_normal.png",
+        "sha256": "a35ca94a645b0bf9eb7285264c83bafbce43abfa8b7b69abdc517feab1b4a1bb"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj01_journeys__card_430_cap.png",
+        "sha256": "60c0a1ebe627dbdd73445877a2703ff1a496998a644b62666f571020de1ec134"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj01_journeys__card_430_normal.png",
+        "sha256": "05c8f452a61b8b4d1fb1836b89d9e4616dfce9bcdfe930dad6a3538ec7bd7dda"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj02_salam__begin_430_normal.png",
+        "sha256": "60fa0d266f38fe37cbefd46e169d01d4a3800a741975649a167fed44de49fb6c"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj03_salam__exchanged_430_normal.png",
+        "sha256": "e0f6f4df24d9eec0532a7f4fd0c8c2e53f81bfa0bf35f22e7620a8df10d368f6"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj04_compatibility__revealed_430_normal.png",
+        "sha256": "8055492cb775c07990f729f7f2a5d277409e1fe5d8f6dd6f66b3eb2e4b5334b8"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj05_bio__open_430_normal.png",
+        "sha256": "054db1f84ad7ddf167100634892cdaa82450770efaef8a42f403c53c137eb8c6"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj06_meet__reply_375_cap.png",
+        "sha256": "10da4553d076ef97e4210fef31277dce24ecdc1c6a3ef4c11f67be2a7da3433f"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj06_meet__reply_375_cap_scrolled.png",
+        "sha256": "dc11368457e5088aad709f1c6a442a7cb8e4886cdf76a0985453989ccba07a54"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj06_meet__reply_375_normal.png",
+        "sha256": "d29f6b65d731ecac24747436e39a34e9014c9271edd3e05891756573616a7e78"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj06_meet__reply_375_normal_scrolled.png",
+        "sha256": "4103d723707cde8ad5b137ddeedb697f08decd02761968be08ef8cd3f4d48d0c"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj06_meet__reply_430_cap.png",
+        "sha256": "ff9820e1c665229b3d4e6575f973a889b85381bf41fdeeb39492bf53b1e461d0"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj06_meet__reply_430_cap_scrolled.png",
+        "sha256": "693e62ab7c4c4fd34a991ddc42f5baee5f210b944b2f90a0021c7765d25ebbbe"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj06_meet__reply_430_normal.png",
+        "sha256": "ec693b5b992752aeace13dd41a1a9e852b33e097ed4707b5dbc5106de829f628"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj07_meet__salam_sent_430_normal.png",
+        "sha256": "a67706fd05f6532ade98926d3f2e988259047710e0c6b618035a78a99cd90d29"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj08_building__writing_430_normal.png",
+        "sha256": "1e53ef7356a987e8311c545af4f8b5d672e5ddbb60df1f6572d954502ee692d8"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj09_building__open_430_normal.png",
+        "sha256": "bce7a986b67939c87001527dd6371f892b13ae336ad6e9e33142fc54e1cf702c"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj10_building__reader_375_cap.png",
+        "sha256": "51fedca5aa34825c5836ba63ad5463e8ec771a0f5aff340c7ab3d5a8e3af7ef0"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj10_building__reader_375_cap_scrolled.png",
+        "sha256": "f0a22291accffe72ccb4a38bf5b94fdbfdff79fb9b57f708fe855fbb76c691bb"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj10_building__reader_375_normal.png",
+        "sha256": "192a8355a5d66aede68bcc5191cd63bbd58492af8aa1373ba463fde4f774ce69"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj10_building__reader_375_normal_scrolled.png",
+        "sha256": "192a8355a5d66aede68bcc5191cd63bbd58492af8aa1373ba463fde4f774ce69"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj10_building__reader_430_cap.png",
+        "sha256": "e1ffd1f6c68bc4d2227e0a90101c315fbae3c99c682add52bd7b100e4ba6f14b"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj10_building__reader_430_cap_scrolled.png",
+        "sha256": "e1ffd1f6c68bc4d2227e0a90101c315fbae3c99c682add52bd7b100e4ba6f14b"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj10_building__reader_430_normal.png",
+        "sha256": "1abc835505d993cbe361f1249e304f19df1eaa9191ebdd29fd39193cde3045ba"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj11_family_review_375_cap.png",
+        "sha256": "9f049823960833ed7fe4891e4d60e3a30aef3893384c6c5b3da41d578ddc771e"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj11_family_review_375_cap_scrolled.png",
+        "sha256": "812f4771b92875147d39bffc130874fc86e47f39acca7bfef2256ee482244342"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj11_family_review_375_normal.png",
+        "sha256": "0466e46b131d775b08c841c6085b9153ae435a56f5b81129bd12ce38a65de948"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj11_family_review_375_normal_scrolled.png",
+        "sha256": "b5b98ea6ea3f0c51a898ca8a8b336d94901b7fb0c80ba63d30f00cbca43da8c5"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj11_family_review_430_cap.png",
+        "sha256": "e213ed8cdb2ab832b991a7900373a39ebc221dffe43a997947d3abd63296468c"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj11_family_review_430_cap_scrolled.png",
+        "sha256": "97acaa3c312d0bf4b6d8a3a316b47e08da1c2044e17520be2f811cf7aeb2ee3f"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj11_family_review_430_normal.png",
+        "sha256": "4bb30ed295375dd44fd00ae890c96bb861657d3f1870ab9589832e62d943fa29"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj12_family_review__continued_430_normal.png",
+        "sha256": "b80f77dc99e80e069eff3c5cdbb07b800bcbd3f77d4574bd9aafbb67903f1d91"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj13_family_review__paused_430_normal.png",
+        "sha256": "8dd02fb4b2ef26edf6df7e2faaa9d3b5187a0a691018a8b908640392e4829257"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj14_family_compatibility__intro_430_normal.png",
+        "sha256": "ee18afb1ffc53a767219198627741849e61c5f8a3a419338d44bcf66e353619e"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj15_family_compatibility__question_375_cap.png",
+        "sha256": "3f46b3e7cd2ad858f95d0b68dd1ea0edfb86c96de4c9fe09ad3d5ceca6d67a4c"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj15_family_compatibility__question_375_normal.png",
+        "sha256": "90b8774877157c65d77c6cc17a8d477b959802e350e776723e09278ac4797eec"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj15_family_compatibility__question_430_cap.png",
+        "sha256": "75e9f29e6facb81dbf17655f9bbb25bdcd0bdc0f1b07967c4ec2e19cf11ad5c1"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj15_family_compatibility__question_430_normal.png",
+        "sha256": "48d5e04c434bdddaa64a1c41ae79ad688c19dde37e80cbae2c199f488340ca2b"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj16_family_compatibility__review_375_cap.png",
+        "sha256": "e71457594b197eee8a169b80f9a41ec0d7f49d6832d7763b7afb8a507e3e56c5"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj16_family_compatibility__review_375_cap_scrolled.png",
+        "sha256": "c2eef0223cd2e53e4b33fa9a1f38744c5815c9a828e371c3105457f12f7dd35e"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj16_family_compatibility__review_375_normal.png",
+        "sha256": "8fb1cb74ddb4cd95739ebfb997208bfc7bfe7a479cf6f288aa536ed4003d446a"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj16_family_compatibility__review_375_normal_scrolled.png",
+        "sha256": "8fb1cb74ddb4cd95739ebfb997208bfc7bfe7a479cf6f288aa536ed4003d446a"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj16_family_compatibility__review_430_cap.png",
+        "sha256": "505297abea1418697fea3c87b3896ff3cf9aa82b71b329b5997a4469c5793f1f"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj16_family_compatibility__review_430_cap_scrolled.png",
+        "sha256": "505297abea1418697fea3c87b3896ff3cf9aa82b71b329b5997a4469c5793f1f"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj16_family_compatibility__review_430_normal.png",
+        "sha256": "b44dbf737e530f5efac54c6159a4bdb8bca8634ac657d55a65ac06addbe50009"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj17_family_compatibility__sealed_430_normal.png",
+        "sha256": "4f147d5567602776647122e5dcb0ebd8bc9d2693068a5b86abc4c361e8ce484e"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj18_open_conversation_375_cap.png",
+        "sha256": "a5663eede75c3a90775cdb99672e57b532f91903af2ec3ec5b625ec3b065ab03"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj18_open_conversation_375_cap_scrolled.png",
+        "sha256": "ee0718cb32d112a002991a2059942b58cdb761e5d4c954aa37abdeb7c4a30432"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj18_open_conversation_375_normal.png",
+        "sha256": "e515fb925044518b17aff8bae6a029f66d87e88cf165d01a640402b267a95334"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj18_open_conversation_375_normal_scrolled.png",
+        "sha256": "e515fb925044518b17aff8bae6a029f66d87e88cf165d01a640402b267a95334"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj18_open_conversation_430_cap.png",
+        "sha256": "4d627fb5d436bb6d5a784114686cd6fc6ab5957ac15e2a9cf03d44e33cc201a6"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj18_open_conversation_430_cap_scrolled.png",
+        "sha256": "4d627fb5d436bb6d5a784114686cd6fc6ab5957ac15e2a9cf03d44e33cc201a6"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj18_open_conversation_430_normal.png",
+        "sha256": "24c832eae9788db0f0e4599c8ea63ce5c1dedae79b7adf97d8ef13e15571d146"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj19_options_375_cap.png",
+        "sha256": "1ea099115b540827eb92ef17c5d89812cfaf6fa145b5740a6109bf32e5259583"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj19_options_375_normal.png",
+        "sha256": "3ef652d742a00932c4a6d1ca4d398c746fefb5e5947c8a8d79938c9af5da2681"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj19_options_430_cap.png",
+        "sha256": "56e2f2ff1145d28733d03b8d100613d3114da66bbdda48334afef6f72d14c929"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj19_options_430_normal.png",
+        "sha256": "ba1e0a65f2b9a6213420db455bb78d18f409bf88340e4f193b4d34c7ea1025b2"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj20_who_can_see_375_cap.png",
+        "sha256": "18b46b3416b78c316980516511086c08fb4c9a5aeec96aeb4df440f604710a94"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj20_who_can_see_375_cap_scrolled.png",
+        "sha256": "b90a44238b2a004da0c8bf2264d1ee83b324243c295b9931bef0622ce0a60d67"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj20_who_can_see_375_normal.png",
+        "sha256": "3644aa5826ae33009f4c8ca7499fa84e092cfb5e7071e51dc0903e09adb7e1f9"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj20_who_can_see_375_normal_scrolled.png",
+        "sha256": "3644aa5826ae33009f4c8ca7499fa84e092cfb5e7071e51dc0903e09adb7e1f9"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj20_who_can_see_430_cap.png",
+        "sha256": "f6651155af04658952926254efd66b13e420e5576d176a22a2ee81304424b084"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj20_who_can_see_430_cap_scrolled.png",
+        "sha256": "f6651155af04658952926254efd66b13e420e5576d176a22a2ee81304424b084"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj20_who_can_see_430_normal.png",
+        "sha256": "c175736e605ab1e9018f453efa288b5266942a64265625704ffacad1c768d8d0"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj21_ended_375_cap.png",
+        "sha256": "d715c54ecf1a94c555fe7ef4b65b8a09e57f63a07eea5c04bdd52582ef7717ac"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj21_ended_375_cap_scrolled.png",
+        "sha256": "b05f3bd3b43c61263c5b529c0de6a8fe913d01ce5126a2f6fba856c6a7651954"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj21_ended_375_normal.png",
+        "sha256": "fae8b19526d8dc370ad993becee6018adf28ebc303d4d0d83744ac740d165b51"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj21_ended_375_normal_scrolled.png",
+        "sha256": "dfc85532ffba15155b31c2880df5de2a205fc0e6d22c3a93ce25931b676c39ba"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj21_ended_430_cap.png",
+        "sha256": "c2f8884952c3458573f7ee9d2e93e39010c00f5d5c8e1d9a3719efe5c87c7e24"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj21_ended_430_cap_scrolled.png",
+        "sha256": "c2f8884952c3458573f7ee9d2e93e39010c00f5d5c8e1d9a3719efe5c87c7e24"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj21_ended_430_normal.png",
+        "sha256": "305518a4dc8565b5165425c697ffa1adc327249cf82071c14cbbc590c7698147"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj22_additional__review_375_cap.png",
+        "sha256": "e72240527da4ab2df476d4e9bf8607b56531bfbf9880cba7835228455cfe85f3"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj22_additional__review_375_normal.png",
+        "sha256": "580063c49f89fab14d0ba685d344a4adafb396e3772ede23421f861640d0641f"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj22_additional__review_430_cap.png",
+        "sha256": "b7c49451370d7d09e27b443d032311160ccda34809351a1522b404fb1df3b8e6"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj22_additional__review_430_normal.png",
+        "sha256": "c824da5146888987769de314bd58bdab4d79e4786065a35fa67c2b943143ce89"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj23_chat_off_375_cap.png",
+        "sha256": "c4939ff4f7a72382e67617746f13ace2d11d94e89ac08d6dc3575a661a141f83"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj23_chat_off_375_normal.png",
+        "sha256": "d481f16cda18bf30f837bceb49ec031acd4092bd0fac60f3a26b04e75e732651"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj23_chat_off_430_cap.png",
+        "sha256": "8978013e63b9fbf28b59d6e7e5faa3ed34cd931c60d04d35bfa686e28252364c"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj23_chat_off_430_normal.png",
+        "sha256": "59179802b67f35a0eeca411760758fcb434b7f23b7a0be7e90cb749d51573967"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj24_not_shared_375_cap.png",
+        "sha256": "ee52c5f2604a25406898fb49737bfed859831748396c15a9583cbf52a2298b4b"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj24_not_shared_375_cap_scrolled.png",
+        "sha256": "1fd4c73ec85e023d5c075e6d46820621d59f7fb5e31cd820860ac760526c3d2e"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj24_not_shared_375_normal.png",
+        "sha256": "0f640d2de5a34c6a06af1deee472f15351460febfb67d980621613b6e986b682"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj24_not_shared_375_normal_scrolled.png",
+        "sha256": "6fe6eb05e9148150259549ca118975f12c8fbad5e12e01b1b34f3c43b651a753"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj24_not_shared_430_cap.png",
+        "sha256": "64611a9e0e14959e4ca879a5a5778d6362db07d73f9b809d2e08af6738b26d23"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj24_not_shared_430_cap_scrolled.png",
+        "sha256": "64611a9e0e14959e4ca879a5a5778d6362db07d73f9b809d2e08af6738b26d23"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj24_not_shared_430_normal.png",
+        "sha256": "4788a1c3223b03922f429c29327fb5d9473cca71e4071c8ba750df0c2d0e9200"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj25_basic_375_cap.png",
+        "sha256": "f232e54e3c622b08c328292c0086e0e9cff871687642722d146921d554107b60"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj25_basic_375_cap_scrolled.png",
+        "sha256": "0394cc9a9c6ce88795540b49439d6771e2d09484dd99a7c997633c24eaa59bfb"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj25_basic_375_normal.png",
+        "sha256": "adf17d183aa559a42c241619bfd511e4fe723bbc89ded001c11f6c4a3a0e7994"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj25_basic_375_normal_scrolled.png",
+        "sha256": "adf17d183aa559a42c241619bfd511e4fe723bbc89ded001c11f6c4a3a0e7994"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj25_basic_430_cap.png",
+        "sha256": "ee340c269c074b7afa6d26bda1bc29843c8599bac2e5b3cd8e17bdc953186edc"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj25_basic_430_cap_scrolled.png",
+        "sha256": "ee340c269c074b7afa6d26bda1bc29843c8599bac2e5b3cd8e17bdc953186edc"
+      },
+      {
+        "path": "SOURCE/build/line189/screens/gj25_basic_430_normal.png",
+        "sha256": "9b1eb0c2816af2f11486709c28a80fa346837203b2c233b3219f04f518418f2b"
+      }
+    ],
+    "publication": "Held candidate only; no source publication while Q266 and protected-reader reconciliation remain pending."
+  }
+}
