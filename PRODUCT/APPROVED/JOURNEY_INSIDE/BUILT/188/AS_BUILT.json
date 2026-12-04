@@ -1,0 +1,121 @@
+{
+  "queue": 188,
+  "status": "BUILT",
+  "live": false,
+  "authority": [
+    "DOC-ZYRA-0588",
+    "DOC-ZYRA-0586",
+    "DOC-ZYRA-0587",
+    "DR-ZYRA-447",
+    "OA-ZYRA-423",
+    "OA-ZYRA-425"
+  ],
+  "what_was_built": [
+    "Seeker Journey card enters one full-screen scene without the tab bar after both Begin choices and the existing paid-Guardian agreement. Every preparing entry/restored notification returns to its addressed card; first-entry title, close and options keep the addressed person.",
+    "Mutual Salam, Compatibility and Bio choices; prior own Unlock stays private and never buys a reveal choice; existing readers reused.",
+    "Meet the Guardians optional family Salam and maximum 48-hour wait.",
+    "Stages4–6:8/7/7 questions,400-character answers, edit/review/seal, mutual opening, private notes, both close,48-hour Main Guardian review with pause/reopen/silence completion.",
+    "Stage7:four questions each way, all four seals before either exchange opens, eight-entry reader, same review gate.",
+    "Stage8:always-visible readership line/sheet, local messages and Seen; missing either Main Guardian holds every progress/write action while End remains available."
+  ],
+  "live_files": [
+    "README.md",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_content.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_state.dart",
+    "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+    "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart",
+    "SOURCE/lib/models/zyra_developer_preview.dart",
+    "SOURCE/lib/state/zyra_developer_samples.dart",
+    "SOURCE/lib/widgets/zyra_developer_panel.dart",
+    "SOURCE/lib/widgets/zyra_developer_title.dart",
+    "SOURCE/test/journey_inside_host_test.dart",
+    "SOURCE/test/journey_inside_state_test.dart",
+    "SOURCE/test/one_journey_bottom_close_cue_test.dart",
+    "SOURCE/test/one_journey_monthly_capacity_widget_test.dart",
+    "SOURCE/test/one_journey_pull_down_routes_test.dart",
+    "SOURCE/test/one_journey_stage_disclosure_test.dart",
+    "SOURCE/test/one_journey_theme_actions_test.dart",
+    "SOURCE/test/view_request_draft_widget_test.dart",
+    "SOURCE/test/visual/line126_coverage_entry_routes_test.dart",
+    "SOURCE/test/visual/line188_journey_inside_capture_test.dart",
+    "SOURCE/test/zyra_developer_panel_entry_test.dart",
+    "SOURCE/test/visual/oa316_seeker_baseline_capture_test.dart",
+    "SOURCE/test/one_journey_guardian_agreement_flow_test.dart",
+    "SOURCE/test/visual/line93_time_rules_visual_test.dart",
+    "SOURCE/test/visual/lock13_journey_tab_test.dart",
+    "SOURCE/test/visual/line104_own_photo_test.dart"
+  ],
+  "architecture": {
+    "state": "One ZyraJourneyInsideState per existing model identity, person and immutable attempt revision; no controller is accepted as permission.",
+    "canonical_model": "Completed locked events mirror through the established local consent/advance APIs, never arbitrary runtime stage setters. Existing request, paid-Guardian agreement, privacy, safety and admission boundaries remain owners.",
+    "callbacks": "The page rechecks its route; the host rechecks account lifetime, role, model, person, attempt, stage and block/hold conditions. Developer requests capture the selected immutable attempt and are consumed once. Readonly readership sheets retain inert authorised backgrounds, close their exact route on account/role/attempt loss, and captured Done cannot pop a different route. Make Main reuses the existing owned confirmation and sensitive-action check before commit.",
+    "restoration": "Detached snapshots contain only fictional local progress and text. Same Seeker role, known subject, same active/unblocked attempt are checked again; callbacks, roles, Guardian presence and access are fresh. Active chat, Seen and first-entry status are detached with the attempt.",
+    "questions": "Exact fixedV518 text/sample responses, stable existing question keys; private notes stay Seeker-only.",
+    "time": "Injected preview clock,48h deadlines; only explicit admitted developer simulations expire a sample deadline. Reopen starts a fresh48h.",
+    "options": "DR-ZYRA-446: Compatibility/Bio destinations become available at reached stage2/2b. Routing permission is separate from content disclosure: existing readers remain private/pending until mutual choices; earlier own Unlock is still independent.",
+    "owner_photo": "The scene uses the current admitted account-session photo one through the existing assets/data-only prepared-photo helper. Empty stays a placeholder; promoting photo two updates the actual rendered portrait. Same-attempt, block and owned-sheet authority remain checked."
+  },
+  "data_flow": {
+    "inputs": "Locked sample data, prepared bundled photos, local clock, member actions within the admitted Founder preview.",
+    "persistence": "Memory-only preview/checkpoint; existing local education receipts unaffected.",
+    "outputs": "Local scene/card projections, screenshots and JSON evidence.",
+    "network": "No app network/server/live-data integration or SDK/dependency/signing/device/phone change. The approved analyzer ran as prescribed; package-cache transport was not instrumented."
+  },
+  "entry_points": [
+    "Journey card Begin/Continue",
+    "Journey options Continue",
+    "Protected Developer panel: selected Journey/stage and Seeker Journey with Aisha sample"
+  ],
+  "developer_controls": [
+    "Seeker Journey with Aisha",
+    "Other person finishes this step",
+    "Fill sample answers",
+    "Your/their Main Guardian seals",
+    "Other person closes the chapter",
+    "Both families continue",
+    "A Main Guardian pauses",
+    "Reopen the review",
+    "48 hours pass",
+    "Your/their Main Guardian leaves",
+    "Restore Main Guardians",
+    "Other person replies"
+  ],
+  "guard_invariants": [
+    "No stage movement or writing without both Main Guardians; End is external and remains allowed.",
+    "Stage7 never discloses peer/family answers before all four sealed.",
+    "A plan or paid Unlock never becomes the other person’s consent.",
+    "Basic compatibility areas remain gated by the existing plan/own-Unlock rule.",
+    "Other-family Guardians are initials only; current View permissions decide conversation readership.",
+    "No ordinary member route or developer admission opt-in changed."
+  ],
+  "limitations": [
+    {
+      "item": "Server and real-account wiring",
+      "owner": "Main chat / OA-ZYRA-317",
+      "disposition": "Not in this preview-only line; requires DESIGN COMPLETE and separate authority."
+    },
+    {
+      "item": "Guardian Journey / phone update / language system",
+      "owner": "Coordinator",
+      "disposition": "Separate queued lines; this owner creates or starts none."
+    },
+    {
+      "item": "Ended archive chat across a recreated checkpoint",
+      "owner": "Main chat",
+      "disposition": "Written refusal to expand scope: existing checkpoint contract excluded archived message text; no Seeker ended master is in line188. Same-mount archive retains the new messages and writers. Active attempt restoration is covered."
+    }
+  ],
+  "migrations": "none",
+  "verification": {
+    "analyzer": "PASS: full SOURCE analyzer, no issues; protected unchanged driver. Exact duration/hash in CHECKS.json.",
+    "focused": "24 named suites:573 pass /1 retained obsolete assertion; corrected whole line126 file50 pass. Explicit photo/policy2 suites7 pass; late affected176 pass. Baseline9 pass through existing read-only audit seam. Original hosted13 failures recovered in four retained files32 pass, including actual current-photo binding correction; final host/photo26 pass. No all-batch-pass or additive unique-total claim.",
+    "capture": "9 pass;154 frames/154 audits/1536 raster runs/0 findings;26 final comparison pairs independently reviewed with exact recorded differences.",
+    "native_or_phone": "none",
+    "hosted_ci": "PASS: exact source commit; see CI.json."
+  },
+  "publication": "Source published; this evidence is published in the scoped proof commit containing this record.",
+  "source_release": "RELEASED; no further source/index ownership and no dispatch of another line.",
+  "source_commit": "c360a784acfb7c82e82d41263a5d92034b5678a7"
+}

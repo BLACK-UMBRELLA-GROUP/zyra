@@ -1,0 +1,14 @@
+{
+  "queue": 188,
+  "status": "BUILT",
+  "owner_chat": "01a24247-c6a7-75b1-b79d-e318e89dca11",
+  "base": "9698b1effa56bee7db3e46be4c06799707402dfc",
+  "started_utc": "2026-12-04T18:21:44.335387+00:00",
+  "scope": "LOCK53 Seeker sample-data preview only",
+  "source_owned": false,
+  "index_owned_paths": [],
+  "released_utc": "2026-12-04T20:09:03.410097+00:00",
+  "source_commit": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+  "next_line_dispatched": false,
+  "live": false
+}

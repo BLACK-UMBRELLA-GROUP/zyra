@@ -1,0 +1,146 @@
+{
+  "route": "Q264 approved existing ignored audit-copy route",
+  "checked_utc": "2026-12-04T19:23:36.837812+00:00",
+  "before_files": 25,
+  "changed_files": 22,
+  "changes": [
+    {
+      "file": "j02_sara_375_10.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j02_sara_375_13.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j02_sara_430_10.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j02_sara_430_13.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j03_aisha_375_10.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j03_aisha_375_13.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j03_aisha_430_10.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j03_aisha_430_13.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j04_free_375_10.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j04_free_375_13.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j04_free_430_10.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j04_free_430_13.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j05_maryam_375_10.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j05_maryam_375_13.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j05_maryam_430_10.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j05_maryam_430_13.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j07_basic_375_10.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j07_basic_375_13.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j07_basic_375_13_actions.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j07_basic_375_13_plans.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j07_basic_430_10.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    },
+    {
+      "file": "j07_basic_430_13.json",
+      "changed_leaves": [
+        ".raster_readiness.render_identity_geometry_sha256"
+      ]
+    }
+  ],
+  "backups_retained": [
+    "audit_before_188",
+    "audit_before_188_retry",
+    "audit_before_188_final"
+  ],
+  "record_evidence_changed": false
+}

@@ -1,0 +1,499 @@
+{
+  "head_sha": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+  "run_id": 47412003800,
+  "run_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47412003800",
+  "run_number": 206,
+  "run_attempt": 1,
+  "repository": "BLACK-UMBRELLA-GROUP/zyra",
+  "timestamp_utc": "2026-12-04T20:08:55.927Z",
+  "run_status": "completed",
+  "run_conclusion": "success",
+  "required_policy": "Select Flutter tests plus all generated Flutter checks shards. This exact source change generated shards 0, 1 and 2. Full text audits and strict union proof are report-only.",
+  "assigned_shards": [
+    0,
+    1,
+    2
+  ],
+  "required_jobs": [
+    {
+      "id": 145317693534,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Select affected tests or full suite shards",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": 145318026336,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": 145318026496,
+      "name": "Flutter checks (shard 1)",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": 145318027151,
+      "name": "Flutter checks (shard 2)",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    }
+  ],
+  "required_passed": true,
+  "required_gate": "PASS",
+  "report_only_jobs": [
+    {
+      "id": 145317693969,
+      "name": "Full text audit (normal-430-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694018,
+      "name": "Full text audit (large-430-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694284,
+      "name": "Full text audit (normal-375-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694344,
+      "name": "Full text audit (large-430-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694595,
+      "name": "Full text audit (large-375-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694658,
+      "name": "Full text audit (normal-430-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694735,
+      "name": "Full text audit (large-375-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694790,
+      "name": "Full text audit (large-430-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694794,
+      "name": "Full text audit (normal-375-3)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694832,
+      "name": "Full text audit (normal-375-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694847,
+      "name": "Full text audit (normal-375-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694888,
+      "name": "Full text audit (large-375-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694893,
+      "name": "Full text audit (large-375-4)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694899,
+      "name": "Full text audit (normal-430-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694900,
+      "name": "Full text audit (normal-430-1)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694950,
+      "name": "Full text audit (large-430-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317694964,
+      "name": "Full text audit (normal-430-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317695087,
+      "name": "Full text audit (large-430-5)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145317695160,
+      "name": "Full text audit (normal-375-2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 145328470080,
+      "name": "Full text audit (strict union proof)",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Collect completed shard job timings",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Prove all four complete corpus unions",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Upload strict union proof",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13
+        }
+      ]
+    }
+  ],
+  "report_only_summary": {
+    "completed:success": 20
+  },
+  "baseline_recovery_groups": [
+    {
+      "id": 145317694847,
+      "name": "Full text audit (normal-375-1)",
+      "status": "completed",
+      "conclusion": "success",
+      "baseline_cases_seen": true,
+      "all_tests_passed": true,
+      "summary_lines": [
+        "2026-12-04T19:50:26.0266103Z 00:21 +2: Seeker baseline seeker live Journey stages and disclosure (variant: TargetPlatform.iOS)",
+        "2026-12-04T19:51:14.9896412Z 01:10 +5: Seeker baseline seeker Guardian invite and paid agreement (variant: TargetPlatform.iOS)",
+        "2026-12-04T19:55:02.0978944Z 04:57 +80: All tests passed!"
+      ]
+    },
+    {
+      "id": 145317694900,
+      "name": "Full text audit (normal-430-1)",
+      "status": "completed",
+      "conclusion": "success",
+      "baseline_cases_seen": true,
+      "all_tests_passed": true,
+      "summary_lines": [
+        "2026-12-04T19:50:23.6283754Z 00:20 +2: Seeker baseline seeker live Journey stages and disclosure (variant: TargetPlatform.iOS)",
+        "2026-12-04T19:50:52.2768602Z 00:48 +5: Seeker baseline seeker Guardian invite and paid agreement (variant: TargetPlatform.iOS)",
+        "2026-12-04T19:54:06.4961808Z 04:02 +80: All tests passed!"
+      ]
+    },
+    {
+      "id": 145317694790,
+      "name": "Full text audit (large-430-1)",
+      "status": "completed",
+      "conclusion": "success",
+      "baseline_cases_seen": true,
+      "all_tests_passed": true,
+      "summary_lines": [
+        "2026-12-04T19:50:54.4188509Z 00:36 +2: Seeker baseline seeker live Journey stages and disclosure (variant: TargetPlatform.iOS)",
+        "2026-12-04T19:51:52.4306500Z 01:34 +5: Seeker baseline seeker Guardian invite and paid agreement (variant: TargetPlatform.iOS)",
+        "2026-12-04T19:58:31.2128643Z 08:13 +80: All tests passed!"
+      ]
+    },
+    {
+      "id": 145317694888,
+      "name": "Full text audit (large-375-1)",
+      "status": "completed",
+      "conclusion": "success",
+      "baseline_cases_seen": true,
+      "all_tests_passed": true,
+      "summary_lines": [
+        "2026-12-04T19:50:31.9008777Z 00:30 +2: Seeker baseline seeker live Journey stages and disclosure (variant: TargetPlatform.iOS)",
+        "2026-12-04T19:51:41.8169138Z 01:40 +5: Seeker baseline seeker Guardian invite and paid agreement (variant: TargetPlatform.iOS)",
+        "2026-12-04T20:01:12.5500322Z 11:10 +130: All tests passed!"
+      ]
+    }
+  ],
+  "original_gate": "work/source_ci_eeef.json",
+  "original_gate_disposition": {
+    "original_gate": "work/source_ci_eeef.json",
+    "original_head_sha": "eeef1f689b26dc05c8e8d61a83ebaa2f8b2ce8ac",
+    "original_run_id": 47407377859,
+    "original_required_gate": "FAILED",
+    "original_required_failed_cases": 13,
+    "disposition": "RESOLVED on the exact final source commit: all generated required jobs passed; the four baseline report-only variant groups also passed with both previously failing cases confirmed in their logs.",
+    "local_checks": {
+      "four_required_retained_files_passed": 32,
+      "baseline_cases_passed": 9,
+      "host_and_photo_helper_cases_passed": 26
+    },
+    "tracking": [
+      "OA-ZYRA-423",
+      "OA-ZYRA-425"
+    ],
+    "budget_policy": "Final retry after two prior failed full attempts; report required failure immediately and do not start another full retry or edit source autonomously.",
+    "current_head_sha": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+    "current_run_id": 47412003800,
+    "hosted_required_recovery_passed": true
+  },
+  "resolution_pending": false,
+  "source": "Read-only GitHub plugin workflow run, jobs and focused job-log inspection. Original failed source-gate evidence is preserved separately and is not represented as passing.",
+  "documentation_publication": "This proof-only commit is monitored after push; exact result is returned in the owner chat. The required source gate is the exact source SHA above."
+}

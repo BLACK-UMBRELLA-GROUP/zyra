@@ -1,0 +1,1129 @@
+{
+  "queue": 188,
+  "lock": 53,
+  "scope": "Seeker Journey Inside, part 1 only",
+  "document": "DOC-ZYRA-0588",
+  "action_trace": "OA-ZYRA-423 / queue188",
+  "reviewer": "Codex child /root/scope_review",
+  "status": "REVIEW_CLEAR_WITH_RECORDED_REFERENCE_DIFFERENCES",
+  "approval_claim": false,
+  "pixel_match_claim": false,
+  "authorship_and_independence": {
+    "authored_by_this_reviewer": [
+      "inside_content.dart",
+      "authorized exact-copy/layout repairs in inside_page.dart",
+      "one_journey_theme_actions_test.dart",
+      "one_journey_pull_down_routes_test.dart",
+      "one_journey_bottom_close_cue_test.dart",
+      "zyra_developer_panel_entry_test.dart",
+      "narrow paid Additional Guardian route migration in line126_coverage_entry_routes_test.dart",
+      "narrow preparing-card assertion migration in lock13_journey_tab_test.dart"
+    ],
+    "independent_source_review": "Independently reviewed root-owned host/checkpoint/tab/model/store/panel/title changes, including the final current-photo data binding, plus the captures-authored baseline/line93/line104 test migrations and root-authored Guardian-agreement test migration. This reviewer authored the LOCK13 test assertion migration; the captures child independently cross-reviewed its exact final source and17-case pass.",
+    "complementary_visual_review": "Captures child did not author product UI and reviewed all26. This reviewer also viewed all26 final pairs at430x932 point scale using3x3 area averaging for inspection. Published comparisons preserve exact unscaled source pixels.",
+    "limits": "This technical review is not Founder approval, a new LOCK, a pixel-match claim or hosted CI."
+  },
+  "built_from": [
+    "DOC-ZYRA-0588",
+    "JOURNEY_INSIDE_SPEC V1",
+    "JOURNEY_INSIDE LOCK_RECORD",
+    "fixed ZYRA_PROTOTYPE_2026-12-03_V518.html relevant Seeker states",
+    "26 sj masters",
+    "DESIGN_RULES V4",
+    "JOURNEY_TAB V5",
+    "standing QUESTIONS85"
+  ],
+  "source_review": {
+    "attempt_ownership": "Host rechecks model identity, person id, attempt revision, role, active state, block status and current route/account authority. Restored snapshots receive fresh callbacks and contain no authority.",
+    "owned_reader": "Separate owned-sheet authority keeps readonly presentation valid while the modal covers its parent. Page actions reject while the sheet is active. Done checks exact current route and authority; loss blanks and dismisses only that owned route.",
+    "make_main": "Same-attempt eligibility, target membership and missing-own-Main are rechecked around owned confirmation and asynchronous sensitive authorization. Success changes own Main once. Shared confirm retains destructive=true by default; Make Main explicitly passes false.",
+    "disclosure": "Own Unlock comes only from the own access store. Mutual Compatibility/Bio choices remain separate. Basic areas stay gated. Peer/family getters remain empty before mutual seals, including all four stage7 seals.",
+    "notes": "Private notes require current Seeker role and live attempt; Guardian access never includes them.",
+    "simulation": "Controls exist only inside the admitted Developer panel. Commands are selected-attempt-bound, authorized, Seeker-checked and consumed once; reset clears pending action and advances epoch.",
+    "progression": "Both-ready follows the existing Guardian agreement. Middle scrolling never changes stage. Completed state events use established model methods, including separate Bio Continue choices and chapter/review events.",
+    "checkpoint": "Active fictional answers/notes/chat/Seen/entry facts restore only for matching Seeker role/person/revision; callbacks, Guardian presence and authority are fresh. Same-mount End archive preserves message authors.",
+    "destination_routes": "Options real destinations open at Compatibility stage2 / Bio2b or through prior own access; data readers independently recheck canView and mutual consent. No route or remembered location itself confers disclosure.",
+    "own_photo": "The host supplies the current admitted account-session own photo through the existing assets/data-only prepared-image helper. Same-attempt, owned-dialog authority and block guards match readonly-sheet ownership. The pure photos getter does not revoke current route authority. Null stays null/person; provided and promoted local photo bytes reach the actual CircleAvatar. No new image-provider or network path was added."
+  },
+  "resolved_findings": [
+    {
+      "id": "S01",
+      "finding": "Simulation controls did not refresh their owner fingerprint.",
+      "resolution": "Epoch participates in fingerprint and commands are one-shot."
+    },
+    {
+      "id": "S02",
+      "finding": "Pending simulation survived reset.",
+      "resolution": "Reset clears pending command and increments epoch."
+    },
+    {
+      "id": "S03",
+      "finding": "Own-ready first required a second Begin after peer readiness.",
+      "resolution": "Both-ready enters existing Guardian agreement exactly once."
+    },
+    {
+      "id": "S04",
+      "finding": "New scene lacked prior own Compatibility Unlock.",
+      "resolution": "Own store fact passed privately; mutual sharing remains required."
+    },
+    {
+      "id": "S05",
+      "finding": "Basic strongest areas were exposed without plan or access.",
+      "resolution": "Existing locked areas/tags guarded by own plan or Unlock."
+    },
+    {
+      "id": "S06",
+      "finding": "400-character answer could expand field below viewport.",
+      "resolution": "Bounded field with internal scrolling and actual-layout privacy/counter/footer reservation; all104 maximum-input frames pass."
+    },
+    {
+      "id": "S07",
+      "finding": "Reader inherited noncurrent parent authority.",
+      "resolution": "Distinct owned-sheet authority with current Done, blocked underlying controls and authority-loss dismissal."
+    },
+    {
+      "id": "S08",
+      "finding": "Main repair needed confirmation and sensitive-action ownership.",
+      "resolution": "Existing owned confirmation plus asynchronous authorization and final owner/target checks."
+    },
+    {
+      "id": "S09",
+      "finding": "Active checkpoint omitted chat, Seen and first-entry facts.",
+      "resolution": "Detached attempt-keyed snapshots restore data only with fresh role/owner checks."
+    },
+    {
+      "id": "S10",
+      "finding": "Retained tests expected the retired host/stage pager.",
+      "resolution": "All cases retained and migrated to actual scene controls; scroll mutation, stale-action, isolation and exact-one-back checks preserved."
+    },
+    {
+      "id": "S11",
+      "finding": "Options/developer/restored preparing routes could open the retired pre-Begin page.",
+      "resolution": "Central preparing entry returns the addressed card without marking ready; Developer selection updates nonzero index and restored preparing routes return to addressed card. Successful existing Begin/Guardian agreement opens the active scene; actual host tests pass."
+    },
+    {
+      "id": "S12",
+      "finding": "Options row gating still used mutual sharing rather than the written reached-stage routing threshold.",
+      "resolution": "Separate reached-stage canOpen predicates route to real destinations while existing canView/gallery gates keep peer content private. Actual stage2/Bio2b pending-sharing host tests and disclosure regressions pass."
+    },
+    {
+      "id": "V01",
+      "status": "RESOLVED",
+      "observed_final": "Exact existing area labels, three gold Strong chips, no invented left icons; fixture ring now79 to match the master."
+    },
+    {
+      "id": "V02",
+      "status": "RESOLVED",
+      "observed_final": "Bio pill uses a painted arrow icon; no missing-glyph box."
+    },
+    {
+      "id": "V03",
+      "status": "RESOLVED",
+      "observed_final": "Guardian initials are outlined; Main shields, row dividers and the sheet floating-card treatment are present."
+    },
+    {
+      "id": "V04",
+      "status": "RESOLVED",
+      "observed_final": "Both Meet panel status notes and the outlined Salam-back tick chip are visible."
+    },
+    {
+      "id": "V05",
+      "status": "RESOLVED",
+      "observed_final": "Answer-review panel fills the remaining normal-height region with distributed rows and dividers; all compact/max-text cases pass."
+    },
+    {
+      "id": "V06",
+      "status": "RESOLVED",
+      "observed_final": "Opened readers are vertically centred when they fit; private-note foot uses a padlock."
+    },
+    {
+      "id": "V07",
+      "status": "RESOLVED",
+      "observed_final": "Review labels fit beside intrinsic-width statuses; empty status does not reserve a column; You/Aisha use person glyphs."
+    },
+    {
+      "id": "V08",
+      "status": "RESOLVED",
+      "observed_final": "Chat input has a soft-gold enabled border; normal readership copy fits one line with prototype visual height; sheet grabber, left helper, outlined rows/dividers, floating surface and matched backdrop are present."
+    },
+    {
+      "id": "V09",
+      "status": "SETTLED_FIXTURE_EXCEPTION",
+      "observed_final": "Fixture corrected to actual stage8 after root verified the underlying V518 sample. Actual-stage caption is preserved; no fabricated hold progress. Master hardcodes stale stage4."
+    },
+    {
+      "id": "S13",
+      "finding": "Broad retained line126 entry case expected the retired preparing page and old Begin control.",
+      "resolution": "Same case now starts at the addressed actual Journey card, proves mount preserves ready flags/progress and no scene, physically taps Begin, proves no paid grant before consent, then physically agrees and verifies stage1/no Salam plus existing paid Guardian grant. Entire line126 file passes50 cases; none removed or skipped."
+    },
+    {
+      "id": "S14",
+      "finding": "Retained baseline cases still expected preparing Journeys to open the retired page and used the old Begin control.",
+      "resolution": "Only two call sites and one local addressed-card helper changed. Preparing variants now assert empty pages, Journey tab and addressed Sara while preserving original ready fixtures; paid-agreement entry physically taps the current card and retains the existing consent assertion. All9 original cases pass, with no skips/flag changes or baseline output writes."
+    },
+    {
+      "id": "S15",
+      "finding": "Required CI retained tests still expected retired preparing pages/Begin controls in four files.",
+      "resolution": "Guardian agreement, LOCK13 and line93 tests now assert current addressed-card actions while preserving paid consent, full model/permission equality, Basic ABA, stale callbacks, readiness and time-window assertions. Line104 replaces only retired body lookup with actual scene/provider checks and retains all profile/Circle/Guardian/privacy assertions. Whole files pass10,17,3,2 cases respectively; no cases removed, new skips or capture opt-ins. LOCK13 was independently cross-reviewed by the captures child."
+    },
+    {
+      "id": "S16",
+      "finding": "Actual scene host hardcoded a sample own portrait and ignored empty/current/promoted account photo.",
+      "resolution": "Root changed only own-photo data binding to the current account-session source using the existing local prepared-photo helper and matching ownership/block guards. Null/person and exact initial/promoted bytes pass both original own-photo cases; final host25/helper1 regression and full analyzer pass. Scene page/state/content/capture-test4 hashes and154 captured frames remain unchanged."
+    }
+  ],
+  "written_refusals": [
+    {
+      "id": "R01",
+      "proposal": "Use prototype NEXT STEP alternatives on the Journey card.",
+      "disposition": "Declined where JOURNEY_TAB V5 explicitly defines own-turn action wording; QUESTIONS85 makes written rules prevail. Stage7 sealed status separately uses Waiting for everyone."
+    },
+    {
+      "id": "R02",
+      "proposal": "Expand checkpoint restoration to ended conversation text across remounts.",
+      "disposition": "Not expanded in188: pre-existing checkpoint contract excluded archived text and LOCK53 line188 has no Seeker-ended master. Active checkpoints and same-mount ended archive work; line189/other scopes remain excluded."
+    },
+    {
+      "id": "R03",
+      "proposal": "Force all held stages to eight completed segments or stale stage4 caption.",
+      "disposition": "Declined. Underlying V518 hold fixture is stage8; jxHold hardcodes stale stage4 caption. Final fixture uses8 and actual stage drives caption/bar under QUESTIONS85."
+    }
+  ],
+  "open_actionable_findings": [],
+  "remaining_owner_release_gates": [
+    "Commit the final reviewed source/test corrections and run exact outgoing secret scan",
+    "Exact final-source hosted CI and proof source/evidence integrity fence",
+    "Task note, permitted evidence/register updates, final proof commit/push/handover"
+  ],
+  "visual_review": {
+    "all26_viewed_by_this_reviewer": true,
+    "all26_reviewed_by_non_ui_author_captures_child": true,
+    "cases": [
+      {
+        "case": "sj01",
+        "pair": "comparisons/sj01_salam__begin.png",
+        "pair_sha256": "707197835eb2093e3a269331efe68523fafcd270529b375dcc47e92657f1726e",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "resolved_correction_groups": [],
+        "observations": [
+          "Complete approved Salam/Latin wording; different Arabic family and line breaks are recorded underA6."
+        ]
+      },
+      {
+        "case": "sj02",
+        "pair": "comparisons/sj02_salam__waiting.png",
+        "pair_sha256": "6e59cf8311fb6852df07360fc71333a53d674033de27ebbbdf0bc888647af727",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "resolved_correction_groups": [],
+        "observations": [
+          "Own Salam/tick/status, waiting words and You label retained; complete greeting."
+        ]
+      },
+      {
+        "case": "sj03",
+        "pair": "comparisons/sj03_salam__exchanged.png",
+        "pair_sha256": "c4d0869be82be28e717643cf084492daf3b0d7daf0b24e4fba48965a70c289ea",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "resolved_correction_groups": [],
+        "observations": [
+          "Both Salam ticks/statuses and complete two greeting bubbles retained."
+        ]
+      },
+      {
+        "case": "sj04",
+        "pair": "comparisons/sj04_compatibility__choose.png",
+        "pair_sha256": "7f6ba83525c9a8c12dddf550864dab09614d830e83ac500494cda66edc5386ac",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [],
+        "observations": [
+          "Locked compatibility ring and all three exact explanatory rows retained."
+        ]
+      },
+      {
+        "case": "sj05",
+        "pair": "comparisons/sj05_compatibility__revealed.png",
+        "pair_sha256": "8347fc10bf05d727999f0e513dcb722b59e873ae6a5321648f306f8cba858ecf",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V01"
+        ],
+        "observations": [
+          "Score79 fixture, exact three existing strongest-area labels and gold Strong chips; V01 resolved."
+        ]
+      },
+      {
+        "case": "sj06",
+        "pair": "comparisons/sj06_bio__share.png",
+        "pair_sha256": "7de6b2aa9af5a5d21b9429aa9618f31b462a3350c2932ce54c756588f6cf7200",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [],
+        "observations": [
+          "Exact Bio-share headline, helper and four explanatory rows retained."
+        ]
+      },
+      {
+        "case": "sj07",
+        "pair": "comparisons/sj07_bio__open.png",
+        "pair_sha256": "401119319c8fc89050a120e93ae91ea5a48b5c3be3c38cbea0de770f441105fa",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A7"
+        ],
+        "resolved_correction_groups": [
+          "V02"
+        ],
+        "observations": [
+          "Full quote and continue wording retained; arrow now painted; Bio caption grey follows current written colour rule."
+        ]
+      },
+      {
+        "case": "sj08",
+        "pair": "comparisons/sj08_meet__send_salam.png",
+        "pair_sha256": "d70d22ab058d0576c638481e52376aafb0ab286dd862432c34463a7e370fd989",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A8"
+        ],
+        "resolved_correction_groups": [
+          "V03"
+        ],
+        "observations": [
+          "Complete Guardian roster, outlined initials/Main markers/dividers; extra small scene foot follows written §1."
+        ]
+      },
+      {
+        "case": "sj09",
+        "pair": "comparisons/sj09_meet__salam_back.png",
+        "pair_sha256": "209068df7fa2021da5f250b1442f9cba483ace3d61f719ff81ec8633a5d96820",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A8"
+        ],
+        "resolved_correction_groups": [
+          "V03",
+          "V04"
+        ],
+        "observations": [
+          "Both Meet panel status notes, outlined Salam-back chip, complete roster and48h waiting action; V03/V04 resolved."
+        ]
+      },
+      {
+        "case": "sj10",
+        "pair": "comparisons/sj10_faith__intro.png",
+        "pair_sha256": "fc5c959bfac293fd453f7267eab3ab75d9385c2d0449ccc3981c7fdcce7505e1",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [],
+        "observations": [
+          "Exact Faith intro, guiding question and four instruction rows retained."
+        ]
+      },
+      {
+        "case": "sj11",
+        "pair": "comparisons/sj11_faith__question.png",
+        "pair_sha256": "3f33bc063de84e030f0ed7763a09b693027571ea1f3351509a3b752614a1b900",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [],
+        "observations": [
+          "Header/options, privacy line and0/400 counter actually painted; field outline soft gold. Complete prompt; fixed action."
+        ]
+      },
+      {
+        "case": "sj12",
+        "pair": "comparisons/sj12_faith__review_answers.png",
+        "pair_sha256": "96fe13eefb682d6cc429ae8a25cb2a5fcc686fc540822265e1a40c8b8af79335",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V05"
+        ],
+        "observations": [
+          "All8 exact topics/sample previews, dividers and full-height review panel; only authorized safe-inset/typography differences remain."
+        ]
+      },
+      {
+        "case": "sj13",
+        "pair": "comparisons/sj13_faith__sealed.png",
+        "pair_sha256": "cd6f6fdf041a722c29fe41d1d155cd1c7d60b2cb4b8037e3bfcb2f3aa9785fcd",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [],
+        "observations": [
+          "Sealed own/peer-writing states, no-clock helper and waiting action retained."
+        ]
+      },
+      {
+        "case": "sj14",
+        "pair": "comparisons/sj14_faith__opened.png",
+        "pair_sha256": "86f77e0d12cadcf1ed5c8361591c6c8b30feaafc9d093ee8d98b105f099d1e25",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V06"
+        ],
+        "observations": [
+          "Centred opened-reader group, both complete answers, all3 note choices and padlock private foot; V06 resolved."
+        ]
+      },
+      {
+        "case": "sj15",
+        "pair": "comparisons/sj15_family_review.png",
+        "pair_sha256": "50fe95a5860a3aa9a22d6e295b43417063fbdd25eeebfd43ee4d615c345f4a19",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V07"
+        ],
+        "observations": [
+          "Both Reviewing statuses fit beside single-line Guardian labels;48h review/copy retained."
+        ]
+      },
+      {
+        "case": "sj16",
+        "pair": "comparisons/sj16_family_review__paused.png",
+        "pair_sha256": "1994153b5588d2e9858c3a6fad931e52bdde8892e1b309339c66ade0fa2eb2f5",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V07"
+        ],
+        "observations": [
+          "Paused state has no empty status column; complete fresh48h explanation and paused action retained."
+        ]
+      },
+      {
+        "case": "sj17",
+        "pair": "comparisons/sj17_family_review__done.png",
+        "pair_sha256": "1d23477e84a08e1cb678688fb72e94760add0cc3b701f7ec0fab5f0670957945",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V07"
+        ],
+        "observations": [
+          "Reviewed state, both Reviewed labels and next-stage action retained; labels fit."
+        ]
+      },
+      {
+        "case": "sj18",
+        "pair": "comparisons/sj18_family_compatibility__intro.png",
+        "pair_sha256": "02be419199d651cb0fdd1ad265bbf389f2eba52c1abf92c1c2dfb52e0af0aa12",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [],
+        "observations": [
+          "Exact four-way questions/sealing/review instructions retained."
+        ]
+      },
+      {
+        "case": "sj19",
+        "pair": "comparisons/sj19_family_compatibility__question.png",
+        "pair_sha256": "4cbfd56d76dc4b031c65a9a0d548fa34e86c91e3ff02f4e96e69e1b227725fc2",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [],
+        "observations": [
+          "Exact family question, painted privacy line and0/400 counter; gold field outline and fixed action retained."
+        ]
+      },
+      {
+        "case": "sj20",
+        "pair": "comparisons/sj20_family_compatibility__sealed.png",
+        "pair_sha256": "103f6aa5d9484977a5f8b6aba17849135e092397e856657ea64c32b478e1ddf3",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V07"
+        ],
+        "observations": [
+          "All4 finish statuses retained; correct Seeker person glyphs and Guardian shields; labels fit."
+        ]
+      },
+      {
+        "case": "sj21",
+        "pair": "comparisons/sj21_family_compatibility__families_answers.png",
+        "pair_sha256": "dff78e0fda254d5f40d365aedc6a6747df27a087f422d7f0c989144dbf686350",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V06"
+        ],
+        "observations": [
+          "Centred second family-answer half at5OF8, exact both family answers, note choices and padlock private foot."
+        ]
+      },
+      {
+        "case": "sj22",
+        "pair": "comparisons/sj22_open_conversation__empty.png",
+        "pair_sha256": "bb39dfac85ca1fe1e0bf4d9d6b683b5b6e53c99f5fe1b0d1b7b75e590276a644",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V08"
+        ],
+        "observations": [
+          "Full single-line normal readership text, matched visual link height, gold chat field and exact empty-conversation copy."
+        ]
+      },
+      {
+        "case": "sj23",
+        "pair": "comparisons/sj23_open_conversation.png",
+        "pair_sha256": "731886c41176c16003587c47321502e5b5a014f0b7350ebae586b24738f68aec",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V08"
+        ],
+        "observations": [
+          "All3 exact sample bubbles/times/Seen; full readership line and gold composer. Native wrapping/spacing differences retained."
+        ]
+      },
+      {
+        "case": "sj24",
+        "pair": "comparisons/sj24_open_conversation__who_can_read.png",
+        "pair_sha256": "6c104b85a3e7a1cbb8bd5057f23567f1928dd118e0b4ce8c050335e0f025d863",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "resolved_correction_groups": [
+          "V03",
+          "V08"
+        ],
+        "observations": [
+          "Grabber, left helper, outlined initial roster/dividers, floating card and prototype backdrop; all names/roles complete."
+        ]
+      },
+      {
+        "case": "sj25",
+        "pair": "comparisons/sj25_hold__your_main_guardian.png",
+        "pair_sha256": "6c1c030738cfc0f89c30157be778dc4cfbafaef25d3689d9606cbf0b264e7099",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A9"
+        ],
+        "resolved_correction_groups": [
+          "V03",
+          "V09"
+        ],
+        "observations": [
+          "Own-Main hold copy/roster/action retained; actual stage8 caption intentionally differs from stale stage4 master."
+        ]
+      },
+      {
+        "case": "sj26",
+        "pair": "comparisons/sj26_hold__her_main_guardian.png",
+        "pair_sha256": "2d71ba8bcb1cab3b4648169bc6ad740061cafa436fc8a964035af3acafefaba1",
+        "verdict": "EXACT_DIFFERENCES",
+        "remaining_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A9"
+        ],
+        "resolved_correction_groups": [
+          "V03",
+          "V09"
+        ],
+        "observations": [
+          "Peer-Main hold copy/roster/wait action retained; actual stage8 caption intentionally differs from stale stage4 master."
+        ]
+      }
+    ],
+    "remaining_product_corrections": [],
+    "readership_control": "Final normal430 control is approximately32pt high and fits complete wording in one line; Larger Text wraps without shrinking.",
+    "shared_reference_differences_and_written_refusals": {
+      "A1": {
+        "difference": "Build uses20pt page sides; fixedV518 masters use24pt. Build panels/actions are8pt wider.",
+        "authority": "DESIGN_RULES V4 §4 and standing QUESTIONS85: written spec wins",
+        "disposition": "Keep20pt; written refusal to copy superseded24pt."
+      },
+      "A2": {
+        "difference": "Masters contain rounded mock-phone corners/outside grey; built evidence is the full rectangular app viewport.",
+        "disposition": "Keep actual app viewport; written refusal to add prototype-only phone chrome to product UI."
+      },
+      "A3": {
+        "difference": "Built tall viewport has top59/bottom34 safe padding; V518 scene CSS uses top54/bottom26 (conversation20). This shifts upper and lower anchors.",
+        "authority": "Existing capture environment uses actual iPhone safe insets",
+        "disposition": "Keep real safe insets; written refusal to force controls into system insets."
+      },
+      "A4": {
+        "difference": "Prepared bundled Aisha sample is green; prototype stand-in is cyan. The final compatibility fixture is79 to match the master; host retains its real deterministic sample source.",
+        "authority": "DOC-ZYRA-0588: sample-data differences are not design",
+        "disposition": "Keep actual existing sample source; no sample recolour or score invention for pixel matching."
+      },
+      "A5": {
+        "difference": "Native Poppins rasterization, native shared button stroke/shadows and equivalent Material glyphs differ from browser rasterization; line breaks can differ while full copy and shared job size remain. Native gradient interpolation also gives small background-pixel differences while retaining locked colours.",
+        "authority": "Brief requires shared components; DESIGN_RULES V4 shared typography/buttons",
+        "disposition": "Keep shared components and current text setting; written refusal to shrink text or redraw a shared component solely for browser pixels."
+      },
+      "A6": {
+        "difference": "Arabic uses existing iOS Geeza Pro fallback rather than browser Noto Naskh. Arabic glyphs are present and complete; Latin transliteration line breaks differ.",
+        "authority": "V518 Arabic CSS lists Geeza Pro fallback",
+        "disposition": "Keep prepared platform family; no font install or download."
+      },
+      "A7": {
+        "difference": "Build renders non-status CAPS labels grey, including the Journey Bio quote caption, where older master pixels are gold.",
+        "authority": "DESIGN_RULES V4 §5 / DR-ZYRA-441, standing QUESTIONS85",
+        "disposition": "Keep current written label-colour rule."
+      },
+      "A8": {
+        "difference": "Built stage3 includes the small Main-Guardian foot line absent from sj08/sj09 prototype pixels.",
+        "authority": "JOURNEY_INSIDE V1 §1 Foot: main button plus small shield/role line",
+        "disposition": "Keep written scene-foot requirement; no silent omission to match prototype."
+      },
+      "A9": {
+        "difference": "Underlying V518 sj25/sj26 fixture is stage8 but jxHold hardcodes stage4 for g>=4. Built hold will correctly name actual stage8.",
+        "authority": "JOURNEY_INSIDE hold on any stage and standing QUESTIONS85; root verified V518 fixture",
+        "disposition": "Use stage8 fixture, retain actual-stage caption and actual-stage bar. Never fabricate progress while on hold."
+      }
+    },
+    "withdrawn_premise": "Initial missing header/privacy/counter impression withdrawn after actual paint and geometry verification.",
+    "capture_manifest_sha256": "03cecb652f8e5dfdb19827628ef3e017fe38b4a0732ec72c3e623667235f3ce9",
+    "visual_review_sha256": "3ef16a97e8833dd1130f5c292a2e203ca08ac9acfb7778053b5512a7a8a9db6c"
+  },
+  "verification": {
+    "final_capture": {
+      "focused_cases_passed": 9,
+      "screenshots": 154,
+      "strict_raster_reports": 154,
+      "text_runs": 1536,
+      "raw_findings": 0,
+      "exact_pixel_pair_readback": 26,
+      "page_source_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465",
+      "scope": "26 default scene fixtures plus fit cases; exact page/state/content/capture-test4 identities remain unchanged. The final host current-photo data binding is validated by dedicated actual host/photo tests, without regenerating these captured frames."
+    },
+    "retained_three": {
+      "tests_passed": 47,
+      "failed": 0,
+      "log": "SOURCE/build/line188_retained_three.log",
+      "log_sha256": "3a87f281c275019a36c8dc85076d9a0da9a047009a5b6bb661481d1970b57cc4"
+    },
+    "entry_retry": {
+      "tests_passed": 66,
+      "failed": 0,
+      "log": "SOURCE/build/line188_entry_retry.log",
+      "log_sha256": "02e70533c46787452f7af2ba2d54b33dff645bb25505b4b446d15045312df50a",
+      "audit_backup_preserved_files": 25,
+      "changed_audit_files": 22,
+      "only_changed_json_leaf": ".raster_readiness.render_identity_geometry_sha256",
+      "route": "Q264 approved audit-copy route"
+    },
+    "final_changed_host_batch": {
+      "tests_passed": 176,
+      "failed": 0,
+      "suites": {
+        "host": 25,
+        "disclosure": 20,
+        "view_request": 110,
+        "monthly": 21
+      },
+      "log": "SOURCE/build/line188_late_owned_routes_final.log",
+      "log_sha256": "0a68c9593b3bfc6c452aef4df64928ec1603306d04fc17d942fe8dfac4345a65",
+      "observed_terminal_result": "All tests passed!",
+      "scope": "Prior176-case late route regression, before the final current-photo binding correction; final host/photo regression is recorded separately."
+    },
+    "final_changed_files_analyzer": {
+      "items": 4,
+      "issues": 0,
+      "log": "SOURCE/build/line188_late_owned_routes_analyze.log",
+      "log_sha256": "a1858d7f9bfca5f7e1e62c5ff103fa62b956dc839b5cad22ca4d985574292f7c",
+      "scope": "Prior targeted analyzer; final full SOURCE analyzer is recorded below."
+    },
+    "final_broad_batch": {
+      "status": "COMPLETED_WITH_ONE_RETAINED_ASSERTION_MIGRATED",
+      "suites": 24,
+      "passed_before_recovery": 573,
+      "failed_before_recovery": 1,
+      "log": "SOURCE/build/line188_final_focused.log",
+      "log_sha256": "da82eff521b705ec2a7d266a8e24ea8d1480cdd9cf60e80fa4fca96279172f15",
+      "sole_failure": "line126 paid Additional Guardian entry still asserted the retired preparing route; corrected in S13.",
+      "pass_claim": "No all-broad-pass claim. The earlier24-suite candidate passed573 cases with1 obsolete retained assertion, recovered by the complete50-case line126 replay. Later current-photo binding and four retained-test migrations use their explicit final focused receipts below; overlapping runs are not added to a unique total."
+    },
+    "line126_final_recovery": {
+      "tests_passed": 50,
+      "failed": 0,
+      "skipped": 0,
+      "log": "SOURCE/build/line188_line126_retry.log",
+      "log_sha256": "b7c16cb1600862841bd6202b77ffd22c88ef2be561726d1cf8ecac6edd703571",
+      "file_lines": 676,
+      "protected_formatter": "PASS",
+      "public_source_scan_hits": 0
+    },
+    "final_owner_attachments": {
+      "status": "VERIFIED",
+      "full_analyzer": {
+        "scope": "SOURCE",
+        "issues": 0,
+        "seconds": 7.8,
+        "no_pub": true,
+        "log": "SOURCE/build/line188_analyze.log",
+        "log_sha256": "c07a50fb535a53e12a75c66dd7ecf0f068454b5599ed6f90b4a8814da3caf3b1"
+      },
+      "explicit_photo_policy": {
+        "suites": 2,
+        "tests_passed": 7,
+        "failed": 0,
+        "log": "SOURCE/build/line188_policy_photo_confirm.log",
+        "log_sha256": "2d339a8591bf75d47245af491b153a86894a668273da72d8a2e10c69179ac2a5"
+      }
+    },
+    "retained_baseline_readonly_replay": {
+      "test": "SOURCE/test/visual/oa316_seeker_baseline_capture_test.dart",
+      "test_sha256": "85e5770e62aea20e78f22146c0542741d502509591480302fd76908158127325",
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0,
+      "log": "SOURCE/build/line188_oa316_read_only.log",
+      "log_sha256": "d8d8fa66d217943ae074fd82aefffd19d3aafd3b91f99432ba785575329cef43",
+      "wrapper_sha256": "87ebe7a789c47b535530a8b2c5ea13fef8191df68dc2ee7bfd290f3d87be700a",
+      "execution": "Existing baselineTextAuditOnly=true; baselineTextAudit callback remains null; exact original test main; no capture dart-defines. Existing9 test cases and physical assertions run; screenshot/row/environment writes return early. No new raster-audit claim.",
+      "protected_outputs_verified_unchanged": 1185,
+      "protected_differences": 0,
+      "source_limit": "This baseline-only replay preceded the final current-photo binding correction; its9 original cases and unchanged1185 outputs are evidence for that test migration. Final27 source identity and later host/photo validation are recorded separately."
+    },
+    "final_host_photo_regression": {
+      "tests_passed": 26,
+      "failed": 0,
+      "host_cases": 25,
+      "local_photo_gate_cases": 1,
+      "log": "SOURCE/build/line188_final_host_photo.log",
+      "log_sha256": "0efb8c77606e35403cea99ed685934fb4d0d44e51fdd8e266ada62ebb741067e"
+    },
+    "final_retained_ci_recovery": {
+      "guardian_agreement": {
+        "tests_passed": 10,
+        "failed": 0,
+        "skipped": 0,
+        "source": "SOURCE/test/one_journey_guardian_agreement_flow_test.dart",
+        "source_sha256": "1b1a8c0bc39832ece491c65e92b5054a9abe04cc1240c65a65633fa2a4ebed90",
+        "log": "SOURCE/build/line188_guardian_agreement_focused.log",
+        "log_sha256": "24ef0e4135afd54ed6178fbcd9211629de3191a4d28a5a8648ceff4b387eebad",
+        "cross_review": "Independent scope reviewer; all original consent/stale-action/ABA/plan/privacy/network checks retained."
+      },
+      "LOCK13": {
+        "tests_passed": 17,
+        "failed": 0,
+        "skipped": 0,
+        "source": "SOURCE/test/visual/lock13_journey_tab_test.dart",
+        "source_sha256": "c20f4f6763320161289a3653e6246a1d26bc13282992d7339c2fb201ef4c3c90",
+        "log": "SOURCE/build/line188_lock13_readonly.log",
+        "log_sha256": "fe0e86b5c7483d2d26b1b8a2b5ef19a729c946090b4964e665ba47732f713343",
+        "execution": "Existing read-only audit seam, no callback/capture flags; all original cases run.",
+        "protected_related_outputs_unchanged": 355,
+        "cross_review": "Captures child independently cleared the exact final block/source/log."
+      },
+      "line93": {
+        "tests_passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "source": "SOURCE/test/visual/line93_time_rules_visual_test.dart",
+        "source_sha256": "4ab8884897472403ede92b7e832077e5ab7f18bb3869434cf4b1064c1c3ffe97",
+        "log": "SOURCE/build/line188_line93_focused.log",
+        "log_sha256": "c840d9f8c29e83d2990f664df10863ef1d0e7010967418db5b2d598e07566181",
+        "execution": "Direct original file; captures disabled by existing default; deadline/expiry/readiness assertions retained.",
+        "protected_outputs_unchanged": 1185,
+        "cross_review": "Independent scope reviewer."
+      },
+      "line104": {
+        "tests_passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "source": "SOURCE/test/visual/line104_own_photo_test.dart",
+        "source_sha256": "a484f6fa8b46670bdb6e1466f53d337fd68fbafc667cae349c89b5d470e12a86",
+        "log": "SOURCE/build/line188_line104_focused.log",
+        "log_sha256": "144576dbe9fa7908b66d48a661e8845b426c0a641d01aad3c6c9aca45c330bbc",
+        "execution": "Direct original file; capture flag false/evidenceRoot null; all current/promoted/null/Guardian/privacy assertions retained.",
+        "protected_outputs_unchanged": 1208,
+        "cross_review": "Independent scope reviewer verified exact photo bytes and host authority/local-provider gates."
+      },
+      "claim_limit": "These focused runs overlap existing retained coverage; no summed unique total or whole-CI pass is claimed here."
+    }
+  },
+  "reviewed_utc": "2026-12-04T19:46:50.459895+00:00",
+  "source_fence": {
+    "files": 27,
+    "all_source_hashes_match_root_fence": true,
+    "sha256": {
+      "README.md": "e6681c4b39e6e23c7190d0c931791bc31617d4510ea389a0b3010d0c5e33a565",
+      "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "9cbc3c84599d100fd7e403decedfb018e68a01f376c3668754e8df5f898caa20",
+      "SOURCE/lib/dev/zyra_one_journey_inside_content.dart": "26e633f722cac7f09e77e04bc5e81de0967a056b9ae13d0b59029904c9f96eb4",
+      "SOURCE/lib/dev/zyra_one_journey_inside_page.dart": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465",
+      "SOURCE/lib/dev/zyra_one_journey_inside_state.dart": "915629a8599646030143f23e7a4b1fb6a877d1b0756fc792dc952faafc1dd89c",
+      "SOURCE/lib/dev/zyra_one_journey_tab.dart": "43e2f409d7954c384c0bc91a5d5add95ad54821352bbff73fb95a37e97de5d92",
+      "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart": "8a40325517b79e20a57db625c92cbc2b4ea1ea73d1ba6a72c3ddba8d07d0b416",
+      "SOURCE/lib/models/zyra_developer_preview.dart": "17d42134511e1eba9967ecc284c9f32683591ef461f0b8b7473c6b7e32a64e3e",
+      "SOURCE/lib/state/zyra_developer_samples.dart": "7caafdcae58713189a815e720dde7e3e3bd99d9682c2d3639a722f6461fab4a7",
+      "SOURCE/lib/widgets/zyra_developer_panel.dart": "f933209eb81e91116e09b9f2d300c60361e4fb52e50f87709597b656238a003f",
+      "SOURCE/lib/widgets/zyra_developer_title.dart": "601a5237db37cb833a0ac2743a02b8753056ab8c52f400be7fa0576d72cc11b4",
+      "SOURCE/test/journey_inside_host_test.dart": "6602f8a80647c30fc36dca0197172327aff8084d82426ac65b8c4366c61cfeb3",
+      "SOURCE/test/journey_inside_state_test.dart": "ac4a81f0ac1b186aaabef7119e543a719383e71820c95f607e1456788332f9c8",
+      "SOURCE/test/one_journey_bottom_close_cue_test.dart": "f7c5dd6cbefb557b55d1d0dcf2343edea6c9fab5f7d2500bf3a2cf2ccb3bc138",
+      "SOURCE/test/one_journey_monthly_capacity_widget_test.dart": "f3e270d3eba33a83d790f8d801d19cea10740b52aa8358290d700e70a74aac10",
+      "SOURCE/test/one_journey_pull_down_routes_test.dart": "fd68e58820221763284d64eaefc958615df2eb6485952fd428704ab9705a9071",
+      "SOURCE/test/one_journey_stage_disclosure_test.dart": "d5c80aea62830755e0635c7f4febd3c9606c06836c934179bde68ffac272aa92",
+      "SOURCE/test/one_journey_theme_actions_test.dart": "0b094858a3cc12a0b7e3902b6b0acda2d3e8fd9f32ae75f72ccb9a29df35c7fe",
+      "SOURCE/test/view_request_draft_widget_test.dart": "f15744d3a39be1452b651ca567143bcba71b8abf2910e4523f944d1072647401",
+      "SOURCE/test/visual/line126_coverage_entry_routes_test.dart": "8ba17af907bbf4d1bdf6a4064932822940e67d55a4ed45ca75891f59455dfb48",
+      "SOURCE/test/visual/line188_journey_inside_capture_test.dart": "0c90edbd26d1a8014ccc9833942e43f55e1a532dfb9ecc9c276edafa35919664",
+      "SOURCE/test/zyra_developer_panel_entry_test.dart": "4f2420135cd553ebceed68fed2db8ebeb2efbb6227fff0cb5c195368accd39a1",
+      "SOURCE/test/visual/oa316_seeker_baseline_capture_test.dart": "85e5770e62aea20e78f22146c0542741d502509591480302fd76908158127325",
+      "SOURCE/test/one_journey_guardian_agreement_flow_test.dart": "1b1a8c0bc39832ece491c65e92b5054a9abe04cc1240c65a65633fa2a4ebed90",
+      "SOURCE/test/visual/line93_time_rules_visual_test.dart": "4ab8884897472403ede92b7e832077e5ab7f18bb3869434cf4b1064c1c3ffe97",
+      "SOURCE/test/visual/lock13_journey_tab_test.dart": "c20f4f6763320161289a3653e6246a1d26bc13282992d7339c2fb201ef4c3c90",
+      "SOURCE/test/visual/line104_own_photo_test.dart": "a484f6fa8b46670bdb6e1466f53d337fd68fbafc667cae349c89b5d470e12a86"
+    }
+  },
+  "public_source_review": {
+    "scanner": "fable_public_check.py",
+    "files_checked": 27,
+    "flags_reviewed": 29,
+    "unreviewed_flags": 0,
+    "classifications": {
+      "Dart_record_selectors": 26,
+      "layout_or_public_safe_inset_wording": 2,
+      "pre_existing_public_purchase_description_without_amount": 1
+    },
+    "flags": [
+      {
+        "file": "README.md",
+        "line": 102,
+        "scanner_kind": "money",
+        "reviewed_as": "Layout or public safe-inset wording; no business amount"
+      },
+      {
+        "file": "README.md",
+        "line": 107,
+        "scanner_kind": "money",
+        "reviewed_as": "Pre-existing public purchase-screen description; no amount or new commercial terms"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 351,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 354,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 469,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 470,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 507,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 575,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 576,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 577,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 2861,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 2865,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 2867,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 2868,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 3606,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 12440,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 12441,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+        "line": 557,
+        "scanner_kind": "money",
+        "reviewed_as": "Layout or public safe-inset wording; no business amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+        "line": 1751,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 888,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 894,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 903,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 909,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1026,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1027,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1038,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1039,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1048,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1049,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      }
+    ],
+    "scan_log_sha256": "079c5da3d2b4d2e7304711e19c6b2880fe11e3a48ce93447c22ae4e851ad1efc",
+    "private_business_documents_found": false,
+    "new_amounts_or_commercial_terms_found": false,
+    "credentials_or_secret_values_found": false,
+    "secret_scanner_limit": "Root reported clear precommit stdin scanning. The exact outgoing origin/main..HEAD secret scan is a root release gate after source commit; this reviewer does not claim to have run that future range."
+  },
+  "review_signature": {
+    "agent": "/root/scope_review",
+    "statement": "I reviewed the final27 frozen source paths, the four retained CI-recovery test migrations, the actual current-photo host correction and all26 final comparison pairs identified by these hashes. Focused10/17/3/2 cases and final host/photo26 cases pass; full SOURCE analyzer reports0 issues. Exact page/state/content/capture-test4 identities and all154 prior frames remain unchanged. No actionable finding remains within LOCK53 line188. Broad573/1 and all focused recoveries remain separate, non-additive claims; this is not a pixel-match, all-CI-pass or Founder-approval claim."
+  }
+}

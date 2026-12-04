@@ -1,0 +1,3771 @@
+{
+  "queue": 188,
+  "created_utc": "2026-12-04T19:03:34.733Z",
+  "authority": "DOC-ZYRA-0588 / LOCK53 / fixedV518 sj01-sj26",
+  "capture_inputs": {
+    "started_utc": "2026-12-04T19:00:56.735179+00:00",
+    "sha256": {
+      "lib/dev/zyra_one_journey_inside_page.dart": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465",
+      "lib/dev/zyra_one_journey_inside_state.dart": "915629a8599646030143f23e7a4b1fb6a877d1b0756fc792dc952faafc1dd89c",
+      "lib/dev/zyra_one_journey_inside_content.dart": "26e633f722cac7f09e77e04bc5e81de0967a056b9ae13d0b59029904c9f96eb4",
+      "test/visual/line188_journey_inside_capture_test.dart": "0c90edbd26d1a8014ccc9833942e43f55e1a532dfb9ecc9c276edafa35919664"
+    },
+    "command": "node tooling/no_git_driver.mjs flutter test --no-pub --dart-define=ZYRA_LINE188_CAPTURE=true test/visual/line188_journey_inside_capture_test.dart",
+    "normal_master_states": 26,
+    "fit_settings": 4,
+    "fit_question_frames": 104,
+    "fit_answer_review_frames": 16,
+    "fit_family_review_frames": 4,
+    "fit_conversation_frames": 4,
+    "total_expected_captures": 154,
+    "chrome_checks": "Header, options, privacy line, counter, primary footer fully inside viewport at all104maxinputframes andemptyquestionmasters",
+    "expected_focused_cases": 9,
+    "hold_fixture": "Underlying fixedV518 hold sample is stage8; written actual-stage ON HOLD caption wins over V518 hardcoded stage4 caption (QUESTIONS85).",
+    "compatibility_fixture_score": 79,
+    "source_freeze": "Root final release after protected confirmation and reader-sheet ownership checks."
+  },
+  "result": "PASS",
+  "focused_test_cases": 9,
+  "checks": "9 focused cases; 26 normal states; 26 questions at 400 characters each in 4 settings; 16 answer-review, 4 Family Review, 4 conversation fit frames",
+  "comparison_layout": "Master left, build right; exact pixels concatenated, no scaling/recolouring; visual verdict recorded separately",
+  "photos": "Existing bundled sample images; actual CircleAvatar providers decoded before capture",
+  "arabic": "Existing system GeezaPro.ttc loaded in-memory for the same appfontfamily; nofont copied",
+  "captures": [
+    {
+      "file": "screens/fit_conversation_375_cap.png",
+      "sha256": "75620f2b7ca3b4f66660572aee43db07ac55b4405e1e2b0cbc14661cbc531bcf",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_conversation_375_normal.png",
+      "sha256": "31926b2c5d0a3a669b2a78c48021cab3ed38e8d442d8db03ee5631fbc7914c7e",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_conversation_430_cap.png",
+      "sha256": "7abbc21abdef01765ad428e49f1178839b2e93caa66996d59cbe160bd142a884",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_conversation_430_normal.png",
+      "sha256": "e45939a3e404b31252e14065c4e5b49ee897d12d15bb0e90a5bc87722e9ab246",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_family_review_375_cap.png",
+      "sha256": "e41c2f568120504196f3c46d18f46839e024e2275650b28b76a5a3827134f1d4",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_family_review_375_normal.png",
+      "sha256": "9d8ecd069ab129aa15878e8876e9a4a3b9a9d395147e249eb08f05ac804eba16",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_family_review_430_cap.png",
+      "sha256": "b543525bf65ac63aab105b225c65f545ccf62db87a5345bb2e3b77486b6638c9",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_family_review_430_normal.png",
+      "sha256": "8103f3f5528dc2c0380f57002406b18782f1f9b9445d9cbe01c7e054f71fa92a",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_answer_review_375_cap.png",
+      "sha256": "d577990aa534937f7f2ec30a3b60570ea31a65292d9e2c917971618a88879735",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_answer_review_375_normal.png",
+      "sha256": "566ec130d01ace4f104b307af5740fc6ef7ddea71a7ad94f2ab67f06963cc96b",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_answer_review_430_cap.png",
+      "sha256": "86a1e228b5b60309438827f052422fe78308d0003b2070fd23a92230186ed215",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_answer_review_430_normal.png",
+      "sha256": "d9bde4a8245560386edab0642d7d0e7f85833bed7f48e9448069dcdc5acfbf3f",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question1_375_cap.png",
+      "sha256": "a86afc57a673ae1ee8eb4129a7a403ad060cabe6dba230a4d7324c05455a56d2",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question1_375_normal.png",
+      "sha256": "ac1d265be1c1ea3c7409f20949ea4f472f1673ae3841a646236d4eabad1cdd19",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question1_430_cap.png",
+      "sha256": "89cdbe6a20b9c3c0443d7b8f857266001bb3813a57a33d1c47452100b2f99efe",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question1_430_normal.png",
+      "sha256": "681e067ce74161c2cb0b6ad720f632f2dd513a60ea23cd59344a0f10fc09f5cf",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question2_375_cap.png",
+      "sha256": "773ff8921fdab83bb164fa436ea852d46a88b8fd41f46a7d5071103f52b56f78",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question2_375_normal.png",
+      "sha256": "6a1a9b8617fd82de1ada52f076c9824448fb20b7785a729581cc3e1b66da6bcc",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question2_430_cap.png",
+      "sha256": "36b5685ad6644e603a2bf07149e5cafc6e05d96d8bc21d0684edfabd3c167e62",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question2_430_normal.png",
+      "sha256": "055023dacf3a91a5fcc7db9f2ef711239860c4b5c978435843aa2bcf9365c190",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question3_375_cap.png",
+      "sha256": "2e8ab843a9db39a038a208d6598f54fe6098de671f02d3fd9e74894ee156c82b",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question3_375_normal.png",
+      "sha256": "3bb6fa24df6448908a98628db0a35f746987d71c75c062a4b437aa51748f1ec5",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question3_430_cap.png",
+      "sha256": "e88eafd80855c74b669cc87e9d7740743b6a02acbf905324d36fc73c01b9dac5",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question3_430_normal.png",
+      "sha256": "6b15f116133a4682842c70ebbfd9ae45ed51e7aed4f2a6626168c3cf9724dd90",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question4_375_cap.png",
+      "sha256": "1d7301391ffc117819f47b4d8664600dfc1e84d41fe2de4c139b6df1804bc521",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question4_375_normal.png",
+      "sha256": "00c6eedce9d881a5689f4d7e962c4b1f870a4e1065432a7c0554be2e0f193a94",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question4_430_cap.png",
+      "sha256": "024aa03b41762fcae54d4321633208b00e48f705db4b2aea3e6f4fdac34d28d3",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question4_430_normal.png",
+      "sha256": "8260463c0d1140574d0cae64442659ec408756cd828379f362f696ecabb26d32",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question5_375_cap.png",
+      "sha256": "9c581c778e17428dd0454d51cf0aa2039bfa8720d76d2da43c23e6f2df0fa54f",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question5_375_normal.png",
+      "sha256": "23e48235b1a218bab3af24d70cedaced7056e4f9519bc3c2c15d3740f6c91486",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question5_430_cap.png",
+      "sha256": "3653f5d82fd3a22eb84ce14e1cd44be0b606d73f205d203e89d36162f5fd9a62",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question5_430_normal.png",
+      "sha256": "1e8ca0ff7f53f0a90c60e1a91bbe295e5c753f5e5f6c129110d2ca7982f0b5f1",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question6_375_cap.png",
+      "sha256": "726bfca41d99f4b409d23b403162de3b57eee166fdb07916aeea640735ba0f4a",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question6_375_normal.png",
+      "sha256": "8e9a7a508c0ae69574057413b770f97f0dc9d1c2f0921d24d8773f6926ec9641",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question6_430_cap.png",
+      "sha256": "4f032a6e7559d80ba533e8af039422aa024c0377b4310e907da8adbf2f09059f",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question6_430_normal.png",
+      "sha256": "acdfe1d4fb5eb5e1f86a09eeaf91a13e3fce1838b15231ed02b3b427f8b19617",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question7_375_cap.png",
+      "sha256": "2766d990a3460c68951cc5846449bb50cfa2216dcc503682f6f972ec5f886fb3",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question7_375_normal.png",
+      "sha256": "a85cd4f602c59f9d49a55dc6f1d628c98d27e77fca9957e9b24e79400433d053",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question7_430_cap.png",
+      "sha256": "4bfb90b45c63256e8827fa6670d52295bac7af1d58599f229e1fc028e9f5841f",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question7_430_normal.png",
+      "sha256": "e95dc33a8c3cb5ec2caad796f6dd9fc4c555908e9b461c58f4136662085bb63d",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question8_375_cap.png",
+      "sha256": "92c06cca803d5d0217bbb6d373fc16bab01e57fa6e10db9ec364cceb2c1ac8f8",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question8_375_normal.png",
+      "sha256": "2766b274e1de1da041f3bfcb478d9a8f76a003de32bd73108123c671f298389b",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage4_question8_430_cap.png",
+      "sha256": "9fe9f0b6148fd9fb4cde6ecb67f07d10dde6d7e8f94800ba2c72ef9b6e269dd4",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage4_question8_430_normal.png",
+      "sha256": "c0f08e5cffc94ad90f0a3f11e6090dcad604b29044785f8cedf943f5c6450aa2",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_answer_review_375_cap.png",
+      "sha256": "b175234145665b4341a7d90bd989376f37e9bed99f6f3858018987abc806dde8",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_answer_review_375_normal.png",
+      "sha256": "b3efb797d5d63b1425891fbb8b14d5e293461b678786bc7927758b700cfcb4b9",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_answer_review_430_cap.png",
+      "sha256": "4d49ca29018b66c6ea6b90f9f4d86293921c4e06d5a5e9a70d8373bf63ee1d79",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_answer_review_430_normal.png",
+      "sha256": "4f0d6eeb7a044504cdc7baf794d62d99678265443be2d1d9b2d98b725882d1af",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question1_375_cap.png",
+      "sha256": "7eb7c9f8912c18f439d8cd1a4e50a542d093ace6770793d824374d5598547cf5",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question1_375_normal.png",
+      "sha256": "73c870d9c9176e7d36a0f60536bdc0d619007cace2fc4c9d5bd141725b9d0b7c",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question1_430_cap.png",
+      "sha256": "56dfdd52426002324e739aad887850647812dd4dcf41ce130a16a71edc234460",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question1_430_normal.png",
+      "sha256": "ef08ed7e8973da0dfe26da16e179a900270a03d58567613d99cede6b190eae51",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question2_375_cap.png",
+      "sha256": "3f6b6d1a165e13b52c6ef4ab1ce446ef769bb34d2ae12811a69509c9bdd98694",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question2_375_normal.png",
+      "sha256": "e8f4d425f9b0be5779dc38dc0a00fe4b8546def8b6209260c4ea711c0ac1ec7e",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question2_430_cap.png",
+      "sha256": "ae6243adfaafcb39a48ddad60571b1fa5db392e2d3b94143ca65ea12c6aab90c",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question2_430_normal.png",
+      "sha256": "8e92758c43063cfbf04e87e8fef47db992a0bf8fe4ded8da916fefa8e1ab040f",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question3_375_cap.png",
+      "sha256": "3ac5798758298341b467466b0096a0731c9653e3dd979d7848dcadd52947f73f",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question3_375_normal.png",
+      "sha256": "0c530a59e0235691a28a866aea6bd40d971b4ddd54ff898a28c927ed84870972",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question3_430_cap.png",
+      "sha256": "8fe7cacd8b8d2bbfadac6116404683ea13c2de61f049a498f84e7ae0f9124ba2",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question3_430_normal.png",
+      "sha256": "ae4fe89542e8fe025fc0a2cbb9f3b9290774f934148d4d7736fb2f642b4ad1e2",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question4_375_cap.png",
+      "sha256": "5785694efbc8f1440648cc0bf9d2f8611cea7478f5208173779892793e65f67e",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question4_375_normal.png",
+      "sha256": "cf7f886b12f1abc01cc1dd264002708d631c4f01622b52553a643440f568811f",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question4_430_cap.png",
+      "sha256": "b088aac98d54008974d68329afc770025306bedf260d304cf841cde1045c5173",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question4_430_normal.png",
+      "sha256": "6d5207c49e61a8c40d1050d27173a7443af91371129c3de0ee163dde21d7f7f3",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question5_375_cap.png",
+      "sha256": "409dbcd95d0383da47751f428a168ce3edead587ef4140e4ed1238f2a9bba5bc",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question5_375_normal.png",
+      "sha256": "677dea8e407a22d66b0ca71a5d7bfb2344d4025e58e1d0ad7308f5a1745980e5",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question5_430_cap.png",
+      "sha256": "61a888499d8a68c7f78aff50da1668d36ca2c112c6b437dc1d031cd396ad9c5e",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question5_430_normal.png",
+      "sha256": "c082ff714be60b969ab68f0776d22bdadc24b8c07493098620711adc3467c049",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question6_375_cap.png",
+      "sha256": "00cbe662d255b863198e43e06e9441dc2ca6f4a7bbbb4b1022fee4c5a02ea9ed",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question6_375_normal.png",
+      "sha256": "1537883d37056bf77401a0e8c7ced665304982a9f70fb066ec31e23919a2c034",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question6_430_cap.png",
+      "sha256": "e0eb0914185a739d71d2d0ce2de27c818823e5ca449662dbc469221a486d9515",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question6_430_normal.png",
+      "sha256": "263726df3846ad932be274857d41a5289460eabb944aae1b5bd5b0420c476c8a",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question7_375_cap.png",
+      "sha256": "4edc230cf890a535a1631105c78f8e8d846db53ca03ade25e3544d55294bcd8c",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question7_375_normal.png",
+      "sha256": "2bf2ad445b9c60cd843e819931157f6241767b45b89ac345297bffb4af60daa9",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage5_question7_430_cap.png",
+      "sha256": "4f0f9dba9dd9e2b9579b81ab34886c300f6e5fe63f08f927dca8214ebfbf5bfc",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage5_question7_430_normal.png",
+      "sha256": "7665942a93c49f600d4d6e4163fc42d73831b45697b84882a1dbbbc681b4440f",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_answer_review_375_cap.png",
+      "sha256": "1026859b6184e7d6dfc38565af892f3cbd73a5947983b2beeba29a9c168ea4f3",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_answer_review_375_normal.png",
+      "sha256": "1bd5d7dc0a955aba171ef70c312c938d2aed3fdf49154c6350b23742f162d1a6",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_answer_review_430_cap.png",
+      "sha256": "f4271da414aab4712cb7bb19da1ace23eed2db98ef651df7ce5fd2420c995eb6",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_answer_review_430_normal.png",
+      "sha256": "456c24bc97c00a5e8d0b14c399f8b9a622a4971a6ec3c5b5dc1d90204ec84fa5",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question1_375_cap.png",
+      "sha256": "d584381b767fe6c5c0323ed8499f500849f34f42939fab7c64aa20158ee8d8e9",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question1_375_normal.png",
+      "sha256": "55673b184de86bd85ee0542c755f430ee0a3125a484bdedc58197a270dfc51c3",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question1_430_cap.png",
+      "sha256": "e91cea9610289c2afaabd0ea18fa6dd73ed330cc566bbe9c72a779893c487cd3",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question1_430_normal.png",
+      "sha256": "290b957360b796de5309a6e4cfae7a6d593851be015eea6f1967dcdcad8613d5",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question2_375_cap.png",
+      "sha256": "3ecc324cc69df32b283104fca2f19f690e21019b356e725a586c4e27fac53b98",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question2_375_normal.png",
+      "sha256": "9f9b0cacea7fc05b04bd71274896b63627c9f0321daf0b1e68a2219c137c8eb3",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question2_430_cap.png",
+      "sha256": "6e1c6370afdd18a03628e9625db37d165db33432aedf39d29ea908a25d914725",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question2_430_normal.png",
+      "sha256": "3cdc0b9ef6a3680d958c68ddaab2401a22b388d9ae7d71488cc4f73848e13d2f",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question3_375_cap.png",
+      "sha256": "dbb4d9c79ee7b24ec1260a5d51bc546d7e081ed9fddf36b416909149c5150724",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question3_375_normal.png",
+      "sha256": "c76e10879ec8288e52c4c4bdb4f4a17eb03aeedb270f198e59f2a0b7d62aeb24",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question3_430_cap.png",
+      "sha256": "78371db9394b33e6f000279fc344644806e48687193ecd39823958011e269e53",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question3_430_normal.png",
+      "sha256": "bb477155f6440f2fc0e3900972574da56761076def9aaed70d7886e57d964e21",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question4_375_cap.png",
+      "sha256": "03076c2f1b7af55d0b20c9b74d033599f267ef008554542cdebad91d91552fc7",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question4_375_normal.png",
+      "sha256": "afd4b856a79ac632d86debd021eb33bb306a9b340695da87ccc986380219b553",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question4_430_cap.png",
+      "sha256": "1bfe3e5e7e40157d8693d444d2bc32520ad0bb439091e8480eb4421dd47aa67d",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question4_430_normal.png",
+      "sha256": "9e407fbfb388ff81d86a74e528d79f1fe4571c35c9e288f50fe51e2e20c9ce2f",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question5_375_cap.png",
+      "sha256": "3a9290078099438359398fe27264f076a73999c8463debbf7417c5b5129713b3",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question5_375_normal.png",
+      "sha256": "efdf3abc6cfc4670c277742d4b8641c307fc956880b77888b3546cb543938b2a",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question5_430_cap.png",
+      "sha256": "26703ac4ff3302cced048462e5c3d8a0e1ea2773c0359ffb649485754b0eebb7",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question5_430_normal.png",
+      "sha256": "6d745abaaed3aade6a3464b7e32e8b50d0da4b3fc006c6f6aacfbfe9b6ffe4cf",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question6_375_cap.png",
+      "sha256": "b63537042d65b353d4240207b98fdab2f0e3a296cfc3c2129eeb790dd0cc7486",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question6_375_normal.png",
+      "sha256": "d00ab27369c5c018a000a971a67b983bb7e653f8f563b35fdcf989f043eb5587",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question6_430_cap.png",
+      "sha256": "364c63a1dc5f2ac6f917bd008daf9880e62f60706d37165fa14ac9c9b63d2e52",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question6_430_normal.png",
+      "sha256": "850312f5b67f4114915b15df9e308b529ed81eda5a993c5799315a379129b49e",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question7_375_cap.png",
+      "sha256": "ebecab47964937c08e55d3d7d33e55f8c19bb9c5e97ff4cf244f760d2cff4f51",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question7_375_normal.png",
+      "sha256": "17de5611a887bb48f59874ed8292b33a63c92709686e1207ca1be9a4ca23de09",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage6_question7_430_cap.png",
+      "sha256": "b08fdeb1d0db9f64faeb878538622fb21d8b36a86804d4256387779624a4c33e",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage6_question7_430_normal.png",
+      "sha256": "0e7305c0904abce9173920825039180afb8dff5c9abc2feb35acf4535c736b18",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage7_answer_review_375_cap.png",
+      "sha256": "3bccda1e91e34bf31c75ee184ad2aaca1a7ae7ef47a54dfdf46110a1de2fe299",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage7_answer_review_375_normal.png",
+      "sha256": "0cbfe52d57254a980fa36df29c5f8d0e524675fdd14b8ae3bb55cd77625809f4",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage7_answer_review_430_cap.png",
+      "sha256": "7417a9edafaa426fae1f7a3ea2c6ac124afa91742682581fd76d455217735709",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage7_answer_review_430_normal.png",
+      "sha256": "c627f775330cd96fe924427606ba715082318d551405e43bdbe2b7e09586f996",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage7_question1_375_cap.png",
+      "sha256": "a05688e5578b21dc8b1b528552f9ae0462bdb824be8dbbe6215df3937d34e5e7",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage7_question1_375_normal.png",
+      "sha256": "99b745ac953b03736b2c42a2e6b98e101b37b3f880404f580ee4e9ddee8a4085",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage7_question1_430_cap.png",
+      "sha256": "3f54c8992424ce0fdb0a666b9b74b3b217224694fe0a577bc159879cd9e8ee03",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage7_question1_430_normal.png",
+      "sha256": "f5d0603262531fa3dc25fbe27d51bc5e6c7ca858b794e36a0a71029f7295ba4f",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage7_question2_375_cap.png",
+      "sha256": "8681d499d417d7d5a54dea47aac9873fd651d9edc1fb264e54ecbf72e4875fa9",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage7_question2_375_normal.png",
+      "sha256": "4de163e32944cdffe88afac85bd7bbf2bf6a61ec53c6d3ad2eea170b6bf76a65",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage7_question2_430_cap.png",
+      "sha256": "0871f509cbce4e825daa412aab9728f13faa7834b02675edda0e69a80bfec9a0",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage7_question2_430_normal.png",
+      "sha256": "7c853886d6a01ff35e4b5bc440241b195f2fd5358bb2225ca3a2b21cebf9451a",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage7_question3_375_cap.png",
+      "sha256": "4aa7a4c589524a04488aa350774d606c3dc5f754bc053ad0dab0431165416aa2",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage7_question3_375_normal.png",
+      "sha256": "df5a851f606410051bd75faf8a6b7c3099a143b6f5f80e6e5af9915d7a86479c",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage7_question3_430_cap.png",
+      "sha256": "3cdecabf4ac22075b18b4f193f919ee0aa3d13d34c14759cba2266c863f4ec87",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage7_question3_430_normal.png",
+      "sha256": "1283fc8bcebe4b48633556a2c6e3486ae5715245d2c95e9f5ae6fef9c8df5466",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage7_question4_375_cap.png",
+      "sha256": "5a8e6d7be85350fdf53cf6f244d011635cbef506792059769631bdcb6c6c36cd",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage7_question4_375_normal.png",
+      "sha256": "06c1b9d8d57f6209bfb52910e421e6d82db4f62c4551c8061d9417309ae92c42",
+      "png_size": [
+        1125,
+        2001
+      ],
+      "logical_size": [
+        375,
+        667
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/fit_stage7_question4_430_cap.png",
+      "sha256": "312b0af4941b8e11a2375b60634cbe7ac80112b04f63445565da400e4f88c8d6",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1.3529411764705883
+    },
+    {
+      "file": "screens/fit_stage7_question4_430_normal.png",
+      "sha256": "bf0da980be95a0d7c1b4923cd1f5e025e11434b4e175e2f6c39c0a4d53099404",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj01_salam__begin.png",
+      "sha256": "1cbd1fc517a08a12f6744f54b3027f0fc43fdfc68b5fd5795d210d03c41a1b19",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj02_salam__waiting.png",
+      "sha256": "8a9210b1a1fe16d25b96710689ee66541e41a96b7435117ad0f7fbcbccd3c0ca",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj03_salam__exchanged.png",
+      "sha256": "03d5e078bca0c3444bd29b0c9534eec968d618159377fcad29b143482315be6c",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj04_compatibility__choose.png",
+      "sha256": "f90f0159854d13b36eb6066e826cf56cbc96627b93561055e48aad08e7d5a1db",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj05_compatibility__revealed.png",
+      "sha256": "145c2e0099b5d4e6970dda18481a35b38ed82b5af59694d8b43863507cb4a2fd",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj06_bio__share.png",
+      "sha256": "3aab68d1101a05d81a30dc1894f05631f624e51a9f4a3e59a3fc3ec2fb0c4228",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj07_bio__open.png",
+      "sha256": "8c0b1b560336aa1c6985e00655885fad922399ca7a37b84281c069db821c5818",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj08_meet__send_salam.png",
+      "sha256": "0c3f2a8f2c8219847667ddb1ad5dbdbe70aa9b29e3b078d755ca094cc497234f",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj09_meet__salam_back.png",
+      "sha256": "05448633b6d4a582fe80b8f1b3d283ed90c1f4e50e6970bf6eb92e13c7930395",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj10_faith__intro.png",
+      "sha256": "cbadf65c98bda3d09ad91fd676bdda7b4da7ad4fedf9b45826d848fa3496eb95",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj11_faith__question.png",
+      "sha256": "36fec2a1562eeaf567a7c69386f0e97c44eb425088dc431b27b1b88946109a03",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj12_faith__review_answers.png",
+      "sha256": "954b6ac05921b9d9a5c25424656e242a4bebf60b2f5907d10842c111122b892d",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj13_faith__sealed.png",
+      "sha256": "5e21ab4a1bc3864500ed200277821d64235a4b05c9b24141981c98f16626e605",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj14_faith__opened.png",
+      "sha256": "56f76c54554197f00790f946d6505a74e7bbdc73bd462c657cd79fbc778c85cf",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj15_family_review.png",
+      "sha256": "8103f3f5528dc2c0380f57002406b18782f1f9b9445d9cbe01c7e054f71fa92a",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj16_family_review__paused.png",
+      "sha256": "893ad56484bd5325ebd776da0946b93022f62b5335910eb06f3a55d018d14a07",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj17_family_review__done.png",
+      "sha256": "06a35a3a9c83c0a65de390608a98c4a1451993abe0c1a8928afd6fea1387c532",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj18_family_compatibility__intro.png",
+      "sha256": "eb742d446f27ae91bccd4f931c080c998c891a01d11162c718038702eba0cde2",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj19_family_compatibility__question.png",
+      "sha256": "883bf225288f891499f8ff221f63f512114ac4521eaffc061945af15ab407efa",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj20_family_compatibility__sealed.png",
+      "sha256": "6859c04c720d2313d73fa4258530fa23596e4d4e6ff6d5cb016a29d5af70bef6",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj21_family_compatibility__families_answers.png",
+      "sha256": "6b53b8e0e86d0fbf0c3e0edeeaf08f9d45c52bde52f1046e76eaa6f228fe7f52",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj22_open_conversation__empty.png",
+      "sha256": "6488d14e030d8aca958a35fc454a9f58e2c161acd868bdb3663d44b7e9fc4282",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj23_open_conversation.png",
+      "sha256": "e45939a3e404b31252e14065c4e5b49ee897d12d15bb0e90a5bc87722e9ab246",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj24_open_conversation__who_can_read.png",
+      "sha256": "df521b120626611f98a2a1b6db7c3a75801cda90b67fc8b639a0e9f568ce1e7f",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj25_hold__your_main_guardian.png",
+      "sha256": "ab97ec5edb0fc664c5c58b4e875ea48c361322ef52477053023a1d16eba8835a",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    },
+    {
+      "file": "screens/sj26_hold__her_main_guardian.png",
+      "sha256": "70dba1aca136374ae31bd457074c24dfa01ce0f1c2b509f60bcac6d9e72b214c",
+      "png_size": [
+        1290,
+        2796
+      ],
+      "logical_size": [
+        430,
+        932
+      ],
+      "dpr": 3,
+      "text_scale": 1
+    }
+  ],
+  "audits": [
+    {
+      "file": "audit/fit_conversation_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "b540ea55e1f1eba342dc88c4a868e2336f764e9e51907b03b7fbecb12f8161d2",
+      "runs": 11,
+      "painted_pixels": 15619,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_conversation_375_normal_375_667_1.0.json",
+      "sha256": "e5d1d972df066bcd75510ff96716fae503b286c3274fb948e173554cbf430e15",
+      "runs": 12,
+      "painted_pixels": 12781,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_conversation_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "85967ce0cad9c10c850fe9b5f865641d468b5c1dae012e9c7ff49479319c43cd",
+      "runs": 12,
+      "painted_pixels": 21389,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_conversation_430_normal_430_932_1.0.json",
+      "sha256": "2dfd345e07809b4fd6406fbc1e9aa11adb50b3b262265ca4350b55a42903938f",
+      "runs": 12,
+      "painted_pixels": 12781,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_family_review_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "15f4e2712c58ddbae9acaf681f72fcbf5fd620e321196bbe6f0082ff36faa778",
+      "runs": 10,
+      "painted_pixels": 14727,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_family_review_375_normal_375_667_1.0.json",
+      "sha256": "fd74ce53d2f0b18fac1a78be33060d08a0c024e8e9dc2764c6f37b91b8be137b",
+      "runs": 14,
+      "painted_pixels": 11966,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_family_review_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "2a586423240aed2c42afcb41eb7f8f3e7c08a324076142b2717aa9d4982feeb5",
+      "runs": 15,
+      "painted_pixels": 21706,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_family_review_430_normal_430_932_1.0.json",
+      "sha256": "a8e348ef67efdd517c0a053f3f7683e67add0a45c260193514849e36f0e579cb",
+      "runs": 15,
+      "painted_pixels": 12949,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_answer_review_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "2e27252d3ad31b51db5e9a64e9d83d65f0b05cfb1aa80076b99cbc69d6934159",
+      "runs": 16,
+      "painted_pixels": 19072,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_answer_review_375_normal_375_667_1.0.json",
+      "sha256": "c7563b7e54d3c33b033ec86166f367c2a2a9ef0791af5c6b9e979ce793e06b43",
+      "runs": 24,
+      "painted_pixels": 18173,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_answer_review_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "bd5c91f169590fb06a8384b944d76b0173d902dc93691c328dbb12c81626bafe",
+      "runs": 28,
+      "painted_pixels": 33333,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_answer_review_430_normal_430_932_1.0.json",
+      "sha256": "a4f2c2176c1d5ab8802dc77eaa861314a53b4e57ab0cf7cefc10ddac80d8726d",
+      "runs": 28,
+      "painted_pixels": 23376,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question1_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "b7b76486142da859cf80c0dad456ebddd29397835cf88ef0a58d746ec0406814",
+      "runs": 7,
+      "painted_pixels": 22862,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question1_375_normal_375_667_1.0.json",
+      "sha256": "9f2d4254b07d57857bc8e494c718c3bc29a39276188b0ad55330dd7daf3a2c4a",
+      "runs": 7,
+      "painted_pixels": 21631,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question1_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "4b88060d902b75e95347bbcbf8e4569ded3ec1bae6878e32e799ebd9e96e4836",
+      "runs": 7,
+      "painted_pixels": 39348,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question1_430_normal_430_932_1.0.json",
+      "sha256": "01f2103cb268e1bfa647c6bbd21c2b8b107b305a435bbe09932f650bf4876c9b",
+      "runs": 7,
+      "painted_pixels": 25623,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question2_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "13933973e37fd8991d1aa96b57af892c6c3d358bb7ab1286e22dcb34420e3038",
+      "runs": 7,
+      "painted_pixels": 23083,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question2_375_normal_375_667_1.0.json",
+      "sha256": "9b497c2a3d6ede2b7e8e58f5f9295f6d9a0d33c6366f829f67d53a1ec8f8f5c9",
+      "runs": 7,
+      "painted_pixels": 23027,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question2_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "f2f3e9a7e648447272ce7cc4359c19f3a2f2fdf2505955ead98cee664f344519",
+      "runs": 7,
+      "painted_pixels": 39297,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question2_430_normal_430_932_1.0.json",
+      "sha256": "2b726bf076a587caa97cca111bfd0fd449102307371db2c966b9ce41b3cf0ce1",
+      "runs": 7,
+      "painted_pixels": 26874,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question3_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "336ac456fa90a0f2a28802abb97ac2a0c4ddac86462e1b0bffcf45ec5dad93ca",
+      "runs": 7,
+      "painted_pixels": 21647,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question3_375_normal_375_667_1.0.json",
+      "sha256": "4a637b86f8e5efc922d2a6d290414988a5137be8c972b17f044973539f25d8c2",
+      "runs": 7,
+      "painted_pixels": 22463,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question3_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "7f4b15aeb5280acf50d1e9dfd6666bcb665536b34261895605e2ca20c4e37ee3",
+      "runs": 7,
+      "painted_pixels": 37979,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question3_430_normal_430_932_1.0.json",
+      "sha256": "b34fb85edc80eeffcd845a54240067be4a3f879bcb2ec46dd16833b474c5eaf7",
+      "runs": 7,
+      "painted_pixels": 24832,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question4_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "779274367c43cc7db541c402bdae1a02e6dce64a79986d9c2940ed6e30e5e673",
+      "runs": 7,
+      "painted_pixels": 22277,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question4_375_normal_375_667_1.0.json",
+      "sha256": "4a4d2b93d93072b888b7dac6b252161f897debfffb6316589d922a773e9aaaba",
+      "runs": 7,
+      "painted_pixels": 22440,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question4_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "a65c3de42550ea82855f61488e00f9cf25c51e6310c65bb2b530370b61f315ec",
+      "runs": 7,
+      "painted_pixels": 38387,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question4_430_normal_430_932_1.0.json",
+      "sha256": "28af8838a18f3dc1e89d2120e182780076c7e23348d7c9a15f1fdff6812f6746",
+      "runs": 7,
+      "painted_pixels": 26380,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question5_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "f2c40359ded62059254df18c53a4cf2db04c34193f48abee910d1f99aac685d8",
+      "runs": 7,
+      "painted_pixels": 21868,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question5_375_normal_375_667_1.0.json",
+      "sha256": "e03ca78f974c2623f82f6191767e53eadab345b6490cb4ac220033de0687be5f",
+      "runs": 7,
+      "painted_pixels": 22171,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question5_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "9cbb054b1d10ccc2270262ebe6151eba66c1fa3e6634b2316e879451cc85f679",
+      "runs": 7,
+      "painted_pixels": 40094,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question5_430_normal_430_932_1.0.json",
+      "sha256": "110e2eff526673356d6f832f4443661f4bb8348cce3a16704d0aaee395e402d8",
+      "runs": 7,
+      "painted_pixels": 26079,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question6_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "cbf4943288755643c92026527044d42587b0c0db33260b5e5df5bd2d3668e79a",
+      "runs": 7,
+      "painted_pixels": 21764,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question6_375_normal_375_667_1.0.json",
+      "sha256": "f2d6140ec17139c46113e272ae06f1464f5e6873009997784cbdc3179628302a",
+      "runs": 7,
+      "painted_pixels": 22494,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question6_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "ee40930e3d9c484fcc297724decf343c1877bebb3c2e40e086a76c1667f22e9d",
+      "runs": 7,
+      "painted_pixels": 38098,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question6_430_normal_430_932_1.0.json",
+      "sha256": "7d54b07c38ab0005b07dd85e3a0b1bb9d5fa4c4f86ceb17e0086e88e89b6f5fa",
+      "runs": 7,
+      "painted_pixels": 24894,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question7_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "75c7915f55f35ab9a4e013ca14ae39065caee92db108b6c9d7b4a7d582d367b9",
+      "runs": 7,
+      "painted_pixels": 21963,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question7_375_normal_375_667_1.0.json",
+      "sha256": "ab8a32da298922f5336fee1a1a188b05781366d6ccff43fb180c2c475829a2d9",
+      "runs": 7,
+      "painted_pixels": 22651,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question7_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "0202f2727b955e7a9833c476d4e598a15dd12a5c8d52182c0eeb3db93cbaec03",
+      "runs": 7,
+      "painted_pixels": 38355,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question7_430_normal_430_932_1.0.json",
+      "sha256": "99bcc84319f19c404c451991863c3886db70e71f9030dce5d30446bf5a304b10",
+      "runs": 7,
+      "painted_pixels": 25031,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question8_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "7a9afa3e806c22cd6bf991900fb0b49a2cc8cd8919f468453df74a159a923c2e",
+      "runs": 7,
+      "painted_pixels": 22158,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question8_375_normal_375_667_1.0.json",
+      "sha256": "82e351b79b8be5bd7c7b9a1a9499f061d4a740fe0d6f5169dfe685655ef6b375",
+      "runs": 7,
+      "painted_pixels": 22824,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question8_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "8b2f7b7ee498814b7e3eb57fe3d07a1a1bc6c1bf9f3b6cb35c62ac972a304e3d",
+      "runs": 7,
+      "painted_pixels": 38553,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage4_question8_430_normal_430_932_1.0.json",
+      "sha256": "cf8542b52d7123f509c6344a85e566229c88c3e174f63cf88ca6db3825dcc2e1",
+      "runs": 7,
+      "painted_pixels": 25134,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_answer_review_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "717e6abdb474bd0604f774cb521f421075e5c366b5b9c50a47437bb656e0cdf2",
+      "runs": 16,
+      "painted_pixels": 20698,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_answer_review_375_normal_375_667_1.0.json",
+      "sha256": "e11ad7ce81e065b3e8a0db0bae8d874ad78f7ee6c0e087b9d1d75958b6ea7a52",
+      "runs": 24,
+      "painted_pixels": 18788,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_answer_review_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "a6a601cb77ca4d609822348ce2597a3b5f6c39ce2e5a19f9d2f24d8eb26aa97d",
+      "runs": 25,
+      "painted_pixels": 30621,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_answer_review_430_normal_430_932_1.0.json",
+      "sha256": "578f6e4f69d457903334a3287e29a672237f365d4e414d9d2f1fad1cad4baada",
+      "runs": 25,
+      "painted_pixels": 21331,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question1_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "5ff5140056f00e7fb0f8eea79fac8a85f3b511fab41a8622c34b9a356664f238",
+      "runs": 7,
+      "painted_pixels": 21931,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question1_375_normal_375_667_1.0.json",
+      "sha256": "8ed11d6cf8d5197aecf2100b57a752d984b77ee3500015dcda3df7f4993ff01f",
+      "runs": 7,
+      "painted_pixels": 22144,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question1_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "a50d8ebb01b306f465ce76c5eaa24fc4266f0ac33ebb533da5737c21222ea9e9",
+      "runs": 7,
+      "painted_pixels": 38073,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question1_430_normal_430_932_1.0.json",
+      "sha256": "2a1cb573e3e83d5aa436acf2ff1dbfe8e45702ee35a62406aea42ba4fdd2f04a",
+      "runs": 7,
+      "painted_pixels": 26175,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question2_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "7c3e6a27718799d6a1a6bfa5bfe47cc7abdd07922b1532877ba61c4b63a342d1",
+      "runs": 7,
+      "painted_pixels": 22138,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question2_375_normal_375_667_1.0.json",
+      "sha256": "b4e863be1392288cd937a42fef550d9b8655f7c3e2591c5dd631dde6598c58b1",
+      "runs": 7,
+      "painted_pixels": 22741,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question2_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "06087d6bd6840893d9d5cf2b7076210c447cb94bc1b8316d9ad6ef6e31893985",
+      "runs": 7,
+      "painted_pixels": 38478,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question2_430_normal_430_932_1.0.json",
+      "sha256": "1d32aad69a80fbdecf705f940eaaac014849a31b95cccf10b1cca58591135966",
+      "runs": 7,
+      "painted_pixels": 25156,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question3_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "fbaadfad2f70fbcbf547adea6508caed8d64acc8c97875f7d0db458c7cfbb899",
+      "runs": 7,
+      "painted_pixels": 21766,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question3_375_normal_375_667_1.0.json",
+      "sha256": "0e13f0e8a057ba2bc0a5d90e2192165785b7fdbf5a30ab98ea8e9374524632b4",
+      "runs": 7,
+      "painted_pixels": 21954,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question3_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "f605900b4061134a87cb2868ed9b40844c2f52f66624be7bb3813fd166fe9a3c",
+      "runs": 7,
+      "painted_pixels": 39823,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question3_430_normal_430_932_1.0.json",
+      "sha256": "4f8d2d6b7032448a5fb43518884c071718489134f50a8b35e1b476739243d8aa",
+      "runs": 7,
+      "painted_pixels": 27282,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question4_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "8b89478de01a0f70a5e9405fb5f9befe3f5b09917d53d1796275f947f23fc05d",
+      "runs": 7,
+      "painted_pixels": 23507,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question4_375_normal_375_667_1.0.json",
+      "sha256": "b2121adf368e7f82d2bdc75119fb60fc4733323397e6ecd286456c3046867b24",
+      "runs": 7,
+      "painted_pixels": 23220,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question4_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "dc24fc43bdeb302605455d72b376752a2a18294eff4df4159077ed3b4d18cc2b",
+      "runs": 7,
+      "painted_pixels": 39656,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question4_430_normal_430_932_1.0.json",
+      "sha256": "356953de9baa5714aee07b67cd09e805a5df5b4a99fe646cd66d51ca8480e739",
+      "runs": 7,
+      "painted_pixels": 27135,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question5_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "ae5ce098ffb39a3b827c47a354651278afef2065302f714266a5752d83a35ee3",
+      "runs": 7,
+      "painted_pixels": 20634,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question5_375_normal_375_667_1.0.json",
+      "sha256": "f66ce58a152a93a4b1fa0b2c197295af6f8cce873c402837e225f64bdfd60503",
+      "runs": 7,
+      "painted_pixels": 22705,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question5_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "21bbfdc344b656fef04393ce1c1aec5f891594865dc35de4a88315fa10700bb8",
+      "runs": 7,
+      "painted_pixels": 38731,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question5_430_normal_430_932_1.0.json",
+      "sha256": "1f162d939c201406d24d965e786a4b333858076f0c8f48c21c1b52496e860088",
+      "runs": 7,
+      "painted_pixels": 26539,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question6_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "b506cdb8bddaadfa9f5854c67c37110eedd9988a798934e0f2a0839f21616642",
+      "runs": 7,
+      "painted_pixels": 22608,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question6_375_normal_375_667_1.0.json",
+      "sha256": "4b1b0d27e08c07cc45e4a52b804ec1edc504dba16dae31a757ccace2053a8b33",
+      "runs": 7,
+      "painted_pixels": 22558,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question6_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "7d1cb514e5af93b3ee2fd90c0d7e1555a08b461d8bb2ecbb12c4118b3393f7df",
+      "runs": 7,
+      "painted_pixels": 38435,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question6_430_normal_430_932_1.0.json",
+      "sha256": "99fb02a1c491d09e00b7ce919846ef1d78fa78fe07e2e3d5b9e257c331c41cd3",
+      "runs": 7,
+      "painted_pixels": 27748,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question7_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "13e5ad0d5691cc0091893e5af75179e134ddafff99c69298fb23875265aebb47",
+      "runs": 7,
+      "painted_pixels": 22433,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question7_375_normal_375_667_1.0.json",
+      "sha256": "af2f033ed8f199542721072a472c9b88d18c827e475915ee83d49d0a862a7c8d",
+      "runs": 7,
+      "painted_pixels": 22301,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question7_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "cc55f51f63d2a050c7e31e6999289022805370f3edc661962a75d7cb0d721e5f",
+      "runs": 7,
+      "painted_pixels": 40437,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage5_question7_430_normal_430_932_1.0.json",
+      "sha256": "ae3cff44f84a5792cf7a420cec10f7e6ab744730c39a0da980211c80e9e3e834",
+      "runs": 7,
+      "painted_pixels": 27609,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_answer_review_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "b37d228e9db91c279ac25b9efc797688bb7d1e3c589d0b83348d9794d837e081",
+      "runs": 16,
+      "painted_pixels": 18892,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_answer_review_375_normal_375_667_1.0.json",
+      "sha256": "4f214f40258a1f1111e250024900ead19fd6c529dc1076988da5aa628a0a6011",
+      "runs": 24,
+      "painted_pixels": 18091,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_answer_review_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "4f37d7f360586fff071b6740f43de2c004506f77f9bc0f0b095564827361b97f",
+      "runs": 25,
+      "painted_pixels": 30596,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_answer_review_430_normal_430_932_1.0.json",
+      "sha256": "aafaf14cacc2046b1a44b6ea7d277c7dd9e3ba3d201f0c8b4248ee0628b83a9a",
+      "runs": 25,
+      "painted_pixels": 21308,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question1_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "63e46a034eec3e7f2e4e096f77712d198e0a4d964ef5cc67dcaf9e71712f53fd",
+      "runs": 7,
+      "painted_pixels": 21981,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question1_375_normal_375_667_1.0.json",
+      "sha256": "ca60202e50f0641b7132e3d36faa0b7ed7f9ea6dc71fc0c6d5cb77733c7d2a38",
+      "runs": 7,
+      "painted_pixels": 22246,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question1_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "052df4d5a3cf173dcc211f016625dee1bd382f34025eb9ad67ab7a0796f63c25",
+      "runs": 7,
+      "painted_pixels": 40152,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question1_430_normal_430_932_1.0.json",
+      "sha256": "1c25b3b60a4d261eae8778dfb5c3930b67243413e04a87499408f1536897617b",
+      "runs": 7,
+      "painted_pixels": 26144,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question2_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "2d6a90f341c5487facc3e5fd0486c9e5f650476f55058be4a568fc28b73b32a9",
+      "runs": 7,
+      "painted_pixels": 23876,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question2_375_normal_375_667_1.0.json",
+      "sha256": "a057e3c8238efb9a09a3afaf45206c2af82750bd29681c5664fdc3d1f18fcc8a",
+      "runs": 7,
+      "painted_pixels": 23404,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question2_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "f650781b9565053e3672b347fd9bbacd8a4fd1fc4617a1422f6949bde7fc523d",
+      "runs": 7,
+      "painted_pixels": 39997,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question2_430_normal_430_932_1.0.json",
+      "sha256": "a882da79d3fbeddd35bfdf8ccef038743605a5e9f3ee24878799aeee06b646ea",
+      "runs": 7,
+      "painted_pixels": 27362,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question3_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "37a7e7a563b29ed484917d571c75c13425372dd79a01ecbf87e41dcf0e5f2fdd",
+      "runs": 7,
+      "painted_pixels": 22938,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question3_375_normal_375_667_1.0.json",
+      "sha256": "dbcfcee96f71c2236ab8f3e0c31e16f0ee366ae8558d9b8c173e4d3f4f72ed99",
+      "runs": 7,
+      "painted_pixels": 21693,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question3_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "d86ac6e9bc440a34223410f02762cb1cb6d12b4d2e9ce84891903c95529a5121",
+      "runs": 7,
+      "painted_pixels": 39296,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question3_430_normal_430_932_1.0.json",
+      "sha256": "ab5dfa36c71640f7f371f87aa4a254509ce3458cc8e138981437438ec04c30c9",
+      "runs": 7,
+      "painted_pixels": 25621,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question4_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "e38067f23678df883f690219baaf85c64f894472123a0bb9eeef63ca1645c4c9",
+      "runs": 7,
+      "painted_pixels": 22794,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question4_375_normal_375_667_1.0.json",
+      "sha256": "26145fac6abf7324b52bba1c9bd18650fc1edaa53a1f39caca3091126620dbcc",
+      "runs": 7,
+      "painted_pixels": 21696,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question4_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "f0515ef73334585b0f8b9c3fb71d722298d8fb8293519df8d11b3fe276a846ab",
+      "runs": 7,
+      "painted_pixels": 39110,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question4_430_normal_430_932_1.0.json",
+      "sha256": "eb70efa86be124028ec00cff425e451683a09d0b0ea9abb3b0004e2d3b0231c6",
+      "runs": 7,
+      "painted_pixels": 25545,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question5_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "e41ad024ca04ab1ca677619dc41894161d3a0a28bcd52a5a86eb0730bacc7a52",
+      "runs": 7,
+      "painted_pixels": 23800,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question5_375_normal_375_667_1.0.json",
+      "sha256": "f1a862bf8950d4f4f7b8c3c2b632a89ebd05259745e51b6119175a858e4c7063",
+      "runs": 7,
+      "painted_pixels": 23333,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question5_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "acb785952ae6ed6cf9952637fc6572cd25ad5c0211e76fe25605728318226bb0",
+      "runs": 7,
+      "painted_pixels": 39522,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question5_430_normal_430_932_1.0.json",
+      "sha256": "0c7b510fc563b980c9d52e67c9f4b014f2739a4a7fc6704a4195971a21892a10",
+      "runs": 7,
+      "painted_pixels": 28536,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question6_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "bc932b9150c27ecb4c340adc5b8ba1e0e4bad9611415c5e4a4da3273e7de2bfb",
+      "runs": 7,
+      "painted_pixels": 21488,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question6_375_normal_375_667_1.0.json",
+      "sha256": "a272eca96c8fa3866f8fc64bd843fa4b7834a02e0f1696b5b029fe87b8caa43f",
+      "runs": 7,
+      "painted_pixels": 22013,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question6_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "4251510a4f18ad768bf6ebcd3f5e79c46355cb2ee0438da4da435d030b0493c8",
+      "runs": 7,
+      "painted_pixels": 39830,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question6_430_normal_430_932_1.0.json",
+      "sha256": "00170f4a7fe50d6d510b6b34725ad405f91b56755bbbab8e0895c2bf803a0dce",
+      "runs": 7,
+      "painted_pixels": 25956,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question7_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "ed8846a8c2ea587f27e29c279b5a320fec7189ad56a3fa6966d19435ad9d7829",
+      "runs": 7,
+      "painted_pixels": 23282,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question7_375_normal_375_667_1.0.json",
+      "sha256": "b75581d418fd43ea13fb5ccbf12359865f94f3d28f295607a86e1b3172162d9d",
+      "runs": 7,
+      "painted_pixels": 21993,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question7_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "78baae8bc9202b07b58d4065cd67edb8f7c8f371cbb4b0a7f6d8bec70a0c3d10",
+      "runs": 7,
+      "painted_pixels": 39760,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage6_question7_430_normal_430_932_1.0.json",
+      "sha256": "9fb7c805d5a50c17f1e739753a9cb36e707d1e8b56c804e12cafc1240d24bb77",
+      "runs": 7,
+      "painted_pixels": 25838,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_answer_review_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "89b6d93b4f57f33ee9b1e23520d6821e43b3c1b258d48d05c7122b2f67bc35a7",
+      "runs": 16,
+      "painted_pixels": 20312,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_answer_review_375_normal_375_667_1.0.json",
+      "sha256": "f0fee8f46bb073003af494bc08f7b33475bbb478a37753d46cbb4deca1e6ad53",
+      "runs": 16,
+      "painted_pixels": 14351,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_answer_review_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "e14633fc37c83a3290002c8c39c940706c6bf48ebb928b34bf5a4ab468931733",
+      "runs": 16,
+      "painted_pixels": 23166,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_answer_review_430_normal_430_932_1.0.json",
+      "sha256": "d71095ab55eade50a9b7393ace8c7a6e89a60ae6e35c721d7881e9d1ce3e0afe",
+      "runs": 16,
+      "painted_pixels": 15582,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question1_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "fa0aa69aae743a98ba64ae7f9257659f4014a3ca1825bc0ac4088634d06e1e74",
+      "runs": 7,
+      "painted_pixels": 21914,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question1_375_normal_375_667_1.0.json",
+      "sha256": "96e8e7743c58e283ca3272c6582295abc8d9c893ee7728c7e1f383e9dff095bf",
+      "runs": 7,
+      "painted_pixels": 22752,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question1_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "694928ddd4130f08c61275940c387c070a912eb562a614c450165df42ba3c295",
+      "runs": 7,
+      "painted_pixels": 38169,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question1_430_normal_430_932_1.0.json",
+      "sha256": "64163be54ff9e0594555677baeed761d032b854fcbd9bffb2fa8fb42341ef837",
+      "runs": 7,
+      "painted_pixels": 23543,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question2_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "890de939bfe7f86d6d80ead162407dd4752b89f76f96bd755918c2bb1127ce23",
+      "runs": 7,
+      "painted_pixels": 22642,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question2_375_normal_375_667_1.0.json",
+      "sha256": "82351cd23f6747cb9174a56f62cf71b90c2980d9e9af1d2cebd6a032252a02bd",
+      "runs": 7,
+      "painted_pixels": 23147,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question2_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "65d4531dda4a71fe0cbdf82b407bfc3f747736268e970ec2cd95914976be36f3",
+      "runs": 7,
+      "painted_pixels": 39069,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question2_430_normal_430_932_1.0.json",
+      "sha256": "061df6d74b88073b31dd2c845cafc2463151870ebad191620d61fd8ad9df59da",
+      "runs": 7,
+      "painted_pixels": 25478,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question3_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "7353509319ea8fdaafe1ab5ba0a9e5febe1a72f5728e7edcd06725ee3e7c6cc2",
+      "runs": 7,
+      "painted_pixels": 22857,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question3_375_normal_375_667_1.0.json",
+      "sha256": "ac68459bdeb62850fec24fc8190532f56ca4034885830fcb6ca4ec2730f70c5b",
+      "runs": 7,
+      "painted_pixels": 23248,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question3_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "dcf51451360285f5a57d6a7168b3f765cf35ef03649ad72d2379d32bbdb6ff44",
+      "runs": 7,
+      "painted_pixels": 39218,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question3_430_normal_430_932_1.0.json",
+      "sha256": "6adfebf46ec871736a3b972764497b2d32093a8ac10b3aa0190bafb288b08bb4",
+      "runs": 7,
+      "painted_pixels": 25561,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question4_375_cap_375_667_1.3529411764705883.json",
+      "sha256": "fc3bf5aad2e4f4369d63a9963fef548f6bd35e0d2300b4a3363849a785bc71e0",
+      "runs": 7,
+      "painted_pixels": 22827,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question4_375_normal_375_667_1.0.json",
+      "sha256": "b2121adf368e7f82d2bdc75119fb60fc4733323397e6ecd286456c3046867b24",
+      "runs": 7,
+      "painted_pixels": 23220,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question4_430_cap_430_932_1.3529411764705883.json",
+      "sha256": "0fd847624439c9ff817a2a741fe7901d74bc1385abc0a57b46dd33311aca1259",
+      "runs": 7,
+      "painted_pixels": 39288,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/fit_stage7_question4_430_normal_430_932_1.0.json",
+      "sha256": "a02bb59449994f955b0621bd19130bb904096cd1ceb721b6bef043169c6decac",
+      "runs": 7,
+      "painted_pixels": 25570,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj01_salam__begin_430_932_1.0.json",
+      "sha256": "7d7f1e088341972ae303bbd06fd43c541ba86760975652e76e47ddeb35f2d541",
+      "runs": 9,
+      "painted_pixels": 12012,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj02_salam__waiting_430_932_1.0.json",
+      "sha256": "d37f1e719ee1af65d4ffd90a20f9839c5e1c9f5a61066b4e24a383037c1ba813",
+      "runs": 12,
+      "painted_pixels": 11863,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj03_salam__exchanged_430_932_1.0.json",
+      "sha256": "761fcca68807c735be6cd7de98f316b48df43e47125c05d7a5cea5ea4bfa5ecb",
+      "runs": 15,
+      "painted_pixels": 16017,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj04_compatibility__choose_430_932_1.0.json",
+      "sha256": "6c631b6b1b5b710a4ddaa99e751111ad625fafc691067dd4ebcf067e9b7d5b67",
+      "runs": 11,
+      "painted_pixels": 11844,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj05_compatibility__revealed_430_932_1.0.json",
+      "sha256": "61d17a9f25e8f6f00f72de0552e8a7cb3d8768f68e65d4cb43ec1caf823b2b7e",
+      "runs": 16,
+      "painted_pixels": 10199,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj06_bio__share_430_932_1.0.json",
+      "sha256": "a7d2ac5f2155114648171a5b282e61aad9d9b155ed74b0ebca66a88769cf1f27",
+      "runs": 12,
+      "painted_pixels": 12084,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj07_bio__open_430_932_1.0.json",
+      "sha256": "25c2244c72ff3644b0fdeb851022f30bb8b1bb57f095be4a45b746fb6461e70d",
+      "runs": 12,
+      "painted_pixels": 18350,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj08_meet__send_salam_430_932_1.0.json",
+      "sha256": "547f85db45e709e498f8be0b81dd0ad332db7665641e5d8c00f7af7488be339d",
+      "runs": 26,
+      "painted_pixels": 16511,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj09_meet__salam_back_430_932_1.0.json",
+      "sha256": "0deb745b3b74b69f1238ee3dd63a76d66d8922197ef2c385f951cafea643ff6b",
+      "runs": 29,
+      "painted_pixels": 16580,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj10_faith__intro_430_932_1.0.json",
+      "sha256": "2b49f9e621ac7e1e257cbe55b42b97d3f3debbc6bacfc2b743d5ec9f18b43b2a",
+      "runs": 11,
+      "painted_pixels": 13217,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj11_faith__question_430_932_1.0.json",
+      "sha256": "6ef99aa1794771bd787697df732a6ab0989fd602fe49a78bf1dce4199c0475dc",
+      "runs": 7,
+      "painted_pixels": 8431,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj12_faith__review_answers_430_932_1.0.json",
+      "sha256": "534cd80408e3bd59490d5468373e262cef997dd5251882781f5171b1025485eb",
+      "runs": 28,
+      "painted_pixels": 22489,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj13_faith__sealed_430_932_1.0.json",
+      "sha256": "18aacf6c61d918a61ceab1cac86610ed332f26ea901433bc0ac2b5e3d0200128",
+      "runs": 8,
+      "painted_pixels": 7789,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj14_faith__opened_430_932_1.0.json",
+      "sha256": "12ebc4c0d19010cf071216c362b58ec1627fe89cee105bfbe9a7cc8dbb459337",
+      "runs": 13,
+      "painted_pixels": 17972,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj15_family_review_430_932_1.0.json",
+      "sha256": "bba0b75b037e53f1989416d67c0b6147d95454d8354c05785f695fb83978a682",
+      "runs": 15,
+      "painted_pixels": 12949,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj16_family_review__paused_430_932_1.0.json",
+      "sha256": "0e5ce0ef26858e66e21bca2fecf20a8f8241c8b049218c0ec18d1836c9a6e1c2",
+      "runs": 13,
+      "painted_pixels": 15240,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj17_family_review__done_430_932_1.0.json",
+      "sha256": "3b6812d62401d177b64379a9c9e3d12b7067d0478633d7465bda7a5ea16844ee",
+      "runs": 15,
+      "painted_pixels": 11454,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj18_family_compatibility__intro_430_932_1.0.json",
+      "sha256": "be5d7f8488ac0f735e9755b316c4d33419533442d528aeff348b6d17d2abc7f9",
+      "runs": 12,
+      "painted_pixels": 16601,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj19_family_compatibility__question_430_932_1.0.json",
+      "sha256": "acadf1487ae42a55bbfa0bf14c0908c9cae761f5cf2ee7206da81d3a2cfa38a2",
+      "runs": 7,
+      "painted_pixels": 6351,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj20_family_compatibility__sealed_430_932_1.0.json",
+      "sha256": "9841b6cbec1886524b84a50b11c669dd2a237752d1fc1efc540d58592630e1c1",
+      "runs": 17,
+      "painted_pixels": 13495,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj21_family_compatibility__families_answers_430_932_1.0.json",
+      "sha256": "287567804998b76ae6d67658dfc9705e9e2fef06f7a9ff97754b673c46f194f4",
+      "runs": 13,
+      "painted_pixels": 18156,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj22_open_conversation__empty_430_932_1.0.json",
+      "sha256": "0c0f7730a771b94223b3c0b2503c3ef97e189e204499cba5eaf4497f744b785e",
+      "runs": 6,
+      "painted_pixels": 8448,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj23_open_conversation_430_932_1.0.json",
+      "sha256": "e5d1d972df066bcd75510ff96716fae503b286c3274fb948e173554cbf430e15",
+      "runs": 12,
+      "painted_pixels": 12781,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj24_open_conversation__who_can_read_430_932_1.0.json",
+      "sha256": "721fb68ea19456abed3f843275431df050ac6b35bcb35ffb5e66b18737851e19",
+      "runs": 18,
+      "painted_pixels": 10887,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj25_hold__your_main_guardian_430_932_1.0.json",
+      "sha256": "2545117d6c191eec161aaa91a619b745b95003bdb3a74b5ebfeb32f965b2476a",
+      "runs": 14,
+      "painted_pixels": 14268,
+      "failures": 0,
+      "real_shadows": true
+    },
+    {
+      "file": "audit/sj26_hold__her_main_guardian_430_932_1.0.json",
+      "sha256": "3e55630c4bf471b15d5e2ed30fd2b9abc51d14ca37b4b5be363211f22ecb867a",
+      "runs": 16,
+      "painted_pixels": 13700,
+      "failures": 0,
+      "real_shadows": true
+    }
+  ],
+  "comparisons": [
+    {
+      "file": "comparisons/sj01_salam__begin.png",
+      "sha256": "707197835eb2093e3a269331efe68523fafcd270529b375dcc47e92657f1726e",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "af83f778e96ec103447eace5ca1cea6fc8a96644bb59ee94f261308cb4965583",
+      "build_sha256": "1cbd1fc517a08a12f6744f54b3027f0fc43fdfc68b5fd5795d210d03c41a1b19",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj02_salam__waiting.png",
+      "sha256": "6e59cf8311fb6852df07360fc71333a53d674033de27ebbbdf0bc888647af727",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "04953fd75405c94ae8ef12d0e72a52aae694134d536482188e297e3334f9d032",
+      "build_sha256": "8a9210b1a1fe16d25b96710689ee66541e41a96b7435117ad0f7fbcbccd3c0ca",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj03_salam__exchanged.png",
+      "sha256": "c4d0869be82be28e717643cf084492daf3b0d7daf0b24e4fba48965a70c289ea",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "a09bcd444585497b8eca6938ce375e451b25451fad4d0fab2fd72d3ea0028a93",
+      "build_sha256": "03d5e078bca0c3444bd29b0c9534eec968d618159377fcad29b143482315be6c",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj04_compatibility__choose.png",
+      "sha256": "7f6ba83525c9a8c12dddf550864dab09614d830e83ac500494cda66edc5386ac",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "6337f5bf1f51ee59aeba40fdd69b6747fa7a67963f44c39916606d6f14a809d4",
+      "build_sha256": "f90f0159854d13b36eb6066e826cf56cbc96627b93561055e48aad08e7d5a1db",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj05_compatibility__revealed.png",
+      "sha256": "8347fc10bf05d727999f0e513dcb722b59e873ae6a5321648f306f8cba858ecf",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "3e7a242df14c575f2bd7d0a65742f46e19837555c355a7ff044aa8a4b34846db",
+      "build_sha256": "145c2e0099b5d4e6970dda18481a35b38ed82b5af59694d8b43863507cb4a2fd",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj06_bio__share.png",
+      "sha256": "7de6b2aa9af5a5d21b9429aa9618f31b462a3350c2932ce54c756588f6cf7200",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "9555d9027e3fa18ba1135eb8b03cbf70ae07d8c454cb8ef6071126f13cd42b05",
+      "build_sha256": "3aab68d1101a05d81a30dc1894f05631f624e51a9f4a3e59a3fc3ec2fb0c4228",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj07_bio__open.png",
+      "sha256": "401119319c8fc89050a120e93ae91ea5a48b5c3be3c38cbea0de770f441105fa",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "2f31d577bc544fc01db18fffce747707c418b7cfc72718bd18d6e5e0650995ec",
+      "build_sha256": "8c0b1b560336aa1c6985e00655885fad922399ca7a37b84281c069db821c5818",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj08_meet__send_salam.png",
+      "sha256": "d70d22ab058d0576c638481e52376aafb0ab286dd862432c34463a7e370fd989",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "33a1a82149db679b31e7dcdb3a24458541a977232b555b409bfc120fc7fa8de5",
+      "build_sha256": "0c3f2a8f2c8219847667ddb1ad5dbdbe70aa9b29e3b078d755ca094cc497234f",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj09_meet__salam_back.png",
+      "sha256": "209068df7fa2021da5f250b1442f9cba483ace3d61f719ff81ec8633a5d96820",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "d22e1f5d1f4391491018d66f1f7975e8a94b372c02fff8f4b31fd63e0d5f68cf",
+      "build_sha256": "05448633b6d4a582fe80b8f1b3d283ed90c1f4e50e6970bf6eb92e13c7930395",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj10_faith__intro.png",
+      "sha256": "fc5c959bfac293fd453f7267eab3ab75d9385c2d0449ccc3981c7fdcce7505e1",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "ceae193e30bfbc0f39e9096be0f868a81ca39cb7d9e78208cf33042c8cbeee75",
+      "build_sha256": "cbadf65c98bda3d09ad91fd676bdda7b4da7ad4fedf9b45826d848fa3496eb95",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj11_faith__question.png",
+      "sha256": "3f33bc063de84e030f0ed7763a09b693027571ea1f3351509a3b752614a1b900",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "c97f626db79084fc8fb3ff5d614f167a4378458fd69cf03132fdef6120878bff",
+      "build_sha256": "36fec2a1562eeaf567a7c69386f0e97c44eb425088dc431b27b1b88946109a03",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj12_faith__review_answers.png",
+      "sha256": "96fe13eefb682d6cc429ae8a25cb2a5fcc686fc540822265e1a40c8b8af79335",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "fb591f5338551a22599a55ac2686bffc907793019ca57af759f1414a4b2c09b6",
+      "build_sha256": "954b6ac05921b9d9a5c25424656e242a4bebf60b2f5907d10842c111122b892d",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj13_faith__sealed.png",
+      "sha256": "cd6f6fdf041a722c29fe41d1d155cd1c7d60b2cb4b8037e3bfcb2f3aa9785fcd",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "dd46fbb58cb04c3bed63faf91311000fe455e7c301d5f6b6c1a09b2c4abff52b",
+      "build_sha256": "5e21ab4a1bc3864500ed200277821d64235a4b05c9b24141981c98f16626e605",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj14_faith__opened.png",
+      "sha256": "86f77e0d12cadcf1ed5c8361591c6c8b30feaafc9d093ee8d98b105f099d1e25",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "48deb0f266bf2a0a022627174bbd75783eec28b7983bf7dacddd1bc2ba53fba3",
+      "build_sha256": "56f76c54554197f00790f946d6505a74e7bbdc73bd462c657cd79fbc778c85cf",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj15_family_review.png",
+      "sha256": "50fe95a5860a3aa9a22d6e295b43417063fbdd25eeebfd43ee4d615c345f4a19",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "3d162cd3b59880bc33cce76d4a7c43b38ce8f0cf4e56cc4745c6a6656a077efe",
+      "build_sha256": "8103f3f5528dc2c0380f57002406b18782f1f9b9445d9cbe01c7e054f71fa92a",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj16_family_review__paused.png",
+      "sha256": "1994153b5588d2e9858c3a6fad931e52bdde8892e1b309339c66ade0fa2eb2f5",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "d80850ea78358405732ae957646f56cf6849581277e0e4bd6fb9f38aaf006309",
+      "build_sha256": "893ad56484bd5325ebd776da0946b93022f62b5335910eb06f3a55d018d14a07",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj17_family_review__done.png",
+      "sha256": "1d23477e84a08e1cb678688fb72e94760add0cc3b701f7ec0fab5f0670957945",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "579725755bb90a79868a1403c478da9dceee5f6e81b29aef7da888e7730b27b0",
+      "build_sha256": "06a35a3a9c83c0a65de390608a98c4a1451993abe0c1a8928afd6fea1387c532",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj18_family_compatibility__intro.png",
+      "sha256": "02be419199d651cb0fdd1ad265bbf389f2eba52c1abf92c1c2dfb52e0af0aa12",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "3df272df759a637bc293e71669a09812ce360e01c1697b154c47223466f2c08d",
+      "build_sha256": "eb742d446f27ae91bccd4f931c080c998c891a01d11162c718038702eba0cde2",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj19_family_compatibility__question.png",
+      "sha256": "4cbfd56d76dc4b031c65a9a0d548fa34e86c91e3ff02f4e96e69e1b227725fc2",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "56e586274b84ced59f6d992ceb0e38702395f08ec76bdfd986c07b3c4015bf97",
+      "build_sha256": "883bf225288f891499f8ff221f63f512114ac4521eaffc061945af15ab407efa",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj20_family_compatibility__sealed.png",
+      "sha256": "103f6aa5d9484977a5f8b6aba17849135e092397e856657ea64c32b478e1ddf3",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "7641f16f9568be9384bebac6a010133d69a4ca539714f9bc134952cefe383f28",
+      "build_sha256": "6859c04c720d2313d73fa4258530fa23596e4d4e6ff6d5cb016a29d5af70bef6",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj21_family_compatibility__families_answers.png",
+      "sha256": "dff78e0fda254d5f40d365aedc6a6747df27a087f422d7f0c989144dbf686350",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "00a0d94653a8387a614631466b7cdb2e3dc0788068ecba9d3b1e3a1ad5ebcca4",
+      "build_sha256": "6b53b8e0e86d0fbf0c3e0edeeaf08f9d45c52bde52f1046e76eaa6f228fe7f52",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj22_open_conversation__empty.png",
+      "sha256": "bb39dfac85ca1fe1e0bf4d9d6b683b5b6e53c99f5fe1b0d1b7b75e590276a644",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "0d28ad4cdbb852259c43fd717cb9446e3d0ac216253d4f4ad543afd42d008d1a",
+      "build_sha256": "6488d14e030d8aca958a35fc454a9f58e2c161acd868bdb3663d44b7e9fc4282",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj23_open_conversation.png",
+      "sha256": "731886c41176c16003587c47321502e5b5a014f0b7350ebae586b24738f68aec",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "e0d668cf6e663f474586965f4b0085c073d72a48a86a30c0a32ea23e0490fe6b",
+      "build_sha256": "e45939a3e404b31252e14065c4e5b49ee897d12d15bb0e90a5bc87722e9ab246",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj24_open_conversation__who_can_read.png",
+      "sha256": "6c104b85a3e7a1cbb8bd5057f23567f1928dd118e0b4ce8c050335e0f025d863",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "30e26fa0201d134896ac569d7716820ec8ee0b9fe3fce5fd42aee99448a34580",
+      "build_sha256": "df521b120626611f98a2a1b6db7c3a75801cda90b67fc8b639a0e9f568ce1e7f",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj25_hold__your_main_guardian.png",
+      "sha256": "6c1c030738cfc0f89c30157be778dc4cfbafaef25d3689d9606cbf0b264e7099",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "078f2144bb1cf8796b61ebe74ef02257c0b02c724a5a5002ac09ecfe73854295",
+      "build_sha256": "ab97ec5edb0fc664c5c58b4e875ea48c361322ef52477053023a1d16eba8835a",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    },
+    {
+      "file": "comparisons/sj26_hold__her_main_guardian.png",
+      "sha256": "2d71ba8bcb1cab3b4648169bc6ad740061cafa436fc8a964035af3acafefaba1",
+      "png_size": [
+        2580,
+        2796
+      ],
+      "master_sha256": "adf301dceb80470958ab1a2e090c6582860a8ad9e0b32707003aa8c0c209d7df",
+      "build_sha256": "70dba1aca136374ae31bd457074c24dfa01ce0f1c2b509f60bcac6d9e72b214c",
+      "readback": "EXACT_LEFT_AND_RIGHT",
+      "visual_verdict": "EXACT_DIFFERENCES",
+      "visual_review": "VISUAL_REVIEW.json"
+    }
+  ],
+  "raster_totals": {
+    "reports": 154,
+    "runs": 1536,
+    "failures": 0
+  },
+  "visual_review_status": "All26 reviewed; V01\u2013V08 resolved, V09 settled fixture exception; documented native/environment differences; no pixel-MATCH claim."
+}

@@ -1,0 +1,1362 @@
+{
+  "queue": 188,
+  "reviewed_utc": "2026-12-04T19:04:14.214623+00:00",
+  "reviewer": "Codex child captures; authored capture tests, did not author product UI",
+  "method": "Viewed all26 master-left/build-right pairs at1x phone scale; source pairs concatenate exact3x pixels without scaling. Rechecked changed readership-height frames and hash-compared all154 final PNGs after the nonvisual confirmation guard; all source hashes verified at publication.",
+  "authority": [
+    "DOC-ZYRA-0588",
+    "JOURNEY_INSIDE_SPEC V1",
+    "DESIGN_RULES V4",
+    "fixedV518",
+    "QUESTIONS85"
+  ],
+  "status": "REVIEW_COMPLETE_WITH_DOCUMENTED_DIFFERENCES",
+  "all26_reviewed": true,
+  "pixel_match_claim": false,
+  "capture_manifest_sha256": "03cecb652f8e5dfdb19827628ef3e017fe38b4a0732ec72c3e623667235f3ce9",
+  "reviewed_source_sha256": {
+    "lib/dev/zyra_one_journey_inside_page.dart": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465",
+    "lib/dev/zyra_one_journey_inside_state.dart": "915629a8599646030143f23e7a4b1fb6a877d1b0756fc792dc952faafc1dd89c",
+    "lib/dev/zyra_one_journey_inside_content.dart": "26e633f722cac7f09e77e04bc5e81de0967a056b9ae13d0b59029904c9f96eb4",
+    "test/visual/line188_journey_inside_capture_test.dart": "0c90edbd26d1a8014ccc9833942e43f55e1a532dfb9ecc9c276edafa35919664"
+  },
+  "focused_test_cases": 9,
+  "raster_totals": {
+    "reports": 154,
+    "runs": 1536,
+    "failures": 0
+  },
+  "shared_differences": {
+    "A1": {
+      "difference": "Build uses20pt page sides; fixedV518 masters use24pt. Build panels/actions are8pt wider.",
+      "authority": "DESIGN_RULES V4 \u00a74 and standing QUESTIONS85: written spec wins",
+      "disposition": "Keep20pt; written refusal to copy superseded24pt."
+    },
+    "A2": {
+      "difference": "Masters contain rounded mock-phone corners/outside grey; built evidence is the full rectangular app viewport.",
+      "disposition": "Keep actual app viewport; written refusal to add prototype-only phone chrome to product UI."
+    },
+    "A3": {
+      "difference": "Built tall viewport has top59/bottom34 safe padding; V518 scene CSS uses top54/bottom26 (conversation20). This shifts upper and lower anchors.",
+      "authority": "Existing capture environment uses actual iPhone safe insets",
+      "disposition": "Keep real safe insets; written refusal to force controls into system insets."
+    },
+    "A4": {
+      "difference": "Prepared bundled Aisha sample is green; prototype stand-in is cyan. The final compatibility fixture is79 to match the master; host retains its real deterministic sample source.",
+      "authority": "DOC-ZYRA-0588: sample-data differences are not design",
+      "disposition": "Keep actual existing sample source; no sample recolour or score invention for pixel matching."
+    },
+    "A5": {
+      "difference": "Native Poppins rasterization, native shared button stroke/shadows and equivalent Material glyphs differ from browser rasterization; line breaks can differ while full copy and shared job size remain. Native gradient interpolation also gives small background-pixel differences while retaining locked colours.",
+      "authority": "Brief requires shared components; DESIGN_RULES V4 shared typography/buttons",
+      "disposition": "Keep shared components and current text setting; written refusal to shrink text or redraw a shared component solely for browser pixels."
+    },
+    "A6": {
+      "difference": "Arabic uses existing iOS Geeza Pro fallback rather than browser Noto Naskh. Arabic glyphs are present and complete; Latin transliteration line breaks differ.",
+      "authority": "V518 Arabic CSS lists Geeza Pro fallback",
+      "disposition": "Keep prepared platform family; no font install or download."
+    },
+    "A7": {
+      "difference": "Build renders non-status CAPS labels grey, including the Journey Bio quote caption, where older master pixels are gold.",
+      "authority": "DESIGN_RULES V4 \u00a75 / DR-ZYRA-441, standing QUESTIONS85",
+      "disposition": "Keep current written label-colour rule."
+    },
+    "A8": {
+      "difference": "Built stage3 includes the small Main-Guardian foot line absent from sj08/sj09 prototype pixels.",
+      "authority": "JOURNEY_INSIDE V1 \u00a71 Foot: main button plus small shield/role line",
+      "disposition": "Keep written scene-foot requirement; no silent omission to match prototype."
+    },
+    "A9": {
+      "difference": "Underlying V518 sj25/sj26 fixture is stage8 but jxHold hardcodes stage4 for g>=4. Built hold will correctly name actual stage8.",
+      "authority": "JOURNEY_INSIDE hold on any stage and standing QUESTIONS85; root verified V518 fixture",
+      "disposition": "Use stage8 fixture, retain actual-stage caption and actual-stage bar. Never fabricate progress while on hold."
+    }
+  },
+  "correction_resolutions": {
+    "V01": {
+      "cases": [
+        "sj05"
+      ],
+      "finding": "Compatibility strongest-area labels are independently rewritten; added shield icons and plain Strong text replace locked exact labels and gold filled Strong pills.",
+      "required_action": "Reuse existing compatibility area labels/provider and locked Strong chips; no invented labels/icons.",
+      "owner": "root authorized LOCK53 repair pass",
+      "status": "RESOLVED",
+      "observed_final": "Exact existing area labels, three gold Strong chips, no invented left icons; fixture ring now79 to match the master.",
+      "verified_source_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    },
+    "V02": {
+      "cases": [
+        "sj07"
+      ],
+      "finding": "Bio pill arrow paints a missing-glyph box.",
+      "required_action": "Render the existing arrow icon without changing approved words.",
+      "owner": "root authorized LOCK53 repair pass",
+      "status": "RESOLVED",
+      "observed_final": "Bio pill uses a painted arrow icon; no missing-glyph box.",
+      "verified_source_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    },
+    "V03": {
+      "cases": [
+        "sj08",
+        "sj09",
+        "sj24",
+        "sj25",
+        "sj26"
+      ],
+      "finding": "Guardian initials are solid filled rather than outlined circles. Meet rows lack Main shields and/or locked row dividers; sheet uses an incompatible highlighted panel.",
+      "required_action": "Use locked outlined initials, Main markers, dividers and sheet floating-card surface.",
+      "owner": "root authorized LOCK53 repair pass",
+      "status": "RESOLVED",
+      "observed_final": "Guardian initials are outlined; Main shields, row dividers and the sheet floating-card treatment are present.",
+      "verified_source_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    },
+    "V04": {
+      "cases": [
+        "sj09"
+      ],
+      "finding": "Meet panel status captions Aisha sent Salam / Your Salam sent are absent; Salam back lacks the outlined tick chip.",
+      "required_action": "Restore exact status captions from existing stage flags and the locked chip.",
+      "owner": "root authorized LOCK53 repair pass",
+      "status": "RESOLVED",
+      "observed_final": "Both Meet panel status notes and the outlined Salam-back tick chip are visible.",
+      "verified_source_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    },
+    "V05": {
+      "cases": [
+        "sj12"
+      ],
+      "finding": "Answer-review card ends around708pt, leaving roughly140pt empty before the action; master card/rows stretch through available space to about839pt and show dividers.",
+      "required_action": "Stretch shared answer-review card/rows at normal430; retain compact/max-text scrolling and row dividers.",
+      "owner": "root authorized LOCK53 repair pass",
+      "status": "RESOLVED",
+      "observed_final": "Answer-review panel fills the remaining normal-height region with distributed rows and dividers; all compact/max-text cases pass.",
+      "verified_source_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    },
+    "V06": {
+      "cases": [
+        "sj14",
+        "sj21"
+      ],
+      "finding": "Opened-answer content is top-aligned instead of vertically centred; private-note foot uses a shield rather than locked padlock.",
+      "required_action": "Centre opened-reader body when it fits, retaining scrolling at max text; use lock glyph for private-note foot.",
+      "owner": "root authorized LOCK53 repair pass",
+      "status": "RESOLVED",
+      "observed_final": "Opened readers are vertically centred when they fit; private-note foot uses a padlock.",
+      "verified_source_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    },
+    "V07": {
+      "cases": [
+        "sj15",
+        "sj16",
+        "sj17",
+        "sj20"
+      ],
+      "finding": "Generic Flexible status slot forces short Guardian labels onto two lines even when the status string is empty; WHO HAS FINISHED uses shield icons for You/Aisha rather than person icons.",
+      "required_action": "Short status gets intrinsic width, empty status gets no slot; use correct role glyphs and current written row-value typography.",
+      "owner": "root authorized LOCK53 repair pass",
+      "status": "RESOLVED",
+      "observed_final": "Review labels fit beside intrinsic-width statuses; empty status does not reserve a column; You/Aisha use person glyphs.",
+      "verified_source_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    },
+    "V08": {
+      "cases": [
+        "sj22",
+        "sj23",
+        "sj24"
+      ],
+      "finding": "Chat field enabled border is default dark rather than soft gold. Normal430 readership control wraps two lines versus the locked one-line control. Reader sheet lacks grabber, left-aligned helper and locked row/card treatment; its native default backdrop is darker.",
+      "required_action": "Apply soft-gold enabled border; fit full normal readership copy at current text size where possible and retain Larger Text wrapping; restore locked sheet treatment, helper alignment and backdrop.",
+      "owner": "root authorized LOCK53 repair pass",
+      "status": "RESOLVED",
+      "observed_final": "Chat input has a soft-gold enabled border; normal readership copy fits one line with prototype visual height; sheet grabber, left helper, outlined rows/dividers, floating surface and matched backdrop are present.",
+      "verified_source_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    },
+    "V09": {
+      "cases": [
+        "sj25",
+        "sj26"
+      ],
+      "finding": "Hold progress bar shows only four gold segments, whereas both locked hold masters show all eight gold.",
+      "required_action": "Adjust capture fixture to stage8 and record authorized actual-stage8 ON HOLD caption versus stale stage4 master caption; no progress-bar code change.",
+      "owner": "captures fixture correction; root verified standing QUESTIONS85",
+      "disposition": "SETTLED by root after checking V518: the underlying hold fixture is stage8; V518 hardcodes a stale stage4 caption. Capture fixture will use actual stage8. Keep bar driven by actual stage, never fill8 for arbitrary held stages.",
+      "status": "SETTLED_FIXTURE_EXCEPTION",
+      "observed_final": "Fixture corrected to actual stage8 after root verified the underlying V518 sample. Actual-stage caption is preserved; no fabricated hold progress. Master hardcodes stale stage4.",
+      "verified_source_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    }
+  },
+  "cases": [
+    {
+      "case": "sj01",
+      "pair": "comparisons/sj01_salam__begin.png",
+      "pair_sha256": "707197835eb2093e3a269331efe68523fafcd270529b375dcc47e92657f1726e",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "resolved_correction_groups": [],
+      "observations": [
+        "Complete approved Salam/Latin wording; different Arabic family and line breaks are recorded underA6."
+      ]
+    },
+    {
+      "case": "sj02",
+      "pair": "comparisons/sj02_salam__waiting.png",
+      "pair_sha256": "6e59cf8311fb6852df07360fc71333a53d674033de27ebbbdf0bc888647af727",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "resolved_correction_groups": [],
+      "observations": [
+        "Own Salam/tick/status, waiting words and You label retained; complete greeting."
+      ]
+    },
+    {
+      "case": "sj03",
+      "pair": "comparisons/sj03_salam__exchanged.png",
+      "pair_sha256": "c4d0869be82be28e717643cf084492daf3b0d7daf0b24e4fba48965a70c289ea",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "resolved_correction_groups": [],
+      "observations": [
+        "Both Salam ticks/statuses and complete two greeting bubbles retained."
+      ]
+    },
+    {
+      "case": "sj04",
+      "pair": "comparisons/sj04_compatibility__choose.png",
+      "pair_sha256": "7f6ba83525c9a8c12dddf550864dab09614d830e83ac500494cda66edc5386ac",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [],
+      "observations": [
+        "Locked compatibility ring and all three exact explanatory rows retained."
+      ]
+    },
+    {
+      "case": "sj05",
+      "pair": "comparisons/sj05_compatibility__revealed.png",
+      "pair_sha256": "8347fc10bf05d727999f0e513dcb722b59e873ae6a5321648f306f8cba858ecf",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V01"
+      ],
+      "observations": [
+        "Score79 fixture, exact three existing strongest-area labels and gold Strong chips; V01 resolved."
+      ]
+    },
+    {
+      "case": "sj06",
+      "pair": "comparisons/sj06_bio__share.png",
+      "pair_sha256": "7de6b2aa9af5a5d21b9429aa9618f31b462a3350c2932ce54c756588f6cf7200",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [],
+      "observations": [
+        "Exact Bio-share headline, helper and four explanatory rows retained."
+      ]
+    },
+    {
+      "case": "sj07",
+      "pair": "comparisons/sj07_bio__open.png",
+      "pair_sha256": "401119319c8fc89050a120e93ae91ea5a48b5c3be3c38cbea0de770f441105fa",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A7"
+      ],
+      "resolved_correction_groups": [
+        "V02"
+      ],
+      "observations": [
+        "Full quote and continue wording retained; arrow now painted; Bio caption grey follows current written colour rule."
+      ]
+    },
+    {
+      "case": "sj08",
+      "pair": "comparisons/sj08_meet__send_salam.png",
+      "pair_sha256": "d70d22ab058d0576c638481e52376aafb0ab286dd862432c34463a7e370fd989",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A8"
+      ],
+      "resolved_correction_groups": [
+        "V03"
+      ],
+      "observations": [
+        "Complete Guardian roster, outlined initials/Main markers/dividers; extra small scene foot follows written \u00a71."
+      ]
+    },
+    {
+      "case": "sj09",
+      "pair": "comparisons/sj09_meet__salam_back.png",
+      "pair_sha256": "209068df7fa2021da5f250b1442f9cba483ace3d61f719ff81ec8633a5d96820",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A8"
+      ],
+      "resolved_correction_groups": [
+        "V03",
+        "V04"
+      ],
+      "observations": [
+        "Both Meet panel status notes, outlined Salam-back chip, complete roster and48h waiting action; V03/V04 resolved."
+      ]
+    },
+    {
+      "case": "sj10",
+      "pair": "comparisons/sj10_faith__intro.png",
+      "pair_sha256": "fc5c959bfac293fd453f7267eab3ab75d9385c2d0449ccc3981c7fdcce7505e1",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [],
+      "observations": [
+        "Exact Faith intro, guiding question and four instruction rows retained."
+      ]
+    },
+    {
+      "case": "sj11",
+      "pair": "comparisons/sj11_faith__question.png",
+      "pair_sha256": "3f33bc063de84e030f0ed7763a09b693027571ea1f3351509a3b752614a1b900",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [],
+      "observations": [
+        "Header/options, privacy line and0/400 counter actually painted; field outline soft gold. Complete prompt; fixed action."
+      ]
+    },
+    {
+      "case": "sj12",
+      "pair": "comparisons/sj12_faith__review_answers.png",
+      "pair_sha256": "96fe13eefb682d6cc429ae8a25cb2a5fcc686fc540822265e1a40c8b8af79335",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V05"
+      ],
+      "observations": [
+        "All8 exact topics/sample previews, dividers and full-height review panel; only authorized safe-inset/typography differences remain."
+      ]
+    },
+    {
+      "case": "sj13",
+      "pair": "comparisons/sj13_faith__sealed.png",
+      "pair_sha256": "cd6f6fdf041a722c29fe41d1d155cd1c7d60b2cb4b8037e3bfcb2f3aa9785fcd",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [],
+      "observations": [
+        "Sealed own/peer-writing states, no-clock helper and waiting action retained."
+      ]
+    },
+    {
+      "case": "sj14",
+      "pair": "comparisons/sj14_faith__opened.png",
+      "pair_sha256": "86f77e0d12cadcf1ed5c8361591c6c8b30feaafc9d093ee8d98b105f099d1e25",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V06"
+      ],
+      "observations": [
+        "Centred opened-reader group, both complete answers, all3 note choices and padlock private foot; V06 resolved."
+      ]
+    },
+    {
+      "case": "sj15",
+      "pair": "comparisons/sj15_family_review.png",
+      "pair_sha256": "50fe95a5860a3aa9a22d6e295b43417063fbdd25eeebfd43ee4d615c345f4a19",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V07"
+      ],
+      "observations": [
+        "Both Reviewing statuses fit beside single-line Guardian labels;48h review/copy retained."
+      ]
+    },
+    {
+      "case": "sj16",
+      "pair": "comparisons/sj16_family_review__paused.png",
+      "pair_sha256": "1994153b5588d2e9858c3a6fad931e52bdde8892e1b309339c66ade0fa2eb2f5",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V07"
+      ],
+      "observations": [
+        "Paused state has no empty status column; complete fresh48h explanation and paused action retained."
+      ]
+    },
+    {
+      "case": "sj17",
+      "pair": "comparisons/sj17_family_review__done.png",
+      "pair_sha256": "1d23477e84a08e1cb678688fb72e94760add0cc3b701f7ec0fab5f0670957945",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V07"
+      ],
+      "observations": [
+        "Reviewed state, both Reviewed labels and next-stage action retained; labels fit."
+      ]
+    },
+    {
+      "case": "sj18",
+      "pair": "comparisons/sj18_family_compatibility__intro.png",
+      "pair_sha256": "02be419199d651cb0fdd1ad265bbf389f2eba52c1abf92c1c2dfb52e0af0aa12",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [],
+      "observations": [
+        "Exact four-way questions/sealing/review instructions retained."
+      ]
+    },
+    {
+      "case": "sj19",
+      "pair": "comparisons/sj19_family_compatibility__question.png",
+      "pair_sha256": "4cbfd56d76dc4b031c65a9a0d548fa34e86c91e3ff02f4e96e69e1b227725fc2",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [],
+      "observations": [
+        "Exact family question, painted privacy line and0/400 counter; gold field outline and fixed action retained."
+      ]
+    },
+    {
+      "case": "sj20",
+      "pair": "comparisons/sj20_family_compatibility__sealed.png",
+      "pair_sha256": "103f6aa5d9484977a5f8b6aba17849135e092397e856657ea64c32b478e1ddf3",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V07"
+      ],
+      "observations": [
+        "All4 finish statuses retained; correct Seeker person glyphs and Guardian shields; labels fit."
+      ]
+    },
+    {
+      "case": "sj21",
+      "pair": "comparisons/sj21_family_compatibility__families_answers.png",
+      "pair_sha256": "dff78e0fda254d5f40d365aedc6a6747df27a087f422d7f0c989144dbf686350",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V06"
+      ],
+      "observations": [
+        "Centred second family-answer half at5OF8, exact both family answers, note choices and padlock private foot."
+      ]
+    },
+    {
+      "case": "sj22",
+      "pair": "comparisons/sj22_open_conversation__empty.png",
+      "pair_sha256": "bb39dfac85ca1fe1e0bf4d9d6b683b5b6e53c99f5fe1b0d1b7b75e590276a644",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V08"
+      ],
+      "observations": [
+        "Full single-line normal readership text, matched visual link height, gold chat field and exact empty-conversation copy."
+      ]
+    },
+    {
+      "case": "sj23",
+      "pair": "comparisons/sj23_open_conversation.png",
+      "pair_sha256": "731886c41176c16003587c47321502e5b5a014f0b7350ebae586b24738f68aec",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V08"
+      ],
+      "observations": [
+        "All3 exact sample bubbles/times/Seen; full readership line and gold composer. Native wrapping/spacing differences retained."
+      ]
+    },
+    {
+      "case": "sj24",
+      "pair": "comparisons/sj24_open_conversation__who_can_read.png",
+      "pair_sha256": "6c104b85a3e7a1cbb8bd5057f23567f1928dd118e0b4ce8c050335e0f025d863",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "resolved_correction_groups": [
+        "V03",
+        "V08"
+      ],
+      "observations": [
+        "Grabber, left helper, outlined initial roster/dividers, floating card and prototype backdrop; all names/roles complete."
+      ]
+    },
+    {
+      "case": "sj25",
+      "pair": "comparisons/sj25_hold__your_main_guardian.png",
+      "pair_sha256": "6c1c030738cfc0f89c30157be778dc4cfbafaef25d3689d9606cbf0b264e7099",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A9"
+      ],
+      "resolved_correction_groups": [
+        "V03",
+        "V09"
+      ],
+      "observations": [
+        "Own-Main hold copy/roster/action retained; actual stage8 caption intentionally differs from stale stage4 master."
+      ]
+    },
+    {
+      "case": "sj26",
+      "pair": "comparisons/sj26_hold__her_main_guardian.png",
+      "pair_sha256": "2d71ba8bcb1cab3b4648169bc6ad740061cafa436fc8a964035af3acafefaba1",
+      "verdict": "EXACT_DIFFERENCES",
+      "remaining_differences": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A9"
+      ],
+      "resolved_correction_groups": [
+        "V03",
+        "V09"
+      ],
+      "observations": [
+        "Peer-Main hold copy/roster/wait action retained; actual stage8 caption intentionally differs from stale stage4 master."
+      ]
+    }
+  ],
+  "remaining_product_corrections": [],
+  "confirmation_guard_pixel_comparison": {
+    "compared": 154,
+    "changed_pngs": [],
+    "identical": true
+  },
+  "final_sj11_confirmation": {
+    "privacy_line_actually_painted": true,
+    "counter_actually_painted": true,
+    "header_options_actually_painted": true,
+    "textarea_enabled_border": "soft gold",
+    "normal_and_larger_text_geometry_checks": "PASS",
+    "earlier_missing-content_premise": "Withdrawn; inline image viewing caused a misleading cropped impression."
+  },
+  "superseded_review": {
+    "queue": 188,
+    "reviewed_utc": "2026-12-04T18:46:22.193586+00:00",
+    "reviewer": "Codex child captures; authored capture tests, did not author product UI",
+    "method": "Viewed all26 exact master-left/build-right PNG pairs at1x phone scale after3x3 area-average review copies; source pair pixels retained unchanged.",
+    "authority": [
+      "DOC-ZYRA-0588",
+      "JOURNEY_INSIDE_SPEC V1",
+      "DESIGN_RULES V4",
+      "fixedV518",
+      "QUESTIONS85"
+    ],
+    "capture_manifest_sha256": "d8acb3d23200d06f32c362d6e1e53a838c3df9b93f68ddf6760eaf484311aea0",
+    "reviewed_source_sha256": {
+      "lib/dev/zyra_one_journey_inside_page.dart": "db5aa8efcf45406f9b6957cf0e74f579060961217302111e99e29587b27f7eee",
+      "lib/dev/zyra_one_journey_inside_state.dart": "915629a8599646030143f23e7a4b1fb6a877d1b0756fc792dc952faafc1dd89c",
+      "lib/dev/zyra_one_journey_inside_content.dart": "26e633f722cac7f09e77e04bc5e81de0967a056b9ae13d0b59029904c9f96eb4",
+      "test/visual/line188_journey_inside_capture_test.dart": "018f57e3e1553b1bfe2ecb1f24fe6d0643082821d7ad18006226756fde384376"
+    },
+    "status": "CORRECTIONS_REQUIRED",
+    "all26_reviewed": true,
+    "pixel_match_claim": false,
+    "shared_differences": {
+      "A1": {
+        "difference": "Build uses20pt page sides; fixedV518 masters use24pt. Build panels/actions are8pt wider.",
+        "authority": "DESIGN_RULES V4 \u00a74 and standing QUESTIONS85: written spec wins",
+        "disposition": "Keep20pt; written refusal to copy superseded24pt."
+      },
+      "A2": {
+        "difference": "Masters contain rounded mock-phone corners/outside grey; built evidence is the full rectangular app viewport.",
+        "disposition": "Keep actual app viewport; written refusal to add prototype-only phone chrome to product UI."
+      },
+      "A3": {
+        "difference": "Built tall viewport has top59/bottom34 safe padding; V518 scene CSS uses top54/bottom26 (conversation20). This shifts upper and lower anchors.",
+        "authority": "Existing capture environment uses actual iPhone safe insets",
+        "disposition": "Keep real safe insets; written refusal to force controls into system insets."
+      },
+      "A4": {
+        "difference": "Prepared bundled Aisha sample is green; prototype stand-in is cyan. Sample scores may differ79/87.",
+        "authority": "DOC-ZYRA-0588: sample-data differences are not design",
+        "disposition": "Keep actual existing sample source; no sample recolour or score invention for pixel matching."
+      },
+      "A5": {
+        "difference": "Native Poppins rasterization, native shared button stroke/shadows and equivalent Material glyphs differ from browser rasterization; line breaks can differ while full copy and shared job size remain.",
+        "authority": "Brief requires shared components; DESIGN_RULES V4 shared typography/buttons",
+        "disposition": "Keep shared components and current text setting; written refusal to shrink text or redraw a shared component solely for browser pixels."
+      },
+      "A6": {
+        "difference": "Arabic uses existing iOS Geeza Pro fallback rather than browser Noto Naskh. Arabic glyphs are present and complete; Latin transliteration line breaks differ.",
+        "authority": "V518 Arabic CSS lists Geeza Pro fallback",
+        "disposition": "Keep prepared platform family; no font install or download."
+      },
+      "A7": {
+        "difference": "Build renders non-status CAPS labels grey, including the Journey Bio quote caption, where older master pixels are gold.",
+        "authority": "DESIGN_RULES V4 \u00a75 / DR-ZYRA-441, standing QUESTIONS85",
+        "disposition": "Keep current written label-colour rule."
+      },
+      "A8": {
+        "difference": "Built stage3 includes the small Main-Guardian foot line absent from sj08/sj09 prototype pixels.",
+        "authority": "JOURNEY_INSIDE V1 \u00a71 Foot: main button plus small shield/role line",
+        "disposition": "Keep written scene-foot requirement; no silent omission to match prototype."
+      },
+      "A9": {
+        "difference": "Underlying V518 sj25/sj26 fixture is stage8 but jxHold hardcodes stage4 for g>=4. Built hold will correctly name actual stage8.",
+        "authority": "JOURNEY_INSIDE hold on any stage and standing QUESTIONS85; root verified V518 fixture",
+        "disposition": "Use stage8 fixture, retain actual-stage caption and actual-stage bar. Never fabricate progress while on hold."
+      }
+    },
+    "required_correction_actions": {
+      "V01": {
+        "cases": [
+          "sj05"
+        ],
+        "finding": "Compatibility strongest-area labels are independently rewritten; added shield icons and plain Strong text replace locked exact labels and gold filled Strong pills.",
+        "required_action": "Reuse existing compatibility area labels/provider and locked Strong chips; no invented labels/icons.",
+        "owner": "root authorized LOCK53 repair pass"
+      },
+      "V02": {
+        "cases": [
+          "sj07"
+        ],
+        "finding": "Bio pill arrow paints a missing-glyph box.",
+        "required_action": "Render the existing arrow icon without changing approved words.",
+        "owner": "root authorized LOCK53 repair pass"
+      },
+      "V03": {
+        "cases": [
+          "sj08",
+          "sj09",
+          "sj24",
+          "sj25",
+          "sj26"
+        ],
+        "finding": "Guardian initials are solid filled rather than outlined circles. Meet rows lack Main shields and/or locked row dividers; sheet uses an incompatible highlighted panel.",
+        "required_action": "Use locked outlined initials, Main markers, dividers and sheet floating-card surface.",
+        "owner": "root authorized LOCK53 repair pass"
+      },
+      "V04": {
+        "cases": [
+          "sj09"
+        ],
+        "finding": "Meet panel status captions Aisha sent Salam / Your Salam sent are absent; Salam back lacks the outlined tick chip.",
+        "required_action": "Restore exact status captions from existing stage flags and the locked chip.",
+        "owner": "root authorized LOCK53 repair pass"
+      },
+      "V05": {
+        "cases": [
+          "sj12"
+        ],
+        "finding": "Answer-review card ends around708pt, leaving roughly140pt empty before the action; master card/rows stretch through available space to about839pt and show dividers.",
+        "required_action": "Stretch shared answer-review card/rows at normal430; retain compact/max-text scrolling and row dividers.",
+        "owner": "root authorized LOCK53 repair pass"
+      },
+      "V06": {
+        "cases": [
+          "sj14",
+          "sj21"
+        ],
+        "finding": "Opened-answer content is top-aligned instead of vertically centred; private-note foot uses a shield rather than locked padlock.",
+        "required_action": "Centre opened-reader body when it fits, retaining scrolling at max text; use lock glyph for private-note foot.",
+        "owner": "root authorized LOCK53 repair pass"
+      },
+      "V07": {
+        "cases": [
+          "sj15",
+          "sj16",
+          "sj17",
+          "sj20"
+        ],
+        "finding": "Generic Flexible status slot forces short Guardian labels onto two lines even when the status string is empty; WHO HAS FINISHED uses shield icons for You/Aisha rather than person icons.",
+        "required_action": "Short status gets intrinsic width, empty status gets no slot; use correct role glyphs and current written row-value typography.",
+        "owner": "root authorized LOCK53 repair pass"
+      },
+      "V08": {
+        "cases": [
+          "sj22",
+          "sj23",
+          "sj24"
+        ],
+        "finding": "Chat field enabled border is default dark rather than soft gold. Normal430 readership control wraps two lines versus the locked one-line control. Reader sheet lacks grabber, left-aligned helper and locked row/card treatment; its native default backdrop is darker.",
+        "required_action": "Apply soft-gold enabled border; fit full normal readership copy at current text size where possible and retain Larger Text wrapping; restore locked sheet treatment, helper alignment and backdrop.",
+        "owner": "root authorized LOCK53 repair pass"
+      },
+      "V09": {
+        "cases": [
+          "sj25",
+          "sj26"
+        ],
+        "finding": "Hold progress bar shows only four gold segments, whereas both locked hold masters show all eight gold.",
+        "required_action": "Adjust capture fixture to stage8 and record authorized actual-stage8 ON HOLD caption versus stale stage4 master caption; no progress-bar code change.",
+        "owner": "captures fixture correction; root verified standing QUESTIONS85",
+        "disposition": "SETTLED by root after checking V518: the underlying hold fixture is stage8; V518 hardcodes a stale stage4 caption. Capture fixture will use actual stage8. Keep bar driven by actual stage, never fill8 for arbitrary held stages."
+      }
+    },
+    "cases": [
+      {
+        "case": "sj01",
+        "pair": "comparisons/sj01_salam__begin.png",
+        "pair_sha256": "707197835eb2093e3a269331efe68523fafcd270529b375dcc47e92657f1726e",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "required_corrections": [],
+        "observations": [
+          "Full Salam and helper copy present; Arabic and transliteration complete.",
+          "Arabic/transliteration wrapping differs as A6; main scene anchors differ as A1/A3."
+        ]
+      },
+      {
+        "case": "sj02",
+        "pair": "comparisons/sj02_salam__waiting.png",
+        "pair_sha256": "6e59cf8311fb6852df07360fc71333a53d674033de27ebbbdf0bc888647af727",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "required_corrections": [],
+        "observations": [
+          "Waiting state, own tick/status, greeting and You label agree in meaning/copy.",
+          "Arabic/Latin line breaks differ as A6."
+        ]
+      },
+      {
+        "case": "sj03",
+        "pair": "comparisons/sj03_salam__exchanged.png",
+        "pair_sha256": "c4d0869be82be28e717643cf084492daf3b0d7daf0b24e4fba48965a70c289ea",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "required_corrections": [],
+        "observations": [
+          "Both ticks/statuses and both complete greeting bubbles are present.",
+          "Arabic/Latin wrapping and native bubble corner rendering differ."
+        ]
+      },
+      {
+        "case": "sj04",
+        "pair": "comparisons/sj04_compatibility__choose.png",
+        "pair_sha256": "7f6ba83525c9a8c12dddf550864dab09614d830e83ac500494cda66edc5386ac",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [],
+        "observations": [
+          "Reveal consent/lock state and three WHAT YOU WILL BOTH SEE rows agree in content.",
+          "Native lock/area glyph rasterization differs."
+        ]
+      },
+      {
+        "case": "sj05",
+        "pair": "comparisons/sj05_compatibility__revealed.png",
+        "pair_sha256": "defc79fc8fdbdce84d76cea1fc94c43ec20c75f8e055dca7d5d1664482b9f747",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V01"
+        ],
+        "observations": [
+          "Score79 in master versus87 in built fixture is sample data, not a design finding.",
+          "Product label/chip differences are V01."
+        ]
+      },
+      {
+        "case": "sj06",
+        "pair": "comparisons/sj06_bio__share.png",
+        "pair_sha256": "7de6b2aa9af5a5d21b9429aa9618f31b462a3350c2932ce54c756588f6cf7200",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [],
+        "observations": [
+          "Share Bio state and all four description rows agree in copy."
+        ]
+      },
+      {
+        "case": "sj07",
+        "pair": "comparisons/sj07_bio__open.png",
+        "pair_sha256": "096342b9f7682590a6bd458c54c6a9550221dde7b339c94be00213c4d67224c4",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A7"
+        ],
+        "required_corrections": [
+          "V02"
+        ],
+        "observations": [
+          "Open Bio headline, quote and continue action agree in copy.",
+          "Quote wraps differently; Bio caption grey is current written rule A7; arrow defect V02."
+        ]
+      },
+      {
+        "case": "sj08",
+        "pair": "comparisons/sj08_meet__send_salam.png",
+        "pair_sha256": "12339319867c339e69ec018ff097ee81939c1c53c8824f823910a1aaf6d56a6c",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A8"
+        ],
+        "required_corrections": [
+          "V03"
+        ],
+        "observations": [
+          "Both Main-Guardian status badges and complete Guardian roster names/relationships are present.",
+          "Roster chrome V03; extra scene foot is A8."
+        ]
+      },
+      {
+        "case": "sj09",
+        "pair": "comparisons/sj09_meet__salam_back.png",
+        "pair_sha256": "8545063dae282d233a109da2812a067c48a746f75cc968763fef274fafde2062",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A8"
+        ],
+        "required_corrections": [
+          "V03",
+          "V04"
+        ],
+        "observations": [
+          "Returned Salam headline and waiting48h action are present.",
+          "Roster/status/chip omissions V03/V04; extra scene foot A8."
+        ]
+      },
+      {
+        "case": "sj10",
+        "pair": "comparisons/sj10_faith__intro.png",
+        "pair_sha256": "fc5c959bfac293fd453f7267eab3ab75d9385c2d0449ccc3981c7fdcce7505e1",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [],
+        "observations": [
+          "Faith intro heading, prompt and four instruction rows agree in copy."
+        ]
+      },
+      {
+        "case": "sj11",
+        "pair": "comparisons/sj11_faith__question.png",
+        "pair_sha256": "3f33bc063de84e030f0ed7763a09b693027571ea1f3351509a3b752614a1b900",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [],
+        "observations": [
+          "Actual painted privacy line and0/400 counter are visible in final PNG.",
+          "Header/options are painted; textarea border is soft gold; all geometry checks passed.",
+          "Question line wrapping differs while wording is complete."
+        ]
+      },
+      {
+        "case": "sj12",
+        "pair": "comparisons/sj12_faith__review_answers.png",
+        "pair_sha256": "50f33ae4d10676efc4665e980aadfc68aaaffae3a10f75ae9490fb16d784ccf2",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V05"
+        ],
+        "observations": [
+          "All8 exact topics and sample-answer previews are present.",
+          "Card height/divider mismatch V05; previews intentionally use one-line ellipsis."
+        ]
+      },
+      {
+        "case": "sj13",
+        "pair": "comparisons/sj13_faith__sealed.png",
+        "pair_sha256": "cd6f6fdf041a722c29fe41d1d155cd1c7d60b2cb4b8037e3bfcb2f3aa9785fcd",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [],
+        "observations": [
+          "Sealed own answer, peer Still writing, waiting action and no-clock wording agree."
+        ]
+      },
+      {
+        "case": "sj14",
+        "pair": "comparisons/sj14_faith__opened.png",
+        "pair_sha256": "2b38f07e92777006c0e131c4bc5aa6a5dfd1eb2a66e2e5cffef5fdecae54d79a",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V06"
+        ],
+        "observations": [
+          "Both exact sample answers and all3 private-note choices are present.",
+          "Opened body alignment and private foot icon differ under V06."
+        ]
+      },
+      {
+        "case": "sj15",
+        "pair": "comparisons/sj15_family_review.png",
+        "pair_sha256": "0d83a99ea8e90fb64a86ad1bcaedecc4f79c4b129f2c48bb255bc0e9dea6c631",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V07"
+        ],
+        "observations": [
+          "48hours, both Reviewing statuses and next-stage wording are present.",
+          "Row width allocation/label wrapping differ under V07."
+        ]
+      },
+      {
+        "case": "sj16",
+        "pair": "comparisons/sj16_family_review__paused.png",
+        "pair_sha256": "4d732407164a71a4c62c2b7b904d7a18e95c2f048b91a6c88bc5947a6703c6ee",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V07"
+        ],
+        "observations": [
+          "Paused wording, paused action and fresh48hour reopen explanation are present.",
+          "Empty status slots still consume row width under V07."
+        ]
+      },
+      {
+        "case": "sj17",
+        "pair": "comparisons/sj17_family_review__done.png",
+        "pair_sha256": "1652203584506276efbdc089953794188b751b965a1173b081176962c195816b",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V07"
+        ],
+        "observations": [
+          "Reviewed headline, Review complete and both Reviewed statuses are present.",
+          "Guardian labels wrap under V07."
+        ]
+      },
+      {
+        "case": "sj18",
+        "pair": "comparisons/sj18_family_compatibility__intro.png",
+        "pair_sha256": "02be419199d651cb0fdd1ad265bbf389f2eba52c1abf92c1c2dfb52e0af0aa12",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [],
+        "observations": [
+          "Family intro has the exact four-way question/seal/review instructions."
+        ]
+      },
+      {
+        "case": "sj19",
+        "pair": "comparisons/sj19_family_compatibility__question.png",
+        "pair_sha256": "4cbfd56d76dc4b031c65a9a0d548fa34e86c91e3ff02f4e96e69e1b227725fc2",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [],
+        "observations": [
+          "Exact first family question, painted privacy line and0/400 counter are visible.",
+          "Soft-gold field border and fixed action are present."
+        ]
+      },
+      {
+        "case": "sj20",
+        "pair": "comparisons/sj20_family_compatibility__sealed.png",
+        "pair_sha256": "61227a496bafdd88691a9b206f581ebb8ff36857cad40458a28ee4fe186824be",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V07"
+        ],
+        "observations": [
+          "All4 people and sealed/still-writing statuses are present.",
+          "Wrong Seeker role glyphs and width allocation differ under V07."
+        ]
+      },
+      {
+        "case": "sj21",
+        "pair": "comparisons/sj21_family_compatibility__families_answers.png",
+        "pair_sha256": "94434a552ce632073128eb9ae0992c24d28d251f6f84435355e59b99c338d5c4",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V06"
+        ],
+        "observations": [
+          "Family-answer half is5OF8 and both exact family answers/private-note choices are present.",
+          "Opened alignment and private-note lock icon differ under V06."
+        ]
+      },
+      {
+        "case": "sj22",
+        "pair": "comparisons/sj22_open_conversation__empty.png",
+        "pair_sha256": "fd77f31893898bb2022e0e3118cbaa1135881d8dad146764a72034628aa356d4",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V08"
+        ],
+        "observations": [
+          "Empty-conversation copy and always-visible full readership copy are present.",
+          "Readership wraps at normal430; chat enabled border differs under V08."
+        ]
+      },
+      {
+        "case": "sj23",
+        "pair": "comparisons/sj23_open_conversation.png",
+        "pair_sha256": "62231a32c3b8215aeb8a8707abe13c568980fbbdaefeee089ccac26dc2bd9cfa",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V08"
+        ],
+        "observations": [
+          "All3 sample messages, timestamps, Seen and full readership line are present.",
+          "Message wrapping/packing differs with native font and wider page; V08 border/readership issues."
+        ]
+      },
+      {
+        "case": "sj24",
+        "pair": "comparisons/sj24_open_conversation__who_can_read.png",
+        "pair_sha256": "4e499acce72a155c5b595b5b56140b4b757957dfc928ffb4ba28f765c493aa72",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V03",
+          "V08"
+        ],
+        "observations": [
+          "Both Mains and all3 included Additional Guardians appear with correct names and roles.",
+          "Sheet handle/helper/card/row/backdrop treatment differs under V03/V08."
+        ]
+      },
+      {
+        "case": "sj25",
+        "pair": "comparisons/sj25_hold__your_main_guardian.png",
+        "pair_sha256": "a20f5273067a1501ca82f6936ea847c1b5cf56218fc9f57e46955abf59a49c8b",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V03",
+          "V09"
+        ],
+        "observations": [
+          "Own-Main missing headline/roster/Make Yusuf action agree in copy and state.",
+          "Hold bar V09 and filled Guardian initials V03 differ."
+        ]
+      },
+      {
+        "case": "sj26",
+        "pair": "comparisons/sj26_hold__her_main_guardian.png",
+        "pair_sha256": "a18f303d6b8c9d4407deacdc11ee9a2970bc192f160041861a82109e666b9625",
+        "verdict": "EXACT_DIFFERENCES",
+        "allowed_or_environment_differences": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "required_corrections": [
+          "V03",
+          "V09"
+        ],
+        "observations": [
+          "Peer-Main missing headline/roster/waiting action agree in copy and state.",
+          "Hold bar V09 and filled Guardian initials V03 differ."
+        ]
+      }
+    ],
+    "final_sj11_confirmation": {
+      "privacy_line_actually_painted": true,
+      "counter_actually_painted": true,
+      "header_options_actually_painted": true,
+      "textarea_enabled_border": "soft gold",
+      "normal_and_larger_text_geometry_checks": "PASS",
+      "earlier_missing-content_premise": "Withdrawn; inline image viewing caused a misleading cropped impression."
+    }
+  }
+}

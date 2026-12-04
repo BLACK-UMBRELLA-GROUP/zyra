@@ -1,0 +1,444 @@
+{
+  "base": "9698b1effa56bee7db3e46be4c06799707402dfc",
+  "measured_utc": "2026-12-04T19:45:33.099387+00:00",
+  "baseline_method": "Task before: live source population with only line 188 changed Dart files replaced virtually by exact HEAD bytes and new line 188 Dart files omitted. Existing ignored-local source and screenshots are held fixed. No checkout, source rewrite or other git mutation was used.",
+  "exact_head_counts": {
+    "app": {
+      "lines": 199484,
+      "files": 396
+    },
+    "developer": {
+      "lines": 81851,
+      "files": 116
+    },
+    "founder": {
+      "lines": 46398,
+      "files": 51
+    },
+    "tests": {
+      "lines": 280565,
+      "files": 709
+    },
+    "old_app_mentions": {
+      "Pause": 40,
+      "Restart": 1
+    }
+  },
+  "held_fixed_local_source": {
+    "files": 2,
+    "lines": 82,
+    "scope": "Existing ignored-local app source, outside line 188 ownership. Contents are not included in this report."
+  },
+  "table": [
+    {
+      "scope": "All app code",
+      "before_lines": 199566,
+      "after_lines": 203657,
+      "delta_lines": 4091,
+      "before_files": 398,
+      "after_files": 401,
+      "delta_files": 3
+    },
+    {
+      "scope": "Developer and preview code",
+      "before_lines": 81851,
+      "after_lines": 85840,
+      "delta_lines": 3989,
+      "before_files": 116,
+      "after_files": 119,
+      "delta_files": 3
+    },
+    {
+      "scope": "The Founder preview (planned app)",
+      "before_lines": 46398,
+      "after_lines": 50368,
+      "delta_lines": 3970,
+      "before_files": 51,
+      "after_files": 54,
+      "delta_files": 3
+    },
+    {
+      "scope": "Test code",
+      "before_lines": 280565,
+      "after_lines": 283165,
+      "delta_lines": 2600,
+      "before_files": 709,
+      "after_files": 712,
+      "delta_files": 3
+    },
+    {
+      "scope": "Test screenshots (goldens)",
+      "before_files": 3061,
+      "after_files": 3061,
+      "before_bytes": 351555510,
+      "after_bytes": 351555510,
+      "before_mib_floor": 335,
+      "after_mib_floor": 335,
+      "tracked_content_changes": 0
+    },
+    {
+      "scope": "Old-app files that still mention Pause",
+      "before_files": 40,
+      "after_files": 41,
+      "delta_files": 1
+    },
+    {
+      "scope": "Old-app files that still mention Restart",
+      "before_files": 1,
+      "after_files": 1,
+      "delta_files": 0
+    }
+  ],
+  "owned_file_diffs": {
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": {
+      "before_lines": 13437,
+      "after_lines": 14024,
+      "delta_lines": 587,
+      "new_file": false,
+      "before_sha256": "d39a7e170f538f658b4a6a783cc15838f544d032139c89c5c9a860fb85d5924e",
+      "after_sha256": "9cbc3c84599d100fd7e403decedfb018e68a01f376c3668754e8df5f898caa20"
+    },
+    "SOURCE/lib/dev/zyra_one_journey_inside_content.dart": {
+      "before_lines": 0,
+      "after_lines": 343,
+      "delta_lines": 343,
+      "new_file": true,
+      "before_sha256": null,
+      "after_sha256": "26e633f722cac7f09e77e04bc5e81de0967a056b9ae13d0b59029904c9f96eb4"
+    },
+    "SOURCE/lib/dev/zyra_one_journey_inside_page.dart": {
+      "before_lines": 0,
+      "after_lines": 2391,
+      "delta_lines": 2391,
+      "new_file": true,
+      "before_sha256": null,
+      "after_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    },
+    "SOURCE/lib/dev/zyra_one_journey_inside_state.dart": {
+      "before_lines": 0,
+      "after_lines": 643,
+      "delta_lines": 643,
+      "new_file": true,
+      "before_sha256": null,
+      "after_sha256": "915629a8599646030143f23e7a4b1fb6a877d1b0756fc792dc952faafc1dd89c"
+    },
+    "SOURCE/lib/dev/zyra_one_journey_tab.dart": {
+      "before_lines": 1132,
+      "after_lines": 1138,
+      "delta_lines": 6,
+      "new_file": false,
+      "before_sha256": "416446a19c3019b7f6b0bf36c429576d17f4f216c97c8ba93f00fd45b5cd8b11",
+      "after_sha256": "43e2f409d7954c384c0bc91a5d5add95ad54821352bbff73fb95a37e97de5d92"
+    },
+    "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart": {
+      "before_lines": 322,
+      "after_lines": 341,
+      "delta_lines": 19,
+      "new_file": false,
+      "before_sha256": "f67601ae608027c7d24f1c43e23b3ec5709fe95d322d96ec2407a854405c7c98",
+      "after_sha256": "8a40325517b79e20a57db625c92cbc2b4ea1ea73d1ba6a72c3ddba8d07d0b416"
+    },
+    "SOURCE/lib/models/zyra_developer_preview.dart": {
+      "before_lines": 105,
+      "after_lines": 129,
+      "delta_lines": 24,
+      "new_file": false,
+      "before_sha256": "21c3e870c0bd4acd39078d709a715751dbb99c89bab98a1a541c6bed9dccd914",
+      "after_sha256": "17d42134511e1eba9967ecc284c9f32683591ef461f0b8b7473c6b7e32a64e3e"
+    },
+    "SOURCE/lib/state/zyra_developer_samples.dart": {
+      "before_lines": 1593,
+      "after_lines": 1629,
+      "delta_lines": 36,
+      "new_file": false,
+      "before_sha256": "ffefb1224e1e0acd2f6187d05dc427203145171524c39ba059049514cf9218ca",
+      "after_sha256": "7caafdcae58713189a815e720dde7e3e3bd99d9682c2d3639a722f6461fab4a7"
+    },
+    "SOURCE/lib/widgets/zyra_developer_panel.dart": {
+      "before_lines": 814,
+      "after_lines": 838,
+      "delta_lines": 24,
+      "new_file": false,
+      "before_sha256": "7034a86c51dce37172940bba9ae79c650b5d41829be390cadccacf5d358b618a",
+      "after_sha256": "f933209eb81e91116e09b9f2d300c60361e4fb52e50f87709597b656238a003f"
+    },
+    "SOURCE/lib/widgets/zyra_developer_title.dart": {
+      "before_lines": 1058,
+      "after_lines": 1076,
+      "delta_lines": 18,
+      "new_file": false,
+      "before_sha256": "14b72d6f6671bca5afcc038cbf28dd229af93aab0759334b88e35d2bf286f7f9",
+      "after_sha256": "601a5237db37cb833a0ac2743a02b8753056ab8c52f400be7fa0576d72cc11b4"
+    },
+    "SOURCE/test/journey_inside_host_test.dart": {
+      "before_lines": 0,
+      "after_lines": 1102,
+      "delta_lines": 1102,
+      "new_file": true,
+      "before_sha256": null,
+      "after_sha256": "6602f8a80647c30fc36dca0197172327aff8084d82426ac65b8c4366c61cfeb3"
+    },
+    "SOURCE/test/journey_inside_state_test.dart": {
+      "before_lines": 0,
+      "after_lines": 706,
+      "delta_lines": 706,
+      "new_file": true,
+      "before_sha256": null,
+      "after_sha256": "ac4a81f0ac1b186aaabef7119e543a719383e71820c95f607e1456788332f9c8"
+    },
+    "SOURCE/test/one_journey_bottom_close_cue_test.dart": {
+      "before_lines": 959,
+      "after_lines": 945,
+      "delta_lines": -14,
+      "new_file": false,
+      "before_sha256": "4528367a944e57d4e35dbc1114adad683870928cb7a301f8e03477d5b24986ef",
+      "after_sha256": "f7c5dd6cbefb557b55d1d0dcf2343edea6c9fab5f7d2500bf3a2cf2ccb3bc138"
+    },
+    "SOURCE/test/one_journey_monthly_capacity_widget_test.dart": {
+      "before_lines": 1092,
+      "after_lines": 1083,
+      "delta_lines": -9,
+      "new_file": false,
+      "before_sha256": "a9ff0372915cdb3957363d981cbebe691bc5df026e522806c3777bb8c8088f03",
+      "after_sha256": "f3e270d3eba33a83d790f8d801d19cea10740b52aa8358290d700e70a74aac10"
+    },
+    "SOURCE/test/one_journey_pull_down_routes_test.dart": {
+      "before_lines": 636,
+      "after_lines": 639,
+      "delta_lines": 3,
+      "new_file": false,
+      "before_sha256": "ac404cc2926efe7013ef281beabee82601410a6f98f398dc7a37f67107ac39ee",
+      "after_sha256": "fd68e58820221763284d64eaefc958615df2eb6485952fd428704ab9705a9071"
+    },
+    "SOURCE/test/one_journey_stage_disclosure_test.dart": {
+      "before_lines": 691,
+      "after_lines": 701,
+      "delta_lines": 10,
+      "new_file": false,
+      "before_sha256": "91f9774003bfd96d4f58df4f5a946596c1d8101422740af2d1050de1e65a436e",
+      "after_sha256": "d5c80aea62830755e0635c7f4febd3c9606c06836c934179bde68ffac272aa92"
+    },
+    "SOURCE/test/one_journey_theme_actions_test.dart": {
+      "before_lines": 882,
+      "after_lines": 883,
+      "delta_lines": 1,
+      "new_file": false,
+      "before_sha256": "6f538c473b9027a7336ab5ffab06cd07178ff155f8a7102983bae6aebab0c83d",
+      "after_sha256": "0b094858a3cc12a0b7e3902b6b0acda2d3e8fd9f32ae75f72ccb9a29df35c7fe"
+    },
+    "SOURCE/test/view_request_draft_widget_test.dart": {
+      "before_lines": 5141,
+      "after_lines": 5190,
+      "delta_lines": 49,
+      "new_file": false,
+      "before_sha256": "a50fe199c67d0a1d1892d1393f6efb80ef668c2e4bf97cccf61a817bea164d0e",
+      "after_sha256": "f15744d3a39be1452b651ca567143bcba71b8abf2910e4523f944d1072647401"
+    },
+    "SOURCE/test/visual/line126_coverage_entry_routes_test.dart": {
+      "before_lines": 621,
+      "after_lines": 676,
+      "delta_lines": 55,
+      "new_file": false,
+      "before_sha256": "203e9de153a2764f86075d4966a518ae767534c4a1585705fc2c16b389f2487e",
+      "after_sha256": "8ba17af907bbf4d1bdf6a4064932822940e67d55a4ed45ca75891f59455dfb48"
+    },
+    "SOURCE/test/visual/line188_journey_inside_capture_test.dart": {
+      "before_lines": 0,
+      "after_lines": 589,
+      "delta_lines": 589,
+      "new_file": true,
+      "before_sha256": null,
+      "after_sha256": "0c90edbd26d1a8014ccc9833942e43f55e1a532dfb9ecc9c276edafa35919664"
+    },
+    "SOURCE/test/zyra_developer_panel_entry_test.dart": {
+      "before_lines": 2966,
+      "after_lines": 2992,
+      "delta_lines": 26,
+      "new_file": false,
+      "before_sha256": "e12461863a8d0e722362fe298b2627ed995a557e54621b02074fdb1d15a7f198",
+      "after_sha256": "4f2420135cd553ebceed68fed2db8ebeb2efbb6227fff0cb5c195368accd39a1"
+    },
+    "SOURCE/test/visual/oa316_seeker_baseline_capture_test.dart": {
+      "before_lines": 752,
+      "after_lines": 768,
+      "delta_lines": 16,
+      "new_file": false,
+      "before_sha256": "09e42e76ee84c0b5630a95b0a444fe36f26dafab8b534c0ef076c9eb8fa9ae6a",
+      "after_sha256": "85e5770e62aea20e78f22146c0542741d502509591480302fd76908158127325"
+    },
+    "SOURCE/test/one_journey_guardian_agreement_flow_test.dart": {
+      "before_lines": 543,
+      "after_lines": 565,
+      "delta_lines": 22,
+      "new_file": false,
+      "before_sha256": "1e24e1a7921c20ed27b4a6017c43cec2062e4754981c77c15baddc0447b96b08",
+      "after_sha256": "1b1a8c0bc39832ece491c65e92b5054a9abe04cc1240c65a65633fa2a4ebed90"
+    },
+    "SOURCE/test/visual/line93_time_rules_visual_test.dart": {
+      "before_lines": 282,
+      "after_lines": 292,
+      "delta_lines": 10,
+      "new_file": false,
+      "before_sha256": "c34f86f525279099be9b4424f74303808a984c7fcbccf867e41b0738ceead47b",
+      "after_sha256": "4ab8884897472403ede92b7e832077e5ab7f18bb3869434cf4b1064c1c3ffe97"
+    },
+    "SOURCE/test/visual/lock13_journey_tab_test.dart": {
+      "before_lines": 831,
+      "after_lines": 848,
+      "delta_lines": 17,
+      "new_file": false,
+      "before_sha256": "4a4f8032213f84bdfea608f43a02c519d509fdfd4f17a8867ee5c80f5520d94d",
+      "after_sha256": "c20f4f6763320161289a3653e6246a1d26bc13282992d7339c2fb201ef4c3c90"
+    },
+    "SOURCE/test/visual/line104_own_photo_test.dart": {
+      "before_lines": 305,
+      "after_lines": 322,
+      "delta_lines": 17,
+      "new_file": false,
+      "before_sha256": "c2296aab4cbed22716b30f46142b01702d39ac646ae3d82bb2bb78623e43d00d",
+      "after_sha256": "a484f6fa8b46670bdb6e1466f53d337fd68fbafc667cae349c89b5d470e12a86"
+    }
+  },
+  "goldens": "3061 files / 335 MiB current. All 157 tracked HEAD PNGs have identical content; 2904 existing ignored screenshots are held fixed in the task baseline. No tracked golden refresh or new unignored test PNG.",
+  "goldens_detail": {
+    "live_files": 3061,
+    "live_bytes": 351555510,
+    "head_tracked_files": 157,
+    "head_tracked_bytes": 9624077,
+    "tracked_content_changes": [],
+    "new_unignored_pngs": 0,
+    "ignored_population_held_fixed": 2904
+  },
+  "measurement_tool": {
+    "command": "python3 SYSTEM/tools/blueprint/code_size.py",
+    "sha256": "1784f086c8e45715b9e8bcaf5741bdcdc2a7f90576dbb535f828bd5c9bf74452",
+    "read_only": true,
+    "live_output": "| What | Size |\n|---|---|\n| All app code | 203,657 lines in 401 files |\n| Developer and preview code inside it | 85,840 lines in 119 files |\n| The Founder preview (planned app) | 50,368 lines in 54 files |\n| Test code | 283,165 lines in 712 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n"
+  },
+  "notes": "Final source counts include the narrow retained-test host migrations and admitted local preview photo-one binding correction. Original base remains 9698b1effa56bee7db3e46be4c06799707402dfc. No retired old-app Pause or Restart behavior was added. The measured Pause counter changes from 40 to 41 because its path-based classification includes the new preview simulation enum in models/. The 82-line exact-base difference is existing ignored-local app source held fixed in the task baseline. Goldens totals include ignored existing diagnostics. No Flutter command was run for this measurement.",
+  "old_app_counter_scope": {
+    "definition": "The read-only tool labels every Dart file outside /dev/ as old app, except the shared Founder dashboard. It counts regex presence, not retired runtime behavior.",
+    "Pause_before": 40,
+    "Pause_after": 41,
+    "Restart_before": 1,
+    "Restart_after": 1,
+    "additional_Pause_match_path": "SOURCE/lib/models/zyra_developer_preview.dart",
+    "additional_match_scope": "The line 188 preview simulation enum is stored in models/, so the path-based counter includes it. No retired old-app Pause or Restart behavior was added."
+  },
+  "source_file_hashes": {
+    "README.md": {
+      "before_sha256": "f15be419bd18bb451d8c8fb81ac016119fa2dca5907ab33e3e76a27a610246b6",
+      "after_sha256": "e6681c4b39e6e23c7190d0c931791bc31617d4510ea389a0b3010d0c5e33a565"
+    },
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": {
+      "before_sha256": "d39a7e170f538f658b4a6a783cc15838f544d032139c89c5c9a860fb85d5924e",
+      "after_sha256": "9cbc3c84599d100fd7e403decedfb018e68a01f376c3668754e8df5f898caa20"
+    },
+    "SOURCE/lib/dev/zyra_one_journey_inside_content.dart": {
+      "before_sha256": null,
+      "after_sha256": "26e633f722cac7f09e77e04bc5e81de0967a056b9ae13d0b59029904c9f96eb4"
+    },
+    "SOURCE/lib/dev/zyra_one_journey_inside_page.dart": {
+      "before_sha256": null,
+      "after_sha256": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465"
+    },
+    "SOURCE/lib/dev/zyra_one_journey_inside_state.dart": {
+      "before_sha256": null,
+      "after_sha256": "915629a8599646030143f23e7a4b1fb6a877d1b0756fc792dc952faafc1dd89c"
+    },
+    "SOURCE/lib/dev/zyra_one_journey_tab.dart": {
+      "before_sha256": "416446a19c3019b7f6b0bf36c429576d17f4f216c97c8ba93f00fd45b5cd8b11",
+      "after_sha256": "43e2f409d7954c384c0bc91a5d5add95ad54821352bbff73fb95a37e97de5d92"
+    },
+    "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart": {
+      "before_sha256": "f67601ae608027c7d24f1c43e23b3ec5709fe95d322d96ec2407a854405c7c98",
+      "after_sha256": "8a40325517b79e20a57db625c92cbc2b4ea1ea73d1ba6a72c3ddba8d07d0b416"
+    },
+    "SOURCE/lib/models/zyra_developer_preview.dart": {
+      "before_sha256": "21c3e870c0bd4acd39078d709a715751dbb99c89bab98a1a541c6bed9dccd914",
+      "after_sha256": "17d42134511e1eba9967ecc284c9f32683591ef461f0b8b7473c6b7e32a64e3e"
+    },
+    "SOURCE/lib/state/zyra_developer_samples.dart": {
+      "before_sha256": "ffefb1224e1e0acd2f6187d05dc427203145171524c39ba059049514cf9218ca",
+      "after_sha256": "7caafdcae58713189a815e720dde7e3e3bd99d9682c2d3639a722f6461fab4a7"
+    },
+    "SOURCE/lib/widgets/zyra_developer_panel.dart": {
+      "before_sha256": "7034a86c51dce37172940bba9ae79c650b5d41829be390cadccacf5d358b618a",
+      "after_sha256": "f933209eb81e91116e09b9f2d300c60361e4fb52e50f87709597b656238a003f"
+    },
+    "SOURCE/lib/widgets/zyra_developer_title.dart": {
+      "before_sha256": "14b72d6f6671bca5afcc038cbf28dd229af93aab0759334b88e35d2bf286f7f9",
+      "after_sha256": "601a5237db37cb833a0ac2743a02b8753056ab8c52f400be7fa0576d72cc11b4"
+    },
+    "SOURCE/test/journey_inside_host_test.dart": {
+      "before_sha256": null,
+      "after_sha256": "6602f8a80647c30fc36dca0197172327aff8084d82426ac65b8c4366c61cfeb3"
+    },
+    "SOURCE/test/journey_inside_state_test.dart": {
+      "before_sha256": null,
+      "after_sha256": "ac4a81f0ac1b186aaabef7119e543a719383e71820c95f607e1456788332f9c8"
+    },
+    "SOURCE/test/one_journey_bottom_close_cue_test.dart": {
+      "before_sha256": "4528367a944e57d4e35dbc1114adad683870928cb7a301f8e03477d5b24986ef",
+      "after_sha256": "f7c5dd6cbefb557b55d1d0dcf2343edea6c9fab5f7d2500bf3a2cf2ccb3bc138"
+    },
+    "SOURCE/test/one_journey_monthly_capacity_widget_test.dart": {
+      "before_sha256": "a9ff0372915cdb3957363d981cbebe691bc5df026e522806c3777bb8c8088f03",
+      "after_sha256": "f3e270d3eba33a83d790f8d801d19cea10740b52aa8358290d700e70a74aac10"
+    },
+    "SOURCE/test/one_journey_pull_down_routes_test.dart": {
+      "before_sha256": "ac404cc2926efe7013ef281beabee82601410a6f98f398dc7a37f67107ac39ee",
+      "after_sha256": "fd68e58820221763284d64eaefc958615df2eb6485952fd428704ab9705a9071"
+    },
+    "SOURCE/test/one_journey_stage_disclosure_test.dart": {
+      "before_sha256": "91f9774003bfd96d4f58df4f5a946596c1d8101422740af2d1050de1e65a436e",
+      "after_sha256": "d5c80aea62830755e0635c7f4febd3c9606c06836c934179bde68ffac272aa92"
+    },
+    "SOURCE/test/one_journey_theme_actions_test.dart": {
+      "before_sha256": "6f538c473b9027a7336ab5ffab06cd07178ff155f8a7102983bae6aebab0c83d",
+      "after_sha256": "0b094858a3cc12a0b7e3902b6b0acda2d3e8fd9f32ae75f72ccb9a29df35c7fe"
+    },
+    "SOURCE/test/view_request_draft_widget_test.dart": {
+      "before_sha256": "a50fe199c67d0a1d1892d1393f6efb80ef668c2e4bf97cccf61a817bea164d0e",
+      "after_sha256": "f15744d3a39be1452b651ca567143bcba71b8abf2910e4523f944d1072647401"
+    },
+    "SOURCE/test/visual/line126_coverage_entry_routes_test.dart": {
+      "before_sha256": "203e9de153a2764f86075d4966a518ae767534c4a1585705fc2c16b389f2487e",
+      "after_sha256": "8ba17af907bbf4d1bdf6a4064932822940e67d55a4ed45ca75891f59455dfb48"
+    },
+    "SOURCE/test/visual/line188_journey_inside_capture_test.dart": {
+      "before_sha256": null,
+      "after_sha256": "0c90edbd26d1a8014ccc9833942e43f55e1a532dfb9ecc9c276edafa35919664"
+    },
+    "SOURCE/test/zyra_developer_panel_entry_test.dart": {
+      "before_sha256": "e12461863a8d0e722362fe298b2627ed995a557e54621b02074fdb1d15a7f198",
+      "after_sha256": "4f2420135cd553ebceed68fed2db8ebeb2efbb6227fff0cb5c195368accd39a1"
+    },
+    "SOURCE/test/visual/oa316_seeker_baseline_capture_test.dart": {
+      "before_sha256": "09e42e76ee84c0b5630a95b0a444fe36f26dafab8b534c0ef076c9eb8fa9ae6a",
+      "after_sha256": "85e5770e62aea20e78f22146c0542741d502509591480302fd76908158127325"
+    },
+    "SOURCE/test/one_journey_guardian_agreement_flow_test.dart": {
+      "before_sha256": "1e24e1a7921c20ed27b4a6017c43cec2062e4754981c77c15baddc0447b96b08",
+      "after_sha256": "1b1a8c0bc39832ece491c65e92b5054a9abe04cc1240c65a65633fa2a4ebed90"
+    },
+    "SOURCE/test/visual/line93_time_rules_visual_test.dart": {
+      "before_sha256": "c34f86f525279099be9b4424f74303808a984c7fcbccf867e41b0738ceead47b",
+      "after_sha256": "4ab8884897472403ede92b7e832077e5ab7f18bb3869434cf4b1064c1c3ffe97"
+    },
+    "SOURCE/test/visual/lock13_journey_tab_test.dart": {
+      "before_sha256": "4a4f8032213f84bdfea608f43a02c519d509fdfd4f17a8867ee5c80f5520d94d",
+      "after_sha256": "c20f4f6763320161289a3653e6246a1d26bc13282992d7339c2fb201ef4c3c90"
+    },
+    "SOURCE/test/visual/line104_own_photo_test.dart": {
+      "before_sha256": "c2296aab4cbed22716b30f46142b01702d39ac646ae3d82bb2bb78623e43d00d",
+      "after_sha256": "a484f6fa8b46670bdb6e1466f53d337fd68fbafc667cae349c89b5d470e12a86"
+    }
+  },
+  "source_fence": {
+    "files": 27,
+    "dart_files": 26,
+    "all_live_hashes_match": true,
+    "original_base": "9698b1effa56bee7db3e46be4c06799707402dfc"
+  }
+}

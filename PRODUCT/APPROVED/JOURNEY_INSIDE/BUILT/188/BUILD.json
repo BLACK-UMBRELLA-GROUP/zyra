@@ -1,0 +1,14 @@
+{
+  "queue": 188,
+  "source_commit": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+  "base": "9698b1effa56bee7db3e46be4c06799707402dfc",
+  "flutter": "3.44.2",
+  "build_mode": "Founder sample-data preview; protected Flutter widget/state tests",
+  "timestamp_utc": "2026-12-04T20:09:03.410097+00:00",
+  "live": false,
+  "native_build": false,
+  "phone_update": false,
+  "sdk_pins_sha256": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d",
+  "driver_sha256": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+  "compiled_artifacts_in_evidence": false
+}

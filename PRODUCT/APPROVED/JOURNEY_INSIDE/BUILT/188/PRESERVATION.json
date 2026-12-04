@@ -1,0 +1,11 @@
+{
+  "checked_utc": "2026-12-04T20:09:03.410097+00:00",
+  "protected_files": 27045,
+  "protected_differences": [],
+  "inherited_foreign_working_files": 656,
+  "foreign_working_differences": [],
+  "foreign_index_exact": true,
+  "owned_queue_change": "Only188 row, captured in OWNED_REGISTER_ROWS;189 unchanged.",
+  "goldens": "3061 files/335MiB unchanged; no capture opt-in outside188; Q264 ignored audit copies retained.",
+  "source_fence_exact": true
+}

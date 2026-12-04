@@ -1,0 +1,433 @@
+{
+  "schema": "ZYRA_LOCAL_CHECKS_V1",
+  "queue": 188,
+  "document": "DOC-ZYRA-0588",
+  "recorded_utc": "2026-12-04T19:46:35.299Z",
+  "project_root": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA",
+  "status": "LOCAL_VERIFICATION_COMPLETE_WITH_FOCUSED_REPLAY",
+  "claim_limits": {
+    "single_broad_all_pass": false,
+    "additive_unique_case_total": null,
+    "reason": "Runs overlap. The broad run remains573pass/1superseded assertion. Affected line126 replay passed50; retained baseline replay passed9; three retained route files separately passed30; photo file passed2 after the actual host binding correction; final host/photo regression passed26. No summed unique-case count or single broad all-pass run is claimed.",
+    "hosted_ci": "Separate exact-source release gate; not claimed by this local receipt.",
+    "source_scope": "Final host/photo regression and full analyzer bind the final27-file source fence. Earlier focused runs remain separate actual run records. The four capture source hashes, CAPTURE_MANIFEST.json and VISUAL_REVIEW.json remain unchanged."
+  },
+  "source_identity": {
+    "fence_sha256": "055cf71f4daeb09274f6fb256ae85213f5f5d204332ed289a9c4d1459e6f1a00",
+    "files": 27,
+    "current_files_match_fence": true,
+    "sha256_by_path": {
+      "README.md": "e6681c4b39e6e23c7190d0c931791bc31617d4510ea389a0b3010d0c5e33a565",
+      "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "9cbc3c84599d100fd7e403decedfb018e68a01f376c3668754e8df5f898caa20",
+      "SOURCE/lib/dev/zyra_one_journey_inside_content.dart": "26e633f722cac7f09e77e04bc5e81de0967a056b9ae13d0b59029904c9f96eb4",
+      "SOURCE/lib/dev/zyra_one_journey_inside_page.dart": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465",
+      "SOURCE/lib/dev/zyra_one_journey_inside_state.dart": "915629a8599646030143f23e7a4b1fb6a877d1b0756fc792dc952faafc1dd89c",
+      "SOURCE/lib/dev/zyra_one_journey_tab.dart": "43e2f409d7954c384c0bc91a5d5add95ad54821352bbff73fb95a37e97de5d92",
+      "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart": "8a40325517b79e20a57db625c92cbc2b4ea1ea73d1ba6a72c3ddba8d07d0b416",
+      "SOURCE/lib/models/zyra_developer_preview.dart": "17d42134511e1eba9967ecc284c9f32683591ef461f0b8b7473c6b7e32a64e3e",
+      "SOURCE/lib/state/zyra_developer_samples.dart": "7caafdcae58713189a815e720dde7e3e3bd99d9682c2d3639a722f6461fab4a7",
+      "SOURCE/lib/widgets/zyra_developer_panel.dart": "f933209eb81e91116e09b9f2d300c60361e4fb52e50f87709597b656238a003f",
+      "SOURCE/lib/widgets/zyra_developer_title.dart": "601a5237db37cb833a0ac2743a02b8753056ab8c52f400be7fa0576d72cc11b4",
+      "SOURCE/test/journey_inside_host_test.dart": "6602f8a80647c30fc36dca0197172327aff8084d82426ac65b8c4366c61cfeb3",
+      "SOURCE/test/journey_inside_state_test.dart": "ac4a81f0ac1b186aaabef7119e543a719383e71820c95f607e1456788332f9c8",
+      "SOURCE/test/one_journey_bottom_close_cue_test.dart": "f7c5dd6cbefb557b55d1d0dcf2343edea6c9fab5f7d2500bf3a2cf2ccb3bc138",
+      "SOURCE/test/one_journey_monthly_capacity_widget_test.dart": "f3e270d3eba33a83d790f8d801d19cea10740b52aa8358290d700e70a74aac10",
+      "SOURCE/test/one_journey_pull_down_routes_test.dart": "fd68e58820221763284d64eaefc958615df2eb6485952fd428704ab9705a9071",
+      "SOURCE/test/one_journey_stage_disclosure_test.dart": "d5c80aea62830755e0635c7f4febd3c9606c06836c934179bde68ffac272aa92",
+      "SOURCE/test/one_journey_theme_actions_test.dart": "0b094858a3cc12a0b7e3902b6b0acda2d3e8fd9f32ae75f72ccb9a29df35c7fe",
+      "SOURCE/test/view_request_draft_widget_test.dart": "f15744d3a39be1452b651ca567143bcba71b8abf2910e4523f944d1072647401",
+      "SOURCE/test/visual/line126_coverage_entry_routes_test.dart": "8ba17af907bbf4d1bdf6a4064932822940e67d55a4ed45ca75891f59455dfb48",
+      "SOURCE/test/visual/line188_journey_inside_capture_test.dart": "0c90edbd26d1a8014ccc9833942e43f55e1a532dfb9ecc9c276edafa35919664",
+      "SOURCE/test/zyra_developer_panel_entry_test.dart": "4f2420135cd553ebceed68fed2db8ebeb2efbb6227fff0cb5c195368accd39a1",
+      "SOURCE/test/visual/oa316_seeker_baseline_capture_test.dart": "85e5770e62aea20e78f22146c0542741d502509591480302fd76908158127325",
+      "SOURCE/test/one_journey_guardian_agreement_flow_test.dart": "1b1a8c0bc39832ece491c65e92b5054a9abe04cc1240c65a65633fa2a4ebed90",
+      "SOURCE/test/visual/line93_time_rules_visual_test.dart": "4ab8884897472403ede92b7e832077e5ab7f18bb3869434cf4b1064c1c3ffe97",
+      "SOURCE/test/visual/lock13_journey_tab_test.dart": "c20f4f6763320161289a3653e6246a1d26bc13282992d7339c2fb201ef4c3c90",
+      "SOURCE/test/visual/line104_own_photo_test.dart": "a484f6fa8b46670bdb6e1466f53d337fd68fbafc667cae349c89b5d470e12a86"
+    },
+    "capture_source_paths": [
+      "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+      "SOURCE/lib/dev/zyra_one_journey_inside_state.dart",
+      "SOURCE/lib/dev/zyra_one_journey_inside_content.dart",
+      "SOURCE/test/visual/line188_journey_inside_capture_test.dart"
+    ],
+    "capture_source_hashes_unchanged": true
+  },
+  "checks": {
+    "capture": {
+      "status": "PASS",
+      "log": {
+        "path": "SOURCE/build/line188/CAPTURE_RUN.log",
+        "sha256": "0daf8c97d98bad3b0ea5a9223cb2c7fe3aef1adab595f916cf1fb6c12b4cab30",
+        "terminal": "02:16 +9: All tests passed!",
+        "duration": "02:16",
+        "passed": 9,
+        "failed": 0,
+        "raw_status": "PASS"
+      },
+      "cases": 9,
+      "normal_master_states": 26,
+      "screenshots": 154,
+      "comparisons": 26,
+      "raster_reports": 154,
+      "text_runs": 1536,
+      "findings": 0,
+      "fit_settings": 4,
+      "maximum_answer_question_frames": 104,
+      "capture_manifest_sha256": "03cecb652f8e5dfdb19827628ef3e017fe38b4a0732ec72c3e623667235f3ce9",
+      "visual_review_sha256": "3ef16a97e8833dd1130f5c292a2e203ca08ac9acfb7778053b5512a7a8a9db6c",
+      "visual_verdict": "All26 EXACT_DIFFERENCES; authorized/environment differences recorded; V01–V08 resolved."
+    },
+    "broad_focused": {
+      "status": "SUPERSEDED_ASSERTION_RESOLVED_BY_FULL_FILE_REPLAY",
+      "log": {
+        "path": "SOURCE/build/line188_final_focused.log",
+        "sha256": "da82eff521b705ec2a7d266a8e24ea8d1480cdd9cf60e80fa4fca96279172f15",
+        "terminal": "01:23 +573 -1: Some tests failed.",
+        "duration": "01:23",
+        "passed": 573,
+        "failed": 1,
+        "raw_status": "FAILED"
+      },
+      "command_files_count": 24,
+      "printed_repository_suite_paths": 22,
+      "failed_file": "SOURCE/test/visual/line126_coverage_entry_routes_test.dart",
+      "failed_case": "line126 Seeker Basic paid Additional Guardian agreement (variant: TargetPlatform.iOS)",
+      "disposition": "Obsolete preparing-route checkpoint expectation migrated narrowly; no app code change. Original failed result retained;50-case full-file replay below supersedes this assertion only."
+    },
+    "affected_line126_full_file_replay": {
+      "status": "PASS",
+      "log": {
+        "path": "SOURCE/build/line188_line126_retry.log",
+        "sha256": "b7c16cb1600862841bd6202b77ffd22c88ef2be561726d1cf8ecac6edd703571",
+        "terminal": "00:06 +50: All tests passed!",
+        "duration": "00:06",
+        "passed": 50,
+        "failed": 0,
+        "raw_status": "PASS"
+      },
+      "file": "SOURCE/test/visual/line126_coverage_entry_routes_test.dart",
+      "scope": "Complete affected file;50 passed; overlaps broad run."
+    },
+    "two_explicit_policy_photo_suites": {
+      "status": "PASS",
+      "log": {
+        "path": "SOURCE/build/line188_policy_photo_confirm.log",
+        "sha256": "2d339a8591bf75d47245af491b153a86894a668273da72d8a2e10c69179ac2a5",
+        "terminal": "00:00 +7: All tests passed!",
+        "duration": "00:00",
+        "passed": 7,
+        "failed": 0,
+        "raw_status": "PASS"
+      },
+      "files": [
+        "SOURCE/test/zyra_guardian_journey_photo_gate_test.dart",
+        "SOURCE/test/zyra_internal_founder_policy_test.dart"
+      ],
+      "scope": "Two command files without separately printed broad-log paths, explicitly confirmed7/7."
+    },
+    "prior_late_owned_routes": {
+      "status": "PASS",
+      "log": {
+        "path": "SOURCE/build/line188_late_owned_routes_final.log",
+        "sha256": "0a68c9593b3bfc6c452aef4df64928ec1603306d04fc17d942fe8dfac4345a65",
+        "terminal": "00:29 +176: All tests passed!",
+        "duration": "00:29",
+        "passed": 176,
+        "failed": 0,
+        "raw_status": "PASS"
+      },
+      "files": [
+        "SOURCE/test/journey_inside_host_test.dart",
+        "SOURCE/test/one_journey_stage_disclosure_test.dart",
+        "SOURCE/test/one_journey_monthly_capacity_widget_test.dart",
+        "SOURCE/test/view_request_draft_widget_test.dart"
+      ],
+      "scope": "Prior targeted176-case pass; overlaps broad run and is not added to a unique total."
+    },
+    "final_analyzer": {
+      "path": "SOURCE/build/line188_analyze.log",
+      "sha256": "c07a50fb535a53e12a75c66dd7ecf0f068454b5599ed6f90b4a8814da3caf3b1",
+      "status": "PASS",
+      "issues": 0,
+      "seconds": 7.8,
+      "terminal": "No issues found! (ran in 7.8s)",
+      "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+      "source_fence_sha256": "055cf71f4daeb09274f6fb256ae85213f5f5d204332ed289a9c4d1459e6f1a00",
+      "dependency_note": {
+        "versions_pubspec_and_lock": "Unchanged per parent preservation verification.",
+        "separate_package_fetch_command": "None run by this line."
+      }
+    },
+    "affected_baseline_full_file_replay": {
+      "status": "PASS",
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0,
+      "file": "SOURCE/test/visual/oa316_seeker_baseline_capture_test.dart",
+      "source_sha256": "85e5770e62aea20e78f22146c0542741d502509591480302fd76908158127325",
+      "scope": "Complete nine-case affected retained baseline file; existing cases and capture opt-in unchanged. Captures disabled using the existing audit-only registration seam with no raster callback.",
+      "log": {
+        "path": "SOURCE/build/line188_oa316_read_only.log",
+        "sha256": "d8d8fa66d217943ae074fd82aefffd19d3aafd3b91f99432ba785575329cef43",
+        "terminal": "00:08 +9: All tests passed!",
+        "duration": "00:08",
+        "passed": 9,
+        "failed": 0,
+        "raw_status": "PASS"
+      },
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub '/Users/shakeelahmad/Documents/Codex/2026-12-04/zyra-line-188-seeker-journey/work/line188_oa316_read_only_test.dart' --reporter expanded",
+      "wrapper": {
+        "path": "/Users/shakeelahmad/Documents/Codex/2026-12-04/zyra-line-188-seeker-journey/work/line188_oa316_read_only_test.dart",
+        "sha256": "87ebe7a789c47b535530a8b2c5ea13fef8191df68dc2ee7bfd290f3d87be700a",
+        "mode": "baselineTextAuditOnly=true; baselineTextAudit=null; no capture dart-defines; no source copy published."
+      },
+      "protected_outputs": {
+        "files_before": 1185,
+        "files_after": 1185,
+        "differences": 0,
+        "receipt": {
+          "path": "/Users/shakeelahmad/Documents/Codex/2026-12-04/zyra-line-188-seeker-journey/work/line188_oa316_read_only_receipt.json",
+          "sha256": "27a75c2c192dd4221c7001e7b7540451e6b08db4cdabffa4d230fe51754b93a0"
+        }
+      },
+      "focused_analyzer": {
+        "command": "node tooling/no_git_driver.mjs dart analyze test/visual/oa316_seeker_baseline_capture_test.dart",
+        "path": "SOURCE/build/line188_oa316_analyze.log",
+        "sha256": "7235426db9cd364348d4e35c0e732e97d3ca4ce3aaf4d78fa34a680a4ae63e4c",
+        "status": "PASS",
+        "issues": 0,
+        "terminal": "No issues found!"
+      },
+      "superseded_helper_attempt": {
+        "passed": 8,
+        "failed": 1,
+        "reason": "Additional helper action-label assumption rejected existing self_ready card; removed assumption. No app change.",
+        "log": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line188_oa316_read_only_attempt1.log",
+        "log_sha256": "cce8cf962b6ed12508a3fd9b8e0d3152ab105ba54e6e65c9ad2f609d6d51a8c4"
+      },
+      "disposition": "Two retired assumptions migrated: preparing Journey restore now asserts the addressed card; paid agreement begins via that card current action. No app code or baseline pixels changed.",
+      "independent_review": {
+        "status": "CLEAR",
+        "reviewer": "/root/scope_review",
+        "source_sha256": "85e5770e62aea20e78f22146c0542741d502509591480302fd76908158127325",
+        "protected_files_independently_verified": 1185,
+        "protected_differences": 0
+      }
+    },
+    "retained_route_recovery_batch": {
+      "status": "PASS",
+      "files": 3,
+      "passed": 30,
+      "failed": 0,
+      "skipped": 0,
+      "scope": "Three separate complete affected retained-file replays: Guardian agreement10, LOCK13 Journey tab17, line93 time rules3. This is not a single30-case invocation and is not an additive unique total with other runs.",
+      "replays": [
+        {
+          "file": "SOURCE/test/one_journey_guardian_agreement_flow_test.dart",
+          "source_sha256": "1b1a8c0bc39832ece491c65e92b5054a9abe04cc1240c65a65633fa2a4ebed90",
+          "passed": 10,
+          "log": {
+            "path": "SOURCE/build/line188_guardian_agreement_focused.log",
+            "sha256": "24ef0e4135afd54ed6178fbcd9211629de3191a4d28a5a8648ceff4b387eebad",
+            "terminal": "00:02 +10: All tests passed!",
+            "duration": "00:02",
+            "passed": 10,
+            "failed": 0,
+            "raw_status": "PASS"
+          },
+          "receipt": {
+            "path": "/Users/shakeelahmad/Documents/Codex/2026-12-04/zyra-line-188-seeker-journey/work/line188_guardian_agreement_receipt.json",
+            "sha256": "080d591d5979a0e96e82d0686a9ecf9238dda521756484b1deba0ecf16166d57"
+          },
+          "independent_review": "scope_review CLEAR; all existing paid consent/ABA/plan/role/privacy/offline assertions retained",
+          "scope": "Only retired preparing-page selectors/one obsolete intermediate Back updated; no app changes"
+        },
+        {
+          "file": "SOURCE/test/visual/lock13_journey_tab_test.dart",
+          "source_sha256": "c20f4f6763320161289a3653e6246a1d26bc13282992d7339c2fb201ef4c3c90",
+          "passed": 17,
+          "log": {
+            "path": "SOURCE/build/line188_lock13_readonly.log",
+            "sha256": "fe0e86b5c7483d2d26b1b8a2b5ef19a729c946090b4964e665ba47732f713343",
+            "terminal": "00:06 +17: All tests passed!",
+            "duration": "00:06",
+            "passed": 17,
+            "failed": 0,
+            "raw_status": "PASS"
+          },
+          "receipt": {
+            "path": "/Users/shakeelahmad/Documents/Codex/2026-12-04/zyra-line-188-seeker-journey/work/line188_lock13_readonly_receipt.json",
+            "sha256": "27453b4112e23a938877e97daf8b638bfd725e73404a51d87b1f455a6819552a"
+          },
+          "wrapper_sha256": "d30362dd9df43d0c2e4bef181000e6026ff40cbad9d773c069fda20a194f28a6",
+          "mode": "Existing baselineTextAuditOnly=true; no baselineTextAudit callback; original17 cases run; capture/write branches remain unmodified and disabled.",
+          "protected_outputs": {
+            "files": 355,
+            "differences": 0
+          },
+          "independent_review": {
+            "status": "CLEAR",
+            "reviewer": "/root/captures",
+            "source_sha256": "c20f4f6763320161289a3653e6246a1d26bc13282992d7339c2fb201ef4c3c90"
+          },
+          "scope": "Only preparing-card assertion block changed. No app source, git, proof, PNG or golden mutation."
+        },
+        {
+          "file": "SOURCE/test/visual/line93_time_rules_visual_test.dart",
+          "source_sha256": "4ab8884897472403ede92b7e832077e5ab7f18bb3869434cf4b1064c1c3ffe97",
+          "passed": 3,
+          "log": {
+            "path": "SOURCE/build/line188_line93_focused.log",
+            "sha256": "c840d9f8c29e83d2990f664df10863ef1d0e7010967418db5b2d598e07566181",
+            "terminal": "00:02 +3: All tests passed!",
+            "duration": "00:02",
+            "passed": 3,
+            "failed": 0,
+            "raw_status": "PASS"
+          },
+          "receipt": {
+            "path": "/Users/shakeelahmad/Documents/Codex/2026-12-04/zyra-line-188-seeker-journey/work/line188_line93_read_only_receipt.json",
+            "sha256": "d1e9b3976d7c4232a33552b5a8edb47a2999ca62ea75c894f01d986099a89777"
+          },
+          "command": "node tooling/no_git_driver.mjs flutter test --no-pub test/visual/line93_time_rules_visual_test.dart --reporter expanded",
+          "mode": "Direct original file; ZYRA_LINE93_CAPTURE_DIR default empty; setup evidenceRoot:null; no capture flags or wrapper; shared baselineTextAudit callback null.",
+          "protected_outputs": {
+            "files": 1185,
+            "differences": 0
+          },
+          "focused_analyzer": {
+            "command": "node tooling/no_git_driver.mjs dart analyze test/visual/line93_time_rules_visual_test.dart",
+            "path": "SOURCE/build/line188_line93_analyze.log",
+            "sha256": "aaf686a89a9b462bc4db1dbbee86fefe09f1e43b13e967658b97fcf8389b2d63",
+            "status": "PASS",
+            "issues": 0,
+            "terminal": "No issues found!"
+          },
+          "independent_review": {
+            "status": "CLEAR",
+            "reviewer": "/root/scope_review",
+            "source_sha256": "4ab8884897472403ede92b7e832077e5ab7f18bb3869434cf4b1064c1c3ffe97",
+            "scope": "Only ready-reminder destination assertions migrated. Explicit ownReady action preserved; peerReadyfalse/statepreparing/addressedSara waiting disabled card asserted. Capture gates and all existing deadline/expiry cases preserved."
+          }
+        }
+      ]
+    },
+    "affected_line104_full_file_replay": {
+      "status": "PASS",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "file": "SOURCE/test/visual/line104_own_photo_test.dart",
+      "source_sha256": "a484f6fa8b46670bdb6e1466f53d337fd68fbafc667cae349c89b5d470e12a86",
+      "host_source_sha256": "9cbc3c84599d100fd7e403decedfb018e68a01f376c3668754e8df5f898caa20",
+      "log": {
+        "path": "SOURCE/build/line188_line104_focused.log",
+        "sha256": "144576dbe9fa7908b66d48a661e8845b426c0a641d01aad3c6c9aca45c330bbc",
+        "terminal": "00:03 +2: All tests passed!",
+        "duration": "00:03",
+        "passed": 2,
+        "failed": 0,
+        "raw_status": "PASS"
+      },
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub test/visual/line104_own_photo_test.dart --reporter expanded",
+      "mode": "Direct original file; ZYRA_LINE104_CAPTURE default false; setup evidenceRoot:null; save and extra capture case disabled; no wrapper or capture flags.",
+      "receipt": {
+        "path": "/Users/shakeelahmad/Documents/Codex/2026-12-04/zyra-line-188-seeker-journey/work/line188_line104_read_only_receipt.json",
+        "sha256": "b0ef99a15dea918163d20e2a8586fdedfab304282d93b441256f17cec5e4c345"
+      },
+      "protected_outputs": {
+        "files": 1208,
+        "differences": 0
+      },
+      "focused_analyzer": {
+        "command": "node tooling/no_git_driver.mjs dart analyze test/visual/line104_own_photo_test.dart",
+        "path": "SOURCE/build/line188_line104_analyze.log",
+        "sha256": "477ae8e93e25f5c894ee93197b213b275d11372018a08ba42609d5d918b1ec14",
+        "status": "PASS",
+        "issues": 0,
+        "terminal": "No issues found!"
+      },
+      "independent_review": {
+        "status": "CLEAR",
+        "reviewer": "/root/scope_review",
+        "source_sha256": "a484f6fa8b46670bdb6e1466f53d337fd68fbafc667cae349c89b5d470e12a86",
+        "protected_files_independently_verified": 1208,
+        "protected_differences": 0,
+        "scope": "Actual null/current/promoted own portrait and all original Seeker/Guardian photo/privacy checks preserved; host provider permission/attempt/block gate reviewed. No capture or source edits requested."
+      },
+      "superseded_actual_host_photo_failure": {
+        "path": "SOURCE/build/line188_line104_focused_attempt1.log",
+        "sha256": "7dda269ef91dd48fa2d321115d712e844313fef224ca6c7fe6014986f54b1838",
+        "passed": 0,
+        "failed": 2,
+        "reason": "Actual host hardcoded sample AssetImage instead of current admitted owner photo, so both empty and data-photo checks failed. Parent corrected owned host source to reuse existing local-photo helper under authority/attempt/block gates; same two checks then passed."
+      },
+      "disposition": "Resolved actual host photo binding: reuse current admitted owner photo through existing local-photo helper under attempt, owner authority and blocked-person gates. Original null placeholder and exact current/promoted photo bytes are verified on the rendered Inside portrait; all prior Seeker/Guardian privacy and photo checks remain."
+    },
+    "final_host_photo_regression": {
+      "status": "PASS",
+      "passed": 26,
+      "failed": 0,
+      "skipped": 0,
+      "log": {
+        "path": "SOURCE/build/line188_final_host_photo.log",
+        "sha256": "0efb8c77606e35403cea99ed685934fb4d0d44e51fdd8e266ada62ebb741067e",
+        "terminal": "00:06 +26: All tests passed!",
+        "duration": "00:06",
+        "passed": 26,
+        "failed": 0,
+        "raw_status": "PASS"
+      },
+      "files": [
+        "SOURCE/test/journey_inside_host_test.dart",
+        "SOURCE/test/zyra_guardian_journey_photo_gate_test.dart"
+      ],
+      "scope": "Final27-file candidate:25 actual host cases plus1 existing local-photo permission/provider gate; follows the owned host photo binding correction.",
+      "host_source_sha256": "9cbc3c84599d100fd7e403decedfb018e68a01f376c3668754e8df5f898caa20",
+      "source_fence_sha256": "055cf71f4daeb09274f6fb256ae85213f5f5d204332ed289a9c4d1459e6f1a00"
+    }
+  },
+  "named_command_files": [
+    "SOURCE/test/journey_inside_state_test.dart",
+    "SOURCE/test/journey_inside_host_test.dart",
+    "SOURCE/test/one_journey_stage_disclosure_test.dart",
+    "SOURCE/test/one_journey_monthly_capacity_widget_test.dart",
+    "SOURCE/test/view_request_draft_widget_test.dart",
+    "SOURCE/test/one_journey_theme_actions_test.dart",
+    "SOURCE/test/one_journey_pull_down_routes_test.dart",
+    "SOURCE/test/one_journey_bottom_close_cue_test.dart",
+    "SOURCE/test/one_journey_current_presentation_test.dart",
+    "SOURCE/test/visual/line126_coverage_entry_routes_test.dart",
+    "SOURCE/test/one_journey_prior_compatibility_access_test.dart",
+    "SOURCE/test/one_journey_inline_options_test.dart",
+    "SOURCE/test/journey_options_v3_layout_test.dart",
+    "SOURCE/test/one_journey_resume_checkpoint_test.dart",
+    "SOURCE/test/preview_navigation_checkpoint_test.dart",
+    "SOURCE/test/zyra_one_app_identity_admission_test.dart",
+    "SOURCE/test/zyra_concept_preview_boundary_test.dart",
+    "SOURCE/test/zyra_developer_samples_test.dart",
+    "SOURCE/test/zyra_developer_panel_entry_test.dart",
+    "SOURCE/test/zyra_developer_panel_test.dart",
+    "SOURCE/test/zyra_developer_route_gate_test.dart",
+    "SOURCE/test/developer_controls_release_safety_test.dart",
+    "SOURCE/test/zyra_guardian_journey_photo_gate_test.dart",
+    "SOURCE/test/zyra_internal_founder_policy_test.dart"
+  ],
+  "suite_count_provenance": "22 actual SOURCE/test paths printed in broad log plus2 explicit passing files. Flutter framework stack paths test/src/widget_tester.dart and test/src/binding.dart are excluded from suite counts.",
+  "skips": {
+    "new_skips_added": 0,
+    "observed_skipped_counts": 0,
+    "basis": "Independent source review retained cases without added skips; attached terminal logs show no skip count."
+  },
+  "preservation": {
+    "checked_utc": "2026-12-04T19:17:56.699662+00:00",
+    "receipt_sha256": "dd900069f966c6f55553603f1017a654fc216581c35793f2785ad7cfa1bdcfbd",
+    "protected_files": 27045,
+    "protected_differences": 0,
+    "inherited_working_files": 657,
+    "foreign_working_differences": 0,
+    "inherited_index_exact": true
+  },
+  "execution_for_this_receipt": "Read actual logs, receipts and hashes; updated only CHECKS in188. No app source edit, Git command, capture rerun, golden promotion, or new skipped case."
+}

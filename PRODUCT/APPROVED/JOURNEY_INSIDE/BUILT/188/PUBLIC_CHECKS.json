@@ -1,0 +1,269 @@
+{
+  "source_push": {
+    "checked_utc": "2026-12-04T19:47:45.167753+00:00",
+    "commit": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+    "source_commits": [
+      "eeef1f689b26dc05c8e8d61a83ebaa2f8b2ce8ac",
+      "7242e63e5e01af8e3a80d435b45bee365382c447",
+      "c360a784acfb7c82e82d41263a5d92034b5678a7"
+    ],
+    "initial_source_push": {
+      "checked_utc": "2026-12-04T19:21:00.166327+00:00",
+      "commit": "eeef1f689b26dc05c8e8d61a83ebaa2f8b2ce8ac",
+      "A": {
+        "status": "PASS",
+        "command": "gitleaks detect --source . --log-opts=\"origin/main..HEAD\" --redact --no-banner",
+        "exit": 0,
+        "log_sha256": "407440a629c19a21fbf7fb43e17bbfe4a06b001963b3ae67d08fd0b941566cfa"
+      },
+      "B": "PASS: scoped22source/README only; no private document or keys path",
+      "C": "none: no ROADMAP row completed",
+      "D": "none: version unchanged",
+      "E": "PASS: neutral authored prose; locked member copy preserved;29flags independently classified",
+      "F": "PASS: README updated in same source commit",
+      "foreign_index_exact": true,
+      "pushed_utc": "2026-12-04T19:21:03.632074+00:00"
+    },
+    "A": {
+      "status": "PASS",
+      "command": "gitleaks detect --source . --log-opts=\"origin/main..HEAD\" --redact --no-banner",
+      "exit": 0,
+      "log_sha256": "0f0bff0bd6ec34d5ab2e9d6462e9c26f891dc52334251321ff20a2ac2b6506da"
+    },
+    "B": "PASS: scoped source/README only; no private document or keys path",
+    "C": "none: no ROADMAP row completed",
+    "D": "none: version unchanged",
+    "E": "PASS: neutral authored prose; locked member copy preserved;27files/29flags independently classified",
+    "F": "PASS: README updated in initial app source commit; later source commits are repairs in the same task",
+    "foreign_index_exact": true,
+    "pushed_utc": "2026-12-04T19:47:48.364681+00:00"
+  },
+  "evidence_push": {
+    "A": "Exact outgoing range scan required after proof commit, before push; owner retains receipt in work and reports outcome.",
+    "B": "Only approved build evidence, screenshots, review receipts and owned register-row snapshots; no private documents or key-folder access.",
+    "C": "none: no ROADMAP row",
+    "D": "none: version unchanged",
+    "E": "Neutral authored prose; original locked member text in raster/audit evidence preserved.",
+    "F": "README is in source commit."
+  },
+  "source_flags_reviewed": 29,
+  "classification": {
+    "reviewed_utc": "2026-12-04T19:45:33.053969+00:00",
+    "files_checked": 27,
+    "flags_reviewed": 29,
+    "all_flags_reviewed": true,
+    "source_fence_match": true,
+    "source_sha256": {
+      "README.md": "e6681c4b39e6e23c7190d0c931791bc31617d4510ea389a0b3010d0c5e33a565",
+      "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "9cbc3c84599d100fd7e403decedfb018e68a01f376c3668754e8df5f898caa20",
+      "SOURCE/lib/dev/zyra_one_journey_inside_content.dart": "26e633f722cac7f09e77e04bc5e81de0967a056b9ae13d0b59029904c9f96eb4",
+      "SOURCE/lib/dev/zyra_one_journey_inside_page.dart": "c0d180b0e2117030e442e814eaa67c7c7730a1d4fa8926c32d9b4226ac255465",
+      "SOURCE/lib/dev/zyra_one_journey_inside_state.dart": "915629a8599646030143f23e7a4b1fb6a877d1b0756fc792dc952faafc1dd89c",
+      "SOURCE/lib/dev/zyra_one_journey_tab.dart": "43e2f409d7954c384c0bc91a5d5add95ad54821352bbff73fb95a37e97de5d92",
+      "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart": "8a40325517b79e20a57db625c92cbc2b4ea1ea73d1ba6a72c3ddba8d07d0b416",
+      "SOURCE/lib/models/zyra_developer_preview.dart": "17d42134511e1eba9967ecc284c9f32683591ef461f0b8b7473c6b7e32a64e3e",
+      "SOURCE/lib/state/zyra_developer_samples.dart": "7caafdcae58713189a815e720dde7e3e3bd99d9682c2d3639a722f6461fab4a7",
+      "SOURCE/lib/widgets/zyra_developer_panel.dart": "f933209eb81e91116e09b9f2d300c60361e4fb52e50f87709597b656238a003f",
+      "SOURCE/lib/widgets/zyra_developer_title.dart": "601a5237db37cb833a0ac2743a02b8753056ab8c52f400be7fa0576d72cc11b4",
+      "SOURCE/test/journey_inside_host_test.dart": "6602f8a80647c30fc36dca0197172327aff8084d82426ac65b8c4366c61cfeb3",
+      "SOURCE/test/journey_inside_state_test.dart": "ac4a81f0ac1b186aaabef7119e543a719383e71820c95f607e1456788332f9c8",
+      "SOURCE/test/one_journey_bottom_close_cue_test.dart": "f7c5dd6cbefb557b55d1d0dcf2343edea6c9fab5f7d2500bf3a2cf2ccb3bc138",
+      "SOURCE/test/one_journey_monthly_capacity_widget_test.dart": "f3e270d3eba33a83d790f8d801d19cea10740b52aa8358290d700e70a74aac10",
+      "SOURCE/test/one_journey_pull_down_routes_test.dart": "fd68e58820221763284d64eaefc958615df2eb6485952fd428704ab9705a9071",
+      "SOURCE/test/one_journey_stage_disclosure_test.dart": "d5c80aea62830755e0635c7f4febd3c9606c06836c934179bde68ffac272aa92",
+      "SOURCE/test/one_journey_theme_actions_test.dart": "0b094858a3cc12a0b7e3902b6b0acda2d3e8fd9f32ae75f72ccb9a29df35c7fe",
+      "SOURCE/test/view_request_draft_widget_test.dart": "f15744d3a39be1452b651ca567143bcba71b8abf2910e4523f944d1072647401",
+      "SOURCE/test/visual/line126_coverage_entry_routes_test.dart": "8ba17af907bbf4d1bdf6a4064932822940e67d55a4ed45ca75891f59455dfb48",
+      "SOURCE/test/visual/line188_journey_inside_capture_test.dart": "0c90edbd26d1a8014ccc9833942e43f55e1a532dfb9ecc9c276edafa35919664",
+      "SOURCE/test/zyra_developer_panel_entry_test.dart": "4f2420135cd553ebceed68fed2db8ebeb2efbb6227fff0cb5c195368accd39a1",
+      "SOURCE/test/visual/oa316_seeker_baseline_capture_test.dart": "85e5770e62aea20e78f22146c0542741d502509591480302fd76908158127325",
+      "SOURCE/test/one_journey_guardian_agreement_flow_test.dart": "1b1a8c0bc39832ece491c65e92b5054a9abe04cc1240c65a65633fa2a4ebed90",
+      "SOURCE/test/visual/line93_time_rules_visual_test.dart": "4ab8884897472403ede92b7e832077e5ab7f18bb3869434cf4b1064c1c3ffe97",
+      "SOURCE/test/visual/lock13_journey_tab_test.dart": "c20f4f6763320161289a3653e6246a1d26bc13282992d7339c2fb201ef4c3c90",
+      "SOURCE/test/visual/line104_own_photo_test.dart": "a484f6fa8b46670bdb6e1466f53d337fd68fbafc667cae349c89b5d470e12a86"
+    },
+    "scan_log_sha256": "079c5da3d2b4d2e7304711e19c6b2880fe11e3a48ce93447c22ae4e851ad1efc",
+    "category_counts": {
+      "Layout or public safe-inset wording; no business amount": 2,
+      "Pre-existing public purchase-screen description; no amount or new commercial terms": 1,
+      "Dart record selector; no amount": 26
+    },
+    "flags": [
+      {
+        "file": "README.md",
+        "line": 102,
+        "scanner_kind": "money",
+        "reviewed_as": "Layout or public safe-inset wording; no business amount"
+      },
+      {
+        "file": "README.md",
+        "line": 107,
+        "scanner_kind": "money",
+        "reviewed_as": "Pre-existing public purchase-screen description; no amount or new commercial terms"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 351,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 354,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 469,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 470,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 507,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 575,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 576,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 577,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 2861,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 2865,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 2867,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 2868,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 3606,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 12440,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 12441,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+        "line": 557,
+        "scanner_kind": "money",
+        "reviewed_as": "Layout or public safe-inset wording; no business amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+        "line": 1751,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 888,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 894,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 903,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 909,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1026,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1027,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1038,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1039,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1048,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+        "line": 1049,
+        "scanner_kind": "money",
+        "reviewed_as": "Dart record selector; no amount"
+      }
+    ]
+  },
+  "final_evidence_secret_scan": "Release gate after exact proof commit; no pre-scan inference."
+}

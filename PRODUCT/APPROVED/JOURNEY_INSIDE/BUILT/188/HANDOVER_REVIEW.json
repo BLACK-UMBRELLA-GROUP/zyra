@@ -1,0 +1,98 @@
+{
+  "schema": "ZYRA_HANDOVER_REVIEW_V1",
+  "queue": 188,
+  "lock": 53,
+  "document": "DOC-ZYRA-0588",
+  "action_trace": [
+    "OA-ZYRA-423",
+    "OA-ZYRA-425"
+  ],
+  "reviewed_utc": "2026-12-04T20:15:33.429113+00:00",
+  "reviewer": "Codex child /root/scope_review",
+  "status": "READY_FOR_PUBLICATION",
+  "result": "PASS",
+  "approval_claim": false,
+  "pixel_match_claim": false,
+  "source_commit": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+  "source_base": "9698b1effa56bee7db3e46be4c06799707402dfc",
+  "source_commits": [
+    "eeef1f689b26dc05c8e8d61a83ebaa2f8b2ce8ac",
+    "7242e63e5e01af8e3a80d435b45bee365382c447",
+    "c360a784acfb7c82e82d41263a5d92034b5678a7"
+  ],
+  "reviewed_core_sha256": "4e0f76c42560c019ca3ebc36dff790190b7a669b732af8c67280a018e1d5846b",
+  "reviewed_core_files": 350,
+  "core_digest_method": "SHA256 of UTF-8 compact sorted-key JSON mapping repository-relative path to SHA256; excludes EVIDENCE_MANIFEST.json and HANDOVER_REVIEW.json.",
+  "review_scope": "Final source, evidence claims, exact hosted source gate, locked visual comparisons, public-source classifications, preserved files/index and scoped publication mechanics. This technical review confers no Founder approval or new LOCK.",
+  "authorship_disclosure": "This reviewer authored content and authorized page corrections plus selected retained tests. Captures child independently reviewed all26 visual pairs and the LOCK13 test change. This reviewer independently reviewed root-owned host/state/checkpoint/panel changes and the final current-photo binding and all retained CI recoveries. See INDEPENDENT_REVIEW.json for exact authorship and source review.",
+  "gates": {
+    "locked_scope": "PASS: Seeker sample preview, stages1-8 and Main Guardian hold only; no Guardian-line189 dispatch, live connection, native app build or phone handoff.",
+    "source_identity": "PASS: all27 worktree hashes, all27 committed blobs, source-only path set from original base and SOURCE_FILES.json match the reviewed fence.",
+    "source_ci": "PASS: independent read-only GitHub workflow-run and job queries confirm exact source run206/47412003800 completed successfully; all24 jobs succeeded, including selector,3 required Flutter shards and20 report jobs.",
+    "local_checks": "PASS with explicit focused recovery: prior broad573/1 retained unchanged in CHECKS.json; full affected line126 replay50 pass. Baseline9, retained CI files10/17/3/2 and final host/photo26 pass. Full SOURCE analyzer reports0 issues. Overlapping runs are not summed to a unique total.",
+    "locked_visuals": "PASS WITH RECORDED DIFFERENCES: all26 master-left/build-right pairs reviewed; V01-V08 resolved and actual-stage hold fixture difference recorded. No pixel-MATCH claim.",
+    "raster_and_fit": "PASS:9 capture cases,154 frames,154 strict reports,1536 text runs and0 findings. Exact page/state/content/capture-test4 hashes remain unchanged; final host photo binding is covered by actual host/photo tests.",
+    "public_source": "PASS:27 files,29 reviewed scanner flags;26 Dart record selectors,2 layout/safe-inset uses and1 pre-existing public purchase-screen description without an amount. No unknown flag or private material finding.",
+    "public_evidence_text": "PASS:171 current JSON/Markdown files scanned with0 hits before adding this review. PNGs are checked by type/signature/hash, capture provenance and visual review.",
+    "preservation": "PASS: independently rehashed27045 protected files and656 inherited foreign working files with0 differences; inherited foreign index exact.",
+    "register_scope": "PASS: reversing only the owned188 row reproduces the captured initial queue hash;189 and all other queue text are unchanged. Only the owned daily entry was appended; mixed queue/daily files remain outside the scoped proof commit.",
+    "task_note": "PASS:2514 UTF-8 bytes, below4096; includes honest test results, code-size table, usage/start-pack limits, source SHA and release marker.",
+    "ownership_release": "PASS: SOURCE and owned index released; WORKING records source_owned=false, no owned index paths and no next-line dispatch."
+  },
+  "hosted_ci": {
+    "repository": "BLACK-UMBRELLA-GROUP/zyra",
+    "run_id": 47412003800,
+    "run_number": 206,
+    "run_attempt": 1,
+    "run_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47412003800",
+    "head_sha": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs_verified": 24,
+    "required_selector_jobs": 1,
+    "required_flutter_shards": [
+      0,
+      1,
+      2
+    ],
+    "report_jobs": 20,
+    "independent_method": "Read-only GitHub plugin: fetch exact workflow run and latest-attempt job list; head SHA and all24 job IDs/statuses/conclusions match CI.json.",
+    "prior_failure_trace": "CI.json explicitly retains the earlier failed source run identity,13 failed required cases and recovery disposition. Earlier failures are not represented as passing; final exact-source jobs all succeeded."
+  },
+  "source_review_sha256": "812fba89eb5ad3fac3e356e24ec7245691809d02fcfaca41aaa2b5ab4ee56f05",
+  "preservation": {
+    "protected_files": 27045,
+    "protected_differences": 0,
+    "inherited_foreign_working_files": 656,
+    "foreign_working_differences": 0,
+    "foreign_index_exact": true,
+    "queue_only188_changed": true,
+    "line189_unchanged": true,
+    "task_note_bytes": 2514,
+    "goldens": "3061 files/335MiB unchanged; live code-size output matches CODE_SIZE.json; no screenshot refresh or capture opt-in outside188.",
+    "compiled_artifacts_or_source_copies_in_evidence": false
+  },
+  "public_source_scan": {
+    "files": 27,
+    "flags_reviewed": 29,
+    "unknown_flags": 0,
+    "classification_source_identity_matches": true,
+    "source_exact_outgoing_scan_status": "PASS",
+    "source_exact_outgoing_scan_log_sha256": "0f0bff0bd6ec34d5ab2e9d6462e9c26f891dc52334251321ff20a2ac2b6506da",
+    "source_scan_basis": "Owner exact outgoing-range receipt for the published source commit; this review does not substitute a new empty-range scan after source push."
+  },
+  "recorded_limits": [
+    "All26 comparisons retain written-rule/shared-component/safe-inset/native-raster/sample-photo differences A1-A9, with exact observations in VISUAL_REVIEW.json.",
+    "Ended conversation text across recreated checkpoints remains outside188; active snapshots and same-mount ended archive are covered.",
+    "No all-broad-pass, additive unique-case count, Founder approval, pixel identity, live-server result or phone-delivery claim.",
+    "Original startup byte receipt and native task token counters were unavailable; INPUT_MANIFEST.json and the task note label the21273-byte replay and avoid estimates."
+  ],
+  "open_actionable_findings": [],
+  "remaining_publication_steps": [
+    "Owner regenerates the manifest to include this report while retaining the same350-file core digest.",
+    "Reviewer performs the final exact-file-set/hash comparison and writes work/final_proof_review.json.",
+    "Owner commits only the reviewed188 evidence paths, verifies committed blob hashes and foreign index, then runs the exact outgoing secret scan before pushing.",
+    "Owner monitors the proof-only documentation CI and reports its actual result in the final handover."
+  ],
+  "release_statement": "Ready for the scoped proof-publication sequence. Source and implementation gates are closed; proof publication and its documentation CI are still pending."
+}
