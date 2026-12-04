@@ -11,6 +11,8 @@ import 'package:zyra/dev/dev_discovery_directions.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_access_store.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_cards.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
+import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'support/received_request_fixture.dart';
@@ -124,7 +126,21 @@ class _Owner {
     if (guardianPanel) {
       expect(find.byType(ZyraOneJourneyGuardianCards), findsOneWidget);
     } else {
-      expect(_key('draft_begin_$_amira'), findsOneWidget);
+      final tab = tester.widget<ZyraOneJourneyTab>(
+        find.byType(ZyraOneJourneyTab),
+      );
+      expect(latest.tab, 1);
+      expect(latest.pages, isEmpty);
+      expect(tab.journeys[tab.index].id, _amira);
+      expect(tab.journeys[tab.index].actionLabel, 'Begin Journey');
+      expect(tab.journeys[tab.index].actionEnabled, isTrue);
+      expect(model.stateFor(_amira), DraftJourneyState.preparing);
+      expect(model.isReady(_amira), isTrue);
+      expect(model.peerIsReady(_amira), isTrue);
+      expect(model.hasRequiredPaidGuardianAccess(_yusuf, _amira), isFalse);
+      expect(find.byType(ZyraOneJourneyInsidePage), findsNothing);
+      expect(find.text('Choose to begin'), findsNothing);
+      expect(_key('journey_tab_continue'), findsOneWidget);
     }
     expect(tester.takeException(), isNull);
   }
@@ -162,7 +178,7 @@ VoidCallback _agree(WidgetTester tester) => tester
     .onPressed!;
 
 VoidCallback _begin(WidgetTester tester) =>
-    tester.widget<OutlinedButton>(_key('draft_begin_$_amira')).onPressed!;
+    tester.widget<InkWell>(_key('journey_tab_continue')).onTap!;
 
 Map<String, Object?> _data(ViewRequestDraftSnapshot value) => {
   'capacity': value.capacity,
@@ -258,7 +274,7 @@ void main() {
       await current.mount(tester, size: viewport.size, scale: viewport.scale);
       final before = _data(current.latest.model);
       final legacy = current.latest.model.guardianAccess['$_yusuf|$_sara'];
-      await _press(tester, 'draft_begin_$_amira');
+      await _press(tester, 'journey_tab_continue');
       expect(_key('draft_guardian_access_agreement'), findsOneWidget);
       expect(find.text('Yusuf'), findsOneWidget);
       expect(find.text('Agree and begin'), findsOneWidget);
@@ -272,7 +288,7 @@ void main() {
       _expectPending(current, before);
       await returnZyraPreviewPage(tester);
       _expectPending(current, before);
-      await _press(tester, 'draft_begin_$_amira');
+      await _press(tester, 'journey_tab_continue');
       await _press(tester, 'draft_agree_guardian_access_$_amira');
       expect(_key('draft_guardian_access_agreement'), findsNothing);
       expect(current.model.stateFor(_amira), DraftJourneyState.active);
@@ -301,7 +317,7 @@ void main() {
     addTearDown(tester.view.resetDevicePixelRatio);
     final current = owner();
     await current.mount(tester, basic: true);
-    await _press(tester, 'draft_begin_$_amira');
+    await _press(tester, 'journey_tab_continue');
     expect(_key('draft_guardian_access_agreement'), findsNothing);
     expect(current.model.stateFor(_amira), DraftJourneyState.active);
     expect(
@@ -347,7 +363,7 @@ void main() {
         stale();
         await tester.pumpAndSettle();
         _expectPending(current, before);
-        await _press(tester, 'draft_begin_$_amira');
+        await _press(tester, 'journey_tab_continue');
         expect(current.model.stateFor(_amira), DraftJourneyState.active);
         expect(_key('draft_guardian_access_agreement'), findsNothing);
         expect(
@@ -458,13 +474,13 @@ void main() {
       final current = owner();
       await current.mount(tester);
       final before = _data(current.latest.model);
-      await _press(tester, 'draft_begin_$_amira');
+      await _press(tester, 'journey_tab_continue');
       final stale = _agree(tester);
       await returnZyraPreviewPage(tester);
       stale();
       await tester.pumpAndSettle();
       _expectPending(current, before);
-      await _press(tester, 'draft_begin_$_amira');
+      await _press(tester, 'journey_tab_continue');
       stale();
       await tester.pumpAndSettle();
       _expectPending(current, before);
@@ -480,10 +496,16 @@ void main() {
     addTearDown(tester.view.resetDevicePixelRatio);
     final current = owner();
     await current.mount(tester);
-    await _press(tester, 'draft_begin_$_amira');
+    await _press(tester, 'journey_tab_continue');
     final stale = _agree(tester);
     await returnZyraPreviewPage(tester);
-    await returnZyraPreviewPage(tester);
+    expect(current.latest.pages, isEmpty);
+    expect(current.latest.tab, 1);
+    expect(current.model.stateFor(_amira), DraftJourneyState.preparing);
+    expect(
+      current.model.hasRequiredPaidGuardianAccess(_yusuf, _amira),
+      isFalse,
+    );
     await expandZyraPreviewTabBarIfIdle(tester);
     await tester.tapAt(tester.getCenter(_key('floating-nav-item-3')));
     await tester.pumpAndSettle();
@@ -513,7 +535,7 @@ void main() {
       final current = owner();
       await current.mount(tester);
       final before = _data(current.latest.model);
-      await _press(tester, 'draft_begin_$_amira');
+      await _press(tester, 'journey_tab_continue');
       final stale = _agree(tester);
       unawaited(
         current.navigator.currentState!.push<void>(

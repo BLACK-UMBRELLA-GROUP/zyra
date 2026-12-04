@@ -538,8 +538,11 @@ class _ZyraOneJourneyConceptShellState
       }),
       ownMainName: ownMain?.firstName ?? 'Hassan',
       peerMainName: 'Y. ${person.surname}',
-      ownPhoto: const AssetImage(
-        'assets/dev/one_journey_photos/seeker_self.jpg',
+      ownPhoto: zyraGuardianJourneyPhoto(
+        allowed:
+            sameAttempt() && (widget.canActInOwnedDialog?.call() ?? _allowed),
+        blocked: _model.isBlocked(person.id),
+        preparedPhoto: _ownSeekerPhoto,
       ),
       peerPhoto: AssetImage(
         'assets/dev/one_journey_photos/${ZyraOneJourneySamplePhotos.seeds[draftProfiles.indexOf(person)].first}.jpg',

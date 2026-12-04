@@ -456,10 +456,27 @@ void main() {
       expect(tab(t).journeys.single.stageNumber, 0);
       expect(find.text('Preparing together · place reserved'), findsOneWidget);
       expect(find.textContaining('Stage 1 of 8'), findsNothing);
+      expect(h.latest.model.progress, m.snapshot().progress);
       await h.tap('journey_tab_continue');
-      h.assertPage('journey');
-      expect(find.text('Choose to begin, together.'), findsOneWidget);
-      expect(t.widget<OutlinedButton>(k('draft_begin_$id')).onPressed, isNull);
+      expect(h.latest.pages, isEmpty);
+      expect(h.latest.tab, 1);
+      final card = tab(t).journeys[tab(t).index];
+      expect(card.id, id);
+      expect(card.stageNumber, 0);
+      expect(
+        card.actionLabel,
+        'Waiting for ${draftProfiles.first.firstName} to begin Journey',
+      );
+      expect(card.actionEnabled, isFalse);
+      expect(t.widget<InkWell>(k('journey_tab_continue')).onTap, isNull);
+      expect(h.latest.model.states[id], DraftJourneyState.preparing);
+      expect(h.latest.model.progress[id]!.ready, isTrue);
+      expect(h.latest.model.progress[id]!.peerReady, isFalse);
+      expect(h.latest.model.progress[id]!.salam, isFalse);
+      expect(h.latest.model.progress[id]!.peerSalam, isFalse);
+      expect(find.text('Choose to begin, together.'), findsNothing);
+      expect(k('draft_begin_$id'), findsNothing);
+      expect(k('inside_journey_scene'), findsNothing);
       expect(
         ViewRequestDraftModel.fromSnapshot(h.latest.model).conversationOpen(id),
         isFalse,

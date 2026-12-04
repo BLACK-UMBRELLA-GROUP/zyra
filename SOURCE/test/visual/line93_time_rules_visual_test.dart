@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_my_zyra_activity_preview.dart';
+import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/dev/zyra_planned_family_messaging_screens.dart';
 
@@ -71,9 +72,18 @@ void main() {
       );
       await capture('ready_reminder');
       await h.tapFinder(find.text("I'm ready to begin"));
-      h.assertPage('journey');
+      expect(h.latest.tab, 1);
+      expect(h.latest.pages, isEmpty);
+      final journeyTab = tester.widget<ZyraOneJourneyTab>(
+        find.byType(ZyraOneJourneyTab),
+      );
+      final journey = journeyTab.journeys[journeyTab.index];
+      expect(journey.id, _peer);
+      expect(journey.actionLabel, 'Waiting for Sara to begin Journey');
+      expect(journey.actionEnabled, isFalse);
       expect(h.shellFixture.model.isReady(_peer), isTrue);
-      expect(find.text('Waiting for Sara'), findsOneWidget);
+      expect(h.shellFixture.model.peerIsReady(_peer), isFalse);
+      expect(h.shellFixture.model.stateFor(_peer), DraftJourneyState.preparing);
       await capture('ready_waiting');
 
       now = acceptedAt.add(const Duration(hours: 72));

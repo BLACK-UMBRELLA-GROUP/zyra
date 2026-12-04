@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:zyra/dev/zyra_one_journey_journey_presentation.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_monogram_presentation.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
@@ -140,17 +140,34 @@ class _OwnerSurfaces {
     await h.tap('journey_tab_continue');
     final arrival = h.key('concept_journey_arrival_continue');
     if (arrival.evaluate().isNotEmpty) await h.tapFinder(arrival);
-    final threshold = find.byType(ZyraConceptJourneyThresholdBody);
-    expect(threshold, findsOneWidget);
-    final own = find.descendant(
-      of: threshold,
-      matching: find.byWidgetPredicate(
-        (widget) =>
-            widget is Semantics &&
-            widget.properties.label?.startsWith('You, ') == true,
-      ),
+    final inside = find.byType(ZyraOneJourneyInsidePage);
+    expect(inside, findsOneWidget);
+    final page = t.widget<ZyraOneJourneyInsidePage>(inside);
+    final portraits = find.descendant(
+      of: inside,
+      matching: find.byType(CircleAvatar),
     );
-    expectAvatar(avatarUnder(own), photo);
+    expect(portraits, findsNWidgets(2));
+    final own = portraits.first;
+    expect(t.widget<CircleAvatar>(own).backgroundImage, same(page.ownPhoto));
+    expect(t.getSize(own).width, t.getSize(own).height);
+    if (photo == null) {
+      expect(page.ownPhoto, isNull);
+      expect(
+        find.descendant(of: own, matching: find.byIcon(Icons.person)),
+        findsOneWidget,
+      );
+    } else {
+      expect(page.ownPhoto, isA<MemoryImage>());
+      expect(
+        (page.ownPhoto! as MemoryImage).bytes,
+        orderedEquals(base64Decode(photo.substring(photo.indexOf(',') + 1))),
+      );
+      expect(
+        find.descendant(of: own, matching: find.byIcon(Icons.person)),
+        findsNothing,
+      );
+    }
     await back();
   }
 
