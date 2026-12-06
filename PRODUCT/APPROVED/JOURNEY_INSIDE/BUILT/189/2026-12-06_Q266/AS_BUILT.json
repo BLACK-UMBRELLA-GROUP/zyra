@@ -1,5 +1,5 @@
 {
-  "status": "QUESTION/Q269: local source PASS, unpublished local commit; strict outgoing scan policy blocks push",
+  "status": "IN PROGRESS: publication authorized and initial source pushed; scoped hosted repair locally PASS, new source CI required",
   "authority": [
     "DOC-ZYRA-0589",
     "LOCK53",
@@ -18,8 +18,8 @@
   "data_flow": "Host owns model/peer/attempt and permissions; local scene snapshots retain state. Owned sheet transition requires the exact live sheet and captured account/attempt/role/plan/View guards, then shared cleanup/revision/checkpoint path. Ordinary _act still rejects covered routes.",
   "history": "Existing first-name/date-only My ZYRA rows unchanged; never a photo or richer history entry. gj21 only for already-admitted attempt at ending, safety concern Prefer not to say.",
   "developer_controls": "Existing preview controls only; no new hidden taps, skips, golden refresh or workflow/selector/package/SDK changes.",
-  "mock_vs_live": "Fictional local preview candidate; app source unpublished. No server, migrations, phone/native build, signing or installation.",
-  "open": "Only Q269 Founder clarification holds publication. Q267 refs accepted; Q268 premature stop withdrawn and label fixed. No current app/test failure or design hold. Empty Guardian conversation stays outside189.",
-  "handover": "Read exact Founder answer toQ269 before push/history action. Verify local source and metadata commits,21 source hashes and foreign index, rerun unchanged exact outgoing scanner, apply only explicit authority. After permitted publication require exact source selector/all required Flutter jobs, final proof and release; no phone/server/next line.",
+  "mock_vs_live": "Fictional Founder preview; initial source published, local repair under verification. No server/migrations/native/phone build or member delivery.",
+  "open": "All original hosted shards finished,15failed cases batched in7 paths; analyzer0/85+34affected plus14back finalrerun PASS. New exact repair source hosted CI pending; no approval hold.",
+  "handover": "Read TASK_NOTE.md,Q269_PUBLICATION.json,HOSTED_REPAIR.json and CI.json for current publication/repair status",
   "limitations": "All28 comparisons record exact native rendering/layout/data differences, never pixel MATCH. No candidate-hosted-green or live/member delivery claim before actual source CI."
 }

@@ -1,6 +1,7 @@
 // Line 156 named-master companions only: the existing admitted shell routes.
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:zyra/data/zyra_journey_stages.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
 import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
@@ -20,12 +21,24 @@ const _out = 'build/line156/companion';
 const _hassan = 'draft-guardian-hassan';
 Finder _key(String id) => find.byKey(ValueKey(id));
 
-ViewRequestDraftModel _oneJourney({bool basicGuardian = false}) {
+ViewRequestDraftModel _oneJourney({
+  bool basicGuardian = false,
+  bool familyReview = false,
+}) {
   final model = ReceivedRequestFixture(
     capacity: 3,
     clock: () => DateTime.utc(2026, 10, 31, 12),
   );
-  expect(model.seedJourneys(1), isTrue);
+  if (familyReview) {
+    expect(
+      model.replacePreviewJourneys([
+        (profileId: 'draft-sara', stage: ZyraJourneyStages.all[3].value),
+      ]),
+      isTrue,
+    );
+  } else {
+    expect(model.seedJourneys(1), isTrue);
+  }
   if (basicGuardian) {
     expect(
       model.setSampleGuardianMembership(_hassan, DraftGuardianMembership.basic),
@@ -110,7 +123,7 @@ void main() {
           guardian: true,
           checkpoint: ZyraPreviewNavigationCheckpoint(
             guardian: true,
-            model: _oneJourney().snapshot(),
+            model: _oneJourney(familyReview: true).snapshot(),
             tab: 2,
             pages: const [],
             guardianTabs: const ZyraGuardianTabsSnapshot(
@@ -130,7 +143,7 @@ void main() {
           guardian: true,
           checkpoint: ZyraPreviewNavigationCheckpoint(
             guardian: true,
-            model: _oneJourney().snapshot(),
+            model: _oneJourney(familyReview: true).snapshot(),
             tab: 2,
             pages: const [],
             guardianTabs: const ZyraGuardianTabsSnapshot(

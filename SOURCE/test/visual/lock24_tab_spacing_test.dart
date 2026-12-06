@@ -6,6 +6,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:zyra/data/zyra_journey_stages.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_cards.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
@@ -68,7 +69,16 @@ Future<void> mount(
     capacity: !guardian && basic ? 1 : 3,
     clock: _clock,
   );
-  if (active || count != null) expect(model.seedJourneys(count ?? 1), isTrue);
+  if (guardian && populated && tab == 2 && active) {
+    expect(
+      model.replacePreviewJourneys([
+        (profileId: 'draft-sara', stage: ZyraJourneyStages.all[3].value),
+      ]),
+      isTrue,
+    );
+  } else if (active || count != null) {
+    expect(model.seedJourneys(count ?? 1), isTrue);
+  }
   if (populated) {
     expect(model.seedReceived('draft-amira'), isTrue);
     expect(model.seedReceived('draft-aisha'), isTrue);

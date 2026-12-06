@@ -1,6 +1,6 @@
 {
   "reviewer": "Independent source_review agent, separate from implementation and image reviewer",
-  "verdict": "Technical code/evidence integrity PASS; publication BLOCKED under coreA pendingQ269",
+  "verdict": "Original integrity PASS;Q269 optionA applied. Actual15 hosted failures diagnosed; independent7-path repair review PASS, analyzer0/85+34affected plus14back finalrerun PASS; required repair source CI pending",
   "candidate_digest": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
   "verified": {
     "source_README_hashes": 21,
@@ -18,9 +18,11 @@
     "artifacts": "No source copies, compiled products or symlinks in evidence",
     "scope": "Only21 named owned source/README files plus new evidence; foreign working/staged records excluded"
   },
-  "corrections": "Authorized chip wording fixed; legitimate LOCK53 route fixtures preserve admission/privacy/counters. Premature Q268 hold withdrawn. Checks apply to current working source, historical seals are not current.",
-  "before_push": "Run trusted-default exact outgoing range scan after local commit, require0 before push; verify exact source selector and required Flutter jobs afterward.",
+  "corrections": "Original authorized chip mapping/route fixtures passed;Q268 withdrawn. Current seven-path hosted repair preserves all protected asserts; original local456/21/7/2/4 are not relabelled as rerun on repair.",
+  "before_push": "Repair working scan0, public source matches38 unchanged lines reviewed; exact committed outgoing scan0 required before next push",
   "not_approval": "No live/member/phone or pixel MATCH claim; Founder LOCK/GO is authority, this is technical review only.",
   "timestamp_utc": "2026-12-06T09:27:32.730418+00:00",
-  "outgoing_checksum_review": "Independent source reviewer proved exactly1 raw finding is SHA256 of empty3-byte report, not a credential; no authority to waive literal coreA."
+  "outgoing_checksum_review": "Independent source reviewer proved exactly1 raw finding is SHA256 of empty3-byte report, not a credential; no authority to waive literal coreA.",
+  "hosted_repair_review": "publication_review confirms7 source/test paths, guards before mutation, real stage4 fixtures, exact approved one-case title receipt and stronger denial invariants; no weakened checks/design/privacy regression",
+  "verified_scope": "The verified21 source/local6-log metrics below are original candidate receipts, retained as measured; current27 hashes and4 repair logs are in SOURCE_FILES.json/HOSTED_REPAIR.json"
 }

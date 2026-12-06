@@ -1,0 +1,103 @@
+{
+  "status": "LOCAL REPAIR PASS; entire first hosted run finished; next exact-source hosted CI required",
+  "authority": "DOC-ZYRA-0589 / LOCK53 / OA-ZYRA-428; delegated instruction explicitly authorizes concrete189 hosted repair",
+  "first_published_candidate": "d5ec9ccb02fa2c80ef853eac6d3987f36fc0a8df",
+  "first_hosted_run": 47635821413,
+  "failed_full_gate_runs": 1,
+  "failure": "Original run47635821413: selector PASS,shard0 FAILED6,shard1 PASS,shard2 FAILED9;15 failed cases total. One failed full gate under L49.",
+  "repair": [
+    "Use existing _guardianInsideAdmitted guard before seeker_journey_ target/attempt/focus/navigation mutation. Apply same admission guard before focus_adam mutation.",
+    "Seed actual stage4 only for two LOCK15 paused/continued checkpoints and LOCK18 e05 Guardian My ZYRA; every existing action/countdown/consumption/pager/geometry assertion retained.",
+    "Keep both Chat=false/true denial cases and add unchanged target/attempt/consumption assertions.",
+    "LOCK156 companion and LOCK24 populated Guardian My ZYRA use real stage4 review fixture, all geometry/pager asserts retained.",
+    "One Circle return test permits exactly one approved first-entry device receipt with actual viewer/Hassan/Sara/attempt; every other preference/member/network/navigation/draft assertion remains exact."
+  ],
+  "paths": [
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "85ec54e51b2a5f4747918a20475205c3bd1d6a8b5e0e7841d161b82a654f9814"
+    },
+    {
+      "path": "SOURCE/test/visual/lock15_focus_capture_test.dart",
+      "sha256": "a7570390708cc5f8ef3cd9cc9cf2a98d398ea9caa42baf6c25f367a523b0999d"
+    },
+    {
+      "path": "SOURCE/test/visual/lock18_page_dots_capture_test.dart",
+      "sha256": "91daf3a09814415711537b1de4762a99fb18ec81595fb71063c91785b45fbbac"
+    },
+    {
+      "path": "SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart",
+      "sha256": "2cb05699304caee569561cbdbf141203fe29c0588938e70718bc9f1cd2b8c92c"
+    },
+    {
+      "path": "SOURCE/test/one_journey_back_button_preview_test.dart",
+      "sha256": "05497c9b6dfa3a2b561ef863981f044e09ea6d7f6eaffd9b797c7c166f80c179"
+    },
+    {
+      "path": "SOURCE/test/visual/line156_companion_masters_test.dart",
+      "sha256": "c11a22fa2cc2c8224cb151258d4334353b807d16c9e17818fbc64f89cee8174f"
+    },
+    {
+      "path": "SOURCE/test/visual/lock24_tab_spacing_test.dart",
+      "sha256": "809a790f2c5fe0c90c1c067858ffef5e5894ef845237a7a64516077a9eb0f031"
+    }
+  ],
+  "local_validation": [
+    {
+      "log": "/Users/shakeelahmad/Documents/Codex/2026-12-06/zyra-line-189-q269-publish/work/REPAIR_COMBINED_ANALYZE_FINAL.log",
+      "sha256": "d7ace097aee474fa3d58e149c600e7ca420444ca8a31e5a0dcf475a8b3019f38",
+      "result": "PASS",
+      "final": "No issues found! (ran in 8.5s)"
+    },
+    {
+      "log": "/Users/shakeelahmad/Documents/Codex/2026-12-06/zyra-line-189-q269-publish/work/REPAIR_FINAL_AFFECTED.log",
+      "sha256": "66ffbfca3d15d0b5db14db83a805c2a46b55ed561020f0506c6ea3139f8318cb",
+      "result": "PASS",
+      "final": "00:16 +85: All tests passed!"
+    },
+    {
+      "log": "/Users/shakeelahmad/Documents/Codex/2026-12-06/zyra-line-189-q269-publish/work/REPAIR_SHARD2_AFFECTED.log",
+      "sha256": "65dbaf68aecc8e7a66bafb25ac56f46f2bf8dba8296d17abcda6a7afba533325",
+      "result": "PASS",
+      "final": "00:29 +34: All tests passed!"
+    },
+    {
+      "log": "/Users/shakeelahmad/Documents/Codex/2026-12-06/zyra-line-189-q269-publish/work/REPAIR_BACK_FINAL.log",
+      "sha256": "7ac70c464bf9c09a1be4f989f5b86cc11c41322396cd8f7fe340f901f991d0c2",
+      "result": "PASS",
+      "final": "00:04 +14: All tests passed!"
+    }
+  ],
+  "local_scope": "85+34 affected cases in11 files including all15 hosted failures and21 protected reader/Past; final14 back-navigation cases rerun after analyzer style correction. No whole-app local gate or new skips.",
+  "independent_review": "publication_review reviewed all7 source/test paths before commit: existing guards before mutation, tightly scoped real stage4 fixtures, exact approved one-case first-title persistence and stronger denied-target invariants; no weakened checks/design/workflow/package/privacy change",
+  "original_proof": "456 focused,21 reader/Past,7 Focus,2 old-route,4 capture results remain measured on original candidate; not relabelled as rerun on repair. All261 static visual manifest entries unchanged;28 DIFFERENCES/115frames,0 audit findings. Repair changes only rejection boundary and test seed setup; admitted rendering unchanged.",
+  "code_size_after": {
+    "all_app": 205849,
+    "developer_preview": 88032,
+    "founder_preview": 52521,
+    "tests": 285864
+  },
+  "timestamp_utc": "2026-12-06T10:15:56.137660+00:00",
+  "public_checks": {
+    "A": "working and outgoing scan required before repair push",
+    "B": "38 scan matches, all unchanged verbatim lines of already-published source; newly introduced source/evidence0 hits; no private material added",
+    "C": "none",
+    "D": "none",
+    "E": "neutral",
+    "F": "existing README documents intended guarded behavior; repair restores it"
+  },
+  "foreign_working_changes": [
+    {
+      "path": "SYSTEM/DECISIONS_REGISTER/DECISIONS_V1.md",
+      "initial_hash": "d7bdedcd679da4f09470637663aebeabfaec54a113504be83a1f39291036b174",
+      "current_hash": "42b3c6f3277ac86b40dd424ba93949138e84a3a75fbfec74e0d6a684b672530b",
+      "disposition": "External concurrent edit; root has not written this path, preserve current bytes and exclude from scoped commit"
+    },
+    {
+      "path": "SYSTEM/OUTSTANDING_ACTIONS/OUTSTANDING_ACTIONS_V2.md",
+      "initial_hash": "7d43c15c07d4f14f6625ee82309341aac134d28968fe4c514d4e84bef058dc2c",
+      "current_hash": "06341bcf1e10defd0a856c77487d689719145d1c47a1444ebfb7808efa6b77a0",
+      "disposition": "External concurrent edit; root has not written this path, preserve current bytes and exclude from scoped commit"
+    }
+  ]
+}

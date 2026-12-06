@@ -6,6 +6,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_cards.dart';
+import 'package:zyra/data/zyra_journey_stages.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
 import 'package:zyra/dev/zyra_one_journey_phone_access.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
@@ -187,7 +188,19 @@ void main() {
               capacity: 3,
               clock: () => DateTime.utc(2026, 10, 31, 12),
             );
-            if (entry.name != 'd01_profiles') model.seedJourneys(1);
+            if (entry.name == 'e05_guardian_my_zyra') {
+              expect(
+                model.replacePreviewJourneys([
+                  (
+                    profileId: 'draft-sara',
+                    stage: ZyraJourneyStages.all[3].value,
+                  ),
+                ]),
+                isTrue,
+              );
+            } else if (entry.name != 'd01_profiles') {
+              model.seedJourneys(1);
+            }
             if (arrivals != null) {
               expect(model.seedReceived('draft-amira'), isTrue);
             }

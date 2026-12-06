@@ -2,6 +2,7 @@ import 'package:zyra/widgets/zyra_swipe_track.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 // Detached developer-shell integration. All people and conversations are
 // bundled draft data; no provider, account, purchase or member route is used.
+import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' as ui;
 
@@ -345,6 +346,7 @@ void main() {
   late _NoNetwork network;
   late SharedPreferences preferences;
   late Map<String, Object?> beforePreferences;
+  List<String>? expectedGuardianTitleReceipts;
   late List<Object?> beforeMember;
   Map<String, Object?> preferenceState() => {
     for (final key in preferences.getKeys()) key: preferences.get(key),
@@ -388,6 +390,7 @@ void main() {
     ZyraDeveloperAccess.setAuthorizedForTesting(true);
     AppState.instance.resetForAccountChange();
     beforePreferences = preferenceState();
+    expectedGuardianTitleReceipts = null;
     beforeMember = memberState();
     previousNetwork = HttpOverrides.current;
     network = _NoNetwork();
@@ -403,7 +406,13 @@ void main() {
 
   tearDown(() {
     expect(network.attempts, 0);
-    expect(preferenceState(), beforePreferences);
+    final expectedPreferences = Map<String, Object?>.of(beforePreferences);
+    final titleReceipts = expectedGuardianTitleReceipts;
+    if (titleReceipts != null) {
+      expectedPreferences['zyra_preview_guardian_journey_titles_v1'] =
+          titleReceipts;
+    }
+    expect(preferenceState(), expectedPreferences);
     expect(memberState(), beforeMember);
     HttpOverrides.global = previousNetwork;
     ZyraDeveloperAccess.setAuthorizedForTesting(false);
@@ -554,7 +563,28 @@ void main() {
       'Keep this unsent while viewing the Journey',
     );
     await tester.pumpAndSettle();
+    final attempt = tester
+        .widget<ZyraOneJourneyConceptShell>(
+          find.byType(ZyraOneJourneyConceptShell),
+        )
+        .initialCheckpoint!
+        .model
+        .attemptRevisions['draft-sara'];
+    expect(attempt, isNotNull);
+    // Q266 permits only this viewer/Journey/attempt's first-entry receipt.
+    expectedGuardianTitleReceipts = [
+      jsonEncode([
+        ZyraAccountState.userId,
+        'draft-guardian-hassan',
+        'draft-sara',
+        attempt,
+      ]),
+    ];
     await _tap(tester, 'circle_topics_view_journey');
+    expect(
+      preferences.getStringList('zyra_preview_guardian_journey_titles_v1'),
+      expectedGuardianTitleReceipts,
+    );
     expect(circle, findsNothing);
     final stale = captureZyraAccessibleBack(tester);
     await _swipeBack(tester);

@@ -15,6 +15,7 @@ import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import '../support/received_request_fixture.dart';
 import '../support/visual_circle_arrival_fixture.dart';
 import 'package:zyra/data/chapter3_categories.dart';
+import 'package:zyra/data/zyra_journey_stages.dart';
 import 'package:zyra/models/onboarding_question.dart';
 import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import '../support/zyra_hidden_dev_controls_driver.dart';
@@ -52,12 +53,21 @@ BaselineHarness harness(
   );
 }
 
-ViewRequestDraftModel one({int capacity = 3}) {
+ViewRequestDraftModel one({int capacity = 3, bool familyReview = false}) {
   final m = ReceivedRequestFixture(
     capacity: capacity,
     clock: () => DateTime.utc(2026, 10, 31, 12),
   );
-  expect(m.seedJourneys(1), isTrue);
+  if (familyReview) {
+    expect(
+      m.replacePreviewJourneys([
+        (profileId: 'draft-sara', stage: ZyraJourneyStages.all[3].value),
+      ]),
+      isTrue,
+    );
+  } else {
+    expect(m.seedJourneys(1), isTrue);
+  }
   return m;
 }
 
@@ -340,7 +350,7 @@ void main() {
         guardian: true,
         checkpoint: ZyraPreviewNavigationCheckpoint(
           guardian: true,
-          model: one().snapshot(),
+          model: one(familyReview: true).snapshot(),
           tab: 2,
           pages: [],
           guardianTabs: const ZyraGuardianTabsSnapshot(
@@ -358,7 +368,7 @@ void main() {
         guardian: true,
         checkpoint: ZyraPreviewNavigationCheckpoint(
           guardian: true,
-          model: one().snapshot(),
+          model: one(familyReview: true).snapshot(),
           tab: 2,
           pages: [],
           guardianTabs: const ZyraGuardianTabsSnapshot(

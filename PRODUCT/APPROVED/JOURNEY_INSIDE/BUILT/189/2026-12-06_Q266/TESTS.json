@@ -76,6 +76,7 @@
   "previous_nine_reader_failures_resolved": true,
   "new_skips": 0,
   "golden_refreshes": 0,
-  "status": "LOCAL PASS; exact-source hosted selector/Flutter jobs pending",
-  "L49_correction": "Earlier component/preflight failures were not three failed full-gate runs. Premature Q268 hold withdrawn; authorized mapping fixed, strict assertions retained."
+  "status": "Original local456/21/7/2/4 PASS measured on original candidate; initial actual hosted run failed15 cases. Current7-path repair analyzer0/85+34affected plus14back finalrerun PASS, HOSTED_REPAIR.json. New exact repair-source hosted CI pending.",
+  "L49_correction": "Earlier component/preflight failures were not three failed full-gate runs. Premature Q268 hold withdrawn; authorized mapping fixed, strict assertions retained.",
+  "original_receipts_scope": "Original candidate d5ec9ccb; no claim these original logs were rerun after repair"
 }

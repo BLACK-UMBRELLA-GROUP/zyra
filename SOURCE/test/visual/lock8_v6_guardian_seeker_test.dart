@@ -196,9 +196,19 @@ void main() {
         expect(find.text('YOU ARE AN ADDITIONAL GUARDIAN'), findsOneWidget);
         expect(find.text('As Adam allows, Journey by Journey'), findsOneWidget);
         final action = view(t).onAction;
+        final beforeDenied = h.latest;
         action('seeker_journey_draft-aisha');
         await h.flush();
         expect(h.latest.pages.last, 'guardian_seeker');
+        expect(h.latest.guardianJourneyId, beforeDenied.guardianJourneyId);
+        expect(
+          h.latest.guardianJourneyAttemptRevision,
+          beforeDenied.guardianJourneyAttemptRevision,
+        );
+        expect(
+          h.latest.guardianTabs.consumedFocus,
+          beforeDenied.guardianTabs.consumedFocus,
+        );
         await h.tap('guardian_journey');
         expect(h.latest.guardianJourneyId, 'draft-sara');
         expect(h.latest.pages.last, 'guardian');

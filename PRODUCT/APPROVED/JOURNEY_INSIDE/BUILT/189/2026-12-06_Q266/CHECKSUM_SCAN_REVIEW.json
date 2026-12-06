@@ -13,6 +13,6 @@
     "bytes": 3,
     "parsed_array_length": 0
   },
-  "history_policy": "Forward metadata correction preserves history but cannot make the historical raw match disappear. No amend/reset/rebase/force, scanner rule/ignore/baseline/allowlist or push.",
-  "authority": "AGENTS.md publicA says any non-anon-key finding blocks push; no checksum exception recorded. Q269 routes exact Founder clarification."
+  "history_policy": "Original candidate published normally with the exact proved checksum match recorded. Default scanner and history unchanged; no ignore/allowlist/baseline/rule change or rewrite.",
+  "authority": "Founder6Dec2026 BLACK UMBRELLA GROUP Claude chat Q269 ANSWERED,optionA: Upload, record the false alarm (Recommended). Exact case only; any other finding blocks."
 }

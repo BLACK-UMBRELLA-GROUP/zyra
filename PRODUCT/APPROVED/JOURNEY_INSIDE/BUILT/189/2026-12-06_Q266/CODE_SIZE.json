@@ -17,5 +17,14 @@
     "changed": false
   },
   "method": "Unchanged SYSTEM/tools/blueprint/code_size.py measured against current final working source; raw output retained locally.",
-  "raw_after": "| What | Size |\n|---|---|\n| All app code | 205,844 lines in 402 files |\n| Developer and preview code inside it | 88,027 lines in 120 files |\n| The Founder preview (planned app) | 52,516 lines in 55 files |\n| Test code | 285,778 lines in 718 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n"
+  "raw_after": "| What | Size |\n|---|---|\n| All app code | 205,844 lines in 402 files |\n| Developer and preview code inside it | 88,027 lines in 120 files |\n| The Founder preview (planned app) | 52,516 lines in 55 files |\n| Test code | 285,778 lines in 718 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n",
+  "original_measurement_scope": "Original candidate before hosted repair; current measurement below",
+  "hosted_repair_measurement": {
+    "all_app_lines": 205849,
+    "developer_preview_lines": 88032,
+    "founder_preview_lines": 52521,
+    "test_lines": 285864,
+    "command": "python3 SYSTEM/tools/blueprint/code_size.py",
+    "scope": "Current7-path hosted repair"
+  }
 }

@@ -1,9 +1,9 @@
 {
   "base_commit": "5a25bc69024603dabb785c4727cab5f12d30859b",
-  "frozen_utc": "2026-12-06T09:17:53.348391+00:00",
+  "frozen_utc": "2026-12-06T10:22:32.735116+00:00",
   "files": {
     "README.md": "5a73b5ec3a7f75ab90a86c29050680e7193c4713d03deac3c58f8c2ff274a6fb",
-    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "74dad1daf226b01bb8c1f5f524a3171a2629456ebd1ba24124cc2d2f34a1b3b7",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "85ec54e51b2a5f4747918a20475205c3bd1d6a8b5e0e7841d161b82a654f9814",
     "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart": "a19c0e80e978921e79ec82f524bb4953aa1a1cc7b5a0dde1c1388137781bb63c",
     "SOURCE/lib/dev/zyra_one_journey_inside_guardian.dart": "b26db2abbd4af960439be74aa3e96621ffef893d0a4792a3cc61eb3781940dff",
     "SOURCE/lib/dev/zyra_one_journey_inside_page.dart": "7f1ca2f3e38cf7616e023ed160c2a2bb08cd3ac6259af48a85918a9859470046",
@@ -22,9 +22,15 @@
     "SOURCE/test/visual/line126_remaining_routes_test.dart": "f3888d35b1ca08c0bb6fa5a0531e36db7d733de3ed5a8b06ba42ab8e2f8b0b47",
     "SOURCE/test/visual/line189_guardian_journey_capture_test.dart": "8e5205c93c452b0f1a06880576e85e7bb719ddfeddf818a98b7337bfba49f2f9",
     "SOURCE/test/visual/line88_guardian_compatibility_test.dart": "0585966ea648680a67d46cb46a9be6f499628c4ff78a6727765dd9bde9732dc8",
-    "SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart": "80669a26ca671c2ee01f175fef7acd79545d81e366e057ed4d34d556809c9ff3"
+    "SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart": "80669a26ca671c2ee01f175fef7acd79545d81e366e057ed4d34d556809c9ff3",
+    "SOURCE/test/visual/lock15_focus_capture_test.dart": "a7570390708cc5f8ef3cd9cc9cf2a98d398ea9caa42baf6c25f367a523b0999d",
+    "SOURCE/test/visual/lock18_page_dots_capture_test.dart": "91daf3a09814415711537b1de4762a99fb18ec81595fb71063c91785b45fbbac",
+    "SOURCE/test/visual/lock8_v6_guardian_seeker_test.dart": "2cb05699304caee569561cbdbf141203fe29c0588938e70718bc9f1cd2b8c92c",
+    "SOURCE/test/one_journey_back_button_preview_test.dart": "05497c9b6dfa3a2b561ef863981f044e09ea6d7f6eaffd9b797c7c166f80c179",
+    "SOURCE/test/visual/line156_companion_masters_test.dart": "c11a22fa2cc2c8224cb151258d4334353b807d16c9e17818fbc64f89cee8174f",
+    "SOURCE/test/visual/lock24_tab_spacing_test.dart": "809a790f2c5fe0c90c1c067858ffef5e5894ef845237a7a64516077a9eb0f031"
   },
-  "candidate_digest": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
+  "candidate_digest": "823b3513dd864515cf9f6fe049d8a78c2f30e5109a6c9c54cbef37259e8d39d6",
   "preflight_correction": "One analyzer info: required braces on the new modal guard; no behavior change.",
   "previous_digest": "ce376da0323e0395e1ba5bfe55141ccd6de9b6d058a0fc1f88ac6f3a82172159",
   "capture_assertion_correction": "Exact words allow shared balanced-title newline only; all geometry and text audits retained.",
@@ -33,5 +39,8 @@
     "My ZYRA chip uses actual admitted stage3 label required by MY_ZYRA V8 \u00a76/gj28; other states/reviews unchanged; no stage disclosure to not-shared viewers."
   ],
   "authorized_label_mapping": "Admitted stage3 branch now returns exact locked Meet the Guardians; four strict asserts retained. Q268 premature L49 hold withdrawn; individual component failures were not three failed full-gate runs.",
-  "additional_scope": "Two existing route fixtures migrated against explicit LOCK53 replacement, no skip or source opener. README updated per public check F. Original18 inputs unchanged after successful456+21+4 checks."
+  "additional_scope": "Two existing route fixtures migrated against explicit LOCK53 replacement, no skip or source opener. README updated per public check F. Original18 inputs unchanged after successful456+21+4 checks.",
+  "pre_repair_candidate_digest": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
+  "repair_base_commit": "d5ec9ccb02fa2c80ef853eac6d3987f36fc0a8df",
+  "hosted_repair": "HOSTED_REPAIR.json;27 current owned source/README paths. Original21 manifest remains in d5ec9ccb history; earlier tests retain measured scope."
 }

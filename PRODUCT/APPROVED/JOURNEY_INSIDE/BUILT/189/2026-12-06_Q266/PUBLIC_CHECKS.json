@@ -7,8 +7,10 @@
       "public_hits": 0,
       "gitleaks_findings": 0
     },
-    "outgoing": "BLOCKED: raw trusted-default history scan1, proved empty-report checksum only; confirmed secrets0. CoreA has no recorded exception; Q269 Founder clarification required before push.",
-    "metadata_checksum_correction": "One manifest filename-key checksum looked like a credential; proved SHA256 of[] report and reformatted as path/hash records, no scanner ignore or allowlist."
+    "outgoing": "Initial5a25bc69..d5ec9ccb raw1 proved checksum,confirmed0,Founder Q269 optionA applied. Next repair outgoing range fromd5ec9ccb must scan0; no other exception.",
+    "metadata_checksum_correction": "One manifest filename-key checksum looked like a credential; proved SHA256 of[] report and reformatted as path/hash records, no scanner ignore or allowlist.",
+    "authority": "Founder6Dec2026,Q269 ANSWERED optionA; exact historical checksum only",
+    "repair_working": "7 source/test paths+metadata gitleaks0;38 public source hits all verbatim unchanged lines reviewed; no new material"
   },
   "B": {
     "source_hits_reviewed": 82,

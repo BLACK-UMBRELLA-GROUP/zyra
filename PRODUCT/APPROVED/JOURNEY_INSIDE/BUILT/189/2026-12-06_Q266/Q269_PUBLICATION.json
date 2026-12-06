@@ -1,0 +1,56 @@
+{
+  "status": "PUBLISHED accepted candidate; required hosted failure; scoped authorized repair in progress",
+  "owner": "Fresh line189 Q269 publication/check chat; sole SOURCE/owned-index owner",
+  "started_utc": "2026-12-06T09:55:49.813358+00:00",
+  "authority": {
+    "question": 269,
+    "status": "ANSWERED",
+    "quote": "Upload, record the false alarm (Recommended)",
+    "provenance": "Founder 6 Dec 2026 12:5x Riyadh in BLACK UMBRELLA GROUP Claude chat, clickable option A, filed in live QUESTIONS row269",
+    "one_case_only": true
+  },
+  "candidate": "d5ec9ccb02fa2c80ef853eac6d3987f36fc0a8df",
+  "source_commit": "28439a7de5473724db3856df3be61bae61e6a1b4",
+  "outgoing_scan": {
+    "command": "gitleaks detect --source . --log-opts=origin/main..HEAD --redact --report-format json",
+    "raw_findings": 1,
+    "confirmed_secrets": 0,
+    "rule": "generic-api-key",
+    "file": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/PUBLIC_CHECKS.json",
+    "line": 25,
+    "commit": "28439a7de5473724db3856df3be61bae61e6a1b4",
+    "proof": "Actual committed three-byte WORKING_SOURCE_SECRETS.json blob is [] plus newline; SHA-256 exactly equals metadata value at line25. Root and independent read-only reviewer verified actual Git blobs.",
+    "scanner_rules": "unchanged trusted defaults; no ignore, allowlist, baseline or history rewrite"
+  },
+  "source_integrity": "All21 tested file hashes match HEAD and working files; SOURCE/.github/README identical from28439a7d throughd5ec9ccb; clean scoped source. Independent six local log hashes verified.",
+  "public_checks": {
+    "A": "Q269 exact exception verified; raw1 confirmed0, no other matches",
+    "B": "Existing21-path/evidence public review retained; no additional source/private material",
+    "C": "none",
+    "D": "none; version unchanged",
+    "E": "neutral documentation; locked app text",
+    "F": "README included in accepted source"
+  },
+  "required_ci": "First exact d5ec9ccb run47635821413 completed: selectorPASS,shard0FAIL6,shard1PASS,shard2FAIL9. Current repair analyzer0,85+34affected,14back finalPASS; required new-source hosted CI pending.",
+  "push": {
+    "command": "git push origin main",
+    "result": "success",
+    "from": "5a25bc69024603dabb785c4727cab5f12d30859b",
+    "to": "d5ec9ccb02fa2c80ef853eac6d3987f36fc0a8df",
+    "completed_utc": "2026-12-06T09:57:33.068629+00:00"
+  },
+  "hosted_failure": {
+    "full_gate_run": 1,
+    "failed_shard": 0,
+    "failed_tests": 15,
+    "missing_guard": "seeker_journey_ checks all active candidates but omitted actual Guardian admission before target/navigation mutation",
+    "stale_fixtures": "LOCK15 paused remount and LOCK18 Guardian My ZYRA used stage1 model with open/paused review; seed real stage4 review without weakening asserts",
+    "repair_authority": "Existing LOCK53 and DOC-ZYRA-0589; user expressly authorizes scoped concrete hosted failure repair",
+    "timestamp_utc": "2026-12-06T10:13:47.743162+00:00",
+    "failed_shards": [
+      0,
+      2
+    ],
+    "remaining": "All actual failures batched; no new design/approval needed"
+  }
+}

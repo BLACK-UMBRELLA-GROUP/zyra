@@ -10928,7 +10928,10 @@ class _ZyraOneJourneyConceptShellState
         return;
       }
       final id = action.substring('seeker_journey_'.length);
-      if (!_guardianTabJourneyPeople.any((p) => p.id == id)) return;
+      if (!_guardianTabJourneyPeople.any((p) => p.id == id) ||
+          !_guardianInsideAdmitted(id)) {
+        return;
+      }
       _selectGuardianJourney(id);
       if (id == 'draft-sara') state.consumedFocus.add(state.reviewFocusId);
       _open('guardian');
@@ -10973,7 +10976,9 @@ class _ZyraOneJourneyConceptShellState
       return;
     }
     if (action == 'focus_adam') {
-      if (!_conceptHassanLinked) return;
+      if (!_conceptHassanLinked || !_guardianInsideAdmitted('draft-sara')) {
+        return;
+      }
       _move(() {
         state.seeker = 0;
         _selectGuardianJourney('draft-sara');
