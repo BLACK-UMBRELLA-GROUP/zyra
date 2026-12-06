@@ -4,11 +4,17 @@
   "working_gitleaks_findings": 0,
   "files": 106,
   "fable_review": "FABLE_SCAN_REVIEW.json: technical/existing-copy hits independently classified, no unreviewed hit; mixed live registers excluded from publication.",
-  "public_A_F": "A working default0, before-commit outgoing0; post-commit outgoing gate still required; B reviewed; C none; D none; E new wording neutral, existing approved app copy retained; F none (evidence-only, no app or run change).",
+  "public_A_F": "A default working0 and outgoing1commit0; B reviewed; C none; D none; E neutral new text, approved existing copy retained; F none (evidence-only).",
   "before_commit_outgoing": {
     "defaultGitleaksExit": 0,
     "findings": 0,
     "commitsScanned": 0
   },
-  "outgoing_publication": "Evidence-only commit will be checked with unchanged default range scan before push; closure receipt recorded separately to avoid self-referential commit hashes."
+  "outgoing_publication": "Final closure metadata must pass unchanged default full outgoing range again before push. Final observed push/closure receipt is supplied outside this self-referential commit.",
+  "after_evidence_commit": {
+    "commit": "3207d46a79f14d4bdc0361cff48a1dace8ed978c",
+    "defaultOutgoingGitleaksExit": 0,
+    "commitsScanned": 1,
+    "findings": 0
+  }
 }

@@ -20,4 +20,4 @@ Protected analyzer0; final16-file focused256PASS;4capture tests PASS (46screens/
 
 Conversation:new13:14:35UTC; actual gpt-6.1-sol/ultra. Initial combined output truncated; narrow start-pack rerun measured25097bytes. Mandatory full lessons read once. USAGE owner count-only snapshot 56795635 at 2026-12-06T14:37:38.095Z; not final/combined totals.2 read-only reviewers; fixes reviewed independently, visual gaps retained.
 
-Commit: pending evidence-only commit; final metadata follows. Public A working0/before-commit range0, post-commit gate pending, B reviewed, C none, D none, E neutral; F none (no app/run change published). SOURCE/owned index RELEASED;191notBUILT.
+Commit: evidence 3207d46a; closure metadata follows. Public A working0/outgoing1commit0findings, B reviewed, C none, D none, E neutral; F none (no app/run change published). SOURCE/owned index RELEASED;191notBUILT.
