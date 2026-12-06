@@ -1,0 +1,31 @@
+{
+  "method": "Forward edit of four ignored generated files to the released baseline package graph; no SDK or package-cache mutation.3 unused logical package symlinks/caches retained for approved resume.",
+  "files": [
+    {
+      "path": ".flutter-plugins-dependencies",
+      "before": "cfc9396844c0de379595aab05f54fcb32ab5a0deeafbcf883ea48cfa3d29bc52",
+      "after": "a073dd12ba37dd4285f5ab2f0011593ce1e897513b8ac8e11975dbe15710b78f",
+      "reason": "Drop only3 now-unused plugins from iOS/Android generated dependency metadata"
+    },
+    {
+      "path": "ios/Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+      "before": "1cf487619f71a6423cce3f082290bab3df926749268c783c9e31f264e6191fb4",
+      "after": "d1e5d7b4f646723458cd8798452bd56a75cd52513e46d57bf85d456f7777ed84",
+      "reason": "Drop only3 dependency and3 product declarations from generated iOS root"
+    },
+    {
+      "path": "ios/Runner/GeneratedPluginRegistrant.m",
+      "before": "c7b56f9e7b9990019e7ba1d825c283c1e65280bb4ae05968e9ebbb9f318840e6",
+      "after": "04498b700719c6878d1d9a0e7df2a84ce4b6db3167c6b9f04000f9b3764f610d",
+      "reason": "Drop only3 generated iOS import blocks and registration calls"
+    },
+    {
+      "path": "android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java",
+      "before": "586f71f32e6fbe8621107ba34ca63ae23b04aeafd1576984ce7ff6c2445557cf",
+      "after": "79d8086f399bfa8e113d64e66e2d6dc0bd51606f4b8e17eecc158a6abc5fa3ed",
+      "reason": "Drop only3 generated Android registrar blocks; no Android project/toolchain change"
+    }
+  ],
+  "removedPluginEntities": 3,
+  "retainedUnusedPreparedCaches": true
+}

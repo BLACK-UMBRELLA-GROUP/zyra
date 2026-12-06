@@ -1,0 +1,381 @@
+{
+  "success": true,
+  "at": "2026-12-06T13:20:59.652657+00:00",
+  "floor": "15.5",
+  "modelDownloads": 0,
+  "method": "Python Mach-O/fat/ar metadata parser; all20 slices/every object; no SDK/build execution",
+  "slices": [
+    {
+      "framework": "GoogleToolboxForMac",
+      "slice": "ios-arm64_x86_64-simulator",
+      "binaryBytes": 334440,
+      "binarySha256": "0d0e09fd3b93760c23efe9d3fcbf3b0eae0edcb5268931a45760eee399e1f4b1",
+      "objects": 10,
+      "architectures": {
+        "x86_64": 5,
+        "arm64": 5
+      },
+      "platforms": {
+        "7": 10
+      },
+      "minimumVersions": {
+        "15.0.0": 10
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "GoogleToolboxForMac",
+      "slice": "ios-arm64",
+      "binaryBytes": 166552,
+      "binarySha256": "50523d0a6f6fa6cf5a8e2fd4a49648dbfdb3483c8096a334977e5165ca28d3f8",
+      "objects": 5,
+      "architectures": {
+        "arm64": 5
+      },
+      "platforms": {
+        "2": 5
+      },
+      "minimumVersions": {
+        "15.0.0": 5
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLImage",
+      "slice": "ios-arm64_x86_64-simulator",
+      "binaryBytes": 19056,
+      "binarySha256": "fbdc7cb2e8e79547324a355736c4eedb3d3a754e074c17856da08f3ac13ba413",
+      "objects": 2,
+      "architectures": {
+        "x86_64": 1,
+        "arm64": 1
+      },
+      "platforms": {
+        "7": 2
+      },
+      "minimumVersions": {
+        "12.0.0": 2
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLImage",
+      "slice": "ios-arm64",
+      "binaryBytes": 10624,
+      "binarySha256": "edf6a1ebfdb9a8b27a5aec0e938749e74cc652298e7c13187debaf00e1f4222e",
+      "objects": 1,
+      "architectures": {
+        "arm64": 1
+      },
+      "platforms": {
+        "2": 1
+      },
+      "minimumVersions": {
+        "12.0.0": 1
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitBarcodeScanning",
+      "slice": "ios-arm64",
+      "binaryBytes": 21657736,
+      "binarySha256": "3c0fd6e452d0ed93073b9c387af44728704b86866534a0c1f2d440abc435e697",
+      "objects": 1,
+      "architectures": {
+        "arm64": 1
+      },
+      "platforms": {},
+      "minimumVersions": {
+        "15.5.0": 1
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitBarcodeScanning",
+      "slice": "ios-arm64_x86_64-simulator",
+      "binaryBytes": 45023504,
+      "binarySha256": "d1b9e3f544507be6bacacbc5991dc0781a891cb868ebd78a0553c9b33fc158dc",
+      "objects": 2,
+      "architectures": {
+        "x86_64": 1,
+        "arm64": 1
+      },
+      "platforms": {
+        "7": 1
+      },
+      "minimumVersions": {
+        "15.5.0": 1,
+        "15.0.0": 1
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitCommon",
+      "slice": "ios-arm64_x86_64-simulator",
+      "binaryBytes": 10539248,
+      "binarySha256": "39b2597f50f0f5ef8775995c4e73d030599887399ccc450cd3b95768f1a152f1",
+      "objects": 794,
+      "architectures": {
+        "x86_64": 397,
+        "arm64": 397
+      },
+      "platforms": {
+        "7": 794
+      },
+      "minimumVersions": {
+        "15.5.0": 794
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitCommon",
+      "slice": "ios-arm64",
+      "binaryBytes": 5554384,
+      "binarySha256": "4e3bbe2bf0393bd773cb35e49440e4269b95aab463589b5c18768add20ca9c4b",
+      "objects": 397,
+      "architectures": {
+        "arm64": 397
+      },
+      "platforms": {
+        "2": 397
+      },
+      "minimumVersions": {
+        "15.5.0": 397
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitLanguageID",
+      "slice": "ios-arm64",
+      "binaryBytes": 9433080,
+      "binarySha256": "5a4d482606e1ed205a819d5b8c18d7b396e958f1c4246391a8d4d4d0daf9fc54",
+      "objects": 1,
+      "architectures": {
+        "arm64": 1
+      },
+      "platforms": {
+        "2": 1
+      },
+      "minimumVersions": {
+        "12.0.0": 1
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitLanguageID",
+      "slice": "ios-arm64_x86_64-simulator",
+      "binaryBytes": 20506536,
+      "binarySha256": "61d89685a44097d5c4751cf82567b9aedcb22fe762a9d324e24569de33318c46",
+      "objects": 2,
+      "architectures": {
+        "x86_64": 1,
+        "arm64": 1
+      },
+      "platforms": {
+        "7": 1
+      },
+      "minimumVersions": {
+        "12.0.0": 2
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitNaturalLanguage",
+      "slice": "ios-arm64_x86_64-simulator",
+      "binaryBytes": 1269440,
+      "binarySha256": "daa6fa5d240137fe0e3f5320947accb942d91df6e4e991c477eaa980cb3b2887",
+      "objects": 116,
+      "architectures": {
+        "x86_64": 58,
+        "arm64": 58
+      },
+      "platforms": {
+        "7": 116
+      },
+      "minimumVersions": {
+        "15.5.0": 116
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitNaturalLanguage",
+      "slice": "ios-arm64",
+      "binaryBytes": 665056,
+      "binarySha256": "b462ad3b7c9a8f18b295fee650757988eb2e55e25f6e02490cf102751585db17",
+      "objects": 58,
+      "architectures": {
+        "arm64": 58
+      },
+      "platforms": {
+        "2": 58
+      },
+      "minimumVersions": {
+        "15.5.0": 58
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitTranslate",
+      "slice": "ios-arm64_x86_64-simulator",
+      "binaryBytes": 109898968,
+      "binarySha256": "4adadfec810be7d0d2c401bca5967e4068b5c1a18f34d8ecd1a99794ebafbdf7",
+      "objects": 2,
+      "architectures": {
+        "x86_64": 1,
+        "arm64": 1
+      },
+      "platforms": {
+        "7": 1
+      },
+      "minimumVersions": {
+        "12.0.0": 2
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitTranslate",
+      "slice": "ios-arm64",
+      "binaryBytes": 55186624,
+      "binarySha256": "e77cfef056fd96078222b16f044adf353312fc5b6c4a70e9a7534afd98d248bb",
+      "objects": 1,
+      "architectures": {
+        "arm64": 1
+      },
+      "platforms": {
+        "2": 1
+      },
+      "minimumVersions": {
+        "12.0.0": 1
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitVision",
+      "slice": "ios-arm64_x86_64-simulator",
+      "binaryBytes": 403752,
+      "binarySha256": "562675a1cc798100aff44b1c8017271426553642d7dfabf80e2574c945bc0de9",
+      "objects": 22,
+      "architectures": {
+        "x86_64": 11,
+        "arm64": 11
+      },
+      "platforms": {
+        "7": 22
+      },
+      "minimumVersions": {
+        "15.5.0": 22
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitVision",
+      "slice": "ios-arm64",
+      "binaryBytes": 213992,
+      "binarySha256": "def1755f62cccc463656c3ddccf0578ef649b3f9fbe057d44b0904b24182642e",
+      "objects": 11,
+      "architectures": {
+        "arm64": 11
+      },
+      "platforms": {
+        "2": 11
+      },
+      "minimumVersions": {
+        "15.5.0": 11
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitXenoCommon",
+      "slice": "ios-arm64",
+      "binaryBytes": 31756360,
+      "binarySha256": "f3f50ec21915a883d9a1a3ea04f9c68338df09e10ee8a7be05c923d99cc6d511",
+      "objects": 1,
+      "architectures": {
+        "arm64": 1
+      },
+      "platforms": {
+        "2": 1
+      },
+      "minimumVersions": {
+        "12.0.0": 1
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "MLKitXenoCommon",
+      "slice": "ios-arm64_x86_64-simulator",
+      "binaryBytes": 66049592,
+      "binarySha256": "be2ec598611dc559b7dbec1dbc3e3a73fbdb82ccf422017978aa26a0d971bc24",
+      "objects": 2,
+      "architectures": {
+        "x86_64": 1,
+        "arm64": 1
+      },
+      "platforms": {
+        "7": 1
+      },
+      "minimumVersions": {
+        "12.0.0": 2
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "SSZipArchive",
+      "slice": "ios-arm64_x86_64-simulator",
+      "binaryBytes": 1380000,
+      "binarySha256": "bf04d92007bd9dfd337066ded841337b1feb4b46335fb1e43da77bd6a4a8a8ad",
+      "objects": 36,
+      "architectures": {
+        "x86_64": 18,
+        "arm64": 18
+      },
+      "platforms": {
+        "7": 36
+      },
+      "minimumVersions": {
+        "15.0.0": 36
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    },
+    {
+      "framework": "SSZipArchive",
+      "slice": "ios-arm64",
+      "binaryBytes": 687616,
+      "binarySha256": "45c53ae85a97a928b983c7287ba18cc100ac3964ed4ae8ca6a710ec2ac575e41",
+      "objects": 18,
+      "architectures": {
+        "arm64": 18
+      },
+      "platforms": {
+        "2": 18
+      },
+      "minimumVersions": {
+        "15.0.0": 18
+      },
+      "objectsWithoutMinimum": 0,
+      "dynamicDependencies": []
+    }
+  ],
+  "limits": "Header/platform/minimum and dependency inspection only; no link/native execution proof.",
+  "extractedFileCount": 158,
+  "receiptSha256": "bfdff575d2f478b89c8683471a95cd21cadef9558d3e8cf779a3d86ef6a2e0a0"
+}

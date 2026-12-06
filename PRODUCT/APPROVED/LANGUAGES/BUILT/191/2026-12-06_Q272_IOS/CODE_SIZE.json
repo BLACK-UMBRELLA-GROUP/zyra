@@ -1,0 +1,47 @@
+{
+  "method": "Physical lines via bytes.splitlines in SOURCE/lib,lib/dev,test Dart files, including2 pre-existing ignored lib files. Categories differ from older tracker subtotal; no unmeasured Founder subtotal claimed.",
+  "released_before": {
+    "lib": {
+      "files": 402,
+      "lines": 205849
+    },
+    "lib/dev": {
+      "files": 119,
+      "lines": 87179
+    },
+    "test": {
+      "files": 718,
+      "lines": 285864
+    }
+  },
+  "candidate": {
+    "lib": {
+      "files": 408,
+      "lines": 207637
+    },
+    "lib/dev": {
+      "files": 125,
+      "lines": 88907
+    },
+    "test": {
+      "files": 723,
+      "lines": 287494
+    }
+  },
+  "released_after": {
+    "lib": {
+      "files": 402,
+      "lines": 205849
+    },
+    "lib/dev": {
+      "files": 119,
+      "lines": 87179
+    },
+    "test": {
+      "files": 718,
+      "lines": 285864
+    }
+  },
+  "SOURCE_tracked_base": "b57a12d94f26837c2960b4b092c444b071350211",
+  "beforeValueMethod": "Derived from the byte-identical restored baseline; final baseline counts measured after release."
+}

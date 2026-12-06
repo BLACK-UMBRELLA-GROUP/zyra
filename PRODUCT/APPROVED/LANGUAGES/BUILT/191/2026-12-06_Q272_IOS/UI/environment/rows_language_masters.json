@@ -1,0 +1,196 @@
+[
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg01",
+    "state": "lg01",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg01.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg02",
+    "state": "lg02",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg02.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg03",
+    "state": "lg03",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg03.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg04",
+    "state": "lg04",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg04.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg05",
+    "state": "lg05",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg05.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg10",
+    "state": "lg10",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg10.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg11",
+    "state": "lg11",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg11.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Guardian",
+    "area": "line191",
+    "page": "lg06",
+    "state": "lg06",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg06.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [],
+    "tab": 1
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg07_fixture",
+    "state": "lg07_fixture",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg07_fixture.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg08_fixture",
+    "state": "lg08_fixture",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg08_fixture.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg09_fixture",
+    "state": "lg09_fixture",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg09_fixture.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg12_fixture",
+    "state": "lg12_fixture",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg12_fixture.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg13_fixture",
+    "state": "lg13_fixture",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg13_fixture.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "lg14_fixture",
+    "state": "lg14_fixture",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "lg14_fixture.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  }
+]

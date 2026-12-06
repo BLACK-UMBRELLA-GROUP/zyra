@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-06T14:37:38.066652+00:00",
+  "source_commit": "b57a12d94f26837c2960b4b092c444b071350211",
+  "flutter": "3.44.2 unchanged",
+  "mode": "Dart/widget fixture and offline native preparation; no native/app build",
+  "status": "QUESTION Q273; not BUILT; Live:no",
+  "native_builds": 0,
+  "model_downloads": 0,
+  "phone_dispatches": 0,
+  "source_index": "RELEASED",
+  "waiting_on_approval": false,
+  "held_since": "2026-12-06T14:37:38.066652+00:00",
+  "technical_route": "Q273 OPEN; existing protected native runner hold; no permission prompt to Founder repeated"
+}

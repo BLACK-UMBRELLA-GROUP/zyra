@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-12-06T14:36:44.207785+00:00",
+  "SOURCE_clean": true,
+  "github_clean": true,
+  "README_clean": true,
+  "prior_index_entries_identical": true,
+  "prior_index_entries": 11321,
+  "prior_index_sha256": "c48542801359a415f8491953b3d7e82d917b3bd69891c114b069fcad62d9408c",
+  "protected_control_hashes_unchanged": {
+    "tooling/no_git_driver.mjs": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+    "tooling/no_git.sb": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d",
+    "tooling/sdk_pins.json": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d",
+    "tooling/verified_host_profile.mjs": "f1c1eaa7c0d21ece92a3b717ac1659eb4a7542a1ef95928f6f7bd556a811c13a"
+  },
+  "held61_hashes_verified": true,
+  "prior6_held_seals_verified": true,
+  "active_graph": "Baseline intl0.20.3/no MLKit; offline enforced lock passed. Four ignored generated files forward-aligned to baseline14-plugin iOS root; unused approved caches retained.",
+  "source_index": "RELEASED",
+  "downstream_dispatches": 0,
+  "native_builds": 0,
+  "model_downloads": 0,
+  "candidate_counts": {
+    "lib": {
+      "files": 408,
+      "lines": 207637
+    },
+    "lib/dev": {
+      "files": 125,
+      "lines": 88907
+    },
+    "test": {
+      "files": 723,
+      "lines": 287494
+    }
+  },
+  "released_counts": {
+    "lib": {
+      "files": 402,
+      "lines": 205849
+    },
+    "lib/dev": {
+      "files": 119,
+      "lines": 87179
+    },
+    "test": {
+      "files": 718,
+      "lines": 285864
+    }
+  }
+}

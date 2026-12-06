@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-12-06T14:09:48.335090+00:00",
+  "approvedNativeArchiveBytes": 113376088,
+  "connectivityFailures": 0,
+  "sourceArchiveAttempts": {
+    "google-mlkit-swiftpm": 3,
+    "GoogleDataTransport": 1,
+    "nanopb": 1
+  },
+  "wrapperFirstAttempt": "Git tree reconstruction omitted the recorded generator gitlink; assertion stopped before extraction/next package. No connectivity fault.",
+  "wrapperSecondAttempt": "Read-only diagnostic downloaded same exact-commit archive and compared every archive blob to publisher tree; no differing blobs, one unpopulated generator gitlink.",
+  "wrapperThirdAttempt": "Final extraction verified whole publisher Git tree including gitlink identity, without fetching submodule.",
+  "limits": "First two wrapper response byte lengths/archive SHA256 were not retained or measured. DOWNLOADS.json lists final verified material, not total wire usage. No other package/version or model was fetched."
+}

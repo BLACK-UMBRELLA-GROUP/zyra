@@ -1,0 +1,78 @@
+{
+  "method": "new3 archive files matched publisher exact commit Git tree; original8 clean cached Git HEAD/tree verified read-only",
+  "sources": [
+    {
+      "identity": "app-check",
+      "revision": "3e33dd27dd4c69bd81c7c81fe61d8ccf58846902",
+      "git_tree_sha1": "5ef313599e5c447988a70d66ba94e76d707f7324",
+      "gitlinks": []
+    },
+    {
+      "identity": "appauth-ios",
+      "revision": "a7caeda164dc5108bf4649472b28a5af65dc6f33",
+      "git_tree_sha1": "16e427da2ff484b2eae04ea969fe3c515358f2ff",
+      "gitlinks": []
+    },
+    {
+      "identity": "google-mlkit-swiftpm",
+      "revision": "cb7b38136df5348b13056cd82a4f424fbd84ae6d",
+      "git_tree_sha1": "6646fd088fc2e5c0a2bd758feaae7c578448f962",
+      "gitlinks": [
+        {
+          "path": "xcframework-maker",
+          "mode": "160000",
+          "type": "commit",
+          "sha": "8beaccb0da90206f060142b121c0b30bd2c30881"
+        }
+      ]
+    },
+    {
+      "identity": "googledatatransport",
+      "revision": "617af071af9aa1d6a091d59a202910ac482128f9",
+      "git_tree_sha1": "3f2f1380057d8256b2605859912544ce2fe6af08",
+      "gitlinks": []
+    },
+    {
+      "identity": "googlesignin-ios",
+      "revision": "08d8dcecafb575f98879ffdbb8302c1b9ad65d19",
+      "git_tree_sha1": "a82b5fbd76723da1a444b53d1985d4fa40b1b70d",
+      "gitlinks": []
+    },
+    {
+      "identity": "googleutilities",
+      "revision": "92c8f6dc3ac375d6febdfcb3db68bc3d10633db3",
+      "git_tree_sha1": "eac5a0dc82f0f1f49123cb1ee42766fe4cfb623c",
+      "gitlinks": []
+    },
+    {
+      "identity": "gtm-session-fetcher",
+      "revision": "a2ab612cb980066ee56d90d60d8462992c07f24b",
+      "git_tree_sha1": "4c5e0a5cd39e799d3cf8ccfabc5fdcbfc6bea93c",
+      "gitlinks": []
+    },
+    {
+      "identity": "gtmappauth",
+      "revision": "56e0ccf09a6dd29dc7e68bdf729598240ca8aa16",
+      "git_tree_sha1": "d54651eef4c9d442db37a0c6d94e51611a71caec",
+      "gitlinks": []
+    },
+    {
+      "identity": "interop-ios-for-google-sdks",
+      "revision": "040d087ac2267d2ddd4cca36c757d1c6a05fdbfe",
+      "git_tree_sha1": "55392e2226a40ea843cc3e22160df23d4cdc55dd",
+      "gitlinks": []
+    },
+    {
+      "identity": "nanopb",
+      "revision": "b7e1104502eca3a213b46303391ca4d3bc8ddec1",
+      "git_tree_sha1": "3812e0b4a170a1c20a44f8121aee1bfde061d5e2",
+      "gitlinks": []
+    },
+    {
+      "identity": "promises",
+      "revision": "f4a19a3c313dc2616c70bb49d29a799fb16be837",
+      "git_tree_sha1": "95f344853faa861e68befbe7d1b4a493efddbd3f",
+      "gitlinks": []
+    }
+  ]
+}

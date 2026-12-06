@@ -1,0 +1,26 @@
+{
+  "result": "PASS offline projection only",
+  "pointer": {
+    "schema": 4,
+    "at": "2026-12-06T14:19:32.866Z",
+    "source": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE",
+    "root": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q272/LOCAL_IOS_PROJECTION_5",
+    "receipt": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q272/LOCAL_IOS_PROJECTION_5/PROJECTION.json",
+    "receiptSha256": "51dff377dfe35ecdc5b3181c5b35deb11a6fe7f0a83b32d310d8512635e29cc2"
+  },
+  "eleven_pins_preserved_exact": true,
+  "local_graph_packages": 29,
+  "local_edges": 61,
+  "MLKit_plugins": 3,
+  "external_packages": 13,
+  "native_inputs": 508,
+  "verification": "All paths exist, exact source trees and extracted binary hashes verified. Post-parking source deliberately differs; reapply candidate and regenerate exact dependency state before current-source verification.",
+  "not_proven": [
+    "SwiftPM compilation",
+    "linking",
+    "XCTest9 fixtures",
+    "real model download or translation",
+    "device behavior"
+  ],
+  "old_projections": "1-4 are diagnostic/stale;5 is final inspected projection. No stale signed host reused."
+}

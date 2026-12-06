@@ -1,0 +1,27 @@
+{
+  "verdict": "PARTIAL; no full-line visual match or universal text-fit pass",
+  "scope": "46 PNGscreens plus14 beside-master PNGcomparisons;3 named RTL surfaces,2sizes,2scales.96 Language render configurations prove no Flutter layout exception, not all glyph/word fit.",
+  "reviewers": [
+    "root",
+    "catalog_audit (14screens,3comparisons)"
+  ],
+  "good": [
+    "Arabic Language controls readable, RTL ordering and unmirrored check correct; no missing glyph observed",
+    "Actual observed shell Keep then Remove fixture passed",
+    "Failure retry link now underlined; explicit original text remains unchanged"
+  ],
+  "open_OA_ZYRA_412": [
+    "lg02 row density: reference initially reaches French; fixture reaches Bengali. Shared/system font metrics have not been approved as an expected difference.",
+    "Urdu Nastaliq heading/explanation spacing needs font-metric/bounds review; raster inspection did not prove actual clipping.",
+    "lg05/lg06 and namedRTL pages still show English and mixed-direction punctuation/number artifacts; full app catalog/bidi work incomplete.",
+    "Full settings/sheet/state/all24-language word-fit proof remains incomplete."
+  ],
+  "expected_spec_over_master": [
+    "lg04 tick stays unmirrored",
+    "lg05 Settings labels at logical start, value/arrow at logical end",
+    "lg06 cards start at logical start",
+    "Browser-only scrollbar omitted; starter English words in references require full catalog translation in finished feature"
+  ],
+  "fixture_correction": "Direct Arabic Journey-scene fixture now passes arabicOnly just like the actual shell; final capture rerun passes. Urdu retains the second greeting line.",
+  "nativeTranslationProof": false
+}

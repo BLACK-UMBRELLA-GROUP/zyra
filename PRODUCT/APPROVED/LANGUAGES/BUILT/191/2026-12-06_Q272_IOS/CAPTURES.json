@@ -1,0 +1,401 @@
+{
+  "files": [
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg09.json",
+      "sha256": "05e0a8141cfc81b2c50e59c43bc0859c0dba61b644cd9baca68a137c94b0724e",
+      "bytes": 391
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg07_left_master_right_fixture.png",
+      "sha256": "1b6a71f4b74c306fc9f86c19142ee035c2df6e8a7d6ea1c3a537e25aa5a534d1",
+      "bytes": 1465495
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg08_left_master_right_fixture.png",
+      "sha256": "e54c469eb377c9d229dddcc0455a2ce6682db7a78072d6c85ddfe7c8d87fcda9",
+      "bytes": 1524684
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg05.json",
+      "sha256": "c780d50017ea9e1399cbd5e7762c088cf4e76cb16c65727717415e4fcc2ed5a4",
+      "bytes": 372
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg13.json",
+      "sha256": "08dc823f3ee44fa7ec14e9bc653184868406d5a6d94ba580e2d0e8c6e2549f52",
+      "bytes": 397
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg12.json",
+      "sha256": "4ad13265ba6607f5aa71c0f310134458e5059eb328698d9fdf9dea8e31196ae8",
+      "bytes": 388
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg04.json",
+      "sha256": "32e53bafd9aac047729ee6ea20eb2281db73f1f20eaf9e2a055977fa2b761832",
+      "bytes": 295
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg08.json",
+      "sha256": "c873af3e670b565ca9e067cf7474adb64d3f9566444393b53e4ed50420e9d152",
+      "bytes": 395
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg11_left_master_right_fixture.png",
+      "sha256": "8efaa28d7a3342ffc84e79b368c3fda91cd948c488a648e7cf20b0626eb0e19d",
+      "bytes": 555389
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg09_left_master_right_fixture.png",
+      "sha256": "d5a8fc475c3fd37a87489f7af899b2e255695cd684284abfd9ed31d53eb3003f",
+      "bytes": 1531626
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg03.json",
+      "sha256": "5fd44f2967209ed67ee2a8f7a9f98c71e1d9fdcaee8c59d0e734a79966a85f13",
+      "bytes": 299
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg06_left_master_right_fixture.png",
+      "sha256": "48d63c3af01fa576637091dd6a4387294bc057746c501bdd2efec7a0de0dbc0d",
+      "bytes": 985979
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg10_left_master_right_fixture.png",
+      "sha256": "1fce4fdcfe629d6b44c1825b5e3adfe8815644ed061cb8efcaac957cf0c9275e",
+      "bytes": 897807
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg14.json",
+      "sha256": "c4c22663505baedfc5907609bf89f4cb536a9c1ddef47f3c9746539dd57ccdd7",
+      "bytes": 387
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg02.json",
+      "sha256": "cbd9ec7df66da6e8dd63a8df2fda1579034d3a411a744c2adf8326c55d306ee8",
+      "bytes": 297
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg01_left_master_right_fixture.png",
+      "sha256": "6a83d1876ad2b84208998723b89ad324ef6c077804919a5cdac36632736f4f79",
+      "bytes": 1050235
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg01.json",
+      "sha256": "4fe3613087894bdabe30bc9bfcfd9ff0d1e8cbab404b101eb345d57437763a89",
+      "bytes": 297
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg13_left_master_right_fixture.png",
+      "sha256": "55bb3fd17f426c1efccd140e33caf9a0040158e9cc63b4f294e9dcadf2a8e1b1",
+      "bytes": 1178149
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg02_left_master_right_fixture.png",
+      "sha256": "0db04fcbe2bbe863beecec2a6c9db6f972bd6aafa72014e75ab4b00d7b9eeb37",
+      "bytes": 1072784
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg14_left_master_right_fixture.png",
+      "sha256": "e8221a248712edafa4250934bd2173c64e79d4b399df2d101423a5782f022d9f",
+      "bytes": 1176017
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg05_left_master_right_fixture.png",
+      "sha256": "ff4f22c047bb3feca99e33c53bdaa19f300b840289a30eb3d6acaa6713f1f953",
+      "bytes": 973583
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg03_left_master_right_fixture.png",
+      "sha256": "442e8f12b99ac78c0fb46c8add116e842db8bbe0c58e6ec62b721858ff0d9d7a",
+      "bytes": 1018592
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg11.json",
+      "sha256": "01779af936ac5fb72442b99eec6cb817bda90955605f8b8b25d38818e79b11ae",
+      "bytes": 297
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg07.json",
+      "sha256": "0c498715076af6f6486ba279228ae97457b527480199b5a2be9b7b41b73a4c7c",
+      "bytes": 387
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg12_left_master_right_fixture.png",
+      "sha256": "55c1f125324e1a40053bca553d49865d57b005e6f1854a1c380f049d1a4f6abb",
+      "bytes": 1181707
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg04_left_master_right_fixture.png",
+      "sha256": "513d923e4703e6daee4d3324050236a4a1148c69d55864d8d6ec1d958ee8041b",
+      "bytes": 901057
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg06.json",
+      "sha256": "891cd0da861b0fc18f7362af5b52f606192a64734a49d2d1a09daed50c71dc1e",
+      "bytes": 426
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/comparisons/lg10.json",
+      "sha256": "8d22e2c4d7bf49bf6e39e01df740a59b96359dc44804c72501b6862b6e68bc9b",
+      "bytes": 295
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/journey_scene_ar_375_normal.png",
+      "sha256": "03d86d7f5cd5f2de735b7b3992e04f89043e46de6ea4d305fbdc5a33c52c9262",
+      "bytes": 512233
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/my_zyra_ur_375_normal.png",
+      "sha256": "2d084f465a7b6741a98f7bfe9fd7dc0d06b18c0c9002eb546d97d2eb5ec57deb",
+      "bytes": 384094
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/language_ur_375_normal.png",
+      "sha256": "413a1d857af666da1442636b07824b2911639d78ebfaf15f02c32e546fe5f21f",
+      "bytes": 306247
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/my_zyra_ar_430_large.png",
+      "sha256": "b8f55a9529925ced602cd459b0b64714aa791475c21e41700249dc8211e9122a",
+      "bytes": 470110
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/journey_scene_ar_430_large.png",
+      "sha256": "4c09f58b1884264c105f224e4a65af1b4334731a5d196436f50fa832449d9c13",
+      "bytes": 640288
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/profiles_ar_375_large.png",
+      "sha256": "f2bfa4f2ba12a62f13b3b1b6df97e1d3cb3770c7a229651c643a65bc551b4c8c",
+      "bytes": 325794
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg07_fixture.png",
+      "sha256": "86f80ad5c8803c1f9019ad1437915e97a6fb9b951bd26950f44e1c0d0e09973b",
+      "bytes": 624629
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg12_fixture.png",
+      "sha256": "abc02f53d7a337bdc375c3da31f77a889c05f114f27f2865b054dd7099260639",
+      "bytes": 616554
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/profiles_ar_430_normal.png",
+      "sha256": "c6d0c4ac0f19e1efa845b798549d3a64ed462c01a2161762818da82ed557b145",
+      "bytes": 386280
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/language_ar_375_large.png",
+      "sha256": "708a9703cbfeed612f01eb80feeb25509e6fac26d30b851766c0d99f066882b3",
+      "bytes": 200395
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/language_ur_430_large.png",
+      "sha256": "67a2d7bf88041a94376cf49862f514c37be0e6663868416125ea5606219d2ee0",
+      "bytes": 393045
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/profiles_ur_430_large.png",
+      "sha256": "5589db4c8ebf06032ba9b64c84ea913fed6059ee1d8305f249d1cd09e50dbf7e",
+      "bytes": 411004
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/profiles_ur_430_normal.png",
+      "sha256": "c6d0c4ac0f19e1efa845b798549d3a64ed462c01a2161762818da82ed557b145",
+      "bytes": 386280
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/journey_scene_ur_375_large.png",
+      "sha256": "4b047f19f3207dba899bda1529f643635fbfa79662678a3012cf2b1c40b20da0",
+      "bytes": 527540
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/language_ar_375_normal.png",
+      "sha256": "5fb734dafe9b1f0af9b1986b8fc642bbb0574cb8225935f2d815ea11b9d740b5",
+      "bytes": 244466
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/my_zyra_ar_375_normal.png",
+      "sha256": "2d084f465a7b6741a98f7bfe9fd7dc0d06b18c0c9002eb546d97d2eb5ec57deb",
+      "bytes": 384094
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/my_zyra_ur_375_large.png",
+      "sha256": "4a1cc6ddf8a6cb9bc9c116a9469d7e1975cdf2ba4e4e1eb09ac1e46d19fbdd7f",
+      "bytes": 397032
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/journey_scene_ur_375_normal.png",
+      "sha256": "029d12b0979d853ddafbda467a76d5e18e31be79e6da526f94ea426e78749f05",
+      "bytes": 519820
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg08_fixture.png",
+      "sha256": "afb3047bb2a8388bd3693817457c669cbe0d210f13a450f867ff7e0ec9f4fccc",
+      "bytes": 639226
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg14_fixture.png",
+      "sha256": "5aa84e3b6c2065491817979995e144d124427411b38a3914465b79b7e36206fb",
+      "bytes": 612087
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg01.png",
+      "sha256": "c22cf14a5ac21ac9fe51c778ae3a06fdf7c6d4ff931900f8cb5d104da71c223a",
+      "bytes": 366819
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg13_fixture.png",
+      "sha256": "229075e29b70b05c383dd77b0830475c074bb062f29e2d568d9c1c74fcf50f03",
+      "bytes": 612933
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/profiles_ar_375_normal.png",
+      "sha256": "14eb02a27ffbe4f2322899e8482eb7c9f40a33f5906a900c45a26a5b1a28901e",
+      "bytes": 328172
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg02.png",
+      "sha256": "e5ee5f5375ae22e54687a8d993f9fd2f94392b8f536af9907b3900e2441b855e",
+      "bytes": 353633
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/my_zyra_ar_375_large.png",
+      "sha256": "4a1cc6ddf8a6cb9bc9c116a9469d7e1975cdf2ba4e4e1eb09ac1e46d19fbdd7f",
+      "bytes": 397032
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg03.png",
+      "sha256": "2849f5738ad04157d98022e92edd10df9c3bbd309cdf6997a87a57340fda1a21",
+      "bytes": 335415
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg06.png",
+      "sha256": "dae603cb8fdea9c737e9ab360a514af3fc77fd3414c182cf32abdf7c8f493d57",
+      "bytes": 397240
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/profiles_ar_430_large.png",
+      "sha256": "5589db4c8ebf06032ba9b64c84ea913fed6059ee1d8305f249d1cd09e50dbf7e",
+      "bytes": 411004
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/journey_scene_ar_375_large.png",
+      "sha256": "4b047f19f3207dba899bda1529f643635fbfa79662678a3012cf2b1c40b20da0",
+      "bytes": 527540
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/language_ur_430_normal.png",
+      "sha256": "a43ee329363c3110725ddab2764d9abd5d97ad01a89cf88ef5f6dd8e3dcee64c",
+      "bytes": 352283
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/my_zyra_ur_430_normal.png",
+      "sha256": "5f76b7670578f6abaa34b1acd03152c2c526ec3ae6678086fab22d7b5b58a2ec",
+      "bytes": 425163
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg04.png",
+      "sha256": "7ae3ebfbe06265efa098794efc08ee752a2dbcaa715c3ee7fcb1fefc590dcc98",
+      "bytes": 300098
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg10.png",
+      "sha256": "bcf9a50fe1de2adc6bdd1308d47ad8aa36da1d1ac8174a9d082538704f9fb773",
+      "bytes": 398652
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg11.png",
+      "sha256": "252735d9779345e6bef28f5825da6137a8596d8b2caeeae9ea1273df2286bf69",
+      "bytes": 264711
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg05.png",
+      "sha256": "4d7c561f5d1ba4924ffffb231cdf02dfb89860055fbb183c8ea7cb812cca01f2",
+      "bytes": 357800
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/journey_scene_ar_430_normal.png",
+      "sha256": "b2bc8d5a971c012dcaae388a6b2b2b3b47cf14e0118a46fb326665a9544213df",
+      "bytes": 596329
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/language_ar_430_large.png",
+      "sha256": "a0cb9579f65b65b6314de6919fcee55e114713db4dfd26a1d51dc85a7042d542",
+      "bytes": 324433
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/language_ur_375_large.png",
+      "sha256": "7515ccceb261ee63dcc4a93f7d7665cdd29c19f81eeb06bc4aeb05fe7e367cf9",
+      "bytes": 274827
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/lg09_fixture.png",
+      "sha256": "d872736269fe297e07f1ffa65501da286bfe3ce45e3482d4b7c14260f2cbc4a3",
+      "bytes": 640361
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/journey_scene_ur_430_normal.png",
+      "sha256": "76ba3954d4d24e96b9df4ecd47900b286d3be20c4e7d5cb8996cbd7823856e38",
+      "bytes": 618693
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/journey_scene_ur_430_large.png",
+      "sha256": "c1c59b7e9d9f7a030637c28273d07d00e7eb5576bd81a0405fcde7dfa59b5039",
+      "bytes": 666247
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/my_zyra_ar_430_normal.png",
+      "sha256": "5f76b7670578f6abaa34b1acd03152c2c526ec3ae6678086fab22d7b5b58a2ec",
+      "bytes": 425163
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/language_ar_430_normal.png",
+      "sha256": "f1deee7f15505db7ee386273fc2bf13a3c67763d280299eb86cf45b975769120",
+      "bytes": 297211
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/profiles_ur_375_large.png",
+      "sha256": "f2bfa4f2ba12a62f13b3b1b6df97e1d3cb3770c7a229651c643a65bc551b4c8c",
+      "bytes": 325794
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/profiles_ur_375_normal.png",
+      "sha256": "14eb02a27ffbe4f2322899e8482eb7c9f40a33f5906a900c45a26a5b1a28901e",
+      "bytes": 328172
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/screens/my_zyra_ur_430_large.png",
+      "sha256": "b8f55a9529925ced602cd459b0b64714aa791475c21e41700249dc8211e9122a",
+      "bytes": 470110
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/environment/rows_rtl_named.json",
+      "sha256": "f708be1398ee32764daf051ba676337720272877c5d566ccc672fe1546c6bb95",
+      "bytes": 7822
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/environment/rows_language_fit.json",
+      "sha256": "afa8706c15b4bd55a3a2d49a6fafb0655a75d12989098da854e083e770d46c65",
+      "bytes": 2694
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/UI/environment/rows_language_masters.json",
+      "sha256": "8aa10d83f40704bec38028a10504f8944b2cae33ee6498df14f462b100813eee",
+      "bytes": 4102
+    }
+  ],
+  "screens": 46,
+  "masterComparisons": 14,
+  "pixelRatio": 3,
+  "sizes": [
+    "430x932",
+    "375x667"
+  ],
+  "textScales": [
+    1,
+    1.3529411764705883
+  ],
+  "scope": "Focused Language,14 named states and3 named RTL surfaces; explicit detector/model/result fixtures, no native translation proof. Visual gaps in VISUAL_REVIEW.json."
+}

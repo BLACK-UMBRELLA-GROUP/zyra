@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-06T13:16:31.294173+00:00",
+  "go": "I\u2019m at the Mac. Go ahead with Q272 for line 191. iOS 15.5 minimum is fine.",
+  "go_turn_started": "2026-12-06T13:12:27+00:00",
+  "go_thread": "01a1a5f1-8a7f-76e0-97b7-58af983e5dff",
+  "approval": "Q272 ANSWERED; AP-015; exact minute in main record only14:4x, not fabricated",
+  "head": "b57a12d94f26837c2960b4b092c444b071350211",
+  "status_sha256": "f0cc4101055d53fe7f79b45b029cf71c7bf54ef19260963cf4536aabe78775f6",
+  "index_sha256": "c48542801359a415f8491953b3d7e82d917b3bd69891c114b069fcad62d9408c",
+  "source_owner": "01a24b7d-f44e-7cf0-a17f-35af1c063a26 sole writer",
+  "protected": {
+    "tooling/no_git_driver.mjs": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+    "tooling/no_git.sb": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d",
+    "tooling/sdk_pins.json": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d",
+    "tooling/verified_host_profile.mjs": "f1c1eaa7c0d21ece92a3b717ac1659eb4a7542a1ef95928f6f7bd556a811c13a"
+  },
+  "full_gate_failures": 0
+}

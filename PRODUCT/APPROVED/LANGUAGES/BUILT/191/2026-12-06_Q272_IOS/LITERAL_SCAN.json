@@ -1,0 +1,23 @@
+{
+  "result": "INCOMPLETE; zero-untranslated assertion is false",
+  "scope": "Local import/export/part discovery; includes shared/legacy references and technical strings; never authorizes editing legacy source.",
+  "catalog_scope": "48 Language/Translate controls and language-name entries x24=1152 values only.405-file closure,898 direct preview candidates remain unclassified; helper/data text may be missed.",
+  "action": "OA-ZYRA-412: complete planned-app catalog and classify source literals; no rendered whole-app test added.",
+  "discovery_before_lifetime_only_fixes": {
+    "closure_files": 405,
+    "files_by_bucket": {
+      "shared_reference": 200,
+      "preview_candidate": 124,
+      "legacy_route_reference": 81
+    },
+    "direct_literal_candidates": 2112,
+    "candidate_files": 193,
+    "preview_literal_candidates": 898,
+    "preview_candidate_files": 78,
+    "inventory": "SOURCE_INVENTORY.json",
+    "literal_discovery": "DIRECT_LITERAL_CANDIDATES.json",
+    "certified_localized_files": 0,
+    "zero_untranslated_claim": false
+  },
+  "hash_authority": "HELD.json is the final61-file authority. Discovery generated before the two Future-lifetime changes; their code changes add no member-visible literal, and no exact-final inventory-hash claim is made."
+}

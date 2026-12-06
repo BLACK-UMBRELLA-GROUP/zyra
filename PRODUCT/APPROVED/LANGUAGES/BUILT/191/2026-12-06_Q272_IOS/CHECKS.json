@@ -1,0 +1,96 @@
+{
+  "checks": [
+    {
+      "command": "node tooling/no_git_driver.mjs check",
+      "result": "PASS",
+      "sdk": "3.44.2",
+      "pins": 5,
+      "execDenial": "PASS",
+      "nestedExecDenial": "PASS"
+    },
+    {
+      "command": "offline Dart pub get --offline --enforce-lockfile under unchanged no_git.sb",
+      "result": "PASS",
+      "scope": "Approved candidate graph and final released baseline graph; no new package/version fetched"
+    },
+    {
+      "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+      "result": "PASS",
+      "issues": 0,
+      "candidateSeconds": 11.9,
+      "log": "SOURCE/build/line191-q272/analyze_verified.log"
+    },
+    {
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub --concurrency=1 <16 files>",
+      "files": [
+        "zyra_app_language_test.dart",
+        "zyra_language_catalog_test.dart",
+        "zyra_language_presenters_test.dart",
+        "zyra_language_rtl_controls_test.dart",
+        "zyra_draft_journey_bio_presentation_test.dart",
+        "journey_inside_host_test.dart",
+        "guardian_journey_inside_host_test.dart",
+        "guardian_circle_topics_test.dart",
+        "guardian_circle_topics_source_test.dart",
+        "preview_navigation_checkpoint_test.dart",
+        "menu_sheet_sizing_test.dart",
+        "popup_style_consistency_test.dart",
+        "floating_nav_bar_haptics_test.dart",
+        "floating_nav_confirmation_layout_test.dart",
+        "floating_nav_dot_clearance_test.dart",
+        "lock15_quick_access_and_swipe_test.dart"
+      ],
+      "result": "PASS",
+      "passed": 256,
+      "failed": 0,
+      "seconds": 49,
+      "log": "SOURCE/build/line191-q272/final_focused.log"
+    },
+    {
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub --dart-define=ZYRA_LINE191_CAPTURE=true test/visual/line191_language_capture_test.dart",
+      "result": "PASS",
+      "tests": 4,
+      "seconds": 29,
+      "scope": "96 Language render configurations, actual observed shell Keep/Remove,14 named states,3namedRTLsurfaces at2sizes/2scales. Explicit model/detector/results fixtures; no full visual match claim."
+    },
+    {
+      "command": "node --test tooling/review_workspace.test.mjs tooling/language_ios_projection.test.mjs (real TMPDIR in held tooling fixtures)",
+      "result": "PASS",
+      "tests": 9,
+      "unchangedSharedTests": 4,
+      "newProjectionCases": 5
+    },
+    {
+      "command": "prepareLocalIosOverlay/verifyLocalIosOverlay final immutable label5",
+      "result": "PASS",
+      "pins": 11,
+      "localPackages": 29,
+      "localEdges": 61,
+      "nativeInputs": 508
+    },
+    {
+      "command": "plutil -lint ios/Runner.xcodeproj/project.pbxproj",
+      "result": "PASS"
+    }
+  ],
+  "historicalFailures": {
+    "completeFocusedBatches": 2,
+    "initialDefaultConcurrency": "18failures, not waived",
+    "serialBeforeSourceFix": "243pass12fail, not a pass",
+    "baselineDiagnostic": "Exact released baseline41host checks PASS",
+    "isolatedLifetimeDiagnostics": "Either single lifetime fix alone29pass12fail; both41PASS. One failed text-edit attempt launched an unchanged diagnostic before correction; retained raw log.",
+    "resolution": "Two narrow source lifetime fixes; no shared test edit, assertion weakening, new skip, runner or SDK change."
+  },
+  "L49": "No budget/three-full-gate stop claimed. Native full gate never ran under existing hold; technical route Q273 remains open.",
+  "unrun": [
+    "Native Swift/XCTest9 fixtures",
+    "actual MLKit model/Low Data Mode runtime",
+    "link/device/hosted-source gate",
+    "complete planned-app zero-literal and all-language word-fit proof"
+  ],
+  "limits": [
+    "No new whole-app test",
+    "No phone/server/device/signing/Android toolchain action",
+    "No new fonts installed; existing Mac fonts loaded only in test process"
+  ]
+}

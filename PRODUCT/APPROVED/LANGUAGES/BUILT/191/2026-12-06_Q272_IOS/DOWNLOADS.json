@@ -1,0 +1,165 @@
+{
+  "approval": "Q272/AP-015",
+  "order": "one at a time; each verified before next",
+  "downloads": [
+    {
+      "kind": "source",
+      "name": "google-mlkit-swiftpm",
+      "revision": "cb7b38136df5348b13056cd82a4f424fbd84ae6d",
+      "version": "9.0.3",
+      "url": "https://codeload.github.com/d-date/google-mlkit-swiftpm/tar.gz/cb7b38136df5348b13056cd82a4f424fbd84ae6d",
+      "final_url": "https://codeload.github.com/d-date/google-mlkit-swiftpm/tar.gz/cb7b38136df5348b13056cd82a4f424fbd84ae6d",
+      "bytes": 48280129,
+      "sha256": "e694541a670c74ff77738802ac3804fd957ba4ffc10e3c3b15064ea2441270fb",
+      "git_tree_sha1": "6646fd088fc2e5c0a2bd758feaae7c578448f962",
+      "publisher_tree_sha1": "6646fd088fc2e5c0a2bd758feaae7c578448f962",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/sources/google-mlkit-swiftpm",
+      "unpopulated_gitlinks": [
+        {
+          "path": "xcframework-maker",
+          "mode": "160000",
+          "type": "commit",
+          "sha": "8beaccb0da90206f060142b121c0b30bd2c30881"
+        }
+      ]
+    },
+    {
+      "kind": "source",
+      "name": "GoogleDataTransport",
+      "revision": "617af071af9aa1d6a091d59a202910ac482128f9",
+      "version": "10.1.0",
+      "url": "https://codeload.github.com/google/GoogleDataTransport/tar.gz/617af071af9aa1d6a091d59a202910ac482128f9",
+      "final_url": "https://codeload.github.com/google/GoogleDataTransport/tar.gz/617af071af9aa1d6a091d59a202910ac482128f9",
+      "bytes": 209499,
+      "sha256": "c47018b67964dc00e472dd377659f34e70a8beac84c82e98fd84f5e69019b9c3",
+      "git_tree_sha1": "3f2f1380057d8256b2605859912544ce2fe6af08",
+      "publisher_tree_sha1": "3f2f1380057d8256b2605859912544ce2fe6af08",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/sources/GoogleDataTransport",
+      "unpopulated_gitlinks": []
+    },
+    {
+      "kind": "source",
+      "name": "nanopb",
+      "revision": "b7e1104502eca3a213b46303391ca4d3bc8ddec1",
+      "version": "2.30910.0",
+      "url": "https://codeload.github.com/firebase/nanopb/tar.gz/b7e1104502eca3a213b46303391ca4d3bc8ddec1",
+      "final_url": "https://codeload.github.com/firebase/nanopb/tar.gz/b7e1104502eca3a213b46303391ca4d3bc8ddec1",
+      "bytes": 277070,
+      "sha256": "84bdf80b37f77ec4b8c0da7074c0555be84e3025290737d8b0bc661344e3d04f",
+      "git_tree_sha1": "3812e0b4a170a1c20a44f8121aee1bfde061d5e2",
+      "publisher_tree_sha1": "3812e0b4a170a1c20a44f8121aee1bfde061d5e2",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/sources/nanopb",
+      "unpopulated_gitlinks": []
+    },
+    {
+      "kind": "binary",
+      "name": "GoogleToolboxForMac.xcframework.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/GoogleToolboxForMac.xcframework.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734074601,
+      "bytes": 192905,
+      "sha256": "4e541c66b63f85ee3d7556cd505db041fe62784e680296de50cbaf92725965cd",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    },
+    {
+      "kind": "binary",
+      "name": "MLImage.xcframework.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLImage.xcframework.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734074649,
+      "bytes": 17485,
+      "sha256": "9e206e2b1a7bd5e5c788fa3221616e61f8e9c1c1d0c12b9e81f20a24f3732103",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    },
+    {
+      "kind": "binary",
+      "name": "MLKitBarcodeScanning.xcframework.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitBarcodeScanning.xcframework.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734074651,
+      "bytes": 22062078,
+      "sha256": "908da2e7448889be44d19b3476d02accca525d51a5d54d332c474cb23bce1cb4",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    },
+    {
+      "kind": "binary",
+      "name": "MLKitCommon.xcframework.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitCommon.xcframework.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734074676,
+      "bytes": 4220261,
+      "sha256": "87456955b5a61d2f8a68a12290d77a00ab1b679dfb0192785b94e53a0f8d0a3d",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    },
+    {
+      "kind": "binary",
+      "name": "MLKitLanguageID.xcframework.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitLanguageID.xcframework.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734074953,
+      "bytes": 10028136,
+      "sha256": "1bf2fed0e3513eedacd0edae8560c6abebfce8baa4d95c349170d213d2f4c25d",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    },
+    {
+      "kind": "binary",
+      "name": "MLKitNaturalLanguage.xcframework.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitNaturalLanguage.xcframework.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734075004,
+      "bytes": 623908,
+      "sha256": "7c1e1b378281f814a053283b8d470b40eb0c95405fc1227dac3f279424fc3c0a",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    },
+    {
+      "kind": "binary",
+      "name": "MLKitTranslate.xcframework.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitTranslate.xcframework.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734075465,
+      "bytes": 46930489,
+      "sha256": "8cb621486b01b5a55295b0236e3aece107e7624a7d15c1dd67e62e99d35eecdb",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    },
+    {
+      "kind": "binary",
+      "name": "MLKitVision.xcframework.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitVision.xcframework.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734075469,
+      "bytes": 191584,
+      "sha256": "408a454ced451696ca2c98479c2db12d284b404a5d7daeeeffc6ac1dfb28942e",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    },
+    {
+      "kind": "binary",
+      "name": "MLKitXenoCommon.xcframework.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitXenoCommon.xcframework.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734075519,
+      "bytes": 28389576,
+      "sha256": "46852be00814d9b6d66cccefaa7957e41c2bb29c3471adbf21e56ef44fe52e25",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    },
+    {
+      "kind": "binary",
+      "name": "SSZipArchive.xcframework.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/SSZipArchive.xcframework.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734076078,
+      "bytes": 712495,
+      "sha256": "1529d7e0dbd1e9ace91618f79698b58ba7a54ea98c49b1936c11fa946e8669a2",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    },
+    {
+      "kind": "resource",
+      "name": "MLKitTranslate_resource.bundle.zip",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitTranslate_resource.bundle.zip",
+      "final_url_host": "release-assets.githubusercontent.com",
+      "asset_id": 734075436,
+      "bytes": 7171,
+      "sha256": "c64df63204a0cfa31c85efa8329ec1241b06849cfe47b03039e4868fecd25e47",
+      "destination": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/binaries"
+    }
+  ]
+}

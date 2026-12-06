@@ -1,0 +1,582 @@
+{
+  "state": "QUESTION Q273; verified preparation candidate, full Languages feature incomplete; Live:no",
+  "base_head": "b57a12d94f26837c2960b4b092c444b071350211",
+  "parked_at": "2026-12-06T14:35:38.326187+00:00",
+  "candidate": [
+    {
+      "source_path": "SOURCE/ios/Flutter/Debug.xcconfig",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/ios/Flutter/Debug.xcconfig",
+      "sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "bytes": 143,
+      "lines": 4,
+      "baseline_sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "role": "Approved inherited -ObjC/-all_load linker flags"
+    },
+    {
+      "source_path": "SOURCE/ios/Flutter/Profile.xcconfig",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/ios/Flutter/Profile.xcconfig",
+      "sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "bytes": 143,
+      "lines": 4,
+      "baseline_sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "role": "Approved inherited -ObjC/-all_load linker flags"
+    },
+    {
+      "source_path": "SOURCE/ios/Flutter/Release.xcconfig",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/ios/Flutter/Release.xcconfig",
+      "sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "bytes": 143,
+      "lines": 4,
+      "baseline_sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "role": "Approved inherited -ObjC/-all_load linker flags"
+    },
+    {
+      "source_path": "SOURCE/ios/Runner.xcodeproj/project.pbxproj",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/ios/Runner.xcodeproj/project.pbxproj",
+      "sha256": "9220df9db048fae40e120068c51b8ab17c5eeeee37c8b6a020d6313f2e75b528",
+      "bytes": 44071,
+      "lines": 1015,
+      "baseline_sha256": "de4769b5fe76c38a58b85fcb1071562bd84cd28f6a6475a36c49b4d2a66bb869",
+      "role": "Approved iOS floor, Swift/test target registration and resource copy"
+    },
+    {
+      "source_path": "SOURCE/ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "sha256": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f",
+      "bytes": 3005,
+      "lines": 104,
+      "baseline_sha256": "b8aadefe2eb094ed5e17718db5eef01df028f014d4723b3127292d231778f081",
+      "role": "Three approved exact pins added; original eight preserved"
+    },
+    {
+      "source_path": "SOURCE/ios/Runner/AppDelegate.swift",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/ios/Runner/AppDelegate.swift",
+      "sha256": "4fd7f7d1d2278799a140a959ff809ab35acef97e60020538da119f8086cf8eec",
+      "bytes": 23013,
+      "lines": 631,
+      "baseline_sha256": "8e43407483157a86cee4008d4252084aabb48bf87a058d748a4785a602eb9f4e",
+      "role": "Install retained guard after generated plugin registration on every engine"
+    },
+    {
+      "source_path": "SOURCE/ios/Runner/ZyraTranslationGuard.swift",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/ios/Runner/ZyraTranslationGuard.swift",
+      "sha256": "d184c8a62853c7da6e95812c48727c9fbd72764488d5a7872224ab67cc9911a0",
+      "bytes": 10992,
+      "lines": 244,
+      "baseline_sha256": null,
+      "role": "Serialized actual-model/pre-fetch path fence, stock channel block and quarantine"
+    },
+    {
+      "source_path": "SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/ios/RunnerTests/ZyraTranslationGuardTests.swift",
+      "sha256": "d484dc63dc3deb2fba0c2d61798f60ba7d7956192c791ca3b3ec0ba5be4f06f8",
+      "bytes": 8142,
+      "lines": 142,
+      "baseline_sha256": null,
+      "role": "Nine engine-injection XCTest fixtures, unrun"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/dev_discovery_directions.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/dev_discovery_directions.dart",
+      "sha256": "49a36c93f28f96d47b268850a433c7a0fdea4ac58f75fd9e7b24c38b04556f88",
+      "bytes": 7735,
+      "lines": 245,
+      "baseline_sha256": "8fc225557d55326e568f566b8b1e4e07f18ad545f83cba8632c77270eae75198",
+      "role": "Admitted preview preload/locale lifecycle; scoped host only"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ar.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/ar.json",
+      "sha256": "6df4b31b9b16e554f51c43c09bc9232f4b9fb3bf022c01a07cef4ee825a069f3",
+      "bytes": 3102,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for ar; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/az.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/az.json",
+      "sha256": "eabfda8cba2dc79735ef193890446c5c733787171250d891d9442f90d3ed3f0f",
+      "bytes": 2861,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for az; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/bn.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/bn.json",
+      "sha256": "4f61e390bf83250a19c06b0f498d584becfc5a1940ccbb17257419ebd3c0552b",
+      "bytes": 4047,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for bn; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/bs.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/bs.json",
+      "sha256": "9ede22765ff39c0055f24e6e9949d0fdf22c3d2ad57c2193258330b0a557ead6",
+      "bytes": 2647,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for bs; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/de.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/de.json",
+      "sha256": "c06afa460a4a8bc193ed193f89d927ad7ab332eb5487e5183b873e316f79101e",
+      "bytes": 2687,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for de; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/en.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/en.json",
+      "sha256": "82442e3b4ef84893ee6d8ca4df049b2b9fe96e662c321fb431628756c61f03f9",
+      "bytes": 2481,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for en; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/es.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/es.json",
+      "sha256": "c5d154176605a3faf5be6058b5a129db0c4b14230e457c7ce97279e4992c8cfc",
+      "bytes": 2659,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for es; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/fa.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/fa.json",
+      "sha256": "18fa7e9d533f8bc83c4e3e17ef25c6daf0d8ec39110edcfd66a9895332837f0e",
+      "bytes": 3227,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for fa; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/fr.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/fr.json",
+      "sha256": "f7124e1c85a7c291a1e606826950a1d96b8b18aad07aa4f5035fb8e03d1bd4aa",
+      "bytes": 2785,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for fr; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ha.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/ha.json",
+      "sha256": "46f3fbe3185809de46178ec91fd96fda365b3fd2aba5e5564ae142eccb732cd9",
+      "bytes": 2511,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for ha; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/hi.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/hi.json",
+      "sha256": "ea51774c304ac51a77298c37e0800ee45073acfb4121220860d9a3f91436ca3a",
+      "bytes": 4037,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for hi; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/id.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/id.json",
+      "sha256": "7dbcb0114bb6d27950b09625391262b650bfac180a59415c8183cb0329b61e44",
+      "bytes": 2549,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for id; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/it.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/it.json",
+      "sha256": "270941016d6b99060ed3490d0d67d46705d6655e78af00a7d3f71df4a4987622",
+      "bytes": 2654,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for it; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/kk.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/kk.json",
+      "sha256": "3bc1852f1a7eca7144d7b0d79f9b767ea22d40132089d3720d8d23085652361f",
+      "bytes": 3613,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for kk; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ms.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/ms.json",
+      "sha256": "695b2168c8f97294dd23f271e6821abd54dcd03dafadfe7b984dff81473c869a",
+      "bytes": 2575,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for ms; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/nl.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/nl.json",
+      "sha256": "1aaea32651e0a06c830185d15b87b68d554f04b931c4004f8c278e32b4e1f5f7",
+      "bytes": 2624,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for nl; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ps.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/ps.json",
+      "sha256": "453931c21d198cf5295755a0bf41282ec6ff687e89b864af38fb05483bed0392",
+      "bytes": 3128,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for ps; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ru.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/ru.json",
+      "sha256": "30d8001a6671bdf1ea8ad88728ca0bfe9b02c002433577118db0ab71ef9d7c97",
+      "bytes": 3592,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for ru; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/so.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/so.json",
+      "sha256": "cfcf04dd32a20267d92e1114141115ae4bdce35a6f60b001634f15487643c22a",
+      "bytes": 2761,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for so; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/sq.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/sq.json",
+      "sha256": "e9c86a633041a9779e374e39502d571828096adf852a7b1ea0acd9d4c98dddd9",
+      "bytes": 2717,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for sq; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/sw.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/sw.json",
+      "sha256": "5646f196889a481ab62f292a42b1713f5a6d4b4c3434d5dd4d5239630b52a661",
+      "bytes": 2581,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for sw; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/tr.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/tr.json",
+      "sha256": "5e06087d92e55364d75d8deba152639bdb7ee89d3351282b5c2ff092fea6a939",
+      "bytes": 2644,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for tr; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ur.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/ur.json",
+      "sha256": "78aac7557960ad16fe5ad56794a121780ca0ce155947f8f465e86239cf2acb11",
+      "bytes": 3286,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for ur; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/uz.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/l10n/uz.json",
+      "sha256": "201e336f14cedb02ba81735af10a77c5db1d4fa43463249e61946e185459ecc0",
+      "bytes": 2857,
+      "lines": 50,
+      "baseline_sha256": null,
+      "role": "48 Language/Translate control/name values for uz; incomplete full-app catalog"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_app_language.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_app_language.dart",
+      "sha256": "a6d3b493499aa5be1af08bba9441ede23b2a9c335cff6ac679ddaa637dbc0e3d",
+      "bytes": 4366,
+      "lines": 126,
+      "baseline_sha256": null,
+      "role": "24-language policy and serialized device-only preference lifetime"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_circle_topics_presentation.dart",
+      "sha256": "a822e30df24fcb817ab8db6c6a2a8eab5daff05c435fa34db467af6a26c572c5",
+      "bytes": 31800,
+      "lines": 990,
+      "baseline_sha256": "0e8cb14a1e5f1d9e69ba0d7ba8ca8ea4931c308e8e8386f0cd5d79f3c69c4e12",
+      "role": "Optional member-body builder only"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_draft_journey_bio_presentation.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_draft_journey_bio_presentation.dart",
+      "sha256": "466e81dc6f2e1cde8bb749b0e6fe58493d237498db665c8097f48640a8284291",
+      "bytes": 13972,
+      "lines": 429,
+      "baseline_sha256": "fa8924a67a52b9b670ad68e9b9bfd845b57593dc6f21b8418268967309638b64",
+      "role": "Only admitted About-me/free-text field translation seam"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_language_catalog.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_language_catalog.dart",
+      "sha256": "acb58868973feaec11c18655ce46421363dd2820f9bef9ede124661ba79a509c",
+      "bytes": 3153,
+      "lines": 76,
+      "baseline_sha256": null,
+      "role": "Strict immutable catalog loading without process-lifetime async cache"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_language_controller.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_language_controller.dart",
+      "sha256": "2cc80534d18dff971a0425e704ac98379ca35485498d4f23ba3ecc9725e69226",
+      "bytes": 10077,
+      "lines": 298,
+      "baseline_sha256": null,
+      "role": "Device choice/revision rollback, locale/delegates/fonts/region scope"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_language_page.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_language_page.dart",
+      "sha256": "6c9da2eca40b8cb30cc05a7f3e84ecc48090b47d51e43dd4e1e6d155aa6d5fd0",
+      "bytes": 20787,
+      "lines": 516,
+      "baseline_sha256": null,
+      "role": "Language choice, actual downloaded pack facts and owned removal presenter"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_one_journey_account_presentation.dart",
+      "sha256": "6235e609610d2011678c6a9c12839bb7ec9d9579cc48e604c391b35dc0b54595",
+      "bytes": 47239,
+      "lines": 1429,
+      "baseline_sha256": "1e1464001e9b1de03c3643139523e55bebcfab0e251d4bfd8e413977e7d1a62e",
+      "role": "Settings Language row and logical alignment"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_one_journey_circle_topics_state.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_one_journey_circle_topics_state.dart",
+      "sha256": "3792c58a928f9da23e18dc24111166fad3fa5a3a9d526bcfd4a96aee96c5bacd",
+      "bytes": 37833,
+      "lines": 1064,
+      "baseline_sha256": "2615caa3dd6fb0168363f7843396da507418bae3f8dd5e3393caea8bc526022e",
+      "role": "Circle message read-ownership epoch seam"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "925bf9076b22517b5acd3289111a432fdfce35ca54ebffb43ede1ce6c905f664",
+      "bytes": 534781,
+      "lines": 14794,
+      "baseline_sha256": "85ec54e51b2a5f4747918a20475205c3bd1d6a8b5e0e7841d161b82a654f9814",
+      "role": "Settings/Language entry, owned removal lease, protected Bio ownership"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_one_journey_discovery_presentation.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_one_journey_discovery_presentation.dart",
+      "sha256": "a5f895f7be3dae0e3649dceabc79b0bbade2364583e5dc2dfc0668884df6bb1f",
+      "bytes": 44115,
+      "lines": 1292,
+      "baseline_sha256": "b0f8f74f51b360063e30ba52ce4de6634bcab662f3b75f4016ad8a26d3c6f6b8",
+      "role": "Logical preview heading/photo indicator/menu layout"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_one_journey_inside_page.dart",
+      "sha256": "a05e98931cae780a274f2b012570e28ab1add033cc050fb9a7e4b63226d1f8bf",
+      "bytes": 102079,
+      "lines": 2762,
+      "baseline_sha256": "7f1ca2f3e38cf7616e023ed160c2a2bb08cd3ac6259af48a85918a9859470046",
+      "role": "Admitted member answer/chat text seams, logical layout and owned readers modal"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "sha256": "d5120ba93595d50dbbcb78d59a5b08ae5f5002cad276d1bb674362001d7864b1",
+      "bytes": 101650,
+      "lines": 2843,
+      "baseline_sha256": "199dd493b3d085bf49be48a356ef9739552487a875df0a5147a283bd0898ed2e",
+      "role": "Imports the narrow preview-only translation seam for Circle part"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_translatable_text.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_translatable_text.dart",
+      "sha256": "96f6cd53baf6190ea3a510a53cd2c28e961e630ed72b62112b2ee4ac68ba23f7",
+      "bytes": 10023,
+      "lines": 327,
+      "baseline_sha256": null,
+      "role": "Supported-pair Translate presenter and captured asynchronous authority"
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_translation_service.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/dev/zyra_translation_service.dart",
+      "sha256": "7b44e86f131e8d0055034f9d187fd9dfb729b27c08821f6725901597ed08ad89",
+      "bytes": 3058,
+      "lines": 100,
+      "baseline_sha256": null,
+      "role": "Actual language detector + guarded iOS channel adapter only"
+    },
+    {
+      "source_path": "SOURCE/lib/widgets/floating_nav_bar.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/widgets/floating_nav_bar.dart",
+      "sha256": "742f019618e64490803be0b295f9e98077e9d7761f827a544550bd22e2faad79",
+      "bytes": 54428,
+      "lines": 1199,
+      "baseline_sha256": "d9f8bdc0c338068492743e6878394520264cee72093c41225bb96a164aaf225d",
+      "role": "RTL physical hit coordinates map to logical destination and cancel stale pointer"
+    },
+    {
+      "source_path": "SOURCE/lib/widgets/zyra_confirm_sheet.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/widgets/zyra_confirm_sheet.dart",
+      "sha256": "250f353a3bf16f231200db0b9614f0ec1139c4dc913a9366019273f6ad12a9f9",
+      "bytes": 16472,
+      "lines": 467,
+      "baseline_sha256": "1f2cd3de9c2e09179c67ec01e9abfd02198fdc29f0666ef497130310648e76df",
+      "role": "Carry caller locale/direction/scope into exact owned root modal"
+    },
+    {
+      "source_path": "SOURCE/lib/widgets/zyra_swipe_track.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/widgets/zyra_swipe_track.dart",
+      "sha256": "30cc7933af341f6d670676370c5c217281927920ef75f975f08c7a66129b3ab6",
+      "bytes": 14494,
+      "lines": 457,
+      "baseline_sha256": "626bc2b0f8e8d70677793b75d21f68f61f8d96fcd9c4d7333281bcadab3af5b7",
+      "role": "RTL gesture/paint/settlement mapping and cancellation epoch"
+    },
+    {
+      "source_path": "SOURCE/lib/widgets/zyra_tab_title.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/lib/widgets/zyra_tab_title.dart",
+      "sha256": "651f6f53883b3e5ffe4a78d50b462a42e3f82916ffcbb28d21d749fbe867225a",
+      "bytes": 903,
+      "lines": 35,
+      "baseline_sha256": "4da603f9a875104c04b407cf1f966ccc2ccfbd7bd0dfd6d815d197defbac766e",
+      "role": "Logical title alignment"
+    },
+    {
+      "source_path": "SOURCE/pubspec.lock",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/pubspec.lock",
+      "sha256": "85479c7ee094f38c0969f848cdb8d90e59912cd6a8e8645bad50e6c1ebf7b994",
+      "bytes": 41896,
+      "lines": 1391,
+      "baseline_sha256": "1456bc466a68411eaadb94947e044c9643c385da608473e4c21a0036c3a860dc",
+      "role": "Approved cached Dart graph and bundled catalog assets"
+    },
+    {
+      "source_path": "SOURCE/pubspec.yaml",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/pubspec.yaml",
+      "sha256": "8b86f0cb381e3df8fc8d57fba08d6172f44b80814922212afc0f25e48401552f",
+      "bytes": 13136,
+      "lines": 291,
+      "baseline_sha256": "0a642d6ceae9c2f1ec063a7bc6b9298d766431b94cb27b8f9d4d5ca98a5c0e28",
+      "role": "Approved cached Dart graph and bundled catalog assets"
+    },
+    {
+      "source_path": "SOURCE/test/visual/line191_language_capture_test.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/test/visual/line191_language_capture_test.dart",
+      "sha256": "8973b4914f4a7d142f316132a285737c19221394a5b831c7ce6cae775b96b7f4",
+      "bytes": 20544,
+      "lines": 596,
+      "baseline_sha256": null,
+      "role": "Focused language/presenter/RTL/fixture checks; existing shared assertions retained"
+    },
+    {
+      "source_path": "SOURCE/test/zyra_app_language_test.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/test/zyra_app_language_test.dart",
+      "sha256": "e97971aa50249f6ee2a867c40a71e3dd5cd23aa6efc9bdb0ed0974af9b2f56f1",
+      "bytes": 6743,
+      "lines": 255,
+      "baseline_sha256": null,
+      "role": "Focused language/presenter/RTL/fixture checks; existing shared assertions retained"
+    },
+    {
+      "source_path": "SOURCE/test/zyra_language_catalog_test.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/test/zyra_language_catalog_test.dart",
+      "sha256": "029f5f9036e9da69758944ddbf74587fce9ef3fcd2dd8e5764fd1041e03ff888",
+      "bytes": 2133,
+      "lines": 59,
+      "baseline_sha256": null,
+      "role": "Focused language/presenter/RTL/fixture checks; existing shared assertions retained"
+    },
+    {
+      "source_path": "SOURCE/test/zyra_language_presenters_test.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/test/zyra_language_presenters_test.dart",
+      "sha256": "98246be8ab5fe9a83a8773bbc32720dc844633c61dd2919423e1db4ca0a3401b",
+      "bytes": 19804,
+      "lines": 567,
+      "baseline_sha256": null,
+      "role": "Focused language/presenter/RTL/fixture checks; existing shared assertions retained"
+    },
+    {
+      "source_path": "SOURCE/test/zyra_language_rtl_controls_test.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/test/zyra_language_rtl_controls_test.dart",
+      "sha256": "ae27698eb77517d8946c83c744168995f7be5f7b7b5dafab0b70cf600e55952b",
+      "bytes": 5280,
+      "lines": 153,
+      "baseline_sha256": null,
+      "role": "Focused language/presenter/RTL/fixture checks; existing shared assertions retained"
+    },
+    {
+      "source_path": "SOURCE/tooling/language_ios_policy.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/tooling/language_ios_policy.json",
+      "sha256": "2a6de86e22154582c33b6d63acaf2de1a6dd6e29e7e32bc5ad60fa40ea2606f5",
+      "bytes": 9028,
+      "lines": 260,
+      "baseline_sha256": null,
+      "role": "Frozen approved pins/source trees/assets/plugin entity policy"
+    },
+    {
+      "source_path": "SOURCE/tooling/language_ios_projection.test.mjs",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/tooling/language_ios_projection.test.mjs",
+      "sha256": "9dda8d9adef6ff738a3ba86966dca4174f779ab13e86ef41ccca4be02bae114a",
+      "bytes": 5014,
+      "lines": 63,
+      "baseline_sha256": null,
+      "role": "Five focused policy/projection/local-edge rejection cases"
+    },
+    {
+      "source_path": "SOURCE/tooling/local_ios_overlay.mjs",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/FILES_VERIFIED/tooling/local_ios_overlay.mjs",
+      "sha256": "c045c22638c957b8d6edab5e6b6e126e4492a7579c3b35bf3d7a66fb7106b2e5",
+      "bytes": 27579,
+      "lines": 402,
+      "baseline_sha256": "5b0887e1f1acff216e45b33f06c47b61a88f9ad1a88fa42f59da2653a1fe7686",
+      "role": "Exact eleven-pin source/bin projection and recursive local graph proof"
+    }
+  ],
+  "tools": [
+    {
+      "path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/TOOLS/complete_language_page_catalogs.py",
+      "sha256": "4f386b95d5a910bfc3fde5c1bdf3ddec3e8e93bb93e7d8cfd02545da31de113e",
+      "bytes": 6855
+    },
+    {
+      "path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/TOOLS/fetch_approved.py",
+      "sha256": "33c8c8c7257fea8df21b1a763ce52701653375bf0494f84981ff034ba712f8cf",
+      "bytes": 4967
+    },
+    {
+      "path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/TOOLS/inspect_binaries.py",
+      "sha256": "cdc96f0a65c46feceba20f809139f25edd78653a1e9f6bd339b0e1873a93b4f5",
+      "bytes": 4763
+    },
+    {
+      "path": "SOURCE/build/held/LINE191/2026-12-06_Q272_IOS/TOOLS/language_source_inventory.py",
+      "sha256": "b539179498e6b904008f3a5adbdfc39b49f5652d7846f85313f24390cdb4fb37",
+      "bytes": 3722
+    }
+  ],
+  "original_Q270_held_seals_verified": 6,
+  "input_chain": "Q270 six seals remain exact. Q27130-entry input map verified on entry;28 files consumed into final candidate. Original policy evolved only in FILES_VERIFIED; original policy/test inputs remain unchanged. Prior records remain historical.",
+  "resume": "Fresh owner verifies61 hashes and4tools, current answers/locks and equal baseline hashes; rebuild changed bases from LOCK. Restore candidate manifests and offline enforce-lockfile; regenerate exact generated native plugin state via approved route before verifying overlay5. Native build/fixtures/model checks remain Q273; no stock auto-fetch, SDK/driver bypass, stale host or phone dispatch.",
+  "intermediate": "Earlier local duplicate FILES moved to the single Founder-empty _to_delete folder; no deletion."
+}

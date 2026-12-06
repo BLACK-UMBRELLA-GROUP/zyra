@@ -1,0 +1,14 @@
+{
+  "scope": "All61 parked candidate files,4 tools and every authored evidence text file; images visually reviewed, no source/app binaries in evidence.",
+  "working_gitleaks_exit": 0,
+  "working_gitleaks_findings": 0,
+  "files": 106,
+  "fable_review": "FABLE_SCAN_REVIEW.json: technical/existing-copy hits independently classified, no unreviewed hit; mixed live registers excluded from publication.",
+  "public_A_F": "A working default0, before-commit outgoing0; post-commit outgoing gate still required; B reviewed; C none; D none; E new wording neutral, existing approved app copy retained; F none (evidence-only, no app or run change).",
+  "before_commit_outgoing": {
+    "defaultGitleaksExit": 0,
+    "findings": 0,
+    "commitsScanned": 0
+  },
+  "outgoing_publication": "Evidence-only commit will be checked with unchanged default range scan before push; closure receipt recorded separately to avoid self-referential commit hashes."
+}

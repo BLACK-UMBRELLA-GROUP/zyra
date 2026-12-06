@@ -1,0 +1,10 @@
+{
+  "rawExit": 1,
+  "reviewedHitCounts": {
+    "Swift shorthand or Dart record field": 69,
+    "Existing approved code/copy unchanged": 6,
+    "Flutter layout property": 1
+  },
+  "unreviewed": 0,
+  "reason": "Programming dollar-index notation/layout identifiers and existing approved app copy; no new private documents or unreviewed wording. No scanner rule, ignore or allowlist changed."
+}

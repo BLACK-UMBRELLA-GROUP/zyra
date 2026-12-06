@@ -1,0 +1,17 @@
+{
+  "conversation": "new 01a24b7d-f44e-7cf0-a17f-35af1c063a26 started13:14:35UTC",
+  "model": "gpt-6.1-sol",
+  "effort": "ultra",
+  "owner_snapshot": {
+    "at": "2026-12-06T14:37:38.095Z",
+    "counts": {
+      "input_tokens": 56563618,
+      "cached_input_tokens": 56070400,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 232017,
+      "reasoning_output_tokens": 121532,
+      "total_tokens": 56795635
+    }
+  },
+  "scope": "Count-only owner snapshot, not final totals or charges;2 read-only helpers used, no combined helper count inferred from team tools."
+}
