@@ -31,14 +31,16 @@
   },
   "outgoing_gate": {
     "command": "gitleaks git --log-opts origin/main..HEAD --no-banner --redact=100",
-    "state": "enforced after local commit and before push; no push with any finding"
+    "state": "PASS; default findings0 on exact outgoing receipt commit; final metadata scan required before push",
+    "range": "a184870327fbfa3cdaa1d7729f15e98f74c1e0a3..b30a3d6fd3eee5b810d3bd94643561f4eea29e4e",
+    "findings": 0
   },
   "independent_review": {
     "code": "No defects; corrected resolved intl wording.",
     "evidence": "All6held and399source file hashes/bytes/lines match. QUESTION and source-clean claims verified; corrected ZIP units to91.1MB/86.9MiB.",
     "task_note": "Final3523-byte note and all6held hashes verified; no false BUILT/UI/formatter/detector/capture claim. Index digest clarified as stage-entry listing, not raw stat cache."
   },
-  "A": "working default scans0; outgoing enforced",
+  "A": "working default scans0; exact receipt outgoing0; final metadata enforced before push",
   "B": "scoped public content reviewed",
   "C": "none",
   "D": "none",

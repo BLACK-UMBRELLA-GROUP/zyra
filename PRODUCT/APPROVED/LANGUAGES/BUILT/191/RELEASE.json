@@ -14,5 +14,7 @@
   ],
   "no_later_line_dispatched": true,
   "prior_index_entries_sha256": "798c7228b5b050b21259858100ede628296add397575c546081ee54f0c7e5944",
-  "index_method": "SHA256 of git ls-files --stage -z; excludes refreshable stat-cache bytes"
+  "index_method": "SHA256 of git ls-files --stage -z; excludes refreshable stat-cache bytes",
+  "receipt_commit": "b30a3d6fd3eee5b810d3bd94643561f4eea29e4e",
+  "foreign_index_entries_after_receipt": "exact pretask listing preserved, independently verified after scoped commit"
 }
