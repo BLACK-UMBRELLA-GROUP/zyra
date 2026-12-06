@@ -1,0 +1,19 @@
+{
+  "status": "QUESTION",
+  "queue_line": 191,
+  "lock": 54,
+  "decision": "DR-ZYRA-448",
+  "action": "OA-ZYRA-412",
+  "source_commit": "a184870327fbfa3cdaa1d7729f15e98f74c1e0a3",
+  "required_prior_source_pass": "5bd5561413f718c00d20cadad53c9e82658b1c46",
+  "required_prior_run": 47638271272,
+  "flutter_version": "3.44.2",
+  "mode": "package-free preparatory unit tests; no app build",
+  "timestamp": "2026-12-06T11:05:17.337827+00:00",
+  "live": false,
+  "source_released": true,
+  "packages_added": [],
+  "ui_captures": 0,
+  "full_gate_failures": 0,
+  "waiting_on_approval_since_utc": "2026-12-06T11:01:24.431000+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "closure_files": 399,
+  "files_by_bucket": {
+    "shared_reference": 200,
+    "preview_candidate": 118,
+    "legacy_route_reference": 81
+  },
+  "direct_literal_candidates": 2110,
+  "candidate_files": 191,
+  "preview_literal_candidates": 896,
+  "preview_candidate_files": 76,
+  "inventory": "SOURCE_INVENTORY.json",
+  "literal_discovery": "DIRECT_LITERAL_CANDIDATES.json",
+  "certified_localized_files": 0,
+  "zero_untranslated_claim": false,
+  "limitations": [
+    "Import closure includes legacy routes through auth/main; not planned UI reachability.",
+    "Direct literal discovery is heuristic and includes false positives/missed helpers.",
+    "No complete catalog, translated page, zero-untranslated claim, date/number formatting, locale delegate coverage or RTL rendering proof."
+  ],
+  "held_relative_path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271"
+}

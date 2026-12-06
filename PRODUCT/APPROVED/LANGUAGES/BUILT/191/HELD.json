@@ -1,0 +1,54 @@
+{
+  "state": "QUESTION Q270/Q271; safe candidate parked, no active source change",
+  "base_head": "a184870327fbfa3cdaa1d7729f15e98f74c1e0a3",
+  "candidate": [
+    {
+      "source_path": "SOURCE/lib/dev/zyra_app_language.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271/FILES/lib/dev/zyra_app_language.dart",
+      "sha256": "88bf6ff238efce8d0f9449d3bd1d5505ea5fff50bfe6ab87eb9fdd9318afe8a9",
+      "bytes": 4166,
+      "lines": 116
+    },
+    {
+      "source_path": "SOURCE/test/zyra_app_language_test.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271/FILES/test/zyra_app_language_test.dart",
+      "sha256": "e97971aa50249f6ee2a867c40a71e3dd5cd23aa6efc9bdb0ed0974af9b2f56f1",
+      "bytes": 6743,
+      "lines": 255
+    }
+  ],
+  "held_files": [
+    {
+      "path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271/DIRECT_LITERAL_CANDIDATES.json",
+      "bytes": 408900,
+      "sha256": "c9fd220b1f9dace94fe56c58268f9eb23abab0dc70dbd10c1b9f4ac628384c8b"
+    },
+    {
+      "path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271/FILES/lib/dev/zyra_app_language.dart",
+      "bytes": 4166,
+      "sha256": "88bf6ff238efce8d0f9449d3bd1d5505ea5fff50bfe6ab87eb9fdd9318afe8a9"
+    },
+    {
+      "path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271/FILES/test/zyra_app_language_test.dart",
+      "bytes": 6743,
+      "sha256": "e97971aa50249f6ee2a867c40a71e3dd5cd23aa6efc9bdb0ed0974af9b2f56f1"
+    },
+    {
+      "path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271/INVENTORY_SUMMARY.json",
+      "bytes": 447,
+      "sha256": "5d2c92e3d89e3e613bfb6ac354e812de09f75f8223e1e3cc1479692c512666b4"
+    },
+    {
+      "path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271/SOURCE_INVENTORY.json",
+      "bytes": 443696,
+      "sha256": "5624146ed584ed14202201e502e3e0e9c26eec0e649cc2817ad297fc0a2517d3"
+    },
+    {
+      "path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271/TOOLS/language_source_inventory.py",
+      "bytes": 3705,
+      "sha256": "1acad46f65eb2127550383b0dc8484619e92c2cb1ee4b7652b0049b8c7a39d44"
+    }
+  ],
+  "restore_rule": "New owner verifies all hashes and current answers/queue/locks, then applies only the two new files to current source and reruns focused checks. No dependency/native changes without exact recorded authority.",
+  "release": "SOURCE and owned index released; no later line dispatched."
+}

@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T11:06:59.224239+00:00",
+  "source_clean": true,
+  "github_clean": true,
+  "readme_clean": true,
+  "prior_index_identical": true,
+  "source_baseline": "a184870327fbfa3cdaa1d7729f15e98f74c1e0a3",
+  "own_source_files_absent": true,
+  "held_files_verified": 6,
+  "other_pending_work_preserved": true,
+  "mixed_registers_excluded": [
+    "PRODUCT/APPROVED/BUILD_QUEUE.md",
+    "PRODUCT/APPROVED/QUESTIONS.md"
+  ],
+  "no_later_line_dispatched": true,
+  "prior_index_entries_sha256": "798c7228b5b050b21259858100ede628296add397575c546081ee54f0c7e5944",
+  "index_method": "SHA256 of git ls-files --stage -z; excludes refreshable stat-cache bytes"
+}

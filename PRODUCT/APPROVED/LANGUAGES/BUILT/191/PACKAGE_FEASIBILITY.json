@@ -1,0 +1,50 @@
+{
+  "status": "Q271 OPEN; no package approved or added",
+  "dart_stage_requested": {
+    "flutter_sdk": "existing pinned 3.44.2, unchanged",
+    "flutter_localizations": "0.0.0 from SDK",
+    "intl": "resolved transitive 0.20.3 -> cached 0.20.2; no existing direct declaration",
+    "google_mlkit_translation": "1.0.3",
+    "google_mlkit_language_id": "1.0.3",
+    "google_mlkit_commons": "1.0.3 (transitive)",
+    "route": "pub.dev exact Dart package preparation only; native stages separately held"
+  },
+  "native_not_authorized": {
+    "wrapper": "d-date/google-mlkit-swiftpm 9.0.3 candidate, no resolved install route approved",
+    "framework_zip_bytes": 91097770,
+    "resource_zip_bytes": 7171,
+    "requirements": [
+      "-ObjC",
+      "-all_load",
+      "MLKitTranslate_resource.bundle"
+    ],
+    "missing_exact_pins": [
+      "GoogleDataTransport >=10.1.0",
+      "nanopb 2.30910.x"
+    ],
+    "existing_satisfied_pins": {
+      "GoogleUtilities": "8.1.3",
+      "GTMSessionFetcher": "3.5.0",
+      "Promises": "2.4.1"
+    },
+    "ios_minimum": "Google official 15.5; wrapper/app 15.0; actual binary slice unverified",
+    "android": "min/compile/target 24/36/36; app AGP9.0.1 vs plugin9.1.0 compatibility unverified",
+    "line150_eight_pin_signing_route": "untouched"
+  },
+  "runtime_boundary": [
+    "No model fetch, native binary fetch, SDK/minimum-target/linker/resource change, device/signing or Cloud/server approved.",
+    "Phone models about30MB per language differ from Mac framework downloads.",
+    "translateText may auto-fetch. Plugin Wi-Fi restriction Android-only; guard iOS NWPath.isConstrained before fetch-capable calls.",
+    "First prove existing system font fallback at locked sizes; no new font requested.",
+    "Flutter built-in delegate coverage and advertised iOS per-app locales must be proved for all24; current Runner en/Base only."
+  ],
+  "primary_sources": [
+    "https://pub.dev/packages/google_mlkit_translation/versions/1.0.3",
+    "https://pub.dev/packages/google_mlkit_language_id/versions/1.0.3",
+    "https://pub.dev/packages/google_mlkit_commons/versions/1.0.3",
+    "https://github.com/d-date/google-mlkit-swiftpm/blob/9.0.3/Package.swift",
+    "https://github.com/d-date/google-mlkit-swiftpm/releases/expanded_assets/9.0.3",
+    "https://developers.google.com/ml-kit/release-notes"
+  ],
+  "review": "Read-only local manifests/config/cache and primary publisher source; no downloads/install executed."
+}
