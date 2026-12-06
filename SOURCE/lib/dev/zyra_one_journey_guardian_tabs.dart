@@ -250,10 +250,11 @@ class ZyraGuardianJourneyCard {
     this.nextStep,
     this.seekerOne = false,
     this.unavailable = false,
+    this.shared = true,
   });
   final String id, title, details, stageLine;
   final String? fullName, location, accessLabel, nextStep;
-  final bool seekerOne, unavailable;
+  final bool seekerOne, unavailable, shared;
   final ImageProvider? photo;
 }
 
@@ -365,6 +366,7 @@ class _GuardianJourneyPagerState extends State<ZyraGuardianJourneyPager> {
                     stageLabel: card.stageLine.contains(' · ')
                         ? card.stageLine.split(' · ').skip(1).join(' · ')
                         : card.stageLine,
+                    progressStage: !card.shared ? 0 : null,
                     nextStep: card.nextStep ?? card.stageLine,
                     photo: card.photo,
                     seekerOne: card.seekerOne,
@@ -382,13 +384,17 @@ class _GuardianJourneyPagerState extends State<ZyraGuardianJourneyPager> {
                   ],
                   action: FilledButton(
                     key: const ValueKey('guardian_journey'),
-                    onPressed: ZyraTapFeedback.onTap(context, () {
-                      if (!current() || page != index || _track.isMoving) {
-                        return;
-                      }
-                      setState(() => _revision++);
-                      widget.onAction('journey_open_${card.id}');
-                    }, canAct: current),
+                    onPressed: !card.shared
+                        ? null
+                        : ZyraTapFeedback.onTap(context, () {
+                            if (!current() ||
+                                page != index ||
+                                _track.isMoving) {
+                              return;
+                            }
+                            setState(() => _revision++);
+                            widget.onAction('journey_open_${card.id}');
+                          }, canAct: current),
                     style: ZyraButtonStyle.inCard(
                       FilledButton.styleFrom(
                         minimumSize: const Size(0, 52),
@@ -403,7 +409,9 @@ class _GuardianJourneyPagerState extends State<ZyraGuardianJourneyPager> {
                         shape: const StadiumBorder(),
                       ),
                     ),
-                    child: const Text('Open Journey'),
+                    child: Text(
+                      card.shared ? 'Open Journey' : 'Not shared with you',
+                    ),
                   ),
                 ),
               );
@@ -703,6 +711,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     required this.seekerGender,
     this.currentSeekerJourney,
     this.currentSeekerJourneyId,
+    this.adamJourneyStage,
     this.linked = true,
     this.linkedSeekerNames = const ['Adam', 'Yusuf'],
     this.paid = true,
@@ -735,10 +744,13 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     this.pastSummariesShared = false,
     this.seekersJourneys = const [],
     this.circleUnreadFor,
+    this.salamBackFocus = const [],
+    this.familyReviewVisible = true,
   });
   final ZyraGuardianTabsState state;
   final String page, seekerGender, adamMembership;
   final String? currentSeekerJourney, currentSeekerJourneyId;
+  final String? adamJourneyStage;
   final ValueChanged<String> onAction;
   final String? Function(String) photoFor;
   final String? adamPhoto;
@@ -747,6 +759,8 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
   final bool unverified, pastSummariesShared;
   final List<ZyraGuardianCardJourney> seekersJourneys;
   final int Function(int)? circleUnreadFor;
+  final List<ZyraFocusItem> salamBackFocus;
+  final bool familyReviewVisible;
   final List<SeekerProfile>? networkProfiles;
   final ZyraBrowsePhotoBuilder? networkPhotoBuilder;
   final List<String> linkedSeekerNames;
@@ -1147,6 +1161,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
     final review = state.review;
     final hours = state.hours;
     return [
+      ...salamBackFocus,
       if (freePlaceInvite)
         ZyraFocusItem(
           id: ZyraGuardianTabsState.freePlaceInviteFocus,
@@ -1169,7 +1184,9 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
           actionKey: 'guardian_family_view',
           onAction: () => onAction('family_view'),
         ),
-      if (linked && review != ZyraGuardianReview.continued)
+      if (linked &&
+          familyReviewVisible &&
+          review != ZyraGuardianReview.continued)
         ZyraFocusItem(
           id: state.reviewFocusId,
           icon: Icons.verified_user_outlined,
@@ -1233,7 +1250,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
         if (linked) ...[
           ZyraFocusChip(
             id: 'guardian_focus_adam',
-            label: 'Adam · ${state.stage}',
+            label: 'Adam · ${adamJourneyStage ?? state.stage}',
             icon: Icons.people_outline,
             onTap: () => onAction('focus_adam'),
           ),

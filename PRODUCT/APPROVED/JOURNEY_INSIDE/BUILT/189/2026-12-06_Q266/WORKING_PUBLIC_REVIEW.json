@@ -1,0 +1,583 @@
+{
+  "candidate_digest": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
+  "method": "Unchanged fable_public_check CLI over all21 final source/README files; every hit classified, baseline-only lines proven unchanged.",
+  "raw_tool_exit": 1,
+  "reviewed_hits": 82,
+  "unresolved": 0,
+  "hits": [
+    {
+      "file": "README.md",
+      "line": 111,
+      "kind": "money",
+      "classification": "Unchanged public baseline line, reviewed as existing technical/UI documentation; no new private content",
+      "line_sha256": "81fe312787a583216c658fbaf0134f118acf00fedee59ac3085452dbf62849c6"
+    },
+    {
+      "file": "README.md",
+      "line": 116,
+      "kind": "money",
+      "classification": "Unchanged public baseline line, reviewed as existing technical/UI documentation; no new private content",
+      "line_sha256": "86cfcd694993695fcca8ec6ac4a40f081e5852a0e8dcbc1855e63f4a2cfe9b85"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 340,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "e2cbb5e3e052578ca208015b1365f0d5c86d1221ad15da75e93591c251f6c015"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 418,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "f72f9f62bb9403cf975853d1179a8369c299f280dc7ff8dae1b022037f4da755"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 425,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "8ce69e84608368560c9e4688911ac66f627bce9f7d4ef6d42e9127f8ff68d84c"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 431,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "76a162506d8496efd2d15235f91b9bc4b7e195108435f5dec81032d9c96bbb98"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 576,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "b08da0b23cf54e521f635dfbd5f4a147f13153875e147adb144ea2491ae6de5a"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 577,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "1805f85756a8868a21517403e61b0d16245f41edf7375ae30974951497ea352b"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 614,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "7d69686aea1bcdca9b4cfe2781d73fc98beecf63636dfe23afae30b13581b421"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 684,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "e35e074c2affeee37a6bcdad477b172df5173e741d95873cd12aaa63be7c5d1d"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 685,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "3db681b14cc8788c58a3e964c9533d64006b8321eddc5424a693fe8bdddd3bea"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 686,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "5ca853319fb136c68c6a874baf01b4cf09643a5cef114e25659477f0efbccf30"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3006,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "f6eab0cc8ddc9f8429abb31d90c5f9aac208e8d1054050c6accb278a53e3c875"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3011,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "40dd08ea26381eee25e8dc828b2373ca14aa5de8e18e41757b938cb1e5623c24"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3012,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "b2110e98d14d04a1b67ca989ae75fdced6b0763052d992dad6cd02cc02a59f30"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3013,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "d1291bd526f128eef3f9aecd7894d5ca21b52f870611ea43213b3928274af1c3"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3014,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "968d62a7e4a7f4cf0aee654fb9d1fcb2fd8d125df8790516180d7ada7ca6d065"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3180,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "f9ed42dae38a32be644ac87863579c8b1dd62ad9f9b301757fa0158a31d419b4"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3181,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "8a8993dc0bc32eaafc6ac84cceed6c47674da6c913c17f28d34787711e3c9813"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3182,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "049e0382ccc06394d76d7f06013e40b685dd0f8fe78d7af6daa58c10a07edb75"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 3803,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "43ce68bc397ce53879c280a1ec36430304c158bb812387c74b217a242d729f9f"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10013,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "a25db537cd29a5d12312863d2a528d1054bdec6d147e4b59ac7e07e62f2ab209"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10015,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "6066528d2e9008729487fbd28894a279986271d432f769e086bdd62c6d1b64ab"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10016,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "1805f85756a8868a21517403e61b0d16245f41edf7375ae30974951497ea352b"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10033,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "3c34a992b44b3769a8599877bd82e5a7ee998b4d2068bf336a795181309788a3"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10036,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "08ea37e471caf5265ef98fdcf6433eb5126ec9d180bbd092f7092f56fe2175f0"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10063,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "afcf01f8bfc444e389cabdefd41bef145486cecb4f2ea043c5b51e81f77788f0"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10150,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "076a37ab20a813fb79bdae896bed742115c8b370f4b7dc41f575efed8268e748"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10151,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "347977ad3afb1063a26bb22e0f43e1da6b8afc2554480b9c2d65c93f362ef31f"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10152,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "f1783b83e26e122b5785e179f3721895c34deeefacd04d669d7648e7e146496c"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10488,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "ab99a0aa075ce0cda79c992e31c3f83381c203a028eb6c1fa303b0f05367a55a"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10499,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "f9ed42dae38a32be644ac87863579c8b1dd62ad9f9b301757fa0158a31d419b4"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 10500,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "68d22f414ad830d9a3dd34eb0446d7c730ab26e00c5e9ab68f997a973f554a90"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11630,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "4b2ce82f36be6ebf4d3a78b52312312d3a4e17d36c6bd68619179138f19ad884"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11635,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "8b32064108748f73529f90b496fd1a1a15e113e28cedbe21b9d9ebd349b99214"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11636,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "516674f4dff9e2a344468020690f3c4c56011b1fbea2c21f134dedc3c9ef7422"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11664,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "da98d056526700a27114229a11f9fe22bf4535c71a6568018c297c9e05a75705"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 11682,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "edba2cdb7f3f37f0e4f36ab3e3be87a48ba173ace2ed17f55e3f382a5df164bf"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 13122,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "2c20d8feb99937b46f186d4f27448508e9cd63e27895ca175622c4e5445fa327"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "line": 13123,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "9b988ca2d033a44d5969f56ef99aa30b668684acc0f463c4b7dbf9f8ce21e11c"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1648,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "62be9532e27d4f2edaa5082e75ec1fc96c459a04fa192cd3c33efd27e691078b"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1672,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "1939e122e0e15d87153061c87b4d96d7417e72b1c3911c77a736b57dc24af388"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1673,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "f0c4e29bc9113c48faae11830c496fecb7bd3a876afb54b5dafddba70c49181e"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1677,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "900550ab4db2628d7bcb5432fd080811a410e5e89625d623be0c98d45e2e5f68"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1678,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "35109abe6d5fbac5f50f28ffb49f0bbb75992945b717682cbc28d8f9b9794072"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 1681,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "5b65f41afa3047a1dbc879b47265305cd81a81e820c170ceb6c2bd08fc1a9305"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "line": 2481,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "f2cab1532e3b6631d592d949aa56fbfe2fe529712232bcc3b379dc154b26840f"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+      "line": 667,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "c43c4c6b29017bdee3fb57005dc0297659d4bb852c6436c7109556ba9a0698f5"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+      "line": 1895,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "931c03c83e1db4c935bcf9e9026eaecfa5fc0172ef2eba6040a9eb5b258e1506"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 891,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "2f7acebe47cf631b602a469a3569b56c9a534d0608a2c5e500027e771844a9fb"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 897,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "825a10dbdfee9d30705f97e40bc0adb87a76914be8ca83882a4739ebe90473a1"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 906,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "58e2136ec9a37c7f54239b27ef919c301ad765e55f11dbc6f1827a6db7d41e81"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 912,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "de7ab4758ace7bb7e51259c965346d8be22167959dc2af7b1002552dda84150f"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1031,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "9c374be9b0e88530039d5eb5cbcc2cf79039411c2b688d256f0fa9ca42030dfb"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1032,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "e92dca71913f138cad32178fbe2890974b9b1b9858e3a22d55a991a91d65794f"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1043,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "ed1e205867870ad57e0dbd3dd4fc98d4366a7a2438ff883a7422663174a7746d"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1044,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "b4de4233f915d224e9e671b69e42c9e17b8f99ae02a8bcca0db9db2937e3af01"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1053,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "a9dffe9b3f1f8d2b2dc9fead121e31e94ff256b9d0cec884c40ec04d5b9c92de"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+      "line": 1054,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "0850296f3c64c934e0edf93b8128dd6305c4b17fa75236b8c71e675d73992563"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 1923,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "a860992f41e0dfe2c61509f8f744f086da5ab394f499d131611c403e360cd970"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 2195,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "05bdc234515ec15255033825c9fc97948647a1971108d5c5a7c29b25c1c4478a"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 2610,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "b0f6dd14a61cf20916648a0fae05fedef26a7fa919b147a9ffbca6e33fa91b06"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 2645,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "83546167e7fd59c0f8dce66fa9e6ea6431b6bb7022a58340bebf6a34b5f03c45"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 2649,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "f6d57c4c8fed5ca765da14d442a29b92b540f9534c3e336ee9a35da4fd4f3f74"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart",
+      "line": 2656,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "2f71b8bc362fea60a9c36c93329afdd0fa2af13caf0be15ed0fe58b28881d723"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 959,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "cafc5c869c44979663391e565e84b6a71d83c805e729ef0dfbcfdee60e0d06d1"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 1454,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "5eb2a58a826b6b3d4fdc97977f217414623282278b105978603c93ebdb8da55c"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 1922,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "fe6b3c341090035dd81ff4b67cd567009882f8cfdfbda2a7d545b165a612bf2a"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 2372,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "5562f6246f0ce1f18a154daaa82a8a0d1fb4a99ed2dc66e65dc0a82c2acfdd45"
+    },
+    {
+      "file": "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+      "line": 2478,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "4214e799f3867ab6a40205e05d22b3006a80c7b95a0cbc2477c944ac90cd2263"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 390,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "2d34fad7f30217f7fc6ffe4b03b817c4d6637c5f2ce0b0593f3e47a4fc134374"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 393,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "e85b73a2035f5b7ac1929394a6b8e2e109958c446ec4bf7c474da1624a753b57"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 394,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "299ff1d30077b6ac2a726304481c00207dc0f29d11e9f4e16489eec7bf71e231"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 396,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "31a147a617434c68a23798ef139873c8979884e35ad64081a25146cfa0970993"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 397,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "b3c721008140ac2fb7793cd181348cb6317dd28e1bdb6df3832cbdf73136f659"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 405,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "ec49c1330532bf28df7503bda9ddf51b9bd3faaa05fdc9c7a7967fe4cd44408b"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 433,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "16e8414fb331603f40c281fca65411e3d38727c9892a17839819a594ad7577e7"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 441,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "e610f344bed12c5e7f3f2638988d94fc1344cb6c34749ea89eb507ba6283a4b8"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 442,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "4aa9d26bf2c92eef44f2eeebbbc2a405aa76ace252ba44d9f69ffd12118855bd"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 472,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "5328827db0e85613ff1584b0a1638b626da474785d6b7541f8e41141806f0318"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 474,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "9cb94c847311b6de3a203feaf40fc6174f177c2f0786ddf4551c29480a03ebc6"
+    },
+    {
+      "file": "SOURCE/test/visual/line189_guardian_journey_capture_test.dart",
+      "line": 480,
+      "kind": "money",
+      "classification": "Dart record selector or Flutter layout inset",
+      "line_sha256": "3d19811767afa0073b58cc039b8d96cbde6baa2a89fb1cf1266b942e38cff6b9"
+    }
+  ]
+}

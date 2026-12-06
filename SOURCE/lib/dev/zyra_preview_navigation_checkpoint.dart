@@ -18,8 +18,11 @@ class ZyraInsideConversationSnapshot {
     required this.entered,
     required this.seen,
     required Iterable<({String text, bool mine, String time})> messages,
-  }) : messages = List.unmodifiable(messages);
+    Iterable<String?> authors = const [],
+  }) : messages = List.unmodifiable(messages),
+       authors = List.unmodifiable(authors);
   final bool entered, seen;
+  final List<String?> authors;
   final List<({String text, bool mine, String time})> messages;
 }
 
@@ -116,9 +119,13 @@ class ZyraPreviewNavigationCheckpoint {
     this.settingsDetail,
     Map<String, ZyraJourneyInsideSnapshot> insideJourneys = const {},
     Map<String, ZyraInsideConversationSnapshot> insideConversations = const {},
+    Iterable<String> guardianJourneyTitleReceipts = const [],
   }) : journeyPlaceIndex = journeyPlaceIndex.clamp(0, 2),
        insideJourneys = Map.unmodifiable(insideJourneys),
        insideConversations = Map.unmodifiable(insideConversations),
+       guardianJourneyTitleReceipts = Set.unmodifiable(
+         guardianJourneyTitleReceipts,
+       ),
        myZyraConsumedFocusTokens = Set.unmodifiable(
          myZyraConsumedFocusTokens.take(64),
        ),
@@ -160,6 +167,8 @@ class ZyraPreviewNavigationCheckpoint {
   // Detached sample progress only. The host checks role and attempt anew.
   final Map<String, ZyraJourneyInsideSnapshot> insideJourneys;
   final Map<String, ZyraInsideConversationSnapshot> insideConversations;
+  // Presentation receipts only. They never admit a Guardian or a Journey.
+  final Set<String> guardianJourneyTitleReceipts;
   final ZyraWalletReadiness seekerReadiness;
   final ZyraGuardianTabsSnapshot guardianTabs;
   final ViewRequestDraftSnapshot model;

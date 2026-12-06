@@ -1,0 +1,10 @@
+{
+  "base_commit_sha": "5a25bc69024603dabb785c4727cab5f12d30859b",
+  "source_commit_sha": null,
+  "source_state": "Tested working candidate; local checks PASS; source commit and exact hosted CI pending",
+  "candidate_digest": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
+  "flutter_version": "3.44.2",
+  "build_mode": "Flutter widget-test fictional Founder preview",
+  "timestamp_utc": "2026-12-06T09:20:43.680316+00:00",
+  "live": false
+}

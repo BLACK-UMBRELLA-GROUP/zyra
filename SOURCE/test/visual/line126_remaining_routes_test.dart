@@ -17,6 +17,7 @@ import 'package:zyra/dev/zyra_one_journey_discovery_presentation.dart';
 import 'package:zyra/dev/zyra_pause_private_preview.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_info_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_settings_details.dart';
 import 'package:zyra/dev/zyra_one_journey_switch_signup_preview.dart';
 import 'package:zyra/dev/zyra_privacy_security_preview.dart';
@@ -667,25 +668,53 @@ void _registerAdditionalCases(_Frame frame, {required bool basic}) {
       guardian: true,
       basic: basic,
       state: 'linked_profile',
-      pages: const ['guardian'],
       tab: 1,
       model: model,
     );
-    final card = tester.widget<GuardianDashboardProfileCard>(
-      find.byType(GuardianDashboardProfileCard),
+    // LOCK53 replaces the entire old detail card and its View profile launcher.
+    // Keep exact admitted identity and reject the dormant full-profile route;
+    // no invisible opener or restoration grant replaces the retired launcher.
+    await h.tap('guardian_journey');
+    h.assertPage('guardian');
+    final scene = tester.widget<ZyraOneJourneyInsidePage>(
+      find.byType(ZyraOneJourneyInsidePage),
     );
-    expect(card.onViewProfile, isNotNull);
-    await h.tapText('View profile');
-    h.assertPage('guardian_linked_profile');
-    final view = tester.widget<ZyraOneJourneyBrowsePresentation>(
-      find.byType(ZyraOneJourneyBrowsePresentation),
+    expect(scene.guardian, isTrue);
+    expect(scene.guardianBasic, basic);
+    expect(scene.ownName, 'Adam');
+    expect(scene.state.peerId, 'draft-sara');
+    expect(scene.state.peerName, 'Sara');
+    expect(h.latest.guardianJourneyId, 'draft-sara');
+    expect(
+      h.latest.guardianJourneyAttemptRevision,
+      model.attemptRevisionFor('draft-sara'),
     );
-    expect(view.profile.id, card.person.id);
-    expect(view.profile.firstName, card.person.firstName);
-    expect(view.showActions, isFalse);
-    expect(view.showMenu, isFalse);
+    expect(find.byType(GuardianDashboardProfileCard), findsNothing);
+    expect(find.text('View profile'), findsNothing);
+    expect(find.byType(ZyraOneJourneyBrowsePresentation), findsNothing);
+    await _readAll(h, 'linked_profile_launcher_retired');
+    _record(h, 'linked_profile_launcher_retired');
+    await h.tap('inside_leave');
+    final saved = h.latest;
+    await h.mount(
+      guardian: true,
+      checkpoint: ZyraPreviewNavigationCheckpoint(
+        guardian: true,
+        model: saved.model,
+        tab: 1,
+        pages: const ['guardian_linked_profile'],
+        guardianMembership: 'Guardian $plan',
+        guardianJourneyId: saved.guardianJourneyId,
+        guardianJourneyAttemptRevision: saved.guardianJourneyAttemptRevision,
+      ),
+    );
+    expect(h.latest.pages, isEmpty);
+    expect(h.latest.tab, 1);
+    expect(find.byType(ZyraOneJourneyBrowsePresentation), findsNothing);
+    expect(find.byType(GuardianDashboardProfileCard), findsNothing);
+    expect(find.text('View profile'), findsNothing);
     await _readAll(h, 'linked_profile');
-    _record(h, 'linked_profile');
+    _record(h, 'linked_profile', kind: 'rejected_restore');
   });
   _case('$prefix Guardian $plan rejects dormant Network profile', (
     tester,

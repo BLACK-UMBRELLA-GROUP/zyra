@@ -1,0 +1,22 @@
+{
+  "current_owner": "Fresh line189 owner; active source publication/CI handover",
+  "source_released": false,
+  "owned_index_released": false,
+  "inherited_index_unchanged_before_staging": true,
+  "historical_park_receipt": {
+    "held_path": "SOURCE/build/held/LINE189/2026-12-06_Q266_Q267_FINAL",
+    "manifest_sha256": "847a74f4d57535f8040e5045045b5d1708edfc034ff12c5ef5bc3c756a607416",
+    "patch_sha256": "84bd0b5b366f5d616c00c5b6cee900e3e37b3144885cb2372811696031b9e96e",
+    "candidate_digest": "28adbe84c17bf3823a3ac8c089413aa06cc32b36d8d5bf369d147be6909485e7",
+    "tracked": 11,
+    "new": 7,
+    "source_released": true,
+    "index_unchanged": true,
+    "base_commit": "5a25bc69024603dabb785c4727cab5f12d30859b",
+    "parked_utc": "2026-12-06T08:53:04.257118+00:00",
+    "question": 268,
+    "reference_question_267": "ANSWERED",
+    "disposition_updated_utc": "2026-12-06T08:54:42.372128+00:00"
+  },
+  "next": "Release after exact hosted source checks and final scoped commits."
+}

@@ -5,6 +5,7 @@ import 'package:zyra/dev/zyra_draft_compatibility_score_designs.dart';
 import 'package:zyra/dev/zyra_guardian_history_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/zyra_compatibility_area.dart';
@@ -115,7 +116,23 @@ Future<void> _openJourney(
   }
   await harness.tap('guardian_journey');
   harness.assertPage('guardian');
-  expect(find.text('Adam & Sara'), findsOneWidget);
+  await harness.tester.pump(const Duration(seconds: 2));
+  await harness.flush();
+  _expectPair(harness, _sara);
+}
+
+void _expectPair(BaselineHarness harness, String id) {
+  final scene = harness.tester.widget<ZyraOneJourneyInsidePage>(
+    find.byType(ZyraOneJourneyInsidePage),
+  );
+  final person = draftProfiles.firstWhere((person) => person.id == id);
+  expect(scene.guardian, isTrue);
+  expect(scene.ownName, 'Adam');
+  expect(scene.state.peerId, id);
+  expect(scene.state.peerName, person.firstName);
+  expect(harness.latest.guardianJourneyId, id);
+  expect(find.text('Adam'), findsOneWidget);
+  expect(find.text(person.firstName), findsOneWidget);
 }
 
 Finder get _reader => find.byType(ZyraCompatibilityScoreReader);
@@ -177,16 +194,29 @@ void _expectReadOnlySummary(
 }
 
 VoidCallback _rowTap(BaselineHarness harness) {
-  final control = find
-      .ancestor(
-        of: find.text('Compatibility score'),
-        matching: find.byWidgetPredicate(
-          (widget) => widget is InkWell || widget is TextButton,
-        ),
-      )
-      .first;
+  // LOCK53 puts this real reader action under STRONGEST AREAS. Keep the
+  // captured route callback and all existing owner/attempt assertions.
+  final control = harness.key(_activeRow);
   final widget = harness.tester.widget(control);
   return widget is InkWell ? widget.onTap! : (widget as TextButton).onPressed!;
+}
+
+Future<void> _selectJourney(BaselineHarness harness, String id) async {
+  // The selected Journey now changes on the actual Journeys card carousel.
+  await harness.tap('inside_leave');
+  final people = draftProfiles
+      .where(
+        (person) =>
+            harness.shellFixture.model.stateFor(person.id) ==
+            DraftJourneyState.active,
+      )
+      .toList();
+  final index = people.indexWhere((person) => person.id == id);
+  expect(index, isNonNegative);
+  await harness.tap('guardian_journey_dot_target_$index');
+  await harness.tap('guardian_journey');
+  harness.assertPage('guardian');
+  expect(harness.latest.guardianJourneyId, id);
 }
 
 Future<void> _capture(
@@ -345,13 +375,13 @@ void main() {
         await _mount(harness, _checkpoint(model, basic: false, subject: _sara));
         await _openJourney(harness);
         final oldRow = _rowTap(harness);
-        await harness.tap('concept_guardian_journey_$_aisha');
-        expect(find.text('Adam & Aisha'), findsOneWidget);
+        await _selectJourney(harness, _aisha);
+        _expectPair(harness, _aisha);
         expect(find.text('Compatibility score'), findsNothing);
         oldRow();
         await harness.flush();
         expect(_reader, findsNothing);
-        await harness.tap('concept_guardian_journey_$_sara');
+        await _selectJourney(harness, _sara);
         await harness.tap(_activeRow);
         expect(compatibilityPageDots(tester).index, 0);
         await _capture(
@@ -439,7 +469,11 @@ void main() {
       isTrue,
     );
     await _mount(harness, _checkpoint(model, main: false, subject: _sara));
-    await _openJourney(harness);
+    expect(
+      tester.widget<FilledButton>(harness.key('guardian_journey')).onPressed,
+      isNull,
+    );
+    expect(find.byType(ZyraOneJourneyInsidePage), findsNothing);
     expect(harness.key(_activeRow), findsNothing);
     final fixture = harness.shellFixture;
     expect(
@@ -452,6 +486,7 @@ void main() {
     );
     expect(fixture.refresh(), isTrue);
     await harness.flush();
+    await _openJourney(harness);
     final oldRow = _rowTap(harness);
     expect(
       fixture.model.setSampleGuardianJourneyAccess(
@@ -528,7 +563,8 @@ void main() {
     _reveal(model, _sara);
 
     await _mount(harness, _checkpoint(model, plan: 'Seeker One'));
-    await _openJourney(harness);
+    await harness.tap('guardian_journey');
+    expect(find.byType(ZyraOneJourneyInsidePage), findsNothing);
     expect(harness.key(_activeRow), findsNothing);
 
     await _mount(harness, _checkpoint(model, basic: false));
@@ -593,7 +629,7 @@ void main() {
     await harness.tap('circle_topics_view_journey');
     expect(harness.latest.pages, ['guardian_circle', 'guardian']);
     expect(harness.latest.guardianJourneyId, _sara);
-    expect(find.text('Adam & Sara'), findsOneWidget);
+    _expectPair(harness, _sara);
     await harness.tap(_activeRow);
     expect(_reader, findsOneWidget);
     expect(compatibilityPageDots(tester).index, 0);

@@ -1,0 +1,961 @@
+{
+  "method": "Native pixels: master on left, 20px grey gap, exact 1290x2796 built capture on right; top-aligned; no scaling, crop, mask or reference rewrite.",
+  "pairs": [
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj01_journeys_tab__card.png",
+      "master_sha256": "f1fc575ac112414673749f7bba2d71e30334863547660e02162a108d1e66b644",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj01_journeys__card_430_normal.png",
+      "built_sha256": "05c8f452a61b8b4d1fb1836b89d9e4616dfce9bcdfe930dad6a3538ec7bd7dda",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj01_journeys_tab__card.png",
+      "pair_sha256": "f7c7e94b490a17616eb0cf916e42e6df10cf3f3bcfddb3a816b20b8e7506d774",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj02_salam.png",
+      "master_sha256": "19d9969fc5341de980743b5d6c4667c828e1f7e861986472ea60a60c261116dd",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj02_salam__begin_430_normal.png",
+      "built_sha256": "5012f1787a3db3ac39f64228b96166bf8c2fc1a2f3b778631a4d766c690c81d1",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj02_salam.png",
+      "pair_sha256": "6dbb7777debf82fce2b51da2cae9dc19c43f890f0aa43f9096242c1d0a7f3625",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj03_salam__exchanged.png",
+      "master_sha256": "469e87cb37fb22e4088169049a323f53539a9fdd61e0af364d5003e63e39a46c",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj03_salam__exchanged_430_normal.png",
+      "built_sha256": "c02a454ae58565b4320a2b42fd4faaf84bb1f76e220111219b3cc2569a2f30e6",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj03_salam__exchanged.png",
+      "pair_sha256": "82835a96a0f6bc3b257b6780cdf980d2dd6328c0f4957612197a8ad19f303199",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj04_compatibility__revealed.png",
+      "master_sha256": "fcf4a9b05d7a8d23236c985485b21b5d9b1cd5836a5381de174f28fe50d75e0a",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj04_compatibility__revealed_430_normal.png",
+      "built_sha256": "57ccf60eddd598ccb098f64f97962b4047cb98f03115312268829b1de38d172d",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj04_compatibility__revealed.png",
+      "pair_sha256": "ec74f19f70394da931ea14e3b85ba7a91b7c6d19e3502dae95909928e5a023a3",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj05_bio__open.png",
+      "master_sha256": "6f1c56f5a808bb2d598df75f66942de9195dfbe794daea42a1142c4502b7c504",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj05_bio__open_430_normal.png",
+      "built_sha256": "2afd4c7d600060183f806026f6a5fc26fc9ef1a596a3f849758ce60cccd91aea",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj05_bio__open.png",
+      "pair_sha256": "31d9f2f3a3ccf803dbb99e92dfd2d68fc5fe2cfdaa4797b09528c8a681d40c4c",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj06_meet__send_salam_back.png",
+      "master_sha256": "85a66b299b3dd4e256d45109156fbda30cf92f9e620137529d08bc1bdc064db2",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj06_meet__reply_430_normal.png",
+      "built_sha256": "47c3d5c1acc351e9e1d9af3635fba064ad1218e251e88ba2a235efb2a4f70e65",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj06_meet__send_salam_back.png",
+      "pair_sha256": "590d6f01866d2ac05860c4897c8500e0618293ced9e6630c11fb4a684f43efb3",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj07_meet__salam_sent.png",
+      "master_sha256": "da420612245ea7f047dd3b0d11de5996a01a8e2bce770ba1722c914407232518",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj07_meet__salam_sent_430_normal.png",
+      "built_sha256": "8489dee554f2f8c9195c7f1080d28f115f7f097a190b8482037ab361400bc6c1",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj07_meet__salam_sent.png",
+      "pair_sha256": "4a0b4a92ec24561cb571bd7073f92b4368a37752a971c85890fe59db8b8e874b",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj08_answers__writing.png",
+      "master_sha256": "40d71a5feb1aadfd9052f189b9b8e0f18fb0a2883974efcf3045e07673470a8d",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj08_building__writing_430_normal.png",
+      "built_sha256": "e67b1ae65bbbb4841c6f91f9d33d4302e57676748a52158d6b9de8853ab3f191",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj08_answers__writing.png",
+      "pair_sha256": "7fffa4b3502828a5a5596241ae6648bdd4bf4b4b57fa1ee4c44e424d91cedd2d",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj09_answers__open.png",
+      "master_sha256": "85fa9a8c36dbd9edb5d8b06766308daa774668a8a14ea7fc4158bbca5bfa9175",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj09_building__open_430_normal.png",
+      "built_sha256": "a95b9eb7ac8fe7b2173cf50146ac48e29fbfe2caf5cec697a134f3875f13cfbe",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj09_answers__open.png",
+      "pair_sha256": "4043cae7ec9e0ad9ea195c0125f9daf611e0d67e362af43ce24862d3ecb92ed2",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj10_answers__reader.png",
+      "master_sha256": "62fdca8d0a62000d8fd87da5ddbf4c053d5b3c88d5a82d289861f520b91b7208",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj10_building__reader_430_normal.png",
+      "built_sha256": "1abc835505d993cbe361f1249e304f19df1eaa9191ebdd29fd39193cde3045ba",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj10_answers__reader.png",
+      "pair_sha256": "23e4ff4bf80afbd949844688cdd7c2b8f72578b84d71fcb3c930b3555160fb7c",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj11_family_review.png",
+      "master_sha256": "248d4cf06838887ed85a8095f5fcf0358d1f52dd94d259e055915beb191f4df9",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj11_family_review_430_normal.png",
+      "built_sha256": "8a2f5c13fc2449b90b3e6a947a0ff083b779368486acb37c061187b4d81f88eb",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj11_family_review.png",
+      "pair_sha256": "59c30a9bbdd5188acda5698fd39393a4fc702cb9f103e2b8fbb27cb40d55c395",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj12_family_review__continued.png",
+      "master_sha256": "08171ac554220a2786df0134bc46488a4e816ad534e8bde2c07fc49bfd3073f6",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj12_family_review__continued_430_normal.png",
+      "built_sha256": "ed4bac1ec594fc10c67694ca8945e851a4f1f33bdc35257d032f1757425eec1b",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj12_family_review__continued.png",
+      "pair_sha256": "5919f211488db0e105dda135ffc1608b6ea9f7cf41904cb2885147729f026ebe",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj13_family_review__paused.png",
+      "master_sha256": "ef8980e810dcb19293a1782e6c3a8041616c5839ae828ffada12174c6e862174",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj13_family_review__paused_430_normal.png",
+      "built_sha256": "95a8ef04de60e43098d6e68af7706bfe16f5261d0febda9cada8f58eca642ce0",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj13_family_review__paused.png",
+      "pair_sha256": "efbd1f77c4123ffc0d78606c57d71133f3ee9aa0dda48e3c2a1fef3efc2b3fb0",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj14_family_compatibility__intro.png",
+      "master_sha256": "444270791d8811b630b4c70f69bd1f62a601821ea3386f96a79a87d72c027e44",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj14_family_compatibility__intro_430_normal.png",
+      "built_sha256": "b608fe494d5ae405ecae26f4240a5aebc0de6f986acbc57b398803aab17f51ba",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj14_family_compatibility__intro.png",
+      "pair_sha256": "bd9cdb179100b5c73ae38375ad949561cf46fd70e6779e8692d17803a5ed0d97",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj15_family_compatibility__question.png",
+      "master_sha256": "1dd4068a0ba5afc0e71b58f5c816c82ab3a94ba6dd58d5a8fa360b30541bb1a6",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj15_family_compatibility__question_430_normal.png",
+      "built_sha256": "48d5e04c434bdddaa64a1c41ae79ad688c19dde37e80cbae2c199f488340ca2b",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj15_family_compatibility__question.png",
+      "pair_sha256": "501c71f14d4d0c9bf1e036bcb132362601b24ee45bc81ec191be070dd02fdcb3",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj16_family_compatibility__review_answers.png",
+      "master_sha256": "eb55296056b626c25def46cfc71c9ba8681b663889eaa4e531dd4784f4aaa901",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj16_family_compatibility__review_430_normal.png",
+      "built_sha256": "b44dbf737e530f5efac54c6159a4bdb8bca8634ac657d55a65ac06addbe50009",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj16_family_compatibility__review_answers.png",
+      "pair_sha256": "b42ab91aa45703c1cedbc4172879346cffa9cd5a6dc0511aa0ce8005592d1db8",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj17_family_compatibility__sealed.png",
+      "master_sha256": "0128a80949fb2e2968a855ba859512a9e5e93fdf858db3cba6b62cf33362aefa",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj17_family_compatibility__sealed_430_normal.png",
+      "built_sha256": "b512f662eec0614d90088305810b3c0ba2cc516a27f3583397339ed1a98a132c",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj17_family_compatibility__sealed.png",
+      "pair_sha256": "14227fd67c76b7843cc6e435943e79410314944f801479b2823bc6d6e7556efa",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj18_open_conversation__chat.png",
+      "master_sha256": "74107678102730e3d283d7b3f7dffd2911d0d53bf993a8d6c3796547a7280a5f",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj18_open_conversation_430_normal.png",
+      "built_sha256": "efe009b2840c8ceea1f445dff3f518ed3cc30689dfdf5be02f860a227f5b18a3",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj18_open_conversation__chat.png",
+      "pair_sha256": "7f057edec3f5afb470a49d7176e03160c5423c6084863a1913974d8890c590d1",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj19_options.png",
+      "master_sha256": "941265af504c80e36e7f8357722530be952240b988b12297c77c8b3b54d7f1e6",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj19_options_430_normal.png",
+      "built_sha256": "7d7d2488049390342c05b76a66f79703b2f54852328d90d0bb2cddae4ac3ca5f",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj19_options.png",
+      "pair_sha256": "8188cb2d4eff01cc642c2dc0b65ed7140b9af2b2516fe51226b39257e7d12b6d",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj20_who_can_see.png",
+      "master_sha256": "d913b8b923b16d9af8310fb1188ee4625a7f7b9d957464bc9a98c0ea560c909c",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj20_who_can_see_430_normal.png",
+      "built_sha256": "a6d6624b6590f8ac6f5c9a387b48ee72bd56d6f6982b2af3e2b0d6a9ba15e703",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj20_who_can_see.png",
+      "pair_sha256": "1c297352ed0abb1bd2615818260a29b6f0a95313b869d953012df340f7a77816",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj21_journey_ended.png",
+      "master_sha256": "a6c72c43160037e9fa983eafd8f0e0d2a51ec5d873f879486c2e2b4fce5d6dc8",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj21_ended_430_normal.png",
+      "built_sha256": "4f9e65b2daf9bf26cef6c5d67e8561782132aafa60675bfb95720b4f53bffacd",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj21_journey_ended.png",
+      "pair_sha256": "5a6dc62442d0d2be3b496b487d0e8b4746b3e0b60dc59aace6fae76ab7086632",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj22_additional__family_review.png",
+      "master_sha256": "695df2413868499fb743ca72978c37d52163c9c79ebec685802da7c75e7e227f",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj22_additional__review_430_normal.png",
+      "built_sha256": "baeeef27f4514e6dbe684f6170a0b4ac78e7c611720ebc597dd851db7e37774d",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj22_additional__family_review.png",
+      "pair_sha256": "7679bd9cdfbe6fa3ba4de4ba73aca06d91b22203b940483adefb77c36a2bbc8b",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj23_additional__conversation_view_only.png",
+      "master_sha256": "8d5bc2621ed2964d31273f118c0e9902c29413021e743b78c0f73a86abd7c5bb",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj23_chat_off_430_normal.png",
+      "built_sha256": "20c3546e409e7385bc60fb3bcd834c6c70b7841e40eea802587e36b3155d1cff",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj23_additional__conversation_view_only.png",
+      "pair_sha256": "1a188fd720fab2a57b6bda39374429ad499a7ddb2756821eb76eaae123c7eb46",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj24_journeys_tab__not_shared.png",
+      "master_sha256": "c392d40a1d2e4f55cf102a4b431b4a70f20b2fab09dbc94d8ddd7b9c23935218",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj24_not_shared_430_normal.png",
+      "built_sha256": "4788a1c3223b03922f429c29327fb5d9473cca71e4071c8ba750df0c2d0e9200",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj24_journeys_tab__not_shared.png",
+      "pair_sha256": "13ac3ca0a59b167989192d94c6500fd878f9efeb3419c0ef8b6ef736a9a7fb72",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj25_basic__conversation_read_only.png",
+      "master_sha256": "35591e3467216e9fcc5455b2a6ea79cb94a493ee95ce4ff5aa5e9f6a51b2273d",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj25_basic_430_normal.png",
+      "built_sha256": "07c6b84d0af69277637100e2f947bc6010f1fce35548552ea25c42cdec533813",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj25_basic__conversation_read_only.png",
+      "pair_sha256": "0b392778250a2465f2dd04ecd68de147f9da26f672fe3368287d9de65726d31c",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj26_every_area__guardian_one.png",
+      "master_sha256": "9e82ddeb46c068291fbbc468e3d287b4e9db67bd7b4022f594089eeb2cb02697",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj26_every_area__guardian_one_430_normal.png",
+      "built_sha256": "6f907cac46a659d73298165f19d20d037f86b17d01596f8a52c015f8e5550832",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj26_every_area__guardian_one.png",
+      "pair_sha256": "ee1571da990a3d27f7539a346bb6532195bc1da0b49a8b9392fb49f8ad61893c",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj27_every_area__guardian_basic.png",
+      "master_sha256": "7606d9c292ad8bb0f89a7ce83b916dcf5ff0b3b660f431e85edb1f166e49092d",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj27_every_area__guardian_basic_430_normal.png",
+      "built_sha256": "67d3dac4118885b9c748be9e3e8348dc8f5ead8d72694005ae88d757919b0a71",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj27_every_area__guardian_basic.png",
+      "pair_sha256": "e1802003c1c8fe61181d1f240fcd570784a3982b4c2018f7c0a9117547204fd8",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; prior visual review reused after byte-identity verification",
+      "review_reused_for_identical_pixels": true
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj28_my_zyra__salam_from_sara.png",
+      "master_sha256": "87bb4bc4a3e020b99d2207463675e9da465417ff557c4a06c10358b75a7448ca",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj28_my_zyra__salam_from_sara_430_normal.png",
+      "built_sha256": "a9a3cc3413dc9088ea108d600422787f8c658f133110e87d5ea2ac2c0f285a25",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj28_my_zyra__salam_from_sara.png",
+      "pair_sha256": "53b66df779b5f324ec01c94e78c0bc3179af63bffc21ce13908cfba4653efdc6",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "status": "DIFFERENCES; freshly visually reviewed after final successful local run",
+      "review_reused_for_identical_pixels": false
+    }
+  ],
+  "review_result": "28 DIFFERENCES; 0 MATCH. Seven changed gj28 frames and the changed pair were freshly inspected; 108 frame and 27 pair reviews reused only after byte-identity verification.",
+  "visual_review": "../VISUAL_REVIEW.json",
+  "final_publication_digest_21_paths": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
+  "current_reference_basis": "Q267 ANSWERED (QUESTIONS.md:329): gj04/gj19/gj26/gj27/gj28 corrected from fixed V544, same design as V541, loaded stand-ins and native1290×2796; original V518 scope unchanged."
+}

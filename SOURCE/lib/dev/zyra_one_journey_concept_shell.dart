@@ -66,7 +66,6 @@ import '../theme/zyra_text.dart';
 import '../widgets/floating_nav_bar.dart';
 import '../widgets/zyra_browse_options_button.dart';
 import '../widgets/zyra_browse_next_photo_motion.dart';
-import '../widgets/zyra_guardian_dashboard_profile_card.dart';
 import '../widgets/zyra_loading.dart';
 import '../widgets/zyra_full_screen_profile_gallery.dart';
 import '../widgets/zyra_profile_video_player.dart';
@@ -89,7 +88,6 @@ import '../widgets/zyra_tap_feedback.dart';
 import '../widgets/zyra_profile_image.dart';
 import '../widgets/zyra_confirm_sheet.dart';
 import '../widgets/zyra_shell_navigation.dart';
-import '../widgets/zyra_segmented_toggle.dart';
 import '../widgets/zyra_focus_dashboard.dart';
 import 'zyra_my_zyra_focus.dart';
 import '../widgets/zyra_pull_down_back_scope.dart';
@@ -330,8 +328,56 @@ class _ZyraOneJourneyConceptShellState
       <(ViewRequestDraftModel, String, int), ZyraJourneyInsideState>{};
   final _insideMessages =
       <(ViewRequestDraftModel, String, int), List<ZyraInsideMessage>>{};
+  String? _guardianInsideCircleReference, _guardianInsidePastTopic;
   final _insideSeen = <(ViewRequestDraftModel, String, int)>{};
   final _insideEntered = <(ViewRequestDraftModel, String, int)>{};
+  final _guardianJourneyTitleReceipts = <String>{};
+  bool _guardianJourneyTitleReceiptsReady = false;
+  static const _guardianJourneyTitleReceiptsKey =
+      'zyra_preview_guardian_journey_titles_v1';
+
+  String _guardianJourneyTitleReceipt(String id, int attempt) =>
+      jsonEncode([_fixtureAccount.$1, 'draft-guardian-hassan', id, attempt]);
+
+  Future<void> _loadGuardianJourneyTitleReceipts() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      if (!mounted) return;
+      _guardianJourneyTitleReceipts.addAll(
+        prefs.getStringList(_guardianJourneyTitleReceiptsKey) ?? const [],
+      );
+    } on MissingPluginException {
+      // Detached presentation receipts still survive checkpoint restoration.
+    } on PlatformException {
+      // A failed device read does not confer any Journey access.
+    }
+    if (mounted) setState(() => _guardianJourneyTitleReceiptsReady = true);
+  }
+
+  void _recordGuardianJourneyTitle(String receipt) {
+    if (!_guardianJourneyTitleReceipts.add(receipt)) return;
+    unawaited(() async {
+      try {
+        final prefs = await SharedPreferences.getInstance();
+        final receipts = {
+          ...?prefs.getStringList(_guardianJourneyTitleReceiptsKey),
+          ..._guardianJourneyTitleReceipts,
+        };
+        await prefs.setStringList(
+          _guardianJourneyTitleReceiptsKey,
+          receipts.toList(),
+        );
+      } on MissingPluginException {
+        // The current shell and its detached checkpoint retain the receipt.
+      } on PlatformException {
+        // The current shell and its detached checkpoint retain the receipt.
+      }
+    }());
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _publishCheckpoint();
+    });
+  }
+
   int _insideSimulationEpoch = 0;
   final _restoredInside = <String, ZyraJourneyInsideSnapshot>{};
 
@@ -339,6 +385,27 @@ class _ZyraOneJourneyConceptShellState
       (_model, id, _model.attemptRevisionFor(id) ?? -1);
   ZyraJourneyInsideState? _existingInside(String id) =>
       _insideJourneys[_insideKey(id)];
+  List<ZyraInsideMessage> _insideMessageProjection(
+    (ViewRequestDraftModel, String, int) key, {
+    required bool guardian,
+    required String peerName,
+  }) => [
+    for (final m in _insideMessages[key] ?? const <ZyraInsideMessage>[])
+      ZyraInsideMessage(
+        text: m.text,
+        time: m.time,
+        author: m.author ?? (m.mine ? 'Adam' : peerName),
+        mine: guardian
+            ? m.author == 'Hassan'
+            : m.author == null
+            ? m.mine
+            : m.author == 'Adam',
+      ),
+  ];
+
+  bool get _guardianReviewSample =>
+      widget.initialCheckpoint == null ||
+      widget.initialCheckpoint!.guardian == _guardianRole;
   ZyraJourneyInsideState _insideFor(DraftProfile person) {
     final key = _insideKey(person.id);
     return _insideJourneys.putIfAbsent(key, () {
@@ -346,20 +413,36 @@ class _ZyraOneJourneyConceptShellState
       bool current() =>
           mounted &&
           _allowed &&
-          !_guardianRole &&
+          (!_guardianRole || _guardianInsideAdmitted(person.id)) &&
           identical(owner, _model) &&
           owner.attemptRevisionFor(person.id) == key.$3 &&
           owner.stateFor(person.id) == DraftJourneyState.active &&
           !owner.isBlocked(person.id);
+      bool mutable() => !_guardianRole
+          ? _page == 'journey' && _personId == person.id
+          : (_page == 'guardian' &&
+                    _guardianJourneyId == person.id &&
+                    _guardianJourneyAttemptRevision == key.$3) ||
+                (_page == null &&
+                    _tab == 2 &&
+                    (owner.stageFor(person.id)?.order == 3 ||
+                        (person.id == 'draft-sara' &&
+                            owner.stageFor(person.id)?.order == 4)));
       final saved = _restoredInside.remove('${person.id}:${key.$3}');
       if (saved != null && saved.peerId == person.id) {
         return ZyraJourneyInsideState.fromSnapshot(
           snapshot: saved,
           canAct: current,
+          canMutate: mutable,
           hasOwnMainGuardian: () => owner.ownMainGuardianPresent,
           hasPeerMainGuardian: () =>
               owner.peerMainGuardianPresentFor(person.id),
           clock: widget.previewClock,
+          role: () => !_guardianRole
+              ? ZyraJourneyInsideRole.seeker
+              : _conceptLinkedSeeker.isMain
+              ? ZyraJourneyInsideRole.mainGuardian
+              : ZyraJourneyInsideRole.additionalGuardian,
           canSimulate: () => current() && _developerBridge?.canPresent == true,
         );
       }
@@ -367,9 +450,33 @@ class _ZyraOneJourneyConceptShellState
         peerId: person.id,
         peerName: person.firstName,
         canAct: current,
+        canMutate: mutable,
         hasOwnMainGuardian: () => owner.ownMainGuardianPresent,
         hasPeerMainGuardian: () => owner.peerMainGuardianPresentFor(person.id),
         clock: widget.previewClock,
+        role: () => !_guardianRole
+            ? ZyraJourneyInsideRole.seeker
+            : _conceptLinkedSeeker.isMain
+            ? ZyraJourneyInsideRole.mainGuardian
+            : ZyraJourneyInsideRole.additionalGuardian,
+        initialReview:
+            _guardianRole &&
+                _guardianReviewSample &&
+                person.id == 'draft-sara' &&
+                owner.stageFor(person.id)?.order == 4
+            ? ZyraJourneyInsideReviewSeed(
+                ownAnswers: [
+                  for (final q in ZyraInsideContent.questions(4)) q.mySample,
+                ],
+                peerAnswers: [
+                  for (final q in ZyraInsideContent.questions(4)) q.peerSample,
+                ],
+                hoursLeft: _guardianTabs.hours,
+                paused: _guardianTabs.review == ZyraGuardianReview.paused,
+                ownReviewed:
+                    _guardianTabs.review == ZyraGuardianReview.continued,
+              )
+            : null,
         canSimulate: () => current() && _developerBridge?.canPresent == true,
         initialStage: owner.stageFor(person.id)?.order ?? 1,
         initialBio: owner.isBioStepOpen(person.id),
@@ -536,6 +643,8 @@ class _ZyraOneJourneyConceptShellState
       onInvite: _bound(() {
         if (current()) _tabTo(3);
       }),
+      ownPhotoSource: _ownSeekerPhoto,
+      ownPhotoAlignment: _ownSeekerAvatarAlignment,
       ownMainName: ownMain?.firstName ?? 'Hassan',
       peerMainName: 'Y. ${person.surname}',
       ownPhoto: zyraGuardianJourneyPhoto(
@@ -577,7 +686,11 @@ class _ZyraOneJourneyConceptShellState
             isMain: entry.$1 == 'Y.',
           ),
       ],
-      messages: List.unmodifiable(_insideMessages[key] ?? const []),
+      messages: _insideMessageProjection(
+        key,
+        guardian: false,
+        peerName: person.firstName,
+      ),
       conversationSeen: _insideSeen.contains(key),
       showTitle: first,
       onSend: (value) {
@@ -593,6 +706,7 @@ class _ZyraOneJourneyConceptShellState
               .add(
                 ZyraInsideMessage(
                   text: value,
+                  author: 'Adam',
                   mine: true,
                   time: TimeOfDay.fromDateTime(_previewNow).format(context),
                 ),
@@ -700,6 +814,7 @@ class _ZyraOneJourneyConceptShellState
               .add(
                 ZyraInsideMessage(
                   text: 'Wa alaikum assalaam. I am glad we got here.',
+                  author: person.firstName,
                   mine: false,
                   time: TimeOfDay.fromDateTime(_previewNow).format(context),
                 ),
@@ -1742,6 +1857,11 @@ class _ZyraOneJourneyConceptShellState
   bool _journeyOptionsOpen = false;
   String? _expandedJourneyOptionsId;
   String? _sampleEndedArchiveAttemptId;
+  (ViewRequestDraftModel, String, String)? _guardianEndedTarget;
+  final _guardianOpenedScenes = <(ViewRequestDraftModel, String, int)>{};
+  final _guardianEndedScenes =
+      <(ViewRequestDraftModel, String, String), ZyraJourneyInsideState>{};
+
   ({String id, bool incoming})? _capacityRequest;
   String? _capacityEndingId;
   bool _capacityConfirmOpen = false;
@@ -1903,7 +2023,7 @@ class _ZyraOneJourneyConceptShellState
   })?
   _paidGuardianAgreement;
   late final _fixtureOwner = widget.fixture;
-  late final Object _fixtureAccount;
+  late final (String?, int) _fixtureAccount;
   bool _routeRefreshScheduled = false;
   Widget? _retainedJourneyOptions;
   int get _routeStamp => ZyraPreviewRouteObserver.navigationRevision;
@@ -2175,6 +2295,22 @@ class _ZyraOneJourneyConceptShellState
 
   void _syncTimeRuleTimer() {
     var deadline = _model.nextTimeRuleDeadline;
+    if (_guardianRole && _tab == 2 && _page == null) {
+      for (final person in _guardianJourneys) {
+        if (!_guardianInsideAdmitted(person.id) ||
+            _model.stageFor(person.id)?.order != 3) {
+          continue;
+        }
+        final inside = _insideFor(person);
+        final salamDeadline = inside.guardianSalamBackDeadline;
+        if (!inside.guardianSalamBackSent &&
+            inside.hoursLeft > 0 &&
+            salamDeadline != null &&
+            (deadline == null || salamDeadline.isBefore(deadline))) {
+          deadline = salamDeadline;
+        }
+      }
+    }
     final previewExpiry = _hasDeveloperPreview
         ? _developerSamples.nextWaitingRequestExpiry
         : null;
@@ -2261,8 +2397,7 @@ class _ZyraOneJourneyConceptShellState
   // Preserve the View projection and apply the Seeker tab's activity ordering.
   List<DraftProfile> get _guardianTabJourneyPeople {
     if (!_guardianTabs.main) return const [];
-    final permitted = _permittedGuardianJourneys.map((p) => p.id).toSet();
-    return _tabJourneys.where((p) => permitted.contains(p.id)).toList();
+    return _tabJourneys;
   }
 
   @override
@@ -2382,6 +2517,7 @@ class _ZyraOneJourneyConceptShellState
     unawaited(_loadBrowsePhotos());
     _armGuardianFamilyExpiry();
     unawaited(_loadGuardianInfoSeen());
+    unawaited(_loadGuardianJourneyTitleReceipts());
     unawaited(_loadPhoneAccessSeen());
     WidgetsBinding.instance.addPostFrameCallback((_) {
       // Restoring a list is not evidence that every request was viewed.
@@ -2445,7 +2581,8 @@ class _ZyraOneJourneyConceptShellState
       };
 
   void _restoreCheckpoint(ZyraPreviewNavigationCheckpoint saved) {
-    if (saved.guardian == _guardianRole && !_guardianRole) {
+    _guardianEndedTarget = null;
+    if (saved.guardian == _guardianRole) {
       for (final entry in saved.insideJourneys.entries) {
         final snapshot = entry.value;
         if (entry.key ==
@@ -2459,8 +2596,15 @@ class _ZyraOneJourneyConceptShellState
             if (conversation.entered) _insideEntered.add(key);
             if (conversation.seen) _insideSeen.add(key);
             _insideMessages[key] = [
-              for (final m in conversation.messages)
-                ZyraInsideMessage(text: m.text, mine: m.mine, time: m.time),
+              for (final (i, m) in conversation.messages.indexed)
+                ZyraInsideMessage(
+                  text: m.text,
+                  mine: m.mine,
+                  time: m.time,
+                  author: i < conversation.authors.length
+                      ? conversation.authors[i]
+                      : null,
+                ),
             ];
           }
         }
@@ -2473,6 +2617,7 @@ class _ZyraOneJourneyConceptShellState
     _guardianFamily = ZyraGuardianFamilyPreview(snapshot: saved.guardianFamily);
     _guardianFamily.expire(_previewNow);
     _guardianTabs = ZyraGuardianTabsState(saved.guardianTabs);
+    _guardianJourneyTitleReceipts.addAll(saved.guardianJourneyTitleReceipts);
     _myZyraConsumedFocusTokens.addAll(saved.myZyraConsumedFocusTokens);
     _circleReadMessageKeys.addAll(saved.circleReadMessageKeys);
     _circleTabSeenKeys.addAll(saved.circleTabSeenKeys);
@@ -2860,13 +3005,19 @@ class _ZyraOneJourneyConceptShellState
           if (entry.value.active)
             '${entry.key.$2}:${entry.key.$3}': entry.value.snapshot(),
       },
+      guardianJourneyTitleReceipts: _guardianJourneyTitleReceipts,
       insideConversations: {
         for (final key in _insideEntered)
           if (identical(key.$1, _model) &&
-              !_guardianRole &&
+              (!_guardianRole || _guardianInsideAdmitted(key.$2)) &&
               _model.attemptRevisionFor(key.$2) == key.$3)
             '${key.$2}:${key.$3}': ZyraInsideConversationSnapshot(
               entered: true,
+              authors: [
+                for (final m
+                    in _insideMessages[key] ?? const <ZyraInsideMessage>[])
+                  m.author,
+              ],
               seen: _insideSeen.contains(key),
               messages: [
                 for (final m
@@ -2996,6 +3147,15 @@ class _ZyraOneJourneyConceptShellState
 
   void _act(VoidCallback change, {bool preserveCircle = false}) {
     if (!_allowed) return;
+    _applyAdmittedChange(change, preserveCircle: preserveCircle);
+  }
+
+  // Callers first prove either the current host or its exact current sheet.
+  // Shared cleanup must also run for a sheet-owned navigation transition.
+  void _applyAdmittedChange(
+    VoidCallback change, {
+    bool preserveCircle = false,
+  }) {
     _guardianFamily.expire(_previewNow);
     _model.advanceTimeRules();
     _closeLocationFlow();
@@ -3007,6 +3167,21 @@ class _ZyraOneJourneyConceptShellState
       _hiddenProfileRestore = null;
       if (!preserveCircle) _pendingMainUnreadOnEntry = null;
       change();
+      if (!_guardianRole ||
+          !(_page == 'guardian' ||
+              (_pages.contains('guardian') &&
+                  (_page == 'guardian_compatibility' ||
+                      _page == 'guardian_compatibility_upgrade')))) {
+        _guardianOpenedScenes.clear();
+        _guardianEndedTarget = null;
+      } else {
+        _guardianOpenedScenes.removeWhere(
+          (key) =>
+              !identical(key.$1, _model) ||
+              key.$2 != _guardianJourneyId ||
+              key.$3 != _guardianJourneyAttemptRevision,
+        );
+      }
       _profilePrivacy.synchronizePlan(notify: false);
       if (wasMyZyra && !_activityRoot) _dismissWelcomeBack();
       if (_tab != 2 ||
@@ -3084,26 +3259,48 @@ class _ZyraOneJourneyConceptShellState
   }
 
   void _move(VoidCallback change, {bool preserveCircle = false}) {
-    _act(() {
-      _notice = null;
-      _expandedJourneyOptionsId = null;
-      _capacityRequest = null;
-      _capacityEndingId = null;
-      change();
-      if (_guardianRole ||
-          !(_pages.contains('compatibility') ||
-              _pages.contains('ended_compatibility'))) {
-        _compatibilityRoute = null;
-        _endedCompatibilityAttemptId = null;
-      }
-      if (!_guardianRole || !_pages.contains('guardian_compatibility')) {
-        _guardianCompatibilityTarget = null;
-      }
-      if (_guardianRole || !_pages.contains('timeline')) {
-        _timelinePreview = null;
-      }
-    }, preserveCircle: preserveCircle);
+    _act(() => _applyPageMove(change), preserveCircle: preserveCircle);
     if (_allowed && _scroll.hasClients) _scroll.jumpTo(0);
+  }
+
+  void _applyPageMove(VoidCallback change) {
+    _notice = null;
+    _expandedJourneyOptionsId = null;
+    _capacityRequest = null;
+    _capacityEndingId = null;
+    change();
+    if (_guardianRole ||
+        !(_pages.contains('compatibility') ||
+            _pages.contains('ended_compatibility'))) {
+      _compatibilityRoute = null;
+      _endedCompatibilityAttemptId = null;
+    }
+    if (!_guardianRole || !_pages.contains('guardian_compatibility')) {
+      _guardianCompatibilityTarget = null;
+    }
+    if (_guardianRole || !_pages.contains('timeline')) {
+      _timelinePreview = null;
+    }
+  }
+
+  // The ordinary _act guard stays closed under a modal. Only a live predicate
+  // supplied by this Guardian page's matched, current sheet can enter here.
+  void _moveFromGuardianOwnedSheet({
+    required bool Function() isCurrentSheet,
+    required bool Function() ownsTarget,
+    required VoidCallback change,
+  }) {
+    if (!isCurrentSheet() || !ownsTarget()) return;
+    _applyAdmittedChange(() {
+      if (isCurrentSheet() && ownsTarget()) _applyPageMove(change);
+    });
+    if (_scroll.hasClients) _scroll.jumpTo(0);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (_allowed) {
+        _mirrorDeveloperJourneys();
+        _publishCheckpoint();
+      }
+    });
   }
 
   void _tabTo(int index) {
@@ -3675,6 +3872,9 @@ class _ZyraOneJourneyConceptShellState
 
   @override
   void dispose() {
+    for (final inside in _guardianEndedScenes.values) {
+      inside.dispose();
+    }
     for (final inside in _insideJourneys.values) {
       inside.dispose();
     }
@@ -3785,6 +3985,7 @@ class _ZyraOneJourneyConceptShellState
           'guardian_ended',
           'guardian_connect',
           'guardian_introductions',
+          'guardian',
           'guardian_seeker',
           'guardian_private_chat',
           'guardian_introduce',
@@ -5221,6 +5422,8 @@ class _ZyraOneJourneyConceptShellState
             ? 'Family Review paused'
             : inside.reviewComplete
             ? '${ZyraInsideContent.nextStageName(inside.stage)} is next'
+            : _conceptLinkedSeeker.isMain
+            ? 'Family Review · continue or pause'
             : 'Family Review · ${inside.hoursLeft} hours left';
       }
       if (inside.isQuestionStage) {
@@ -8802,6 +9005,10 @@ class _ZyraOneJourneyConceptShellState
   }
 
   Widget _guardianCircle() {
+    final entryReference = _guardianInsideCircleReference;
+    final entryPastTopic = _guardianInsidePastTopic;
+    _guardianInsideCircleReference = null;
+    _guardianInsidePastTopic = null;
     final mainUnreadOnEntry = _pendingMainUnreadOnEntry;
     _pendingMainUnreadOnEntry = null;
     if (_guardianRole && !_conceptHassanLinked) return _unavailable();
@@ -9209,6 +9416,8 @@ class _ZyraOneJourneyConceptShellState
             previewData: data,
             previewSeekerAvatar: seekerAvatar,
             previewTopics: topicsPreview,
+            previewInitialCurrentReference: guardian ? entryReference : null,
+            previewInitialPastTopicId: guardian ? entryPastTopic : null,
             previewBubbleDesign: _circleBubbleDesign,
             previewForeground: foreground,
             previewVisibility: _circleVisibility,
@@ -9591,19 +9800,21 @@ class _ZyraOneJourneyConceptShellState
       _ => 0,
     };
     final origin = _pages.take(_pages.length - depth).toList();
-    if (archived) {
-      return _tab == 1 &&
-          _heldTitle == 'Ended Journeys' &&
-          origin.length == 1 &&
-          origin.single == 'held_action';
-    }
-    return switch ((_tab, origin)) {
+    final sceneOrigin = switch ((_tab, origin)) {
       (1 || 2, ['guardian']) ||
       (3, ['guardian_seeker', 'guardian']) ||
       (3, ['guardian_seeker', 'guardian_circle', 'guardian']) ||
       (_, ['guardian_circle', 'guardian']) => true,
       _ => false,
     };
+    if (archived) {
+      return sceneOrigin ||
+          (_tab == 1 &&
+              _heldTitle == 'Ended Journeys' &&
+              origin.length == 1 &&
+              origin.single == 'held_action');
+    }
+    return sceneOrigin;
   }
 
   bool _canReadGuardianCompatibility(
@@ -9623,13 +9834,20 @@ class _ZyraOneJourneyConceptShellState
     if (archiveId != null) {
       final attempt = _endedAttempt(id, archiveId);
       return attempt != null &&
-          _guardianCanSeePastSummary(attempt, retainedLegal: retainedLegal) &&
+          ((_guardianEndedTarget == (_model, id, attempt.id) &&
+                  _guardianEndedAdmitted(attempt, retainedReader: true)) ||
+              (_heldTitle == 'Ended Journeys' &&
+                  _guardianCanSeePastSummary(
+                    attempt,
+                    retainedLegal: retainedLegal,
+                  ))) &&
           attempt.hasRecordedEnd(_previewNow) &&
           attempt.progress.compatibilityConsent &&
           attempt.progress.peerCompatibilityConsent;
     }
     return id == _guardianJourneyId &&
         target.activeRevision == _guardianJourneyAttemptRevision &&
+        _guardianInsideAdmitted(id, retainedReader: retainedLegal) &&
         _model.hasGuardianViewForAttempt(
           'draft-guardian-hassan',
           id,
@@ -9651,27 +9869,6 @@ class _ZyraOneJourneyConceptShellState
       !_model.isEndedAttemptRemoved(attempt.id) &&
       _conceptGuardianHistory['draft-guardian-hassan'] == true &&
       attempt.guardiansWithView.contains('draft-guardian-hassan');
-
-  Widget _guardianCompatibilityRow(_GuardianCompatibilityTarget target) {
-    final fresh = _accountFreshGuard();
-    final tier = _guardianMembership;
-    final archiveId = target.archiveId;
-    return ZyraGuardianCompatibilityRow(
-      rowKey: ValueKey(
-        archiveId == null
-            ? 'draft_guardian_compatibility_${target.subjectId}'
-            : 'draft_guardian_past_compatibility_${target.subjectId}_$archiveId',
-      ),
-      canAct: () =>
-          fresh() &&
-          _guardianMembership == tier &&
-          _canReadGuardianCompatibility(target),
-      onTap: () => _move(() {
-        _guardianCompatibilityTarget = target;
-        _pages.add('guardian_compatibility');
-      }),
-    );
-  }
 
   Widget _guardianCompatibilityReader() {
     final target = _guardianCompatibilityTarget;
@@ -9743,60 +9940,248 @@ class _ZyraOneJourneyConceptShellState
     );
   }
 
-  Widget _guardianDetail() => _guardianPermittedJourney();
+  bool _guardianInsideAdmitted(String id, {bool retainedReader = false}) =>
+      mounted &&
+      (retainedReader
+          ? (widget.canActInOwnedDialog?.call() ?? _allowed)
+          : _allowed) &&
+      _fixtureAccount ==
+          (ZyraAccountState.userId, ZyraAccountState.generation) &&
+      _guardianRole &&
+      _guardianTabs.main &&
+      _conceptHassanLinked &&
+      _hasGuardianCompatibilityPlan &&
+      !_signupUnverified &&
+      !_signupIncomplete &&
+      _model.stateFor(id) == DraftJourneyState.active &&
+      !_model.isBlocked(id) &&
+      !_model.hasDeparted(id) &&
+      _model.hasGuardianViewForAttempt(
+        'draft-guardian-hassan',
+        id,
+        _model.attemptRevisionFor(id),
+        isMain: _conceptLinkedSeeker.isMain,
+      );
 
-  Widget _guardianPermittedJourney() {
-    final journey = _conceptGuardianJourney;
+  void _projectGuardianInsideReview(String id, ZyraJourneyInsideState inside) {
+    if (id != 'draft-sara' ||
+        inside.stage != 4 ||
+        !inside.familyReviewStarted) {
+      return;
+    }
+    final next = inside.familyPaused
+        ? ZyraGuardianReview.paused
+        : inside.ownFamilyReviewed
+        ? ZyraGuardianReview.continued
+        : ZyraGuardianReview.open;
+    if (_guardianTabs.review != next) _guardianTabs.reviewRevision++;
+    _guardianTabs.review = next;
+    _guardianTabs.hours = inside.hoursLeft;
+  }
+
+  Widget _guardianDetail() {
+    final id = _guardianJourneyId;
+    final person = draftProfiles.where((p) => p.id == id).firstOrNull;
+    if (person != null &&
+        _model.stateFor(person.id) == DraftJourneyState.ended) {
+      final ended = _model.currentEndedAttemptFor(person.id);
+      if (ended != null &&
+          _guardianEndedAdmitted(ended, retainedReader: true)) {
+        _guardianEndedTarget = (_model, person.id, ended.id);
+        return _guardianEndedInside();
+      }
+      return _unavailable();
+    }
+
+    if (person == null ||
+        !_guardianInsideAdmitted(person.id, retainedReader: true) ||
+        _guardianJourneyAttemptRevision !=
+            _model.attemptRevisionFor(person.id)) {
+      return _unavailable();
+    }
+    _guardianOpenedScenes.add(_insideKey(person.id));
+    final inside = _insideFor(person);
+    final key = _insideKey(person.id);
+    final fresh = _accountFreshGuard();
+    final ownedFresh = _legalRetainedGuard();
+    final route = _routeStamp;
+    final tier = _guardianMembership;
+    final main = _conceptLinkedSeeker.isMain;
+    final access = _conceptAccessFor('draft-guardian-hassan', person.id);
+    bool same({bool reader = false}) =>
+        mounted &&
+        identical(key.$1, _model) &&
+        _guardianJourneyId == person.id &&
+        _guardianJourneyAttemptRevision == key.$3 &&
+        _model.attemptRevisionFor(person.id) == key.$3 &&
+        _page == 'guardian' &&
+        _routeStamp == route &&
+        _guardianMembership == tier &&
+        _conceptLinkedSeeker.isMain == main &&
+        _guardianInsideAdmitted(person.id, retainedReader: reader);
+    bool current() =>
+        fresh() && same() && (ModalRoute.of(context)?.isCurrent ?? true);
+    void changed() {
+      if (current()) {
+        _act(() => _projectGuardianInsideReview(person.id, inside));
+      }
+    }
+
+    final guardians = _conceptGuardianPeople;
     final _GuardianCompatibilityTarget compatibility = (
-      subjectId: _guardianJourneyId ?? '',
-      activeRevision: _guardianJourneyAttemptRevision,
+      subjectId: person.id,
+      activeRevision: key.$3,
       archiveId: null,
     );
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        _mainHeading('Journey'),
-        if (_permittedGuardianJourneys.length > 1) ...[
-          const SizedBox(height: 14),
-          _guardianJourneySelector(),
-        ],
-        const SizedBox(height: 20),
-        if (_conceptHassanLinked)
-          GuardianDashboardProfileCard(
-            person: _conceptLinkedSeeker,
-            profile: _conceptLinkedSeekerProfile,
-            avatarAlignment: _ownSeekerAvatarAlignment,
-            onViewProfile: _bound(() => _open('guardian_linked_profile')),
-          ),
-        const SizedBox(height: 20),
-        if (journey == null)
-          const ZyraEmptyState(
-            icon: Icons.route_outlined,
-            message: 'No current Journey',
-          )
-        else
-          _card([
-            _title('Adam & ${journey.partner.firstName}'),
-            _body(
-              _model.stageFor(journey.partner.id)?.label ?? _guardianTabs.stage,
-              small: true,
-            ),
-            if (journey.isJourneyLocked)
-              _body(
-                'The Journey is waiting for a shared decision.',
-                small: true,
-              ),
-            if (!_model.ownMainGuardianPresent)
-              _body(
-                'A Main Guardian is needed before the Journey can continue.',
-              ),
-          ]),
-        if (journey?.partner.id == compatibility.subjectId &&
-            _canReadGuardianCompatibility(compatibility)) ...[
-          const SizedBox(height: ZyraPreviewSpacing.cardToCard),
-          _guardianCompatibilityRow(compatibility),
-        ],
+    final titleReceipt = _guardianJourneyTitleReceipt(person.id, key.$3);
+    _insideEntered.add(key);
+    final messages = _insideMessages.putIfAbsent(
+      key,
+      () => [
+        const ZyraInsideMessage(
+          text:
+              'Assalaamu alaikum, Sara. I am really glad our families feel good about this.',
+          mine: false,
+          author: 'Adam',
+          time: '9:12 PM',
+        ),
+        const ZyraInsideMessage(
+          text: 'Wa alaikum assalaam. I am glad we got here.',
+          mine: false,
+          author: 'Sara',
+          time: '9:14 PM',
+        ),
+        const ZyraInsideMessage(
+          text: 'Would your parents like to meet mine one evening this month?',
+          mine: false,
+          author: 'Adam',
+          time: '9:15 PM',
+        ),
       ],
+    );
+    return ZyraOneJourneyInsidePage(
+      key: ValueKey(('guardian-inside', person.id, key.$3)),
+      state: inside,
+      guardian: true,
+      guardianMain: main,
+      guardianBasic: tier == 'Guardian Basic',
+      guardianChat: tier == 'Guardian One' && access.chat,
+      guardianOwnMainAuthor: true,
+      guardianScoreAvailable: _model.compatibilityRevealed(person.id),
+      guardianCompatibilityActionKey:
+          'draft_guardian_compatibility_${person.id}',
+      showTitle:
+          _guardianJourneyTitleReceiptsReady &&
+          current() &&
+          !_guardianJourneyTitleReceipts.contains(titleReceipt),
+      onTitlePresented: () {
+        if (current()) _recordGuardianJourneyTitle(titleReceipt);
+      },
+      canInteract: current,
+      canPresentOwnedSheet: () => same(reader: true),
+      onChanged: changed,
+      onLeave: () {
+        if (current()) _back();
+      },
+      onOptions: () {},
+      onCompatibility: () {
+        if (!current() || !_canReadGuardianCompatibility(compatibility)) {
+          return;
+        }
+        _move(() {
+          _guardianCompatibilityTarget = compatibility;
+          _pages.add('guardian_compatibility');
+        });
+      },
+      onCompatibilityFromSheet: (isCurrentSheet) => _moveFromGuardianOwnedSheet(
+        isCurrentSheet: isCurrentSheet,
+        ownsTarget: () =>
+            ownedFresh() &&
+            same(reader: true) &&
+            _canReadGuardianCompatibility(compatibility, retainedLegal: true),
+        change: () {
+          _guardianCompatibilityTarget = compatibility;
+          _pages.add('guardian_compatibility');
+        },
+      ),
+      onBio: () {},
+      onMakeMain: () {},
+      onInvite: () {},
+      onCircle: () {
+        if (current()) {
+          _guardianInsideCircleReference = person.id;
+          _open('guardian_circle');
+        }
+      },
+      onCircleFromSheet: (isCurrentSheet) => _moveFromGuardianOwnedSheet(
+        isCurrentSheet: isCurrentSheet,
+        ownsTarget: () => ownedFresh() && same(reader: true),
+        change: () {
+          _guardianInsideCircleReference = person.id;
+          _pages.add('guardian_circle');
+        },
+      ),
+      ownPhoto: zyraGuardianJourneyPhoto(
+        allowed: same(reader: true),
+        blocked: _model.isBlocked(person.id),
+        preparedPhoto: _ownSeekerPhoto,
+      ),
+      ownPhotoSource: same(reader: true) ? _ownSeekerPhoto : null,
+      ownPhotoAlignment: _ownSeekerAvatarAlignment,
+      peerPhoto: _preparedGuardianJourneyPhoto(person),
+      ownOne: _seekerMembership == 'Seeker One',
+      peerOne: person.seekerOne,
+      ownMainName:
+          guardians.where((g) => g.isMain).firstOrNull?.firstName ?? 'Hassan',
+      peerMainName: 'Y. ${person.surname}',
+      ownGuardians: [
+        for (final g in guardians)
+          ZyraInsideGuardian(
+            name: g.firstName,
+            relationship: g.relationshipLabel ?? 'Guardian',
+            isMain: g.isMain,
+            viewer: g.id == 'draft-guardian-hassan',
+            canRead: g.isMain || _conceptAccessFor(g.id, person.id).view,
+          ),
+      ],
+      peerGuardians: [
+        for (final g in [('Y.', 'Father'), ('K.', 'Mother'), ('O.', 'Brother')])
+          ZyraInsideGuardian(
+            name: '${g.$1} ${person.surname}',
+            relationship: g.$2,
+            isMain: g.$1 == 'Y.',
+          ),
+      ],
+      compatibilityScore: ZyraDraftCompatibilityPreview(
+        person.id,
+        balance: 0,
+      ).overallScore,
+      messages: _insideMessageProjection(
+        key,
+        guardian: true,
+        peerName: person.firstName,
+      ),
+      onSend: (text) {
+        if (!current() ||
+            inside.onHold ||
+            inside.stage != 8 ||
+            !_model.conversationOpen(person.id) ||
+            _guardianMembership != 'Guardian One' ||
+            !_conceptAccessFor('draft-guardian-hassan', person.id).chat ||
+            text.trim().isEmpty) {
+          return;
+        }
+        _act(
+          () => messages.add(
+            ZyraInsideMessage(
+              text: text,
+              mine: true,
+              author: 'Hassan',
+              time: TimeOfDay.fromDateTime(_previewNow).format(context),
+            ),
+          ),
+        );
+      },
     );
   }
 
@@ -10010,44 +10395,6 @@ class _ZyraOneJourneyConceptShellState
     );
   }
 
-  Widget _guardianJourneySelector() {
-    final people = _permittedGuardianJourneys;
-    final selected = people.indexWhere((p) => p.id == _guardianFocus?.id);
-    final callbacks = [
-      for (final p in people)
-        _bound(() => _move(() => _selectGuardianJourney(p.id))),
-    ];
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(
-          'JOURNEY WITH',
-          style: ZyraText.chapterLabel(color: ZyraColors.ink(.54)),
-        ),
-        const SizedBox(height: 5),
-        TweenAnimationBuilder<double>(
-          tween: Tween(end: selected < 0 ? 0.0 : selected.toDouble()),
-          duration: MediaQuery.disableAnimationsOf(context)
-              ? Duration.zero
-              : ZyraSegmentedMotion.selectionDuration,
-          curve: ZyraSegmentedMotion.selectionCurve,
-          builder: (context, position, _) => ZyraSegmentedToggle(
-            labels: people.map((p) => p.firstName).toList(),
-            labelSize: 13,
-            position: position,
-            segmentKeys: [
-              for (final p in people)
-                ValueKey('concept_guardian_journey_${p.id}'),
-            ],
-            onChanged: (i) {
-              if (i >= 0 && i < callbacks.length) callbacks[i]();
-            },
-          ),
-        ),
-      ],
-    );
-  }
-
   List<DraftProfile> _guardianJourneyRequests(DraftJourneyState state) {
     if (!_conceptHassanLinked || !_conceptLinkedSeeker.isMain) return const [];
     if (_hasDeveloperPreview) {
@@ -10118,6 +10465,51 @@ class _ZyraOneJourneyConceptShellState
     }
   }
 
+  List<ZyraFocusItem> _guardianSalamBackFocus(bool Function() fresh) => [
+    for (final person in _guardianJourneys)
+      if (_guardianInsideAdmitted(person.id) &&
+          _model.stageFor(person.id)?.order == 3)
+        ..._guardianSalamBackItem(person, fresh),
+  ];
+
+  List<ZyraFocusItem> _guardianSalamBackItem(
+    DraftProfile person,
+    bool Function() fresh,
+  ) {
+    final key = _insideKey(person.id);
+    final inside = _insideFor(person);
+    if (inside.stage != 3 ||
+        inside.hoursLeft == 0 ||
+        inside.guardianSalamBackSent) {
+      return const [];
+    }
+    return [
+      ZyraFocusItem(
+        id: 'guardian-salam-${person.id}-${key.$3}',
+        icon: Icons.mail_outline,
+        title: '${person.firstName} sent Salam to your family',
+        detail:
+            'Adam and ${person.firstName} have reached Meet the Guardians. You can send Salam back in the next 48 hours, if you wish.',
+        actionLabel: 'Send Salam back',
+        actionKey: 'guardian_salam_back_${person.id}',
+        onAction: () {
+          if (!fresh() ||
+              _tab != 2 ||
+              _page != null ||
+              !identical(key.$1, _model) ||
+              _model.attemptRevisionFor(person.id) != key.$3 ||
+              _model.stageFor(person.id)?.order != 3 ||
+              !_guardianInsideAdmitted(person.id)) {
+            return;
+          }
+          if (inside.sendSalamBack()) {
+            _act(() => _notice = 'Salam sent to ${person.firstName}.');
+          }
+        },
+      ),
+    ];
+  }
+
   Widget _guardianTabsView(String page) {
     _guardianFamily.expire(_previewNow);
     final offer = _pendingGuardianFamilyOffer;
@@ -10163,6 +10555,18 @@ class _ZyraOneJourneyConceptShellState
     return ZyraGuardianTabsPresentation(
       state: _guardianTabs,
       page: page,
+      salamBackFocus: page == 'my_zyra'
+          ? _guardianSalamBackFocus(fresh)
+          : const [],
+      adamJourneyStage:
+          current != null &&
+              _model.stageFor(current.id)?.order == 3 &&
+              _guardianInsideAdmitted(current.id)
+          ? 'Meet the Guardians'
+          : null,
+      familyReviewVisible:
+          _model.stateFor('draft-sara') != DraftJourneyState.active ||
+          _model.stageFor('draft-sara')?.order == 4,
       pastSummariesShared: _guardianSelectedHistoryAccess,
       circleUnreadFor: (index) =>
           fresh() &&
@@ -10267,35 +10671,105 @@ class _ZyraOneJourneyConceptShellState
 
   ZyraGuardianJourneyCard _guardianTabJourneyCard(DraftProfile person) {
     final stage = _model.stageFor(person.id);
+    final shared = _model.hasGuardianViewForAttempt(
+      'draft-guardian-hassan',
+      person.id,
+      _model.attemptRevisionFor(person.id),
+      isMain: _conceptLinkedSeeker.isMain,
+    );
+    final inside = shared
+        ? _existingInside(person.id) ??
+              (_guardianReviewSample ? _insideFor(person) : null)
+        : null;
     final chat =
         _guardianMembership == 'Guardian One' &&
         _conceptAccessFor('draft-guardian-hassan', person.id).chat;
-    final role = _conceptLinkedSeeker.isMain
-        ? 'Main Guardian'
-        : 'Additional Guardian';
+    final role = _conceptLinkedSeeker.isMain ? 'Main Guardian' : 'Guardian';
     return ZyraGuardianJourneyCard(
       id: person.id,
       title: 'Adam & ${person.firstName}',
       details:
           '${person.firstName} ${person.surname} · ${person.age} · ${person.city} · You: $role · ${chat ? 'View and Chat' : 'View only'}',
-      stageLine: person.id == 'draft-sara'
-          ? _guardianTabs.stageLine
-          : 'Stage ${stage?.order ?? 1} of 8 · ${stage?.label ?? _stateLabel(_model.stateFor(person.id)!)}',
+      stageLine: !shared
+          ? 'Stage 0 of 8 · SHARED WITH ADAM’S MAIN GUARDIAN'
+          : 'Stage ${stage?.order ?? 1} of 8 · ${inside?.familyReviewStarted == true && !inside!.reviewComplete
+                ? inside.familyPaused
+                      ? 'Paused by family'
+                      : 'Family Review'
+                : stage?.label ?? _stateLabel(_model.stateFor(person.id)!)}',
       photo: _preparedGuardianJourneyPhoto(person),
       fullName: '${person.firstName} ${person.surname}, ${person.age}',
       location: person.city,
-      accessLabel: '$role · ${chat ? 'View and Chat' : 'View only'}',
+      accessLabel: !shared
+          ? 'Guardian · Not shared'
+          : '$role · ${chat ? 'View and Chat' : 'View only'}',
       seekerOne: person.seekerOne,
       unavailable: _model.isBlocked(person.id),
-      nextStep: person.id == 'draft-sara'
-          ? switch (_guardianTabs.review) {
-              ZyraGuardianReview.open =>
-                'Family Review · ${_guardianTabs.hours} hours left',
-              ZyraGuardianReview.paused => 'Paused by the family',
-              ZyraGuardianReview.continued => 'Building a Life questions',
-            }
-          : _journeyNextStep(person),
+      shared: shared,
+      nextStep: !shared
+          ? 'Adam has not shared this Journey with you'
+          : _guardianInsideNext(person, inside),
     );
+  }
+
+  String _guardianInsideNext(
+    DraftProfile person,
+    ZyraJourneyInsideState? inside,
+  ) {
+    final n = person.firstName;
+    final stage = inside?.stage ?? _model.stageFor(person.id)?.order ?? 1;
+    if (stage == 1) {
+      return inside?.stageReady == true
+          ? 'Compatibility is next'
+          : (inside?.sentSalam ?? _model.hasSentSalam(person.id))
+          ? 'Waiting for $n’s Salam'
+          : 'Adam and $n send Salam';
+    }
+    if (stage == 2) {
+      if (inside?.bio ?? _model.isBioStepOpen(person.id)) {
+        return inside?.bioShared == true && inside?.peerBioShared == true
+            ? 'Meet the Guardians is next'
+            : 'Adam and $n share their Bios';
+      }
+      return _model.compatibilityRevealed(person.id)
+          ? 'Compatibility revealed'
+          : (inside?.compatibilityChosen ??
+                _model.hasChosenCompatibilityReveal(person.id))
+          ? 'Waiting for $n'
+          : 'Adam and $n choose to reveal';
+    }
+    if (stage == 3) {
+      return inside?.guardianExchangeComplete == true
+          ? 'Faith & Values is next'
+          : inside?.guardianSalamBackSent == true
+          ? 'Your Salam is with $n'
+          : '$n sent Salam · reply if you wish';
+    }
+    if (stage == 8) {
+      return _guardianMembership == 'Guardian One' &&
+              _conceptAccessFor('draft-guardian-hassan', person.id).chat
+          ? 'Read and write in the conversation'
+          : 'Read the conversation';
+    }
+    if (inside?.familyReviewStarted == true) {
+      return inside!.familyPaused
+          ? 'Paused by the family'
+          : inside.reviewComplete
+          ? '${ZyraInsideContent.nextStageName(stage)} is next'
+          : 'Family Review · ${inside.hoursLeft} hours left';
+    }
+    if (stage == 7 &&
+        inside?.answersOpened != true &&
+        inside?.ownMainSealed != true) {
+      return _conceptLinkedSeeker.isMain
+          ? 'Answer $n’s 4 questions'
+          : 'Hassan is answering';
+    }
+    return inside?.answersOpened == true
+        ? 'Answers open · read them'
+        : inside?.ownSealed == true || inside?.ownMainSealed == true
+        ? 'Waiting for $n'
+        : 'Adam and $n are answering';
   }
 
   ImageProvider? _preparedGuardianJourneyPhoto(DraftProfile person) {
@@ -10470,6 +10944,7 @@ class _ZyraOneJourneyConceptShellState
         opening ? 'journey_open_'.length : 'journey_select_'.length,
       );
       if (!_guardianTabJourneyPeople.any((p) => p.id == id)) return;
+      if (opening && !_guardianInsideAdmitted(id)) return;
       if (!opening) {
         _act(() => _selectGuardianJourney(id));
       } else {
@@ -10552,6 +11027,20 @@ class _ZyraOneJourneyConceptShellState
       return;
     }
     if (action == 'continue' || action == 'pause' || action == 'reopen') {
+      final sara = draftProfiles.firstWhere((p) => p.id == 'draft-sara');
+      if (_guardianInsideAdmitted(sara.id) &&
+          _model.stageFor(sara.id)?.order == 4) {
+        final inside = _insideFor(sara);
+        final changed = action == 'reopen'
+            ? inside.reopenFamilyReview()
+            : inside.applyFamilyReviewChoice(
+                ownFamily: true,
+                pause: action == 'pause',
+              );
+        if (changed) _act(() => _projectGuardianInsideReview(sara.id, inside));
+        return;
+      }
+
       if (!_conceptHassanLinked || !_conceptLinkedSeeker.isMain) return;
       if (action == 'reopen'
           ? state.review != ZyraGuardianReview.paused
@@ -11097,6 +11586,199 @@ class _ZyraOneJourneyConceptShellState
             cardId: 'guardian_past_${entry.id}',
           ),
     ];
+  }
+
+  // Only a still-admitted scene that was open while this exact attempt was
+  // active can show its ending. A shared history summary never grants this.
+  bool _guardianEndedAdmitted(
+    DraftEndedJourneyAttempt attempt, {
+    bool retainedReader = false,
+  }) =>
+      mounted &&
+      (retainedReader
+          ? (widget.canActInOwnedDialog?.call() ?? _allowed)
+          : _allowed) &&
+      _fixtureAccount ==
+          (ZyraAccountState.userId, ZyraAccountState.generation) &&
+      _guardianRole &&
+      _guardianTabs.main &&
+      (_page == 'guardian' ||
+          (retainedReader &&
+              _guardianCompatibilityOrigin(archived: true) &&
+              (_page == 'guardian_compatibility' ||
+                  _page == 'guardian_compatibility_upgrade'))) &&
+      _conceptHassanLinked &&
+      _hasGuardianCompatibilityPlan &&
+      !_signupUnverified &&
+      !_signupIncomplete &&
+      _guardianJourneyId == attempt.profileId &&
+      _guardianJourneyAttemptRevision ==
+          _model.attemptRevisionFor(attempt.profileId) &&
+      _guardianOpenedScenes.contains(_insideKey(attempt.profileId)) &&
+      attempt.guardiansWithView.contains('draft-guardian-hassan') &&
+      !_model.isBlocked(attempt.profileId) &&
+      !_model.hasDeparted(attempt.profileId) &&
+      _model.stateFor(attempt.profileId) == DraftJourneyState.ended &&
+      _model.currentEndedAttemptFor(attempt.profileId)?.id == attempt.id &&
+      _model.canSeeEndedAttempt(attempt) &&
+      attempt.startedAt != null &&
+      attempt.hasRecordedEnd(_previewNow);
+
+  Widget _guardianEndedInside() {
+    final target = _guardianEndedTarget;
+    if (target == null ||
+        !identical(target.$1, _model) ||
+        _page != 'guardian') {
+      return _unavailable();
+    }
+    final attempt = _model
+        .endedAttemptsFor(target.$2)
+        .where((entry) => entry.id == target.$3)
+        .firstOrNull;
+    if (attempt == null ||
+        !_guardianEndedAdmitted(attempt, retainedReader: true)) {
+      return _unavailable();
+    }
+    final person = draftProfiles.firstWhere((p) => p.id == attempt.profileId);
+    final row = ZyraGuardianEndedRow(
+      id: attempt.id,
+      seekerId: 'draft-self',
+      seekerName: 'Adam',
+      otherFirstName: person.firstName,
+      startedAt: attempt.startedAt,
+      endedAt: attempt.endedAt!,
+    );
+    final stage = ZyraJourneyStages.all[attempt.progress.stageIndex];
+    final fresh = _accountFreshGuard();
+    final ownedFresh = _legalRetainedGuard();
+    final route = _routeStamp;
+    final main = _conceptLinkedSeeker.isMain;
+    final tier = _guardianMembership;
+    final _GuardianCompatibilityTarget compatibility = (
+      subjectId: person.id,
+      activeRevision: null,
+      archiveId: attempt.id,
+    );
+    bool same({bool reader = false}) =>
+        mounted &&
+        identical(target.$1, _model) &&
+        _guardianEndedTarget == target &&
+        _page == 'guardian' &&
+        _routeStamp == route &&
+        _conceptLinkedSeeker.isMain == main &&
+        _guardianMembership == tier &&
+        _guardianEndedAdmitted(attempt, retainedReader: reader);
+    bool current() =>
+        fresh() && same() && (ModalRoute.of(context)?.isCurrent ?? true);
+    final inside = _guardianEndedScenes.putIfAbsent(
+      target,
+      () => ZyraJourneyInsideState(
+        peerId: person.id,
+        peerName: person.firstName,
+        initialStage: stage.order,
+        readOnly: true,
+        canAct: () =>
+            mounted &&
+            identical(target.$1, _model) &&
+            _guardianEndedTarget == target &&
+            _page == 'guardian' &&
+            _guardianEndedAdmitted(attempt),
+        // An ended Journey has no progress hold or mutable Guardian decision.
+        hasOwnMainGuardian: () => true,
+        hasPeerMainGuardian: () => true,
+        role: () => ZyraJourneyInsideRole.additionalGuardian,
+      ),
+    );
+    return ZyraOneJourneyInsidePage(
+      key: ValueKey(('guardian-ended-inside', attempt.id)),
+      state: inside,
+      guardian: true,
+      guardianMain: main,
+      guardianBasic: tier == 'Guardian Basic',
+      guardianChat: false,
+      guardianOwnMainAuthor: true,
+      guardianScoreAvailable:
+          attempt.progress.compatibilityConsent &&
+          attempt.progress.peerCompatibilityConsent,
+      guardianCompatibilityActionKey:
+          'draft_guardian_past_compatibility_${person.id}_${attempt.id}',
+      canInteract: current,
+      canPresentOwnedSheet: () => same(reader: true),
+      onLeave: () {
+        if (current()) {
+          _guardianEndedTarget = null;
+          _tabTo(1);
+        }
+      },
+      onCircle: () {
+        final topic = attempt.circleChatId;
+        if (current() &&
+            topic != null &&
+            _circlePastTopics(true).containsKey(topic)) {
+          _guardianInsidePastTopic = topic;
+          _open('guardian_circle');
+        }
+      },
+      onCircleFromSheet: (isCurrentSheet) => _moveFromGuardianOwnedSheet(
+        isCurrentSheet: isCurrentSheet,
+        ownsTarget: () =>
+            ownedFresh() &&
+            same(reader: true) &&
+            attempt.circleChatId != null &&
+            _circlePastTopics(true).containsKey(attempt.circleChatId),
+        change: () {
+          _guardianInsidePastTopic = attempt.circleChatId;
+          _pages.add('guardian_circle');
+        },
+      ),
+      onOptions: () {},
+      onCompatibility: () {
+        if (!current() || !_canReadGuardianCompatibility(compatibility)) {
+          return;
+        }
+        _move(() {
+          _guardianCompatibilityTarget = compatibility;
+          _pages.add('guardian_compatibility');
+        });
+      },
+      onCompatibilityFromSheet: (isCurrentSheet) => _moveFromGuardianOwnedSheet(
+        isCurrentSheet: isCurrentSheet,
+        ownsTarget: () =>
+            ownedFresh() &&
+            same(reader: true) &&
+            _canReadGuardianCompatibility(compatibility, retainedLegal: true),
+        change: () {
+          _guardianCompatibilityTarget = compatibility;
+          _pages.add('guardian_compatibility');
+        },
+      ),
+      onBio: () {},
+      onMakeMain: () {},
+      onInvite: () {},
+      onChanged: () {},
+      onSend: (_) {},
+      ownPhoto: zyraGuardianJourneyPhoto(
+        allowed: same(reader: true),
+        blocked: _model.isBlocked(person.id),
+        preparedPhoto: _ownSeekerPhoto,
+      ),
+      ownPhotoSource: same(reader: true) ? _ownSeekerPhoto : null,
+      ownPhotoAlignment: _ownSeekerAvatarAlignment,
+      peerPhoto: _preparedGuardianJourneyPhoto(person),
+      ownOne: _seekerMembership == 'Seeker One',
+      peerOne: person.seekerOne,
+      endedSummary: (
+        endedBy: attempt.peerEnded ? person.firstName : 'Adam',
+        reason: switch (attempt.reason) {
+          DraftJourneyEndReason.notRightMatch => 'Not the right match',
+          DraftJourneyEndReason.safetyConcern ||
+          DraftJourneyEndReason.preferNotToSay => 'Prefer not to say',
+        },
+        dates: row.dates,
+        stage: stage.order,
+        stageName: stage.label,
+      ),
+    );
   }
 
   Widget _guardianEndedHistory() {

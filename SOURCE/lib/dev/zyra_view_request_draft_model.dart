@@ -297,6 +297,9 @@ ViewRequestDraftProgressSnapshot _progressValue(_DraftJourneyProgress value) =>
       peerStageContinue: value.peerStageContinue,
     );
 
+// Bounded preview-only end metadata. It is never a server reason or live event.
+enum DraftJourneyEndReason { notRightMatch, safetyConcern, preferNotToSay }
+
 /// Immutable, fictional attempt history. It contains no paid entitlement,
 /// live Guardian permission, answers or authority. A fresh attempt never adopts these
 /// progress values as its current consent. Legacy missing dates stay missing.
@@ -309,6 +312,8 @@ final class DraftEndedJourneyAttempt {
     required this.endedAt,
     required this.progress,
     required this.guardiansWithView,
+    this.reason = DraftJourneyEndReason.preferNotToSay,
+    this.peerEnded = false,
   });
 
   final String id, profileId;
@@ -316,6 +321,8 @@ final class DraftEndedJourneyAttempt {
   final DateTime? startedAt, endedAt;
   final ViewRequestDraftProgressSnapshot progress;
   final Set<String> guardiansWithView;
+  final DraftJourneyEndReason reason;
+  final bool peerEnded;
 
   bool hasRecordedEnd(DateTime now) {
     final end = endedAt;
@@ -1244,6 +1251,8 @@ class ViewRequestDraftModel {
     String id, {
     required DateTime? endedAt,
     String? mainGuardianId,
+    DraftJourneyEndReason reason = DraftJourneyEndReason.preferNotToSay,
+    bool peerEnded = false,
   }) {
     final progress = _progress[id];
     if (progress == null || _currentEndedAttemptIds.containsKey(id)) return;
@@ -1257,6 +1266,8 @@ class ViewRequestDraftModel {
         circleChatId: circleChatIdFor(id),
         startedAt: _journeyStartedAt[id],
         endedAt: end,
+        reason: reason,
+        peerEnded: peerEnded,
         progress: _progressValue(progress),
         guardiansWithView: Set.unmodifiable([
           for (final guardian in draftGuardians)
@@ -2336,7 +2347,12 @@ class ViewRequestDraftModel {
     };
   }
 
-  bool end(String id, {String? mainGuardianId}) {
+  bool end(
+    String id, {
+    String? mainGuardianId,
+    DraftJourneyEndReason reason = DraftJourneyEndReason.preferNotToSay,
+    bool peerEnded = false,
+  }) {
     final state = _states[id];
     if (state == null ||
         state == DraftJourneyState.received ||
@@ -2345,7 +2361,13 @@ class ViewRequestDraftModel {
         state == DraftJourneyState.ended) {
       return false;
     }
-    _recordEndedAttempt(id, endedAt: _clock(), mainGuardianId: mainGuardianId);
+    _recordEndedAttempt(
+      id,
+      endedAt: _clock(),
+      mainGuardianId: mainGuardianId,
+      reason: reason,
+      peerEnded: peerEnded,
+    );
     _guardianViewAttempts.removeWhere(
       (grant) => grant.$2 == _attemptRevisions[id],
     );

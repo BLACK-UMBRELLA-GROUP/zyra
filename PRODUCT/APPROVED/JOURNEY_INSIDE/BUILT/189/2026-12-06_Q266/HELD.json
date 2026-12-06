@@ -1,0 +1,12 @@
+{
+  "current_source": "SOURCE_FILES.json; working localPASS awaiting publication, not held",
+  "historical_only": true,
+  "preserved": [
+    "SOURCE/build/held/LINE189/2026-12-04_Q266",
+    "SOURCE/build/held/LINE189/2026-12-06_Q266_Q267",
+    "SOURCE/build/held/LINE189/2026-12-06_Q266_Q267_FINAL"
+  ],
+  "previous_seal_digest": "28adbe84c17bf3823a3ac8c089413aa06cc32b36d8d5bf369d147be6909485e7",
+  "previous_final_manifest": "847a74f4d57535f8040e5045045b5d1708edfc034ff12c5ef5bc3c756a607416",
+  "status": "Historical failed/pre-fix seals preserved; not the current successful source identity."
+}

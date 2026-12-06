@@ -1,0 +1,4481 @@
+{
+  "review": "Independent Q266 native screenshot review",
+  "scope": "All 28 native-reference/exact-build pairs and all 115 genuine captures have visual review coverage. The seven changed gj28 frames and one changed pair were inspected again after the successful local run; reviews were reused only for 108 byte-identical frames and 27 byte-identical native pairs. All 115 current audit JSON outputs were checked programmatically.",
+  "final_publication_digest_21_paths": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
+  "capture_test_sha256": "8e5205c93c452b0f1a06880576e85e7bb719ddfeddf818a98b7337bfba49f2f9",
+  "source_identity_basis": {
+    "frozen_manifest": "/Users/shakeelahmad/Documents/Codex/2026-12-06/zyra-line-189-q266-resume/work/FROZEN.json",
+    "manifest_sha256": "0740d62f99159fc9ddb3413eef607f593b609c606faf7aa40aea9eba01a261d0",
+    "publication_paths": 21,
+    "all_21_current_file_hashes_verified": true,
+    "evidence_manifest": "SOURCE_FILES.json",
+    "evidence_manifest_sha256": "0740d62f99159fc9ddb3413eef607f593b609c606faf7aa40aea9eba01a261d0",
+    "evidence_manifest_equals_frozen_manifest": true,
+    "local_status": "Successful local run at corrected admitted-only stage3 wording. The original 18 app/capture inputs were unchanged after that run; final publication scope adds two verified route/guard test fixture files and README. Exact-source hosted CI remains pending."
+  },
+  "review_refresh": {
+    "screens": {
+      "changed": [
+        {
+          "name": "gj28_my_zyra__salam_from_sara_375_cap.png",
+          "before_sha256": "627e6e695b243759a874d50a6d04f51f48299aea88d2830b343f37d07f4563e0",
+          "after_sha256": "45db91dd3220e830167dc8bd26a6ec1658689ee24019eb278cfca247337d8296"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_375_cap_scrolled.png",
+          "before_sha256": "9784f7c3048638fcb7d1889934142017591812c1f541ea8f7860969c8bc19630",
+          "after_sha256": "8f7cc44eb40257278b5bc23d8a45279e2aea9d570c57374783311e9a94d455d7"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_375_normal.png",
+          "before_sha256": "59ca05195587779bdbf5fe9a0707bacfb87481408fba38eeafd17e94cd46f5aa",
+          "after_sha256": "186416a871a7f80394164823075e6baf28de60597d03d3c70c658a7e5dedd154"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_375_normal_scrolled.png",
+          "before_sha256": "19af61d08e5b5c539ffda051a4a7967a1502019fdeee85b9b3555d89fcda0e0d",
+          "after_sha256": "f77750fa5fd22f83574bfe5dbc800aa599801632935ea21e44fb1ddb7f119e20"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_430_cap.png",
+          "before_sha256": "6ea1c8c0283866b2b22ef2bf3beddbe173b952bc69e37842dfdfbe05b336955b",
+          "after_sha256": "dcb2f162c901346e589d231615135ebe392a0bfd2c28993265797230bf555a4f"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_430_cap_scrolled.png",
+          "before_sha256": "49993e37ef92fe795982979ba69b12bb552e5172c202517bf12dca9022f3909c",
+          "after_sha256": "615910ad074051249d0fd188ee7e5bd558a08955c50803bcb1bac198dc0fc388"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_430_normal.png",
+          "before_sha256": "28f3c5e446df595306348e831e263879ac00b5ae03c9eb5784d1d4d7707b0ac6",
+          "after_sha256": "a9a3cc3413dc9088ea108d600422787f8c658f133110e87d5ea2ac2c0f285a25"
+        }
+      ],
+      "identical": [
+        "gj01_journeys__card_375_cap.png",
+        "gj01_journeys__card_375_normal.png",
+        "gj01_journeys__card_430_cap.png",
+        "gj01_journeys__card_430_normal.png",
+        "gj02_salam__begin_430_normal.png",
+        "gj03_salam__exchanged_430_normal.png",
+        "gj04_compatibility__revealed_430_normal.png",
+        "gj05_bio__open_430_normal.png",
+        "gj06_meet__reply_375_cap.png",
+        "gj06_meet__reply_375_cap_scrolled.png",
+        "gj06_meet__reply_375_normal.png",
+        "gj06_meet__reply_375_normal_scrolled.png",
+        "gj06_meet__reply_430_cap.png",
+        "gj06_meet__reply_430_cap_scrolled.png",
+        "gj06_meet__reply_430_normal.png",
+        "gj07_meet__salam_sent_430_normal.png",
+        "gj08_building__writing_430_normal.png",
+        "gj09_building__open_430_normal.png",
+        "gj10_building__reader_375_cap.png",
+        "gj10_building__reader_375_cap_scrolled.png",
+        "gj10_building__reader_375_normal.png",
+        "gj10_building__reader_375_normal_scrolled.png",
+        "gj10_building__reader_430_cap.png",
+        "gj10_building__reader_430_cap_scrolled.png",
+        "gj10_building__reader_430_normal.png",
+        "gj11_family_review_375_cap.png",
+        "gj11_family_review_375_cap_scrolled.png",
+        "gj11_family_review_375_normal.png",
+        "gj11_family_review_375_normal_scrolled.png",
+        "gj11_family_review_430_cap.png",
+        "gj11_family_review_430_cap_scrolled.png",
+        "gj11_family_review_430_normal.png",
+        "gj12_family_review__continued_430_normal.png",
+        "gj13_family_review__paused_430_normal.png",
+        "gj14_family_compatibility__intro_430_normal.png",
+        "gj15_family_compatibility__question_375_cap.png",
+        "gj15_family_compatibility__question_375_normal.png",
+        "gj15_family_compatibility__question_430_cap.png",
+        "gj15_family_compatibility__question_430_normal.png",
+        "gj16_family_compatibility__review_375_cap.png",
+        "gj16_family_compatibility__review_375_cap_scrolled.png",
+        "gj16_family_compatibility__review_375_normal.png",
+        "gj16_family_compatibility__review_375_normal_scrolled.png",
+        "gj16_family_compatibility__review_430_cap.png",
+        "gj16_family_compatibility__review_430_cap_scrolled.png",
+        "gj16_family_compatibility__review_430_normal.png",
+        "gj17_family_compatibility__sealed_430_normal.png",
+        "gj18_open_conversation_375_cap.png",
+        "gj18_open_conversation_375_cap_scrolled.png",
+        "gj18_open_conversation_375_normal.png",
+        "gj18_open_conversation_375_normal_scrolled.png",
+        "gj18_open_conversation_430_cap.png",
+        "gj18_open_conversation_430_cap_scrolled.png",
+        "gj18_open_conversation_430_normal.png",
+        "gj19_options_375_cap.png",
+        "gj19_options_375_normal.png",
+        "gj19_options_430_cap.png",
+        "gj19_options_430_normal.png",
+        "gj20_who_can_see_375_cap.png",
+        "gj20_who_can_see_375_cap_scrolled.png",
+        "gj20_who_can_see_375_normal.png",
+        "gj20_who_can_see_375_normal_scrolled.png",
+        "gj20_who_can_see_430_cap.png",
+        "gj20_who_can_see_430_cap_scrolled.png",
+        "gj20_who_can_see_430_normal.png",
+        "gj21_ended_375_cap.png",
+        "gj21_ended_375_cap_scrolled.png",
+        "gj21_ended_375_normal.png",
+        "gj21_ended_375_normal_scrolled.png",
+        "gj21_ended_430_cap.png",
+        "gj21_ended_430_cap_scrolled.png",
+        "gj21_ended_430_normal.png",
+        "gj22_additional__review_375_cap.png",
+        "gj22_additional__review_375_normal.png",
+        "gj22_additional__review_430_cap.png",
+        "gj22_additional__review_430_normal.png",
+        "gj23_chat_off_375_cap.png",
+        "gj23_chat_off_375_normal.png",
+        "gj23_chat_off_430_cap.png",
+        "gj23_chat_off_430_normal.png",
+        "gj24_not_shared_375_cap.png",
+        "gj24_not_shared_375_cap_scrolled.png",
+        "gj24_not_shared_375_normal.png",
+        "gj24_not_shared_375_normal_scrolled.png",
+        "gj24_not_shared_430_cap.png",
+        "gj24_not_shared_430_cap_scrolled.png",
+        "gj24_not_shared_430_normal.png",
+        "gj25_basic_375_cap.png",
+        "gj25_basic_375_cap_scrolled.png",
+        "gj25_basic_375_normal.png",
+        "gj25_basic_375_normal_scrolled.png",
+        "gj25_basic_430_cap.png",
+        "gj25_basic_430_cap_scrolled.png",
+        "gj25_basic_430_normal.png",
+        "gj26_every_area__guardian_one_375_cap.png",
+        "gj26_every_area__guardian_one_375_cap_scrolled.png",
+        "gj26_every_area__guardian_one_375_normal.png",
+        "gj26_every_area__guardian_one_375_normal_scrolled.png",
+        "gj26_every_area__guardian_one_430_cap.png",
+        "gj26_every_area__guardian_one_430_cap_scrolled.png",
+        "gj26_every_area__guardian_one_430_normal.png",
+        "gj27_every_area__guardian_basic_375_cap.png",
+        "gj27_every_area__guardian_basic_375_cap_scrolled.png",
+        "gj27_every_area__guardian_basic_375_normal.png",
+        "gj27_every_area__guardian_basic_375_normal_scrolled.png",
+        "gj27_every_area__guardian_basic_430_cap.png",
+        "gj27_every_area__guardian_basic_430_cap_scrolled.png",
+        "gj27_every_area__guardian_basic_430_normal.png"
+      ]
+    },
+    "audit": {
+      "changed": [
+        {
+          "name": "gj28_my_zyra__salam_from_sara_375_cap_scrolled_375_667_1.3529411764705883.json",
+          "before_sha256": "b2e41fda01748326fd6e42dc0696a091b2c807e79c1939399e78af291cab4a84",
+          "after_sha256": "a754e7b05d1360c1b4251fdb054f220afc25b79fd87f1c4ccd74be7d023dc738"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_375_normal_375_667_1.0.json",
+          "before_sha256": "4eda8eac5c388aba033b97085f729de2375dbac07959d0bcf42f1027bf2efa71",
+          "after_sha256": "dd53caa91a639f8832281283d60eed20fdf88150b0308849e835b7d05a81aa66"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_375_normal_scrolled_375_667_1.0.json",
+          "before_sha256": "37ec5c7c00e29f37b2d813501d3bd228807f479cbf8acf43af2031712d6c1bc3",
+          "after_sha256": "b9ea5639f18c92803fcbe93d1f4014431aefd81bdca1397f7aa7176f840615d9"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_430_cap_430_932_1.3529411764705883.json",
+          "before_sha256": "6c77e6a97f9af4198fa126e677dc81fe53242d9e1cade800f18e8f3c2493643b",
+          "after_sha256": "baf0c312a9f4a3f024fe1db812ae121d362ec6d7d951ffffbab34562a7f2ebb8"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_430_cap_scrolled_430_932_1.3529411764705883.json",
+          "before_sha256": "c47721fc63f01a1550d49eba54c7209d7197365e24ffdfe7f08cf25366bdb294",
+          "after_sha256": "073a0dd6d263d158b6b80e76b92a0efad7121b1ecce70addd1863476464fa108"
+        },
+        {
+          "name": "gj28_my_zyra__salam_from_sara_430_normal_430_932_1.0.json",
+          "before_sha256": "551b1c17cdd2c95e03abff110899418c35bf60edca2c1db34d72a6de1cd17de8",
+          "after_sha256": "f0358d279a615a41b0ab86ca46491cbe0ca638d824b5c56c56a65c6b5b554a0c"
+        }
+      ],
+      "identical": [
+        "gj01_journeys__card_375_cap_375_667_1.3529411764705883.json",
+        "gj01_journeys__card_375_normal_375_667_1.0.json",
+        "gj01_journeys__card_430_cap_430_932_1.3529411764705883.json",
+        "gj01_journeys__card_430_normal_430_932_1.0.json",
+        "gj02_salam__begin_430_normal_430_932_1.0.json",
+        "gj03_salam__exchanged_430_normal_430_932_1.0.json",
+        "gj04_compatibility__revealed_430_normal_430_932_1.0.json",
+        "gj05_bio__open_430_normal_430_932_1.0.json",
+        "gj06_meet__reply_375_cap_375_667_1.3529411764705883.json",
+        "gj06_meet__reply_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj06_meet__reply_375_normal_375_667_1.0.json",
+        "gj06_meet__reply_375_normal_scrolled_375_667_1.0.json",
+        "gj06_meet__reply_430_cap_430_932_1.3529411764705883.json",
+        "gj06_meet__reply_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj06_meet__reply_430_normal_430_932_1.0.json",
+        "gj07_meet__salam_sent_430_normal_430_932_1.0.json",
+        "gj08_building__writing_430_normal_430_932_1.0.json",
+        "gj09_building__open_430_normal_430_932_1.0.json",
+        "gj10_building__reader_375_cap_375_667_1.3529411764705883.json",
+        "gj10_building__reader_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj10_building__reader_375_normal_375_667_1.0.json",
+        "gj10_building__reader_375_normal_scrolled_375_667_1.0.json",
+        "gj10_building__reader_430_cap_430_932_1.3529411764705883.json",
+        "gj10_building__reader_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj10_building__reader_430_normal_430_932_1.0.json",
+        "gj11_family_review_375_cap_375_667_1.3529411764705883.json",
+        "gj11_family_review_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj11_family_review_375_normal_375_667_1.0.json",
+        "gj11_family_review_375_normal_scrolled_375_667_1.0.json",
+        "gj11_family_review_430_cap_430_932_1.3529411764705883.json",
+        "gj11_family_review_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj11_family_review_430_normal_430_932_1.0.json",
+        "gj12_family_review__continued_430_normal_430_932_1.0.json",
+        "gj13_family_review__paused_430_normal_430_932_1.0.json",
+        "gj14_family_compatibility__intro_430_normal_430_932_1.0.json",
+        "gj15_family_compatibility__question_375_cap_375_667_1.3529411764705883.json",
+        "gj15_family_compatibility__question_375_normal_375_667_1.0.json",
+        "gj15_family_compatibility__question_430_cap_430_932_1.3529411764705883.json",
+        "gj15_family_compatibility__question_430_normal_430_932_1.0.json",
+        "gj16_family_compatibility__review_375_cap_375_667_1.3529411764705883.json",
+        "gj16_family_compatibility__review_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj16_family_compatibility__review_375_normal_375_667_1.0.json",
+        "gj16_family_compatibility__review_375_normal_scrolled_375_667_1.0.json",
+        "gj16_family_compatibility__review_430_cap_430_932_1.3529411764705883.json",
+        "gj16_family_compatibility__review_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj16_family_compatibility__review_430_normal_430_932_1.0.json",
+        "gj17_family_compatibility__sealed_430_normal_430_932_1.0.json",
+        "gj18_open_conversation_375_cap_375_667_1.3529411764705883.json",
+        "gj18_open_conversation_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj18_open_conversation_375_normal_375_667_1.0.json",
+        "gj18_open_conversation_375_normal_scrolled_375_667_1.0.json",
+        "gj18_open_conversation_430_cap_430_932_1.3529411764705883.json",
+        "gj18_open_conversation_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj18_open_conversation_430_normal_430_932_1.0.json",
+        "gj19_options_375_cap_375_667_1.3529411764705883.json",
+        "gj19_options_375_normal_375_667_1.0.json",
+        "gj19_options_430_cap_430_932_1.3529411764705883.json",
+        "gj19_options_430_normal_430_932_1.0.json",
+        "gj20_who_can_see_375_cap_375_667_1.3529411764705883.json",
+        "gj20_who_can_see_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj20_who_can_see_375_normal_375_667_1.0.json",
+        "gj20_who_can_see_375_normal_scrolled_375_667_1.0.json",
+        "gj20_who_can_see_430_cap_430_932_1.3529411764705883.json",
+        "gj20_who_can_see_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj20_who_can_see_430_normal_430_932_1.0.json",
+        "gj21_ended_375_cap_375_667_1.3529411764705883.json",
+        "gj21_ended_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj21_ended_375_normal_375_667_1.0.json",
+        "gj21_ended_375_normal_scrolled_375_667_1.0.json",
+        "gj21_ended_430_cap_430_932_1.3529411764705883.json",
+        "gj21_ended_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj21_ended_430_normal_430_932_1.0.json",
+        "gj22_additional__review_375_cap_375_667_1.3529411764705883.json",
+        "gj22_additional__review_375_normal_375_667_1.0.json",
+        "gj22_additional__review_430_cap_430_932_1.3529411764705883.json",
+        "gj22_additional__review_430_normal_430_932_1.0.json",
+        "gj23_chat_off_375_cap_375_667_1.3529411764705883.json",
+        "gj23_chat_off_375_normal_375_667_1.0.json",
+        "gj23_chat_off_430_cap_430_932_1.3529411764705883.json",
+        "gj23_chat_off_430_normal_430_932_1.0.json",
+        "gj24_not_shared_375_cap_375_667_1.3529411764705883.json",
+        "gj24_not_shared_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj24_not_shared_375_normal_375_667_1.0.json",
+        "gj24_not_shared_375_normal_scrolled_375_667_1.0.json",
+        "gj24_not_shared_430_cap_430_932_1.3529411764705883.json",
+        "gj24_not_shared_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj24_not_shared_430_normal_430_932_1.0.json",
+        "gj25_basic_375_cap_375_667_1.3529411764705883.json",
+        "gj25_basic_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj25_basic_375_normal_375_667_1.0.json",
+        "gj25_basic_375_normal_scrolled_375_667_1.0.json",
+        "gj25_basic_430_cap_430_932_1.3529411764705883.json",
+        "gj25_basic_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj25_basic_430_normal_430_932_1.0.json",
+        "gj26_every_area__guardian_one_375_cap_375_667_1.3529411764705883.json",
+        "gj26_every_area__guardian_one_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj26_every_area__guardian_one_375_normal_375_667_1.0.json",
+        "gj26_every_area__guardian_one_375_normal_scrolled_375_667_1.0.json",
+        "gj26_every_area__guardian_one_430_cap_430_932_1.3529411764705883.json",
+        "gj26_every_area__guardian_one_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj26_every_area__guardian_one_430_normal_430_932_1.0.json",
+        "gj27_every_area__guardian_basic_375_cap_375_667_1.3529411764705883.json",
+        "gj27_every_area__guardian_basic_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "gj27_every_area__guardian_basic_375_normal_375_667_1.0.json",
+        "gj27_every_area__guardian_basic_375_normal_scrolled_375_667_1.0.json",
+        "gj27_every_area__guardian_basic_430_cap_430_932_1.3529411764705883.json",
+        "gj27_every_area__guardian_basic_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "gj27_every_area__guardian_basic_430_normal_430_932_1.0.json",
+        "gj28_my_zyra__salam_from_sara_375_cap_375_667_1.3529411764705883.json"
+      ]
+    },
+    "prior_report_sha256": "f57c2c6ad6cbebdc356b4762df8d43706347529c366348a4d7bfb5ad44fe4592",
+    "prior_pair_manifest_sha256": "edb91046e3f1b94b7adfbf001538ed1fd70f97d9105f77784165e83663e6f3cb",
+    "pairs": [
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj01_journeys_tab__card.png",
+        "master_sha256": "f1fc575ac112414673749f7bba2d71e30334863547660e02162a108d1e66b644",
+        "prior_built_sha256": "05c8f452a61b8b4d1fb1836b89d9e4616dfce9bcdfe930dad6a3538ec7bd7dda",
+        "prior_pair_sha256": "f7c7e94b490a17616eb0cf916e42e6df10cf3f3bcfddb3a816b20b8e7506d774",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj02_salam.png",
+        "master_sha256": "19d9969fc5341de980743b5d6c4667c828e1f7e861986472ea60a60c261116dd",
+        "prior_built_sha256": "5012f1787a3db3ac39f64228b96166bf8c2fc1a2f3b778631a4d766c690c81d1",
+        "prior_pair_sha256": "6dbb7777debf82fce2b51da2cae9dc19c43f890f0aa43f9096242c1d0a7f3625",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj03_salam__exchanged.png",
+        "master_sha256": "469e87cb37fb22e4088169049a323f53539a9fdd61e0af364d5003e63e39a46c",
+        "prior_built_sha256": "c02a454ae58565b4320a2b42fd4faaf84bb1f76e220111219b3cc2569a2f30e6",
+        "prior_pair_sha256": "82835a96a0f6bc3b257b6780cdf980d2dd6328c0f4957612197a8ad19f303199",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj04_compatibility__revealed.png",
+        "master_sha256": "fcf4a9b05d7a8d23236c985485b21b5d9b1cd5836a5381de174f28fe50d75e0a",
+        "prior_built_sha256": "57ccf60eddd598ccb098f64f97962b4047cb98f03115312268829b1de38d172d",
+        "prior_pair_sha256": "ec74f19f70394da931ea14e3b85ba7a91b7c6d19e3502dae95909928e5a023a3",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj05_bio__open.png",
+        "master_sha256": "6f1c56f5a808bb2d598df75f66942de9195dfbe794daea42a1142c4502b7c504",
+        "prior_built_sha256": "2afd4c7d600060183f806026f6a5fc26fc9ef1a596a3f849758ce60cccd91aea",
+        "prior_pair_sha256": "31d9f2f3a3ccf803dbb99e92dfd2d68fc5fe2cfdaa4797b09528c8a681d40c4c",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj06_meet__send_salam_back.png",
+        "master_sha256": "85a66b299b3dd4e256d45109156fbda30cf92f9e620137529d08bc1bdc064db2",
+        "prior_built_sha256": "47c3d5c1acc351e9e1d9af3635fba064ad1218e251e88ba2a235efb2a4f70e65",
+        "prior_pair_sha256": "590d6f01866d2ac05860c4897c8500e0618293ced9e6630c11fb4a684f43efb3",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj07_meet__salam_sent.png",
+        "master_sha256": "da420612245ea7f047dd3b0d11de5996a01a8e2bce770ba1722c914407232518",
+        "prior_built_sha256": "8489dee554f2f8c9195c7f1080d28f115f7f097a190b8482037ab361400bc6c1",
+        "prior_pair_sha256": "4a0b4a92ec24561cb571bd7073f92b4368a37752a971c85890fe59db8b8e874b",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj08_answers__writing.png",
+        "master_sha256": "40d71a5feb1aadfd9052f189b9b8e0f18fb0a2883974efcf3045e07673470a8d",
+        "prior_built_sha256": "e67b1ae65bbbb4841c6f91f9d33d4302e57676748a52158d6b9de8853ab3f191",
+        "prior_pair_sha256": "7fffa4b3502828a5a5596241ae6648bdd4bf4b4b57fa1ee4c44e424d91cedd2d",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj09_answers__open.png",
+        "master_sha256": "85fa9a8c36dbd9edb5d8b06766308daa774668a8a14ea7fc4158bbca5bfa9175",
+        "prior_built_sha256": "a95b9eb7ac8fe7b2173cf50146ac48e29fbfe2caf5cec697a134f3875f13cfbe",
+        "prior_pair_sha256": "4043cae7ec9e0ad9ea195c0125f9daf611e0d67e362af43ce24862d3ecb92ed2",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj10_answers__reader.png",
+        "master_sha256": "62fdca8d0a62000d8fd87da5ddbf4c053d5b3c88d5a82d289861f520b91b7208",
+        "prior_built_sha256": "1abc835505d993cbe361f1249e304f19df1eaa9191ebdd29fd39193cde3045ba",
+        "prior_pair_sha256": "23e4ff4bf80afbd949844688cdd7c2b8f72578b84d71fcb3c930b3555160fb7c",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj11_family_review.png",
+        "master_sha256": "248d4cf06838887ed85a8095f5fcf0358d1f52dd94d259e055915beb191f4df9",
+        "prior_built_sha256": "8a2f5c13fc2449b90b3e6a947a0ff083b779368486acb37c061187b4d81f88eb",
+        "prior_pair_sha256": "59c30a9bbdd5188acda5698fd39393a4fc702cb9f103e2b8fbb27cb40d55c395",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj12_family_review__continued.png",
+        "master_sha256": "08171ac554220a2786df0134bc46488a4e816ad534e8bde2c07fc49bfd3073f6",
+        "prior_built_sha256": "ed4bac1ec594fc10c67694ca8945e851a4f1f33bdc35257d032f1757425eec1b",
+        "prior_pair_sha256": "5919f211488db0e105dda135ffc1608b6ea9f7cf41904cb2885147729f026ebe",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj13_family_review__paused.png",
+        "master_sha256": "ef8980e810dcb19293a1782e6c3a8041616c5839ae828ffada12174c6e862174",
+        "prior_built_sha256": "95a8ef04de60e43098d6e68af7706bfe16f5261d0febda9cada8f58eca642ce0",
+        "prior_pair_sha256": "efbd1f77c4123ffc0d78606c57d71133f3ee9aa0dda48e3c2a1fef3efc2b3fb0",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj14_family_compatibility__intro.png",
+        "master_sha256": "444270791d8811b630b4c70f69bd1f62a601821ea3386f96a79a87d72c027e44",
+        "prior_built_sha256": "b608fe494d5ae405ecae26f4240a5aebc0de6f986acbc57b398803aab17f51ba",
+        "prior_pair_sha256": "bd9cdb179100b5c73ae38375ad949561cf46fd70e6779e8692d17803a5ed0d97",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj15_family_compatibility__question.png",
+        "master_sha256": "1dd4068a0ba5afc0e71b58f5c816c82ab3a94ba6dd58d5a8fa360b30541bb1a6",
+        "prior_built_sha256": "48d5e04c434bdddaa64a1c41ae79ad688c19dde37e80cbae2c199f488340ca2b",
+        "prior_pair_sha256": "501c71f14d4d0c9bf1e036bcb132362601b24ee45bc81ec191be070dd02fdcb3",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj16_family_compatibility__review_answers.png",
+        "master_sha256": "eb55296056b626c25def46cfc71c9ba8681b663889eaa4e531dd4784f4aaa901",
+        "prior_built_sha256": "b44dbf737e530f5efac54c6159a4bdb8bca8634ac657d55a65ac06addbe50009",
+        "prior_pair_sha256": "b42ab91aa45703c1cedbc4172879346cffa9cd5a6dc0511aa0ce8005592d1db8",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj17_family_compatibility__sealed.png",
+        "master_sha256": "0128a80949fb2e2968a855ba859512a9e5e93fdf858db3cba6b62cf33362aefa",
+        "prior_built_sha256": "b512f662eec0614d90088305810b3c0ba2cc516a27f3583397339ed1a98a132c",
+        "prior_pair_sha256": "14227fd67c76b7843cc6e435943e79410314944f801479b2823bc6d6e7556efa",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj18_open_conversation__chat.png",
+        "master_sha256": "74107678102730e3d283d7b3f7dffd2911d0d53bf993a8d6c3796547a7280a5f",
+        "prior_built_sha256": "efe009b2840c8ceea1f445dff3f518ed3cc30689dfdf5be02f860a227f5b18a3",
+        "prior_pair_sha256": "7f057edec3f5afb470a49d7176e03160c5423c6084863a1913974d8890c590d1",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj19_options.png",
+        "master_sha256": "941265af504c80e36e7f8357722530be952240b988b12297c77c8b3b54d7f1e6",
+        "prior_built_sha256": "7d7d2488049390342c05b76a66f79703b2f54852328d90d0bb2cddae4ac3ca5f",
+        "prior_pair_sha256": "8188cb2d4eff01cc642c2dc0b65ed7140b9af2b2516fe51226b39257e7d12b6d",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj20_who_can_see.png",
+        "master_sha256": "d913b8b923b16d9af8310fb1188ee4625a7f7b9d957464bc9a98c0ea560c909c",
+        "prior_built_sha256": "a6d6624b6590f8ac6f5c9a387b48ee72bd56d6f6982b2af3e2b0d6a9ba15e703",
+        "prior_pair_sha256": "1c297352ed0abb1bd2615818260a29b6f0a95313b869d953012df340f7a77816",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj21_journey_ended.png",
+        "master_sha256": "a6c72c43160037e9fa983eafd8f0e0d2a51ec5d873f879486c2e2b4fce5d6dc8",
+        "prior_built_sha256": "4f9e65b2daf9bf26cef6c5d67e8561782132aafa60675bfb95720b4f53bffacd",
+        "prior_pair_sha256": "5a6dc62442d0d2be3b496b487d0e8b4746b3e0b60dc59aace6fae76ab7086632",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj22_additional__family_review.png",
+        "master_sha256": "695df2413868499fb743ca72978c37d52163c9c79ebec685802da7c75e7e227f",
+        "prior_built_sha256": "baeeef27f4514e6dbe684f6170a0b4ac78e7c611720ebc597dd851db7e37774d",
+        "prior_pair_sha256": "7679bd9cdfbe6fa3ba4de4ba73aca06d91b22203b940483adefb77c36a2bbc8b",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj23_additional__conversation_view_only.png",
+        "master_sha256": "8d5bc2621ed2964d31273f118c0e9902c29413021e743b78c0f73a86abd7c5bb",
+        "prior_built_sha256": "20c3546e409e7385bc60fb3bcd834c6c70b7841e40eea802587e36b3155d1cff",
+        "prior_pair_sha256": "1a188fd720fab2a57b6bda39374429ad499a7ddb2756821eb76eaae123c7eb46",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj24_journeys_tab__not_shared.png",
+        "master_sha256": "c392d40a1d2e4f55cf102a4b431b4a70f20b2fab09dbc94d8ddd7b9c23935218",
+        "prior_built_sha256": "4788a1c3223b03922f429c29327fb5d9473cca71e4071c8ba750df0c2d0e9200",
+        "prior_pair_sha256": "13ac3ca0a59b167989192d94c6500fd878f9efeb3419c0ef8b6ef736a9a7fb72",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj25_basic__conversation_read_only.png",
+        "master_sha256": "35591e3467216e9fcc5455b2a6ea79cb94a493ee95ce4ff5aa5e9f6a51b2273d",
+        "prior_built_sha256": "07c6b84d0af69277637100e2f947bc6010f1fce35548552ea25c42cdec533813",
+        "prior_pair_sha256": "0b392778250a2465f2dd04ecd68de147f9da26f672fe3368287d9de65726d31c",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj26_every_area__guardian_one.png",
+        "master_sha256": "9e82ddeb46c068291fbbc468e3d287b4e9db67bd7b4022f594089eeb2cb02697",
+        "prior_built_sha256": "6f907cac46a659d73298165f19d20d037f86b17d01596f8a52c015f8e5550832",
+        "prior_pair_sha256": "ee1571da990a3d27f7539a346bb6532195bc1da0b49a8b9392fb49f8ad61893c",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj27_every_area__guardian_basic.png",
+        "master_sha256": "7606d9c292ad8bb0f89a7ce83b916dcf5ff0b3b660f431e85edb1f166e49092d",
+        "prior_built_sha256": "67d3dac4118885b9c748be9e3e8348dc8f5ead8d72694005ae88d757919b0a71",
+        "prior_pair_sha256": "e1802003c1c8fe61181d1f240fcd570784a3982b4c2018f7c0a9117547204fd8",
+        "current_master_identical": true,
+        "current_built_identical": true
+      },
+      {
+        "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj28_my_zyra__salam_from_sara.png",
+        "master_sha256": "87bb4bc4a3e020b99d2207463675e9da465417ff557c4a06c10358b75a7448ca",
+        "prior_built_sha256": "28f3c5e446df595306348e831e263879ac00b5ae03c9eb5784d1d4d7707b0ac6",
+        "prior_pair_sha256": "1e763a09df6b13140690e8a1c2a76d67908812f6a824e4405a3cbae586c5e8e5",
+        "current_master_identical": true,
+        "current_built_identical": false
+      }
+    ],
+    "changed_frames_visually_reviewed": [
+      "gj28_my_zyra__salam_from_sara_375_cap.png",
+      "gj28_my_zyra__salam_from_sara_375_cap_scrolled.png",
+      "gj28_my_zyra__salam_from_sara_375_normal.png",
+      "gj28_my_zyra__salam_from_sara_375_normal_scrolled.png",
+      "gj28_my_zyra__salam_from_sara_430_cap.png",
+      "gj28_my_zyra__salam_from_sara_430_cap_scrolled.png",
+      "gj28_my_zyra__salam_from_sara_430_normal.png"
+    ],
+    "changed_pairs_visually_reviewed": [
+      "gj28_my_zyra__salam_from_sara.png"
+    ]
+  },
+  "comparison_method": "Native pixels: master on left, 20px grey gap, exact 1290x2796 built capture on right; top-aligned; no scaling, crop, mask or reference rewrite.",
+  "native_pair_manifest_sha256": "fec96f509ac5861ec59f57d4d399c891e8f6164f32eeaa5481ec8a27c808bc44",
+  "reference_integrity": "Approved masters were read only and were not resized, cropped, masked, regenerated, or rewritten. Pair generation asserts that every expanded RGBA source pixel is copied intact. Prior evidence folders were not written.",
+  "match_count": 0,
+  "differences_count": 28,
+  "native_reference_sizes": [
+    {
+      "pixels": [
+        1290,
+        2796
+      ],
+      "count": 28
+    }
+  ],
+  "reference_resolution": {
+    "question": "Q267",
+    "status": "ANSWERED",
+    "citation": "PRODUCT/APPROVED/QUESTIONS.md:329",
+    "details": "Main chat corrected gj04, gj19, gj26, gj27 and gj28 from fixed V544, explicitly the same design as V541, with stand-ins loaded at 430×932 @3x (1290×2796). Current corrected references are used for these five only. All 28 current masters are native 1290×2796. Earlier size and blank-photo issues are resolved; no permitted difference or new design is requested. Original fixed V518 scope is unchanged."
+  },
+  "locked_q266_basis": {
+    "citation": "PRODUCT/APPROVED/JOURNEY_INSIDE/RECORD/LOCK_RECORD.md:18",
+    "answers": [
+      "Yes, build it now",
+      "First time each opens it",
+      "HASSAN · TO SARA",
+      "Same two places as Seeker"
+    ],
+    "meaning": "LOCK53 Guardian part settles the My ZYRA Salam item, title-card rule, stage7 label and two entries to every compatibility area; gj04/gj19 redrawn and gj26–gj28 added from fixed V541, with current Q267 reference corrections as recorded above."
+  },
+  "technical_label_resolution": {
+    "question": "Q268",
+    "status": "WITHDRAWN",
+    "citation": "PRODUCT/APPROVED/QUESTIONS.md:331",
+    "frame": "gj28",
+    "reference_and_current_actual": "Adam · Meet the Guardians",
+    "resolution": "The admitted-only stage3 branch uses the exact existing locked wording. Four strict Main/Additional × Basic/One assertions were retained and pass. The earlier premature hold counted component failures as full-gate failures and was withdrawn. No new design, approval or gate is added."
+  },
+  "validation_disposition": {
+    "status": "LOCAL PASS; exact-source hosted CI pending",
+    "basis": "Final local log tails read by this reviewer; current screenshot/audit hashes and frozen 21-path publication identity checked independently.",
+    "analyzer_findings": 0,
+    "protected_reader_past_tests_passed": 21,
+    "focused_test_files": 22,
+    "focused_tests_passed": 456,
+    "focused_tests_failed": 0,
+    "strict_stage3_chip_assertions_retained": 4,
+    "capture_configurations_passed": 4,
+    "additional_focus_guard_tests_passed": 7,
+    "linked_profile_route_fixtures_passed": 2,
+    "hosted_ci": "Pending exact-source run; local PASS is not a hosted result or visual MATCH claim.",
+    "match_claim": false
+  },
+  "local_log_evidence": [
+    {
+      "path": "SOURCE/build/line189/2026-12-06_Q266/ANALYZE.log",
+      "sha256": "5acce50cb8e2032f23d61ae2a7a52259cc25514f9ff47f513efb8b9226a8a9c4",
+      "result": "No issues found! (ran in 8.1s)"
+    },
+    {
+      "path": "SOURCE/build/line189/2026-12-06_Q266/FOCUSED.log",
+      "sha256": "5d8f37364facd09b86cf77d9f7be895e3352c5857ef7f60e37a9459f0fefa0dd",
+      "result": "00:38 +456: All tests passed!"
+    },
+    {
+      "path": "SOURCE/build/line189/2026-12-06_Q266/PROTECTED_READER.log",
+      "sha256": "e8e5958c3acf03490b26c470a84ed47ed7a473fca61c5a730d723b9ebfb784aa",
+      "result": "00:04 +21: All tests passed!"
+    },
+    {
+      "path": "SOURCE/build/line189/2026-12-06_Q266/CAPTURES.log",
+      "sha256": "d2f3bf31ac5d6a98dd78ba63491ce4e8fe7608fc922e57fd56cc811dc1f431f7",
+      "result": "01:22 +4: All tests passed!"
+    },
+    {
+      "path": "SOURCE/build/line189/2026-12-06_Q266/FOCUS_GUARDS.log",
+      "sha256": "b73207017978df40d9c76ca4624827a1c563cf34f1f705b2bdd85290fa15bc07",
+      "result": "00:02 +7: All tests passed!"
+    },
+    {
+      "path": "SOURCE/build/line189/2026-12-06_Q266/LINKED_PROFILE.log",
+      "sha256": "ae650d27d677f5963061601834ed3100b7054d5906f33fcb1ad9ac2a2aba9532",
+      "result": "00:01 +2: All tests passed!"
+    }
+  ],
+  "fixture_identity": "Sara uses draftCompatibilityPhoto(draftProfiles Sara), the same canonical zyra2a provider as the real host; own photo/crop are preserved. No synthetic history, request grants, Guardian surnames, or protected-reader styling were introduced for screenshot similarity.",
+  "global_rendering_differences": [
+    "Prototype corner frame and native capture frame differ.",
+    "Text weight and glyph rendering, line breaks, panel dimensions, borders, shadows, and vertical spacing differ across pairs. Each pair records concrete observations; same dimensions do not imply MATCH."
+  ],
+  "compact_and_accessibility_review": {
+    "configurations": [
+      {
+        "logical_pixels": [
+          430,
+          932
+        ],
+        "text_scale": 1,
+        "name": "430_normal"
+      },
+      {
+        "logical_pixels": [
+          375,
+          667
+        ],
+        "text_scale": 1,
+        "name": "375_normal"
+      },
+      {
+        "logical_pixels": [
+          430,
+          932
+        ],
+        "text_scale": "23/17",
+        "name": "430_cap"
+      },
+      {
+        "logical_pixels": [
+          375,
+          667
+        ],
+        "text_scale": "23/17",
+        "name": "375_cap"
+      }
+    ],
+    "device_pixel_ratio": 3,
+    "coverage": {
+      "430_normal": {
+        "scenes": 28,
+        "main_frames": 28,
+        "scrolled_frames": 0
+      },
+      "375_normal": {
+        "scenes": 17,
+        "main_frames": 17,
+        "scrolled_frames": 12
+      },
+      "430_cap": {
+        "scenes": 17,
+        "main_frames": 17,
+        "scrolled_frames": 12
+      },
+      "375_cap": {
+        "scenes": 17,
+        "main_frames": 17,
+        "scrolled_frames": 12
+      },
+      "compact_scene_numbers": [
+        1,
+        6,
+        10,
+        11,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "scrolled_scene_numbers": [
+        6,
+        10,
+        11,
+        16,
+        18,
+        20,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    "reviewed": [
+      {
+        "path": "screens/gj01_journeys__card_375_cap.png",
+        "sha256": "21ea0f81ad510c1febb0881f513dc3cc6ed46950012d59e2b484dfd204575489",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj01_journeys__card_375_normal.png",
+        "sha256": "a35ca94a645b0bf9eb7285264c83bafbce43abfa8b7b69abdc517feab1b4a1bb",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj01_journeys__card_430_cap.png",
+        "sha256": "60c0a1ebe627dbdd73445877a2703ff1a496998a644b62666f571020de1ec134",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj01_journeys__card_430_normal.png",
+        "sha256": "05c8f452a61b8b4d1fb1836b89d9e4616dfce9bcdfe930dad6a3538ec7bd7dda",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj02_salam__begin_430_normal.png",
+        "sha256": "5012f1787a3db3ac39f64228b96166bf8c2fc1a2f3b778631a4d766c690c81d1",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj03_salam__exchanged_430_normal.png",
+        "sha256": "c02a454ae58565b4320a2b42fd4faaf84bb1f76e220111219b3cc2569a2f30e6",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj04_compatibility__revealed_430_normal.png",
+        "sha256": "57ccf60eddd598ccb098f64f97962b4047cb98f03115312268829b1de38d172d",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj05_bio__open_430_normal.png",
+        "sha256": "2afd4c7d600060183f806026f6a5fc26fc9ef1a596a3f849758ce60cccd91aea",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj06_meet__reply_375_cap.png",
+        "sha256": "687acedc60fbdcf78fadebf3fe47c13b246d3229401d7e176be72837147e795f",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj06_meet__reply_375_cap_scrolled.png",
+        "sha256": "5a1d3df02bee85f1e98f487399b7ce111caf2f6c4212fb046fb5d03f26d1155f",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj06_meet__reply_375_normal.png",
+        "sha256": "af13ad500cf477f82cdbb98d73f89436c9bc449beb38d0ccfc2414bc215d3c60",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj06_meet__reply_375_normal_scrolled.png",
+        "sha256": "9e06a8e0d43b6f686df86612be91fdde804b5d1176b0aaf2f2a5433210763674",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj06_meet__reply_430_cap.png",
+        "sha256": "a0e489404bdd095e385df6d93e8985131c55b23220028bffebee0707c7d8438e",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj06_meet__reply_430_cap_scrolled.png",
+        "sha256": "5112edfb0956fb851aa3e13252bce027e1073e29515fcef34e9791dabaae6f62",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj06_meet__reply_430_normal.png",
+        "sha256": "47c3d5c1acc351e9e1d9af3635fba064ad1218e251e88ba2a235efb2a4f70e65",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj07_meet__salam_sent_430_normal.png",
+        "sha256": "8489dee554f2f8c9195c7f1080d28f115f7f097a190b8482037ab361400bc6c1",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj08_building__writing_430_normal.png",
+        "sha256": "e67b1ae65bbbb4841c6f91f9d33d4302e57676748a52158d6b9de8853ab3f191",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj09_building__open_430_normal.png",
+        "sha256": "a95b9eb7ac8fe7b2173cf50146ac48e29fbfe2caf5cec697a134f3875f13cfbe",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj10_building__reader_375_cap.png",
+        "sha256": "51fedca5aa34825c5836ba63ad5463e8ec771a0f5aff340c7ab3d5a8e3af7ef0",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj10_building__reader_375_cap_scrolled.png",
+        "sha256": "f0a22291accffe72ccb4a38bf5b94fdbfdff79fb9b57f708fe855fbb76c691bb",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj10_building__reader_375_normal.png",
+        "sha256": "192a8355a5d66aede68bcc5191cd63bbd58492af8aa1373ba463fde4f774ce69",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj10_building__reader_375_normal_scrolled.png",
+        "sha256": "192a8355a5d66aede68bcc5191cd63bbd58492af8aa1373ba463fde4f774ce69",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj10_building__reader_430_cap.png",
+        "sha256": "e1ffd1f6c68bc4d2227e0a90101c315fbae3c99c682add52bd7b100e4ba6f14b",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj10_building__reader_430_cap_scrolled.png",
+        "sha256": "e1ffd1f6c68bc4d2227e0a90101c315fbae3c99c682add52bd7b100e4ba6f14b",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj10_building__reader_430_normal.png",
+        "sha256": "1abc835505d993cbe361f1249e304f19df1eaa9191ebdd29fd39193cde3045ba",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj11_family_review_375_cap.png",
+        "sha256": "3fca8a865d3b1363be023dbf266e922dc565a2ba01fce4711e36a4a24f731f40",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj11_family_review_375_cap_scrolled.png",
+        "sha256": "dfa1d4a43f8f8b5e1896a2d374d5bc5519410b34693814124eb1c75bacca501a",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj11_family_review_375_normal.png",
+        "sha256": "112ad5d09049667cdd916ebea92699d0d83e9326eccbb7d68c934f4c6ec48ee0",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj11_family_review_375_normal_scrolled.png",
+        "sha256": "6106e47481dff9ebe5d81df528e62d310e67413b70bb30b0205504e01c8de2f4",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj11_family_review_430_cap.png",
+        "sha256": "f757125367f73bcb9255ff10f181960bc45c388c5bdfdbf81bf83be6c0c0f479",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj11_family_review_430_cap_scrolled.png",
+        "sha256": "3e03299d86f28f0e1ea5d7f9bb250bed71fa7ea836e5edac295fd2f6141bd7a9",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj11_family_review_430_normal.png",
+        "sha256": "8a2f5c13fc2449b90b3e6a947a0ff083b779368486acb37c061187b4d81f88eb",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj12_family_review__continued_430_normal.png",
+        "sha256": "ed4bac1ec594fc10c67694ca8945e851a4f1f33bdc35257d032f1757425eec1b",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj13_family_review__paused_430_normal.png",
+        "sha256": "95a8ef04de60e43098d6e68af7706bfe16f5261d0febda9cada8f58eca642ce0",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj14_family_compatibility__intro_430_normal.png",
+        "sha256": "b608fe494d5ae405ecae26f4240a5aebc0de6f986acbc57b398803aab17f51ba",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj15_family_compatibility__question_375_cap.png",
+        "sha256": "3f46b3e7cd2ad858f95d0b68dd1ea0edfb86c96de4c9fe09ad3d5ceca6d67a4c",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj15_family_compatibility__question_375_normal.png",
+        "sha256": "90b8774877157c65d77c6cc17a8d477b959802e350e776723e09278ac4797eec",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj15_family_compatibility__question_430_cap.png",
+        "sha256": "75e9f29e6facb81dbf17655f9bbb25bdcd0bdc0f1b07967c4ec2e19cf11ad5c1",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj15_family_compatibility__question_430_normal.png",
+        "sha256": "48d5e04c434bdddaa64a1c41ae79ad688c19dde37e80cbae2c199f488340ca2b",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj16_family_compatibility__review_375_cap.png",
+        "sha256": "e71457594b197eee8a169b80f9a41ec0d7f49d6832d7763b7afb8a507e3e56c5",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj16_family_compatibility__review_375_cap_scrolled.png",
+        "sha256": "c2eef0223cd2e53e4b33fa9a1f38744c5815c9a828e371c3105457f12f7dd35e",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj16_family_compatibility__review_375_normal.png",
+        "sha256": "8fb1cb74ddb4cd95739ebfb997208bfc7bfe7a479cf6f288aa536ed4003d446a",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj16_family_compatibility__review_375_normal_scrolled.png",
+        "sha256": "8fb1cb74ddb4cd95739ebfb997208bfc7bfe7a479cf6f288aa536ed4003d446a",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj16_family_compatibility__review_430_cap.png",
+        "sha256": "505297abea1418697fea3c87b3896ff3cf9aa82b71b329b5997a4469c5793f1f",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj16_family_compatibility__review_430_cap_scrolled.png",
+        "sha256": "505297abea1418697fea3c87b3896ff3cf9aa82b71b329b5997a4469c5793f1f",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj16_family_compatibility__review_430_normal.png",
+        "sha256": "b44dbf737e530f5efac54c6159a4bdb8bca8634ac657d55a65ac06addbe50009",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj17_family_compatibility__sealed_430_normal.png",
+        "sha256": "b512f662eec0614d90088305810b3c0ba2cc516a27f3583397339ed1a98a132c",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj18_open_conversation_375_cap.png",
+        "sha256": "e3fe49b38786dca69835a08c2b0aa2937cf001fe3f55140b18820a4771bc66b0",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj18_open_conversation_375_cap_scrolled.png",
+        "sha256": "f269c6290b4cd2efe4311d36a91c4b45d9d95d14e01761de912459ed90de4acd",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj18_open_conversation_375_normal.png",
+        "sha256": "bfb2f3ad9234694fa84ad92556eddc4344c4668e4bf3413405ea08295c07e37d",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj18_open_conversation_375_normal_scrolled.png",
+        "sha256": "bfb2f3ad9234694fa84ad92556eddc4344c4668e4bf3413405ea08295c07e37d",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj18_open_conversation_430_cap.png",
+        "sha256": "8a4c02a8bfcfd2dbc1d698f07a54803868c74ab380357589ac0c5074d61e54be",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj18_open_conversation_430_cap_scrolled.png",
+        "sha256": "8a4c02a8bfcfd2dbc1d698f07a54803868c74ab380357589ac0c5074d61e54be",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj18_open_conversation_430_normal.png",
+        "sha256": "efe009b2840c8ceea1f445dff3f518ed3cc30689dfdf5be02f860a227f5b18a3",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj19_options_375_cap.png",
+        "sha256": "1c5d737d6f9620b900467498f11a0323e265af138122a8b76d6b2670720275bf",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj19_options_375_normal.png",
+        "sha256": "6c7179fba2982d5a0332b14af7a22da18613eb02455cad7c01672379701b40ac",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj19_options_430_cap.png",
+        "sha256": "4ac49b7793624069889746566a90b19fc2131acb799c0ea8ee25a4dd4e227638",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj19_options_430_normal.png",
+        "sha256": "7d7d2488049390342c05b76a66f79703b2f54852328d90d0bb2cddae4ac3ca5f",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj20_who_can_see_375_cap.png",
+        "sha256": "18b46b3416b78c316980516511086c08fb4c9a5aeec96aeb4df440f604710a94",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj20_who_can_see_375_cap_scrolled.png",
+        "sha256": "b90a44238b2a004da0c8bf2264d1ee83b324243c295b9931bef0622ce0a60d67",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj20_who_can_see_375_normal.png",
+        "sha256": "4be00958809ece291150548833bdf97a373e2f689f1e3f4dec62b8a810471bda",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj20_who_can_see_375_normal_scrolled.png",
+        "sha256": "4be00958809ece291150548833bdf97a373e2f689f1e3f4dec62b8a810471bda",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj20_who_can_see_430_cap.png",
+        "sha256": "d8b9aba74ff790dd1a566dab0549ec2b92dbb1cc48a61a550d131303125eb25f",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj20_who_can_see_430_cap_scrolled.png",
+        "sha256": "d8b9aba74ff790dd1a566dab0549ec2b92dbb1cc48a61a550d131303125eb25f",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj20_who_can_see_430_normal.png",
+        "sha256": "a6d6624b6590f8ac6f5c9a387b48ee72bd56d6f6982b2af3e2b0d6a9ba15e703",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj21_ended_375_cap.png",
+        "sha256": "d5a795f350ec7ee07b80ff46290132e15e9f542f4e2931efd29bb81205386dca",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj21_ended_375_cap_scrolled.png",
+        "sha256": "b07ae8726ba219172a114a759d4864c33ae609c56adc48f183e869c719f3f4b0",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj21_ended_375_normal.png",
+        "sha256": "c0a92204628840f945a291b70279fceeb9cb0e74e81e12e33c364313756134d5",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj21_ended_375_normal_scrolled.png",
+        "sha256": "933766f0f39d21feaf4f0757141664031c1d6561faac0c5e8193398ad632bbaa",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj21_ended_430_cap.png",
+        "sha256": "683a395fe887f56b172947bf2b88e18161fe909e56c60086bfbeace70989a690",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj21_ended_430_cap_scrolled.png",
+        "sha256": "683a395fe887f56b172947bf2b88e18161fe909e56c60086bfbeace70989a690",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj21_ended_430_normal.png",
+        "sha256": "4f9e65b2daf9bf26cef6c5d67e8561782132aafa60675bfb95720b4f53bffacd",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj22_additional__review_375_cap.png",
+        "sha256": "c105c65fa35ff49fefc2a14ab44c633a7c5c0d446cbb4dcf6dcf084f0b32de22",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj22_additional__review_375_normal.png",
+        "sha256": "dbca41b443a98ccbb50711d20e5f81a05f9e8ee58082f65967570c6ae03750e2",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj22_additional__review_430_cap.png",
+        "sha256": "715786da0becccb0b1a5a3bb71f4cb5d0248d9eb5b8e3a44ede4308de9573edd",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj22_additional__review_430_normal.png",
+        "sha256": "baeeef27f4514e6dbe684f6170a0b4ac78e7c611720ebc597dd851db7e37774d",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj23_chat_off_375_cap.png",
+        "sha256": "242164b21cd357b620dda8963016c024234595b191014180a638df0d24659c73",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj23_chat_off_375_normal.png",
+        "sha256": "d8bfd77170b3da3794058596512e9d5067631b11a07fa682164f549823f4981f",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj23_chat_off_430_cap.png",
+        "sha256": "0fd7df5d1c13c2592db6108875be0af4f3cf11698172d6250bd7a4723166334e",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj23_chat_off_430_normal.png",
+        "sha256": "20c3546e409e7385bc60fb3bcd834c6c70b7841e40eea802587e36b3155d1cff",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj24_not_shared_375_cap.png",
+        "sha256": "ee52c5f2604a25406898fb49737bfed859831748396c15a9583cbf52a2298b4b",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj24_not_shared_375_cap_scrolled.png",
+        "sha256": "1fd4c73ec85e023d5c075e6d46820621d59f7fb5e31cd820860ac760526c3d2e",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj24_not_shared_375_normal.png",
+        "sha256": "0f640d2de5a34c6a06af1deee472f15351460febfb67d980621613b6e986b682",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj24_not_shared_375_normal_scrolled.png",
+        "sha256": "6fe6eb05e9148150259549ca118975f12c8fbad5e12e01b1b34f3c43b651a753",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj24_not_shared_430_cap.png",
+        "sha256": "64611a9e0e14959e4ca879a5a5778d6362db07d73f9b809d2e08af6738b26d23",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj24_not_shared_430_cap_scrolled.png",
+        "sha256": "64611a9e0e14959e4ca879a5a5778d6362db07d73f9b809d2e08af6738b26d23",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj24_not_shared_430_normal.png",
+        "sha256": "4788a1c3223b03922f429c29327fb5d9473cca71e4071c8ba750df0c2d0e9200",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj25_basic_375_cap.png",
+        "sha256": "713d18b18deb0d7c57cb6b3ffa458ce30254b195f501296b4fbf1982dbcbbc81",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj25_basic_375_cap_scrolled.png",
+        "sha256": "26423526ea88a7fa43ed93f11d975c112ad3f2f282369ed376a177a603d6322c",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj25_basic_375_normal.png",
+        "sha256": "c97d06fe4d89b2a1b56428f6fbac8a4716dec15fea3bbe3d5b1fb07c4d4c64ae",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj25_basic_375_normal_scrolled.png",
+        "sha256": "c97d06fe4d89b2a1b56428f6fbac8a4716dec15fea3bbe3d5b1fb07c4d4c64ae",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj25_basic_430_cap.png",
+        "sha256": "b8b22bb1a53e28520270f48f0945a598e02241368a3be2e1e8a01b19db59c1e2",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj25_basic_430_cap_scrolled.png",
+        "sha256": "b8b22bb1a53e28520270f48f0945a598e02241368a3be2e1e8a01b19db59c1e2",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj25_basic_430_normal.png",
+        "sha256": "07c6b84d0af69277637100e2f947bc6010f1fce35548552ea25c42cdec533813",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj26_every_area__guardian_one_375_cap.png",
+        "sha256": "50fc9e4747a6fca15186a9074960a363fbcf6e9b67f8871e0d0a249aa6188869",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj26_every_area__guardian_one_375_cap_scrolled.png",
+        "sha256": "095e067dd8ebb2bf5a0f33b92d9462f46030ffd89ba6494e5cf3630e1d8f3b2e",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj26_every_area__guardian_one_375_normal.png",
+        "sha256": "95132ce4eb14196a5f9cadd9b1ef1831fc8cfda6280e7569af76dcc00d01f09d",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj26_every_area__guardian_one_375_normal_scrolled.png",
+        "sha256": "fb1234c0ee5c47a0506902a0fab6e73fa44be400cc75019f8406062b20cf728f",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj26_every_area__guardian_one_430_cap.png",
+        "sha256": "43d8f1134a1b718a168fee8b21e0b61f4c2f6e91cf02677755f67deef657b053",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj26_every_area__guardian_one_430_cap_scrolled.png",
+        "sha256": "afdd9a1c2f4592d9c76be739a57c85511541aee7f075ef244365663dae9d20c6",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj26_every_area__guardian_one_430_normal.png",
+        "sha256": "6f907cac46a659d73298165f19d20d037f86b17d01596f8a52c015f8e5550832",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj27_every_area__guardian_basic_375_cap.png",
+        "sha256": "45e22f3d97019e37c2e2957683425c7d7f154fda08dba794c388a60db4ea33d8",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj27_every_area__guardian_basic_375_cap_scrolled.png",
+        "sha256": "309ab881e0250b439d7c0f67426fbfbd7edeacb877de1939a8fbb1e30ec8198a",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj27_every_area__guardian_basic_375_normal.png",
+        "sha256": "4f68e81775ab4b91d9a9ef13a9ef40beb973a9e146b3e9ffa42ac4623d02b54f",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj27_every_area__guardian_basic_375_normal_scrolled.png",
+        "sha256": "4f68e81775ab4b91d9a9ef13a9ef40beb973a9e146b3e9ffa42ac4623d02b54f",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj27_every_area__guardian_basic_430_cap.png",
+        "sha256": "57071203112a5fed64ca1811b5db2b3eba2fab672bd199284c7036f4c44072eb",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj27_every_area__guardian_basic_430_cap_scrolled.png",
+        "sha256": "be14532a834eac4d1b08f564ec9d639a8e4836bd24425cbc2b0588cf654057d2",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj27_every_area__guardian_basic_430_normal.png",
+        "sha256": "67d3dac4118885b9c748be9e3e8348dc8f5ead8d72694005ae88d757919b0a71",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj28_my_zyra__salam_from_sara_375_cap.png",
+        "sha256": "45db91dd3220e830167dc8bd26a6ec1658689ee24019eb278cfca247337d8296",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj28_my_zyra__salam_from_sara_375_cap_scrolled.png",
+        "sha256": "8f7cc44eb40257278b5bc23d8a45279e2aea9d570c57374783311e9a94d455d7",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj28_my_zyra__salam_from_sara_375_normal.png",
+        "sha256": "186416a871a7f80394164823075e6baf28de60597d03d3c70c658a7e5dedd154",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj28_my_zyra__salam_from_sara_375_normal_scrolled.png",
+        "sha256": "f77750fa5fd22f83574bfe5dbc800aa599801632935ea21e44fb1ddb7f119e20",
+        "pixels": [
+          1125,
+          2001
+        ]
+      },
+      {
+        "path": "screens/gj28_my_zyra__salam_from_sara_430_cap.png",
+        "sha256": "dcb2f162c901346e589d231615135ebe392a0bfd2c28993265797230bf555a4f",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj28_my_zyra__salam_from_sara_430_cap_scrolled.png",
+        "sha256": "615910ad074051249d0fd188ee7e5bd558a08955c50803bcb1bac198dc0fc388",
+        "pixels": [
+          1290,
+          2796
+        ]
+      },
+      {
+        "path": "screens/gj28_my_zyra__salam_from_sara_430_normal.png",
+        "sha256": "a9a3cc3413dc9088ea108d600422787f8c658f133110e87d5ea2ac2c0f285a25",
+        "pixels": [
+          1290,
+          2796
+        ]
+      }
+    ],
+    "observation": "All 115 actual frames were visually inspected, including genuine 375×667 and 23/17 text scale frames. Compact and larger-text layouts show extra wrapping and taller rows; text at scroll viewport boundaries continues below the fold. Supplied scrolled frames expose lower content, while some scenes have only the main viewport. This is not a claim that every item is visible in a single viewport or that zero painted-text audit findings establish all content is on-screen. Cramped labels and other differences are recorded explicitly; no hidden taps, skips or removed text were introduced for similarity."
+  },
+  "artifact_counts": {
+    "pairs": 28,
+    "screens": 115,
+    "audits": 115,
+    "main_frames": 79,
+    "scrolled_frames": 36,
+    "all_screen_and_audit_copies_sha256_match_final_capture_outputs": true,
+    "screen_dimensions": [
+      {
+        "pixels": [
+          1125,
+          2001
+        ],
+        "count": 58
+      },
+      {
+        "pixels": [
+          1290,
+          2796
+        ],
+        "count": 57
+      }
+    ]
+  },
+  "audit_proof": {
+    "checked_files": 115,
+    "failure_count": 0,
+    "runs": 1751,
+    "painted_pixels": 1907902,
+    "real_shadows_true": 115,
+    "audit_raster_pixel_ratio": 1,
+    "records": [
+      {
+        "path": "audit/gj01_journeys__card_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "add47695c5bda2f1071fe4cd6140b205eac44b87848546144a33e6459746aa9a",
+        "runs": 11,
+        "painted_pixels": 10371,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 67,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj01_journeys__card_375_normal_375_667_1.0.json",
+        "sha256": "5185a815b6fabb3e71357ab4120afae83dc7d34980fc33fadc44032f391298ce",
+        "runs": 14,
+        "painted_pixels": 8113,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj01_journeys__card_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "3a6afcc123f48098682cbc13ccc956a8d9112e17470298c81688007e288a9829",
+        "runs": 14,
+        "painted_pixels": 13246,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 67,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj01_journeys__card_430_normal_430_932_1.0.json",
+        "sha256": "bea829db62c97da18ff01718ecbdfc18b5818f8cc578b3f9c99c1da09100c1ad",
+        "runs": 14,
+        "painted_pixels": 8061,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj02_salam__begin_430_normal_430_932_1.0.json",
+        "sha256": "d98539a0be04eb5938af78004d0486086281ebf2210acb1ca56a094947894a30",
+        "runs": 7,
+        "painted_pixels": 9109,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj03_salam__exchanged_430_normal_430_932_1.0.json",
+        "sha256": "09dc7d123f14fea69cf15d99818e860614d6aae4c48f1418544a06a57ca0c326",
+        "runs": 15,
+        "painted_pixels": 15646,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj04_compatibility__revealed_430_normal_430_932_1.0.json",
+        "sha256": "e393204e5c41328dfb37ac8500655b55ce9f32b7a22a833fbd94324b17bbc58a",
+        "runs": 16,
+        "painted_pixels": 10530,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 19,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj05_bio__open_430_normal_430_932_1.0.json",
+        "sha256": "b4eafe6b94f926b658787d4930e3109a05cd69913438cdf3009e3e41fd61b3ac",
+        "runs": 11,
+        "painted_pixels": 15937,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj06_meet__reply_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "b27df3264a4417778951ae8c1ad87ee45e7bf3d9e6881b4e70bc378da7f3979b",
+        "runs": 11,
+        "painted_pixels": 18674,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 121,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj06_meet__reply_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "36917337a2f42b3d596bdbb4c9d938cd991943be38e18527ceb2bdf67ee01513",
+        "runs": 18,
+        "painted_pixels": 13399,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 115,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj06_meet__reply_375_normal_375_667_1.0.json",
+        "sha256": "06ba41f415637cd1361973223cefca819a5b01047ded2195b055c723b803f31f",
+        "runs": 17,
+        "painted_pixels": 13057,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 127,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj06_meet__reply_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "fce8b9ac2d2db4b559ae06e322ae5dd10d587d846cfb8e36fff108766ff77070",
+        "runs": 24,
+        "painted_pixels": 9703,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 121,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj06_meet__reply_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "2d71da432ba1e97360a400e40db5c55955761015d5d71758b86c58e8f966f08b",
+        "runs": 25,
+        "painted_pixels": 26141,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 109,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj06_meet__reply_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "adfabad584bef83b37bb411c1063c227593e571295d91f8c8e4de98c8c3bd761",
+        "runs": 27,
+        "painted_pixels": 23136,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 109,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj06_meet__reply_430_normal_430_932_1.0.json",
+        "sha256": "2bd32bce9cc483165b53ef687dea93453b74f35b786a03ab00296afeacedd31c",
+        "runs": 28,
+        "painted_pixels": 16586,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 103,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj07_meet__salam_sent_430_normal_430_932_1.0.json",
+        "sha256": "898fdf5e2076491e7f17486e153b78368001525311e4c709039e1ded2795ae6b",
+        "runs": 29,
+        "painted_pixels": 15634,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 103,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj08_building__writing_430_normal_430_932_1.0.json",
+        "sha256": "28008fa3029b16ae6370f70a8d4e18bd14eaad1f4f4098c49f3ff2446bc7e14b",
+        "runs": 14,
+        "painted_pixels": 14726,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj09_building__open_430_normal_430_932_1.0.json",
+        "sha256": "2ffd9cacaac48725bd382a20a0117f2a2af6560077376154f9d11878e999d8bf",
+        "runs": 9,
+        "painted_pixels": 9440,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj10_building__reader_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "3d17705ecb78d62b523aba8d08cdd723809364cb4417c082eb6dbe1741b1affd",
+        "runs": 7,
+        "painted_pixels": 20441,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 43,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj10_building__reader_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "31087c71360f7c87dd39b535dcb592f151cddb19adb4df4325c749ac3757f0f2",
+        "runs": 8,
+        "painted_pixels": 18145,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 43,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj10_building__reader_375_normal_375_667_1.0.json",
+        "sha256": "2dea0b0c7ecee1e17a7937059626e70ca0697077e00b654bc3b1275ab4b93ce2",
+        "runs": 9,
+        "painted_pixels": 15630,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj10_building__reader_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "229bc56636f032149b2b7ef197ae2a77f2c4d970c65bea77da455cecf18fb973",
+        "runs": 9,
+        "painted_pixels": 15630,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj10_building__reader_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "010b43b30cd4018f6fce58cdb8e5cb2fe63b0fa7ec85ef77e848f5e1e2532e7c",
+        "runs": 9,
+        "painted_pixels": 25991,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj10_building__reader_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "3c9fc5dce380e6c7ca0e5c5f97bd51f4f23e70883e36c04fbf3e7dd6025616ae",
+        "runs": 9,
+        "painted_pixels": 25991,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj10_building__reader_430_normal_430_932_1.0.json",
+        "sha256": "a38349254494a8e513edd38ef6f25809e358c7fb7271a6c687ffac2296608469",
+        "runs": 9,
+        "painted_pixels": 15663,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj11_family_review_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "a9b2695e7d6a3ef24029efe720bfa6361c0f5692bfd59d11578d0d93559c0690",
+        "runs": 11,
+        "painted_pixels": 16106,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 61,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj11_family_review_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "bae9c7806dbac78917ca6892605bfb481aec92204a5edf660e35749e0c7a78b4",
+        "runs": 13,
+        "painted_pixels": 12228,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj11_family_review_375_normal_375_667_1.0.json",
+        "sha256": "905c4e72c7f9714475e242b3a21a64a56ea84e6f2e9d0f828b530bae80e01681",
+        "runs": 16,
+        "painted_pixels": 12309,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 61,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj11_family_review_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "e511e0f59ab05e111cc68a73308564e8a244cb72567d4b6297d118186fc3471c",
+        "runs": 16,
+        "painted_pixels": 9646,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 61,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj11_family_review_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "ef00c2d57c55f373c7261c95faa55a095f31a7f79e489d0a423f50b2edcbebd9",
+        "runs": 17,
+        "painted_pixels": 22313,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj11_family_review_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "76bb33142ceb10bed2bba2ec0b8c424e31c3911d048e821912075db3eda6b0fe",
+        "runs": 17,
+        "painted_pixels": 21690,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 43,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj11_family_review_430_normal_430_932_1.0.json",
+        "sha256": "b59243b26943b080c9db15bad21298480235567732a1097f7381b366da4c5c3e",
+        "runs": 17,
+        "painted_pixels": 14005,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj12_family_review__continued_430_normal_430_932_1.0.json",
+        "sha256": "ef2742428ad32254ba5d033254511b3f94438c6db2d76337f42532de3148f5a0",
+        "runs": 16,
+        "painted_pixels": 13009,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj13_family_review__paused_430_normal_430_932_1.0.json",
+        "sha256": "2688e0276c284026717342319b438b574c3e220a86e4ecf983b5b8f00630ebcd",
+        "runs": 15,
+        "painted_pixels": 16218,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj14_family_compatibility__intro_430_normal_430_932_1.0.json",
+        "sha256": "703a1d5da02b13a2f2d531c34d08b7e63bd39a5fbfdf6e3ec8b4a2b36985edcd",
+        "runs": 16,
+        "painted_pixels": 18486,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj15_family_compatibility__question_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "76ae2b4a9fb6a5c0a0650d25d1af681bbe75ddea2f8fe45ac8969d6ace05a956",
+        "runs": 8,
+        "painted_pixels": 14081,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj15_family_compatibility__question_375_normal_375_667_1.0.json",
+        "sha256": "fecfbb7d38d280d905fe56ed6bc57a3c097bd410f5ff199b4b23ad8157506732",
+        "runs": 8,
+        "painted_pixels": 8660,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj15_family_compatibility__question_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "e2794bce5740cfbd013eb444691119e047e44dca1efcf5c1ac735351a5cf655c",
+        "runs": 8,
+        "painted_pixels": 14095,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj15_family_compatibility__question_430_normal_430_932_1.0.json",
+        "sha256": "e51ef94d1f1db048f0874942b2a1b1c5add3111908730366ee1304d3e2381bfa",
+        "runs": 8,
+        "painted_pixels": 8632,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj16_family_compatibility__review_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "d5c31237ffe806b3234c49ed92ee13c61d0252884f110cc98f1ec70f5b27c599",
+        "runs": 11,
+        "painted_pixels": 19563,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 4,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 79,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj16_family_compatibility__review_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "cd1e597e10ee5ae2fa9ebca89ea011edc32c035d59fdc0695b99c3b036768799",
+        "runs": 13,
+        "painted_pixels": 20679,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 79,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj16_family_compatibility__review_375_normal_375_667_1.0.json",
+        "sha256": "0b1a72dbe0772eeb33941487063cbb42fec009b7f9c3c5587e81cd7f3ebab64f",
+        "runs": 17,
+        "painted_pixels": 17142,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 16,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 67,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj16_family_compatibility__review_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "b7aaf7af8531a56d0d4909d2c9612f0843a89177b219b8834a6bcf7ff025f2b3",
+        "runs": 17,
+        "painted_pixels": 17142,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 16,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj16_family_compatibility__review_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "748d66f9b0563a69eeafbf4b1304075bc9cadf67cbeed20e8e456f2e528f93c3",
+        "runs": 17,
+        "painted_pixels": 27921,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 8,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 67,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj16_family_compatibility__review_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "0b0400c9151718b4423e924bd77c955aa38946187e95ef01222ab8d285214060",
+        "runs": 17,
+        "painted_pixels": 27921,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 8,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj16_family_compatibility__review_430_normal_430_932_1.0.json",
+        "sha256": "76a85911a72c1fec9b25ff14bddd2068fdb01532fbf638056095b57bd2f359cb",
+        "runs": 17,
+        "painted_pixels": 18192,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 2,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 67,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj17_family_compatibility__sealed_430_normal_430_932_1.0.json",
+        "sha256": "cc9cc2f222eaec506fbc51aa3a834a608810e80ef563d5c0e1374d85d9a6555c",
+        "runs": 18,
+        "painted_pixels": 12672,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj18_open_conversation_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "dde4822230528da285efa7f6c6dcf002951f716bf5bcf0c1139083f17569eb3a",
+        "runs": 12,
+        "painted_pixels": 16335,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 73,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj18_open_conversation_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "b1d7953d99a428ca8f255cbfb261cc06413d0348996107ad016c69abe0dbc545",
+        "runs": 12,
+        "painted_pixels": 17973,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 85,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj18_open_conversation_375_normal_375_667_1.0.json",
+        "sha256": "f6ebe44ec1c29919c3cfdd00070f7e17834a73ae536d7d9e0893c605331dfc05",
+        "runs": 15,
+        "painted_pixels": 13792,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj18_open_conversation_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "96dd5101f3c12fe260cbbe247fa6da123053025cb91fd566e11323350978e4b4",
+        "runs": 15,
+        "painted_pixels": 13792,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj18_open_conversation_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "2dede3cbe67c55b0846ef81a15e193f2d85a0b5b4bdb25fcd33122bc0608ee81",
+        "runs": 15,
+        "painted_pixels": 23180,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj18_open_conversation_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "645cf42ea34642be4c518caff640adfdaecb1df46cfd3a9d2ffb41b06748358b",
+        "runs": 15,
+        "painted_pixels": 23180,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj18_open_conversation_430_normal_430_932_1.0.json",
+        "sha256": "d11847a7fd6255b8d2a1328f33229df5e6cff3d6d55495340b5a63331b679dd6",
+        "runs": 15,
+        "painted_pixels": 13834,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj19_options_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "50b1e3461ce4f950987e5f7c2c9d0d3385380f8df69df10333fc0a0bcc6237ea",
+        "runs": 6,
+        "painted_pixels": 10614,
+        "exempt_pixels": 3033,
+        "modal_backdrop_exempt_pixels": 3033,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 133,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj19_options_375_normal_375_667_1.0.json",
+        "sha256": "6bfab38f55298a35dd8a87a38284dccfb4ad63ab352ef99abab879ada3a7004a",
+        "runs": 6,
+        "painted_pixels": 6365,
+        "exempt_pixels": 5347,
+        "modal_backdrop_exempt_pixels": 5347,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 109,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj19_options_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "3fb3b1fb3b1c1c0a6d079add4e7535ae64c72890af4cc5389618b53c064690ed",
+        "runs": 6,
+        "painted_pixels": 10584,
+        "exempt_pixels": 11523,
+        "modal_backdrop_exempt_pixels": 11523,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 109,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj19_options_430_normal_430_932_1.0.json",
+        "sha256": "2d4ee01b7f3bec25f8789227698368961b10eea9522bfdd7e73c2b6f42635918",
+        "runs": 6,
+        "painted_pixels": 6346,
+        "exempt_pixels": 4538,
+        "modal_backdrop_exempt_pixels": 4538,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 109,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj20_who_can_see_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "a5c0d116ad50b1b9727ef558c8ec09e01a104981e5d1caf3cde3100547de1dff",
+        "runs": 17,
+        "painted_pixels": 17639,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 193,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj20_who_can_see_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "6916592338784be179bc43b62376f686fddddc6e93fbfdc6074e86b015f92615",
+        "runs": 18,
+        "painted_pixels": 16192,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 199,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj20_who_can_see_375_normal_375_667_1.0.json",
+        "sha256": "5edb6f37572f167d8b36514786b8222d61a256f0f6cbb1875ac25fdbd276abcf",
+        "runs": 18,
+        "painted_pixels": 10988,
+        "exempt_pixels": 1865,
+        "modal_backdrop_exempt_pixels": 1865,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 175,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj20_who_can_see_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "6a55b4be57a93f7e6b7c9377b803c75db23aa9aac66c8448d68c547f14d330bf",
+        "runs": 18,
+        "painted_pixels": 10988,
+        "exempt_pixels": 1865,
+        "modal_backdrop_exempt_pixels": 1865,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj20_who_can_see_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "b65cdad08642e0316ef24df9af62774e70abe207d514626d7c869fd1e7e54469",
+        "runs": 18,
+        "painted_pixels": 18023,
+        "exempt_pixels": 4475,
+        "modal_backdrop_exempt_pixels": 4475,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 175,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj20_who_can_see_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "9ac7bd9fff7a5da97f81cd15cdaf8906cfccc462717ccb5f56ea77ec1ae6c22c",
+        "runs": 18,
+        "painted_pixels": 18023,
+        "exempt_pixels": 4475,
+        "modal_backdrop_exempt_pixels": 4475,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj20_who_can_see_430_normal_430_932_1.0.json",
+        "sha256": "dd8ac878f057e1eaa23f8f983d2a743287042e46b15488bf6eb8c3427ab4d32b",
+        "runs": 18,
+        "painted_pixels": 10990,
+        "exempt_pixels": 2735,
+        "modal_backdrop_exempt_pixels": 2735,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 169,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj21_ended_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "3216778d416764db4668b1fd7696eb455aad8bce95afb9e06975ed0e379feaab",
+        "runs": 9,
+        "painted_pixels": 15504,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 61,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj21_ended_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "835723ba4e95874cfe32e6292f51555c727b32bc6c870e6392a3239fcf2fc6c0",
+        "runs": 12,
+        "painted_pixels": 11809,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj21_ended_375_normal_375_667_1.0.json",
+        "sha256": "4d60b2322bf0c8ed82fb33d329b94f66690238803a74beb42041256829ba4335",
+        "runs": 14,
+        "painted_pixels": 11413,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 49,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj21_ended_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "7226b8123741cf5da460666a2fe2ea30e039fffde7c44414c3dab5250150862d",
+        "runs": 16,
+        "painted_pixels": 8342,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 43,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj21_ended_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "3a210f95d00c17dc3e5ebcab3ea7ab365e1e9d2eb3461022af32ccb113e27a78",
+        "runs": 17,
+        "painted_pixels": 21988,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 19,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj21_ended_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "1f73b62195a43558d86bf0924c8b00375dda43325517621e82570547ef8f42f9",
+        "runs": 17,
+        "painted_pixels": 21988,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj21_ended_430_normal_430_932_1.0.json",
+        "sha256": "78aeaa522360c9258cd76c4276921b70d09797f7fdcc8a74e0b79243e8f1dd01",
+        "runs": 17,
+        "painted_pixels": 13242,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 19,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj22_additional__review_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "3c0e7a61286b92e6dc4c963689faaf579c5786aad481cb77fcfc7e9dc132d400",
+        "runs": 10,
+        "painted_pixels": 16839,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 61,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj22_additional__review_375_normal_375_667_1.0.json",
+        "sha256": "7e8a862eaf2fcafece631ed66bea90e17794809d30eda190cf25c1a857825ac5",
+        "runs": 15,
+        "painted_pixels": 12975,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 43,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj22_additional__review_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "e9bd6ee3026c5c4d6d10f01572674412fc26762c3e1cc473e4055919eda6e5cb",
+        "runs": 15,
+        "painted_pixels": 23139,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 43,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj22_additional__review_430_normal_430_932_1.0.json",
+        "sha256": "cc170c8fbc3d0a9c8043c5f4b84320d06efeb0a6fc8a8ce14986fc68afe83c9e",
+        "runs": 16,
+        "painted_pixels": 14673,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 43,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj23_chat_off_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "4f0267e57549dccb7b5c2e11e5fd0a6157ee6522f436cac7d40b73633f9621fc",
+        "runs": 10,
+        "painted_pixels": 18920,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 67,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj23_chat_off_375_normal_375_667_1.0.json",
+        "sha256": "d93c839faf9bb3fb7961e78c9688f6bc4f96ee6d6e1bdc183b7adb1fe691258b",
+        "runs": 15,
+        "painted_pixels": 15726,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj23_chat_off_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "ff879b503d483ccd2dfdcfea64d15a44eb5e0beaf09d3d51efe77eca3c9e418c",
+        "runs": 15,
+        "painted_pixels": 26102,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj23_chat_off_430_normal_430_932_1.0.json",
+        "sha256": "e5b28b078ffb68dd7da39bcb862cc69b8a3f7a0bcfce3cbfeaa0557a2eaa21f1",
+        "runs": 15,
+        "painted_pixels": 15688,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj24_not_shared_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "451043eeeb80856dc927a2944f4f7e02c7547207040b78a97f1a8f632807a94a",
+        "runs": 11,
+        "painted_pixels": 10259,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 67,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj24_not_shared_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "72615f6a72b9a87eaa2cfd03f6f267d28fdf2b67cd68743a45898c58d7fc9aa5",
+        "runs": 12,
+        "painted_pixels": 10255,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 79,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj24_not_shared_375_normal_375_667_1.0.json",
+        "sha256": "beef2c9dbbbffd98a532a26382924755787f79e24c5b190306f7f1fd8a78977d",
+        "runs": 14,
+        "painted_pixels": 8728,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj24_not_shared_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "beef2c9dbbbffd98a532a26382924755787f79e24c5b190306f7f1fd8a78977d",
+        "runs": 14,
+        "painted_pixels": 8728,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj24_not_shared_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "a5ede36d612f83875e35b4b6371db36f681b5aa3431ed7f90bca189f4e79c9ea",
+        "runs": 14,
+        "painted_pixels": 14258,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 67,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj24_not_shared_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "527558b0ffc5bbecd9612b4abe6632efbebfb4930a587757df7bdba1f630a2f2",
+        "runs": 14,
+        "painted_pixels": 14258,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj24_not_shared_430_normal_430_932_1.0.json",
+        "sha256": "d53098e51c4807b074b4b98b14833fa96fc2dfd2aa1166ab9070714e1a969a77",
+        "runs": 14,
+        "painted_pixels": 8712,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj25_basic_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "e6fced56e5e810cefb4bd0657cfed885dc42b788bcd39e1c55e809c87ab4941b",
+        "runs": 10,
+        "painted_pixels": 18494,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 67,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj25_basic_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "af7216c6ba487b6b76c9d5f69674edbf089b1a1f9849097831ae0155aca05cbf",
+        "runs": 10,
+        "painted_pixels": 17683,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 85,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj25_basic_375_normal_375_667_1.0.json",
+        "sha256": "fe4d48e97cdf9b1da57db9bcc5b9303eb3588e99234595e6d49f247bbb67e711",
+        "runs": 15,
+        "painted_pixels": 15449,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj25_basic_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "911df0deb18f5586980f5f56f0703e9d4ed7bfa3b7567274c04c35203e4ea2f1",
+        "runs": 15,
+        "painted_pixels": 15449,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj25_basic_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "51d5b512ff93eb727f3dc711e474a84a4450ee8a7a705c8fe38433ed50bb5887",
+        "runs": 15,
+        "painted_pixels": 25679,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj25_basic_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "83aca21a6bf5c94b0391d81d6000f7c93eeb3e2f8d45e8d1c5928f0a4dc80ad8",
+        "runs": 15,
+        "painted_pixels": 25679,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj25_basic_430_normal_430_932_1.0.json",
+        "sha256": "e27b4d2b78e15a8571e91b6e6e469636ddd92c742e300e8815e8af6ae4eae9f1",
+        "runs": 15,
+        "painted_pixels": 15434,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 55,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj26_every_area__guardian_one_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "75b008ef6ac878c2555c3385e574c68f6754cd5038fed38a450267bf034c0715",
+        "runs": 17,
+        "painted_pixels": 22242,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 2,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 67,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj26_every_area__guardian_one_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "bf14b8e4b2d3d3c17cb2529e6e53a914f7930d1075957935931b8681d4c99eba",
+        "runs": 19,
+        "painted_pixels": 23680,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 91,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj26_every_area__guardian_one_375_normal_375_667_1.0.json",
+        "sha256": "4eb24453a28e07592a12bcd65af12c6f59065d6ad6b70d2b75ca25df0c32c644",
+        "runs": 25,
+        "painted_pixels": 19061,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 19,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj26_every_area__guardian_one_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "e0fb64bfb93968f88d8ee96b9450f56d55c94d34f2d4fbc703c0b011a42859dd",
+        "runs": 27,
+        "painted_pixels": 20524,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 3,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 19,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj26_every_area__guardian_one_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "a91847daaacaaae2705d3d13ea9531950f3077a66d5f6dac04cdea54d6621314",
+        "runs": 23,
+        "painted_pixels": 28541,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 3,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 19,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj26_every_area__guardian_one_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "5f8f4de1cbecf5558fef2a3ba3036194cfc430bdbd4fb01de5f2831e99b1506e",
+        "runs": 25,
+        "painted_pixels": 29748,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 3,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 25,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj26_every_area__guardian_one_430_normal_430_932_1.0.json",
+        "sha256": "1d0bb401331b4a9d866632020c4ccf9cdb3e8a5dd2d856ea63993f33584506bc",
+        "runs": 27,
+        "painted_pixels": 20564,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 19,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj27_every_area__guardian_basic_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "ab659f24e9c7658a2ea932708980233bc2b1ef37fc1a26428ee58ece4f95e218",
+        "runs": 19,
+        "painted_pixels": 23712,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 91,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj27_every_area__guardian_basic_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "f893fcc19641c8afc5b086067639b242fb4b599ade84c2a3e006a7d137429143",
+        "runs": 21,
+        "painted_pixels": 24145,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 109,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj27_every_area__guardian_basic_375_normal_375_667_1.0.json",
+        "sha256": "45d7c58595c1b8db3d47b1093b6b910bebc77d21c2a4e0dde8861921b613bff9",
+        "runs": 28,
+        "painted_pixels": 20191,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 19,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj27_every_area__guardian_basic_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "38245579076541302f31d7c7852a892b22ea1af0555f00901c0c301b5062ecb5",
+        "runs": 28,
+        "painted_pixels": 20191,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": true,
+        "raster_images": 4,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj27_every_area__guardian_basic_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "a078a6ecacc8df90f3ce577c5904bd237126815de799fa0ad8253ed6c8eb4db0",
+        "runs": 25,
+        "painted_pixels": 30993,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 31,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj27_every_area__guardian_basic_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "a22df11e4db19209d17b88a48684a04f6d447335554452cffe3fc98ae165e590",
+        "runs": 26,
+        "painted_pixels": 30572,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 37,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj27_every_area__guardian_basic_430_normal_430_932_1.0.json",
+        "sha256": "1412fcbe0b25319b908ec447872c85c8c41e694cb9ef96d3b16b58d910150ca7",
+        "runs": 28,
+        "painted_pixels": 20180,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 19,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj28_my_zyra__salam_from_sara_375_cap_375_667_1.3529411764705883.json",
+        "sha256": "a4dfdf6ac96a11ee1b07e5b2682a26b0b712dad135158fab77d19593b4475e49",
+        "runs": 6,
+        "painted_pixels": 17072,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj28_my_zyra__salam_from_sara_375_cap_scrolled_375_667_1.3529411764705883.json",
+        "sha256": "a754e7b05d1360c1b4251fdb054f220afc25b79fd87f1c4ccd74be7d023dc738",
+        "runs": 13,
+        "painted_pixels": 9935,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj28_my_zyra__salam_from_sara_375_normal_375_667_1.0.json",
+        "sha256": "dd53caa91a639f8832281283d60eed20fdf88150b0308849e835b7d05a81aa66",
+        "runs": 8,
+        "painted_pixels": 11630,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj28_my_zyra__salam_from_sara_375_normal_scrolled_375_667_1.0.json",
+        "sha256": "b9ea5639f18c92803fcbe93d1f4014431aefd81bdca1397f7aa7176f840615d9",
+        "runs": 15,
+        "painted_pixels": 10721,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj28_my_zyra__salam_from_sara_430_cap_430_932_1.3529411764705883.json",
+        "sha256": "baf0c312a9f4a3f024fe1db812ae121d362ec6d7d951ffffbab34562a7f2ebb8",
+        "runs": 12,
+        "painted_pixels": 20657,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 54,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj28_my_zyra__salam_from_sara_430_cap_scrolled_430_932_1.3529411764705883.json",
+        "sha256": "073a0dd6d263d158b6b80e76b92a0efad7121b1ecce70addd1863476464fa108",
+        "runs": 15,
+        "painted_pixels": 20100,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      },
+      {
+        "path": "audit/gj28_my_zyra__salam_from_sara_430_normal_430_932_1.0.json",
+        "sha256": "f0358d279a615a41b0ab86ca46491cbe0ca638d824b5c56c56a65c6b5b554a0c",
+        "runs": 18,
+        "painted_pixels": 15482,
+        "exempt_pixels": 0,
+        "modal_backdrop_exempt_pixels": 0,
+        "initials": 0,
+        "geometric_occlusion_aa_pixels": 0,
+        "raster_pixel_ratio": 1,
+        "cache_hit": false,
+        "raster_images": 7,
+        "real_shadows": true,
+        "failures": []
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj01_journeys_tab__card.png",
+      "master_sha256": "f1fc575ac112414673749f7bba2d71e30334863547660e02162a108d1e66b644",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj01_journeys__card_430_normal.png",
+      "built_sha256": "05c8f452a61b8b4d1fb1836b89d9e4616dfce9bcdfe930dad6a3538ec7bd7dda",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj01_journeys_tab__card.png",
+      "pair_sha256": "f7c7e94b490a17616eb0cf916e42e6df10cf3f3bcfddb3a816b20b8e7506d774",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Shared header/chooser, card/tiles and navigation have different font weight, border/shadow treatment and vertical positions; content and active Journeys selection agree."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj02_salam.png",
+      "master_sha256": "19d9969fc5341de980743b5d6c4667c828e1f7e861986472ea60a60c261116dd",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj02_salam__begin_430_normal.png",
+      "built_sha256": "5012f1787a3db3ac39f64228b96166bf8c2fc1a2f3b778631a4d766c690c81d1",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj02_salam.png",
+      "pair_sha256": "6dbb7777debf82fce2b51da2cae9dc19c43f890f0aa43f9096242c1d0a7f3625",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Headline breaks after “with” in build, after “Sara” in master; build adds a circular outline around the dots control; role shield is outline."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj03_salam__exchanged.png",
+      "master_sha256": "469e87cb37fb22e4088169049a323f53539a9fdd61e0af364d5003e63e39a46c",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj03_salam__exchanged_430_normal.png",
+      "built_sha256": "c02a454ae58565b4320a2b42fd4faaf84bb1f76e220111219b3cc2569a2f30e6",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj03_salam__exchanged.png",
+      "pair_sha256": "82835a96a0f6bc3b257b6780cdf980d2dd6328c0f4957612197a8ad19f303199",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Greeting bubble widths, corner shapes and transliteration line breaks differ; Arabic font shaping/weight differs; headline and foot placement differ."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj04_compatibility__revealed.png",
+      "master_sha256": "fcf4a9b05d7a8d23236c985485b21b5d9b1cd5836a5381de174f28fe50d75e0a",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj04_compatibility__revealed_430_normal.png",
+      "built_sha256": "57ccf60eddd598ccb098f64f97962b4047cb98f03115312268829b1de38d172d",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj04_compatibility__revealed.png",
+      "pair_sha256": "ec74f19f70394da931ea14e3b85ba7a91b7c6d19e3502dae95909928e5a023a3",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Current corrected master and build are both 1290×2796 with loaded Adam/Sara stand-ins; earlier native-size and blank-photo differences were resolved by Q267.",
+        "Score ring/name/stage spacing differs; “See every area ›” is dark in build and gold in master; strongest-area panel rows/chips have different weight/spacing."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj05_bio__open.png",
+      "master_sha256": "6f1c56f5a808bb2d598df75f66942de9195dfbe794daea42a1142c4502b7c504",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj05_bio__open_430_normal.png",
+      "built_sha256": "2afd4c7d600060183f806026f6a5fc26fc9ef1a596a3f849758ce60cccd91aea",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj05_bio__open.png",
+      "pair_sha256": "31d9f2f3a3ccf803dbb99e92dfd2d68fc5fe2cfdaa4797b09528c8a681d40c4c",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Bio quotation has different word-boundary line breaks and vertical spacing; pair statuses/rings and footer glyph differ."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj06_meet__send_salam_back.png",
+      "master_sha256": "85a66b299b3dd4e256d45109156fbda30cf92f9e620137529d08bc1bdc064db2",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj06_meet__reply_430_normal.png",
+      "built_sha256": "47c3d5c1acc351e9e1d9af3635fba064ad1218e251e88ba2a235efb2a4f70e65",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj06_meet__send_salam_back.png",
+      "pair_sha256": "590d6f01866d2ac05860c4897c8500e0618293ced9e6630c11fb4a684f43efb3",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Detail wraps to three lines in build versus two in master; panel/row dimensions differ.",
+        "Build shows Hassan (you)/Yusuf; reference shows Hassan Khan (you)/Yusuf Khan. Host intentionally supplies first names; capture does not invent surnames.",
+        "Shield glyphs are outline in build and divided-fill in reference."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj07_meet__salam_sent.png",
+      "master_sha256": "da420612245ea7f047dd3b0d11de5996a01a8e2bce770ba1722c914407232518",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj07_meet__salam_sent_430_normal.png",
+      "built_sha256": "8489dee554f2f8c9195c7f1080d28f115f7f097a190b8482037ab361400bc6c1",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj07_meet__salam_sent.png",
+      "pair_sha256": "4a0b4a92ec24561cb571bd7073f92b4368a37752a971c85890fe59db8b8e874b",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Same own-Guardian first-name/reference-surname difference as gj06.",
+        "Reply chip, row height, helper wrapping, panel spacing and shield glyph treatment differ."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj08_answers__writing.png",
+      "master_sha256": "40d71a5feb1aadfd9052f189b9b8e0f18fb0a2883974efcf3045e07673470a8d",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj08_building__writing_430_normal.png",
+      "built_sha256": "e67b1ae65bbbb4841c6f91f9d33d4302e57676748a52158d6b9de8853ab3f191",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj08_answers__writing.png",
+      "pair_sha256": "7fffa4b3502828a5a5596241ae6648bdd4bf4b4b57fa1ee4c44e424d91cedd2d",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Panel glyphs, font weight, row spacing, pair/status positions and lower button placement differ; wording/state agree."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj09_answers__open.png",
+      "master_sha256": "85fa9a8c36dbd9edb5d8b06766308daa774668a8a14ea7fc4158bbca5bfa9175",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj09_building__open_430_normal.png",
+      "built_sha256": "a95b9eb7ac8fe7b2173cf50146ac48e29fbfe2caf5cec697a134f3875f13cfbe",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj09_answers__open.png",
+      "pair_sha256": "4043cae7ec9e0ad9ea195c0125f9daf611e0d67e362af43ce24862d3ecb92ed2",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "The two “Answers shared” status labels nearly meet in build; master leaves a clear gap.",
+        "Helper wraps at different words; headline/button/pair positions and action shadow differ."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj10_answers__reader.png",
+      "master_sha256": "62fdca8d0a62000d8fd87da5ddbf4c053d5b3c88d5a82d289861f520b91b7208",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj10_building__reader_430_normal.png",
+      "built_sha256": "1abc835505d993cbe361f1249e304f19df1eaa9191ebdd29fd39193cde3045ba",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj10_answers__reader.png",
+      "pair_sha256": "23e4ff4bf80afbd949844688cdd7c2b8f72578b84d71fcb3c930b3555160fb7c",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Question wraps at different words; answer panels and foot are positioned differently.",
+        "Build Next label sits towards the left of its pill; master centers it. Footer is shield in build and lock in reference."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj11_family_review.png",
+      "master_sha256": "248d4cf06838887ed85a8095f5fcf0358d1f52dd94d259e055915beb191f4df9",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj11_family_review_430_normal.png",
+      "built_sha256": "8a2f5c13fc2449b90b3e6a947a0ff083b779368486acb37c061187b4d81f88eb",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj11_family_review.png",
+      "pair_sha256": "59c30a9bbdd5188acda5698fd39393a4fc702cb9f103e2b8fbb27cb40d55c395",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Main-Guardian row labels wrap to two lines in build, one in master, making the panel taller; review headline/help/panel positions differ.",
+        "Read-answers link, Pause/Continue pills and shield glyphs differ in weight/spacing/shadow.",
+        "At 430×932 with 23/17 text scale, the scrolled Main Guardian row and Reviewing status are cramped with very little visible gap; no text is removed to match the master."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj12_family_review__continued.png",
+      "master_sha256": "08171ac554220a2786df0134bc46488a4e816ad534e8bde2c07fc49bfd3073f6",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj12_family_review__continued_430_normal.png",
+      "built_sha256": "ed4bac1ec594fc10c67694ca8945e851a4f1f33bdc35257d032f1757425eec1b",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj12_family_review__continued.png",
+      "pair_sha256": "5919f211488db0e105dda135ffc1608b6ea9f7cf41904cb2885147729f026ebe",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Continued review panel has the same wrapping/taller-row differences as gj11; helper takes three build lines versus two reference lines; button/panel positions differ."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj13_family_review__paused.png",
+      "master_sha256": "ef8980e810dcb19293a1782e6c3a8041616c5839ae828ffada12174c6e862174",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj13_family_review__paused_430_normal.png",
+      "built_sha256": "95a8ef04de60e43098d6e68af7706bfe16f5261d0febda9cada8f58eca642ce0",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj13_family_review__paused.png",
+      "pair_sha256": "efbd1f77c4123ffc0d78606c57d71133f3ee9aa0dda48e3c2a1fef3efc2b3fb0",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Paused-review paragraph wraps at different words; panel and row-label layout differ; outline-shield/reopen-button rendering differs.",
+        "The reference shows “Read their answers ›”; this link is not visible in the final 430-normal main capture viewport. This records the viewport difference and does not claim the action is absent from every scroll position."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj14_family_compatibility__intro.png",
+      "master_sha256": "444270791d8811b630b4c70f69bd1f62a601821ea3386f96a79a87d72c027e44",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj14_family_compatibility__intro_430_normal.png",
+      "built_sha256": "b608fe494d5ae405ecae26f4240a5aebc0de6f986acbc57b398803aab17f51ba",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj14_family_compatibility__intro.png",
+      "pair_sha256": "bd9cdb179100b5c73ae38375ad949561cf46fd70e6779e8692d17803a5ed0d97",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Stage introduction and HOW THIS STAGE WORKS panel have different vertical positions, font weight/row spacing and icon variants; text/state agree."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj15_family_compatibility__question.png",
+      "master_sha256": "1dd4068a0ba5afc0e71b58f5c816c82ab3a94ba6dd58d5a8fa360b30541bb1a6",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj15_family_compatibility__question_430_normal.png",
+      "built_sha256": "48d5e04c434bdddaa64a1c41ae79ad688c19dde37e80cbae2c199f488340ca2b",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj15_family_compatibility__question.png",
+      "pair_sha256": "501c71f14d4d0c9bf1e036bcb132362601b24ee45bc81ec191be070dd02fdcb3",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Question wraps after “this” in build and after “expectations” in master; field/panel heights and counter/button placement differ; hint glyph weight differs."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj16_family_compatibility__review_answers.png",
+      "master_sha256": "eb55296056b626c25def46cfc71c9ba8681b663889eaa4e531dd4784f4aaa901",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj16_family_compatibility__review_430_normal.png",
+      "built_sha256": "b44dbf737e530f5efac54c6159a4bdb8bca8634ac657d55a65ac06addbe50009",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj16_family_compatibility__review_answers.png",
+      "pair_sha256": "b42ab91aa45703c1cedbc4172879346cffa9cd5a6dc0511aa0ce8005592d1db8",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Review rows cluster closer together vertically in build; master distributes four rows over more height.",
+        "Answer previews truncate at different words; panel/header/action positions and text weight differ."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj17_family_compatibility__sealed.png",
+      "master_sha256": "0128a80949fb2e2968a855ba859512a9e5e93fdf858db3cba6b62cf33362aefa",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj17_family_compatibility__sealed_430_normal.png",
+      "built_sha256": "b512f662eec0614d90088305810b3c0ba2cc516a27f3583397339ed1a98a132c",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj17_family_compatibility__sealed.png",
+      "pair_sha256": "14227fd67c76b7843cc6e435943e79410314944f801479b2823bc6d6e7556efa",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Other-family Main-Guardian label wraps in build; WHO HAS FINISHED panel has taller/different rows; headline/panel placement and glyph variants differ."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj18_open_conversation__chat.png",
+      "master_sha256": "74107678102730e3d283d7b3f7dffd2911d0d53bf993a8d6c3796547a7280a5f",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj18_open_conversation_430_normal.png",
+      "built_sha256": "efe009b2840c8ceea1f445dff3f518ed3cc30689dfdf5be02f860a227f5b18a3",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj18_open_conversation__chat.png",
+      "pair_sha256": "7f057edec3f5afb470a49d7176e03160c5423c6084863a1913974d8890c590d1",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Reader-disclosure pill puts shield at left edge and chevron at right edge in build; reference groups them beside centered text.",
+        "Conversation author labels/insets, bubble dimensions, vertical spacing, input styling and outlined Send glyph differ.",
+        "Three named messages and times agree."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj19_options.png",
+      "master_sha256": "941265af504c80e36e7f8357722530be952240b988b12297c77c8b3b54d7f1e6",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj19_options_430_normal.png",
+      "built_sha256": "7d7d2488049390342c05b76a66f79703b2f54852328d90d0bb2cddae4ac3ca5f",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj19_options.png",
+      "pair_sha256": "8188cb2d4eff01cc642c2dc0b65ed7140b9af2b2516fe51226b39257e7d12b6d",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Current corrected master and build are both 1290×2796 with loaded pair stand-ins; earlier native-size and blank-photo differences were resolved by Q267.",
+        "Sheet is taller; first-row placement, row spacing, title/foot alignment and glyphs differ. Reference has row dividers; build has no visible dividers. Guardian Circle icon is forum in build, groups in reference."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj20_who_can_see.png",
+      "master_sha256": "d913b8b923b16d9af8310fb1188ee4625a7f7b9d957464bc9a98c0ea560c909c",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj20_who_can_see_430_normal.png",
+      "built_sha256": "a6d6624b6590f8ac6f5c9a387b48ee72bd56d6f6982b2af3e2b0d6a9ba15e703",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj20_who_can_see.png",
+      "pair_sha256": "1c297352ed0abb1bd2615818260a29b6f0a95313b869d953012df340f7a77816",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Who-can-see sheet title/paragraph, row heights/spacing, border/shadow treatment and Done placement differ; five names/roles and privacy initials agree."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj21_journey_ended.png",
+      "master_sha256": "a6c72c43160037e9fa983eafd8f0e0d2a51ec5d873f879486c2e2b4fce5d6dc8",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj21_ended_430_normal.png",
+      "built_sha256": "4f9e65b2daf9bf26cef6c5d67e8561782132aafa60675bfb95720b4f53bffacd",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj21_journey_ended.png",
+      "pair_sha256": "5a6dc62442d0d2be3b496b487d0e8b4746b3e0b60dc59aace6fae76ab7086632",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Ended title breaks after “has” in build and after “with” in master.",
+        "Summary values use a left-aligned value column in build and right alignment in master; panel/button positions and footer shield-versus-lock differ.",
+        "Ended by, reason, dates and reached stage agree in this fixed fixture."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj22_additional__family_review.png",
+      "master_sha256": "695df2413868499fb743ca72978c37d52163c9c79ebec685802da7c75e7e227f",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj22_additional__review_430_normal.png",
+      "built_sha256": "baeeef27f4514e6dbe684f6170a0b4ac78e7c611720ebc597dd851db7e37774d",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj22_additional__family_review.png",
+      "pair_sha256": "7679bd9cdfbe6fa3ba4de4ba73aca06d91b22203b940483adefb77c36a2bbc8b",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Additional-Guardian review row labels wrap in build; panel is taller; title/help and lower status/foot positions differ; outline-shield glyphs differ.",
+        "The two “Answers shared” status labels nearly touch in the build versus a clear reference gap; “Read their answers ›” remains visible in the normal 430 capture."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj23_additional__conversation_view_only.png",
+      "master_sha256": "8d5bc2621ed2964d31273f118c0e9902c29413021e743b78c0f73a86abd7c5bb",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj23_chat_off_430_normal.png",
+      "built_sha256": "20c3546e409e7385bc60fb3bcd834c6c70b7841e40eea802587e36b3155d1cff",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj23_additional__conversation_view_only.png",
+      "pair_sha256": "1a188fd720fab2a57b6bda39374429ad499a7ddb2756821eb76eaae123c7eb46",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Conversation differences as gj18; read-only card position/lock glyph differs; Chat-off wording and role restriction agree.",
+        "Reference footer includes a shield; build footer is text only."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj24_journeys_tab__not_shared.png",
+      "master_sha256": "c392d40a1d2e4f55cf102a4b431b4a70f20b2fab09dbc94d8ddd7b9c23935218",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj24_not_shared_430_normal.png",
+      "built_sha256": "4788a1c3223b03922f429c29327fb5d9473cca71e4071c8ba750df0c2d0e9200",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj24_journeys_tab__not_shared.png",
+      "pair_sha256": "13ac3ca0a59b167989192d94c6500fd878f9efeb3419c0ef8b6ef736a9a7fb72",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Card/header/chooser/nav typography, card/tile positions and border/shadow treatment differ; Not-shared state, disabled action and no admission agree."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj25_basic__conversation_read_only.png",
+      "master_sha256": "35591e3467216e9fcc5455b2a6ea79cb94a493ee95ce4ff5aa5e9f6a51b2273d",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj25_basic_430_normal.png",
+      "built_sha256": "07c6b84d0af69277637100e2f947bc6010f1fce35548552ea25c42cdec533813",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj25_basic__conversation_read_only.png",
+      "pair_sha256": "0b392778250a2465f2dd04ecd68de147f9da26f672fe3368287d9de65726d31c",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Conversation differences as gj18; read-only card position/lock glyph differs.",
+        "Reference footer includes a shield; build footer is text only. Basic restriction wording agrees."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj26_every_area__guardian_one.png",
+      "master_sha256": "9e82ddeb46c068291fbbc468e3d287b4e9db67bd7b4022f594089eeb2cb02697",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj26_every_area__guardian_one_430_normal.png",
+      "built_sha256": "6f907cac46a659d73298165f19d20d037f86b17d01596f8a52c015f8e5550832",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj26_every_area__guardian_one.png",
+      "pair_sha256": "ee1571da990a3d27f7539a346bb6532195bc1da0b49a8b9392fb49f8ad61893c",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Current corrected master and build are both 1290×2796; earlier native-size difference was resolved by Q267.",
+        "Existing protected LOCK27 reader has page dots absent from the corrected master; card/heading/rows/chips have different size, position and weight.",
+        "Reader says “How you and Sara…” while master says “How Adam and Sara…”; all twelve area labels/bands agree."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj27_every_area__guardian_basic.png",
+      "master_sha256": "7606d9c292ad8bb0f89a7ce83b916dcf5ff0b3b660f431e85edb1f166e49092d",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj27_every_area__guardian_basic_430_normal.png",
+      "built_sha256": "67d3dac4118885b9c748be9e3e8348dc8f5ead8d72694005ae88d757919b0a71",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj27_every_area__guardian_basic.png",
+      "pair_sha256": "e1802003c1c8fe61181d1f240fcd570784a3982b4c2018f7c0a9117547204fd8",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": true,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Current corrected master and build are both 1290×2796; existing-reader page dots, card/heading/rows and glyphs differ as gj26.",
+        "Reader says “How you and Sara…” versus master “How Adam and Sara…”.",
+        "Reference has Guardian One explanatory footer; existing protected reader ends after See Guardian One. All twelve areas are Locked and the action is present."
+      ]
+    },
+    {
+      "master": "PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj28_my_zyra__salam_from_sara.png",
+      "master_sha256": "87bb4bc4a3e020b99d2207463675e9da465417ff557c4a06c10358b75a7448ca",
+      "master_pixels": [
+        1290,
+        2796
+      ],
+      "built": "SOURCE/build/line189/2026-12-06_Q266/screens/gj28_my_zyra__salam_from_sara_430_normal.png",
+      "built_sha256": "a9a3cc3413dc9088ea108d600422787f8c658f133110e87d5ea2ac2c0f285a25",
+      "built_pixels": [
+        1290,
+        2796
+      ],
+      "pair": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/comparisons/gj28_my_zyra__salam_from_sara.png",
+      "pair_sha256": "53b66df779b5f324ec01c94e78c0bc3179af63bffc21ce13908cfba4653efdc6",
+      "pair_pixels": [
+        2600,
+        2796
+      ],
+      "master_bounds": [
+        0,
+        0,
+        1290,
+        2796
+      ],
+      "built_bounds": [
+        1310,
+        0,
+        1290,
+        2796
+      ],
+      "review_reused_for_identical_pixels": false,
+      "verdict": "DIFFERENCES",
+      "visual_observations": [
+        "Current corrected master and build are both 1290×2796; header/dots/Needs-you card/action/chip/tile/nav spacing and font/glyph/shadow treatment differ.",
+        "The corrected final build chip reads “Adam · Meet the Guardians”, matching the locked master wording. The premature Q268 hold was withdrawn and the admitted-only mapping was corrected; remaining rendering/fixture differences are recorded separately.",
+        "Reference fixture has 1 new Journey request, 2 ended Journeys and 2 new notifications; actual host fixture has None, None and 1 new. No history/request grants were invented to change these existing tiles.",
+        "Exact Salam title/detail/button wording, mail icon and Needs you · 1 of 2 are present.",
+        "In genuine compact/large-text frames the Adam chip and lower tiles continue below the main viewport; supplied scrolled frames show the full corrected chip and tile values. Both supported people chips stack when space requires it. The large-text Introductions tile wraps within the word, as shown, rather than being removed.",
+        "In the final 430-normal pair the master keeps Adam/Yusuf chips on one horizontal row; the build stacks them on two rows and begins the tiles lower. Tile/bottom-navigation positions therefore remain different after the wording fix."
+      ]
+    }
+  ]
+}

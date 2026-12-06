@@ -44,10 +44,13 @@ class ZyraJourneyTabCard {
     this.seekerOne = false,
     this.actionLabel = 'Continue Journey',
     this.actionEnabled = true,
+    this.progressStage,
   });
 
   final String id, firstName, details, stageLabel, nextStep;
   final int stageNumber;
+  final int? progressStage;
+  bool get hasStageProgress => stageNumber > 0 || progressStage != null;
   final ImageProvider? photo;
   final bool unavailable;
   final String? fullName, location;
@@ -936,7 +939,7 @@ class ZyraJourneyProfilesCard extends StatelessWidget {
             (card.seekerOne ? 7 + zyraCardOneHeight(context) : 0) +
             8 +
             zyraCardTextHeight(context, stage, _journeyCaps, width) +
-            (card.stageNumber > 0 ? 14 : 0);
+            (card.hasStageProgress ? 14 : 0);
         final actionHeight = math.max(
           52.0,
           zyraCardTextHeight(
@@ -1004,12 +1007,14 @@ class ZyraJourneyProfilesCard extends StatelessWidget {
                                           ? TextAlign.start
                                           : TextAlign.center,
                                     ),
-                                    if (card.stageNumber > 0) ...[
+                                    if (card.hasStageProgress) ...[
                                       const SizedBox(height: 10),
                                       FractionallySizedBox(
                                         widthFactor: compact ? 1 : .7,
                                         child: _JourneyProgress(
-                                          stage: card.stageNumber,
+                                          stage:
+                                              card.progressStage ??
+                                              card.stageNumber,
                                         ),
                                       ),
                                     ],

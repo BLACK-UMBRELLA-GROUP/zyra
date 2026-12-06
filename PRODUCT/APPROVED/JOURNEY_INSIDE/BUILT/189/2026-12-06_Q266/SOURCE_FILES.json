@@ -1,0 +1,37 @@
+{
+  "base_commit": "5a25bc69024603dabb785c4727cab5f12d30859b",
+  "frozen_utc": "2026-12-06T09:17:53.348391+00:00",
+  "files": {
+    "README.md": "5a73b5ec3a7f75ab90a86c29050680e7193c4713d03deac3c58f8c2ff274a6fb",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "74dad1daf226b01bb8c1f5f524a3171a2629456ebd1ba24124cc2d2f34a1b3b7",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart": "a19c0e80e978921e79ec82f524bb4953aa1a1cc7b5a0dde1c1388137781bb63c",
+    "SOURCE/lib/dev/zyra_one_journey_inside_guardian.dart": "b26db2abbd4af960439be74aa3e96621ffef893d0a4792a3cc61eb3781940dff",
+    "SOURCE/lib/dev/zyra_one_journey_inside_page.dart": "7f1ca2f3e38cf7616e023ed160c2a2bb08cd3ac6259af48a85918a9859470046",
+    "SOURCE/lib/dev/zyra_one_journey_inside_state.dart": "356ce890338050b130d9409a4e836c3e49e3ccb2f2cd0f8a12be51c20e380978",
+    "SOURCE/lib/dev/zyra_one_journey_tab.dart": "50a24362a72ccca3b15e035229adfd85ec5723608d31585b7820125cd2cff644",
+    "SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart": "199dd493b3d085bf49be48a356ef9739552487a875df0a5147a283bd0898ed2e",
+    "SOURCE/lib/dev/zyra_preview_navigation_checkpoint.dart": "319093bb676017344f36202c0dc1951d4b3fe9996dc3d5c9ccff4e950adb323f",
+    "SOURCE/lib/dev/zyra_view_request_draft_model.dart": "fcd7596ad6c053a4feb76eda3debe31d368aad3fa0c8eb87866fd731e1786f92",
+    "SOURCE/test/focus_shell_guards_test.dart": "63699de58316d117235248c3251ca203d01183858fa9092cfab467280f21a74f",
+    "SOURCE/test/guardian_journey_ended_test.dart": "adfc5cb8faa03605c97e9b9fda9924a23e79696b4fe3d92ab5a0f9bd5fb414c2",
+    "SOURCE/test/guardian_journey_inside_host_test.dart": "a2231515c42316b7d69bf4d3d5b5597952000df4490c3b43d1a2df7b482c66f7",
+    "SOURCE/test/guardian_journey_inside_state_test.dart": "91f305b6c217d9cf613246e64c0765d94d09cd95e4e73d2a8acd553df87bf818",
+    "SOURCE/test/guardian_journey_q266_host_test.dart": "75894487f3507504289982e18e1453bbf9d190f968d2ae736c54da8c31a85b67",
+    "SOURCE/test/guardian_journey_q266_test.dart": "e8a5888531b2d5fa5831855023ab2fbac01d798a933dcc18d142d6afc0fc9fac",
+    "SOURCE/test/visual/line104_own_photo_test.dart": "c805f6d13b952b2d7656240d8516cf2d1c0062642a01e564299d516b2e43fc4e",
+    "SOURCE/test/visual/line126_remaining_routes_test.dart": "f3888d35b1ca08c0bb6fa5a0531e36db7d733de3ed5a8b06ba42ab8e2f8b0b47",
+    "SOURCE/test/visual/line189_guardian_journey_capture_test.dart": "8e5205c93c452b0f1a06880576e85e7bb719ddfeddf818a98b7337bfba49f2f9",
+    "SOURCE/test/visual/line88_guardian_compatibility_test.dart": "0585966ea648680a67d46cb46a9be6f499628c4ff78a6727765dd9bde9732dc8",
+    "SOURCE/test/visual/lock8_v5_guardian_journeys_test.dart": "80669a26ca671c2ee01f175fef7acd79545d81e366e057ed4d34d556809c9ff3"
+  },
+  "candidate_digest": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
+  "preflight_correction": "One analyzer info: required braces on the new modal guard; no behavior change.",
+  "previous_digest": "ce376da0323e0395e1ba5bfe55141ccd6de9b6d058a0fc1f88ac6f3a82172159",
+  "capture_assertion_correction": "Exact words allow shared balanced-title newline only; all geometry and text audits retained.",
+  "visual_review_corrections": [
+    "Direct scene Sara photo uses canonical unchanged draftCompatibilityPhoto(Sara).",
+    "My ZYRA chip uses actual admitted stage3 label required by MY_ZYRA V8 \u00a76/gj28; other states/reviews unchanged; no stage disclosure to not-shared viewers."
+  ],
+  "authorized_label_mapping": "Admitted stage3 branch now returns exact locked Meet the Guardians; four strict asserts retained. Q268 premature L49 hold withdrawn; individual component failures were not three failed full-gate runs.",
+  "additional_scope": "Two existing route fixtures migrated against explicit LOCK53 replacement, no skip or source opener. README updated per public check F. Original18 inputs unchanged after successful456+21+4 checks."
+}

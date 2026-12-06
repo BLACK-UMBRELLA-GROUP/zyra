@@ -1,6 +1,7 @@
 // LOCK 53 / DOC-ZYRA-0588. Fictional preview presentation; authority stays
 // with the admitted host and the attempt-bound local state.
 import 'dart:async';
+import 'dart:convert';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -11,9 +12,12 @@ import '../theme/zyra_button_style.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_floating_surface.dart';
+import '../widgets/zyra_seeker_avatar.dart';
 import 'zyra_compatibility_demo.dart';
 import 'zyra_one_journey_inside_content.dart';
 import 'zyra_one_journey_inside_state.dart';
+
+part 'zyra_one_journey_inside_guardian.dart';
 
 class ZyraInsideGuardian {
   const ZyraInsideGuardian({
@@ -21,9 +25,10 @@ class ZyraInsideGuardian {
     required this.relationship,
     this.isMain = false,
     this.canRead = true,
+    this.viewer = false,
   });
   final String name, relationship;
-  final bool isMain, canRead;
+  final bool isMain, canRead, viewer;
 }
 
 class ZyraInsideMessage {
@@ -31,8 +36,10 @@ class ZyraInsideMessage {
     required this.text,
     required this.mine,
     required this.time,
+    this.author,
   });
   final String text, time;
+  final String? author;
   final bool mine;
 }
 
@@ -65,6 +72,22 @@ class ZyraOneJourneyInsidePage extends StatefulWidget {
     this.canPresentOwnedSheet,
     this.canPresentOwnedConfirm,
     this.ownCompatibilityUnlocked = false,
+    this.guardian = false,
+    this.guardianMain = false,
+    this.guardianBasic = false,
+    this.guardianChat = false,
+    this.ownName = 'Adam',
+    this.ownPhotoSource,
+    this.ownPhotoAlignment = Offset.zero,
+    this.onCircle,
+    this.endedSummary,
+    this.guardianScoreAvailable = false,
+    this.guardianCompatibilityActionKey,
+    this.guardianOwnMainAuthor = true,
+    this.guardianAnswerAuthorName = 'Hassan',
+    this.onTitlePresented,
+    this.onCompatibilityFromSheet,
+    this.onCircleFromSheet,
   });
   final ZyraJourneyInsideState state;
   final VoidCallback onLeave,
@@ -80,6 +103,25 @@ class ZyraOneJourneyInsidePage extends StatefulWidget {
   final bool ownOne, peerOne, conversationSeen, showTitle, arabicOnly;
   final int compatibilityScore;
   final bool ownCompatibilityUnlocked;
+  final bool guardian, guardianMain, guardianBasic, guardianChat;
+  final String ownName;
+  final String? ownPhotoSource;
+  final Offset ownPhotoAlignment;
+  final VoidCallback? onCircle;
+  final bool guardianScoreAvailable, guardianOwnMainAuthor;
+  final String guardianAnswerAuthorName;
+  final String? guardianCompatibilityActionKey;
+  final VoidCallback? onTitlePresented;
+  final void Function(bool Function() isCurrentSheet)? onCompatibilityFromSheet,
+      onCircleFromSheet;
+  final ({
+    String endedBy,
+    String reason,
+    String dates,
+    int stage,
+    String stageName,
+  })?
+  endedSummary;
   final bool Function()? canInteract,
       canPresentOwnedSheet,
       canPresentOwnedConfirm;
@@ -111,10 +153,23 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
   @override
   void didUpdateWidget(covariant ZyraOneJourneyInsidePage oldWidget) {
     super.didUpdateWidget(oldWidget);
+    _startTitleIfNeeded();
     if (_readerRoute != null && !_readerAuthority) _dismissReader();
+    if (!identical(oldWidget.state, widget.state) ||
+        oldWidget.guardianMain != widget.guardianMain ||
+        oldWidget.guardian != widget.guardian ||
+        (!widget.state.active && !_readerAuthority)) {
+      _guardianReading = null;
+      _answerIdentity = null;
+      _answer.clear();
+      _message.clear();
+    }
   }
 
+  int? _guardianReading;
+  bool _guardianOptions = false;
   bool _title = false;
+  bool _titleStarted = false;
   String? _answerIdentity;
   ZyraJourneyInsideState get s => widget.state;
   String get name => s.peerName;
@@ -145,11 +200,20 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    _startTitleIfNeeded();
+  }
+
+  void _startTitleIfNeeded() {
     if (widget.showTitle &&
-        !_title &&
-        _titleTimer == null &&
-        !MediaQuery.disableAnimationsOf(context)) {
+        !_titleStarted &&
+        s.active &&
+        (widget.canInteract?.call() ?? true) &&
+        (widget.guardian || !MediaQuery.disableAnimationsOf(context))) {
+      _titleStarted = true;
       _title = true;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && s.active) widget.onTitlePresented?.call();
+      });
       _titleTimer = Timer(const Duration(milliseconds: 1800), () {
         if (mounted) setState(() => _title = false);
       });
@@ -165,6 +229,8 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
     _message.dispose();
     super.dispose();
   }
+
+  void updatePresentation(VoidCallback action) => setState(action);
 
   void act(bool Function() action) {
     if (canInteract && action()) widget.onChanged();
@@ -232,7 +298,9 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
             ),
             if (status != null && status.isNotEmpty) ...[
               const SizedBox(width: 8),
-              text(status, ZyraText.helper(), align: TextAlign.right),
+              Flexible(
+                child: text(status, ZyraText.helper(), align: TextAlign.right),
+              ),
             ],
           ],
         ),
@@ -296,14 +364,27 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
       shape: BoxShape.circle,
       border: one ? Border.all(color: ZyraColors.edgeGold, width: 1.5) : null,
     ),
-    child: CircleAvatar(
-      backgroundColor: const Color(0xFFF1E7CC),
-      backgroundImage: image,
-      child: image == null
-          ? Icon(Icons.person, size: size * .7, color: const Color(0xFF9D926F))
-          : null,
+    child: ZyraSeekerAvatar(
+      photo: identical(image, widget.ownPhoto)
+          ? widget.ownPhotoSource ?? _photoSource(image)
+          : _photoSource(image),
+      size: size - (one ? 6 : 0),
+      alignmentX: identical(image, widget.ownPhoto)
+          ? widget.ownPhotoAlignment.dx
+          : 0,
+      alignmentY: identical(image, widget.ownPhoto)
+          ? widget.ownPhotoAlignment.dy
+          : 0,
     ),
   );
+  String? _photoSource(ImageProvider? image) => switch (image) {
+    AssetImage(:final assetName) => assetName,
+    MemoryImage(:final bytes) =>
+      'data:image/jpeg;base64,${base64Encode(bytes)}',
+    NetworkImage(:final url) => url,
+    _ => null,
+  };
+
   Widget person(
     String label,
     ImageProvider? image,
@@ -369,7 +450,10 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
         : s.stage == 1
         ? s.sentSalam
         : s.stage == 2
-        ? (s.bio ? s.bioShared : s.compatibilityChosen)
+        ? (s.bio
+              ? s.bioShared
+              : s.compatibilityChosen ||
+                    widget.guardian && widget.guardianScoreAvailable)
         : s.stage == 3
         ? true
         : s.sealed;
@@ -378,11 +462,23 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
         : s.stage == 1
         ? s.peerSentSalam
         : s.stage == 2
-        ? (s.bio ? s.peerBioShared : s.peerCompatibilityChosen)
+        ? (s.bio
+              ? s.peerBioShared
+              : s.peerCompatibilityChosen ||
+                    widget.guardian && widget.guardianScoreAvailable)
         : s.stage == 3
         ? true
         : s.peerSealed;
-    String status(bool done) => s.onHold || s.stage == 3
+    String status(bool done) =>
+        widget.guardian && s.isQuestionStage && s.answersOpened
+        ? 'Answers shared'
+        : widget.guardian &&
+              s.isQuestionStage &&
+              s.questionMode == ZyraJourneyQuestionMode.intro
+        ? s.stage == 7
+              ? 'Answering'
+              : 'Writing'
+        : s.onHold || s.stage == 3
         ? (done ? 'Main Guardian here' : 'No Main Guardian')
         : s.stage == 1
         ? (done
@@ -406,8 +502,10 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
         ? 'Answers sealed'
         : 'Still writing';
     if (s.stage == 2 && !s.bio && !s.onHold) {
-      final open = ownDone && peerDone;
-      final seen = open || widget.ownCompatibilityUnlocked;
+      final open = widget.guardian
+          ? widget.guardianScoreAvailable
+          : ownDone && peerDone;
+      final seen = open || !widget.guardian && widget.ownCompatibilityUnlocked;
       Widget connector(bool chosen) => Flexible(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 44),
@@ -426,7 +524,11 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
       Widget who(bool mine) => Padding(
         padding: const EdgeInsets.only(top: 25),
         child: person(
-          mine ? 'You' : name,
+          mine
+              ? widget.guardian
+                    ? widget.ownName
+                    : 'You'
+              : name,
           mine ? widget.ownPhoto : widget.peerPhoto,
           mine ? widget.ownOne : widget.peerOne,
           (mine ? ownDone : peerDone) && !open,
@@ -497,11 +599,15 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           person(
-            'You',
+            widget.guardian ? widget.ownName : 'You',
             widget.ownPhoto,
             widget.ownOne,
-            ownDone,
-            status(ownDone),
+            widget.endedSummary == null && ownDone,
+            widget.endedSummary?.endedBy == widget.ownName
+                ? 'Ended it'
+                : widget.endedSummary != null
+                ? ''
+                : status(ownDone),
             size: question || s.onHold || s.stage == 3 ? 66 : 88,
             shield: s.onHold || s.stage == 3,
           ),
@@ -538,8 +644,12 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
             name,
             widget.peerPhoto,
             widget.peerOne,
-            peerDone,
-            status(peerDone),
+            widget.endedSummary == null && peerDone,
+            widget.endedSummary?.endedBy == name
+                ? 'Ended it'
+                : widget.endedSummary != null
+                ? ''
+                : status(peerDone),
             size: question || s.onHold || s.stage == 3 ? 66 : 88,
             shield: s.onHold || s.stage == 3,
           ),
@@ -557,7 +667,7 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
           margin: EdgeInsets.only(right: i == 7 ? 0 : 3),
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(4),
-            color: i < s.stage
+            color: widget.endedSummary == null && i < s.stage
                 ? const Color(0xFFC08A3A)
                 : const Color(0x1F3E2E1E),
           ),
@@ -570,7 +680,7 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
     child: Column(
       children: [
         cap(
-          'STAGE ${s.stage} OF 8 · ${stageTitle.toUpperCase()}${s.onHold ? ' · ON HOLD' : ''}',
+          'STAGE ${s.stage} OF 8 · ${widget.endedSummary != null ? 'JOURNEY ENDED' : stageTitle.toUpperCase()}${s.onHold ? ' · ON HOLD' : ''}',
           location: true,
         ),
         const SizedBox(height: 9),
@@ -617,7 +727,11 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              text(g.name, ZyraText.mainText(), align: TextAlign.left),
+              text(
+                '${g.name}${widget.guardian && g.viewer ? ' (you)' : ''}',
+                ZyraText.mainText(),
+                align: TextAlign.left,
+              ),
               text(
                 '${g.relationship}${g.isMain ? ' · Main Guardian' : ''}',
                 ZyraText.detail(),
@@ -1021,7 +1135,14 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
           if (sent)
             Padding(
               padding: const EdgeInsets.only(top: 5),
-              child: text(reply ? name : 'You', ZyraText.detail()),
+              child: text(
+                reply
+                    ? name
+                    : widget.guardian
+                    ? widget.ownName
+                    : 'You',
+                ZyraText.detail(),
+              ),
             ),
         ],
       ),
@@ -1091,10 +1212,15 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
   }
 
   Widget questionReviewRow(int i) {
-    final qs = ZyraInsideContent.questions(s.stage);
+    final qs = widget.guardian
+        ? ZyraInsideContent.familyResponses
+        : ZyraInsideContent.questions(s.stage);
+    final answers = widget.guardian ? s.guardianAnswers : s.answers;
     return InkWell(
-      key: ValueKey('inside_edit_$i'),
-      onTap: () => act(() => s.goToQuestion(i)),
+      key: ValueKey('${widget.guardian ? 'guardian_' : ''}inside_edit_$i'),
+      onTap: () => act(
+        () => widget.guardian ? s.goToGuardianQuestion(i) : s.goToQuestion(i),
+      ),
       child: Container(
         constraints: const BoxConstraints(minHeight: 44),
         padding: const EdgeInsets.symmetric(vertical: 6),
@@ -1123,9 +1249,7 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
                 children: [
                   text(qs[i].topic, ZyraText.mainText(), align: TextAlign.left),
                   Text(
-                    s.answers[i].trim().isEmpty
-                        ? 'Not answered yet'
-                        : s.answers[i],
+                    answers[i].trim().isEmpty ? 'Not answered yet' : answers[i],
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: ZyraText.detail(),
@@ -1145,7 +1269,9 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
     children: [
       heading('Read yours once more.'),
       help(
-        s.stage == 7
+        widget.guardian
+            ? 'Sealed answers wait for ${widget.ownName}, $name and $name’s family. You all open them together.'
+            : s.stage == 7
             ? 'Sealed answers wait for $name and both families. You all open them together.'
             : 'Sealed answers wait for $name. You open them together.',
         top: 6,
@@ -1454,15 +1580,23 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
     const SizedBox(height: 6),
   ]);
   Widget questionWriting(double height) {
-    final i = s.questionIndex;
-    final identity = '${s.peerId}/${s.stage}/$i';
+    final i = widget.guardian ? s.guardianQuestionIndex : s.questionIndex;
+    final answers = widget.guardian ? s.guardianAnswers : s.answers;
+    final count = widget.guardian ? 4 : s.questionCount;
+    final identity = '${s.peerId}/${widget.guardian ? 'guardian' : s.stage}/$i';
     if (_answerIdentity != identity) {
       _answerIdentity = identity;
-      _answer.text = s.answers[i];
+      _answer.text = answers[i];
     }
     final caption =
-        '${s.stage == 7 ? 'FROM ${name.toUpperCase()}’S FAMILY · ' : ''}QUESTION ${i + 1} OF ${s.questionCount}';
-    final prompt = ZyraInsideContent.questions(s.stage)[i].questionText();
+        '${widget.guardian
+            ? 'FROM ${name.toUpperCase()} · '
+            : s.stage == 7
+            ? 'FROM ${name.toUpperCase()}’S FAMILY · '
+            : ''}QUESTION ${i + 1} OF $count';
+    final prompt = widget.guardian
+        ? ZyraInsideContent.familyResponses[i].questionText(child: 'son')
+        : ZyraInsideContent.questions(s.stage)[i].questionText();
     final edge = OutlineInputBorder(
       borderRadius: BorderRadius.circular(20),
       borderSide: BorderSide(color: ZyraColors.edgeSoftGold),
@@ -1486,7 +1620,11 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
                   child: SizedBox(
                     height: 120,
                     child: TextField(
-                      key: ValueKey('inside_answer_${s.stage}_$i'),
+                      key: ValueKey(
+                        widget.guardian
+                            ? 'guardian_inside_answer_$i'
+                            : 'inside_answer_${s.stage}_$i',
+                      ),
                       controller: _answer,
                       maxLength: 400,
                       maxLengthEnforcement: MaxLengthEnforcement.enforced,
@@ -1514,7 +1652,11 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
                           ),
                         ),
                       ),
-                      onChanged: (value) => act(() => s.answerQuestion(value)),
+                      onChanged: (value) => act(
+                        () => widget.guardian
+                            ? s.answerGuardianQuestion(value)
+                            : s.answerQuestion(value),
+                      ),
                     ),
                   ),
                 ),
@@ -1523,14 +1665,16 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
                   children: [
                     Expanded(
                       child: text(
-                        'You are answering privately.',
+                        widget.guardian
+                            ? 'Sealed until all four have finished.'
+                            : 'You are answering privately.',
                         ZyraText.detail(),
                         align: TextAlign.left,
                       ),
                     ),
                     const SizedBox(width: 10),
                     text(
-                      '${s.answers[i].characters.length} / 400',
+                      '${answers[i].characters.length} / 400',
                       ZyraText.detail(),
                     ),
                   ],
@@ -1744,7 +1888,7 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
   }
 
   Future<void> readers() async {
-    if (!canInteract || s.onHold) return;
+    if (!canInteract || s.onHold && !widget.guardian) return;
     final people = [
       ...widget.ownGuardians.map((g) => (g, true)),
       ...widget.peerGuardians.map((g) => (g, false)),
@@ -1767,122 +1911,293 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
           _dismissReader();
           return const SizedBox.shrink();
         }
-        return Container(
-          decoration: BoxDecoration(
-            color: ZyraColors.sheetSurface,
-            borderRadius: const BorderRadius.vertical(top: Radius.circular(26)),
-            boxShadow: ZyraColors.sheetShadows,
-          ),
-          child: SafeArea(
-            top: false,
-            minimum: const EdgeInsets.only(bottom: 26),
-            child: SingleChildScrollView(
-              padding: const EdgeInsets.fromLTRB(20, 10, 20, 0),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Center(
-                    child: Container(
-                      width: 40,
-                      height: 4,
-                      decoration: BoxDecoration(
-                        color: const Color(0x2E3E2E1E),
-                        borderRadius: BorderRadius.circular(2),
+        return StatefulBuilder(
+          builder: (context, sheetSetState) => Material(
+            type: MaterialType.transparency,
+            child: Container(
+              decoration: BoxDecoration(
+                color: ZyraColors.sheetSurface,
+                borderRadius: const BorderRadius.vertical(
+                  top: Radius.circular(26),
+                ),
+                boxShadow: ZyraColors.sheetShadows,
+              ),
+              child: SafeArea(
+                top: false,
+                minimum: const EdgeInsets.only(bottom: 26),
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.fromLTRB(20, 10, 20, 0),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Center(
+                        child: Container(
+                          width: 40,
+                          height: 4,
+                          decoration: BoxDecoration(
+                            color: const Color(0x2E3E2E1E),
+                            borderRadius: BorderRadius.circular(2),
+                          ),
+                        ),
                       ),
-                    ),
-                  ),
-                  const SizedBox(height: 16),
-                  text(
-                    'Who can read this conversation',
-                    ZyraText.smallTitle(),
-                    align: TextAlign.left,
-                  ),
-                  const SizedBox(height: 6),
-                  text(
-                    'Your Main Guardians always can. Other Guardians can when you or $name allow them.',
-                    ZyraText.helper().copyWith(height: 1.5),
-                    align: TextAlign.left,
-                  ),
-                  const SizedBox(height: 12),
-                  ZyraFloatingSurface(
-                    child: Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 16),
-                      decoration: BoxDecoration(
-                        color: ZyraColors.cardSurface,
-                        border: Border.all(color: ZyraColors.edgeSoft),
-                        borderRadius: BorderRadius.circular(20),
-                      ),
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          for (var i = 0; i < people.length; i++) ...[
-                            if (i > 0)
-                              const Divider(
-                                height: 1,
-                                color: Color(0x0F3E2E1E),
-                              ),
-                            Builder(
-                              builder: (context) {
-                                final (g, own) = people[i];
-                                final role = g.isMain
-                                    ? (own
-                                          ? 'Your Main Guardian'
-                                          : '$name’s Main Guardian')
-                                    : '${own ? 'Your Guardian' : '$name’s Guardian'} · ${g.relationship}';
-                                final roleText = text(
-                                  role,
-                                  ZyraText.helper().copyWith(letterSpacing: 0),
-                                  align: TextAlign.right,
-                                );
-                                return Padding(
-                                  padding: const EdgeInsets.symmetric(
-                                    vertical: 11,
-                                  ),
-                                  child: Row(
-                                    children: [
-                                      outlinedInitial(g.name),
-                                      const SizedBox(width: 12),
-                                      Expanded(
-                                        child: text(
-                                          own
-                                              ? g.name.split(' ').first
-                                              : g.name,
-                                          ZyraText.mainText(),
-                                          align: TextAlign.left,
-                                        ),
-                                      ),
-                                      const SizedBox(width: 8),
-                                      if (MediaQuery.textScalerOf(
-                                            context,
-                                          ).scale(13) >
-                                          13)
-                                        Flexible(child: roleText)
-                                      else
-                                        roleText,
-                                    ],
-                                  ),
-                                );
-                              },
+                      const SizedBox(height: 16),
+                      if (widget.guardian && _guardianOptions) ...[
+                        text(
+                          '${widget.ownName}’s Journey with $name',
+                          ZyraText.smallTitle(),
+                          align: TextAlign.left,
+                        ),
+                        const SizedBox(height: 14),
+                        ZyraFloatingSurface(
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 16),
+                            decoration: BoxDecoration(
+                              color: ZyraColors.cardSurface,
+                              border: Border.all(color: ZyraColors.edgeSoft),
+                              borderRadius: BorderRadius.circular(20),
                             ),
-                          ],
-                        ],
+                            child: Column(
+                              children: [
+                                if (widget.guardianScoreAvailable)
+                                  Material(
+                                    type: MaterialType.transparency,
+                                    child: ListTile(
+                                      key: const ValueKey(
+                                        'guardian_inside_compatibility',
+                                      ),
+                                      contentPadding: EdgeInsets.zero,
+                                      horizontalTitleGap: 12,
+                                      titleTextStyle: ZyraText.mainText(),
+                                      trailing: const Icon(
+                                        Icons.chevron_right,
+                                        size: 18,
+                                        color: gold,
+                                      ),
+                                      leading: const Icon(
+                                        Icons.auto_graph,
+                                        color: gold,
+                                        size: 18,
+                                      ),
+                                      title: const Text('Compatibility score'),
+                                      onTap: () {
+                                        if (!_readerAuthority ||
+                                            route?.isCurrent != true) {
+                                          return;
+                                        }
+                                        final open =
+                                            widget.onCompatibilityFromSheet;
+                                        if (open == null) {
+                                          widget.onCompatibility();
+                                        } else {
+                                          open(
+                                            () =>
+                                                mounted &&
+                                                identical(
+                                                  _readerRoute,
+                                                  route,
+                                                ) &&
+                                                route?.isCurrent == true &&
+                                                _readerAuthority,
+                                          );
+                                        }
+                                        if (route?.isCurrent == true) {
+                                          route?.navigator?.pop();
+                                        }
+                                      },
+                                    ),
+                                  ),
+                                Material(
+                                  type: MaterialType.transparency,
+                                  child: ListTile(
+                                    contentPadding: EdgeInsets.zero,
+                                    horizontalTitleGap: 12,
+                                    titleTextStyle: ZyraText.mainText(),
+                                    trailing: const Icon(
+                                      Icons.chevron_right,
+                                      size: 18,
+                                      color: gold,
+                                    ),
+                                    leading: const Icon(
+                                      Icons.forum_outlined,
+                                      color: gold,
+                                      size: 18,
+                                    ),
+                                    title: const Text(
+                                      'Talk about it in the Guardian Circle',
+                                    ),
+                                    onTap: () {
+                                      if (_readerAuthority &&
+                                          route?.isCurrent == true) {
+                                        final open = widget.onCircleFromSheet;
+                                        if (open == null) {
+                                          widget.onCircle?.call();
+                                        } else {
+                                          open(
+                                            () =>
+                                                mounted &&
+                                                identical(
+                                                  _readerRoute,
+                                                  route,
+                                                ) &&
+                                                route?.isCurrent == true &&
+                                                _readerAuthority,
+                                          );
+                                        }
+                                        if (route?.isCurrent == true) {
+                                          route?.navigator?.pop();
+                                        }
+                                      }
+                                    },
+                                  ),
+                                ),
+                                Material(
+                                  type: MaterialType.transparency,
+                                  child: ListTile(
+                                    contentPadding: EdgeInsets.zero,
+                                    horizontalTitleGap: 12,
+                                    titleTextStyle: ZyraText.mainText(),
+                                    trailing: const Icon(
+                                      Icons.chevron_right,
+                                      size: 18,
+                                      color: gold,
+                                    ),
+                                    leading: const Icon(
+                                      Icons.shield_outlined,
+                                      color: gold,
+                                      size: 18,
+                                    ),
+                                    title: const Text(
+                                      'Who can see this Journey',
+                                    ),
+                                    onTap: () {
+                                      if (_readerAuthority) {
+                                        sheetSetState(
+                                          () => _guardianOptions = false,
+                                        );
+                                      }
+                                    },
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                        text(
+                          'Only ${widget.ownName} or $name can end this Journey.',
+                          ZyraText.helper(),
+                        ),
+                      ] else ...[
+                        text(
+                          widget.guardian
+                              ? 'Who can see this Journey'
+                              : 'Who can read this conversation',
+                          ZyraText.smallTitle(),
+                          align: TextAlign.left,
+                        ),
+                        const SizedBox(height: 6),
+                        text(
+                          widget.guardian
+                              ? 'Main Guardians always can. Other Guardians can when ${widget.ownName} or $name allow them.'
+                              : 'Your Main Guardians always can. Other Guardians can when you or $name allow them.',
+                          ZyraText.helper().copyWith(height: 1.5),
+                          align: TextAlign.left,
+                        ),
+                        const SizedBox(height: 12),
+                        ZyraFloatingSurface(
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 16),
+                            decoration: BoxDecoration(
+                              color: ZyraColors.cardSurface,
+                              border: Border.all(color: ZyraColors.edgeSoft),
+                              borderRadius: BorderRadius.circular(20),
+                            ),
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                for (var i = 0; i < people.length; i++) ...[
+                                  if (i > 0)
+                                    const Divider(
+                                      height: 1,
+                                      color: Color(0x0F3E2E1E),
+                                    ),
+                                  Builder(
+                                    builder: (context) {
+                                      final (g, own) = people[i];
+                                      final role = g.isMain
+                                          ? (own
+                                                ? widget.guardian
+                                                      ? '${widget.ownName}’s Main Guardian'
+                                                      : 'Your Main Guardian'
+                                                : '$name’s Main Guardian')
+                                          : '${own
+                                                ? widget.guardian
+                                                      ? '${widget.ownName}’s Guardian'
+                                                      : 'Your Guardian'
+                                                : '$name’s Guardian'} · ${g.relationship}';
+                                      final roleText = text(
+                                        role,
+                                        ZyraText.helper().copyWith(
+                                          letterSpacing: 0,
+                                        ),
+                                        align: TextAlign.right,
+                                      );
+                                      return Padding(
+                                        padding: const EdgeInsets.symmetric(
+                                          vertical: 11,
+                                        ),
+                                        child: Row(
+                                          children: [
+                                            outlinedInitial(g.name),
+                                            const SizedBox(width: 12),
+                                            Expanded(
+                                              child: text(
+                                                own
+                                                    ? '${g.name.split(' ').first}${widget.guardian && g.viewer ? ' (you)' : ''}'
+                                                    : g.name,
+                                                ZyraText.mainText(),
+                                                align: TextAlign.left,
+                                              ),
+                                            ),
+                                            const SizedBox(width: 8),
+                                            if (MediaQuery.textScalerOf(
+                                                  context,
+                                                ).scale(13) >
+                                                13)
+                                              Flexible(child: roleText)
+                                            else
+                                              roleText,
+                                          ],
+                                        ),
+                                      );
+                                    },
+                                  ),
+                                ],
+                              ],
+                            ),
+                          ),
+                        ),
+                      ],
+                      const SizedBox(height: 16),
+                      FilledButton(
+                        style: ZyraButtonStyle.main(),
+                        onPressed: () {
+                          if (_readerAuthority &&
+                              identical(_readerRoute, route) &&
+                              route?.isCurrent == true) {
+                            route?.navigator?.pop();
+                          }
+                        },
+                        child: Text(
+                          widget.guardian && _guardianOptions
+                              ? 'Close'
+                              : 'Done',
+                        ),
                       ),
-                    ),
+                    ],
                   ),
-                  const SizedBox(height: 16),
-                  FilledButton(
-                    style: ZyraButtonStyle.main(),
-                    onPressed: () {
-                      if (_readerAuthority &&
-                          identical(_readerRoute, route) &&
-                          route?.isCurrent == true) {
-                        route?.navigator?.pop();
-                      }
-                    },
-                    child: const Text('Done'),
-                  ),
-                ],
+                ),
               ),
             ),
           ),
@@ -2120,6 +2435,14 @@ class _InsidePageState extends State<ZyraOneJourneyInsidePage> {
         if (_readerRoute != null && !_readerAuthority) _dismissReader();
         if (!s.active && !coveredByReader && !coveredHold) {
           return const SizedBox.shrink();
+        }
+        if (widget.guardian) {
+          return Stack(
+            children: [
+              guardianScene(context),
+              if (_title) Positioned.fill(child: _guardianTitleCard(context)),
+            ],
+          );
         }
         final writing =
             s.stage >= 4 &&

@@ -1,0 +1,198 @@
+[
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/BRIEFS/BUILD_BRIEF_2026-12-03_GUARDIAN_JOURNEY_INSIDE.md",
+    "bytes": 10921,
+    "sha256": "a4787953acbefed38919420462a088b500c4aed9da60f658e750354c5bbc1b18"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/RECORD/LOCK_RECORD.md",
+    "bytes": 1814,
+    "sha256": "e0914ed9d22dbbd358097de6aa52f830586206878da01a407bcaa5742479e356"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/RECORD/JOURNEY_INSIDE_SPEC_CURRENT_VERSION_V1.md",
+    "bytes": 13514,
+    "sha256": "0d5c760921dbfbeca33be27f0112d2c234588802e177dd9e564769b86a21f1c7"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/COMPATIBILITY_TOPICS/RECORD/COMPATIBILITY_TOPICS_SPEC_CURRENT_VERSION_V6.md",
+    "bytes": 9543,
+    "sha256": "bf68f43172cc047760675c94309a0ab5b1615f85b1c253d6d547d6daa961d352"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/DESIGN_RULES/RECORD/DESIGN_RULES_SPEC_CURRENT_VERSION_V4.md",
+    "bytes": 17171,
+    "sha256": "898c922c6a1ee961d11307ac2d1574756fe39e6ea48d48ff8b0dbbb9c20acbfa"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/MY_ZYRA/RECORD/MY_ZYRA_SPEC_CURRENT_VERSION_V8.md",
+    "bytes": 15973,
+    "sha256": "f3682422c17b762e8691b74691e7e3b739fc0c7eb1b0aab72305370aba322f73"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj01_journeys_tab__card.png",
+    "bytes": 562765,
+    "sha256": "f1fc575ac112414673749f7bba2d71e30334863547660e02162a108d1e66b644"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj02_salam.png",
+    "bytes": 488775,
+    "sha256": "19d9969fc5341de980743b5d6c4667c828e1f7e861986472ea60a60c261116dd"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj03_salam__exchanged.png",
+    "bytes": 766077,
+    "sha256": "469e87cb37fb22e4088169049a323f53539a9fdd61e0af364d5003e63e39a46c"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj04_compatibility__revealed.png",
+    "bytes": 781131,
+    "sha256": "fcf4a9b05d7a8d23236c985485b21b5d9b1cd5836a5381de174f28fe50d75e0a",
+    "before_Q267_sha256": "107bb8c8d2e646152254cda8c087422c65d49c55d763a55380116641f1c14460",
+    "basis": "Q267 answered correction from V544, same Q266 design as V541"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj05_bio__open.png",
+    "bytes": 754832,
+    "sha256": "6f1c56f5a808bb2d598df75f66942de9195dfbe794daea42a1142c4502b7c504"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj06_meet__send_salam_back.png",
+    "bytes": 810894,
+    "sha256": "85a66b299b3dd4e256d45109156fbda30cf92f9e620137529d08bc1bdc064db2"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj07_meet__salam_sent.png",
+    "bytes": 785238,
+    "sha256": "da420612245ea7f047dd3b0d11de5996a01a8e2bce770ba1722c914407232518"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj08_answers__writing.png",
+    "bytes": 736428,
+    "sha256": "40d71a5feb1aadfd9052f189b9b8e0f18fb0a2883974efcf3045e07673470a8d"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj09_answers__open.png",
+    "bytes": 613958,
+    "sha256": "85fa9a8c36dbd9edb5d8b06766308daa774668a8a14ea7fc4158bbca5bfa9175"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj10_answers__reader.png",
+    "bytes": 685219,
+    "sha256": "62fdca8d0a62000d8fd87da5ddbf4c053d5b3c88d5a82d289861f520b91b7208"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj11_family_review.png",
+    "bytes": 735719,
+    "sha256": "248d4cf06838887ed85a8095f5fcf0358d1f52dd94d259e055915beb191f4df9"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj12_family_review__continued.png",
+    "bytes": 697052,
+    "sha256": "08171ac554220a2786df0134bc46488a4e816ad534e8bde2c07fc49bfd3073f6"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj13_family_review__paused.png",
+    "bytes": 778740,
+    "sha256": "ef8980e810dcb19293a1782e6c3a8041616c5839ae828ffada12174c6e862174"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj14_family_compatibility__intro.png",
+    "bytes": 826436,
+    "sha256": "444270791d8811b630b4c70f69bd1f62a601821ea3386f96a79a87d72c027e44"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj15_family_compatibility__question.png",
+    "bytes": 461134,
+    "sha256": "1dd4068a0ba5afc0e71b58f5c816c82ab3a94ba6dd58d5a8fa360b30541bb1a6"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj16_family_compatibility__review_answers.png",
+    "bytes": 686168,
+    "sha256": "eb55296056b626c25def46cfc71c9ba8681b663889eaa4e531dd4784f4aaa901"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj17_family_compatibility__sealed.png",
+    "bytes": 682054,
+    "sha256": "0128a80949fb2e2968a855ba859512a9e5e93fdf858db3cba6b62cf33362aefa"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj18_open_conversation__chat.png",
+    "bytes": 704883,
+    "sha256": "74107678102730e3d283d7b3f7dffd2911d0d53bf993a8d6c3796547a7280a5f"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj19_options.png",
+    "bytes": 630336,
+    "sha256": "941265af504c80e36e7f8357722530be952240b988b12297c77c8b3b54d7f1e6",
+    "before_Q267_sha256": "cb7993d44bf505057ce59648ac3c58ee70225d907b2e42ba8cb69d50acc3d724",
+    "basis": "Q267 answered correction from V544, same Q266 design as V541"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj20_who_can_see.png",
+    "bytes": 609756,
+    "sha256": "d913b8b923b16d9af8310fb1188ee4625a7f7b9d957464bc9a98c0ea560c909c"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj21_journey_ended.png",
+    "bytes": 706278,
+    "sha256": "a6c72c43160037e9fa983eafd8f0e0d2a51ec5d873f879486c2e2b4fce5d6dc8"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj22_additional__family_review.png",
+    "bytes": 737224,
+    "sha256": "695df2413868499fb743ca72978c37d52163c9c79ebec685802da7c75e7e227f"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj23_additional__conversation_view_only.png",
+    "bytes": 742245,
+    "sha256": "8d5bc2621ed2964d31273f118c0e9902c29413021e743b78c0f73a86abd7c5bb"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj24_journeys_tab__not_shared.png",
+    "bytes": 572932,
+    "sha256": "c392d40a1d2e4f55cf102a4b431b4a70f20b2fab09dbc94d8ddd7b9c23935218"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj25_basic__conversation_read_only.png",
+    "bytes": 735767,
+    "sha256": "35591e3467216e9fcc5455b2a6ea79cb94a493ee95ce4ff5aa5e9f6a51b2273d"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj26_every_area__guardian_one.png",
+    "bytes": 595241,
+    "sha256": "9e82ddeb46c068291fbbc468e3d287b4e9db67bd7b4022f594089eeb2cb02697",
+    "before_Q267_sha256": "dde09fb247d4c861bf04ce1579730cce2b57d163318831e70f49dfed2779258e",
+    "basis": "Q267 answered correction from V544, same Q266 design as V541"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj27_every_area__guardian_basic.png",
+    "bytes": 601036,
+    "sha256": "7606d9c292ad8bb0f89a7ce83b916dcf5ff0b3b660f431e85edb1f166e49092d",
+    "before_Q267_sha256": "8840634a9fd47ef2ac179d6a632c4de4871be376078c2067091d86da29a8f560",
+    "basis": "Q267 answered correction from V544, same Q266 design as V541"
+  },
+  {
+    "path": "ZYRA/PRODUCT/APPROVED/JOURNEY_INSIDE/MASTERS/gj28_my_zyra__salam_from_sara.png",
+    "bytes": 819431,
+    "sha256": "87bb4bc4a3e020b99d2207463675e9da465417ff557c4a06c10358b75a7448ca",
+    "before_Q267_sha256": "0c38bf331713d01081de46304c3ae361a66de311d0dfdfde3726d1b937c159e3",
+    "basis": "Q267 answered correction from V544, same Q266 design as V541"
+  },
+  {
+    "path": "BLACK UMBRELLA GROUP/BUSINESS/ZYRA/PROTOTYPE/ARCHIVE/ZYRA_PROTOTYPE_2026-12-03_V518.html",
+    "bytes": 864629,
+    "sha256": "366e5294972b281de2662e028f2cf6da8302ce8f8dab59ed54c3908edf532c2f"
+  },
+  {
+    "path": "BLACK UMBRELLA GROUP/BUSINESS/ZYRA/PROTOTYPE/ARCHIVE/ZYRA_PROTOTYPE_2026-12-06_V541.html",
+    "bytes": 4382639,
+    "sha256": "bf9c55b9d8e2d8c5e306ebb2d37e370cc18735186659e160c53a90ce8f1aabf9"
+  },
+  {
+    "path": "BLACK UMBRELLA GROUP/BUSINESS/ZYRA/PROTOTYPE/ARCHIVE/ZYRA_PROTOTYPE_2026-12-06_V544.html",
+    "bytes": 4399431,
+    "sha256": "5893a490afe7632199cc3329d17465fd24444ffad2dba70706a245c449c381e8",
+    "basis": "Q267 corrected-reference provenance only; other product changes in this copy are outside189"
+  }
+]

@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
@@ -133,7 +134,15 @@ void main() {
     testWidgets(
       'V5 active Sara fixture uses ${review.name} review and shared photo card',
       (t) async {
-        final h = await mount(t, review: review);
+        final m = fixture();
+        expect(
+          m.setPreviewJourneyStage(
+            sara,
+            review == ZyraGuardianReview.continued ? 'phase_2' : 'phase_1',
+          ),
+          isTrue,
+        );
+        final h = await mount(t, model: m, review: review);
         final expected = switch (review) {
           ZyraGuardianReview.open => 'STAGE 4 OF 8 · FAMILY REVIEW',
           ZyraGuardianReview.paused => 'STAGE 4 OF 8 · PAUSED BY FAMILY',
@@ -141,7 +150,7 @@ void main() {
         };
         expect(find.text(expected), findsOneWidget);
         if (review == ZyraGuardianReview.continued) {
-          expect(find.text('Building a Life questions'), findsOneWidget);
+          expect(find.text('Adam and Sara are answering'), findsOneWidget);
           expect(find.textContaining('send Salam'), findsNothing);
         }
         expect(
@@ -178,7 +187,11 @@ void main() {
         await h.tap('guardian_journey');
         expect(h.latest.pages.last, 'guardian');
         expect(h.latest.guardianJourneyId, sara);
-        expect(find.text('Adam & Sara'), findsOneWidget);
+        final scene = t.widget<ZyraOneJourneyInsidePage>(
+          find.byType(ZyraOneJourneyInsidePage),
+        );
+        expect(scene.state.peerName, 'Sara');
+        expect(scene.ownName, 'Adam');
       },
     );
   }
@@ -255,10 +268,10 @@ void main() {
           isTrue,
         );
         final h = await mount(t, model: m, additional: true);
-        expect(dots(t).count, 1);
+        expect(dots(t).count, 2);
         expect(
           find.textContaining(
-            'Additional Guardian · ${chat ? 'View and Chat' : 'View only'}',
+            'Guardian · ${chat ? 'View and Chat' : 'View only'}',
           ),
           findsOneWidget,
         );
@@ -268,8 +281,18 @@ void main() {
         await cap(
           h,
           'g09_additional_${chat ? 'chat' : 'view'}.png',
-          'Existing Additional View grant only; denied Aisha excluded; Chat=$chat',
+          'Additional View grant for Sara; locked not-shared Aisha card; Chat=$chat',
         );
+        await h.tap('guardian_journey_dot_target_1');
+        expect(find.text('Not shared with you'), findsOneWidget);
+        expect(
+          t.widget<FilledButton>(key('guardian_journey')).onPressed,
+          isNull,
+        );
+        view(t).onAction('journey_open_$aisha');
+        await h.flush();
+        expect(h.latest.pages, isEmpty);
+        await h.tap('guardian_journey_dot_target_0');
         await h.tap('guardian_journey');
         expect(h.latest.guardianJourneyId, sara);
         expect(h.latest.pages.last, 'guardian');
@@ -283,6 +306,7 @@ void main() {
       var now = DateTime.utc(2026, 11, 1, 12);
       final m = ReceivedRequestFixture(capacity: 3, clock: () => now)
         ..seedJourneys(2);
+      expect(m.setPreviewJourneyStage(sara, 'phase_1'), isTrue);
       now = now.add(const Duration(minutes: 1));
       expect(m.sendSalam(aisha), isTrue);
       final h = await mount(t, model: m, review: ZyraGuardianReview.paused);
@@ -324,7 +348,11 @@ void main() {
       );
       await h.tap('guardian_journey');
       expect(h.latest.guardianJourneyId, aisha);
-      expect(find.text('Adam & Aisha'), findsOneWidget);
+      final scene = t.widget<ZyraOneJourneyInsidePage>(
+        find.byType(ZyraOneJourneyInsidePage),
+      );
+      expect(scene.state.peerName, 'Aisha');
+      expect(scene.ownName, 'Adam');
     },
   );
 

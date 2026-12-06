@@ -15,6 +15,15 @@ A missing Main Guardian holds progress while End remains available. Other people
 steps can be simulated only in the protected Developer panel. This uses local
 sample data; no server connection or phone delivery is included.
 
+Guardian Journeys opens the same scene for a Journey the Guardian can view.
+Guardians watch the stages, send optional Salam back, and read answers after
+the required seals. Main Guardians use the shared Family Review decision;
+conversation writing still requires Guardian One and Chat permission.
+The My ZYRA Salam item shares the scene's state, and the first-entry title is
+remembered for each Guardian and Journey on the device. Compatibility entries
+open the existing Guardian Basic or Guardian One reader. Ended history keeps
+its read-only first-name and date summaries. This uses local sample data.
+
 Welcome offers Apple and Google sign-in, with Apple first on iPhone and Google first on Android. Recovery email entry and setup have been removed from the app.
 
 In the Founder preview, the first entry after sample sign-up opens the mandatory

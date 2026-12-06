@@ -1,0 +1,17 @@
+{
+  "line": 189,
+  "owner": "ZYRA line 189 \u2014 Resume Guardian Journey (Q266)",
+  "owner_thread": "01a24a71-32dd-7fc1-a9b2-8a2236236230",
+  "source_taken_utc": "2026-12-06T08:22:21.863022+00:00",
+  "go": {
+    "quote": "GO",
+    "founder": "Shakeel",
+    "source_chat": "ZYRA",
+    "source_thread": "01a1a5f1-8a7f-76e0-97b7-58af983e5dff",
+    "turn_started_utc": "2026-12-06T08:18:53+00:00"
+  },
+  "start_pack_printed_bytes": 27498,
+  "index_sha256": "c7acbd85dd992fe4d7e5bce38887679424790a6bc45b6ebbdf46fe983a062bd5",
+  "head": "5a25bc69024603dabb785c4727cab5f12d30859b",
+  "status_count": 64
+}

@@ -22,6 +22,10 @@ class _InsideChapter {
   _InsideChapter.detached(_InsideChapter other)
     : answers = List.of(other.answers) {
     peerAnswers = List.of(other.peerAnswers);
+    guardianDraft = List.of(other.guardianDraft);
+    guardianMode = other.guardianMode;
+    guardianQuestion = other.guardianQuestion;
+    guardianEditing = other.guardianEditing;
     ownMainAnswers = List.of(other.ownMainAnswers);
     peerMainAnswers = List.of(other.peerMainAnswers);
     notes.addAll(other.notes);
@@ -42,6 +46,10 @@ class _InsideChapter {
     reviewEnds = other.reviewEnds;
   }
   final List<String> answers;
+  List<String> guardianDraft = List.filled(4, '');
+  ZyraJourneyQuestionMode guardianMode = ZyraJourneyQuestionMode.intro;
+  int guardianQuestion = 0;
+  bool guardianEditing = false;
   List<String> peerAnswers = const [];
   List<String> ownMainAnswers = const [];
   List<String> peerMainAnswers = const [];
@@ -65,6 +73,7 @@ class ZyraJourneyInsideSnapshot {
       peerName = state.peerName,
       stage = state.stage,
       bio = state.bio,
+      readOnly = state.readOnly,
       _ownSalam = state._ownSalam,
       _peerSalam = state._peerSalam,
       _ownReveal = state._ownReveal,
@@ -74,6 +83,7 @@ class ZyraJourneyInsideSnapshot {
       _ownBioContinue = state._ownBioContinue,
       _peerBioContinue = state._peerBioContinue,
       _guardianSalam = state._guardianSalam,
+      _guardianSalamBack = state._guardianSalamBack,
       _ownFamilySalam = state._ownFamilySalam,
       _peerFamilySalam = state._peerFamilySalam,
       _guardianEnds = state._guardianEnds,
@@ -83,15 +93,36 @@ class ZyraJourneyInsideSnapshot {
       });
   final String peerId, peerName;
   final int stage;
-  final bool bio;
+  final bool bio, readOnly;
   final bool _ownSalam, _peerSalam, _ownReveal, _peerReveal, _ownBio, _peerBio;
   final bool _ownBioContinue, _peerBioContinue;
-  final bool _guardianSalam, _ownFamilySalam, _peerFamilySalam;
+  final bool _guardianSalam,
+      _guardianSalamBack,
+      _ownFamilySalam,
+      _peerFamilySalam;
   final DateTime? _guardianEnds;
   final Map<int, _InsideChapter> _chapters;
 }
 
-/// A Seeker Journey's local scene state, owned by one preview attempt.
+/// Explicit fictional Family Review data imported from the existing preview.
+/// It hydrates this chapter once; the host keeps only a projection afterwards.
+class ZyraJourneyInsideReviewSeed {
+  const ZyraJourneyInsideReviewSeed({
+    required this.ownAnswers,
+    required this.peerAnswers,
+    this.ownMainAnswers = const [],
+    this.peerMainAnswers = const [],
+    this.hoursLeft = 48,
+    this.paused = false,
+    this.ownReviewed = false,
+    this.peerReviewed = false,
+  });
+  final List<String> ownAnswers, peerAnswers, ownMainAnswers, peerMainAnswers;
+  final int hoursLeft;
+  final bool paused, ownReviewed, peerReviewed;
+}
+
+/// A Journey's local scene state, owned by one preview attempt.
 ///
 /// [canAct] must recheck the same active attempt and preview authority on every
 /// call. Main-Guardian presence is read afresh, including retained callbacks.
@@ -106,6 +137,7 @@ class ZyraJourneyInsideState extends ChangeNotifier {
     DateTime Function()? clock,
     ZyraJourneyInsideRole Function()? role,
     bool Function()? canSimulate,
+    bool Function()? canMutate,
     int initialStage = 1,
     bool initialBio = false,
     bool initialSentSalam = false,
@@ -116,6 +148,8 @@ class ZyraJourneyInsideState extends ChangeNotifier {
     bool initialPeerBioShared = false,
     bool initialBioContinued = false,
     bool initialPeerBioContinued = false,
+    ZyraJourneyInsideReviewSeed? initialReview,
+    this.readOnly = false,
   }) : assert(initialStage >= 1 && initialStage <= 8),
        assert(!initialBio || initialStage == 2),
        _hasOwnMain = hasOwnMainGuardian,
@@ -123,6 +157,7 @@ class ZyraJourneyInsideState extends ChangeNotifier {
        _clock = clock ?? DateTime.now,
        _role = role ?? (() => ZyraJourneyInsideRole.seeker),
        _canSimulate = canSimulate ?? (() => false),
+       _canMutate = canMutate ?? (() => true),
        _stage = initialStage,
        _bio = initialBio {
     if (initialStage < 1 ||
@@ -139,6 +174,41 @@ class ZyraJourneyInsideState extends ChangeNotifier {
     _ownBioContinue = initialBioContinued;
     _peerBioContinue = initialPeerBioContinued;
     if (_stage == 3) _guardianEnds = _clock().add(reviewDuration);
+    if (initialReview != null) {
+      bool valid(List<String> values, int count) =>
+          values.length == count &&
+          values.every(
+            (a) => a.trim().isNotEmpty && a.runes.length <= answerLimit,
+          );
+      if (!isQuestionStage ||
+          !valid(initialReview.ownAnswers, questionCount) ||
+          !valid(initialReview.peerAnswers, questionCount) ||
+          !valid(initialReview.ownMainAnswers, familyQuestions.length) ||
+          !valid(initialReview.peerMainAnswers, familyQuestions.length) ||
+          initialReview.hoursLeft < 0 ||
+          initialReview.hoursLeft > 48) {
+        throw ArgumentError('Invalid fictional Family Review seed.');
+      }
+      _chapter
+        ..peerAnswers = List.of(initialReview.peerAnswers)
+        ..ownMainAnswers = List.of(initialReview.ownMainAnswers)
+        ..peerMainAnswers = List.of(initialReview.peerMainAnswers)
+        ..ownSealed = true
+        ..peerSealed = true
+        ..ownMainSealed = stage == 7
+        ..peerMainSealed = stage == 7
+        ..ownClosed = true
+        ..peerClosed = true
+        ..ownReviewed = initialReview.ownReviewed
+        ..peerReviewed = initialReview.peerReviewed
+        ..paused = initialReview.paused
+        ..reviewEnds = _clock().add(Duration(hours: initialReview.hoursLeft))
+        ..mode = ZyraJourneyQuestionMode.familyReview;
+      _chapter.answers.setAll(0, initialReview.ownAnswers);
+      if (stage == 7) {
+        _chapter.guardianDraft = List.of(initialReview.ownMainAnswers);
+      }
+    }
   }
 
   factory ZyraJourneyInsideState.fromSnapshot({
@@ -149,6 +219,7 @@ class ZyraJourneyInsideState extends ChangeNotifier {
     DateTime Function()? clock,
     ZyraJourneyInsideRole Function()? role,
     bool Function()? canSimulate,
+    bool Function()? canMutate,
   }) {
     final state = ZyraJourneyInsideState(
       peerId: snapshot.peerId,
@@ -159,8 +230,10 @@ class ZyraJourneyInsideState extends ChangeNotifier {
       clock: clock,
       role: role,
       canSimulate: canSimulate,
+      canMutate: canMutate,
       initialStage: snapshot.stage,
       initialBio: snapshot.bio,
+      readOnly: snapshot.readOnly,
     );
     state
       .._ownSalam = snapshot._ownSalam
@@ -172,6 +245,7 @@ class ZyraJourneyInsideState extends ChangeNotifier {
       .._ownBioContinue = snapshot._ownBioContinue
       .._peerBioContinue = snapshot._peerBioContinue
       .._guardianSalam = snapshot._guardianSalam
+      .._guardianSalamBack = snapshot._guardianSalamBack
       .._ownFamilySalam = snapshot._ownFamilySalam
       .._peerFamilySalam = snapshot._peerFamilySalam
       .._guardianEnds = snapshot._guardianEnds;
@@ -185,8 +259,9 @@ class ZyraJourneyInsideState extends ChangeNotifier {
   static const int answerLimit = 400;
   static const Duration reviewDuration = Duration(hours: 48);
   final String peerId, peerName;
+  final bool readOnly;
   final bool Function() canAct;
-  final bool Function() _hasOwnMain, _hasPeerMain, _canSimulate;
+  final bool Function() _hasOwnMain, _hasPeerMain, _canSimulate, _canMutate;
   final DateTime Function() _clock;
   final ZyraJourneyInsideRole Function() _role;
   final Map<int, _InsideChapter> _chapters = {};
@@ -196,6 +271,7 @@ class ZyraJourneyInsideState extends ChangeNotifier {
   bool _ownReveal = false, _peerReveal = false;
   bool _ownBio = false, _peerBio = false;
   bool _ownBioContinue = false, _peerBioContinue = false;
+  bool _guardianSalamBack = false;
   bool _guardianSalam = false,
       _ownFamilySalam = false,
       _peerFamilySalam = false;
@@ -214,7 +290,7 @@ class ZyraJourneyInsideState extends ChangeNotifier {
       ? 'Meet the Guardians'
       : ZyraJourneyStages.all[stage - 1].label;
   bool get onHold => !ownMainPresent || !peerMainPresent;
-  bool get _allowed => active && !onHold;
+  bool get _allowed => active && !readOnly && !onHold && _canMutate();
   bool get _seeker => _allowed && _role() == ZyraJourneyInsideRole.seeker;
   bool get _main => _allowed && _role() == ZyraJourneyInsideRole.mainGuardian;
   bool get _simulation => _allowed && _canSimulate();
@@ -228,6 +304,8 @@ class ZyraJourneyInsideState extends ChangeNotifier {
   bool get ownBioContinued => _ownBioContinue;
   bool get peerBioContinued => _peerBioContinue;
   bool get guardianSalamSent => _guardianSalam;
+  bool get guardianSalamBackSent => active && _guardianSalamBack;
+  DateTime? get guardianSalamBackDeadline => stage == 3 ? _guardianEnds : null;
   bool get ownFamilyReplied => _ownFamilySalam;
   bool get peerFamilyReplied => _peerFamilySalam;
   bool get sentSalam => ownSalamSent;
@@ -262,6 +340,28 @@ class ZyraJourneyInsideState extends ChangeNotifier {
   List<String> get answers => isQuestionStage && _seeker
       ? List.unmodifiable(_chapter.answers)
       : const [];
+  // The Main Guardian's four stage-7 answers never share the Seeker's draft,
+  // writing mode or cursor. Only the current admitted Main may see this draft.
+  ZyraJourneyQuestionMode get guardianQuestionMode => !_main || stage != 7
+      ? ZyraJourneyQuestionMode.intro
+      : familyReviewStarted
+      ? ZyraJourneyQuestionMode.familyReview
+      : allSealed
+      ? ZyraJourneyQuestionMode.opened
+      : ownMainSealed
+      ? ZyraJourneyQuestionMode.sealed
+      : _chapter.guardianMode;
+  int get guardianQuestionIndex =>
+      _main && stage == 7 ? _chapter.guardianQuestion : 0;
+  bool get guardianEditingFromReview =>
+      _main && stage == 7 && _chapter.guardianEditing;
+  List<String> get guardianAnswers => _main && stage == 7
+      ? List.unmodifiable(_chapter.guardianDraft)
+      : const [];
+  bool get allGuardianAnswered =>
+      _main &&
+      stage == 7 &&
+      _chapter.guardianDraft.every((answer) => answer.trim().isNotEmpty);
   bool get allAnswered =>
       isQuestionStage && _chapter.answers.every((a) => a.trim().isNotEmpty);
   bool get ownSealed => isQuestionStage && _chapter.ownSealed;
@@ -276,6 +376,8 @@ class ZyraJourneyInsideState extends ChangeNotifier {
   bool get peerChapterClosed => isQuestionStage && _chapter.peerClosed;
   bool get answersOpened => active && !onHold && allSealed;
   // No peer/family answer getter discloses content before the mutual seal.
+  List<String> get openedOwnAnswers =>
+      answersOpened ? List.unmodifiable(_chapter.answers) : const [];
   List<String> get openedPeerAnswers =>
       answersOpened ? List.unmodifiable(_chapter.peerAnswers) : const [];
   List<String> get openedOwnMainAnswers => answersOpened && stage == 7
@@ -373,6 +475,19 @@ class ZyraJourneyInsideState extends ChangeNotifier {
       _change(_seeker && stage == 3 && !_guardianSalam, () {
         _guardianSalam = true;
       });
+  // This local preview has one Guardian viewer. The host rechecks that
+  // viewer's current per-attempt View access through canAct on every call.
+  bool sendSalamBack() => _change(
+    _allowed &&
+        _role() != ZyraJourneyInsideRole.seeker &&
+        stage == 3 &&
+        hoursLeft > 0 &&
+        !_guardianSalamBack,
+    () {
+      _guardianSalamBack = true;
+      _ownFamilySalam = true;
+    },
+  );
   bool simulateFamilySalam({required bool ownFamily}) => _change(
     _simulation &&
         stage == 3 &&
@@ -480,6 +595,99 @@ class ZyraJourneyInsideState extends ChangeNotifier {
       _openIfReady();
     },
   );
+  bool beginGuardianQuestions() => _change(
+    _main &&
+        stage == 7 &&
+        !ownMainSealed &&
+        guardianQuestionMode == ZyraJourneyQuestionMode.intro,
+    () {
+      final unanswered = _chapter.guardianDraft.indexWhere(
+        (answer) => answer.trim().isEmpty,
+      );
+      _chapter.guardianQuestion = unanswered < 0 ? 0 : unanswered;
+      _chapter.guardianMode = unanswered < 0
+          ? ZyraJourneyQuestionMode.review
+          : ZyraJourneyQuestionMode.writing;
+    },
+  );
+  bool answerGuardianQuestion(String answer) => _change(
+    _main &&
+        stage == 7 &&
+        !ownMainSealed &&
+        guardianQuestionMode == ZyraJourneyQuestionMode.writing &&
+        answer.runes.length <= answerLimit,
+    () => _chapter.guardianDraft[guardianQuestionIndex] = answer,
+  );
+  bool nextGuardianQuestion() => _change(
+    _main &&
+        stage == 7 &&
+        !ownMainSealed &&
+        guardianQuestionMode == ZyraJourneyQuestionMode.writing &&
+        _chapter.guardianDraft[guardianQuestionIndex].trim().isNotEmpty,
+    () {
+      if (_chapter.guardianEditing ||
+          guardianQuestionIndex == familyQuestions.length - 1) {
+        _chapter.guardianEditing = false;
+        _chapter.guardianMode = ZyraJourneyQuestionMode.review;
+      } else {
+        _chapter.guardianQuestion += 1;
+      }
+    },
+  );
+  bool previousGuardianQuestion() => _change(
+    _main &&
+        stage == 7 &&
+        !ownMainSealed &&
+        guardianQuestionMode == ZyraJourneyQuestionMode.writing,
+    () {
+      if (_chapter.guardianEditing) {
+        _chapter.guardianEditing = false;
+        _chapter.guardianMode = ZyraJourneyQuestionMode.review;
+      } else if (guardianQuestionIndex > 0) {
+        _chapter.guardianQuestion -= 1;
+      } else {
+        _chapter.guardianMode = ZyraJourneyQuestionMode.intro;
+      }
+    },
+  );
+  bool goToGuardianQuestion(int index) => _change(
+    _main &&
+        stage == 7 &&
+        !ownMainSealed &&
+        guardianQuestionMode == ZyraJourneyQuestionMode.review &&
+        index >= 0 &&
+        index < familyQuestions.length,
+    () {
+      _chapter.guardianQuestion = index;
+      _chapter.guardianEditing = true;
+      _chapter.guardianMode = ZyraJourneyQuestionMode.writing;
+    },
+  );
+  bool sealGuardianAnswers() => _change(
+    _main &&
+        stage == 7 &&
+        !ownMainSealed &&
+        allGuardianAnswered &&
+        guardianQuestionMode == ZyraJourneyQuestionMode.review,
+    () {
+      _chapter.ownMainAnswers = List.of(_chapter.guardianDraft);
+      _chapter.ownMainSealed = true;
+      _chapter.guardianMode = ZyraJourneyQuestionMode.sealed;
+      _openIfReady();
+    },
+  );
+  bool simulateOwnSeal({required List<String> answers}) => _change(
+    _simulation &&
+        isQuestionStage &&
+        !ownSealed &&
+        _validSimulatedAnswers(answers, questionCount),
+    () {
+      _chapter.answers.setAll(0, answers);
+      _chapter.ownSealed = true;
+      _chapter.mode = ZyraJourneyQuestionMode.sealed;
+      _openIfReady();
+    },
+  );
   bool _validSimulatedAnswers(List<String>? answers, int count) =>
       answers == null ||
       answers.length == count &&
@@ -556,6 +764,13 @@ class ZyraJourneyInsideState extends ChangeNotifier {
         !rereading &&
         !ownChapterClosed &&
         openedQuestionIndex == openedQuestionCount - 1,
+    () {
+      _chapter.ownClosed = true;
+      _beginFamilyReviewIfReady();
+    },
+  );
+  bool simulateOwnCloseChapter() => _change(
+    _simulation && isQuestionStage && answersOpened && !ownChapterClosed,
     () {
       _chapter.ownClosed = true;
       _beginFamilyReviewIfReady();

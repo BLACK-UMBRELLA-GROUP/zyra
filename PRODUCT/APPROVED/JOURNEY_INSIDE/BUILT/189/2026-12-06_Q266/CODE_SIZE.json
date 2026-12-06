@@ -1,0 +1,21 @@
+{
+  "before": {
+    "all_app": 203657,
+    "dev_preview": 85840,
+    "founder_preview": 50368,
+    "tests": 283165
+  },
+  "candidate": {
+    "all_app": 205844,
+    "dev_preview": 88027,
+    "founder_preview": 52516,
+    "tests": 285778
+  },
+  "goldens": {
+    "images": 3061,
+    "mb": 335,
+    "changed": false
+  },
+  "method": "Unchanged SYSTEM/tools/blueprint/code_size.py measured against current final working source; raw output retained locally.",
+  "raw_after": "| What | Size |\n|---|---|\n| All app code | 205,844 lines in 402 files |\n| Developer and preview code inside it | 88,027 lines in 120 files |\n| The Founder preview (planned app) | 52,516 lines in 55 files |\n| Test code | 285,778 lines in 718 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n"
+}

@@ -1,0 +1,67 @@
+{
+  "snapshot_utc": "2026-12-06T08:59:00.291542+00:00",
+  "method": "Counts-only native token_count snapshot for owner and direct helpers; includes cached input; not final post-turn totals. No message text.",
+  "sessions": [
+    {
+      "role": "/root/source_review",
+      "thread_id": "01a24a76-f77a-7b31-898b-69889abd197a",
+      "rollout_file": "rollout-2026-12-06T08-27-20-01a24a76-f77a-7b31-898b-69889abd197a.jsonl",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "counts": {
+        "input_tokens": 13260421,
+        "cached_input_tokens": 12967040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 21527,
+        "reasoning_output_tokens": 9972,
+        "total_tokens": 13281948
+      }
+    },
+    {
+      "role": "owner",
+      "thread_id": "01a24a71-32dd-7fc1-a9b2-8a2236236230",
+      "rollout_file": "rollout-2026-12-06T08-21-02-01a24a71-32dd-7fc1-a9b2-8a2236236230.jsonl",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "counts": {
+        "input_tokens": 35712708,
+        "cached_input_tokens": 35472896,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 94356,
+        "reasoning_output_tokens": 51533,
+        "total_tokens": 35807064
+      }
+    },
+    {
+      "role": "/root/candidate_audit",
+      "thread_id": "01a24a71-86d6-7b70-a2e7-2852a1d03ee8",
+      "rollout_file": "rollout-2026-12-06T08-21-23-01a24a71-86d6-7b70-a2e7-2852a1d03ee8.jsonl",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "counts": {
+        "input_tokens": 15962291,
+        "cached_input_tokens": 15819648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 41057,
+        "reasoning_output_tokens": 14020,
+        "total_tokens": 16003348
+      }
+    },
+    {
+      "role": "/root/reference_audit",
+      "thread_id": "01a24a71-9382-7643-9ce2-501c3e31b461",
+      "rollout_file": "rollout-2026-12-06T08-21-27-01a24a71-9382-7643-9ce2-501c3e31b461.jsonl",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "counts": {
+        "input_tokens": 26987539,
+        "cached_input_tokens": 26183936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 46035,
+        "reasoning_output_tokens": 20796,
+        "total_tokens": 27033574
+      }
+    }
+  ],
+  "combined_total_tokens": 92125934
+}

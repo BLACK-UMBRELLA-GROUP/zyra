@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
+import 'package:zyra/widgets/zyra_profile_image.dart';
 import 'package:zyra/dev/zyra_one_journey_monogram_presentation.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
@@ -40,6 +41,7 @@ class _OwnerSurfaces {
 
   final WidgetTester t;
   final BaselineHarness h;
+  Offset expectedCrop = Offset.zero;
 
   Future<void> mount({required List<String> photos}) async {
     final model = ViewRequestDraftModel(capacity: 3)..seedJourneys(1);
@@ -145,29 +147,43 @@ class _OwnerSurfaces {
     final page = t.widget<ZyraOneJourneyInsidePage>(inside);
     final portraits = find.descendant(
       of: inside,
-      matching: find.byType(CircleAvatar),
+      matching: find.byType(ZyraSeekerAvatar),
     );
     expect(portraits, findsNWidgets(2));
     final own = portraits.first;
-    expect(t.widget<CircleAvatar>(own).backgroundImage, same(page.ownPhoto));
-    expect(t.getSize(own).width, t.getSize(own).height);
-    if (photo == null) {
-      expect(page.ownPhoto, isNull);
-      expect(
-        find.descendant(of: own, matching: find.byIcon(Icons.person)),
-        findsOneWidget,
-      );
-    } else {
+    expectAvatar(own, photo);
+    final actual = t.widget<ZyraSeekerAvatar>(own);
+    expect(actual.alignmentX, page.ownPhotoAlignment.dx);
+    expect(actual.alignmentY, page.ownPhotoAlignment.dy);
+    if (photo != null) {
+      expect(actual.alignmentX, expectedCrop.dx);
+      expect(actual.alignmentY, expectedCrop.dy);
+      expect(expectedCrop, isNot(Offset.zero));
+    }
+    expect(page.ownPhotoSource, photo);
+    if (photo != null) {
       expect(page.ownPhoto, isA<MemoryImage>());
       expect(
         (page.ownPhoto! as MemoryImage).bytes,
         orderedEquals(base64Decode(photo.substring(photo.indexOf(',') + 1))),
       );
-      expect(
-        find.descendant(of: own, matching: find.byIcon(Icons.person)),
-        findsNothing,
-      );
     }
+    await back();
+  }
+
+  Future<void> setCrop() async {
+    await tab(4);
+    await h.tapText('Manage photos');
+    h.assertPage('manage_photos');
+    await t.drag(h.key('photo-large-0'), const Offset(0, -160));
+    await h.flush();
+    await h.tap('adjust-main-avatar');
+    await t.drag(h.key('avatar-adjust-drag'), const Offset(50, -40));
+    await h.flush();
+    final image = t.widget<ZyraAvatarImage>(find.byType(ZyraAvatarImage));
+    expectedCrop = Offset(image.alignmentX, image.alignmentY);
+    expect(expectedCrop, isNot(Offset.zero));
+    await h.tap('avatar-adjust-save');
     await back();
   }
 
@@ -266,6 +282,7 @@ void main() {
       ))!;
       final owner = _OwnerSurfaces(t);
       await owner.mount(photos: photos);
+      await owner.setCrop();
       await owner.profile(photos.first);
       await owner.ownPreview(photos.first);
       await owner.journey(photos.first);
@@ -275,6 +292,7 @@ void main() {
       await owner.circle(photos.first, guardian: true);
       await owner.switchRole(guardian: false);
       await owner.promoteSecondPhoto();
+      await owner.setCrop();
       await owner.profile(photos.last);
       await owner.ownPreview(photos.last);
       await owner.journey(photos.last);

@@ -1,0 +1,12 @@
+{
+  "candidate_source": "PENDING exact source commit and push",
+  "required_policy": "Select Flutter tests plus all generated Flutter checks shards. Existing workflows/selectors unchanged.",
+  "accepted_baseline_source": "c360a784acfb7c82e82d41263a5d92034b5678a7",
+  "preserved_baseline_proof": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/188/CI.json",
+  "baseline_scoped_commit": "5a25bc69024603dabb785c4727cab5f12d30859b",
+  "baseline_run": {
+    "id": 47621951074,
+    "conclusion": "success"
+  },
+  "no_reuse": "Neither prior evidence-only commits nor baseline CI count as current candidate hosted-green."
+}

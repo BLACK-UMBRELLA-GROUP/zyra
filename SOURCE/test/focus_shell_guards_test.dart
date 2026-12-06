@@ -1,7 +1,9 @@
 // LOCK15 V2: retained Focus callbacks never become navigation or authority.
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:zyra/data/zyra_journey_stages.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_tabs.dart';
+import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_phone_access.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
@@ -273,14 +275,38 @@ void main() {
     'Guardian Journey opening consumes review through countdown but a new decision returns it',
     (tester) async {
       final h = _harness(tester);
-      await h.mount(guardian: true, tab: 2);
+      final model = ViewRequestDraftModel(capacity: 3);
+      expect(
+        model.replacePreviewJourneys([
+          (profileId: 'draft-sara', stage: ZyraJourneyStages.all[3].value),
+        ]),
+        isTrue,
+      );
+      await h.mount(
+        guardian: true,
+        checkpoint: ZyraPreviewNavigationCheckpoint(
+          guardian: true,
+          model: model.snapshot(),
+          tab: 2,
+          pages: const [],
+          guardianTabs: const ZyraGuardianTabsSnapshot(),
+        ),
+      );
       final originalReview = _review(tester).id;
       expect(originalReview, 'review-open-0');
       await h.tap('guardian_focus_adam');
       h.assertPage('guardian');
-      expect(find.text('Adam & Sara'), findsOneWidget);
+      final scene = tester.widget<ZyraOneJourneyInsidePage>(
+        find.byType(ZyraOneJourneyInsidePage),
+      );
+      expect(scene.guardian, isTrue);
+      expect(scene.ownName, 'Adam');
+      expect(scene.state.peerId, 'draft-sara');
+      expect(scene.state.peerName, 'Sara');
+      expect(find.text('Adam'), findsOneWidget);
+      expect(find.text('Sara'), findsOneWidget);
       expect(h.latest.guardianTabs.consumedFocus, contains(originalReview));
-      await _back(h);
+      await h.tap('inside_leave');
       expect(
         _dashboard(tester).items.any((i) => i.id == originalReview),
         isFalse,

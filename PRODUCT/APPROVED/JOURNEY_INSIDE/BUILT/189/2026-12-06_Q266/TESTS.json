@@ -1,0 +1,81 @@
+{
+  "candidate_digest": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
+  "receipts": [
+    {
+      "scope": "Analyzer",
+      "command_log": "SOURCE/build/line189/2026-12-06_Q266/ANALYZE.log",
+      "log_sha256": "5acce50cb8e2032f23d61ae2a7a52259cc25514f9ff47f513efb8b9226a8a9c4",
+      "final_counts": "No issues found!",
+      "result": "PASS"
+    },
+    {
+      "scope": "22 focused files",
+      "command_log": "SOURCE/build/line189/2026-12-06_Q266/FOCUSED.log",
+      "log_sha256": "5d8f37364facd09b86cf77d9f7be895e3352c5857ef7f60e37a9459f0fefa0dd",
+      "final_counts": "00:38 +456: All tests passed!",
+      "result": "PASS"
+    },
+    {
+      "scope": "All21 protected reader/Past cases",
+      "command_log": "SOURCE/build/line189/2026-12-06_Q266/PROTECTED_READER.log",
+      "log_sha256": "e8e5958c3acf03490b26c470a84ed47ed7a473fca61c5a730d723b9ebfb784aa",
+      "final_counts": "00:04 +21: All tests passed!",
+      "result": "PASS"
+    },
+    {
+      "scope": "All28 masters/true375/cap",
+      "command_log": "SOURCE/build/line189/2026-12-06_Q266/CAPTURES.log",
+      "log_sha256": "d2f3bf31ac5d6a98dd78ba63491ce4e8fe7608fc922e57fd56cc811dc1f431f7",
+      "final_counts": "01:22 +4: All tests passed!",
+      "result": "PASS"
+    },
+    {
+      "scope": "Focus ownership/review guards",
+      "command_log": "SOURCE/build/line189/2026-12-06_Q266/FOCUS_GUARDS.log",
+      "log_sha256": "b73207017978df40d9c76ca4624827a1c563cf34f1f705b2bdd85290fa15bc07",
+      "final_counts": "00:02 +7: All tests passed!",
+      "result": "PASS"
+    },
+    {
+      "scope": "Both retired-launcher cases",
+      "command_log": "SOURCE/build/line189/2026-12-06_Q266/LINKED_PROFILE.log",
+      "log_sha256": "ae650d27d677f5963061601834ed3100b7054d5906f33fcb1ad9ac2a2aba9532",
+      "final_counts": "00:01 +2: All tests passed!",
+      "result": "PASS"
+    }
+  ],
+  "affected_files": [
+    "test/guardian_journey_inside_host_test.dart",
+    "test/guardian_journey_ended_test.dart",
+    "test/journey_inside_host_test.dart",
+    "test/visual/line104_own_photo_test.dart",
+    "test/one_journey_resume_checkpoint_test.dart",
+    "test/guardian_circle_topics_test.dart",
+    "test/guardian_permission_circle_controls_test.dart",
+    "test/guardian_circle_topic_options_test.dart",
+    "test/guardian_circle_discussion_bubble_test.dart",
+    "test/guardian_circle_shared_summary_presentation_test.dart",
+    "test/one_journey_guardian_agreement_flow_test.dart",
+    "test/one_journey_stage_disclosure_test.dart",
+    "test/draft_journey_end_presentation_test.dart",
+    "test/guardian_preview_authority_test.dart",
+    "test/guardian_profile_linked_people_lifetime_test.dart",
+    "test/visual/lock8_v5_guardian_journeys_test.dart",
+    "test/journey_inside_state_test.dart",
+    "test/guardian_journey_inside_state_test.dart",
+    "test/guardian_focus_dashboard_test.dart",
+    "test/guardian_dashboard_resolver_test.dart",
+    "test/guardian_journey_q266_test.dart",
+    "test/guardian_journey_q266_host_test.dart"
+  ],
+  "additional_affected": [
+    "test/focus_shell_guards_test.dart",
+    "test/visual/line126_remaining_routes_test.dart (both linked profile cases locally; whole file on required hosted scope)"
+  ],
+  "protected_cases_retained": 21,
+  "previous_nine_reader_failures_resolved": true,
+  "new_skips": 0,
+  "golden_refreshes": 0,
+  "status": "LOCAL PASS; exact-source hosted selector/Flutter jobs pending",
+  "L49_correction": "Earlier component/preflight failures were not three failed full-gate runs. Premature Q268 hold withdrawn; authorized mapping fixed, strict assertions retained."
+}

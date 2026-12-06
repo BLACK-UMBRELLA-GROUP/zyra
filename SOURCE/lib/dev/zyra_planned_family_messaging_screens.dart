@@ -50,6 +50,7 @@ class ZyraGuardianCircleScreen extends StatefulWidget {
   final ZyraGuardianCirclePreviewData? previewData;
   final Widget Function(double size)? previewSeekerAvatar;
   final ZyraCircleTopicsPreview? previewTopics;
+  final String? previewInitialCurrentReference, previewInitialPastTopicId;
   // Detached developer presentation only. None of these values grants
   // preview, member access, history access or a send entitlement.
   final ValueListenable<ZyraCircleBubbleDesign>? previewBubbleDesign;
@@ -82,6 +83,8 @@ class ZyraGuardianCircleScreen extends StatefulWidget {
     this.previewData,
     this.previewSeekerAvatar,
     this.previewTopics,
+    this.previewInitialCurrentReference,
+    this.previewInitialPastTopicId,
     this.previewBubbleDesign,
     this.previewCurrentTopics = const [],
     this.previewPastTopics = const [],
@@ -361,6 +364,33 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
     _bubbleDesign?.addListener(_presentationChanged);
     _previewVisibility?.addListener(_topicVisibilityChanged);
     _load();
+    final initialReference = widget.previewInitialCurrentReference;
+    if (initialReference != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted &&
+            _topicsEnabled &&
+            _canActOnCircleRoute &&
+            _previewData!.contexts.any(
+              (c) => c.referenceId == initialReference,
+            )) {
+          _selectTopics(_previewData.currentChatId(initialReference));
+        }
+      });
+    }
+    final initialPast = widget.previewInitialPastTopicId;
+    if (initialPast != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted &&
+            _topicsEnabled &&
+            _canActOnCircleRoute &&
+            _pastTopics.any(
+              (topic) =>
+                  topic.id == initialPast && _topicsArchiveFor(topic) != null,
+            )) {
+          _selectTopics(initialPast, past: true);
+        }
+      });
+    }
     _topics?.arrivals?.addListener(_refreshTopicsMessages);
   }
 
