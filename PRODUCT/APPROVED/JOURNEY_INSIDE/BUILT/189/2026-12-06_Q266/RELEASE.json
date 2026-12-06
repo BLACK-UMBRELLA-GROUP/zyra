@@ -1,7 +1,7 @@
 {
-  "current_owner": "Releasing after forward metadata/handover commit; Q269 publication hold",
+  "current_owner": "None; source and owned index released",
   "source_released": true,
-  "owned_index_released": "PENDING post-forward-commit verification",
+  "owned_index_released": true,
   "inherited_index_unchanged_before_staging": true,
   "historical_park_receipt": {
     "held_path": "SOURCE/build/held/LINE189/2026-12-06_Q266_Q267_FINAL",
@@ -22,5 +22,8 @@
   "source_state": "Locally committed21-path tested source at28439a7d; source tree matches localHEAD, no uncommitted source. Origin remains5a25bc69.",
   "inherited_index_unchanged": true,
   "inherited_index_filter_sha256": "a387af2d9bd9c8dbbc3e92d5d9f715ba76f12b5dfe2026644db2aae9faf6080c",
-  "no_other_line_started": true
+  "no_other_line_started": true,
+  "verified_at_local_commit": "438a61973177f27fb72b3023f55ffdaa54d8cdb5",
+  "verification": "All21 hashes match local committed source; no uncommitted source or owned staged paths; inherited index filtered outside owned scope unchanged. Final release-proof commit changes evidence metadata only and is rechecked before owner ends.",
+  "publication": "NOT PUSHED; origin remains5a25bc69024603dabb785c4727cab5f12d30859b; Q269OPEN"
 }

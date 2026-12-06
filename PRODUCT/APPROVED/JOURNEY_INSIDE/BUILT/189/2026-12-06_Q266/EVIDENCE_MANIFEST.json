@@ -26,7 +26,7 @@
     },
     {
       "path": "DAILY_HANDOVER.json",
-      "sha256": "2e979833879127f72de7281f8af5ce2b0da3ab346ea767b702ecdf256e3c4748"
+      "sha256": "4fe8b4d537280565d33e90743b0d7315ec4341a8c090f725d00eaf6db2d7db59"
     },
     {
       "path": "EVIDENCE_REVIEW.json",
@@ -54,7 +54,7 @@
     },
     {
       "path": "RELEASE.json",
-      "sha256": "007cfcb79c56c74a57f6ce4e86a113adf39ab3c08513086eb7c9df9218fbb585"
+      "sha256": "4dc67235dc1e0109ced3d6ae8fa0b2ec4d4122c0cf7df8f66b0bec3677f6aca6"
     },
     {
       "path": "ROUTE_MIGRATIONS.json",
@@ -74,7 +74,7 @@
     },
     {
       "path": "TASK_NOTE.md",
-      "sha256": "5ed9fd2a7f7d8c97997854ad2d29e8828e69e87526e1298f52d6309f90c0d799"
+      "sha256": "8c82c6b6b57a9ac9465f3b4dc4c0b9692b8929b4c3981f04368d15ec658f918f"
     },
     {
       "path": "TESTS.json",
@@ -82,7 +82,7 @@
     },
     {
       "path": "USAGE.json",
-      "sha256": "e4d363c976949a9a3c956e7bf05c42c1a47986e2a9d9b37a1ae145a1dfebac2e"
+      "sha256": "3be39e393169190e38bde25c250cddfb00881f1ff32dbb0528184ff54a612393"
     },
     {
       "path": "VISUAL_REVIEW.json",
