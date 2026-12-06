@@ -1,7 +1,7 @@
 {
-  "current_owner": "Fresh line189 owner; active source publication/CI handover",
-  "source_released": false,
-  "owned_index_released": false,
+  "current_owner": "Releasing after forward metadata/handover commit; Q269 publication hold",
+  "source_released": true,
+  "owned_index_released": "PENDING post-forward-commit verification",
   "inherited_index_unchanged_before_staging": true,
   "historical_park_receipt": {
     "held_path": "SOURCE/build/held/LINE189/2026-12-06_Q266_Q267_FINAL",
@@ -18,5 +18,9 @@
     "reference_question_267": "ANSWERED",
     "disposition_updated_utc": "2026-12-06T08:54:42.372128+00:00"
   },
-  "next": "Release after exact hosted source checks and final scoped commits."
+  "next": "Read exact Founder answer toQ269 before any push or history action; then source integrity/outgoing review and required hosted selector/Flutter jobs after permitted publication.",
+  "source_state": "Locally committed21-path tested source at28439a7d; source tree matches localHEAD, no uncommitted source. Origin remains5a25bc69.",
+  "inherited_index_unchanged": true,
+  "inherited_index_filter_sha256": "a387af2d9bd9c8dbbc3e92d5d9f715ba76f12b5dfe2026644db2aae9faf6080c",
+  "no_other_line_started": true
 }

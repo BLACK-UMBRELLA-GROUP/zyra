@@ -1,7 +1,7 @@
 {
   "base_commit_sha": "5a25bc69024603dabb785c4727cab5f12d30859b",
-  "source_commit_sha": null,
-  "source_state": "Tested working candidate; local checks PASS; source commit and exact hosted CI pending",
+  "source_commit_sha": "28439a7de5473724db3856df3be61bae61e6a1b4",
+  "source_state": "Locally committed/tested, never pushed; Q269 outgoing-checksum policy clarification pending",
   "candidate_digest": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
   "flutter_version": "3.44.2",
   "build_mode": "Flutter widget-test fictional Founder preview",

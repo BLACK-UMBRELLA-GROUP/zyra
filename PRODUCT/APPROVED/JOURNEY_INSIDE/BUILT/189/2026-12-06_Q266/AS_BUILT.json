@@ -1,5 +1,5 @@
 {
-  "status": "LOCAL PASS; source publication and exact-source required hosted CI pending",
+  "status": "QUESTION/Q269: local source PASS, unpublished local commit; strict outgoing scan policy blocks push",
   "authority": [
     "DOC-ZYRA-0589",
     "LOCK53",
@@ -19,7 +19,7 @@
   "history": "Existing first-name/date-only My ZYRA rows unchanged; never a photo or richer history entry. gj21 only for already-admitted attempt at ending, safety concern Prefer not to say.",
   "developer_controls": "Existing preview controls only; no new hidden taps, skips, golden refresh or workflow/selector/package/SDK changes.",
   "mock_vs_live": "Fictional local preview candidate; app source unpublished. No server, migrations, phone/native build, signing or installation.",
-  "open": "No design question holds this source: Q266 answers implemented, Q267 corrected references accepted, Q268 premature hold withdrawn and locked stage3 label mapping fixed. Empty Guardian conversation remains explicitly outside189.",
-  "handover": "After local source/evidence review and A\u2013F/working/outgoing scans, publish only owned source/README/evidence. Require exact source Select Flutter tests and all generated Flutter checks shards. Then record source SHA, final proof and release SOURCE/owned index. No phone/server/other line.",
+  "open": "Only Q269 Founder clarification holds publication. Q267 refs accepted; Q268 premature stop withdrawn and label fixed. No current app/test failure or design hold. Empty Guardian conversation stays outside189.",
+  "handover": "Read exact Founder answer toQ269 before push/history action. Verify local source and metadata commits,21 source hashes and foreign index, rerun unchanged exact outgoing scanner, apply only explicit authority. After permitted publication require exact source selector/all required Flutter jobs, final proof and release; no phone/server/next line.",
   "limitations": "All28 comparisons record exact native rendering/layout/data differences, never pixel MATCH. No candidate-hosted-green or live/member delivery claim before actual source CI."
 }

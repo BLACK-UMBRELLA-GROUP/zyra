@@ -1,5 +1,5 @@
 {
-  "candidate_source": "PENDING exact source commit and push",
+  "candidate_source": "NOT RUN hosted; local commit28439a7d not pushed, Q269 publication hold",
   "required_policy": "Select Flutter tests plus all generated Flutter checks shards. Existing workflows/selectors unchanged.",
   "accepted_baseline_source": "c360a784acfb7c82e82d41263a5d92034b5678a7",
   "preserved_baseline_proof": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/188/CI.json",
@@ -8,5 +8,7 @@
     "id": 47621951074,
     "conclusion": "success"
   },
-  "no_reuse": "Neither prior evidence-only commits nor baseline CI count as current candidate hosted-green."
+  "no_reuse": "Neither prior evidence-only commits nor baseline CI count as current candidate hosted-green.",
+  "source_commit_local": "28439a7de5473724db3856df3be61bae61e6a1b4",
+  "publication_blocker": "Exactly1 default scanner raw checksum match,0 confirmed credentials; coreA exception not recorded."
 }

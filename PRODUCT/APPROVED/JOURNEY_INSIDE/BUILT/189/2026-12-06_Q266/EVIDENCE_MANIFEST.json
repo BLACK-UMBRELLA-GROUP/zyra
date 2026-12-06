@@ -2,7 +2,7 @@
   "files": [
     {
       "path": "AS_BUILT.json",
-      "sha256": "0c8775f95e12efdf30a7511d21f80a31c45215d5f8a3adac137c40e4cfac033a"
+      "sha256": "e0278e31c2a72560b4a384a19fd45876c44368bd8e6a6282d4727beb3071cdff"
     },
     {
       "path": "AUDIT_SUMMARY.json",
@@ -10,11 +10,15 @@
     },
     {
       "path": "BUILD.json",
-      "sha256": "3e001413e3837577622eccbcc0b818a1b920957d7379387e668665d40d630e9f"
+      "sha256": "e6629f6e816b9d9fe0589f3f934d6dcd002b9b6b2a7788199f27d2e45a0f6162"
+    },
+    {
+      "path": "CHECKSUM_SCAN_REVIEW.json",
+      "sha256": "39b8af61ac84ce5440a444be7a1a5bdb2fb0461efdf862d091397f28f95dcdfc"
     },
     {
       "path": "CI.json",
-      "sha256": "d3fa67834143d33bae4549c4bcc561d7f7be308b3edd7471d1fd06651fab1df5"
+      "sha256": "de61a767dd4cd09a38b62a80e24b353fdd24147f2f5f309ea90c5fc695081752"
     },
     {
       "path": "CODE_SIZE.json",
@@ -22,15 +26,15 @@
     },
     {
       "path": "DAILY_HANDOVER.json",
-      "sha256": "0ba1efc4eca26ac10aa1cd8da1d6827288ad7bcda4df3d2e7a6de888d855a4b2"
+      "sha256": "2e979833879127f72de7281f8af5ce2b0da3ab346ea767b702ecdf256e3c4748"
     },
     {
       "path": "EVIDENCE_REVIEW.json",
-      "sha256": "16259599d82c3454f77e5dc0abcd8c0f136c92a4e9ba93ad65bff4ac8e38e1fc"
+      "sha256": "80fc007832d439f94f2c82cd3b351253f63629e8d6ca867d090072b546db212a"
     },
     {
       "path": "HELD.json",
-      "sha256": "e7d23182fbfa16c67e26eccd5fdc3f8ba89fb6f70459fe519349d506cce969a8"
+      "sha256": "b61e9fb86efd50f94ed4e79b9b1013b226c8ac547a1eac88842b9ef982caaafd"
     },
     {
       "path": "INPUT_MANIFEST.json",
@@ -38,19 +42,19 @@
     },
     {
       "path": "OWNED_REGISTER_ROWS.json",
-      "sha256": "d7968ef62a6f41f7eb28c2c22bff308dbbcc93978e0d60bf92a02c810a75dcfa"
+      "sha256": "381187451d1bb3cc4b9ef67753ac4d226fff6443ca2fa7bc17e43a46e18ea3bc"
     },
     {
       "path": "PROTECTION.json",
-      "sha256": "f4082a1badb7cdf7712e664c5098dc05155877c03e1cc49185f8227dc93f9e08"
+      "sha256": "83b346a7ff6a6ac664ae2bbec8cc95db6328b9f335bbfa8674171c66f70b13dc"
     },
     {
       "path": "PUBLIC_CHECKS.json",
-      "sha256": "1df377e09bb4755ebc7c4780bb318b10bf6adecfe09cd2323476733c6acfb718"
+      "sha256": "1b474f6ef5e49451b3b340f0b1324bde34abf06b7517acd7d2a9efe8cf119c00"
     },
     {
       "path": "RELEASE.json",
-      "sha256": "a41137c8d723dac4ad2f9084cea1494cc32d86cedfc3486b43fa766150515d0f"
+      "sha256": "007cfcb79c56c74a57f6ce4e86a113adf39ab3c08513086eb7c9df9218fbb585"
     },
     {
       "path": "ROUTE_MIGRATIONS.json",
@@ -62,7 +66,7 @@
     },
     {
       "path": "SOURCE_REVIEW.json",
-      "sha256": "577d9a57f2cc8e0e0d10224cd972359c84fe99a4e2b14a735bf267e90217e82a"
+      "sha256": "4cd3f7ee95bb0f2444045f2745a6028590fa1fffcd9acc964d7b17a63f258fc4"
     },
     {
       "path": "START.json",
@@ -70,7 +74,7 @@
     },
     {
       "path": "TASK_NOTE.md",
-      "sha256": "9d76d859f5cfd0ccb772e5af0b1c683478502a87b54a65c48cbe9c0411549c7e"
+      "sha256": "5ed9fd2a7f7d8c97997854ad2d29e8828e69e87526e1298f52d6309f90c0d799"
     },
     {
       "path": "TESTS.json",
@@ -1129,5 +1133,5 @@
       "sha256": "a9a3cc3413dc9088ea108d600422787f8c658f133110e87d5ea2ac2c0f285a25"
     }
   ],
-  "method": "Explicit path/sha256 records, excludes this manifest itself."
+  "method": "Explicit path/sha256 records; excludes this manifest itself."
 }

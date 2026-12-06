@@ -1,7 +1,7 @@
 {
   "reviewer": "Independent source_review agent",
   "candidate_digest": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
-  "status": "PASS for final scoped local source/evidence commit after successful gates",
+  "status": "PASS local code; no source push approval because coreA/Q269 blocks outgoing historical checksum match",
   "fixed_findings": [
     "Account record typed",
     "Home mutation restricted to authorized stage3 or existing stage4 review",

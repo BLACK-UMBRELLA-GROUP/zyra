@@ -3,11 +3,11 @@
     "working_final_candidate": "PASS;21 working source/README hashes verified, gitleaks stdin0",
     "working_evidence": {
       "result": "PASS",
-      "text_files": 140,
+      "text_files": 141,
       "public_hits": 0,
       "gitleaks_findings": 0
     },
-    "outgoing": "PENDING exact origin/main..HEAD scan on local source commit before push",
+    "outgoing": "BLOCKED: raw trusted-default history scan1, proved empty-report checksum only; confirmed secrets0. CoreA has no recorded exception; Q269 Founder clarification required before push.",
     "metadata_checksum_correction": "One manifest filename-key checksum looked like a credential; proved SHA256 of[] report and reformatted as path/hash records, no scanner ignore or allowlist."
   },
   "B": {
@@ -21,6 +21,6 @@
   "F": "README updated for Guardian Journey behavior in the same source push",
   "source_review": "WORKING_PUBLIC_REVIEW.json",
   "scope": "21 owned source/README paths and this new evidence subfolder only; foreign staged/working design/register files excluded.",
-  "evidence_public_log_sha256": "e2bf928a388bbd203a72b39297e29f95593aa0a316279bda4857362cf83b8a9d",
-  "evidence_secret_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  "evidence_public_log_sha256": "208401b23412a81bf33138d64d3bce915c0093b248f873474cf2b69438dd293f",
+  "scan_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
 }

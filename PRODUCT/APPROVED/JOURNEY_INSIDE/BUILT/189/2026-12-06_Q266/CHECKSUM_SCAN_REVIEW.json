@@ -1,0 +1,18 @@
+{
+  "detector": "generic-api-key",
+  "raw_findings": 1,
+  "confirmed_secrets": 0,
+  "commit": "28439a7de5473724db3856df3be61bae61e6a1b4",
+  "path": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/189/2026-12-06_Q266/PUBLIC_CHECKS.json",
+  "line": 25,
+  "metadata_field": "evidence_secret_report_sha256",
+  "proof": "Committed value exactly equals SHA256 of the public3-byte empty-array report. Independently verified by separate source reviewer. No credential is present.",
+  "empty_array_report": {
+    "path": "WORKING_SOURCE_SECRETS.json",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "parsed_array_length": 0
+  },
+  "history_policy": "Forward metadata correction preserves history but cannot make the historical raw match disappear. No amend/reset/rebase/force, scanner rule/ignore/baseline/allowlist or push.",
+  "authority": "AGENTS.md publicA says any non-anon-key finding blocks push; no checksum exception recorded. Q269 routes exact Founder clarification."
+}

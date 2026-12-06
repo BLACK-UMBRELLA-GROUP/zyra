@@ -1,13 +1,14 @@
 {
-  "source_released": false,
+  "source_released": true,
   "index_unchanged": true,
   "index_sha256": "c7acbd85dd992fe4d7e5bce38887679424790a6bc45b6ebbdf46fe983a062bd5",
   "initial_foreign_record_entries": 71,
   "reference_correction": "Five current masters changed by main chat under Q267; authoritative corrected hashes are INPUT_MANIFEST.json. Root did not modify masters.",
   "older_proof": "Old188/189 tracked proof, original held189 and pre-fixture Q267 seal retained unchanged.",
-  "scope": "Commit only21 named owned source/README paths plus this new build evidence subfolder; mixed queue/questions and daily report excluded with owned integration receipts. All foreign staged/working records preserved.",
+  "scope": "Local source commit contains only21 owned source/README paths plus new evidence. Forward metadata commit touches only this evidence folder; foreign staged/working records remain excluded.",
   "foreign_changes_observed_count": 13,
   "foreign_overlay_receipt_sha256": "4fe69e7c1bbe0f28b6f305d78e856efc908f41419113943deda535eb8d9be4f9",
   "owned_reference_changes": "Five corrected Guardian masters under answered Q267; all other foreign updates excluded and preserved.",
-  "current_source_owner": "line189 owner; only21 named source/README paths plus new evidence will be committed"
+  "current_source_owner": "None after forward handover commit; all source already locally committed, Q269 blocks push",
+  "inherited_index_filter_sha256": "a387af2d9bd9c8dbbc3e92d5d9f715ba76f12b5dfe2026644db2aae9faf6080c"
 }
