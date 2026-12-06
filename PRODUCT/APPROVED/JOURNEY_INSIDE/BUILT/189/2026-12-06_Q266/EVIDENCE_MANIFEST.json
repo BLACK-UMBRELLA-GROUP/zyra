@@ -2,7 +2,7 @@
   "files": [
     {
       "path": "AS_BUILT.json",
-      "sha256": "c11db7b743628afb703be2eac7f46cc31fcb981d92489f3c2839b6d25665d35e"
+      "sha256": "f5eef92ecf7b6a8d2a0b3d0c4677a491d0cba8c70983048758c8d41c2122b514"
     },
     {
       "path": "AUDIT_SUMMARY.json",
@@ -10,15 +10,15 @@
     },
     {
       "path": "BUILD.json",
-      "sha256": "7e369239fcb25eed620814a725ff87d5c0c0cd74727637543a7b3a790e98c298"
+      "sha256": "1973eddd1adc4929fe28ef452ad6ada29abf6f07072cdf88aab53a4b3b7a1496"
     },
     {
       "path": "CHECKSUM_SCAN_REVIEW.json",
-      "sha256": "31ebd1b3127c9043fafd6a4f6258af08bd39d0bda36827acc77e8e8a5155f493"
+      "sha256": "6476b78cd39cab73d7b8c1f8753ba3325a513bffa5b8b3832e0c6585962f5800"
     },
     {
       "path": "CI.json",
-      "sha256": "a63c14de5cb64014710052fa125e62126a378da2615459d08f96c7088945e6b7"
+      "sha256": "43e9f1ba605810b2f046a312ce7fcb4c7ce3f878097100bd47f1c851c2a728c9"
     },
     {
       "path": "CODE_SIZE.json",
@@ -26,11 +26,11 @@
     },
     {
       "path": "DAILY_HANDOVER.json",
-      "sha256": "4fe8b4d537280565d33e90743b0d7315ec4341a8c090f725d00eaf6db2d7db59"
+      "sha256": "e80d42e5cf9888c684418f8f01e06115361ec8e3331467d53d6bae5129f5510b"
     },
     {
       "path": "EVIDENCE_REVIEW.json",
-      "sha256": "c363f5f054feccc0415534cec27c58fe33ebd6d8321073c64ec0dca6c2f02590"
+      "sha256": "7f015f96fd54fdd45be50da6bc2a3f7dc2829685e4be8ca33b44ee3173e72fae"
     },
     {
       "path": "HELD.json",
@@ -38,7 +38,7 @@
     },
     {
       "path": "HOSTED_REPAIR.json",
-      "sha256": "0a276e0183ff4cb2f6c3c7dc3a898c253fb98ec3eba739d0efc388168068490f"
+      "sha256": "feabaa8bde065649d8d2672dc492dd6eba1aa87e2e82bfff925ba9eeafe49dde"
     },
     {
       "path": "INPUT_MANIFEST.json",
@@ -46,7 +46,7 @@
     },
     {
       "path": "OWNED_REGISTER_ROWS.json",
-      "sha256": "381187451d1bb3cc4b9ef67753ac4d226fff6443ca2fa7bc17e43a46e18ea3bc"
+      "sha256": "eae20c910773405029b2832ab0cf2f66796f2705e49d1af72576d9176daf04ee"
     },
     {
       "path": "PROTECTION.json",
@@ -54,15 +54,19 @@
     },
     {
       "path": "PUBLIC_CHECKS.json",
-      "sha256": "65e5f9657a62940d362e46e5e26fe608664de6a4608c3301dc5f5d16f2f16e4a"
+      "sha256": "da4ff606966eeede573876c7f42d7b8fae6afd3fbdcdc2947b61f5741eb8b07e"
+    },
+    {
+      "path": "Q269_FINAL_CHECKS.json",
+      "sha256": "48d41ae6a10e112d2d7f4c781b548c136c5cbdfd1814f0ff96d5b48121acc41a"
     },
     {
       "path": "Q269_PUBLICATION.json",
-      "sha256": "44f36c5bd93c124141b10623538ca3cb74c0feaef20266e54b97892d9d70396d"
+      "sha256": "b90f7939d37f52e184812b46f9f0e455f810bdff7be931f08faa993fe97af76f"
     },
     {
       "path": "RELEASE.json",
-      "sha256": "0e31cb99e0eeeed00318a50304a8a91a3ea3cc455ee4e5f824d8cd131cf8347d"
+      "sha256": "0fa5279fa2758ab68f9194cb7837906ee37067aee3b0652dd9ff9785625e7d31"
     },
     {
       "path": "ROUTE_MIGRATIONS.json",
@@ -82,15 +86,19 @@
     },
     {
       "path": "TASK_NOTE.md",
-      "sha256": "f32ef8c3442ae294e387859813a99a731eaecd5f5b8a7c8abda2f273540a1054"
+      "sha256": "018982d71e16f3d73594bd2aefba5a30d038fb79396204f38213da72747faf48"
     },
     {
       "path": "TESTS.json",
-      "sha256": "2084972cfceb1b69f5d7d2efd10eae20d41740425c710fd6fb4c57e154d299e9"
+      "sha256": "4cd79c04e9104f4598b5b65c1fb50a97a6cb15c99d89d225afbbdec73d443b99"
     },
     {
       "path": "USAGE.json",
       "sha256": "3be39e393169190e38bde25c250cddfb00881f1ff32dbb0528184ff54a612393"
+    },
+    {
+      "path": "USAGE_PUBLICATION.json",
+      "sha256": "9c227b1b1364939b3e850eb3488cf56e651ad64e6b6c889ceb4e0b8634c14316"
     },
     {
       "path": "VISUAL_REVIEW.json",

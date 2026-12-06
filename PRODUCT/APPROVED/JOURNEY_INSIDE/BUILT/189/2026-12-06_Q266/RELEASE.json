@@ -1,7 +1,7 @@
 {
-  "current_owner": "Fresh line189 Q269 publication owner01a24ac6; sole SOURCE/owned index owner until final verification",
-  "source_released": false,
-  "owned_index_released": false,
+  "current_owner": "None after scoped final handover commit; SOURCE and owned index released",
+  "source_released": true,
+  "owned_index_released": true,
   "inherited_index_unchanged_before_staging": true,
   "historical_park_receipt": {
     "held_path": "SOURCE/build/held/LINE189/2026-12-06_Q266_Q267_FINAL",
@@ -18,12 +18,13 @@
     "reference_question_267": "ANSWERED",
     "disposition_updated_utc": "2026-12-06T08:54:42.372128+00:00"
   },
-  "next": "Complete current hosted result batch and verify new exact repair source CI, then scoped final evidence/release",
-  "source_state": "Initiald5ec9ccb published;7-path repair locally tested with analyzer0/85+34affected plus14back finalrerun, pending commit/new hosted verification",
+  "next": "No remaining line189 work; do not dispatch later lines from this owner",
+  "source_state": "Clean SOURCE at published5bd55614; exact tested repair tree and required hosted jobs PASS",
   "inherited_index_unchanged": true,
   "inherited_index_filter_sha256": "a387af2d9bd9c8dbbc3e92d5d9f715ba76f12b5dfe2026644db2aae9faf6080c",
   "no_other_line_started": true,
-  "verified_at_local_commit": "438a61973177f27fb72b3023f55ffdaa54d8cdb5",
-  "verification": "All21 hashes match local committed source; no uncommitted source or owned staged paths; inherited index filtered outside owned scope unchanged. Final release-proof commit changes evidence metadata only and is rechecked before owner ends.",
-  "publication": "Initial Q269-authorized publication succeeded; actual hosted failure keeps line unaccepted; no later line dispatched"
+  "verified_at_local_commit": "5bd5561413f718c00d20cadad53c9e82658b1c46",
+  "verification": "All27 tested current hashes match;SOURCE/.github/README clean. Final owned evidence commit excludes mixed queue/questions/register/design files; inherited index outside7 owned repair source paths and evidence preserved. External concurrent register edits retained.",
+  "publication": "Published5bd55614 repair;Q269 optionA applied to initiald5ec9ccb only. Final handover evidence commit changes metadata only, same repair SOURCE.",
+  "released_utc": "2026-12-06T10:47:09.165806+00:00"
 }

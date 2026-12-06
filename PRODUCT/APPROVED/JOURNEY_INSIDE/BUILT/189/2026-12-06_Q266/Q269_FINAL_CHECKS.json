@@ -1,0 +1,43 @@
+{
+  "timestamp_utc": "2026-12-06T10:49:33.465539+00:00",
+  "scope": "Owned evidence metadata only; mixed queue live row updated but excluded from commit; source and foreign index intact",
+  "A": {
+    "working_evidence_raw_findings": 0,
+    "outgoing": "Final exact origin/main..HEAD scan must return0 before final handover push; actual scan retained in local work and verified after commit"
+  },
+  "B": {
+    "owned_evidence_public_hits": 0,
+    "mixed_queue_hit_count": 3,
+    "mixed_queue_hit_lines": [
+      171,
+      219,
+      221
+    ],
+    "classification": "Existing whole mixed queue money-word matches; untouched foreign text, excluded from scoped commit. Owned line189 row contains no such match. No private material added."
+  },
+  "C": "none",
+  "D": "none; version unchanged",
+  "E": "neutral",
+  "F": "README already in accepted source",
+  "integrity": {
+    "source_clean": true,
+    "foreign_index_unchanged": true,
+    "foreign_working_files_preserved": true
+  },
+  "external_working_changes_observed": [
+    {
+      "path": "SYSTEM/DECISIONS_REGISTER/DECISIONS_V1.md",
+      "initial_hash": "d7bdedcd679da4f09470637663aebeabfaec54a113504be83a1f39291036b174",
+      "observed_hash": "3cbb562075b4d5937c366a30edc86bd5e0c5f2d5e1a9473a27c0859a38b5390d",
+      "disposition": "External concurrent working edit; root writes only owned source/evidence and queue row, this file is preserved and excluded from commit"
+    },
+    {
+      "path": "SYSTEM/OUTSTANDING_ACTIONS/OUTSTANDING_ACTIONS_V2.md",
+      "initial_hash": "7d43c15c07d4f14f6625ee82309341aac134d28968fe4c514d4e84bef058dc2c",
+      "observed_hash": "5a7aafdda1b1d64a58b88bee56169902698038318865b43579a369df7f468106",
+      "disposition": "External concurrent working edit; root writes only owned source/evidence and queue row, this file is preserved and excluded from commit"
+    }
+  ],
+  "candidate_scan": "Prior full candidate outgoing scan exactly1 Q269-approved historical public checksum match,0 confirmed secrets; source d5ec9ccb published intact",
+  "independent_review": "PASS before final commit: publication_review verified16 exact metadata paths,287 manifest hashes,27 current source hashes,261 static visual entries,actual source CI,foreign index and own queue/daily section; no approval inference"
+}

@@ -1,5 +1,5 @@
 {
-  "candidate_source": "FAIL first published d5ec9ccb run47635821413:15cases; all repaired locally with analyzer0/85+34affected and14back rerun; next exact-source hosted required",
+  "candidate_source": "PASS: actual published candidate required hosted selector and all three Flutter shards",
   "required_policy": "Select Flutter tests plus all generated Flutter checks shards. Existing workflows/selectors unchanged.",
   "accepted_baseline_source": "c360a784acfb7c82e82d41263a5d92034b5678a7",
   "preserved_baseline_proof": "PRODUCT/APPROVED/JOURNEY_INSIDE/BUILT/188/CI.json",
@@ -10,8 +10,8 @@
   },
   "no_reuse": "Neither prior evidence-only commits nor baseline CI count as current candidate hosted-green.",
   "source_commit_local": "28439a7de5473724db3856df3be61bae61e6a1b4",
-  "publication_blocker": "Q269 ANSWERED optionA applied; remaining gate is actual hosted failure, not approval",
-  "published_candidate": "d5ec9ccb02fa2c80ef853eac6d3987f36fc0a8df",
+  "publication_blocker": "Resolved: Founder Q269 option A, exact one-case proved public checksum match",
+  "published_candidate": "5bd5561413f718c00d20cadad53c9e82658b1c46",
   "first_hosted_run": {
     "id": 47635821413,
     "head_sha": "d5ec9ccb02fa2c80ef853eac6d3987f36fc0a8df",
@@ -22,5 +22,250 @@
       "shard2": "failure;9cases"
     },
     "failed_full_gate_runs": 1
-  }
+  },
+  "repair_source_commit": "5bd5561413f718c00d20cadad53c9e82658b1c46",
+  "candidate_run": {
+    "id": 47638271272,
+    "head_sha": "5bd5561413f718c00d20cadad53c9e82658b1c46",
+    "event": "push",
+    "head_branch": "main",
+    "run_attempt": 1,
+    "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47638271272",
+    "workflow_status": "completed",
+    "workflow_conclusion": "success",
+    "required_result": "success",
+    "required_policy": "Select Flutter tests and all generated Flutter checks shards; report-only full text audits are not substitutes.",
+    "selection_mode": "full",
+    "required_jobs": [
+      {
+        "id": 146046434203,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Select affected tests or full suite shards",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          }
+        ]
+      },
+      {
+        "id": 146046667502,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Set up Flutter 3.44.2",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Set up offline app configuration",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Resolve dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Analyze",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run the assigned Flutter tests",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          }
+        ]
+      },
+      {
+        "id": 146046667525,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Set up Flutter 3.44.2",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Set up offline app configuration",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Resolve dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Analyze",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run the assigned Flutter tests",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          }
+        ]
+      },
+      {
+        "id": 146046667541,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Set up Flutter 3.44.2",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Set up offline app configuration",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Resolve dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Analyze",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run the assigned Flutter tests",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          }
+        ]
+      }
+    ],
+    "source_tree": "aca31922e0d74ea4ff23e225ab695c587b58d2d2",
+    "comparison_base": "d5ec9ccb02fa2c80ef853eac6d3987f36fc0a8df",
+    "failed_full_gate_runs": 1
+  },
+  "source_tree": "aca31922e0d74ea4ff23e225ab695c587b58d2d2",
+  "same_tested_source": "Initial28439a7d,438a6197,d5ec9ccb have identical SOURCE/.github/README. Current5bd55614 contains7-path hosted repair, analyzer0/85+34affected plus14back finalrerun PASS; all27 current manifest hashes match."
 }

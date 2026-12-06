@@ -1,5 +1,5 @@
 {
-  "status": "PUBLISHED accepted candidate; required hosted failure; scoped authorized repair in progress",
+  "status": "BUILT preview; published exact candidate required hosted CI PASS",
   "owner": "Fresh line189 Q269 publication/check chat; sole SOURCE/owned-index owner",
   "started_utc": "2026-12-06T09:55:49.813358+00:00",
   "authority": {
@@ -22,7 +22,7 @@
     "proof": "Actual committed three-byte WORKING_SOURCE_SECRETS.json blob is [] plus newline; SHA-256 exactly equals metadata value at line25. Root and independent read-only reviewer verified actual Git blobs.",
     "scanner_rules": "unchanged trusted defaults; no ignore, allowlist, baseline or history rewrite"
   },
-  "source_integrity": "All21 tested file hashes match HEAD and working files; SOURCE/.github/README identical from28439a7d throughd5ec9ccb; clean scoped source. Independent six local log hashes verified.",
+  "source_integrity": "At initiald5ec9ccb publication all21 original hashes matched that HEAD and working source;28439a7d throughd5ec9ccb SOURCE/.github/README identical. Current5bd55614 repair: all27 current manifest hashes match working and committed blobs, exact source treeaca31922; independent final review confirmed.",
   "public_checks": {
     "A": "Q269 exact exception verified; raw1 confirmed0, no other matches",
     "B": "Existing21-path/evidence public review retained; no additional source/private material",
@@ -31,7 +31,248 @@
     "E": "neutral documentation; locked app text",
     "F": "README included in accepted source"
   },
-  "required_ci": "First exact d5ec9ccb run47635821413 completed: selectorPASS,shard0FAIL6,shard1PASS,shard2FAIL9. Current repair analyzer0,85+34affected,14back finalPASS; required new-source hosted CI pending.",
+  "required_ci": {
+    "id": 47638271272,
+    "head_sha": "5bd5561413f718c00d20cadad53c9e82658b1c46",
+    "event": "push",
+    "head_branch": "main",
+    "run_attempt": 1,
+    "html_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47638271272",
+    "workflow_status": "completed",
+    "workflow_conclusion": "success",
+    "required_result": "success",
+    "required_policy": "Select Flutter tests and all generated Flutter checks shards; report-only full text audits are not substitutes.",
+    "selection_mode": "full",
+    "required_jobs": [
+      {
+        "id": 146046434203,
+        "name": "Select Flutter tests",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Select affected tests or full suite shards",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          }
+        ]
+      },
+      {
+        "id": 146046667502,
+        "name": "Flutter checks (shard 0)",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Set up Flutter 3.44.2",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Set up offline app configuration",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Resolve dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Analyze",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run the assigned Flutter tests",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          }
+        ]
+      },
+      {
+        "id": 146046667525,
+        "name": "Flutter checks (shard 2)",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Set up Flutter 3.44.2",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Set up offline app configuration",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Resolve dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Analyze",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run the assigned Flutter tests",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          }
+        ]
+      },
+      {
+        "id": 146046667541,
+        "name": "Flutter checks (shard 1)",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Set up Flutter 3.44.2",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Set up offline app configuration",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Resolve dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Analyze",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run the assigned Flutter tests",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          }
+        ]
+      }
+    ],
+    "source_tree": "aca31922e0d74ea4ff23e225ab695c587b58d2d2",
+    "comparison_base": "d5ec9ccb02fa2c80ef853eac6d3987f36fc0a8df",
+    "failed_full_gate_runs": 1
+  },
   "push": {
     "command": "git push origin main",
     "result": "success",
@@ -52,5 +293,21 @@
       2
     ],
     "remaining": "All actual failures batched; no new design/approval needed"
-  }
+  },
+  "verified_utc": "2026-12-06T10:47:09.165806+00:00",
+  "accepted_candidate": "5bd5561413f718c00d20cadad53c9e82658b1c46",
+  "source_tree": "aca31922e0d74ea4ff23e225ab695c587b58d2d2",
+  "independent_review": "publication_review independently checked initial Git blob proof,21 source/six local log hashes, then all7 repair source/test diffs,27 current hashes/four repair log hashes before repair commit; strict assertions retained.",
+  "static_evidence_integrity": {
+    "reviewer": "publication_review",
+    "manifest_entries_verified": 261,
+    "native_pairs": 28,
+    "saved_frames": 115,
+    "audit_records": 115,
+    "text_runs": 1751,
+    "findings": 0,
+    "preserved_verdicts": "28 DIFFERENCES,0 MATCH",
+    "method": "Read-only hash verification against actual files and persisted capture originals; no new image reinterpretation or app execution"
+  },
+  "final_metadata_review": "publication_review before final commit:16 exact metadata paths,287 manifest hashes,27 current source hashes,261 static visual files, exact source CI, inherited foreign index and single own queue/daily section verified; no approval inference"
 }

@@ -1,28 +1,36 @@
 {
   "A": {
-    "working_final_candidate": "PASS;21 working source/README hashes verified, gitleaks stdin0",
+    "working_final_candidate": "Original21 source hashes/scans passed; current27 tested repair hashes match published5bd55614, repair working/outgoing gitleaks0",
     "working_evidence": {
       "result": "PASS",
       "text_files": 141,
       "public_hits": 0,
       "gitleaks_findings": 0
     },
-    "outgoing": "Initial5a25bc69..d5ec9ccb raw1 proved checksum,confirmed0,Founder Q269 optionA applied. Next repair outgoing range fromd5ec9ccb must scan0; no other exception.",
+    "outgoing": "Initiald5ec9ccb scan exactly1 raw approved public checksum in28439a7d;confirmed0,Founder Q269 optionA applied. Repair5bd55614 exact outgoing scan0. Final handover push receives its own outgoing scan.",
     "metadata_checksum_correction": "One manifest filename-key checksum looked like a credential; proved SHA256 of[] report and reformatted as path/hash records, no scanner ignore or allowlist.",
-    "authority": "Founder6Dec2026,Q269 ANSWERED optionA; exact historical checksum only",
-    "repair_working": "7 source/test paths+metadata gitleaks0;38 public source hits all verbatim unchanged lines reviewed; no new material"
+    "authority": {
+      "question": 269,
+      "status": "ANSWERED",
+      "quote": "Upload, record the false alarm (Recommended)",
+      "provenance": "Founder 6 Dec 2026 12:5x Riyadh in BLACK UMBRELLA GROUP Claude chat, clickable option A, filed in live QUESTIONS row269",
+      "one_case_only": true
+    },
+    "repair_working": "7 source/test paths+metadata gitleaks0;38 public source hits all verbatim unchanged lines reviewed; no new material",
+    "final_handover": "Working evidence checks and exact outgoing scan recorded in Q269_FINAL_CHECKS.json; must pass before final push"
   },
   "B": {
     "source_hits_reviewed": 82,
     "classification": "80 Dart record/layout matches and2 unchanged public README technical statements; no new private content",
-    "evidence_public_hits": 0
+    "evidence_public_hits": 0,
+    "repair_review": "38 unchanged source-code matches independently checked verbatim against original published source; no new private material"
   },
   "C": "none; no roadmap row completed by this feature line",
   "D": "none; version unchanged",
   "E": "neutral technical prose; app text follows locked design",
   "F": "README updated for Guardian Journey behavior in the same source push",
   "source_review": "WORKING_PUBLIC_REVIEW.json",
-  "scope": "21 owned source/README paths and this new evidence subfolder only; foreign staged/working design/register files excluded.",
+  "scope": "27 current source/README paths plus this evidence folder; final metadata commit excludes foreign staged/working queue/question/design/register files",
   "evidence_public_log_sha256": "208401b23412a81bf33138d64d3bce915c0093b248f873474cf2b69438dd293f",
   "scan_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "LOCAL REPAIR PASS; entire first hosted run finished; next exact-source hosted CI required",
+  "status": "PASS: committed/published5bd55614; exact repair-source required hosted selector/all3 Flutter shards PASS",
   "authority": "DOC-ZYRA-0589 / LOCK53 / OA-ZYRA-428; delegated instruction explicitly authorizes concrete189 hosted repair",
   "first_published_candidate": "d5ec9ccb02fa2c80ef853eac6d3987f36fc0a8df",
   "first_hosted_run": 47635821413,
@@ -79,7 +79,7 @@
   },
   "timestamp_utc": "2026-12-06T10:15:56.137660+00:00",
   "public_checks": {
-    "A": "working and outgoing scan required before repair push",
+    "A": "Repair5bd55614 working and exact outgoing scanner0; published normally, defaults/history unchanged",
     "B": "38 scan matches, all unchanged verbatim lines of already-published source; newly introduced source/evidence0 hits; no private material added",
     "C": "none",
     "D": "none",
@@ -99,5 +99,10 @@
       "current_hash": "06341bcf1e10defd0a856c77487d689719145d1c47a1444ebfb7808efa6b77a0",
       "disposition": "External concurrent edit; root has not written this path, preserve current bytes and exclude from scoped commit"
     }
-  ]
+  ],
+  "verified_ci": {
+    "id": 47638271272,
+    "head_sha": "5bd5561413f718c00d20cadad53c9e82658b1c46",
+    "required_result": "success"
+  }
 }

@@ -13,6 +13,7 @@
     "bytes": 3,
     "parsed_array_length": 0
   },
-  "history_policy": "Original candidate published normally with the exact proved checksum match recorded. Default scanner and history unchanged; no ignore/allowlist/baseline/rule change or rewrite.",
-  "authority": "Founder6Dec2026 BLACK UMBRELLA GROUP Claude chat Q269 ANSWERED,optionA: Upload, record the false alarm (Recommended). Exact case only; any other finding blocks."
+  "history_policy": "Original history preserved and published normally; scanner defaults unchanged, no ignore/allowlist/baseline/rule change or rewrite. Any other match blocks.",
+  "authority": "Founder6Dec2026 BLACK UMBRELLA GROUP Claude chat, Q269 ANSWERED: \"Upload, record the false alarm (Recommended)\"; optionA for this exact proved checksum only",
+  "publication_receipt": "Q269_PUBLICATION.json"
 }

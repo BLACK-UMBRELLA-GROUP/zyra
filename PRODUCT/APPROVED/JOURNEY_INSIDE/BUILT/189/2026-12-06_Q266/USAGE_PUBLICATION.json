@@ -1,0 +1,36 @@
+{
+  "snapshot_utc": "2026-12-06T10:47:09.117877+00:00",
+  "method": "Counts-only native event token_count snapshot; cached input is included, not added twice; excludes later reporting/verification tokens and is not final post-turn totals. No message text read or retained.",
+  "sessions": [
+    {
+      "role": "owner",
+      "thread_id": "01a24ac6-8c83-7b20-8366-5f2b0d394cdb",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "counts": {
+        "input_tokens": 27521815,
+        "cached_input_tokens": 27329152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 81173,
+        "reasoning_output_tokens": 37415,
+        "total_tokens": 27602988
+      }
+    },
+    {
+      "role": "publication_review",
+      "thread_id": "01a24ac7-2c47-7aa0-a717-cbd9eb1dc2e8",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "counts": {
+        "input_tokens": 7421011,
+        "cached_input_tokens": 7322496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17572,
+        "reasoning_output_tokens": 5173,
+        "total_tokens": 7438583
+      }
+    }
+  ],
+  "combined_total_tokens": 35041571,
+  "prior_owner": "Original146579438-token snapshot preserved in USAGE.json, not mixed into current publication count."
+}

@@ -1,12 +1,15 @@
 {
   "base_commit_sha": "5a25bc69024603dabb785c4727cab5f12d30859b",
   "source_commit_sha": "28439a7de5473724db3856df3be61bae61e6a1b4",
-  "source_state": "Initiald5ec9ccb published under Q269;15 hosted failures repaired in7 source/test paths, analyzer0/85+34affected plus14back finalrerun PASS; next exact repair source CI pending",
+  "source_state": "Published5bd55614 hosted repair; all27 tested current hashes match; exact candidate CI selector/all3 Flutter shards PASS",
   "candidate_digest": "cc071602f1c5d3d5dafcb661e408168daa90643a6401868b33babb92eb12013a",
   "flutter_version": "3.44.2",
   "build_mode": "Flutter widget-test fictional Founder preview",
   "timestamp_utc": "2026-12-06T09:20:43.680316+00:00",
   "live": false,
   "candidate_digest_scope": "Original pre-hosted-repair measured local snapshot",
-  "current_repair_digest": "823b3513dd864515cf9f6fe049d8a78c2f30e5109a6c9c54cbef37259e8d39d6"
+  "current_repair_digest": "823b3513dd864515cf9f6fe049d8a78c2f30e5109a6c9c54cbef37259e8d39d6",
+  "published_candidate_sha": "5bd5561413f718c00d20cadad53c9e82658b1c46",
+  "publication_verified_utc": "2026-12-06T10:47:09.165806+00:00",
+  "hosted_repair_source_commit_sha": "5bd5561413f718c00d20cadad53c9e82658b1c46"
 }
