@@ -11,5 +11,8 @@
   "cached_approved_assets_retained": true,
   "unrelated_work_preserved": true,
   "source_index": "RELEASED",
-  "later_lines_dispatched": 0
+  "later_lines_dispatched": 0,
+  "receipt_commit": "b2a70b6204bdc345eacaffcdbf8d50f34c950748",
+  "index_method": "SHA256 of git ls-files --stage -z outside the14 newly tracked owned receipt files; refreshable stat-cache bytes excluded.",
+  "foreign_index_entries_after_receipt": "exact pretask listing preserved; independently verified by root after scoped commit"
 }
