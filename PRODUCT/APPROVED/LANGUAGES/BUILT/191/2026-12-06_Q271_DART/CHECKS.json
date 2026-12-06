@@ -1,0 +1,38 @@
+{
+  "checks": [
+    {
+      "command": "node tooling/no_git_driver.mjs check",
+      "result": "PASS",
+      "pinned_sdk_files": 5,
+      "sdk": "3.44.2",
+      "policy_sha256": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d"
+    },
+    {
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub test/zyra_app_language_test.dart",
+      "result": "PASS",
+      "passed": 9
+    },
+    {
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub test/zyra_app_language_test.dart test/zyra_language_catalog_test.dart",
+      "result": "PASS",
+      "passed": 11,
+      "scope": [
+        "24 locked language identities/policy/persistence",
+        "576 eligibility pairs and120 unknown-source cases in retained tests",
+        "24 bundled catalogs,17 exact phrases each, numeric placeholders, terminology and immutable loader"
+      ]
+    },
+    {
+      "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+      "result": "PASS",
+      "reported_seconds": 14.5,
+      "issues": 0
+    }
+  ],
+  "full_gate_failures": 0,
+  "limits": [
+    "No app screenshots, runtime locale/UI activation, native build or phone check.",
+    "Heuristic literal inventory is not complete app catalogue proof.",
+    "No new whole-app gate or skip."
+  ]
+}

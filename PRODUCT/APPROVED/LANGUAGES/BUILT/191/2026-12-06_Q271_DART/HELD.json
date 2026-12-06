@@ -1,0 +1,228 @@
+{
+  "state": "QUESTION Q272; Dart stage verified; app/UI/translation integration incomplete",
+  "base_head": "a92168e468598ab1e3485f3abe70fd6851e397b7",
+  "candidate": [
+    {
+      "source_path": "SOURCE/pubspec.yaml",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/pubspec.yaml",
+      "sha256": "528e91852a90b5ff2bb1243606a7cee259c9708db33e16c36534028dbfaf21a6",
+      "bytes": 13121,
+      "lines": 290
+    },
+    {
+      "source_path": "SOURCE/pubspec.lock",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/pubspec.lock",
+      "sha256": "4c1930616f04d4d5fb2279c572623da1e284013872e159254e2c40b1f9bc45ff",
+      "bytes": 41893,
+      "lines": 1391
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_language_catalog.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/zyra_language_catalog.dart",
+      "sha256": "798c5d8d0697b39b8f95b5707f5cd887076403b11db97aa7f1facf3e499d3548",
+      "bytes": 1072,
+      "lines": 32
+    },
+    {
+      "source_path": "SOURCE/test/zyra_language_catalog_test.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/test/zyra_language_catalog_test.dart",
+      "sha256": "6ce71f84f31c87b89c13b44564ed2fcc70a7a14d4a969e731d60675f841a5549",
+      "bytes": 2058,
+      "lines": 57
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ar.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/ar.json",
+      "sha256": "cd6e43a3f9c6f6d2fbe7c85150c30476abef5d216470bfaa06fa4c6915c3a4b0",
+      "bytes": 1309,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/az.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/az.json",
+      "sha256": "267939dd4383b02d0f0b755be7432cb1e37f1ed8b4fa1cbf4f85323e4f5f660f",
+      "bytes": 1205,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/bn.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/bn.json",
+      "sha256": "78d8790522938d7d2a179080fde3c584e32996542166e06d417b41c9414ce704",
+      "bytes": 1889,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/bs.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/bs.json",
+      "sha256": "1dcd0f91be8a970fb2c85cb42f8cfd880e1603b606cc38398bd171d3dc58958f",
+      "bytes": 1142,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/de.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/de.json",
+      "sha256": "2acf2310064e9ed213a098374ef8c70a974717518da32491e2b2480718464838",
+      "bytes": 1203,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/en.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/en.json",
+      "sha256": "fe5e6c5a3570d36399d254082e8d5ac3774c853fddba0fd6c2e9436a9de692d7",
+      "bytes": 1115,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/es.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/es.json",
+      "sha256": "c8aa81050d44784ec882b59405262fbf460b22e560afd0262409b914d4034910",
+      "bytes": 1160,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/fa.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/fa.json",
+      "sha256": "cdf93e43b581373dc39d611c0ddbb48ccc4a9aeb03443e2d76e3876d0ff5a783",
+      "bytes": 1459,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/fr.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/fr.json",
+      "sha256": "ccc6919ea255d3322e719a9b6b37d78a8a4a2b5a607a1ec7ec85a000a8e5de22",
+      "bytes": 1220,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ha.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/ha.json",
+      "sha256": "2703c7a47f91e003651f2d8961a7ac28ccebde45165b9142b059fce078fcaf6f",
+      "bytes": 1115,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/hi.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/hi.json",
+      "sha256": "1b9ccae94eeccd97b9ba4c3c1e0d948ac0233e7bdbc4b5be1c15e0aaf1faf1ce",
+      "bytes": 1900,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/id.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/id.json",
+      "sha256": "2bc191350994a8ebdb1e1d51d43905fec4aff4fea7e55c0d37886da6ffc9ea41",
+      "bytes": 1135,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/it.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/it.json",
+      "sha256": "4327f91724006f93c015e90b69d7da53d365c87895ec8fe0a01f1ae6b373c128",
+      "bytes": 1159,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/kk.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/kk.json",
+      "sha256": "f5ca72815c03148d4b09fc451b175820d3f778e66b63e865f1b76951651c518e",
+      "bytes": 1532,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ms.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/ms.json",
+      "sha256": "0b8e5543b7e6cd6d4a060b5f9b8e5bd72009692a4086580bdab0cab88300c543",
+      "bytes": 1152,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/nl.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/nl.json",
+      "sha256": "c76359d8b58b4513110b96c13c3ff1fbb789296dd3f151d58cbbe6597e57b94f",
+      "bytes": 1158,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ps.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/ps.json",
+      "sha256": "d3e50d8d10068fc19d828a7ebef1ef3a72c9dbf760f63ee20a4c31016e8caa9b",
+      "bytes": 1412,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ru.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/ru.json",
+      "sha256": "7a32cd48d5beff0e030dfa245cb26cf274992d2e0cd78d587840ed3f4e6484f0",
+      "bytes": 1555,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/so.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/so.json",
+      "sha256": "6f098726a961a2efedb1a8ddc18c75ce9de01bf0c38769e00ab538f7cc4937cb",
+      "bytes": 1176,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/sq.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/sq.json",
+      "sha256": "2cdde3178a3d063bc58d38c98b2d2c1bb241801fac93c508235652874856dc19",
+      "bytes": 1165,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/sw.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/sw.json",
+      "sha256": "bf9b25bab5ae33cf4dd802c2f3e8aa36a1a84327ad64c17b6fe68b873cce5a01",
+      "bytes": 1125,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/tr.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/tr.json",
+      "sha256": "429f7d44ff9a43fe9df49cca3d19d6648d839d224804ffd680acb76933f4b255",
+      "bytes": 1135,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/ur.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/ur.json",
+      "sha256": "138cc59e2bf0e654af74a7e1db0a1928937f2691c434e5d58d4c278ebe7f1778",
+      "bytes": 1528,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/l10n/uz.json",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/FILES/lib/dev/l10n/uz.json",
+      "sha256": "4da7adb377e13253443272a9d3b796d153d1d64aaac5b2c035c616ddf9a2de25",
+      "bytes": 1227,
+      "lines": 19
+    },
+    {
+      "source_path": "SOURCE/lib/dev/zyra_app_language.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271/FILES/lib/dev/zyra_app_language.dart",
+      "sha256": "88bf6ff238efce8d0f9449d3bd1d5505ea5fff50bfe6ab87eb9fdd9318afe8a9",
+      "bytes": 4166,
+      "lines": 116
+    },
+    {
+      "source_path": "SOURCE/test/zyra_app_language_test.dart",
+      "held_path": "SOURCE/build/held/LINE191/2026-12-06_Q270_Q271/FILES/test/zyra_app_language_test.dart",
+      "sha256": "e97971aa50249f6ee2a867c40a71e3dd5cd23aa6efc9bdb0ed0974af9b2f56f1",
+      "bytes": 6743,
+      "lines": 255
+    }
+  ],
+  "prior_held_manifest": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/HELD.json; all6 files exact again",
+  "tool": {
+    "path": "SOURCE/build/held/LINE191/2026-12-06_Q271_DART/TOOLS/prepare_language_catalogs.py",
+    "sha256": "7b95334a624aa1cd4bf2b8306e07ab26987e4bde6e11c4e0191d618630f32941"
+  },
+  "resume": "Verify current queue/answers and every hash. Move original2 held files and new catalog/loader/test into current source; apply manifest delta only after comparing the then-current base. Use cached approved packages and offline enforced resolution. No native download/pin/target/policy change without Q272 exact approval.",
+  "limits": [
+    "No active app imports, runtime locale switch, UI, fake translation, native model/SDK/font or member route change.",
+    "17 phrases per language only; complete app catalogue and Language UI/RTL/captures remain independent unfinished implementation.",
+    "Do not replace the global MaterialApp locale: legacy accounts and names must be preserved. Use admitted normal Founder preview boundary."
+  ],
+  "publication": "No candidate source copied into evidence or published; source candidate moved only within build/held."
+}

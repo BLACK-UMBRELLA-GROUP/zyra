@@ -1,0 +1,131 @@
+{
+  "question": 272,
+  "oa": "OA-ZYRA-412",
+  "status": "PROPOSAL ONLY; no native authority or preparation performed",
+  "requested_next_stage": "iOS-only exact native preparation/integration; Android stays held",
+  "correction": "Exact commons1.0.3 Package.swift selects MLKitBarcodeScanning, adding MLImage/MLKitBarcodeScanning/MLKitVision. Prior seven-framework estimate is superseded for this proposed route.",
+  "source_pins_to_add": [
+    {
+      "repository": "https://github.com/d-date/google-mlkit-swiftpm",
+      "version": "9.0.3",
+      "revision": "cb7b38136df5348b13056cd82a4f424fbd84ae6d"
+    },
+    {
+      "repository": "https://github.com/google/GoogleDataTransport",
+      "version": "10.1.0",
+      "revision": "617af071af9aa1d6a091d59a202910ac482128f9"
+    },
+    {
+      "repository": "https://github.com/firebase/nanopb",
+      "version": "2.30910.0",
+      "revision": "b7e1104502eca3a213b46303391ca4d3bc8ddec1"
+    }
+  ],
+  "preserve_existing_pins": "All8 existing source pins unchanged; currently GoogleUtilities8.1.3, GTMSessionFetcher3.5.0 and Promises2.4.1 satisfy published ranges.",
+  "native_policy_approval_needed": "Extend local_ios_overlay exact8-pin rule to reviewed11-pin graph without changing no_git_driver/no_git.sb or signing identity/entitlements/route. Add generated plugin targets only for these exact3 cached plugins.",
+  "assets": [
+    {
+      "filename": "GoogleToolboxForMac.xcframework.zip",
+      "bytes": 192905,
+      "sha256": "4e541c66b63f85ee3d7556cd505db041fe62784e680296de50cbaf92725965cd",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/GoogleToolboxForMac.xcframework.zip"
+    },
+    {
+      "filename": "MLImage.xcframework.zip",
+      "bytes": 17485,
+      "sha256": "9e206e2b1a7bd5e5c788fa3221616e61f8e9c1c1d0c12b9e81f20a24f3732103",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLImage.xcframework.zip"
+    },
+    {
+      "filename": "MLKitBarcodeScanning.xcframework.zip",
+      "bytes": 22062078,
+      "sha256": "908da2e7448889be44d19b3476d02accca525d51a5d54d332c474cb23bce1cb4",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitBarcodeScanning.xcframework.zip"
+    },
+    {
+      "filename": "MLKitCommon.xcframework.zip",
+      "bytes": 4220261,
+      "sha256": "87456955b5a61d2f8a68a12290d77a00ab1b679dfb0192785b94e53a0f8d0a3d",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitCommon.xcframework.zip"
+    },
+    {
+      "filename": "MLKitLanguageID.xcframework.zip",
+      "bytes": 10028136,
+      "sha256": "1bf2fed0e3513eedacd0edae8560c6abebfce8baa4d95c349170d213d2f4c25d",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitLanguageID.xcframework.zip"
+    },
+    {
+      "filename": "MLKitNaturalLanguage.xcframework.zip",
+      "bytes": 623908,
+      "sha256": "7c1e1b378281f814a053283b8d470b40eb0c95405fc1227dac3f279424fc3c0a",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitNaturalLanguage.xcframework.zip"
+    },
+    {
+      "filename": "MLKitTranslate.xcframework.zip",
+      "bytes": 46930489,
+      "sha256": "8cb621486b01b5a55295b0236e3aece107e7624a7d15c1dd67e62e99d35eecdb",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitTranslate.xcframework.zip"
+    },
+    {
+      "filename": "MLKitVision.xcframework.zip",
+      "bytes": 191584,
+      "sha256": "408a454ced451696ca2c98479c2db12d284b404a5d7daeeeffc6ac1dfb28942e",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitVision.xcframework.zip"
+    },
+    {
+      "filename": "MLKitXenoCommon.xcframework.zip",
+      "bytes": 28389576,
+      "sha256": "46852be00814d9b6d66cccefaa7957e41c2bb29c3471adbf21e56ef44fe52e25",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitXenoCommon.xcframework.zip"
+    },
+    {
+      "filename": "SSZipArchive.xcframework.zip",
+      "bytes": 712495,
+      "sha256": "1529d7e0dbd1e9ace91618f79698b58ba7a54ea98c49b1936c11fa946e8669a2",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/SSZipArchive.xcframework.zip"
+    },
+    {
+      "filename": "MLKitTranslate_resource.bundle.zip",
+      "bytes": 7171,
+      "sha256": "c64df63204a0cfa31c85efa8329ec1241b06849cfe47b03039e4868fecd25e47",
+      "url": "https://github.com/d-date/google-mlkit-swiftpm/releases/download/9.0.3/MLKitTranslate_resource.bundle.zip"
+    }
+  ],
+  "total_asset_bytes": 113376088,
+  "target_proposal": {
+    "current": "iOS15.0",
+    "proposed": "iOS15.5",
+    "member_effect": "Devices on iOS15.0–15.4 would lose support. Founder must explicitly approve this.",
+    "proof": "Google official minimum, wrapper build Podfile and exact Google pod metadata name15.5. Wrapper/plugin manifests advertise15.0. Actual binary slice minimums remain uninspected."
+  },
+  "runner_integration": [
+    "-ObjC",
+    "-all_load",
+    "MLKitTranslate_resource.bundle in Copy Bundle Resources"
+  ],
+  "fetch_guard_proposal": [
+    "Audited iOS adapter checks current NWPath before every operation capable of fetching, including the plugin translateText downloadModelIfNeeded path. Unknown path never authorizes a fetch.",
+    "Query MLKit model manager for actual source and target presence; preferences are not cache proof.",
+    "Serialize download, translate and removal; guard constrained cellular/Low Data Mode before fetch-capable native calls. Cached translation can remain offline; unready packs show locked Wi-Fi/download/failure copy.",
+    "Do not rely on Dart wifi flag: exact iOS GenericModelManager permits cellular/background downloads and ignores that flag. A Dart-only precheck leaves races."
+  ],
+  "proof_limits": [
+    "Manifest-compatible proposal only; no SwiftPM resolution, binary unpack/slice inspection, link, device test or phone model download performed.",
+    "Inspect exact approved binary archives and minimum OS/slices after approval and before any build. Stop on additional entity or incompatible range.",
+    "Phone language models remain separately unapproved; no SDK update, signing change, new font or server action is included."
+  ],
+  "android_hold": "App AGP9.0.1/Gradle9.1.0 vs plugin AGP9.1.0 (requires Gradle9.3.1). Effective plugin classloader selection untested; no compatibility pass. No Android toolchain download/upgrade proposed in this stage.",
+  "provenance": [
+    "Cached google_mlkit_commons-1.0.3/ios/google_mlkit_commons/Package.swift:27",
+    "Cached translation1.0.3 GoogleMlKitTranslationPlugin.swift:74 and commons1.0.3 GenericModelManager.swift:70",
+    "https://raw.githubusercontent.com/d-date/google-mlkit-swiftpm/9.0.3/Package.swift",
+    "https://raw.githubusercontent.com/d-date/google-mlkit-swiftpm/9.0.3/Podfile",
+    "https://api.github.com/repos/d-date/google-mlkit-swiftpm/releases/tags/9.0.3",
+    "https://raw.githubusercontent.com/google/GoogleDataTransport/10.1.0/Package.swift",
+    "https://raw.githubusercontent.com/firebase/nanopb/2.30910.0/Package.swift",
+    "https://github.com/d-date/google-mlkit-swiftpm/blob/9.0.3/README.md",
+    "https://developers.google.com/ml-kit/release-notes",
+    "https://developer.apple.com/documentation/network/nwpath/isconstrained.md",
+    "https://developer.android.com/build/releases/agp-9-1-0-release-notes"
+  ]
+}

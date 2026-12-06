@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-06T11:26:50.221894+00:00",
+  "source_clean": true,
+  "github_clean": true,
+  "readme_clean": true,
+  "prior_index_identical": true,
+  "prior_index_entries_sha256": "26fbff787d2ebc8b5ac579d13a95645ced464e7de7fe3da922b3b6fa7c6e45f3",
+  "held_candidate_files_verified": 30,
+  "predecessor_held_files_verified": 6,
+  "active_graph": "released baseline intl0.20.3, no new packages; offline enforced lock passed",
+  "cached_approved_assets_retained": true,
+  "unrelated_work_preserved": true,
+  "source_index": "RELEASED",
+  "later_lines_dispatched": 0
+}

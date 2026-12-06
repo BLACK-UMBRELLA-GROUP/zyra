@@ -1,0 +1,12 @@
+{
+  "scope": "Every authored receipt and all parked candidate source/manifests/catalogs/tool; mixed live registers scanned separately and excluded from publication.",
+  "fable_public_check_exit": 0,
+  "source_and_receipt_files_checked": 45,
+  "working_gitleaks_exit": 0,
+  "working_gitleaks_findings": 0,
+  "before_commit_outgoing_gitleaks_exit": 0,
+  "before_commit_outgoing_commits": 0,
+  "mixed_registers": "Pre-existing hits only; no rewritten private/design content and no mixed file staged. Owned191/Q272 rows retained as scoped JSON for integration.",
+  "reviewed_and_reworded_hit": "INPUTS scope wording matched money word-list; rephrased to exact line191 scope, final0hits.",
+  "public_A_F": "A scoped working0/range0, B reviewed, C none, D none, E neutral, F none (no published app/run change)."
+}

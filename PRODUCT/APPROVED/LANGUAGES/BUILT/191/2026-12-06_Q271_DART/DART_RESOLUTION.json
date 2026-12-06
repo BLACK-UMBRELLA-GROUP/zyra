@@ -1,0 +1,51 @@
+{
+  "package_config_subset": [
+    {
+      "name": "flutter_localizations",
+      "rootUri": "file:///opt/homebrew/share/flutter/packages/flutter_localizations",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
+    },
+    {
+      "name": "google_mlkit_commons",
+      "rootUri": "file:///Users/shakeelahmad/.pub-cache/hosted/pub.dev/google_mlkit_commons-1.0.3",
+      "packageUri": "lib/",
+      "languageVersion": "3.12"
+    },
+    {
+      "name": "google_mlkit_language_id",
+      "rootUri": "file:///Users/shakeelahmad/.pub-cache/hosted/pub.dev/google_mlkit_language_id-1.0.3",
+      "packageUri": "lib/",
+      "languageVersion": "3.12"
+    },
+    {
+      "name": "google_mlkit_translation",
+      "rootUri": "file:///Users/shakeelahmad/.pub-cache/hosted/pub.dev/google_mlkit_translation-1.0.3",
+      "packageUri": "lib/",
+      "languageVersion": "3.12"
+    },
+    {
+      "name": "intl",
+      "rootUri": "file:///Users/shakeelahmad/.pub-cache/hosted/pub.dev/intl-0.20.2",
+      "packageUri": "lib/",
+      "languageVersion": "3.3"
+    }
+  ],
+  "package_config_sha256": "525ab3cfb9b32d497a0b9c8a123d030fab6cf52a2923d058caaa53a45dbc09da",
+  "candidate_lock_sha256": "4c1930616f04d4d5fb2279c572623da1e284013872e159254e2c40b1f9bc45ff",
+  "offline_dry_run": {
+    "exit_code": 0,
+    "changes": 5
+  },
+  "offline_resolution": {
+    "exit_code": 0,
+    "changes": 5
+  },
+  "offline_enforce_lockfile": {
+    "exit_code": 0,
+    "changes": 0
+  },
+  "sdk_constraint_unchanged": "^3.12.2",
+  "app_version_unchanged": "1.0.0+5",
+  "native_registrants": "No new MLKit import or registration in current native registrants; no native tracked changes."
+}

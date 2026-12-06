@@ -1,0 +1,59 @@
+{
+  "scope": "17 fixed phrases for Language and Translate controls/errors, exactly24 languages; not a complete app catalog",
+  "source_sha256": {
+    "V521": "9ca5dc259d16d59e5c3925355bfab27348627778c2eaca43c9dda6361b9f5875",
+    "V557": "9a79667767b2bb697e935cdb10837d4050bb9e3c70210f5a47d4520ca30e193a"
+  },
+  "precedence": "V521 LT first; selected V557 TRL otherwise; English key unchanged",
+  "v557_indices": [
+    787,
+    447,
+    451,
+    2425,
+    1630,
+    1475,
+    2212,
+    1580,
+    2849,
+    2850,
+    2851,
+    2854,
+    2857,
+    2858,
+    891,
+    885,
+    2149
+  ],
+  "excluded": [
+    "Chinese zh (not LOCK54)",
+    "Arabic demo pack fixture phrases; require grammatical generic placeholders",
+    "all unselected keys including unrelated later work"
+  ],
+  "codes": [
+    "en",
+    "ar",
+    "ur",
+    "fa",
+    "ps",
+    "tr",
+    "id",
+    "ms",
+    "bn",
+    "hi",
+    "fr",
+    "de",
+    "es",
+    "nl",
+    "it",
+    "ru",
+    "so",
+    "sw",
+    "ha",
+    "sq",
+    "bs",
+    "az",
+    "uz",
+    "kk"
+  ],
+  "entries_per_language": 17
+}

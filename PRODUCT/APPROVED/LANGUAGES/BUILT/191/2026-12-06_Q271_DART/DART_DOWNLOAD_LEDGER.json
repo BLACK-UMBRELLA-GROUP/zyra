@@ -1,0 +1,65 @@
+{
+  "approval": "Founder6Dec/Q271 Yes, approve this step (Recommended); pinned coordinator independently records I’m at the Mac — approve. Exact Dart stage only.",
+  "order": "One package at a time, checksum checked before next package.",
+  "downloads": [
+    {
+      "name": "google_mlkit_commons",
+      "version": "1.0.3",
+      "source": "https://pub.dev",
+      "metadata_url": "https://pub.dev/api/packages/google_mlkit_commons/versions/1.0.3",
+      "archive_url": "https://pub.dev/api/archives/google_mlkit_commons-1.0.3.tar.gz",
+      "sha256": "58b969da65027b6242afb38b944f5a0d3f6b90305b29d70b0cca3048a50b4263",
+      "present_before": false,
+      "present_after": true,
+      "command": "env FLUTTER_ROOT=/opt/homebrew/share/flutter ZYRA_NO_GIT_ACTIVE=pinned-v1 PUB_HOSTED_URL=https://pub.dev /usr/bin/sandbox-exec -f tooling/no_git.sb /opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dart pub --suppress-analytics cache add google_mlkit_commons --version 1.0.3",
+      "exit_code": 0
+    },
+    {
+      "name": "google_mlkit_language_id",
+      "version": "1.0.3",
+      "source": "https://pub.dev",
+      "metadata_url": "https://pub.dev/api/packages/google_mlkit_language_id/versions/1.0.3",
+      "archive_url": "https://pub.dev/api/archives/google_mlkit_language_id-1.0.3.tar.gz",
+      "sha256": "b326dd4c91ab64f7ee9d8dfb1ffc1090b84f55f9d1b0e8fa34f5c999a39acd20",
+      "present_before": false,
+      "present_after": true,
+      "command": "env FLUTTER_ROOT=/opt/homebrew/share/flutter ZYRA_NO_GIT_ACTIVE=pinned-v1 PUB_HOSTED_URL=https://pub.dev /usr/bin/sandbox-exec -f tooling/no_git.sb /opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dart pub --suppress-analytics cache add google_mlkit_language_id --version 1.0.3",
+      "exit_code": 0
+    },
+    {
+      "name": "google_mlkit_translation",
+      "version": "1.0.3",
+      "source": "https://pub.dev",
+      "metadata_url": "https://pub.dev/api/packages/google_mlkit_translation/versions/1.0.3",
+      "archive_url": "https://pub.dev/api/archives/google_mlkit_translation-1.0.3.tar.gz",
+      "sha256": "fafe02e4df45ba6e35c9ad5c1b109e4a4b0b7ae65818593f92a6319cca256567",
+      "present_before": false,
+      "present_after": true,
+      "command": "env FLUTTER_ROOT=/opt/homebrew/share/flutter ZYRA_NO_GIT_ACTIVE=pinned-v1 PUB_HOSTED_URL=https://pub.dev /usr/bin/sandbox-exec -f tooling/no_git.sb /opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dart pub --suppress-analytics cache add google_mlkit_translation --version 1.0.3",
+      "exit_code": 0
+    }
+  ],
+  "existing_only": [
+    {
+      "package": "flutter_localizations",
+      "version": "0.0.0",
+      "source": "existing pinned Flutter3.44.2 SDK"
+    },
+    {
+      "package": "intl",
+      "version": "0.20.2",
+      "source": "existing pub cache",
+      "sha256": "3df61194eb431efc39c4ceba583b95633a403f46c9fd341e550ce0bfa50e9aa5"
+    }
+  ],
+  "resolution": "Dart pub get --offline --dry-run; get --offline; get --offline --enforce-lockfile. Exactly5 dependency changes; no additional package required.",
+  "not_fetched": [
+    "native archives",
+    "native source-package checkouts",
+    "fonts",
+    "SDKs",
+    "phone models",
+    "device images"
+  ],
+  "no_native_integration": true
+}
