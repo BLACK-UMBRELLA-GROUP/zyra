@@ -1,0 +1,147 @@
+{
+  "review": "Store measurement fix final visual review",
+  "action": "OA-ZYRA-422",
+  "queue_line": 185,
+  "reviewed_at_utc": "2026-12-02T02:31:47.782816+00:00",
+  "status": "PASS_TWO_FIRST_PAGE_FRAMES_AND_28_PAGE_MEASUREMENTS",
+  "scope": "Read-only review of final normal/capped 375 \u00d7 667 originals, the applied measurement fix and prior triage. One evidence JSON only. No source, golden or master edits, and no Flutter runs by this reviewer.",
+  "triage_basis": {
+    "path": "build/line185/STORE_SMALL_VIEWPORT_TRIAGE.json",
+    "sha256": "20f2df49ca7b6b1bcd8ee6774d8dfabdea694d642f2916bf5f84bbac0a799acd",
+    "original_defect": "Offer Column received 70 pt but its text and gaps needed 86 pt. Its inherited 0.5 button tracking was absent from the height calculation.",
+    "fix_read_from_current_source": "The resolved OutlinedButtonTheme text style is merged with semantic _helperStyle and _priceStyle in both preferred-width and card-height calculations. Rendered styles, 13/20 sizes, weights, inherited 0.5 tracking, padding, shape, callbacks and guards remain intact.",
+    "source_path": "lib/dev/zyra_draft_compatibility_store_presentation.dart",
+    "source_sha256": "04fa3e361e670b3b3b92bfe1ef7e5807ef1668e8556f76a01b0170bc3eb254a2",
+    "measurement_growth_observed": "The selected tile measures 112 pt at normal text and 141 pt at the cap. Natural content measurement accommodates the wrapped unit lines without an arbitrary height increase or text shrinking."
+  },
+  "frames": [
+    {
+      "capture": "build/line185/store_verify/store/screens/pf7_375_1_0_page1.png",
+      "sha256": "153f571ad4ba9a4d04cadb10a20638357bb0d715c0f78575ed5759e519e1eeeb",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "logical_viewport": [
+        375,
+        667
+      ],
+      "pixel_ratio": 3,
+      "text_scale": 1.0,
+      "original_image_manually_viewed": true,
+      "selected_tile_gold_border": {
+        "rgb": "#A9792E",
+        "search_rect_px": [
+          390,
+          900,
+          738,
+          1520
+        ],
+        "bounds_px_right_bottom_exclusive": [
+          403,
+          1152,
+          720,
+          1488
+        ],
+        "height_pt": 112.0,
+        "method": "Original PNG scanlines; exact solid selected-border RGB, excluding the different gold text ink."
+      },
+      "observed": [
+        "All three offer tiles fit within the viewport.",
+        "The first tile unit line wraps at whole words onto two lines; the other two remain on one line.",
+        "Quantity labels, numeric middle lines and unit labels remain inside their tiles. No overlap or clipped tile text is visible.",
+        "Continue, the disclosure and both Terms/Privacy links are visible.",
+        "The page heading is partially above the scroll viewport after the test calls ensureVisible(preview). This is a scrolled capture."
+      ],
+      "page1_scoped_result": "PASS_VISIBLE_TILES_AND_FOOTER",
+      "measurement_report": {
+        "path": "build/line185/store_verify/store/pf7_375_1_0_heights.json",
+        "sha256": "dd5461d5598d2baac56f331ec75ac780854bdf38218de6368821b9ad31c63980",
+        "page_count": 14,
+        "preview_row_heights_pt": [
+          108.0
+        ],
+        "preview_text_widths_pt": [
+          269.0
+        ],
+        "counter_widths_pt": [
+          36.64599609375
+        ],
+        "rendered_text_audit_failures_total": 0,
+        "uniform_height_all14pages": true
+      }
+    },
+    {
+      "capture": "build/line185/store_verify/store/screens/pf7_375_1_3529411764705883_page1.png",
+      "sha256": "8a9a7c59cdf617a8b1b70c076bfa4c7bc1a3648cf7ef0f6cacafa8c4a5d03c0d",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "logical_viewport": [
+        375,
+        667
+      ],
+      "pixel_ratio": 3,
+      "text_scale": 1.3529411764705883,
+      "original_image_manually_viewed": true,
+      "selected_tile_gold_border": {
+        "rgb": "#A9792E",
+        "search_rect_px": [
+          390,
+          900,
+          738,
+          1520
+        ],
+        "bounds_px_right_bottom_exclusive": [
+          403,
+          978,
+          720,
+          1401
+        ],
+        "height_pt": 141.0,
+        "method": "Original PNG scanlines; exact solid selected-border RGB, excluding the different gold text ink."
+      },
+      "observed": [
+        "All three offer tiles fit within the viewport at the 23/17 cap.",
+        "All unit lines wrap naturally at whole words; quantities and numeric middle lines fit.",
+        "Tile text and edges remain separate, with no overlap onto Continue or the disclosure.",
+        "The disclosure wraps onto two lines and both Terms/Privacy links remain visible.",
+        "The page heading and most of the balance ring are above the scroll viewport. This still alone does not demonstrate returning to the top."
+      ],
+      "page1_scoped_result": "PASS_VISIBLE_TILES_AND_FOOTER",
+      "measurement_report": {
+        "path": "build/line185/store_verify/store/pf7_375_1_3529411764705883_heights.json",
+        "sha256": "46864a804b2727d6a2a715ed0846f6902234ab606c00deaffd16db5e7f6ae21f",
+        "page_count": 14,
+        "preview_row_heights_pt": [
+          149.0
+        ],
+        "preview_text_widths_pt": [
+          269.0
+        ],
+        "counter_widths_pt": [
+          48.962249755859375
+        ],
+        "rendered_text_audit_failures_total": 0,
+        "uniform_height_all14pages": true
+      }
+    }
+  ],
+  "reachability": {
+    "demonstrated": "All three choices, Continue, the disclosure and both footer links are visible in both frames. Existing captures advance the real 14-page pager and generated 28 measurement rows with zero rendered-text audit failures.",
+    "source_supported": "The actual outer ZyraShadowScrollView preserves natural vertical scrolling. The capture test calls tester.ensureVisible(preview) before capture, explaining the heading/ring above the viewport.",
+    "limits": "Stills establish visibility, not action execution or a return-to-top gesture. The owner reports that the real 14-page cases and all six width/scale cases passed. This reviewer ran no Flutter commands."
+  },
+  "locked_rules_retained": [
+    "Helper 13 and Small title 20, with weights chosen by job",
+    "Capped Larger Text at 23/17 without shrinking",
+    "Whole-word wrapping and tiles that grow for content",
+    "A constant 14-page preview-row height per width/scale and a fixed-width tabular counter",
+    "Main Continue 52/14 and existing purchase, legal and callback guards"
+  ],
+  "findings": [],
+  "full_pixel_match_claimed": false,
+  "reviewer_flutter_runs": 0,
+  "protected_files_edited_by_reviewer": []
+}

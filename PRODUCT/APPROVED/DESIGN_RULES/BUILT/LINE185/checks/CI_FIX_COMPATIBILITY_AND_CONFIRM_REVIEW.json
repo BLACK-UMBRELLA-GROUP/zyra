@@ -1,0 +1,45 @@
+{
+  "reviewed_at_utc": "2026-12-02T02:34:57.987789+00:00",
+  "owner": "spec_preflight",
+  "files": [
+    {
+      "path": "test/compatibility_route_toggle_test.dart",
+      "base": {
+        "case_declarations": 18,
+        "skip_arguments": 0,
+        "golden_calls": 0
+      },
+      "current": {
+        "case_declarations": 18,
+        "skip_arguments": 0,
+        "golden_calls": 0
+      },
+      "sha256": "af2a2ce630a2c2264e8c4c37efe135c471ee90c771269da08e1e9f05c6d82b4c",
+      "literal_case_name_calls_preserved": 18,
+      "case_names_unchanged": true
+    },
+    {
+      "path": "test/hidden_profiles_opening_owner_test.dart",
+      "base": {
+        "case_declarations": 11,
+        "skip_arguments": 0,
+        "golden_calls": 0
+      },
+      "current": {
+        "case_declarations": 11,
+        "skip_arguments": 0,
+        "golden_calls": 0
+      },
+      "sha256": "e40ad458bda839bab0aab3ed1ed9dafdb93f4cc77577148c9a9784e98da9d66d",
+      "literal_case_name_calls_preserved": 9,
+      "case_names_unchanged": true
+    }
+  ],
+  "changes": [
+    "Legacy resultGuardianfooter isnot a pager: reveal actualMainGuardian Text, preserve ancestorhitTestable anchoredatits measuredcenter and requirewholeTextwithinactualScrollableviewport; all12area/band/spend/idempotence/session/model/backendassertions untouched.",
+    "Captured Unhideconfirmation primary nowtypedOutlinedButton exactlylikeactualsharedconfirm; row TextButton and allowner/sessionrevocation assertions unchanged."
+  ],
+  "validation": "ScopedgitdiffcheckPASS; noFlutterrun. Rootmustvalidatephysicalreachabilityandstrongbounds inalloriginalcases.",
+  "golden_or_threshold_or_skip_changes": false,
+  "registration_count_note": "Raw call-count proof may include shared registration helper callsites; exact literal-case names independentlyunchanged. No runtime case total claimed before rootrerun."
+}

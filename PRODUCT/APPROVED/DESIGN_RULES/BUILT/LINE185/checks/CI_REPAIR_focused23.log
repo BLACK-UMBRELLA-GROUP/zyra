@@ -1,0 +1,416 @@
+00:00 +0: loading /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/app_shell_correctness_test.dart
+00:00 +0: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/app_shell_correctness_test.dart: OA-ZYRA-212 keeps Scaffolds transparent over the live app layer
+00:00 +1: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/app_shell_correctness_test.dart: ordinary filled actions use the shared opaque ivory theme
+00:00 +2: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/app_shell_correctness_test.dart: Compatibility areas show no live bands and cannot spend Plus
+00:00 +3: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/app_shell_correctness_test.dart: Journey Reveal exposes only a real caller-owned overall score
+00:00 +4: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/app_shell_correctness_test.dart: Journey compatibility RPC mapping is caller-relative
+00:00 +5: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/app_shell_correctness_test.dart: OA-ZYRA-283 migration closes direct compatibility-table access
+00:00 +6: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/app_shell_correctness_test.dart: member entry has no developer page options or rail
+00:00 +7: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_route_toggle_test.dart: code-only sample balances render without developer selectors at 390.0/1.0
+00:01 +8: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_route_toggle_test.dart: code-only sample balances render without developer selectors at 390.0/1.0
+00:01 +9: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_route_toggle_test.dart: code-only sample balances render without developer selectors at 390.0/1.0
+00:01 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +11: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +12: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +13: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +14: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +15: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +16: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +17: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +18: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +19: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +20: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +21: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:01 +22: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:02 +23: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:02 +24: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:02 +25: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:02 +26: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:02 +27: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:02 +28: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:02 +29: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: same opening owner confirms and completes real unhide flow
+00:02 +30: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +31: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +32: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +33: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +34: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +35: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +36: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +37: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +38: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +39: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +40: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +41: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +42: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +43: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +44: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: unconfigured ZyraApp opens Welcome and keeps inactive ivory
+00:02 +45: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/floating_nav_dot_clearance_test.dart: all five unread glyphs tab 2 reduced at 320px
+00:02 +46: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_route_toggle_test.dart: reopening a unified demo route resets its result and local balance
+00:02 +47: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_route_toggle_test.dart: reopening a unified demo route resets its result and local balance
+00:02 +48: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_route_toggle_test.dart: reopening a unified demo route resets its result and local balance
+00:02 +49: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:02 +50: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:02 +51: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:02 +52: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:02 +53: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:02 +54: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:02 +55: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:02 +56: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:02 +57: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:02 +58: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:02 +59: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:03 +60: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:03 +61: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.0
+00:03 +62: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_route_toggle_test.dart: reopening the same sample resets route-only balance overrides
+00:03 +63: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: late unhide ACK after owner replacement cannot publish success
+00:03 +64: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: late unhide ACK after owner replacement cannot publish success
+00:03 +65: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/hidden_profiles_opening_owner_test.dart: late unhide ACK after owner replacement cannot publish success
+00:03 +66: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.3
+00:03 +67: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.3
+00:03 +68: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 375.0 scale 1.3
+00:03 +69: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/compatibility_route_toggle_test.dart: route balance choices never purchase or change catalogue selection
+00:03 +70: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 430.0 scale 1.0
+00:03 +71: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/line151_launch_store_test.dart: all 14 included pages keep height at 430.0 scale 1.3
+00:04 +72: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_management_screen_test.dart: One keeps truthful current access and store-owned cancellation
+00:04 +73: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_management_screen_test.dart: inactive account selects then reviews without purchasing
+00:04 +74: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:05 +75: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:05 +76: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:05 +77: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:05 +78: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:05 +79: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:05 +80: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:05 +81: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: portraitCard bounded Browse at 1.0 is local and deliberate
+00:05 +82: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:05 +83: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:05 +84: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:06 +85: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:06 +86: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:06 +87: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:06 +88: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:06 +89: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:06 +90: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:06 +91: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:06 +92: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Show again removes only hide; it cannot restore a past request
+00:06 +93: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: all sixteen original local stock portraits load offline
+00:06 +94: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: all sixteen original local stock portraits load offline
+00:06 +95: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Profile row targets and arrows compact=true
+00:06 +96: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Profile row targets and arrows compact=true
+00:06 +97: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Profile row targets and arrows compact=true
+00:06 +98: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Profile row targets and arrows compact=true
+00:06 +99: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Unblock confirms first and leaves the request untouched
+00:06 +100: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Unblock confirms first and leaves the request untouched
+00:06 +101: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Unblock confirms first and leaves the request untouched
+00:06 +102: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Unblock confirms first and leaves the request untouched
+00:06 +103: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Unblock confirms first and leaves the request untouched
+00:06 +104: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Unblock confirms first and leaves the request untouched
+00:06 +105: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Unblock confirms first and leaves the request untouched
+00:06 +106: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: Unblock confirms first and leaves the request untouched
+00:06 +107: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Seeker One current Peek halo
+00:06 +108: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Seeker One current Peek halo
+00:06 +109: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Seeker One current Peek halo
+00:06 +110: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: a retained Show again callback loses ownership after Back
+00:06 +111: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: a retained Show again callback loses ownership after Back
+00:07 +112: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: a retained Show again callback loses ownership after Back
+00:07 +113: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: a retained Show again callback loses ownership after Back
+00:07 +114: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_hidden_profiles_test.dart: a retained Show again callback loses ownership after Back
+00:07 +115: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_management_screen_test.dart: standalone Unlocks Back wording and arrow each pop one route
+00:07 +116: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile preserves LOCK 21 copy and callbacks
+00:07 +117: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile preserves LOCK 21 copy and callbacks
+00:07 +118: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_management_screen_test.dart: Unlocks remains a separate held store outside Membership
+00:07 +119: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_management_screen_test.dart: Unlocks remains a separate held store outside Membership
+00:07 +120: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_management_screen_test.dart: Unlocks remains a separate held store outside Membership
+00:07 +121: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Profile Unlocks word, row and chevron share one action and retain balances at 393.0/1.0
+00:07 +122: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: individual review remains read-only
+00:07 +123: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_management_screen_test.dart: retained store Terms callback refuses a new account generation
+00:07 +124: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_management_screen_test.dart: retained store Terms callback refuses a new account generation
+00:07 +125: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Profile Unlocks word, row and chevron share one action and retain balances at 320.0/2.0
+00:07 +126: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Profile subscription wallet shows separate role coverage
+00:07 +126: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_management_screen_test.dart: store launcher errors show a recovery message without changing access
+ZYRA subscription centre could not open (StateError).
+00:07 +127: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Profile subscription wallet shows separate role coverage
+00:07 +128: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Profile subscription wallet shows separate role coverage
+00:07 +129: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Profile subscription wallet shows separate role coverage
+00:07 +130: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: Profile subscription wallet shows separate role coverage
+00:07 +131: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile chevrons use one size and tone at 320.0/2.0
+00:07 +132: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: spare-place confirmation is local and invitation stays pending
+00:07 +133: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: spare-place confirmation is local and invitation stays pending
+00:08 +134: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Seeker Profile name stays complete above Switch at 440.0/1.0/Adam Khan
+00:08 +135: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo remains accessible on a 430px phone
+00:08 +136: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo remains accessible on a 430px phone
+00:08 +137: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo remains accessible on a 430px phone
+00:08 +138: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo remains accessible on a 430px phone
+00:08 +139: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo remains accessible on a 430px phone
+00:08 +140: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/one_journey_current_presentation_test.dart: Guardian Profile name stays complete above Switch at 440.0/1.0/Adam Khan
+00:08 +141: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +142: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +143: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +144: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +145: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +146: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +147: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +148: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +149: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +150: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +151: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/membership_wallet_visual_test.dart: component: wallet halo natural 200 percent fallback on the member background
+00:08 +152: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +153: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +154: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +155: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +156: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +157: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +158: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +159: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +160: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +161: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +162: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +163: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +164: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +165: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:08 +166: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:09 +167: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 320.0 at text scale 1.0
+00:09 +168: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: LOCK51 purchase links open the reader, Restore stays a notice
+00:09 +169: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: LOCK51 purchase links open the reader, Restore stays a notice
+00:09 +170: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 390.0 at text scale 1.0
+00:09 +171: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/paid_only_membership_catalog_test.dart: membership information fits 390.0 at text scale 1.0
+00:09 +172: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Guardian explanation requires the tick before Apple notice
+00:09 +173: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Guardian explanation requires the tick before Apple notice
+00:09 +174: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Guardian explanation requires the tick before Apple notice
+00:09 +175: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line126_remaining_routes_test.dart: line126 430x932_1.0 Seeker One overview signInSecurity (variant: TargetPlatform.iOS)
+00:10 +176: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line126_remaining_routes_test.dart: line126 430x932_1.0 Seeker One overview signInSecurity (variant: TargetPlatform.iOS)
+00:10 +177: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Unlocks keeps checkout detached but shows its new disclosure
+00:10 +178: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line131_before_pay_capture_test.dart: LOCK38 b07 and b08 keep the tick and action on a full phone
+00:10 +179: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line131_before_pay_capture_test.dart: LOCK38 b07 and b08 keep the tick and action on a full phone
+00:10 +180: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line131_before_pay_capture_test.dart: LOCK38 b07 and b08 keep the tick and action on a full phone
+00:10 +181: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line131_before_pay_capture_test.dart: LOCK38 b07 and b08 keep the tick and action on a full phone
+00:10 +182: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line131_before_pay_capture_test.dart: LOCK38 b07 and b08 keep the tick and action on a full phone
+00:11 +183: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Family price sheet opens both legal pages and resumes its price
+00:11 +184: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Family price sheet opens both legal pages and resumes its price
+00:11 +185: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line131_before_pay_capture_test.dart: LOCK38 Unlocks purchase area fits a full phone
+00:11 +186: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line126_remaining_routes_test.dart: line126 430x932_1.0 Seeker One overview privacyData (variant: TargetPlatform.iOS)
+00:11 +187: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Sign-up false legal links have the signed-out support notice
+00:11 +188: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Sign-up false legal links have the signed-out support notice
+00:11 +189: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Sign-up false legal links have the signed-out support notice
+00:11 +190: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Sign-up false legal links have the signed-out support notice
+00:11 +191: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/purchase_wording_preview_test.dart: Sign-up false legal links have the signed-out support notice
+00:11 +192: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:11 +193: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:11 +194: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:11 +195: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:11 +196: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:11 +197: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:11 +198: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:11 +199: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:12 +200: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:12 +201: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:12 +202: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:12 +203: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:13 +204: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:13 +205: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:13 +206: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:13 +207: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:13 +208: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:14 +209: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:14 +210: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:14 +211: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:14 +212: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:14 +213: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:14 +214: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:14 +215: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +216: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +217: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +218: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +219: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +220: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +221: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +222: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +223: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +224: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +225: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +226: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +227: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:15 +228: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +229: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +230: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +231: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +232: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +233: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +234: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +235: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +236: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +237: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +238: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +239: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +240: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:16 +241: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +242: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +243: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +244: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +245: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +246: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +247: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +248: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +249: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +250: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +251: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +252: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:17 +253: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +254: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +255: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +256: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +257: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +258: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +259: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +260: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +261: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +262: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +263: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +264: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +265: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +266: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +267: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +268: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +269: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +270: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:18 +271: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +272: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +273: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +274: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +275: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +276: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +277: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +278: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +279: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +280: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +281: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +282: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +283: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +284: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +285: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +286: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:19 +287: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:20 +288: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:20 +289: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:20 +290: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:20 +291: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:20 +292: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:20 +293: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:20 +294: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:20 +295: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +296: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +297: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +298: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +299: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +300: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +301: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +302: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +303: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +304: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +305: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +306: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +307: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +308: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:21 +309: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +310: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +311: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +312: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +313: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +314: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +315: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +316: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +317: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +318: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +319: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +320: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +321: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +322: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +323: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +324: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +325: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:22 +326: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:23 +327: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:23 +328: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:23 +329: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:23 +330: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:23 +331: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:24 +332: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:24 +333: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:24 +334: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:24 +335: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:24 +336: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:24 +337: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:24 +338: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:25 +339: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:25 +340: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:25 +341: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +342: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +343: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +344: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +345: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +346: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +347: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +348: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +349: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +350: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +351: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.0
+00:26 +352: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: role roundtrip discards route and retained actions
+00:26 +353: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/zyra_draft_compatibility_route_test.dart: role roundtrip discards route and retained actions
+00:26 +354: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:26 +355: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:27 +356: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:27 +357: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:27 +358: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:27 +359: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:27 +360: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:27 +361: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:27 +362: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:27 +363: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:27 +364: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:27 +365: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +366: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +367: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +368: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +369: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +370: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +371: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +372: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +373: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +374: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +375: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +376: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +377: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +378: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +379: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +380: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +381: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +382: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +383: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +384: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +385: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +386: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +387: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +388: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +389: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +390: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:28 +391: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +392: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +393: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +394: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +395: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +396: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +397: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +398: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +399: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +400: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +401: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +402: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +403: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +404: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +405: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:29 +406: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3
+00:37 +407: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(375.0, 667.0)/1.3529411764705883
+00:47 +408: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(430.0, 932.0)/1.0
+00:57 +409: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(430.0, 932.0)/1.3
+01:09 +410: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: PF7 real 14-page store raster at Size(430.0, 932.0)/1.3529411764705883
+01:22 +411: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line151_store_capture_test.dart: (tearDownAll)
+01:22 +411: All tests passed!

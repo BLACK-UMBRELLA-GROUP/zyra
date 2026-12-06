@@ -16,4 +16,5 @@ owner: ZYRA chat
 | 2026-10-31 ~08:35 | Clickable **"LOCK dots at top (Recommended)"** | **LOCK** of `RECORD/PAGE_DOTS_SPEC_CURRENT_VERSION_V1.md` and the 4 `MASTERS/`; LOCK 15 → V3 |
 | 2026-10-31 ~09:10 | Codex line 47 stopped on three titleless photo views → clickable **"Leave them as is (Recommended)"** | **LOCK 18 V2**: photo dots on full-screen photo views excluded (`RECORD/PAGE_DOTS_SPEC_CURRENT_VERSION_V2.md`); same 4 masters. Queue line 49 replaces 47 |
 
-Pictures showing sample photos moved to the private group folder 9 Nov 2026 (OA-AIOS-430); recaptured with placeholders when ZYRA restarts.
+Pictures showing sample photos moved to the private group folder 9 Nov 2026 (OA-AIOS-430); recaptured with placeholders when ZYRA restarts. **Done 23 Nov (OA-ZYRA-351), see the row below.**
+| 2026-11-23 19:40 KSA | OA-ZYRA-351 (Founder clickable "Re-make 56 pictures") | Masters re-rendered with placeholder photos from prototype V324 (fixed copy ARCHIVE/ZYRA_PROTOTYPE_2026-11-23_V324.html), 430 × 932 @3x: d01, d02. They show the current design (Ivory, current LOCKs), so where a later LOCK changed a page the master follows the later LOCK. Read back and hash-checked on the Mac. |

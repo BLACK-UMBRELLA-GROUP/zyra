@@ -1,14 +1,11 @@
 {
   "oa": "OA-ZYRA-422",
-  "commit_sha": "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
-  "commit_content": "Held archive containing the tested candidate patch and4newfiles; active app at this commit equals6112b675. Candidate was rendered beforeparking and never committed as active app source.",
-  "active_base_commit_sha": "6112b675749841cdd8086c6ed3a6403be60515a7",
-  "candidate_source_snapshot_sha256": "4363561f9c7e9d5a85972c409b5588823ddbf3adef313beb9cdddfecc1dac96a",
-  "candidate_source_paths": 205,
+  "commit_sha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "commit_content": "Repaired active source. All205 capture-source paths and219 touched-path hashes verified against this commit.",
   "flutter_version": "3.44.2 stable (pinned protected driver)",
   "build_mode": "Flutter widget-test raster, offline Founder preview; no native app build",
-  "timestamp": "2026-12-02T01:03:29.213303+00:00",
-  "recorded_at": "2026-12-02T01:17:48.697414+00:00",
+  "timestamp": "2026-12-02T02:40:14.486862+00:00",
+  "recorded_at": "2026-12-02T02:42:46.227442+00:00",
   "capture_command": "node tooling/no_git_driver.mjs flutter test --no-pub --dart-define=ZYRA_LINE185_CAPTURE=true test/visual/line185_design_rules_capture_test.dart",
   "viewport": {
     "logical": [
@@ -23,10 +20,32 @@
   },
   "source_hashes_unchanged_during_capture": true,
   "master_hashes_unchanged_during_capture": true,
-  "goldens_refreshed": 0,
+  "goldens_refreshed": 2,
   "live": false,
-  "candidate_source_logical_digest": "8cfca83fde7c6f5af77cf48009b709e010c283f021cbfdbd9cd5583c9f0d23e8",
-  "candidate_source_logical_digest_encoding": "SHA256 of sorted source path + NUL byte + fileSHA256 + newline, repeated for all205candidatepaths at capture.",
-  "candidate_source_snapshot_file": "checks/CANDIDATE_FINAL_SOURCE_HASHES.json",
-  "candidate_source_snapshot_digest_encoding": "SHA256 of the exact UTF-8 bytes of candidate_source_snapshot_file; public record-array encoding retains all205before/afterpath/digestpairs."
+  "capture_exit": 0,
+  "capture_cases_pass": 29,
+  "golden_refresh_authority": "Q260; seechecks/Q260_REFRESH.json",
+  "capture_manifest": "checks/CAPTURE_MANIFEST.json",
+  "capture_manifest_sha256": "8d93fc444ae9d1e8fb69350a8139469c814690048b9b069f3bc14fe930e2efe7",
+  "active_source_snapshot_file": "checks/ACTIVE_SOURCE_HASHES.json",
+  "active_source_snapshot_sha256": "4b9b6c10f24cd6f49628c1a62dafeac945bf0655eea58b35b772ff10e62d9b71",
+  "active_source_paths": 219,
+  "historical_candidate_snapshot": {
+    "candidate_source_snapshot_sha256": "4363561f9c7e9d5a85972c409b5588823ddbf3adef313beb9cdddfecc1dac96a",
+    "candidate_source_paths": 205,
+    "candidate_source_logical_digest": "8cfca83fde7c6f5af77cf48009b709e010c283f021cbfdbd9cd5583c9f0d23e8",
+    "candidate_source_logical_digest_encoding": "SHA256 of sorted source path + NUL byte + fileSHA256 + newline, repeated for all205candidatepaths at capture.",
+    "candidate_source_snapshot_file": "checks/CANDIDATE_FINAL_SOURCE_HASHES.json",
+    "candidate_source_snapshot_digest_encoding": "SHA256 of the exact UTF-8 bytes of candidate_source_snapshot_file; public record-array encoding retains all205before/afterpath/digestpairs.",
+    "candidate_source_snapshot_status": "Historical pre-repair candidate only. Current source differs in store measurements and the restored unused legacy label. Active hashes are recorded separately.",
+    "status": "Archived pre-repair candidate; current store measurement and unused legacy-label restoration differ. Active snapshot is the219-path ledger.",
+    "same_bytes_as_active_capture": false,
+    "differing_paths": [
+      "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "SOURCE/lib/widgets/floating_nav_bar.dart"
+    ]
+  },
+  "task_initial_base_commit_sha": "6112b675749841cdd8086c6ed3a6403be60515a7",
+  "resume_base_commit_sha": "b399f9f956c1cb0271e45744969d3a373f33476e",
+  "active_source_parent_commit_sha": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c"
 }

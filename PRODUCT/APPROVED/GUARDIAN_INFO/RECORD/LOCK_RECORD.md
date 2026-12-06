@@ -20,3 +20,6 @@ owner: ZYRA chat
 Wording note: the Founder said "other users' Guardians"; the ZYRA chat wrote **"Other Seekers' Guardians"** (ZYRA never says
 "users" to members, DOC-ZYRA-0071) and showed it before the LOCK.
 | 2026-10-30 06:2x | After Codex's second preflight (line 13 FAILED: named past topics vs DR-ZYRA-233 item 4). Question: what should Hassan see of Adam's past Journey with Hafsa when Adam shares? → **"Show the name"** | Spec **V2** §3b (first name + dates when shared, nothing when not). Masters unchanged |
+| 2026-11-28 | PF-12 | Row 4 past-summaries item names the Main Guardian exception |
+| 2026-12-01 | Founder (BLACK UMBRELLA GROUP Claude chat, clickable, after the ZYRA deep review): "Yes, new versions (Recommended)" - fold the spec corrections into clean versions | **Spec V3** (`RECORD/WHAT_GUARDIANS_CAN_DO_SPEC_CURRENT_VERSION_V3.md`): the corrections of 28 Nov (PF-12) are written into the body and the sentences they overruled are removed. No change of meaning, no new design, masters unchanged. V2 is in `ARCHIVE/WHAT_GUARDIANS_CAN_DO_SPEC_2026-12-01_V2.md` |
+| 2026-12-01 | the 1 Dec design review (ZYRA Claude chat; DESIGN_RULES spec, LOCK 52): DV-4 no arrows between cards | **Spec V4** (`RECORD/WHAT_GUARDIANS_CAN_DO_SPEC_CURRENT_VERSION_V4.md`): DR-ZYRA-424 written into the body. V3 in `ARCHIVE/WHAT_GUARDIANS_CAN_DO_SPEC_2026-12-01_V3.md` |

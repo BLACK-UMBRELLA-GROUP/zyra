@@ -1,0 +1,25 @@
+{
+  "oa": "OA-ZYRA-422",
+  "files": [
+    "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+    "SOURCE/lib/widgets/floating_nav_bar.dart",
+    "SOURCE/test/app_shell_correctness_test.dart",
+    "SOURCE/test/compatibility_route_toggle_test.dart",
+    "SOURCE/test/hidden_profiles_opening_owner_test.dart",
+    "SOURCE/test/one_journey_hidden_profiles_test.dart",
+    "SOURCE/test/visual/line151_store_capture_test.dart",
+    "SOURCE/test/visual/lock22_safety_advice_v5_capture_test.dart",
+    "SOURCE/test/widget_test.dart",
+    "SOURCE/test/zyra_gold_action_pill_test.dart",
+    "SOURCE/test/zyra_quiet_dashboard_test.dart"
+  ],
+  "file_count": 11,
+  "fable_scan": "CI_REPAIR_PUBLIC_SCAN.log;6 inherited public app/test-expression matches.",
+  "new_matched_expressions": [],
+  "A": "mandatory committed-range scan before push",
+  "B": "No private material; app wording retained.",
+  "C": "none",
+  "D": "none",
+  "E": "Neutral new comments and evidence prose.",
+  "F": "README from5ca4e8eb remains accurate; this repair implements the stated behavior."
+}

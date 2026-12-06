@@ -22,3 +22,4 @@ This section replaces "run the new automatic test on every screen" as the **loca
 - **Gate to land, through the protected driver:** restore the parked candidate and verify its aggregate; whole-project analyzer clean; full ordinary regression; the audit controls; the matched focused replay and phone access in all four plans (carried if no restored file differs); the final representative captures and fit exports; public checks A-F and the working-secret scan; commit, push and exact-commit hosted CI on the existing shard jobs.
 - **Landing scope:** the whole candidate lands. The four full every-screen drivers are opt-in only - not in the ordinary regression and not selected by the existing hosted shard jobs. No threshold, coverage or control is loosened. Queue line 143 then adds them as a hosted reporting job.
 - **No local whole-app run** in this line again. Budget for the resume: 6 hours or 3 failed gate runs.
+

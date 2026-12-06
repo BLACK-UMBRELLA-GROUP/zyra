@@ -1,0 +1,9 @@
+{
+  "earlier_log_label": "CI_FIX_focused11.log",
+  "actual_selected_files": 16,
+  "actual_case_pass": 308,
+  "current_repair_selection": "CI_REPAIR_SELECTION23.json",
+  "current_selected_files": 23,
+  "current_case_pass": 411,
+  "note": "The earlier11-file label was inaccurate. Raw logs preserved; current records use actual selection counts."
+}

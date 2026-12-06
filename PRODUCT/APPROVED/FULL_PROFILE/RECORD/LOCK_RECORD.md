@@ -1,0 +1,7 @@
+# FULL PROFILE — LOCK RECORD
+| Date | Founder's words | What it locks |
+|---|---|---|
+| 2026-11-23 | "Someone's full profile (Recommended)"; "A · Big photo first (Recommended)"; "Lock and queue now (Recommended)" (clickable, Claude chat) | LOCK 41: full profile page spec V1, masters fp01–fp04, prototype V313 |
+| 2026-11-24 | "option a…" (Introductions profile, clickable), no age · town line, no Journey Bio note; "B · Small round (Recommended)"; "Introduction in top left… tap to scroll through photos… same size… show Main Guardian and compatibility score"; "include the profile card style… where profiles has the nav bar introductions has Decline and Request a Journey… same size… gold photo icon"; introductions one-way "I'm ok with this" | LOCK 41 V2: spec V2, masters fp01–fp07; PROFILES_DETAILS_CARD V5; REQUESTS_AND_GUARDIANS Received "Suggested by" line; g07 wording |
+| 2026-11-28 | Phone review artifact comments (PF-2, PF-5) | LOCK 41 V2 addendum: Main Guardian row without Verified badge and without action (spec correction 28 Nov) |
+| 2026-12-01 | Founder (BLACK UMBRELLA GROUP Claude chat, clickable, after the ZYRA deep review): "Yes, new versions (Recommended)" - fold the spec corrections into clean versions | **Spec V3** (`RECORD/FULL_PROFILE_SPEC_CURRENT_VERSION_V3.md`): the corrections of 28 Nov (PF-2, PF-5) are written into the body and the sentences they overruled are removed. No change of meaning, no new design, masters unchanged. V2 is in `ARCHIVE/FULL_PROFILE_SPEC_2026-12-01_V2.md` |

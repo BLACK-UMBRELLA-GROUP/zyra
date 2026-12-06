@@ -1,0 +1,16 @@
+{
+  "decision": "DR-ZYRA-376",
+  "question": 226,
+  "status": "Unimplemented review actions for next owner; no approval implied",
+  "actions": [
+    "Remove ZyraProfilePauseDuration, timer, pauseUntil, expireDue, clock, duration pills/status and timing tests. Q225 makes pause manual only.",
+    "Add pp07 paused Profiles calm card before capacity/deck rendering; preserve tab bar and manual unpause toast.",
+    "Guard shell _canToggleInvitation and _toggleInvitation, including _developerSamples.togglePreviewRequest bypass.",
+    "Align model canBrowse/canRequest/canRequestEndedJourney with own privacy; retain write boundaries and existing Journey actions.",
+    "Add paused-ended-restart regression using seedJourneys(1), end draft-sara, advance25h.",
+    "Keep raw seedReceived fixture semantics and do not claim live inbound/server enforcement.",
+    "Preserve line137 Help README, help_content.dart import and guarded _helpSupport callback."
+  ],
+  "review": "Read-only helper verified all13 candidate hashes and8 base hashes. No design gap after Q225.",
+  "implementation": "No changes beyond original candidate restoration; review actions not implemented."
+}

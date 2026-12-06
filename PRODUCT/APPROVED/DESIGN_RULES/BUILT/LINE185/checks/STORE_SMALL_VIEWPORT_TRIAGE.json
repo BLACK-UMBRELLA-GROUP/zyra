@@ -1,0 +1,221 @@
+{
+  "review": "Small-viewport Compatibility Unlocks store overflow triage",
+  "action": "OA-ZYRA-422",
+  "queue_line": 185,
+  "reviewed_at_utc": "2026-12-02T02:26:51.110875+00:00",
+  "status": "REAL_PRODUCTION_LAYOUT_DEFECT; OWNER_MEASUREMENT_PARITY_FIX_READ_AND_SUPPORTED; OWNER_VERIFICATION_REQUIRED",
+  "scope": "Read-only source/tests/locked rules plus one evidenceJSON. No Flutter invocation, source/golden/master edits, test expectation or threshold changes by reviewer.",
+  "failure": {
+    "test": "test/visual/line151_store_capture_test.dart:50",
+    "case": "PF7 real14-page store raster atSize(375,667)/1.0",
+    "hosted_log": "build/line185/ACTIVATION_CI_REQUIRED_SHARD2_COMPLETE.log:2303\u20132325",
+    "failure_at": "BaselineHarness.mount\u2192flush\u2192tester.takeException() before the14page loop",
+    "message": "A RenderFlex overflowed by16pixels on the bottom.",
+    "not_an_obsolete_expectation": true
+  },
+  "offending_widget": {
+    "file": "lib/dev/zyra_draft_compatibility_store_presentation.dart",
+    "widget": "_SelectableOffer.build \u2192 OutlinedButton \u2192 Column(mainAxisSize:min,mainAxisAlignment:center)",
+    "key": "draft_compatibility_store_unlock_single",
+    "proof": "Owner serialized probe build/line185/STORE375_FLEX_DIAGNOSTIC.log; read independently.",
+    "actual_child_constraints": {
+      "max_width": 94.3,
+      "max_height": 70
+    },
+    "actual_column_size": [
+      94.3,
+      70
+    ],
+    "actual_child_heights": [
+      18,
+      4,
+      24,
+      4,
+      36
+    ],
+    "actual_children_total_height": 86,
+    "overflow": 16,
+    "text_jobs": [
+      {
+        "text": "1 Unlock",
+        "size": 13,
+        "weight": 400,
+        "height_factor": 1.4,
+        "effective_letter_spacing": 0.5,
+        "actual_height": 18
+      },
+      {
+        "text": "catalogue numeric middle line (exact app string retained in source/probe)",
+        "size": 20,
+        "weight": 300,
+        "height_factor": 1.2,
+        "effective_letter_spacing": 0.5,
+        "actual_height": 24
+      },
+      {
+        "text": "For one profile",
+        "size": 13,
+        "weight": 400,
+        "height_factor": 1.4,
+        "effective_letter_spacing": 0.5,
+        "actual_height": 36,
+        "wrap": "two full-word lines"
+      }
+    ]
+  },
+  "constraint_chain": {
+    "source_calculation": "375wide route minus20left/right=335 storewidth; nonrail cardwidth=(335\u221216)/3=106\u2153; existing6left/right buttonpadding leaves94\u2153 actualtextwidth. Parent allots about94cardheight, leaving70 after24verticalpadding.",
+    "cause": "_cardHeight measured unmerged_helperStyle/_priceStyle with TextPainter. Their letterSpacing is null and TextPainter sees zero; actual Text widgets inherit0.5 from the OutlinedButton theme via ZyraText.button. The unit line therefore wraps in the real button although measurement predicts one line.",
+    "why_actual_theme_matters": "lib/main.dart outlinedButtonTheme uses ZyraButtonStyle.main(...textStyle:ZyraText.button()). ZyraText.button sets0.5 letterSpacing. The semantic13/20 childstyles inherit that spacing. A DefaultTextStyle read only outside the button does not include this internal theme textstyle.",
+    "bounded_parent_is_correct": "The packtile intentionally has a computed equal height. Giving that height an accurate natural-content measurement fixes the overflow; clipping, shrinking, arbitrary padding subtraction or disabling the harness exception would conceal it."
+  },
+  "regression_classification": {
+    "type": "New real overflow exposed by LOCK52 approved text changes; latent measurement/render mismatch.",
+    "baseline_comparison": "Read pre-task6112b675 source: offer.unitLine was11; active LOCK52 uses Helper13. The same inherited-button-style measurement gap was already latent. Larger13 text triggers the375normal-size wrap.",
+    "framework_or_harness_fault": false,
+    "harness_evidence": "ProductionPreviewFrame copies the real ZyraApp theme,375\u00d7667 physical/logical configuration and20pt top safe area; flush correctly requires no Flutter exception. Standalone store presentation tests mount a plain MaterialApp, so their passing behavior need not reproduce the actual button-theme inheritance."
+  },
+  "locked_basis": [
+    {
+      "source": "DESIGN_RULES V3 \u00a73",
+      "rule": "Helper13 and Small title20 jobs, normal weights and capped Larger Text; do not invent smaller sizes or shrink member setting."
+    },
+    {
+      "source": "UNITY_PASS V9 \u00a74",
+      "rule": "Larger Text rows and tiles grow taller; nothing clips."
+    },
+    {
+      "source": "APP_COLOURS V11 Small-screen fit",
+      "rule": "Whole-word wrapping, no ellipsis; buttons must fit instead of going off screen."
+    },
+    {
+      "source": "PF7 build brief28Nov",
+      "rule": "14page preview row keeps one height equal to tallest actual page at each width/scale; fixed counterwidth/tabularfigures and real texts retained. This concerns the preview pager, not an arbitrary fixed offer-tile height."
+    },
+    {
+      "source": "DESIGN_RULES \u00a72 and APP_COLOURS Buttons",
+      "rule": "Continue keeps normalmain52/14, named shared chrome and existing purchase/route guards."
+    }
+  ],
+  "targeted_fix": {
+    "recommendation": "Measure actual effective button textstyles; preserve rendered tracking and semantic size/weight.",
+    "owner_patch_observed": true,
+    "observed_source_anchors": {
+      "final offerTextStyle": [
+        74
+      ],
+      "double _preferredCardWidth(": [
+        804
+      ],
+      "double _cardHeight(": [
+        831
+      ],
+      "class _SelectableOffer": [
+        694
+      ],
+      "child: OutlinedButton(": [
+        721
+      ],
+      "child: Column(": [
+        158,
+        579,
+        740
+      ],
+      "TextStyle get _helperStyle": [
+        962
+      ],
+      "TextStyle get _priceStyle": [
+        988
+      ]
+    },
+    "steps": [
+      "Resolve OutlinedButtonTheme.of(context).style?.textStyle?.resolve(const<WidgetState>{}); fallback to Theme.of(context).textTheme.labelLarge and an emptyTextStyle.",
+      "Pass that inherited buttontextstyle into both_preferredCardWidth and_cardHeight.",
+      "For every measured offer quantity/unit/helper and numeric middle line, use buttonTextStyle.merge(semanticStyle), so13/20 size,400/300 weight,lineheight and baseline remain semantic while actual0.5tracking is included.",
+      "Keep the actual widgetstyles, selected/default treatment, cardpadding/radius, horizontal rail, callbacks and canAct/revision guards unchanged.",
+      "Allow computed height to grow from real textmeasurement; existing outer scroll/fits branch adapts naturally. Do not hardcode+16 or change assertions."
+    ],
+    "rejected_alternatives": [
+      "Do not force letterSpacing0 without an explicit design basis; that changes rendered typography to satisfy the estimator.",
+      "Do not shrinkHelper13, lower the text scale, clip a line, ellipsize or weaken the exception expectation.",
+      "Do not increase padding constants or add a fixed viewport threshold as a substitute for measurement parity.",
+      "Do not merge only the outer DefaultTextStyle; it misses OutlinedButtonTheme inheritance."
+    ],
+    "postfix_height_limit": "No post-fix runtime height is claimed by reviewer. Probe requires at least86 contentheight plus the existing24verticalpadding; the TextPainter calculation may conservatively include its existing border allowance."
+  },
+  "verification_for_owner": {
+    "no_reviewer_flutter_runs": true,
+    "first": "Existing PF7 real14page store raster at375\u00d7667/1.0 must mount and complete14pages with no Flutter exception.",
+    "focused_files": [
+      "test/visual/line151_store_capture_test.dart",
+      "test/zyra_draft_compatibility_store_presentation_test.dart",
+      "test/line151_launch_store_test.dart",
+      "test/zyra_draft_compatibility_access_store_test.dart"
+    ],
+    "retained_checks": [
+      "375and430 at1.0and1.3",
+      "all14preview pages same height and textcolumn width",
+      "counter width stable with tabular figures",
+      "no maxLine/ellipsis clipping",
+      "real rendered text contrast",
+      "pack selection and stale callback guards",
+      "Continue purchase prohibition and Terms routes unchanged"
+    ],
+    "full_gate": "Root serializes the required analyzer/focused/hosted checks; other shard2 failures are outside this triage."
+  },
+  "inputs": [
+    {
+      "path": "SOURCE/build/line185/ACTIVATION_CI_REQUIRED_SHARD2_COMPLETE.log",
+      "sha256": "e2bab6bbb82c52a691f52f31669785dbd2c56f3b2af0468e9182198defe79a0b"
+    },
+    {
+      "path": "SOURCE/build/line185/STORE375_FLEX_DIAGNOSTIC.log",
+      "sha256": "d2bbda40bafd1f4bba8cd7514e8954c22a0257e8f3492e1c5a38bb8d094a7615"
+    },
+    {
+      "path": "SOURCE/test/visual/line151_store_capture_test.dart",
+      "sha256": "3bc03100f0b5dcc8ab0e07047e23e2202b3e6696ec41c5027bc6d9696d471872"
+    },
+    {
+      "path": "SOURCE/test/visual/baseline_capture_support.dart",
+      "sha256": "58b37a42ed1aea319cc08b25b8e5162a24a8141b69a170c91c4779bfd8c5ec8b"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "sha256": "04fa3e361e670b3b3b92bfe1ef7e5807ef1668e8556f76a01b0170bc3eb254a2"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "bf36f0eaa42432e76914071b4f00a41620375b23d1f57711ca4217493cf7b4f2"
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_text.dart",
+      "sha256": "588eb20532a1fbbf1bd3bb37b3f52d64d8fb5f3d62dfce4080707707a2038b78"
+    },
+    {
+      "path": "SOURCE/lib/theme/zyra_button_style.dart",
+      "sha256": "8f4add57834fdcd744c36e3c0416f0dd760ca8e239f6ea6836d8f14563e013e6"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_purchase_fine_print.dart",
+      "sha256": "6450806f515305fbb066516da1e3894da73c656acd37ecaf8480465e156f33a2"
+    },
+    {
+      "path": "PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-28_PHONE_PF7.md",
+      "sha256": "bd33d5f90651bd088cf32e6f2ae4073c673414f9c478c4a0ed18c3b4e553dede"
+    },
+    {
+      "path": "PRODUCT/APPROVED/UNITY_PASS/RECORD/UNITY_PASS_SPEC_CURRENT_VERSION_V9.md",
+      "sha256": "be139593411635a2760f7c31571f14c42b0420aa2a55f9761bca0a4b232d2898"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/RECORD/DESIGN_RULES_SPEC_CURRENT_VERSION_V3.md",
+      "sha256": "400cfc54e96fa22fa1dd1308da66bde2aa8d7fbb08c699b20a2d4151d23cd92f"
+    },
+    {
+      "path": "PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V11.md",
+      "sha256": "7592c6abf3c957c88c5d37c1fb42a143da6b28003ea2e8fbbe41679dd0849375"
+    }
+  ],
+  "source_hash_qualification": "Current store source hash records the owner-applied measurement fix visible during this read; the hosted/probe logs document the pre-fix failure. Reviewer performed no source edit."
+}

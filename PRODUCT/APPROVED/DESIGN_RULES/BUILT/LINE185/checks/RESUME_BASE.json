@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-12-02T01:58:32.131481+00:00",
+  "resume_head": "b399f9f956c1cb0271e45744969d3a373f33476e",
+  "origin_main": "275a7a041905e4b4e4b9003c86a91036e2075156",
+  "held_candidate_targets_206_exact": true,
+  "T02_T03_target_overlap": 0,
+  "authorization": "Q260 answered 2Dec01:31; queue185 WAITING, design-first priority; Q257(5) explicitly retains both existing actions."
+}

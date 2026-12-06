@@ -18725,9 +18725,855 @@ Related:     Queue line 117, DR-ZYRA-352, OA-ZYRA-317, commits 14bc6d8 and f08ce
 
 ------------------------------------------------------------
 
-TOTAL REGISTERED (this file): DR-001 through DR-ZYRA-362,
+DR-ZYRA-363
+Title:       ZYRA launch plan approved; design goes to 100% first
+Date:        2026-11-22
+Status:      APPROVED - Founder direct (BLACK UMBRELLA GROUP chat, 22 Nov, clickable)
+Authority:   Founder, 22 Nov 2026: "Approve with Fable's changes (Recommended)"; then "i want design 100%" and
+             "Everything (Recommended)". Filed by Fable 22 Nov; reworded 23 Nov (detail moved to the group's private
+             records after the 23 Nov public check).
+Decision:    The launch plan is approved and the design is finished first: fixes, pending design decisions and new
+             designs may be LOCKed and built in the Founder preview. The plan itself, its order, dates and outside
+             services are kept in the group's private records (AD-AIOS-157, DOC-BUG-0067).
+Related:     AD-AIOS-157, OA-ZYRA-357, OA-ZYRA-398.
+------------------------------------------------------------
+
+DR-ZYRA-364
+Title:       Profile photo size cap - 1440 px on the longest side (OA-ZYRA-302)
+Date:        2026-11-22
+Status:      APPROVED - Founder direct (BLACK UMBRELLA GROUP chat, 22 Nov, clickable)
+Authority:   Founder, 22 Nov 2026: asked by the ZYRA chat (Decision 6) he answered "ask fable"; on Fable's
+             recommendation he chose "1440 px (Recommended)". Filed by Fable 22 Nov.
+Decision:    Every profile photo is stored at no more than 1440 px on its longest side, JPEG quality 85, with location
+             and device details removed before upload. This is what the app already does
+             (zyra_profile_photo_processor.dart: final 1440, review source 3000, fail-closed) - no build needed.
+             1080 px was refused (soft on the largest iPhones), 2048 px refused (about double the file size, no
+             visible gain). The server follow-up is in the group's private records (OA-AIOS-475).
+Related:     OA-ZYRA-302, OA-AIOS-401, queue line 110, ZYRA chat note 22 Nov (17:55 KSA).
+
+------------------------------------------------------------
+
+DR-ZYRA-365
+Title:       Retire the last unused old screen (old Guardian Circle inbox) - OA-ZYRA-311
+Date:        2026-11-22
+Status:      APPROVED - Founder direct (BLACK UMBRELLA GROUP chat, 22 Nov, clickable)
+Authority:   Founder, 22 Nov 2026: "Retire it (Recommended)". The ZYRA chat recommended retiring (code health, no
+             design); Fable confirmed from the code. Filed by Fable 22 Nov.
+Decision:    ZyraGuardianCirclesInboxScreen, which nothing in the app opens, is removed with its one test. The other
+             five screens and four shared widgets of OA-ZYRA-311 were already removed in earlier clean-ups. Queue
+             line 128 (DOC-ZYRA-0515). No design, wording or LOCK changes.
+Related:     OA-ZYRA-311, queue line 128.
+
+------------------------------------------------------------
+
+DR-ZYRA-366
+Title:       LOCK 37 - Help and safety pages; a deleted account can be restored for 30 days
+Date:        2026-11-22
+Status:      APPROVED - Founder direct (ZYRA chat, 22 Nov evening KSA, clickable)
+Authority:   Founder, 22 Nov 2026: "Help & safety pages (Recommended)"; Decision 7 "A · 30 days to change mind";
+             "Lock and queue (Recommended)". Words in HELP_SAFETY/RECORD/LOCK_RECORD.md. Filed by Fable 23 Nov.
+Decision:    LOCK 37 HELP_SAFETY V1: Contact support, Report sent, Advanced (Download my data, Delete my account),
+             Privacy & data. Deleting an account hides the profile at once; signing in again within 30 days brings
+             everything back; after 30 days it is deleted for good. Spec V1, masters h01-h13, prototype V304, queue
+             line 130. Built in the Founder preview; the real delete, restore and data copy are server work.
+Related:     AD-AIOS-157 (design first), queue line 130, OA-ZYRA-361, OA-ZYRA-380.
+
+------------------------------------------------------------
+
+DR-ZYRA-367
+Title:       LOCK 38 - Purchase wording on every buy screen
+Date:        2026-11-22
+Status:      APPROVED - Founder direct (ZYRA chat, 22 Nov evening KSA, clickable)
+Authority:   Founder, 22 Nov 2026: "Purchase wording (Recommended)"; "Lock and queue (Recommended)". A1 and A3 wording
+             approved 29 Oct. Words in PURCHASE_WORDING/RECORD/LOCK_RECORD.md. Filed by Fable 23 Nov.
+Decision:    LOCK 38 PURCHASE_WORDING V1: the same small print and the links Terms · Privacy · Restore purchases on every
+             buy screen; Guardian One shows "Before you pay" with a tick the Guardian must set (paid Guardian chat only
+             with the Seeker's permission). Spec V1, masters b01-b08, prototype V305, queue line 131.
+Related:     OA-ZYRA-320, DR-ZYRA-289, queue line 131.
+
+------------------------------------------------------------
+
+DR-ZYRA-368
+Title:       LOCK 39 - Emails; Journey activity emails are sent and can be switched off
+Date:        2026-11-23
+Status:      APPROVED - Founder direct (ZYRA chat, 23 Nov, clickable)
+Authority:   Founder, 23 Nov 2026, Decision 8: "b but there needs to be a area in setting whefre they can turn it off";
+             "Lock and queue (Recommended)". Words in EMAILS/RECORD/LOCK_RECORD.md. Filed by Fable 23 Nov.
+Decision:    LOCK 39 EMAILS V1: 15 emails in the LOCK 32 style (em01-em15) and a new Settings page "Notifications &
+             emails" (em90): phone notification switches and a Journey emails switch; Membership reminders and Account
+             & safety emails are always on, with the reason shown. Activity emails carry a line saying how to switch
+             them off. Recovery email dropped (sign-in is Apple or Google only). Prototype V307, queue line 133.
+             Built in the Founder preview; sending is server work.
+Related:     OA-ZYRA-355, DR-ZYRA-348, DR-ZYRA-358, LOCK 32, queue line 133.
+
+------------------------------------------------------------
+
+DR-ZYRA-369
+Title:       Member Privacy Policy, Terms of Use and photo page - one set of web addresses for app and website
+Date:        2026-11-24
+Decision:    Founder, 24 Nov 2026 (BLACK UMBRELLA GROUP Claude chat, clickable): "One set (Recommended)". At launch the
+             member pages live at zyraconnect.app/privacy, zyraconnect.app/terms and zyraconnect.app/photo-safety, and the
+             first two replace today's short website-only pages. The app rows in Settings → Privacy & data open these
+             addresses in an in-app browser sheet once the pages are approved and live; until then they show the
+             placeholder toasts (QUESTIONS 203).
+Status:      DECIDED - the pages are written as drafts and are published only after approval.
+Related:     QUESTIONS 203, LOCK 37 (HELP_SAFETY §6), OA-ZYRA-320, OA-ZYRA-321.
+
+------------------------------------------------------------
+
+DR-ZYRA-370
+Title:       Who can see profile photos (Decision 5, OA-ZYRA-381)
+Date:        2026-11-22
+Decision:    Founder, 22 Nov 2026 17:20 KSA (ZYRA Claude chat): "if you are verified you can see profile photos".
+             Photos are shown to verified Seekers of the other gender who can see the profile (not blocked or hidden
+             either way) and to their Guardians, through the app only; never to an account that has not verified. No
+             blur-until-Journey.
+Status:      DECIDED - filed by Fable 24 Nov (catch-up; the 23 Nov 04:15 review did not run).
+Related:     OA-ZYRA-381, DR-ZYRA-371.
+
+------------------------------------------------------------
+
+DR-ZYRA-371
+Title:       Look around before verifying; verified-only Guardians (SIGN_UP V2, Decision 5b)
+Date:        2026-11-22
+Decision:    Founder, 22 Nov 2026 17:45 KSA (clickable): "B, but first name only" and "Yes, verified only". Before the
+             identity check passes a member may look around: first name (Seeker) or initial (Guardian Network), age,
+             nationality and ethnicity only, town hidden, every photo blurred; they are not shown, cannot request,
+             cannot link a Guardian and cannot pay. The old gate page is retired. SIGN_UP spec V2, masters s31-s35,
+             queue line 127.
+Status:      DECIDED - filed by Fable 24 Nov (catch-up; the 23 Nov 04:15 review did not run).
+Related:     OA-ZYRA-381, DR-ZYRA-370, QUESTIONS 198, 201.
+
+------------------------------------------------------------
+
+DR-ZYRA-372
+Title:       LOCK 40 Privacy and security settings
+Date:        2026-11-23
+Decision:    Founder, 23 Nov 2026 14:55 KSA (clickable): "Lock and queue (Recommended)". Hidden and blocked list, App
+             lock (Face ID with phone passcode, this phone only), Sign-in and security with signed-in devices, Face ID
+             check before sensitive actions; away rule "Hide at 6 months, close at 2 years (Recommended)". Two-step
+             verification, passkeys and auto-delete messages not taken. PRIVACY_SECURITY spec V1, queue line 134.
+Status:      DECIDED - filed by Fable 24 Nov (catch-up; the 23 Nov 04:15 review did not run).
+Related:     PRIVACY_SECURITY/RECORD.
+
+------------------------------------------------------------
+
+DR-ZYRA-373
+Title:       LOCK 41 Full profile page
+Date:        2026-11-23
+Decision:    Founder, 23 Nov 2026 16:35 KSA (clickable): "A · Big photo first" and "Lock and queue now". Replaces the
+             old dark profile page. FULL_PROFILE spec V1, masters fp01-fp04, queue line 135.
+Status:      DECIDED - filed by Fable 24 Nov (catch-up; the 23 Nov 04:15 review did not run).
+Related:     FULL_PROFILE/RECORD.
+
+------------------------------------------------------------
+
+DR-ZYRA-374
+Title:       LOCK 42 Membership page (Seeker One, Guardian One)
+Date:        2026-11-23
+Decision:    Founder, 23 Nov 2026 17:05 KSA (clickable): "Lock and queue". Plan card, what you have, more rows, Cancel
+             membership at the bottom. MEMBERSHIP_PAGE spec V1, masters mb01-mb03, queue line 136.
+Status:      DECIDED - filed by Fable 24 Nov (catch-up; the 23 Nov 04:15 review did not run).
+Related:     MEMBERSHIP_PAGE/RECORD.
+
+------------------------------------------------------------
+
+DR-ZYRA-375
+Title:       LOCK 43 Help & support page
+Date:        2026-11-23
+Decision:    Founder, 23 Nov 2026 17:25 KSA (clickable): "Lock and queue". Search, topic pills, answers in place,
+             Still need help leads to Contact us; first answer set and old-question removal rule. HELP_SUPPORT_PAGE
+             spec V1, masters hp01-hp05, queue line 137.
+Status:      DECIDED - filed by Fable 24 Nov (catch-up; the 23 Nov 04:15 review did not run).
+Related:     HELP_SUPPORT_PAGE/RECORD.
+
+------------------------------------------------------------
+
+DR-ZYRA-376
+Title:       LOCK 44 Pause My Profile (full break) and Private mode (Seeker One)
+Date:        2026-11-23
+Decision:    Founder, 23 Nov 2026 (clickable): Pause "b" (a full break), Private mode "A · Seeker One only
+             (Recommended)", then "Lock and queue both". PAUSE_PRIVATE spec V1, masters pp01-pp06, queue line 138.
+Status:      DECIDED - filed by Fable 24 Nov (catch-up; the 23 Nov 04:15 review did not run).
+Related:     PAUSE_PRIVATE/RECORD.
+
+------------------------------------------------------------
+
+DR-ZYRA-377
+Title:       LOCK 45 Edit profile
+Date:        2026-11-23
+Decision:    Founder, 23 Nov 2026 18:25 KSA (clickable): "Lock and queue". Photos, About you, Journey Bio, Partner
+             preferences, identity-check rows locked; old-app sections removed; supersedes UNITY_PASS master s03.
+             EDIT_PROFILE spec V1, masters ep01-ep02, queue line 139.
+Status:      DECIDED - filed by Fable 24 Nov (catch-up; the 23 Nov 04:15 review did not run).
+Related:     EDIT_PROFILE/RECORD.
+
+------------------------------------------------------------
+
+DR-ZYRA-378
+Title:       LOCK 46 Last old profile pages
+Date:        2026-11-23
+Decision:    Founder, 23 Nov 2026 18:50 KSA (clickable): "Lock and queue all five". Your places, Switch profile,
+             Invite someone to ZYRA, Request restart, Make Main sheet. All ten old dark pages from the walkthrough are
+             now replaced (LOCKs 41-46). PROFILE_SMALL_PAGES spec V1, masters ls01-ls05, queue line 140.
+Status:      DECIDED - filed by Fable 24 Nov (catch-up; the 23 Nov 04:15 review did not run).
+Related:     PROFILE_SMALL_PAGES/RECORD.
+
+------------------------------------------------------------
+
+DR-ZYRA-379
+Title:       LOCK 47 Offers
+Date:        2026-11-23
+Decision:    Founder, 23 Nov 2026 23:50 KSA (clickable): "Lock and queue (Recommended)". Offer screens and developer
+             toggles only; real offers wait for live store payments. OFFERS spec V1, masters o01-o14, queue line 142.
+Status:      DECIDED - filed by Fable 24 Nov (catch-up; the 23 Nov 04:15 review did not run).
+Related:     OFFERS/RECORD.
+
+------------------------------------------------------------
+
+DR-ZYRA-380
+Title:       LOCK 41 V2 Full profile and LOCK 4 V5 shared Profiles card; introductions stay one-way
+Date:        2026-11-24
+Decision:    Founder, 24 Nov 2026 (clickable, ZYRA Claude chat): Introductions > View profile option A ("Put forward
+             by" line plus Decline and Request a Journey), no "age · town" line and no Journey Bio note on any full
+             profile; "B · small round photo" for every full profile; then every full profile uses the Profiles card
+             itself (same card, photo-page dots, title by context, the situation's actions where Profiles has the tab
+             bar) - a universal rule. Guardian introductions: "i didnt know it was option a and im ok with this" -
+             one-way stays as locked, with "Suggested by <name>'s Guardian" on the other Seeker's Received card.
+Status:      DECIDED - filed by Fable 25 Nov (04:15 review of 24 Nov).
+Related:     FULL_PROFILE spec V2, PROFILES_DETAILS_CARD V5, REQUESTS_AND_GUARDIANS correction, GUARDIAN_TABS g07
+             wording; masters fp01-fp07; queue line 135 (brief V2).
+
+------------------------------------------------------------
+
+DR-ZYRA-381
+Title:       LOCK 48 Request and browsing limits; no reset tokens at launch
+Date:        2026-11-24
+Decision:    Founder, 24 Nov 2026 14:28 KSA: "lock the browsing and request limits", on Fable's advice chosen by
+             clickable: "1 · One unlimited (Recommended)" and reset tokens "None at launch (Recommended)". Sent
+             requests waiting at once: Seeker One 20 (replaces the 11 Nov 25), Seeker Basic 5; received unlimited; an
+             introduction counts once requested; Basic 25 profiles every 4 hours with a count bar; One unlimited; no
+             weekly limits; no reset tokens or paid extra swipes at launch.
+Status:      DECIDED - filed by Fable 25 Nov (04:15 review of 24 Nov).
+Related:     LIMITS spec V1 and LOCK_RECORD; masters pr01-pr03, rl01-rl04; UPGRADE_PAGES V4 correction; queue line
+             146; OA-ZYRA-401 (revisit), OA-ZYRA-402 (server).
+
+------------------------------------------------------------
+
+DR-ZYRA-382
+Title:       Face ID wording on Settings > Phone access
+Date:        2026-11-24
+Decision:    Founder, 24 Nov 2026 16:08 KSA (clickable): option A locked - "Unlocking ZYRA and confirming it's you
+             before important account changes."
+Status:      DECIDED - filed by Fable 25 Nov (04:15 review of 24 Nov).
+Related:     PHONE_ACCESS spec V2 correction; master phone_access__normal; queue line 134 (built) brief note.
+
+------------------------------------------------------------
+
+DR-ZYRA-383
+Title:       Photo rules card on sign-up Photos step and Edit profile
+Date:        2026-11-24
+Decision:    Founder, 24 Nov 2026 16:28 KSA (clickable): option B locked - three-point card: Just you, with your face
+             clear; No group photos; No children or other people's pictures.
+Status:      DECIDED - filed by Fable 25 Nov (04:15 review of 24 Nov).
+Related:     SIGN_UP V2 and EDIT_PROFILE V1 corrections; masters s19, s20, ep01, ep02; queue line 139.
+
+------------------------------------------------------------
+
+DR-ZYRA-384
+Title:       LOCK 49 Family introduction; introductions shared into the Guardian Circle
+Date:        2026-11-24
+Decision:    Founder, 24 Nov 2026 (clickable): Connect with Guardian becomes a family introduction - "Main approves
+             first (Recommended)", "Both answer privately (Recommended)", then "Lock and queue". Set replies only, no
+             free text; both Seekers answer privately and a Journey begins only if both say yes. The private Guardian
+             chat of 30 Oct is retired. Introductions in the Guardian Circle: "A · Share into Main" (Ask my Guardians
+             posts the card into the Main chat).
+Status:      DECIDED - filed by Fable 25 Nov (04:15 review of 24 Nov).
+Related:     FAMILY_INTRODUCTION spec V1 and LOCK_RECORD; masters fi01-fi10, ci01-ci02; GUARDIAN_TABS V9 and
+             GUARDIAN_CIRCLE corrections; queue line 147; OA-ZYRA-402 (server).
+
+------------------------------------------------------------
+
+DR-ZYRA-385
+Title:       LOCK 50 Account recovery (support only); paired answer buttons
+Date:        2026-11-24
+Decision:    Founder, 24 Nov 2026 (clickable): account recovery "B · Support only" (Welcome "Can't sign in?" leads to
+             a support-only page); and "yeh lock that in" for paired answers at the bottom of opened cards: [Decline |
+             Request a Journey], [Not for me | I'd like to begin], [Decline | Accept request].
+Status:      DECIDED - filed by Fable 25 Nov (04:15 review of 24 Nov).
+Related:     ACCOUNT_RECOVERY spec V1 and LOCK_RECORD; masters ar01-ar04; REQUESTS_AND_GUARDIANS and
+             FAMILY_INTRODUCTION corrections; queue lines 147-148; OA-ZYRA-402 (server).
+
+------------------------------------------------------------
+
+DR-ZYRA-386
+Title:       LOCK 51 In-app reader page for Privacy policy, Terms of use and How photos are kept safe (design only)
+Date:        2026-11-25
+Decision:    Founder (clickable): 24 Nov "Design the page, wording stays parked (Recommended)"; 25 Nov 06:45 KSA "Lock
+             and queue (Recommended)". The page design is locked with sample text; the wording is NOT locked and stays
+             parked until the Founder says the app is done design- and feature-wise.
+Status:      DECIDED - filed by Fable 25 Nov (04:15 review of 24 Nov).
+Related:     LEGAL_PAGES spec V1 and LOCK_RECORD; masters lg00-lg06; queue line 149.
+
+------------------------------------------------------------
+
+DR-ZYRA-387
+Title:       LOCK 46 profile small pages - Q222 gaps closed
+Date:        2026-11-25
+Decision:    Founder, 25 Nov 08:05 UK (clickable answer to Q222; the label itself is not quoted in the notes): ls06-ls07 are part of
+             LOCK 46; one-role Switch profile = ls08/ls09; Guardian Basic / no-Seeker Your places = ls10/ls11.
+Status:      DECIDED - filed by Fable 28 Nov (04:15 review of 25-27 Nov; the 26 and 27 Nov reviews did not run).
+Related:     QUESTIONS Q222/Q223; PROFILE_SMALL_PAGES spec and LOCK_RECORD; DR-ZYRA-378; queue line 140.
+
+------------------------------------------------------------
+
+DR-ZYRA-388
+Title:       LOCK 44 addendum - pause has no end date; paused Profiles shows one calm card
+Date:        2026-11-25
+Decision:    Founder, 25 Nov (clickable, options shown in the prototype; Q225): paused Profiles = one calm card "Your profile is
+             paused / Until you turn it off / Show my profile again" (pp07); and "THEY CHOOSE TO UNPASUE - ITS LIKE TAKING A
+             BREAK" - no timed pause, the 1 week / 1 month pills are removed.
+Status:      DECIDED - filed by Fable 28 Nov (04:15 review of 25-27 Nov; the 26 and 27 Nov reviews did not run).
+Related:     PAUSE_PRIVATE spec correction and LOCK_RECORD; masters pp01, pp02, pp07; QUESTIONS Q225/Q226; queue line 138.
+
+------------------------------------------------------------
+
+DR-ZYRA-389
+Title:       LOCK 49 addendum - family introduction replies
+Date:        2026-11-27
+Decision:    Founder, 27 Nov 11:20 UK (clickable, options shown in the prototype; Q227): "Change my answer" on the saved family
+             introduction card (fi03); after "Let us think about it" the replying Main Guardian can answer later with the two
+             other set replies (fi12) and the sender sees "They replied: 'Let us think about it'" (fi11); approval pair
+             [Not now | Approve] (fi09).
+Status:      DECIDED - filed by Fable 28 Nov (04:15 review of 25-27 Nov; the 26 and 27 Nov reviews did not run).
+Related:     FAMILY_INTRODUCTION spec correction and LOCK_RECORD; DR-ZYRA-384; queue line 147; OA-ZYRA-402 (server: a "think"
+             reply can be followed by yes or no later, no time limit).
+
+------------------------------------------------------------
+
+DR-ZYRA-390
+Title:       Journey ends at stage 8 (Conversation); no stage after it
+Date:        2026-11-27
+Decision:    Founder, 27 Nov 11:50 UK: "There is no stage. Maybe a button to confirm we got married or something but we can talk
+             about that later cos that comes across as a bit strong." Conversation is the last stage. The good-news idea is
+             not decided (OA-ZYRA-411, DEFERRED).
+Status:      DECIDED - filed by Fable 28 Nov (04:15 review of 25-27 Nov; the 26 and 27 Nov reviews did not run).
+Related:     ZYRA Dashboard Flows tab (prototype V378); JOURNEY specs.
+
+------------------------------------------------------------
+
+DR-ZYRA-391
+Title:       Languages at launch - phone language plus a Language row in Settings, eight languages
+Date:        2026-11-27
+Decision:    Founder, 27 Nov (BLACK UMBRELLA GROUP chat, clickable): "Phone language + button (Recommended)" - ZYRA starts in the
+             phone's language and Settings has a Language row; no location. Languages: "English, Arabic, Urdu", then "All 8
+             at launch" = English, Arabic, Urdu, Indonesian, Turkish, Malay, Bengali and French. Arabic and Urdu right-to-left
+             (whole app mirrored). Design and LOCK still to be done in the ZYRA Claude chat.
+Status:      DECIDED - filed by Fable 28 Nov (04:15 review of 25-27 Nov; the 26 and 27 Nov reviews did not run).
+Related:     OA-ZYRA-412 (design + LOCK, then queue lines: string extraction first, then translations with a native-speaker check).
+
+------------------------------------------------------------
+
+DR-ZYRA-392
+Title:       Profiles card - fixed 12 pt gap between the name and the fact tiles
+Date:        2026-11-27
+Decision:    Founder, 27 Nov (clickable, Q240): "Small gap under name (Recommended)" - the same as LOCK 4 V5 and prototype V351.
+Status:      DECIDED - filed by Fable 28 Nov (04:15 review of 25-27 Nov; the 26 and 27 Nov reviews did not run).
+Related:     QUESTIONS Q240/Q242; LOCK 4 V5; queue line 141.
+
+------------------------------------------------------------
+
+DR-ZYRA-393
+Title:       LOCK 14 V9 correction 4b - wordmark with Larger Text
+Date:        2026-11-28
+Decision:    Founder, 28 Nov (clickable, Q244): "Grow, but stop at screen width (Recommended)" - the ZYRA wordmark grows with
+             Larger Text but never wider than the content width, always one line.
+Status:      DECIDED - filed by Fable 28 Nov (04:15 review of 25-27 Nov; the 26 and 27 Nov reviews did not run).
+Related:     QUESTIONS Q243/Q244; LOCK 14 LOCK_RECORD; queue line 148; OA-ZYRA-413 (spec and prototype).
+
+------------------------------------------------------------
+
+DR-ZYRA-394
+Title:       Phone review in batches - findings logged as PF-n, sent to Codex on "send"
+Date:        2026-11-28
+Decision:    Founder, 28 Nov 15:40 UK (ZYRA chat, clickable): "In batches when you say 'send' (Recommended)". Shakeel reviews the real app on his phone; each finding is logged in the ZYRA chat note as PF-<n> (Fix = app differs from the LOCK; Change = new design decision, prototype and spec first). On "send" the open findings become one fix brief and one queue line.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     ZYRA chat note 28 Nov 15:40 UK; batch 1 sent 16:20 UK ("lets get codex working") = queue line 151.
+
+------------------------------------------------------------
+
+DR-ZYRA-395
+Title:       PF-2 - no green "Verified" on the Main Guardian row
+Date:        2026-11-28
+Decision:    Founder, 28 Nov (artifact comment): "i dont think we need green verifed text with a tick since the user is expected to be verifed". The Main Guardian row shows the relation only (e.g. "Father") on the Profiles card and the full profile; the member's own identity-check status in sign-up keeps "Verified".
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     LOCK 4 V5, LOCK 41 V2 corrections; queue line 151 (BUILT 28 Nov).
+
+------------------------------------------------------------
+
+DR-ZYRA-396
+Title:       PF-4 - locked Compatibility score page (before Unlock): design G
+Date:        2026-11-28
+Decision:    Founder, 28 Nov 16:00-16:02 UK: "i like e but i like b dotted line and for e i dont like large number 1 ... show me 3 more new designs", then "g lock in". Your photo and theirs joined by a gold dotted line with a small padlock; "You and <first name>" + READY TO REVEAL; three icon fact tiles; one card of locked scores (Overall + first 6 of the 12 real areas + "+ 6 more areas", content correction 16:10 UK); split pill [<n> Unlocks | Get more]; gold Unlock compatibility.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     UNITY_PASS V7 correction + LOCK_RECORD; masters x01, x01b; queue line 151 (BUILT 28 Nov); Q245 R1.
+
+------------------------------------------------------------
+
+DR-ZYRA-397
+Title:       PF-6 - revealed Compatibility score page 1: design A
+Date:        2026-11-28
+Decision:    Founder, 28 Nov 16:10-16:12 UK: "lets redesign - maybe showing all guardians the person has and also remove text demo and design it like it's a live account", then "a". Photo - dotted line - score ring - dotted line - photo; OVERALL COMPATIBILITY; the other Seeker's Guardians card (Main marked with a shield); STRONGEST AREAS card; page 2 unchanged; "Demo Guardian" removed.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     COMPATIBILITY_TOPICS V3 correction + LOCK_RECORD; master ct01; queue line 151; Q245 R3/R4 (Fable route answers, not Founder decisions).
+
+------------------------------------------------------------
+
+DR-ZYRA-398
+Title:       PF-7 - Unlocks store "What's included" uses the real Overall + 12 areas
+Date:        2026-11-28
+Decision:    Founder, 28 Nov 16:50 UK: "yes" - 14 pages (intro, Overall, the 12 areas of COMPATIBILITY_TOPICS V3), bands, fixed-width counter, one fixed height.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     UNITY_PASS V7 correction + LOCK 22 LOCK_RECORD; queue line 152 (BUILT 28 Nov).
+
+------------------------------------------------------------
+
+DR-ZYRA-399
+Title:       PF-8 - Guardian Network card in the Profiles-card look; initial-only rule retired
+Date:        2026-11-28
+Decision:    Founder, 28 Nov 20:00-20:10 Riyadh: chose "a" (Profile card), moving between families "swipe for text - tap for photo change", then (clickable) "lets remove the intials only rule - and yeh tap to view photo is active". Network now shows the other family's photo and full name; swipe between families, tap for photos. This retires the LOCK 8 / LOCK 49 rule "Guardian Network shows members by initial only".
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     GUARDIAN_TABS V9 and FAMILY_INTRODUCTION V1 corrections + LOCK_RECORD; masters g06, g06b, g07, fi05, fi06; phone batch 2 (not yet sent); server need -> OA-ZYRA-415. Risk noted by Fable: the photo-safety wording ("by initial only") must change when legal work restarts.
+
+------------------------------------------------------------
+
+DR-ZYRA-400
+Title:       PF-9 - Guardian Seekers tab cards in the Profiles-card look
+Date:        2026-11-28
+Decision:    Founder, 28 Nov (comment): "this page also needs modernising taking inspiration from the seeker one style".
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     GUARDIAN_TABS V9 correction; masters g10, g10b; phone batch 2.
+
+------------------------------------------------------------
+
+DR-ZYRA-401
+Title:       PF-10 - Compatibility score removed from the Profiles ••• bar
+Date:        2026-11-28
+Decision:    Founder, 28 Nov (comment): "since we have compatibility wcore in profile card noe we can remove it from 3 dots in profiles". Bar = Scan · Hide profile · Filters · Report.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     PROFILES_DETAILS_CARD V5 correction; master profiles_tab__options_bar; phone batch 2.
+
+------------------------------------------------------------
+
+DR-ZYRA-402
+Title:       PF-11 - Seekers header chat icon removed
+Date:        2026-11-28
+Decision:    Founder, 28 Nov (comment): "remove this or remove the text at bottom saysin adams gurdian circle cos we dont need both". Header icon removed; the per-card "<Seeker>'s Guardian Circle" row stays.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     GUARDIAN_TABS V9 correction; masters g10, g10b; phone batch 2.
+
+------------------------------------------------------------
+
+DR-ZYRA-403
+Title:       PF-12 - Main Guardian always sees past Journey summaries
+Date:        2026-11-28
+Decision:    Founder, 28 Nov 23:20 Riyadh: "yeh but they should still have the pill and main gurdian should cos main gurdian cant be blocked". Every Guardian has the Past pill; the Main Guardian always sees Past ("Always shared", no switch); other Guardians see an empty state until the Seeker shares. Supersedes DR-ZYRA-233 for the Main Guardian only.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     GUARDIAN_CIRCLE V4, GUARDIAN_CARD V13, HELP_SUPPORT_PAGE V1, HELP_FAQ V1, WHAT_GUARDIANS_CAN_DO V2, GUARDIAN_TABS V9 corrections; phone batch 2; server need -> OA-ZYRA-415.
+
+------------------------------------------------------------
+
+DR-ZYRA-404
+Title:       PF-13 - Past tab on Guardian Journey requests
+Date:        2026-11-28
+Decision:    Founder, 28 Nov (comment): "likewise should they have past here also to see seekers past". Tabs Received · Sent · Past; the Seeker's past requests are read-only.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     GUARDIAN_TABS V9 correction; masters g02, g03, g03b; phone batch 2; server need -> OA-ZYRA-415.
+
+------------------------------------------------------------
+
+DR-ZYRA-405
+Title:       PF-14 - Journey requests chooser names the Seeker
+Date:        2026-11-28
+Decision:    Founder, 28 Nov (comment): "i dont think we should have all seekers i think it should be names". Pill shows the Seeker (only Seekers you are Main Guardian for; no arrow when there is one).
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     GUARDIAN_TABS V9 correction; phone batch 2.
+
+------------------------------------------------------------
+
+DR-ZYRA-406
+Title:       PF-15 - Ended Journeys moved to a Guardian My ZYRA tile
+Date:        2026-11-28
+Decision:    Founder, 28 Nov (comment): "and ended journies should be here it should be in dashbaord" (read by the ZYRA chat as: should not be here). Ended Journeys leaves the Guardian Journeys page and becomes a fifth My ZYRA tile.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     MY_ZYRA V6 and GUARDIAN_TABS V9 corrections; phone batch 2. The reading of his words should be confirmed when he sees batch 2 on the phone.
+
+------------------------------------------------------------
+
+DR-ZYRA-407
+Title:       PF-16 - "Video · no sound" badge removed
+Date:        2026-11-28
+Decision:    Founder, 28 Nov (comment): "we dont need this". Removed everywhere, including "No sound" on the trim preview.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     PROFILE_VIDEO V4 correction; phone batch 2.
+
+------------------------------------------------------------
+
+DR-ZYRA-408
+Title:       PF-17 - every solid gold button becomes the default ivory outline button
+Date:        2026-11-28
+Decision:    Founder, 28 Nov (comment): "some button are gold but this should be defult colour so check wholee app and change any gold to this style", then (clickable) "All buttons outline".
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     APP_COLOURS V9 correction; phone batch 2.
+
+------------------------------------------------------------
+
+DR-ZYRA-409
+Title:       PF-18 to PF-20 - ONE pill centred under the name; Seeker chooser shows the name only; Network Main Guardian row text removed
+Date:        2026-11-28
+Decision:    Founder, 28 Nov 23:37-23:46 Riyadh (prototype comments; the ZYRA chat note gives his meaning, not his exact words): the ONE pill beside the name pushed it off centre - now centred below the name everywhere; the chooser pill shows just the Seeker's name, bigger; "Answers when you Connect with Guardian" removed from the Network Main Guardian row.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov).
+Related:     PROFILES_DETAILS_CARD V5 and GUARDIAN_TABS V9 corrections; prototype V400-V402; phone batch 2. Exact words to be quoted by the ZYRA chat when batch 2 is sent.
+
+------------------------------------------------------------
+
+DR-ZYRA-410
+Title:       PF-21 - Journey tab: four designs (B, G, I, E) to try in the Founder preview
+Date:        2026-11-29
+Decision:    Founder, 29 Nov 00:20-00:35 Riyadh: "i feel this page is outdated ... take inpiration from profiles pagr", "for a b and c i said i dont want the big photo which takes up whole card ...", then "i want you to add b- g , i and e for codex and i gotta decide on the app also d and f are full photos so u gotta change them and show me 2 more option for a 1 page options theme". B (default) · G · I · E behind a Founder preview switch; he chooses on the phone. J and K are prototype-only options waiting for his view.
+Status:      DECIDED - filed by Fable 29 Nov (04:15 review of 28 Nov). SUPERSEDED 1 Dec by DR-ZYRA-411 (B only).
+Related:     JOURNEY_TAB V3 correction + LOCK_RECORD; masters OPTIONS_2026-11-29; prototype V405; queue line 154 (FAILED, approval timeout) -> line 155; Q247 ANSWERED (ZYRA chat).
+
+
+------------------------------------------------------------
+
+DR-ZYRA-411
+Title:       PF-21 final - Journey tab cards = design B (Profiles card) only
+Date:        2026-12-01
+Decision:    Founder, 1 Dec ~03:10 Riyadh (ZYRA Claude chat): "ydh add j and k also" then "but im thinking just lock in b - profiel cards instead please". Final: B · Profiles card is the Journey tab design. J and K are not added; G, I, E and the Founder preview switch between designs are dropped.
+Status:      DECIDED - filed by Fable 1 Dec 00:20 UK (Founder asked: "Fable's note is in today's ZYRA chat note"). Supersedes the four-design trial in DR-ZYRA-410.
+Related:     JOURNEY_TAB V3 "Correction 1 Dec" + LOCK_RECORD; masters j02-j05, j07 re-rendered as B (old + OPTIONS in ARCHIVE/MASTERS_2026-12-01_PF21); prototype V406; queue line 155 (WAITING) brief scope note: B only; chat note 2026-12-01_ZYRA_CHAT_NOTE.md.
+------------------------------------------------------------
+
+DR-ZYRA-412
+Title:       Phone review batch 2 sent to Codex (PF-8 to PF-20)
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 03:18 Riyadh (ZYRA Claude chat): "send". Batch 2 = queue line 156 (FIX_BRIEF_2026-12-01_PHONE_BATCH_2.md), PF-8 to PF-20, built in the Founder preview (Live: no); the server parts stay out (line 153, OA-ZYRA-415).
+Status:      DECIDED - filed by Fable 1 Dec (04:15 review of 29-30 Nov and the 1 Dec night session).
+Related:     Closes the first half of OA-ZYRA-414. Q249 (ZYRA chat, 1 Dec 03:40 Riyadh) refreshed masters and settled Ended Journeys rows and disabled buttons from the LOCKed specs - a design-chat answer, not a Founder decision. Chat note 2026-12-01_ZYRA_CHAT_NOTE.md.
+------------------------------------------------------------
+
+DR-ZYRA-413
+Title:       PF-22 - Guardian Circle ••• sheet redesigned: design B · Group + buttons
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 03:35-03:50 Riyadh (prototype comments and chat): "lets redeisgn this", then on the redesigned sheet "lets redesign this" again, "show me them", and the clickable answer "B · Group + buttons". A and C and the V409 sheet are dropped.
+Status:      DECIDED - filed by Fable 1 Dec (04:15 review of 29-30 Nov and the 1 Dec night session).
+Related:     GUARDIAN_CIRCLE V4 "PF-22 final" correction + LOCK_RECORD; masters gc02, gc08, gc12; prototype V414; batch 3 (line 157). Q250: Guardian initials white on their gradient.
+------------------------------------------------------------
+
+DR-ZYRA-414
+Title:       PF-23 - Guardian Journeys cards take the Seeker Journey card (design B)
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 03:40 Riyadh (prototype comment on Guardian Journeys): "this gotta take insperation from seekers on journey page". Same card as Seeker Journey B: photo, names, stage and bar, tiles WITH / LOCATION / YOU / NEXT STEP, Open Journey.
+Status:      DECIDED - filed by Fable 1 Dec (04:15 review of 29-30 Nov and the 1 Dec night session).
+Related:     GUARDIAN_TABS V9 correction + LOCK_RECORD; masters GUARDIAN_TABS/MASTERS/PENDING_BATCH_3 (g09, g09b, g09c); prototype V410; batch 3 (line 157, NEEDS line 156 BUILT).
+------------------------------------------------------------
+
+DR-ZYRA-415
+Title:       PF-24 - Seeker's Guardian card ••• sheet in the same style as the Circle sheet B
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 03:52 Riyadh (prototype comment): "redeisng this also". Avatar, name, role and relation, ivory card with Remove as / Make Main Guardian, Remove <name> in red, Cancel.
+Status:      DECIDED - filed by Fable 1 Dec (04:15 review of 29-30 Nov and the 1 Dec night session).
+Related:     GUARDIAN_CARD V13 correction + LOCK_RECORD; masters k23, k24; prototype V415; batch 3 (line 157).
+------------------------------------------------------------
+
+DR-ZYRA-416
+Title:       Phone review batch 3 queued (PF-22 to PF-24 + short-screen layout) for the next app update
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 03:55 Riyadh: "ok so i want codex to get ready for next app update". Queue line 157 (FIX_BRIEF_2026-12-01_PHONE_BATCH_3.md), after line 156; it ends with the phone update so 155, 156 and 157 arrive together.
+Status:      DECIDED - filed by Fable 1 Dec (04:15 review of 29-30 Nov and the 1 Dec night session).
+Related:     The short-screen layout (photo beside the name when the photo area is too short) was the ZYRA chat's fix while showing iPhone Duo; it is kept for small iPhones (chat note 03:45 Riyadh). Its spec and 375 x 667 masters are OA-ZYRA-418.
+------------------------------------------------------------
+
+DR-ZYRA-417
+Title:       iPhone Duo - screen switch tried in the prototype, then the Duo work PAUSED
+Date:        2026-12-01
+Decision:    Founder, 1 Dec ~03:50 Riyadh (chat note times): "im thinking of making my app iphone duo certifed", clickable "Screen switch (Recommended)"; then, later the same night (chat note row "03:45 Riyadh"): "lets also pause for iphone duo for now so we can get app more ready". The Duo switch is hidden in the prototype (code kept); no spec, brief or queue line for Duo.
+Status:      DECIDED - filed by Fable 1 Dec (04:15 review of 29-30 Nov and the 1 Dec night session).
+Related:     OA-ZYRA-417 (DEFERRED): Flutter / iOS 27.1 SDK and Duo screenshot check before any Duo work or App Store submission. Facts in the chat note are the ZYRA chat's web reading, not checked by Fable.
+------------------------------------------------------------
+
+DR-ZYRA-418
+Title:       "A few words about you" text length stays 300 characters
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (BLACK UMBRELLA GROUP Claude chat, clickable): "Keep 300 (Recommended)". The LOCKed sign-up limit (SIGN_UP spec 3.8d, Founder 18 Nov) stands: 300 characters, as the Founder preview already does. Nothing changes in the spec or the app.
+Status:      DECIDED - filed by Fable 1 Dec. History: Fable first asked with wrong figures ("400 at sign-up, 1,000 in the Journey page") and he answered "400 everywhere"; the facts were 300 in the LOCKed sign-up and the preview, 400 only in the old app (`JourneyBio.characterLimit`), 1,000 a sample constant nothing reads. Asked again with the right figures; this is his answer.
+Related:     ZYRA deep review 1 Dec (difference X7, corrected). Lesson F72 (Fable: check a figure in the planned app and its LOCKed spec before asking the Founder to choose). Queue line 159 removes the unused 1,000 constant; the old app's 400 goes with the old app (OA-ZYRA-316).
+------------------------------------------------------------
+
+DR-ZYRA-419
+Title:       Seeker One profiles are always shown more than Seeker Basic - 4 for every 1 among similar matches, Profiles and Network
+Date:        2026-12-01
+Decision:    Founder, 1 Dec. ZYRA Claude chat 11:48 Riyadh: "we also need something where seeker one profiles are shown more to people - so maybe you gotta get fabel to work this out wether its 5x or 10x more then a seeker basic but they gotta be queded first". BLACK UMBRELLA GROUP Claude chat, after Fable showed four ordering rules with figures: "not in a boost way but when i used muzz and i pay i get more interatctions meaning clearly they are showing my profile more then when im free i want that to be the same. i dont want equal viewership i need seeker ones to always show more on other users profiles then seeker basic esspecially if the numbers grow"; clickable "Same rule in Network (Recommended)" and "4 One for every 1 Basic". Rule: profiles stay ordered by compatibility band (overall score 75 % or more · 50-74 % · under 50 %); inside a band Seeker One profiles come before Seeker Basic, 4 Seeker One for every 1 Seeker Basic while both remain, each group by highest compatibility; a lower band is never shown above a higher one. Same rule in Guardian Network. It is part of Seeker One, not a boost that is bought, and no figure ("x times more") is promised in the app.
+Status:      DECIDED - filed by Fable 1 Dec. Amends DR-ZYRA-345 item 4 in part: "boost / featured NO" now means only a boost or featured place that is bought.
+Related:     Fable's figures (sample of 25 shown, 15 % of members on Seeker One): Seeker One is shown about 2 times more than Basic in an area of 60 people, 3.5 times at 400, about 22 times at 2,000 or more; Basic keeps 5 of every 25 showings in a busy area; the viewer loses about 2 points of match quality at most. Blueprint Browse rules V4 §2 and Membership rules V4 §6. Not built: server work after DESIGN COMPLETE (OA-ZYRA-421). For the ZYRA Claude chat: a Seeker One upgrade-page row and a Help answer, for the Founder to LOCK (UPGRADE_PAGES section 7 still lists boost as rejected - restate it there). The mix is reviewed about 3 months after launch.
+------------------------------------------------------------
+
+DR-ZYRA-420
+Title:       Larger text - ZYRA follows the phone's text-size setting up to the top of the normal slider, then stops
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (BLACK UMBRELLA GROUP Claude chat, clickable), asked "Should ZYRA's text grow when someone sets their iPhone to larger text?": "A · Yes, up to the normal top (Recommended)". Text grows with the phone's setting up to the largest normal iPhone text size (about 1.35 times the designed size; 23/17) and stays at that size for the extra-large accessibility sizes. The 8 text sizes of the 1 Dec text rule (DV-17) are the sizes at the normal setting. Not chosen: following it all the way (about 3 times; every page would have to scroll and be re-checked) and ignoring the phone.
+Status:      DECIDED - filed by Fable 1 Dec (asked for by the ZYRA Claude chat after DV-17, chat note 1 Dec 21:12 UTC).
+Related:     Keeps the LOCK 14 rule "never shrink against the member's larger-text setting" (APP_COLOURS spec, Label fit) and its test scope (text scale 1.0 and 1.3); adds one upper limit. Today the app follows the phone with no limit and is checked only to 1.3. To build: one app-wide limit and a check at the limit - in the design-review phone batch (OA-ZYRA-422). APP_COLOURS gets the limit in its next version.
+------------------------------------------------------------
+
+DR-ZYRA-421
+Title:       Design review 1 Dec - the obvious fixes (DV-2, 6, 7, 9, 10, 15, 16, 18, 19, 20, 21)
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 21:15-21:17 Riyadh (ZYRA Claude chat): "do a deep review and tell me if you think any page is not similar with how app looks or if 2 simialr pages are completly different"; "this includes buttons or anythiung"; then clicked "Fix the 16, show me the 5". One main button 52 high / 14 text, in-card button 46 / 13 (DV-2); Guardian Ended Journeys keeps the bottom nav (DV-6); "No Journey yet" in the dashed Free place card (DV-7); error pages use the normal main button (DV-9); section labels grey, gold only for a person's status line (DV-10); every page title 28 (DV-15) at the same height (DV-16); card corners 26 / 22 / 20 / 16 (DV-18); side spacing 20 (DV-19); app font on every button (DV-20); Phone access small grey line under the title (DV-21).
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-422
+Title:       DV-1 - a short Profile page opens as a sheet; a full page stretches its cards (option D)
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 21:49 Riyadh (ZYRA Claude chat): "yeh i approve d for dv1". A Profile page whose content needs two-thirds of the screen or less opens as a sheet over the page behind it, only as tall as its content; a longer page stays a full page and its cards stretch to the bottom. Result pages and the two gift pages stay full pages. Closes DV-11 too.
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-423
+Title:       DV-3 - the Seeker's Guardian tab and the Guardian's Seekers tab use one design (option A)
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 22:35 Riyadh (ZYRA Claude chat): "lets lock option a". One card design on both pages; Guardian Circle opens from a chat icon in the header on both pages (unread badge); no Circle row in the card. Replaces LOCK 19 V6 (quiet list) and the 28 Nov PF-11 rule "Seekers tab: header + only, the card row is the one way in".
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-424
+Title:       DV-4 - no arrows between cards; tappable dots and one plain main button (option 2)
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 22:45 Riyadh (ZYRA Claude chat): "lets go with option 2". Applies to Filters, What Guardians can do and the Compatibility score reader; replaces the LOCK 10 V7 bottom bar and the "1 / 2" pager.
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-425
+Title:       DV-5 - one tab style everywhere (option 1)
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 22:53 Riyadh (ZYRA Claude chat): "optoin 1". Every row of tabs looks like the Requests tabs: 42 high, text 13, soft shadow; ivory with a gold edge when chosen, grey when not; long rows scroll sideways.
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-426
+Title:       DV-8 - confirm sheets end with one main button and a quiet text link (option 1)
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 22:59 Riyadh (ZYRA Claude chat): "yeh option 1". Red outline when the action removes something. Menu sheets (lists of actions) are not changed.
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-427
+Title:       DV-12 - sign-up: the question at the top of every step (option 1)
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat), clicked "Option 1 · question at the top". Welcome to ZYRA: one main button + "Look around first" link; Can't sign in uses the sign-up header and card; Welcome back matches You're all set; "Do this later" under the main button.
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-428
+Title:       DV-13 - Partner preferences rows inside one card; the amber Quick check removed
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat), clicked "1 · Rows in one card" and "Remove it". Retires the PARTNER_PREFERENCES V1-V2 legacy-amber Quick check and V5 "result needs a check" (QUESTIONS 105, 115) in the app. Pre-launch: no member has legacy answers.
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-429
+Title:       DV-14 - My ZYRA: Seeker tiles two per row like the Guardian; greeting under the title on both sides
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat), clicked "2 · Two rows, bigger tiles" and "Add it".
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-430
+Title:       DV-17 - the text rule: eight sizes, each text sized by its job
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat): "not closest to today - we need a set standing text sizing depending on whatever… do a deep review on this and find a solution", then clicked "Lock it". Title 28 · Big line 24 · Small title 20 · Sub-heading and typing 16 · Main text 14 · Helper 13 · Detail 12 · Label 11 (CAPS, 1 pt letter gap); titles and big lines light. Larger text: DR-ZYRA-420.
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-431
+Title:       DV-22 to DV-24 - one Edit profile (the 23 Nov version); Guardians have no Edit profile
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat), clicked "1 · One Edit profile" and "No, nothing to edit"; then, when Fable showed that the prototype's new YOUR ANSWERS rows (About you 20, Lifestyle 46, Marriage preferences 38, Hard requirements) bring back sections the 23 Nov LOCK 45 removed, he chose in the BLACK UMBRELLA GROUP Claude chat: "Keep 23 Nov version (Recommended)". So: one Edit profile page as EDIT_PROFILE (23 Nov sections), no YOUR ANSWERS section, the second "Edit profile" (LOCK 22 V4 your-answers page) retired, the Filters link opens Partner preferences, gender reads Male / Female (DV-23), Guardians have no Edit profile (DV-24).
+Status:      DECIDED - filed by Fable 1 Dec (design review hand-off; Founder chose "Hand off to Fable").
+Related:     ZYRA Claude chat note 2026-12-01 (18:26-21:20 UTC); design spec DESIGN_RULES V1 (DOC-ZYRA-0562); prototype V473; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-432
+Title:       An Unlock used before the Compatibility stage stays private; both Seekers still tap Reveal
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat): "assuming both alraedy did what do you think - should we reavale straight away but i feel that might expose they both did ... or maybe do a deliberate 4 hour pause", then clicked "Private, everyone taps Reveal (Recommended)". An earlier Unlock lets that person see the score and areas at once, never counts as their choice to reveal, and is never shown to the other Seeker; the score appears for both only when both tap Reveal compatibility. Rejected: reveal at once when both unlocked; a fixed 4-hour pause.
+Status:      DECIDED - filed by Fable 1 Dec (the ZYRA Claude chat recorded these in the specs and lock records but filed no DR row; found during the spec rewrite).
+Related:     JOURNEY_TAB / COMPATIBILITY_TOPICS / REQUESTS_AND_GUARDIANS LOCK_RECORD rows of 1 Dec; folded into the spec texts by Fable 1 Dec (task 3 of the design batch); OA-ZYRA-317 (server).
+------------------------------------------------------------
+
+DR-ZYRA-433
+Title:       Both Seekers must tap Begin Journey; the Journey starts at Salam (PF-25 revised)
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat): "no its begin journeyd does send salam . they bot hhave to clcik begin journey to begin journey.. so maybe its gotta say waiting for x to begin journey then once they begin they start with salam and after that its continue journey". Card button: Begin Journey -> "Waiting for <name> to begin Journey" (disabled) -> Continue Journey once both have begun. Supersedes the one-tap start of DR-ZYRA-172/174 as built; matches BLUEPRINT_2 JOURNEY_RULES V4 section 4.
+Status:      DECIDED - filed by Fable 1 Dec (the ZYRA Claude chat recorded these in the specs and lock records but filed no DR row; found during the spec rewrite).
+Related:     JOURNEY_TAB / COMPATIBILITY_TOPICS / REQUESTS_AND_GUARDIANS LOCK_RECORD rows of 1 Dec; folded into the spec texts by Fable 1 Dec (task 3 of the design batch); OA-ZYRA-317 (server).
+------------------------------------------------------------
+
+DR-ZYRA-434
+Title:       Meet the Guardians stays stage 3; the Main Guardian check is on the card at Begin Journey
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat), clicked "Keep at stage 3, check at Begin (Recommended)". With no Main Guardian the card reads "ACCEPTED · MAIN GUARDIAN NEEDED" with the button Add your Main Guardian; in line with DR-ZYRA-236.
+Status:      DECIDED - filed by Fable 1 Dec (the ZYRA Claude chat recorded these in the specs and lock records but filed no DR row; found during the spec rewrite).
+Related:     JOURNEY_TAB / COMPATIBILITY_TOPICS / REQUESTS_AND_GUARDIANS LOCK_RECORD rows of 1 Dec; folded into the spec texts by Fable 1 Dec (task 3 of the design batch); OA-ZYRA-317 (server).
+------------------------------------------------------------
+
+DR-ZYRA-435
+Title:       The "Choose to begin, together" page is retired; every accept lands on the Journey tab card
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat), clicked "Remove it (Recommended)" after the DR-ZYRA-433 rule. One way to begin: the Begin Journey button on the Journey card. Applies to all four accept cases and the sent side.
+Status:      DECIDED - filed by Fable 1 Dec (the ZYRA Claude chat recorded these in the specs and lock records but filed no DR row; found during the spec rewrite).
+Related:     JOURNEY_TAB / COMPATIBILITY_TOPICS / REQUESTS_AND_GUARDIANS LOCK_RECORD rows of 1 Dec; folded into the spec texts by Fable 1 Dec (task 3 of the design batch); OA-ZYRA-317 (server).
+------------------------------------------------------------
+
+DR-ZYRA-436
+Title:       DV-25 - the surface rule: one value per job for text colour, surfaces, edges, shadows, corners and spacing
+Date:        2026-12-01
+Decision:    Founder, 1 Dec 21:59 UTC (2 Dec 00:59 Riyadh; ZYRA Claude chat, prototype V474 review of all 430 pages), clicked "Lock it". Text colour: Ink #2B2420 · Grey #6E6257 · Gold #845F24 · Red #AC453E · Green #326B4C (plus the logo gold and the Apple button's light text). Surfaces: Card rgba(250,245,236,.85) · Solid #FBF7F0 · Big card #F4EEE4 · Sheet #F7F2EA · Highlight #FFFDF8. Edges: Soft rgba(62,46,30,.06) · Firm rgba(62,46,30,.16) · Soft gold rgba(169,121,46,.35) · Gold rgba(169,121,46,.7). Shadows: Card · Raised · Sheet. Corners 26 · 22 · 20 · 16 · 12 · round. Card side padding 16; gap between cards 12. Retired: greys #857868 and #4F443A, Journey card #F5EEE3, #FFFDF9.
+Status:      DECIDED - filed by Fable 1 Dec from the ZYRA Claude chat note (21:59 UTC entry, "FOR FABLE (OPEN-DV-APP)").
+Related:     Prototype V475 (rule written as a comment at the top of its styles); DESIGN_RULES spec V2; APP_COLOURS spec V11; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-437
+Title:       Advanced (Delete my account) stays a full page, not a sheet
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (BLACK UMBRELLA GROUP Claude chat), asked whether the Advanced page should follow the sheet rule (DR-ZYRA-422) or stay a full page because deleting an account is serious; clicked "Full page (Recommended)". An exception to the short-page rule.
+Status:      DECIDED - filed by Fable 1 Dec.
+Related:     ZYRA Claude chat note 2026-12-01 (V476 entry, point c; Fable 22:05 entry, point b); DESIGN_RULES spec; GUARDIAN_SEEKERS spec; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-438
+Title:       The Guardian's Seeker page (from ••• on the Seekers tab) has no Guardian Circle row
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (BLACK UMBRELLA GROUP Claude chat), clicked "Remove it (Recommended)". The header chat icon is the one way into the Guardian Circle on both tabs (DR-ZYRA-423).
+Status:      DECIDED - filed by Fable 1 Dec.
+Related:     ZYRA Claude chat note 2026-12-01 (V476 entry, point c; Fable 22:05 entry, point b); DESIGN_RULES spec; GUARDIAN_SEEKERS spec; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-439
+Title:       Seeker Basic "requests are full" sheet: See sent requests, with the upgrade as a small gold link
+Date:        2026-12-02
+Decision:    Founder, 2 Dec (ZYRA Claude chat, clickable "Upgrade as a small link"). One main button See sent requests; a small gold link in the text "Seeker One lets 20 wait ›" opens Seeker One; then Not now. Answers QUESTIONS 257 (5).
+Status:      DECIDED - filed by the 04:15 review (Fable role) 2 Dec from the ZYRA Claude chat note.
+Related:     ZYRA Claude chat note 2026-12-01 (22:32 UTC entry, decision (a)); master dr13b_sheet__requests_full_basic; DESIGN_RULES §8, LIMITS V1; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-440
+Title:       Guardian card and Add card have no gold edge and no dashed edge (13 Nov decision stands)
+Date:        2026-12-02
+Decision:    Founder, 2 Dec (ZYRA Claude chat, clickable "No edges, as 13 Nov"). The 13 Nov one-card-colour decision ("Same colour, no gold edge") stands: the Main Guardian card and the Add card have no gold or dashed edge; the + circle keeps its gold outline. GUARDIAN_CARD V15 and DESIGN_RULES §9 to be corrected in new spec versions.
+Status:      DECIDED - filed by the 04:15 review (Fable role) 2 Dec from the ZYRA Claude chat note.
+Related:     ZYRA Claude chat note 2026-12-01 (22:32 UTC entry, decision (b)); QUESTIONS 258; queue line 114; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-441
+Title:       Gold small caps only for status lines, membership tags and where-you-are captions; every other caps label grey
+Date:        2026-12-02
+Decision:    Founder, 2 Dec (ZYRA Claude chat, clickable "Keep them gold"). Gold small caps only for a person's status line (YOUR MAIN GUARDIAN ...), membership tags (ONE, SEEKER ONE, GUARDIAN BASIC ...) and where-you-are captions (STAGE n OF 8, QUESTION n OF N, OPENED TOGETHER · n OF N, tour PAGE n OF 5); the ✓ CHOSEN mark is a selected state, not a label; every other caps label is Grey #6E6257.
+Status:      DECIDED - filed by the 04:15 review (Fable role) 2 Dec from the ZYRA Claude chat note.
+Related:     ZYRA Claude chat note 2026-12-01 (22:32 UTC entry, decision (c)); QUESTIONS 255; prototype V479; DESIGN_RULES §5; OA-ZYRA-422.
+------------------------------------------------------------
+
+DR-ZYRA-442
+Title:       Seeker Journey stages 5 and 6: answers have the same 400-character limit as stage 4
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat, clickable answer; exact words not recorded in the note): stages 5 and 6 answers have the same 400-character limit as stage 4. The app has the limit for stage 4 only - needs a ZYRA queue line (OA-ZYRA-423).
+Status:      DECIDED - filed by the 04:15 review (Fable role) 2 Dec from the ZYRA Claude chat note.
+Related:     ZYRA Claude chat note 2026-12-01 (22:16 UTC entry, decision 1); prototype V478; OA-ZYRA-423.
+------------------------------------------------------------
+
+DR-ZYRA-443
+Title:       Stage 7 Family Compatibility: all answers sealed until all four people have finished
+Date:        2026-12-01
+Decision:    Founder, 1 Dec (ZYRA Claude chat, clickable answer; exact words not recorded in the note): all stage 7 answers stay sealed until both Seekers and both Main Guardians have finished; then all four see both exchanges together.
+Status:      DECIDED - filed by the 04:15 review (Fable role) 2 Dec from the ZYRA Claude chat note.
+Related:     ZYRA Claude chat note 2026-12-01 (22:16 UTC entry, decision 2); prototype V478; OA-ZYRA-423.
+------------------------------------------------------------
+
+DR-ZYRA-444
+Title:       Stage 8 Open Conversation shows an always-visible line naming who can read it
+Date:        2026-12-02
+Decision:    Founder, 2 Dec (ZYRA Claude chat, clickable "Always-visible line"). The chat shows a fixed line at the top, e.g. "Hassan and Y. Khan can read this conversation" (both Main Guardians, MESSAGING_RULES §2). Open for later: how the line names included Additional Guardians.
+Status:      DECIDED - filed by the 04:15 review (Fable role) 2 Dec from the ZYRA Claude chat note.
+Related:     ZYRA Claude chat note 2026-12-01 (22:39 UTC entry); prototype V480; OA-ZYRA-423.
+------------------------------------------------------------
+
+DR-ZYRA-445
+Title:       The unread-messages marker stays gold; OVERALL COMPATIBILITY and the Filters current-choice captions are grey
+Date:        2026-12-02
+Decision:    Founder, 2 Dec (ZYRA Claude chat, clickable "Unread gold, other two grey (Recommended)"), settling two different answers given to QUESTIONS 255-258. UNREAD MESSAGES (the Guardian Circle unread marker) stays gold: it is an attention signal, like the gold unread badge, and is the one named addition to the gold list of DR-ZYRA-441. OVERALL COMPATIBILITY and ANY AGE (18+) with its Filters siblings (ANY NATIONALITY, ANY ETHNICITY, n CHOSEN, the country and distance captions) are Grey #6E6257, as DR-ZYRA-441.
+Status:      DECIDED - filed by Fable 2 Dec from the ZYRA Claude chat note (08:36 UK row).
+Related:     DR-ZYRA-441; QUESTIONS 255 (2), (3) and 257 (4); COMPATIBILITY_TOPICS V6, FILTERS V10, DESIGN_RULES V4 section 5; prototype V482; master dr09; queue line 187.
+------------------------------------------------------------
+
+DR-ZYRA-446
+Title:       Journey options (•••) open each item at its stage: Compatibility score after stage 2, Journey Bio after stage 2b
+Date:        2026-12-02
+Decision:    Founder, 2 Dec (artifact comment on the main page, his words): "WHEN IM ON STAGE 8 AND CLICK 3 DOTS THE BIO
+             AREA IS STILL LOCKED ADNC OAPTINBILITY BUT THEY SHOULD UNLOCK AND THERE RESPECTED STAGES". On the Journey
+             options page (•••) the Compatibility score opens once stage 2 is reached and the Journey Bio once stage 2b is
+             reached; both open the real page for that person. View Profile and Report from inside a Journey act on that
+             person.
+Status:      DECIDED - filed by the 04:15 review (Fable role) 3 Dec from the chat note 2 Dec (23:50 Saudi / 20:50 UK row).
+             Prototype only so far; the app follows through OA-ZYRA-425.
+Related:     Prototype V501 (main page 1796244535-f35a); OA-ZYRA-425.
+------------------------------------------------------------
+
+DR-ZYRA-447
+Title:       LOCK 53 - inside the Journey, Seeker and Guardian, goes to Codex on the Founder's GO, with a phone update
+Date:        2026-12-03
+Decision:    Founder, 3 Dec 23:00 Riyadh (BLACK UMBRELLA GROUP Claude chat): "id say get codex ready to give me a app
+             update please with all these build", then clicked "Lock both now (Recommended)" and "When I type GO". The
+             Seeker's eight-stage Journey scene (1-2 Dec working design) and the Guardian's view of it (3 Dec) are locked
+             as JOURNEY_INSIDE spec V1 with masters sj01-sj26 and gj01-gj25 from prototype V518. Queue lines 188 (Seeker),
+             189 (Guardian) and 190 (phone update with lines 185-189), all Founder present / daytime GO. Built in the
+             preview app on sample data; server work stays parked until DESIGN COMPLETE. Choices in the Guardian side
+             the Founder accepted with the lock: any Guardian who can view may send Salam back at Meet the Guardians;
+             Guardians see the compatibility score and the other person's Journey Bio; the stage 4 Family Review inside
+             the Journey is the same decision as the My ZYRA item.
+Status:      DECIDED - filed by the BLACK UMBRELLA GROUP Claude chat 3 Dec.
+Related:     JOURNEY_INSIDE spec V1 (DOC-ZYRA-0586), LOCK record DOC-ZYRA-0587, briefs DOC-ZYRA-0588/0589/0590;
+             DR-ZYRA-433 to 436, 444, 446.
+------------------------------------------------------------
+
+DR-ZYRA-448
+Title:       LOCK 54 - languages: follow the phone, many languages, right-to-left, free on-phone Translate
+Date:        2026-12-04
+Decision:    Founder, 4 Dec (BLACK UMBRELLA GROUP Claude chat, in Saudi Arabia): travelling must not change the
+             app's language; it follows the phone's language ("Phone's language (Recommended)"), with as many
+             languages as possible, a Translate button on messages, no monthly cost ("is ther eno google or 3rd party
+             one time offer"), option 3 = free on-phone translation with a one-time download message, numbers follow
+             the phone. Then "lets lock it in please" (11:06 Riyadh). Locked as LANGUAGES spec V1 with masters
+             lg01-lg09 from prototype V521. Queue line 191 (Founder present / his GO), and the phone update line 190
+             now needs line 191. Package installs are asked first.
+Status:      DECIDED - filed by the BLACK UMBRELLA GROUP Claude chat 4 Dec.
+Related:     LANGUAGES spec V1 (DOC-ZYRA-0591), LOCK record DOC-ZYRA-0592, brief DOC-ZYRA-0593; DR-ZYRA-447.
+------------------------------------------------------------
+
+TOTAL REGISTERED (this file): DR-001 through DR-ZYRA-448,
   Historical Identifiers, permanent
-NEXT IDENTIFIER: DR-ZYRA-363 (Enterprise format, active
+NEXT IDENTIFIER: DR-ZYRA-449 (Enterprise format, active
   2026-07-12 — continues this sequence, does not reset;
   sequential identifiers are global and never reset per AIOS
   Package Specification Standard Part 5. See BLACK UMBRELLA

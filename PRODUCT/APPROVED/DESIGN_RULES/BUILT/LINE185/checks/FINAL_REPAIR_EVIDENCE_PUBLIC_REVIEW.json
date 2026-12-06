@@ -1,0 +1,467 @@
+{
+  "oa": "OA-ZYRA-422",
+  "checked_at": "2026-12-02T02:51:59.310664+00:00",
+  "files_scanned": 63,
+  "fable_exit": 1,
+  "hits_total": 90,
+  "text_hits": 10,
+  "binary_hits": 80,
+  "classification": {
+    "text": "Existing protected test names describing public app offers/legal links; no business document or new member wording.",
+    "binary": "Two offline sample PNG captures, no textual/EXIF metadata chunks; compressed-byte UTF-8 coincidences. Source and image hashes recorded in STORE_FIX_EVIDENCE.json."
+  },
+  "secret_directory_findings": 0,
+  "unresolved": [],
+  "hits": [
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/CI_REPAIR_focused23.log",
+      "line": 187,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/CI_REPAIR_focused23.log",
+      "line": 188,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 1846,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2044,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2045,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2046,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2047,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2048,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2741,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2742,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 211,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 897,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 907,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 1220,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 1274,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 1368,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 1710,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 2035,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 2186,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 2342,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 2453,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 2636,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 3191,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 3312,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 3390,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 3537,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 4569,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 4835,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 4836,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 4908,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 5510,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 5781,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 5882,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 6508,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 6665,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 6796,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 6963,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 7032,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 7051,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 7219,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 7243,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 7416,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 7513,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 7609,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 7712,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8092,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8123,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8139,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8210,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8369,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8372,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8385,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8451,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8610,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8678,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8694,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 8798,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 9303,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 9313,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 9425,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 9701,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 9841,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 9961,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_cap.png",
+      "line": 10347,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 149,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 292,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 694,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 767,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 1268,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 2031,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 2072,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 2164,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 3015,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 3059,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 3124,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 3235,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 3256,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 3661,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 3885,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 3898,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 4586,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 5023,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 5299,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 5647,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 6205,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 6425,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 6939,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 7130,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 7483,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/store_fix/375_normal.png",
+      "line": 8891,
+      "kind": "money"
+    }
+  ]
+}

@@ -1,6 +1,5 @@
 {
   "oa": "OA-ZYRA-422",
-  "candidate_ci": "NOT RUN; candidate2exactMacreferencechecksFAIL underQ260 and wasnotactivated.",
   "active_at_archive": "ActiveSOURCE/README equals6112b675; held7filesoutsideactivepackageinputs.",
   "base": {
     "commit": "6112b675749841cdd8086c6ed3a6403be60515a7",
@@ -170,5 +169,250 @@
     ]
   },
   "latest_other_queue_head_observed": "dfee63217106f926e6f99cb70adbf6bd892e6fc0",
-  "scope": "OtherqueueSource/testing workbelongsitsowner; thislinechangesnoactiveappcode."
+  "scope": "Current gate is the exact repaired source selector plus3 Flutter shards. Initial active-source, baseline and held-archive runs are historical; report-only audit jobs are recorded separately.",
+  "historical_candidate_ci": "NOT RUN; candidate2exactMacreferencechecksFAIL underQ260 and wasnotactivated.",
+  "current_source_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "current": {
+    "observed_at_utc": "2026-12-02T03:04:56.582342+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "completed",
+    "workflow_conclusion": "success",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "required_all_passed": true,
+    "required_all_completed": true,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 20
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  "historical_park_scope": "OtherqueueSource/testing workbelongsitsowner; thislinechangesnoactiveappcode.",
+  "initial_active_source_failure": {
+    "headSha": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+    "run_id": 46792888423,
+    "required_result": "FAILURE",
+    "required_run_failure_count": 1,
+    "selector": "PASS",
+    "shards": [
+      {
+        "shard": 0,
+        "passed": 2840,
+        "existing_skips": 34,
+        "failed": 5,
+        "evidence": "build/line185/ACTIVATION_CI_REQUIRED_SHARD0_FAILURES.json"
+      },
+      {
+        "shard": 1,
+        "passed": 2783,
+        "existing_skips": 134,
+        "failed": 5,
+        "evidence": "build/line185/ACTIVATION_CI_REQUIRED_SHARD1_FAILURES.json"
+      },
+      {
+        "shard": 2,
+        "passed": 2702,
+        "existing_skips": 83,
+        "failed": 3,
+        "evidence": "build/line185/ACTIVATION_CI_REQUIRED_SHARD2_FAILURES.json"
+      }
+    ],
+    "totals": {
+      "passed": 8325,
+      "existing_skips": 251,
+      "failed": 13
+    },
+    "report_only_audit": "No failureobservedat02:30:55UTC snapshot; workflowmaystillrun. Do notconflateitwithrequired13failurecases.",
+    "monitoring_stopped_at_parent_instruction": true,
+    "no_run_mutations": true
+  },
+  "initial_active_source_run": {
+    "observed_at_utc": "2026-12-02T02:30:55.708183+00:00",
+    "headSha": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+    "run_id": 46792888423,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46792888423",
+    "workflow_status": "completed",
+    "workflow_conclusion": "failure",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143159532064,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143159753230,
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143159751991,
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143159752024,
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ],
+    "required_all_passed": false,
+    "required_failures": [
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143159753230,
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143159751991,
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143159752024,
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ],
+    "report_only_jobs_count": 20,
+    "report_only_status_counts": {
+      "queued": 0,
+      "in_progress": 0,
+      "completed": 20
+    },
+    "report_only_failures": [],
+    "qualification": "Only Select Flutter tests and Flutter checks shard0/1/2 are required here; full text audit and strict union are separate report-only jobs."
+  },
+  "current_required_summary": {
+    "observed_at_utc": "2026-12-02T03:03:34.717870+00:00",
+    "sha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "run_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "required_gate_result": "PASS",
+    "selector": {
+      "job_id": 143173316950,
+      "conclusion": "success",
+      "selected_paths": 576,
+      "mode": "selected",
+      "proof": "REPAIR_CI_SELECTOR_RESULT.json"
+    },
+    "shards": [
+      {
+        "sha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+        "run_id": 46796954074,
+        "shard": 0,
+        "job_id": 143173616819,
+        "job_name": "Flutter checks (shard 0)",
+        "job_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074/job/143173616819",
+        "conclusion": "success",
+        "started_at": "2026-12-02T02:42:14Z",
+        "completed_at": "2026-12-02T02:55:23Z",
+        "pass": 2378,
+        "existing_skip": 34,
+        "fail": 0,
+        "selection_mode": "selected",
+        "selector_path_count": 576,
+        "raw_log": "build/line185/REPAIR_CI_REQUIRED_SHARD0_COMPLETE.log",
+        "raw_log_sha256": "5edc6dda4291e3da30c6a434de8fe732450ecabcd098d58fe9cc2b11c6954d88",
+        "exact_footer_line_number": 3013,
+        "exact_footer": "2026-12-02T02:55:19.8214113Z 10:27 +2378 ~34: All tests passed!"
+      },
+      {
+        "sha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+        "run_id": 46796954074,
+        "shard": 1,
+        "job_id": 143173616834,
+        "job_name": "Flutter checks (shard 1)",
+        "job_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074/job/143173616834",
+        "conclusion": "success",
+        "started_at": "2026-12-02T02:48:05Z",
+        "completed_at": "2026-12-02T03:02:47Z",
+        "pass": 2517,
+        "existing_skip": 134,
+        "fail": 0,
+        "selection_mode": "selected",
+        "selector_path_count": 576,
+        "raw_log": "build/line185/REPAIR_CI_REQUIRED_SHARD1_COMPLETE.log",
+        "raw_log_sha256": "634804b8f4f640347dd2a94636dff6ca1410e946a0c9921887d038c79f3d19ff",
+        "exact_footer_line_number": 3344,
+        "exact_footer": "2026-12-02T03:02:40.8524392Z 10:12 +2517 ~134: All tests passed!"
+      },
+      {
+        "sha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+        "run_id": 46796954074,
+        "shard": 2,
+        "job_id": 143173616895,
+        "job_name": "Flutter checks (shard 2)",
+        "job_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074/job/143173616895",
+        "conclusion": "success",
+        "started_at": "2026-12-02T02:48:07Z",
+        "completed_at": "2026-12-02T03:00:58Z",
+        "pass": 2371,
+        "existing_skip": 83,
+        "fail": 0,
+        "selection_mode": "selected",
+        "selector_path_count": 576,
+        "raw_log": "build/line185/REPAIR_CI_REQUIRED_SHARD2_COMPLETE.log",
+        "raw_log_sha256": "943e86a14c9412fc3fc63bb57c0c2227b084bc5035596fc7548c54bbc3f1470c",
+        "exact_footer_line_number": 3094,
+        "exact_footer": "2026-12-02T03:00:56.1039187Z 09:56 +2371 ~83: All tests passed!"
+      }
+    ],
+    "totals": {
+      "pass": 7266,
+      "existing_skip": 251,
+      "fail": 0
+    },
+    "scope_note": "Required repair selector chose 576 paths; original activation run used full mode. Totals are actual repair logs, not a same-scope before/after comparison.",
+    "failed_full_required_runs_before_this": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only": {
+      "not_required_gate": true,
+      "status_counts": {
+        "completed:success": 20
+      },
+      "failures": [],
+      "all_passed": true
+    },
+    "mutations": "Evidence-only writes under ignored build/line185; no Source/test/git/run mutations.",
+    "final_observed_at_utc": "2026-12-02T03:04:56.582342+00:00",
+    "workflow_status": "completed",
+    "workflow_conclusion": "success"
+  },
+  "current_scope": "Existing selector chose576 paths for repair;7266 PASS/251 existing SKIP/0 FAIL. Initial source run used full scope and is recorded separately. All20 report-only jobs passed."
 }

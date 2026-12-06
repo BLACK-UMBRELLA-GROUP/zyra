@@ -1,0 +1,96 @@
+{
+  "observed_at_utc": "2026-12-02T03:03:34.717870+00:00",
+  "sha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "run_id": 46796954074,
+  "run_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+  "required_gate_result": "PASS",
+  "selector": {
+    "job_id": 143173316950,
+    "conclusion": "success",
+    "selected_paths": 576,
+    "mode": "selected",
+    "proof": "REPAIR_CI_SELECTOR_RESULT.json"
+  },
+  "shards": [
+    {
+      "sha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+      "run_id": 46796954074,
+      "shard": 0,
+      "job_id": 143173616819,
+      "job_name": "Flutter checks (shard 0)",
+      "job_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074/job/143173616819",
+      "conclusion": "success",
+      "started_at": "2026-12-02T02:42:14Z",
+      "completed_at": "2026-12-02T02:55:23Z",
+      "pass": 2378,
+      "existing_skip": 34,
+      "fail": 0,
+      "selection_mode": "selected",
+      "selector_path_count": 576,
+      "raw_log": "build/line185/REPAIR_CI_REQUIRED_SHARD0_COMPLETE.log",
+      "raw_log_sha256": "5edc6dda4291e3da30c6a434de8fe732450ecabcd098d58fe9cc2b11c6954d88",
+      "exact_footer_line_number": 3013,
+      "exact_footer": "2026-12-02T02:55:19.8214113Z 10:27 +2378 ~34: All tests passed!"
+    },
+    {
+      "sha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+      "run_id": 46796954074,
+      "shard": 1,
+      "job_id": 143173616834,
+      "job_name": "Flutter checks (shard 1)",
+      "job_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074/job/143173616834",
+      "conclusion": "success",
+      "started_at": "2026-12-02T02:48:05Z",
+      "completed_at": "2026-12-02T03:02:47Z",
+      "pass": 2517,
+      "existing_skip": 134,
+      "fail": 0,
+      "selection_mode": "selected",
+      "selector_path_count": 576,
+      "raw_log": "build/line185/REPAIR_CI_REQUIRED_SHARD1_COMPLETE.log",
+      "raw_log_sha256": "634804b8f4f640347dd2a94636dff6ca1410e946a0c9921887d038c79f3d19ff",
+      "exact_footer_line_number": 3344,
+      "exact_footer": "2026-12-02T03:02:40.8524392Z 10:12 +2517 ~134: All tests passed!"
+    },
+    {
+      "sha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+      "run_id": 46796954074,
+      "shard": 2,
+      "job_id": 143173616895,
+      "job_name": "Flutter checks (shard 2)",
+      "job_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074/job/143173616895",
+      "conclusion": "success",
+      "started_at": "2026-12-02T02:48:07Z",
+      "completed_at": "2026-12-02T03:00:58Z",
+      "pass": 2371,
+      "existing_skip": 83,
+      "fail": 0,
+      "selection_mode": "selected",
+      "selector_path_count": 576,
+      "raw_log": "build/line185/REPAIR_CI_REQUIRED_SHARD2_COMPLETE.log",
+      "raw_log_sha256": "943e86a14c9412fc3fc63bb57c0c2227b084bc5035596fc7548c54bbc3f1470c",
+      "exact_footer_line_number": 3094,
+      "exact_footer": "2026-12-02T03:00:56.1039187Z 09:56 +2371 ~83: All tests passed!"
+    }
+  ],
+  "totals": {
+    "pass": 7266,
+    "existing_skip": 251,
+    "fail": 0
+  },
+  "scope_note": "Required repair selector chose 576 paths; original activation run used full mode. Totals are actual repair logs, not a same-scope before/after comparison.",
+  "failed_full_required_runs_before_this": 1,
+  "failed_full_required_runs_including_this": 1,
+  "report_only": {
+    "not_required_gate": true,
+    "status_counts": {
+      "completed:success": 20
+    },
+    "failures": [],
+    "all_passed": true
+  },
+  "mutations": "Evidence-only writes under ignored build/line185; no Source/test/git/run mutations.",
+  "final_observed_at_utc": "2026-12-02T03:04:56.582342+00:00",
+  "workflow_status": "completed",
+  "workflow_conclusion": "success"
+}

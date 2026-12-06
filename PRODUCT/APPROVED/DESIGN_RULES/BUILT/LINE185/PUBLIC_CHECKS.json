@@ -1,12 +1,15 @@
 {
   "oa": "OA-ZYRA-422",
   "A": {
-    "status": "Heldcommitcommitted-range0leaks; normalizedevidencedirectory0findings; mandatoryevidencecommitted-rangescanfollowsbeforepush.",
+    "status": "Source committed ranges and evidence directory:0 leaks. Mandatory final committed-range scan is enforced between the evidence commit and push.",
     "format_correction": "8heuristicdetectionswereverifiedfileSHA256values; separatepath/hashrecordsretainallvalueswithnodetectorignore/thresholdchange."
   },
   "B": {
-    "status": "Source/archivefalsepositivesreviewed. Evidenceinitialscan2170hits(2168encodedPNGcoincidences+2publiccode-expressionmentions); no unresolvedprivate material. Finalscanrequiredafterlastmetadataupdates.",
-    "review": "PUBLIC_EVIDENCE_REVIEW.json"
+    "status": "Reviewed public code/test matches and compressed-PNG coincidences;0 unresolved private-material findings.",
+    "review": "PUBLIC_EVIDENCE_REVIEW.json",
+    "current_review": "checks/ACTIVATED_EVIDENCE_PUBLIC_REVIEW.json",
+    "repair_review": "checks/CI_REPAIR_PUBLIC_REVIEW.json;11 Source files,6 inherited matches, no new matched expressions.",
+    "final_review": "checks/FINAL_REPAIR_EVIDENCE_PUBLIC_REVIEW.json:90 reviewed matches,0 unresolved."
   },
   "C": {
     "status": "none"
@@ -16,11 +19,11 @@
   },
   "E": {
     "status": "ok",
-    "reason": "Neutralnewprose; retainedlockedmembercopy."
+    "reason": "New prose uses neutral community wording; locked member copy retained."
   },
   "F": {
-    "status": "noneactive",
-    "reason": "ActiveREADMErestored; candidateREADMEdelta remainsinheldpatch."
+    "status": "ok",
+    "reason": "README behavior paragraph committed in5ca4e8eb remains accurate after scoped measurement/expectation repairs."
   },
   "forbidden_operations": {
     "new_dependencies": 0,

@@ -1,0 +1,940 @@
+[
+  {
+    "observed_at_utc": "2026-12-02T02:42:21.736422+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "queued",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "queued",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "queued",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "in_progress": 19
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:43:51.228623+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "queued",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "queued",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "queued",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "in_progress": 19
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:45:01.945485+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "queued",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "queued",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "queued",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "in_progress": 19
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:46:06.764447+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "queued",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "queued",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "queued",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "in_progress": 19
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:47:00.944396+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "queued",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "queued",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "queued",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "in_progress": 19
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:47:55.457813+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "queued",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "queued",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "queued",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "in_progress": 19
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:48:53.322493+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "in_progress": 15,
+      "completed:success": 4
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:49:52.136019+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 8,
+      "in_progress": 11
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:50:48.044721+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 12,
+      "in_progress": 7
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:51:43.924012+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 14,
+      "in_progress": 5
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:52:51.135911+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 17,
+      "in_progress": 2
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:53:47.378520+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 17,
+      "in_progress": 2
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:54:48.296494+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 18,
+      "in_progress": 1
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:55:43.381665+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 18,
+      "in_progress": 1
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:58:14.657723+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 18,
+      "in_progress": 1
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T02:59:10.356252+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 18,
+      "in_progress": 1
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T03:00:12.474939+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "in_progress",
+        "conclusion": ""
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 18,
+      "in_progress": 1
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T03:01:06.359333+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 18,
+      "in_progress": 1
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T03:01:45.874967+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "in_progress",
+        "conclusion": ""
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "required_all_passed": false,
+    "required_all_completed": false,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 18,
+      "in_progress": 1
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T03:03:10.972025+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "in_progress",
+    "workflow_conclusion": "",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "required_all_passed": true,
+    "required_all_completed": true,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 18,
+      "in_progress": 1
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  },
+  {
+    "observed_at_utc": "2026-12-02T03:04:56.582342+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "completed",
+    "workflow_conclusion": "success",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "required_all_passed": true,
+    "required_all_completed": true,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 20
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+  }
+]

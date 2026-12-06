@@ -40,7 +40,7 @@ once. No card first, no switch to a second page. Seeker and Guardian apps alike.
 |---|---|---|---|
 | `offline` (the phone has no connection) | You're offline. | ZYRA needs an internet connection to open. | wifi **Check Wi-Fi or mobile data** — "Turn it off and on again, or move closer to your router." · refresh **We keep trying** — "ZYRA tries again on its own while this page is open." · help **Still stuck?** — "Contact support and quote the reference below." |
 | `serviceUnavailable` (ZYRA's side not reachable) | ZYRA is taking a moment. | This is on our side, not yours. Your account is safe. | refresh **We keep trying** · lock **Nothing changes while we're away** — "Your profile, Journeys and messages stay as they were." · help **Still stuck?** |
-| `sessionExpired` and `previewAccess` | Please sign in again. | For your security, your session has ended. | lock **Why this happens** — "Sessions end after a long time away or a password change." · help **Can't sign in?** — "Contact support and quote the reference below." Primary **Sign in again** (signs out and opens sign-in); no auto-retry |
+| `sessionExpired` and `previewAccess` | Please sign in again. | For your security, your session has ended. | lock **Why this happens** — "Sessions end after a long time away, or when your Apple or Google sign-in changes." · help **Can't sign in?** — "Contact support and quote the reference below." Primary **Sign in again** (signs out and opens sign-in); no auto-retry |
 | `page` (one screen could not open) | We couldn't open this page. | Something didn't load correctly. | refresh **We keep trying** · help **Still stuck?** (Try again reloads that screen) |
 
 Choosing offline vs server: use the app's existing classification (`zyraErrorKindFor`); show **offline** only when the
@@ -65,3 +65,4 @@ Keeping the server awake (the free Supabase project pauses after about a week un
 | Date | Version | Change |
 |---|---|---|
 | 2026-11-10 | V1 | Founder: "After A · One page + help (Recommended)" (option text "LOCK it") |
+| V1 | 2026-11-23 | Wording correction (ZYRA chat walkthrough): ZYRA has no password (Apple/Google sign-in only) — "or a password change" → "or when your Apple or Google sign-in changes". No design change |

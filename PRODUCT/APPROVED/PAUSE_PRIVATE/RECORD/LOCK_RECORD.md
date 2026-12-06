@@ -1,0 +1,6 @@
+# PAUSE MY PROFILE AND PRIVATE MODE — LOCK RECORD
+| Date | Founder's words | What it locks |
+|---|---|---|
+| 2026-11-23 | Pause "b" (full break); "i want something where they can hide there profile but still find others … like muzz"; Private mode "A · Seeker One only (Recommended)"; "Lock and queue both (Recommended)" | LOCK 44: Pause My Profile (full break) + Private mode (Seeker One); spec V1, masters pp01–pp06 |
+| 2026-11-25 | Q225 clickable answers (Claude chat): (1) "A · Calm card (Recommended)" after seeing A/B/C in the prototype; (2) "THEY CHOOSE TO UNPASUE - ITS LIKE TAKING A BREAK" — prototype V371–V372 | LOCK 44 addendum: paused Profiles card (pp07); no timed pause, PAUSE FOR pills removed (pp01, pp02 re-rendered). Spec correction 25 Nov |
+| 2026-12-01 | Founder (BLACK UMBRELLA GROUP Claude chat, clickable, after the ZYRA deep review): "Yes, new versions (Recommended)" - fold the spec corrections into clean versions | **Spec V2** (`RECORD/PAUSE_PRIVATE_SPEC_CURRENT_VERSION_V2.md`): the corrections of 25 Nov (Q225: calm card, no timed pause) are written into the body and the sentences they overruled are removed. No change of meaning, no new design, masters unchanged. V1 is in `ARCHIVE/PAUSE_PRIVATE_SPEC_2026-12-01_V1.md` |

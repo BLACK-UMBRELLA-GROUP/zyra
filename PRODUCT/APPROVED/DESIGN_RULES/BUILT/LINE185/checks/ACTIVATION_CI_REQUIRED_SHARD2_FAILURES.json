@@ -1,0 +1,91 @@
+{
+  "headSha": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+  "job_id": 143159752024,
+  "passed": 2702,
+  "skipped_existing": 83,
+  "failed": 3,
+  "final_progress": "07:05 +2702 ~83 -3: Some tests failed.",
+  "failures": [
+    {
+      "description": "Show again removes only hide; it cannot restore a past request",
+      "excerpt": [
+        "The following TestFailure was thrown running a test:",
+        "Expected: exactly one matching candidate",
+        "  Actual: _TextWidgetFinder:<Found 2 widgets with text \"Hidden and blocked\": [",
+        "            Text(\"Hidden and blocked\", inherit: true, color: Color(alpha: 1.0000, red: 0.1686,",
+        "green: 0.1412, blue: 0.1255, colorSpace: ColorSpace.sRGB), family: ZYRABaselinePoppins, size: 14.0,",
+        "weight: 400, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),",
+        "            Text(\"Hidden and blocked\", inherit: true, color: Color(alpha: 1.0000, red: 0.1686,",
+        "green: 0.1412, blue: 0.1255, colorSpace: ColorSpace.sRGB), family: ZYRABaselinePoppins, size: 20.0,",
+        "weight: 300, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),",
+        "          ]>",
+        "   Which: is too many",
+        "When the exception was thrown, this was the stack:",
+        "#4      main.<anonymous closure> (file:///home/runner/work/zyra/zyra/SOURCE/test/one_journey_hidden_profiles_test.dart:51:7)",
+        "<asynchronous suspension>",
+        "#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)",
+        "<asynchronous suspension>",
+        "#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)",
+        "<asynchronous suspension>",
+        "<asynchronous suspension>",
+        "(elided one frame from package:stack_trace)",
+        "This was caught by the test expectation on the following line:",
+        "  file:///home/runner/work/zyra/zyra/SOURCE/test/one_journey_hidden_profiles_test.dart line 51",
+        "The test description was:",
+        "  Show again removes only hide; it cannot restore a past request"
+      ],
+      "start_log_line": 1604
+    },
+    {
+      "description": "PF7 real 14-page store raster at Size(375.0, 667.0)/1.0",
+      "excerpt": [
+        "The following TestFailure was thrown running a test:",
+        "Expected: null",
+        "  Actual: FlutterError:<A RenderFlex overflowed by 16 pixels on the bottom.>",
+        "When the exception was thrown, this was the stack:",
+        "#4      BaselineHarness.flush (file:///home/runner/work/zyra/zyra/SOURCE/test/visual/baseline_capture_support.dart:927:5)",
+        "<asynchronous suspension>",
+        "#5      BaselineHarness.mount (file:///home/runner/work/zyra/zyra/SOURCE/test/visual/baseline_capture_support.dart:1064:5)",
+        "<asynchronous suspension>",
+        "#6      main.<anonymous closure> (file:///home/runner/work/zyra/zyra/SOURCE/test/visual/line151_store_capture_test.dart:50:7)",
+        "<asynchronous suspension>",
+        "#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)",
+        "<asynchronous suspension>",
+        "#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)",
+        "<asynchronous suspension>",
+        "<asynchronous suspension>",
+        "(elided one frame from package:stack_trace)",
+        "This was caught by the test expectation on the following line:",
+        "  file:///home/runner/work/zyra/zyra/SOURCE/test/visual/baseline_capture_support.dart line 927",
+        "The test description was:",
+        "  PF7 real 14-page store raster at Size(375.0, 667.0)/1.0"
+      ],
+      "start_log_line": 2303
+    },
+    {
+      "description": "uses the PF17 ivory action and readable espresso label",
+      "excerpt": [
+        "The following TestFailure was thrown running a test:",
+        "Expected: Color:<Color(alpha: 0.6000, red: 0.6627, green: 0.4745, blue: 0.1804, colorSpace:",
+        "ColorSpace.sRGB)>",
+        "  Actual: Color:<Color(alpha: 0.7000, red: 0.6627, green: 0.4745, blue: 0.1804, colorSpace:",
+        "ColorSpace.sRGB)>",
+        "When the exception was thrown, this was the stack:",
+        "#4      main.<anonymous closure> (file:///home/runner/work/zyra/zyra/SOURCE/test/zyra_gold_action_pill_test.dart:67:5)",
+        "<asynchronous suspension>",
+        "#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)",
+        "<asynchronous suspension>",
+        "#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)",
+        "<asynchronous suspension>",
+        "<asynchronous suspension>",
+        "(elided one frame from package:stack_trace)",
+        "This was caught by the test expectation on the following line:",
+        "  file:///home/runner/work/zyra/zyra/SOURCE/test/zyra_gold_action_pill_test.dart line 67",
+        "The test description was:",
+        "  uses the PF17 ivory action and readable espresso label"
+      ],
+      "start_log_line": 2972
+    }
+  ],
+  "raw_log": "build/line185/ACTIVATION_CI_REQUIRED_SHARD2_COMPLETE.log"
+}

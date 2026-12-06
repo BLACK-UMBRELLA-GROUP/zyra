@@ -110,3 +110,6 @@ Masters (430 × 932 @3x) in `../MASTERS/`: `scan__empty`, `scan__typing`, `scan_
 |---|---|---|
 | 2026-11-12 | V3 | Refresh: My code / Their code tabs, big QR, light camera frame, Get a new code, Scan in the same style, ZYRA-only scanner, check limits (Founder 21:41–21:55). V2 archived |
 | 2026-11-13 | V4 | The shared code link: `https://zyraconnect.app/c/#<CODE>`, what opens in the app, the website page, owners; Share sends the code as text until the link is live (Founder 06:46–07:05, QUESTIONS 139). V3 archived |
+
+## Masters refreshed 24 Nov
+scan__empty, scan__typing, scan__found, add_guardian__normal, add_guardian__found and add_guardian__sent were the 30 Oct dark pictures: re-rendered from prototype V356 (old in `../ARCHIVE/MASTERS_2026-11-24_REFRESH/`). The three `guardian_signup_add_seeker__*` masters are **superseded** by the Guardian sign-up step Add your Seeker in SIGN_UP (LOCK 34) — `SIGN_UP/MASTERS/g04_guardian__add_seeker.png`; old pictures in `../ARCHIVE/MASTERS_2026-11-24_SUPERSEDED/`. No rule changed.

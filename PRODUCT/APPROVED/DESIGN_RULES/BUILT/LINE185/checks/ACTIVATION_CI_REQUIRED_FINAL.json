@@ -1,0 +1,38 @@
+{
+  "headSha": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+  "run_id": 46792888423,
+  "required_result": "FAILURE",
+  "required_run_failure_count": 1,
+  "selector": "PASS",
+  "shards": [
+    {
+      "shard": 0,
+      "passed": 2840,
+      "existing_skips": 34,
+      "failed": 5,
+      "evidence": "build/line185/ACTIVATION_CI_REQUIRED_SHARD0_FAILURES.json"
+    },
+    {
+      "shard": 1,
+      "passed": 2783,
+      "existing_skips": 134,
+      "failed": 5,
+      "evidence": "build/line185/ACTIVATION_CI_REQUIRED_SHARD1_FAILURES.json"
+    },
+    {
+      "shard": 2,
+      "passed": 2702,
+      "existing_skips": 83,
+      "failed": 3,
+      "evidence": "build/line185/ACTIVATION_CI_REQUIRED_SHARD2_FAILURES.json"
+    }
+  ],
+  "totals": {
+    "passed": 8325,
+    "existing_skips": 251,
+    "failed": 13
+  },
+  "report_only_audit": "No failureobservedat02:30:55UTC snapshot; workflowmaystillrun. Do notconflateitwithrequired13failurecases.",
+  "monitoring_stopped_at_parent_instruction": true,
+  "no_run_mutations": true
+}

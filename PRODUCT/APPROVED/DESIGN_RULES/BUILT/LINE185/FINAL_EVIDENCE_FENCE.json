@@ -1,10 +1,279 @@
 {
   "oa": "OA-ZYRA-422",
-  "checked_at": "2026-12-02T01:26:40.130136+00:00",
+  "source_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "checked_at": "2026-12-02T02:42:46.226686+00:00",
   "independently_reviewed_images": 26,
   "image_hash_mismatches": [],
-  "final_capture_source_matches_held_candidate_205": true,
+  "fresh_capture_29_pass": true,
+  "source205_matches_active_commit": true,
   "source_and_master_hashes_unchanged_during_capture": true,
-  "post_review_source_change": "Guardian role-detail page sides20/gap12 outside the13capturedpages; all26reviewedimagebytes remainidentical.",
-  "active_app": "Restored baseline; reviewed images represent the archivedcandidate, not active app atbedbe9c6."
+  "master_comparison": "13normal+13capped scopedpass withexactdifferences; nofullpixelMATCH. Existingindependentreview remainsvalid becauseall26freshimagehashesmatchit.",
+  "Q260": "Separate1x exactreferencecomparisonpassed;2goldensrefreshed withrecordedhashes; unchangedexactMactestsPASS.",
+  "images": [
+    {
+      "path": "screens/dr01_sheet__privacy_data.png",
+      "sha256": "0aa01f6796d17ed93421c5346ea95ea59c8b754b1d2275d1ca245c61b0f70e07"
+    },
+    {
+      "path": "screens/dr01_sheet__privacy_data__large.png",
+      "sha256": "76f7020044d3caeca06d14831f2ec6e1ffde4cf533c8c02011d1313b3992d891"
+    },
+    {
+      "path": "screens/dr02_full__notifications_emails.png",
+      "sha256": "ce6f0a653eb4dd413debe11a142d8bdc612bfa91cf6b6988ac2b979c1c2aff6d"
+    },
+    {
+      "path": "screens/dr02_full__notifications_emails__large.png",
+      "sha256": "a47bf8cac26c2c1dd766634d7a4f3a0fbe852fcd096e39247520856a9504e0b9"
+    },
+    {
+      "path": "screens/dr03_buttons__journey_options.png",
+      "sha256": "9df5662439cff2103ea4c3312eeafade21e27dd9c0247df8d4c1c86834cfb862"
+    },
+    {
+      "path": "screens/dr03_buttons__journey_options__large.png",
+      "sha256": "46fa898426897e7a4e63b96adaeaecaec342fa78f92d5d0468d9017f4b778ef6"
+    },
+    {
+      "path": "screens/dr04_buttons__request_card_open.png",
+      "sha256": "e06d840c0e3357cfeb64cf1ba5b271bb354d55a884b230aa330015e819d743e0"
+    },
+    {
+      "path": "screens/dr04_buttons__request_card_open__large.png",
+      "sha256": "02421ee5b46cb51e4d31f251c6f3ca92d2182ac55ccc7079bd4845489bc6d4b2"
+    },
+    {
+      "path": "screens/dr05_error__offline.png",
+      "sha256": "cee4b1558c4c1f42bd0eb44168171e3a40498281cbd1c375769e7a84f3b2f9f3"
+    },
+    {
+      "path": "screens/dr05_error__offline__large.png",
+      "sha256": "fa87ed861f21a3b16f9e8752dc508063f3d8405fa1c1c4113b0b8d2e91dc9c29"
+    },
+    {
+      "path": "screens/dr06_text__compatibility_page1.png",
+      "sha256": "567a91d31715560c44a95893d8b0df4d655af52635bbae65dab05409ebcb69dc"
+    },
+    {
+      "path": "screens/dr06_text__compatibility_page1__large.png",
+      "sha256": "8d5f10bc6c8d15e67e8be83b3657d20ba30dbc17b4499479cb4c9708f95d46c7"
+    },
+    {
+      "path": "screens/dr07_text__settings.png",
+      "sha256": "3071b3c69a510ce2139ec4001c671c82930b4e0ac18851a09f9dad028cda4c3d"
+    },
+    {
+      "path": "screens/dr07_text__settings__large.png",
+      "sha256": "68c3aa8f3cecdfb7a7e8370f242671c9ab1b7066316fa81883e688408027a505"
+    },
+    {
+      "path": "screens/dr08_tabs__journey_requests.png",
+      "sha256": "4739ac932b10ba40ba85ba938d91e0500b3b1fe4eb6b3d05a447e5053f765b09"
+    },
+    {
+      "path": "screens/dr08_tabs__journey_requests__large.png",
+      "sha256": "5a27d3e468a05b0263c32ad6dfcd0d6f596c852a0891e841058e7e81719c18e3"
+    },
+    {
+      "path": "screens/dr09_tabs__guardian_circle.png",
+      "sha256": "835e1543d4ddae9b8ae8a2f703a9e152c969d67632a77d2d20eec4a35a388553"
+    },
+    {
+      "path": "screens/dr09_tabs__guardian_circle__large.png",
+      "sha256": "5d89031c4c8e10545ff50d91c938f43fef03a1e4193a0d05b49972d331557126"
+    },
+    {
+      "path": "screens/dr10_filters__show_profiles.png",
+      "sha256": "0ccaedacca63e197b8cb25f101675ffb3cc5476960591a7585038735e18a8ccc"
+    },
+    {
+      "path": "screens/dr10_filters__show_profiles__large.png",
+      "sha256": "00afb0a7cb7c8423351c3145608e1b2cdbb72221df89e4ffc0acf48df2cfa092"
+    },
+    {
+      "path": "screens/dr11_what_guardians_can_do.png",
+      "sha256": "a4c57098d38526d55924a38b3252ff203538dfda77e1f5ba1fd077a9562deb13"
+    },
+    {
+      "path": "screens/dr11_what_guardians_can_do__large.png",
+      "sha256": "4fcefb439f9504b58bb381d9b0122baf67a30800c0b8d761d47564d6b3e5dac7"
+    },
+    {
+      "path": "screens/dr12_sheet__confirm_hide.png",
+      "sha256": "b4c0ef50ed5fd2d0262fbba669b500014c8f8497e72e771b64d21ff430fce985"
+    },
+    {
+      "path": "screens/dr12_sheet__confirm_hide__large.png",
+      "sha256": "1b78e8a4f26eae09fbd4040291a40e5d0141032a3930c6bfb92346620d41942d"
+    },
+    {
+      "path": "screens/dr13_sheet__requests_full.png",
+      "sha256": "c2661eeb711129f79d51380935c689f1a27164a9b5ea27bdc4d8a1a21a74a6fd"
+    },
+    {
+      "path": "screens/dr13_sheet__requests_full__large.png",
+      "sha256": "2374f05bc2d3b4f0d8633c8e1ce22a7905cc1353dde87af45ca91d8b52f28baa"
+    }
+  ],
+  "fresh_capture_compared_from": "SOURCE/build/line185/{screens,comparisons}",
+  "fresh_vs_public_reviewed_pngs": [
+    {
+      "path": "screens/dr01_sheet__privacy_data.png",
+      "sha256": "0aa01f6796d17ed93421c5346ea95ea59c8b754b1d2275d1ca245c61b0f70e07"
+    },
+    {
+      "path": "screens/dr13_sheet__requests_full.png",
+      "sha256": "c2661eeb711129f79d51380935c689f1a27164a9b5ea27bdc4d8a1a21a74a6fd"
+    },
+    {
+      "path": "screens/dr02_full__notifications_emails.png",
+      "sha256": "ce6f0a653eb4dd413debe11a142d8bdc612bfa91cf6b6988ac2b979c1c2aff6d"
+    },
+    {
+      "path": "screens/dr11_what_guardians_can_do.png",
+      "sha256": "a4c57098d38526d55924a38b3252ff203538dfda77e1f5ba1fd077a9562deb13"
+    },
+    {
+      "path": "screens/dr08_tabs__journey_requests.png",
+      "sha256": "4739ac932b10ba40ba85ba938d91e0500b3b1fe4eb6b3d05a447e5053f765b09"
+    },
+    {
+      "path": "screens/dr03_buttons__journey_options__large.png",
+      "sha256": "46fa898426897e7a4e63b96adaeaecaec342fa78f92d5d0468d9017f4b778ef6"
+    },
+    {
+      "path": "screens/dr05_error__offline.png",
+      "sha256": "cee4b1558c4c1f42bd0eb44168171e3a40498281cbd1c375769e7a84f3b2f9f3"
+    },
+    {
+      "path": "screens/dr06_text__compatibility_page1.png",
+      "sha256": "567a91d31715560c44a95893d8b0df4d655af52635bbae65dab05409ebcb69dc"
+    },
+    {
+      "path": "screens/dr10_filters__show_profiles__large.png",
+      "sha256": "00afb0a7cb7c8423351c3145608e1b2cdbb72221df89e4ffc0acf48df2cfa092"
+    },
+    {
+      "path": "screens/dr10_filters__show_profiles.png",
+      "sha256": "0ccaedacca63e197b8cb25f101675ffb3cc5476960591a7585038735e18a8ccc"
+    },
+    {
+      "path": "screens/dr09_tabs__guardian_circle.png",
+      "sha256": "835e1543d4ddae9b8ae8a2f703a9e152c969d67632a77d2d20eec4a35a388553"
+    },
+    {
+      "path": "screens/dr13_sheet__requests_full__large.png",
+      "sha256": "2374f05bc2d3b4f0d8633c8e1ce22a7905cc1353dde87af45ca91d8b52f28baa"
+    },
+    {
+      "path": "screens/dr02_full__notifications_emails__large.png",
+      "sha256": "a47bf8cac26c2c1dd766634d7a4f3a0fbe852fcd096e39247520856a9504e0b9"
+    },
+    {
+      "path": "screens/dr12_sheet__confirm_hide__large.png",
+      "sha256": "1b78e8a4f26eae09fbd4040291a40e5d0141032a3930c6bfb92346620d41942d"
+    },
+    {
+      "path": "screens/dr06_text__compatibility_page1__large.png",
+      "sha256": "8d5f10bc6c8d15e67e8be83b3657d20ba30dbc17b4499479cb4c9708f95d46c7"
+    },
+    {
+      "path": "screens/dr04_buttons__request_card_open__large.png",
+      "sha256": "02421ee5b46cb51e4d31f251c6f3ca92d2182ac55ccc7079bd4845489bc6d4b2"
+    },
+    {
+      "path": "screens/dr07_text__settings__large.png",
+      "sha256": "68c3aa8f3cecdfb7a7e8370f242671c9ab1b7066316fa81883e688408027a505"
+    },
+    {
+      "path": "screens/dr11_what_guardians_can_do__large.png",
+      "sha256": "4fcefb439f9504b58bb381d9b0122baf67a30800c0b8d761d47564d6b3e5dac7"
+    },
+    {
+      "path": "screens/dr05_error__offline__large.png",
+      "sha256": "fa87ed861f21a3b16f9e8752dc508063f3d8405fa1c1c4113b0b8d2e91dc9c29"
+    },
+    {
+      "path": "screens/dr04_buttons__request_card_open.png",
+      "sha256": "e06d840c0e3357cfeb64cf1ba5b271bb354d55a884b230aa330015e819d743e0"
+    },
+    {
+      "path": "screens/dr03_buttons__journey_options.png",
+      "sha256": "9df5662439cff2103ea4c3312eeafade21e27dd9c0247df8d4c1c86834cfb862"
+    },
+    {
+      "path": "screens/dr12_sheet__confirm_hide.png",
+      "sha256": "b4c0ef50ed5fd2d0262fbba669b500014c8f8497e72e771b64d21ff430fce985"
+    },
+    {
+      "path": "screens/dr09_tabs__guardian_circle__large.png",
+      "sha256": "5d89031c4c8e10545ff50d91c938f43fef03a1e4193a0d05b49972d331557126"
+    },
+    {
+      "path": "screens/dr07_text__settings.png",
+      "sha256": "3071b3c69a510ce2139ec4001c671c82930b4e0ac18851a09f9dad028cda4c3d"
+    },
+    {
+      "path": "screens/dr01_sheet__privacy_data__large.png",
+      "sha256": "76f7020044d3caeca06d14831f2ec6e1ffde4cf533c8c02011d1313b3992d891"
+    },
+    {
+      "path": "screens/dr08_tabs__journey_requests__large.png",
+      "sha256": "5a27d3e468a05b0263c32ad6dfcd0d6f596c852a0891e841058e7e81719c18e3"
+    },
+    {
+      "path": "comparisons/dr02_full__notifications_emails__master_left_build_right.png",
+      "sha256": "653519bce04decb482488ff0550575fb547711b7edb2d59004164af267457080"
+    },
+    {
+      "path": "comparisons/dr09_tabs__guardian_circle__master_left_build_right.png",
+      "sha256": "7a97305395120b52de91fbf01bfc1c1ca23a733efe1f73f5671bf7d24b1e7e27"
+    },
+    {
+      "path": "comparisons/dr06_text__compatibility_page1__master_left_build_right.png",
+      "sha256": "edca6243537e4829bfbf4149815ca315fa059941f294645239fbeb2d24ef35ea"
+    },
+    {
+      "path": "comparisons/dr01_sheet__privacy_data__master_left_build_right.png",
+      "sha256": "cce9bafcf6e1d2d561d9a74b3a6377b6e5e6f9a2774d146c5823bc01046ceea6"
+    },
+    {
+      "path": "comparisons/dr10_filters__show_profiles__master_left_build_right.png",
+      "sha256": "6e9d4195d12247489eb429d43dcc2c79d2174dc8f3751625a8e202a8c23ded73"
+    },
+    {
+      "path": "comparisons/dr07_text__settings__master_left_build_right.png",
+      "sha256": "83c5b8444d3f01a2ab2b1f278e47c57a0df5328d4dd0ff19abc291e5c5a132dc"
+    },
+    {
+      "path": "comparisons/dr13_sheet__requests_full__master_left_build_right.png",
+      "sha256": "c83140bb3d68ec9256f5aeea225ebf7ecb39c9fcd04963498d2836ae409b1955"
+    },
+    {
+      "path": "comparisons/dr04_buttons__request_card_open__master_left_build_right.png",
+      "sha256": "70f093e09d4aa46ebeabf87004d68daebc9ffb6a26b82e4c24ba5d22919d1f4e"
+    },
+    {
+      "path": "comparisons/dr05_error__offline__master_left_build_right.png",
+      "sha256": "75485df4a743aeea1d48f59b050ecdbff1114b5d61a51a1b9a5455f552c09921"
+    },
+    {
+      "path": "comparisons/dr08_tabs__journey_requests__master_left_build_right.png",
+      "sha256": "d37e53c4e223120bcae4aea41ac27c3c4d21a9a588bedadea317662841e99104"
+    },
+    {
+      "path": "comparisons/dr11_what_guardians_can_do__master_left_build_right.png",
+      "sha256": "1b4c58eaea1e265ed3c02fe1591afc446154d67187d1ef57fa480b11ddd88ab8"
+    },
+    {
+      "path": "comparisons/dr12_sheet__confirm_hide__master_left_build_right.png",
+      "sha256": "cb78f1002ca6af855a0ab39439b705371123f86a78c43bfd2dc0ce72d4f2da48"
+    },
+    {
+      "path": "comparisons/dr03_buttons__journey_options__master_left_build_right.png",
+      "sha256": "901c453104aceb369453c289e8ca531b0411d99ac3f7137f7efd508cca51cbf2"
+    }
+  ],
+  "fresh_reports_copied": 52,
+  "post_review_source_change": "Store measurement parity and unused legacy-label restoration. All39 original screenshot/comparison PNG bytes remain identical to reviewed evidence."
 }

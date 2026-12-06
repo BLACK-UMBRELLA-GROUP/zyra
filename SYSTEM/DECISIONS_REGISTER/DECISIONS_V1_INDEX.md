@@ -12,7 +12,7 @@ owner: Fable
 
 Generated from `DECISIONS_V1.md` by `BLACK UMBRELLA GROUP/SYSTEM/TOOLS/generate_register_index.py`. Do not edit by hand; re-run after changing the register. The register is the authority.
 
-**360 decisions; 5 marked superseded/retired.**
+**444 decisions; 5 marked superseded/retired.**
 
 | ID | Date | Title | Status |
 |---|---|---|---|
@@ -376,3 +376,87 @@ Generated from `DECISIONS_V1.md` by `BLACK UMBRELLA GROUP/SYSTEM/TOOLS/generate_
 | DR-ZYRA-360 | 2026-11-18 | LOCK 31 V2 - Developer panel back on every page title (admin account only) | APPROVED - Founder direct (ZYRA chat, 2… |
 | DR-ZYRA-361 | 2026-11-19 | Exception to the ZYRA fixes-only rule: LOCK 36 First-time walkthrough V1 locked and queued | APPROVED - Founder direct (ZYRA chat, 1… |
 | DR-ZYRA-362 | 2026-11-19 | Line 117 phone delivery may go over wifi (wireless) for this delivery | APPROVED - Founder direct (ZYRA Codex c… |
+| DR-ZYRA-363 | 2026-11-22 | ZYRA launch plan approved; design goes to 100% first | APPROVED - Founder direct (BLACK UMBREL… |
+| DR-ZYRA-364 | 2026-11-22 | Profile photo size cap - 1440 px on the longest side (OA-ZYRA-302) | APPROVED - Founder direct (BLACK UMBREL… |
+| DR-ZYRA-365 | 2026-11-22 | Retire the last unused old screen (old Guardian Circle inbox) - OA-ZYRA-311 | APPROVED - Founder direct (BLACK UMBREL… |
+| DR-ZYRA-366 | 2026-11-22 | LOCK 37 - Help and safety pages; a deleted account can be restored for 30 days | APPROVED - Founder direct (ZYRA chat, 2… |
+| DR-ZYRA-367 | 2026-11-22 | LOCK 38 - Purchase wording on every buy screen | APPROVED - Founder direct (ZYRA chat, 2… |
+| DR-ZYRA-368 | 2026-11-23 | LOCK 39 - Emails; Journey activity emails are sent and can be switched off | APPROVED - Founder direct (ZYRA chat, 2… |
+| DR-ZYRA-369 | 2026-11-24 | Member Privacy Policy, Terms of Use and photo page - one set of web addresses for app and… | DECIDED - the pages are written as draf… |
+| DR-ZYRA-370 | 2026-11-22 | Who can see profile photos (Decision 5, OA-ZYRA-381) | DECIDED - filed by Fable 24 Nov (catch-… |
+| DR-ZYRA-371 | 2026-11-22 | Look around before verifying; verified-only Guardians (SIGN_UP V2, Decision 5b) | DECIDED - filed by Fable 24 Nov (catch-… |
+| DR-ZYRA-372 | 2026-11-23 | LOCK 40 Privacy and security settings | DECIDED - filed by Fable 24 Nov (catch-… |
+| DR-ZYRA-373 | 2026-11-23 | LOCK 41 Full profile page | DECIDED - filed by Fable 24 Nov (catch-… |
+| DR-ZYRA-374 | 2026-11-23 | LOCK 42 Membership page (Seeker One, Guardian One) | DECIDED - filed by Fable 24 Nov (catch-… |
+| DR-ZYRA-375 | 2026-11-23 | LOCK 43 Help & support page | DECIDED - filed by Fable 24 Nov (catch-… |
+| DR-ZYRA-376 | 2026-11-23 | LOCK 44 Pause My Profile (full break) and Private mode (Seeker One) | DECIDED - filed by Fable 24 Nov (catch-… |
+| DR-ZYRA-377 | 2026-11-23 | LOCK 45 Edit profile | DECIDED - filed by Fable 24 Nov (catch-… |
+| DR-ZYRA-378 | 2026-11-23 | LOCK 46 Last old profile pages | DECIDED - filed by Fable 24 Nov (catch-… |
+| DR-ZYRA-379 | 2026-11-23 | LOCK 47 Offers | DECIDED - filed by Fable 24 Nov (catch-… |
+| DR-ZYRA-380 | 2026-11-24 | LOCK 41 V2 Full profile and LOCK 4 V5 shared Profiles card; introductions stay one-way | DECIDED - filed by Fable 25 Nov (04:15 … |
+| DR-ZYRA-381 | 2026-11-24 | LOCK 48 Request and browsing limits; no reset tokens at launch | DECIDED - filed by Fable 25 Nov (04:15 … |
+| DR-ZYRA-382 | 2026-11-24 | Face ID wording on Settings > Phone access | DECIDED - filed by Fable 25 Nov (04:15 … |
+| DR-ZYRA-383 | 2026-11-24 | Photo rules card on sign-up Photos step and Edit profile | DECIDED - filed by Fable 25 Nov (04:15 … |
+| DR-ZYRA-384 | 2026-11-24 | LOCK 49 Family introduction; introductions shared into the Guardian Circle | DECIDED - filed by Fable 25 Nov (04:15 … |
+| DR-ZYRA-385 | 2026-11-24 | LOCK 50 Account recovery (support only); paired answer buttons | DECIDED - filed by Fable 25 Nov (04:15 … |
+| DR-ZYRA-386 | 2026-11-25 | LOCK 51 In-app reader page for Privacy policy, Terms of use and How photos are kept safe … | DECIDED - filed by Fable 25 Nov (04:15 … |
+| DR-ZYRA-387 | 2026-11-25 | LOCK 46 profile small pages - Q222 gaps closed | DECIDED - filed by Fable 28 Nov (04:15 … |
+| DR-ZYRA-388 | 2026-11-25 | LOCK 44 addendum - pause has no end date; paused Profiles shows one calm card | DECIDED - filed by Fable 28 Nov (04:15 … |
+| DR-ZYRA-389 | 2026-11-27 | LOCK 49 addendum - family introduction replies | DECIDED - filed by Fable 28 Nov (04:15 … |
+| DR-ZYRA-390 | 2026-11-27 | Journey ends at stage 8 (Conversation); no stage after it | DECIDED - filed by Fable 28 Nov (04:15 … |
+| DR-ZYRA-391 | 2026-11-27 | Languages at launch - phone language plus a Language row in Settings, eight languages | DECIDED - filed by Fable 28 Nov (04:15 … |
+| DR-ZYRA-392 | 2026-11-27 | Profiles card - fixed 12 pt gap between the name and the fact tiles | DECIDED - filed by Fable 28 Nov (04:15 … |
+| DR-ZYRA-393 | 2026-11-28 | LOCK 14 V9 correction 4b - wordmark with Larger Text | DECIDED - filed by Fable 28 Nov (04:15 … |
+| DR-ZYRA-394 | 2026-11-28 | Phone review in batches - findings logged as PF-n, sent to Codex on "send" | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-395 | 2026-11-28 | PF-2 - no green "Verified" on the Main Guardian row | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-396 | 2026-11-28 | PF-4 - locked Compatibility score page (before Unlock): design G | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-397 | 2026-11-28 | PF-6 - revealed Compatibility score page 1: design A | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-398 | 2026-11-28 | PF-7 - Unlocks store "What's included" uses the real Overall + 12 areas | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-399 | 2026-11-28 | PF-8 - Guardian Network card in the Profiles-card look; initial-only rule retired | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-400 | 2026-11-28 | PF-9 - Guardian Seekers tab cards in the Profiles-card look | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-401 | 2026-11-28 | PF-10 - Compatibility score removed from the Profiles ••• bar | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-402 | 2026-11-28 | PF-11 - Seekers header chat icon removed | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-403 | 2026-11-28 | PF-12 - Main Guardian always sees past Journey summaries | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-404 | 2026-11-28 | PF-13 - Past tab on Guardian Journey requests | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-405 | 2026-11-28 | PF-14 - Journey requests chooser names the Seeker | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-406 | 2026-11-28 | PF-15 - Ended Journeys moved to a Guardian My ZYRA tile | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-407 | 2026-11-28 | PF-16 - "Video · no sound" badge removed | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-408 | 2026-11-28 | PF-17 - every solid gold button becomes the default ivory outline button | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-409 | 2026-11-28 | PF-18 to PF-20 - ONE pill centred under the name; Seeker chooser shows the name only; Net… | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-410 | 2026-11-29 | PF-21 - Journey tab: four designs (B, G, I, E) to try in the Founder preview | DECIDED - filed by Fable 29 Nov (04:15 … |
+| DR-ZYRA-411 | 2026-12-01 | PF-21 final - Journey tab cards = design B (Profiles card) only | DECIDED - filed by Fable 1 Dec 00:20 UK… |
+| DR-ZYRA-412 | 2026-12-01 | Phone review batch 2 sent to Codex (PF-8 to PF-20) | DECIDED - filed by Fable 1 Dec (04:15 r… |
+| DR-ZYRA-413 | 2026-12-01 | PF-22 - Guardian Circle ••• sheet redesigned: design B · Group + buttons | DECIDED - filed by Fable 1 Dec (04:15 r… |
+| DR-ZYRA-414 | 2026-12-01 | PF-23 - Guardian Journeys cards take the Seeker Journey card (design B) | DECIDED - filed by Fable 1 Dec (04:15 r… |
+| DR-ZYRA-415 | 2026-12-01 | PF-24 - Seeker's Guardian card ••• sheet in the same style as the Circle sheet B | DECIDED - filed by Fable 1 Dec (04:15 r… |
+| DR-ZYRA-416 | 2026-12-01 | Phone review batch 3 queued (PF-22 to PF-24 + short-screen layout) for the next app update | DECIDED - filed by Fable 1 Dec (04:15 r… |
+| DR-ZYRA-417 | 2026-12-01 | iPhone Duo - screen switch tried in the prototype, then the Duo work PAUSED | DECIDED - filed by Fable 1 Dec (04:15 r… |
+| DR-ZYRA-418 | 2026-12-01 | "A few words about you" text length stays 300 characters | DECIDED - filed by Fable 1 Dec. History… |
+| DR-ZYRA-419 | 2026-12-01 | Seeker One profiles are always shown more than Seeker Basic - 4 for every 1 among similar… | DECIDED - filed by Fable 1 Dec. Amends … |
+| DR-ZYRA-420 | 2026-12-01 | Larger text - ZYRA follows the phone's text-size setting up to the top of the normal slid… | DECIDED - filed by Fable 1 Dec (asked f… |
+| DR-ZYRA-421 | 2026-12-01 | Design review 1 Dec - the obvious fixes (DV-2, 6, 7, 9, 10, 15, 16, 18, 19, 20, 21) | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-422 | 2026-12-01 | DV-1 - a short Profile page opens as a sheet; a full page stretches its cards (option D) | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-423 | 2026-12-01 | DV-3 - the Seeker's Guardian tab and the Guardian's Seekers tab use one design (option A) | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-424 | 2026-12-01 | DV-4 - no arrows between cards; tappable dots and one plain main button (option 2) | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-425 | 2026-12-01 | DV-5 - one tab style everywhere (option 1) | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-426 | 2026-12-01 | DV-8 - confirm sheets end with one main button and a quiet text link (option 1) | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-427 | 2026-12-01 | DV-12 - sign-up: the question at the top of every step (option 1) | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-428 | 2026-12-01 | DV-13 - Partner preferences rows inside one card; the amber Quick check removed | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-429 | 2026-12-01 | DV-14 - My ZYRA: Seeker tiles two per row like the Guardian; greeting under the title on … | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-430 | 2026-12-01 | DV-17 - the text rule: eight sizes, each text sized by its job | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-431 | 2026-12-01 | DV-22 to DV-24 - one Edit profile (the 23 Nov version); Guardians have no Edit profile | DECIDED - filed by Fable 1 Dec (design … |
+| DR-ZYRA-432 | 2026-12-01 | An Unlock used before the Compatibility stage stays private; both Seekers still tap Reveal | DECIDED - filed by Fable 1 Dec (the ZYR… |
+| DR-ZYRA-433 | 2026-12-01 | Both Seekers must tap Begin Journey; the Journey starts at Salam (PF-25 revised) | DECIDED - filed by Fable 1 Dec (the ZYR… |
+| DR-ZYRA-434 | 2026-12-01 | Meet the Guardians stays stage 3; the Main Guardian check is on the card at Begin Journey | DECIDED - filed by Fable 1 Dec (the ZYR… |
+| DR-ZYRA-435 | 2026-12-01 | The "Choose to begin, together" page is retired; every accept lands on the Journey tab ca… | DECIDED - filed by Fable 1 Dec (the ZYR… |
+| DR-ZYRA-436 | 2026-12-01 | DV-25 - the surface rule: one value per job for text colour, surfaces, edges, shadows, co… | DECIDED - filed by Fable 1 Dec from the… |
+| DR-ZYRA-437 | 2026-12-01 | Advanced (Delete my account) stays a full page, not a sheet | DECIDED - filed by Fable 1 Dec. |
+| DR-ZYRA-438 | 2026-12-01 | The Guardian's Seeker page (from ••• on the Seekers tab) has no Guardian Circle row | DECIDED - filed by Fable 1 Dec. |
+| DR-ZYRA-439 | 2026-12-02 | Seeker Basic "requests are full" sheet: See sent requests, with the upgrade as a small go… | DECIDED - filed by the 04:15 review (Fa… |
+| DR-ZYRA-440 | 2026-12-02 | Guardian card and Add card have no gold edge and no dashed edge (13 Nov decision stands) | DECIDED - filed by the 04:15 review (Fa… |
+| DR-ZYRA-441 | 2026-12-02 | Gold small caps only for status lines, membership tags and where-you-are captions; every … | DECIDED - filed by the 04:15 review (Fa… |
+| DR-ZYRA-442 | 2026-12-01 | Seeker Journey stages 5 and 6: answers have the same 400-character limit as stage 4 | DECIDED - filed by the 04:15 review (Fa… |
+| DR-ZYRA-443 | 2026-12-01 | Stage 7 Family Compatibility: all answers sealed until all four people have finished | DECIDED - filed by the 04:15 review (Fa… |
+| DR-ZYRA-444 | 2026-12-02 | Stage 8 Open Conversation shows an always-visible line naming who can read it | DECIDED - filed by the 04:15 review (Fa… |
+| DR-ZYRA-445 | 2026-12-02 | The unread-messages marker stays gold; OVERALL COMPATIBILITY and the Filters current-choi… | DECIDED - filed by Fable 2 Dec from the… |
+| DR-ZYRA-446 | 2026-12-02 | Journey options (•••) open each item at its stage: Compatibility score after stage 2, Jou… | DECIDED - filed by the 04:15 review (Fa… |

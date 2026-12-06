@@ -1,0 +1,20 @@
+{
+  "commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "parent": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+  "files": [
+    "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+    "SOURCE/lib/widgets/floating_nav_bar.dart",
+    "SOURCE/test/app_shell_correctness_test.dart",
+    "SOURCE/test/compatibility_route_toggle_test.dart",
+    "SOURCE/test/hidden_profiles_opening_owner_test.dart",
+    "SOURCE/test/one_journey_hidden_profiles_test.dart",
+    "SOURCE/test/visual/line151_store_capture_test.dart",
+    "SOURCE/test/visual/lock22_safety_advice_v5_capture_test.dart",
+    "SOURCE/test/widget_test.dart",
+    "SOURCE/test/zyra_gold_action_pill_test.dart",
+    "SOURCE/test/zyra_quiet_dashboard_test.dart"
+  ],
+  "foreign_index_changes": [],
+  "verified": "Protected analyzer;23 files411PASS;29 captures;9 exactMac/manifest checks; no new skips.",
+  "timestamp": "2026-12-02T02:41:19.699104+00:00"
+}

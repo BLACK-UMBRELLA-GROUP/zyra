@@ -2,6 +2,29 @@
   "oa": "OA-ZYRA-422",
   "before": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,597 lines in 683 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
   "candidate": "| What | Size |\n|---|---|\n| All app code | 198,779 lines in 398 files |\n| Developer and preview code inside it | 81,110 lines in 116 files |\n| The Founder preview (planned app) | 45,935 lines in 51 files |\n| Test code | 278,836 lines in 686 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
-  "scope": "Read-only blueprint tool. Image total includes ignored diagnostic PNGs;157trackedgoldens remainunchanged/0refreshed.",
-  "active_after_park": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,597 lines in 683 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n"
+  "scope": "Before-resume counts preserve T02/T03. Initial candidate and parked baseline remain historical; final_after_repair is current. Image totals include ignored diagnostics; only2 tracked goldens refreshed.",
+  "active_after_park": "| What | Size |\n|---|---|\n| All app code | 198,734 lines in 397 files |\n| Developer and preview code inside it | 81,319 lines in 116 files |\n| The Founder preview (planned app) | 46,023 lines in 51 files |\n| Test code | 276,597 lines in 683 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n",
+  "resume": {
+    "method": "Current blueprint folders; replace only owned existing target bytes virtually with HEAD and omit owned newfiles; all other T02/T03 and ignored files held fixed. No source restoration/write.",
+    "counts": {
+      "app": {
+        "resume_before_HEAD_lines": 198734,
+        "resume_before_HEAD_files": 397,
+        "after_lines": 198779,
+        "after_files": 398,
+        "own_delta_lines": 45,
+        "own_delta_files": 1
+      },
+      "tests": {
+        "resume_before_HEAD_lines": 276672,
+        "resume_before_HEAD_files": 688,
+        "after_lines": 278911,
+        "after_files": 691,
+        "own_delta_lines": 2239,
+        "own_delta_files": 3
+      }
+    },
+    "after_blueprint_tool": "| What | Size |\n|---|---|\n| All app code | 198,779 lines in 398 files |\n| Developer and preview code inside it | 81,110 lines in 116 files |\n| The Founder preview (planned app) | 45,935 lines in 51 files |\n| Test code | 278,911 lines in 691 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n"
+  },
+  "final_after_repair": "| What | Size |\n|---|---|\n| All app code | 198,807 lines in 398 files |\n| Developer and preview code inside it | 81,138 lines in 116 files |\n| The Founder preview (planned app) | 45,963 lines in 51 files |\n| Test code | 278,964 lines in 691 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 40 |\n| Old-app files that still mention Restart | 1 |\n"
 }

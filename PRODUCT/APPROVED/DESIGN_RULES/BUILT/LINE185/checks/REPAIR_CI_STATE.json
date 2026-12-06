@@ -1,0 +1,44 @@
+{
+  "observed_at_utc": "2026-12-02T03:04:56.582342+00:00",
+  "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "run_id": 46796954074,
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+  "workflow_status": "completed",
+  "workflow_conclusion": "success",
+  "required_jobs": [
+    {
+      "name": "Select Flutter tests",
+      "id": 143173316950,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Flutter checks (shard 0)",
+      "id": 143173616819,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Flutter checks (shard 1)",
+      "id": 143173616834,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Flutter checks (shard 2)",
+      "id": 143173616895,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "required_all_passed": true,
+  "required_all_completed": true,
+  "required_failures": [],
+  "previous_failed_full_required_runs": 1,
+  "failed_full_required_runs_including_this": 1,
+  "report_only_job_status_counts": {
+    "completed:success": 20
+  },
+  "report_only_failures": [],
+  "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+}

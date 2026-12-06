@@ -16,5 +16,6 @@
   "g11_g12": "Headeridentity pixels areunchanged; currentMasterfiles predateLOCK52; finalreference mismatches68.18%/68.22% remainunwaived underQ260.",
   "cases": "1027originaldeclarations retained plus25; skip1\u21921;goldencalls7\u21927.",
   "goldens_refreshed": 0,
-  "candidate_hosted_ci": "notrun; sourcewasparked instead of activating failingreferencegate."
+  "candidate_hosted_ci": "notrun; sourcewasparked instead of activating failingreferencegate.",
+  "record_scope": "Historical candidate iteration; current active source and gate are recorded in AS_BUILT.json and CI.json."
 }

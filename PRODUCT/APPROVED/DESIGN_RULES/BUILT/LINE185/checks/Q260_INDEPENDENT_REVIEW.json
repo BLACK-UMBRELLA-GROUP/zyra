@@ -1,0 +1,1312 @@
+{
+  "review": "Q260 independent approved-reference/candidate audit",
+  "question": 260,
+  "action": "OA-ZYRA-422",
+  "reviewed_at_utc": "2026-12-02T02:01:51.253994+00:00",
+  "status": "PASS_Q260_COMPARISON_CONDITIONS",
+  "final_refresh_decision": "Root owns final refresh decision; this audit makes no golden/master/source edits.",
+  "authority": {
+    "questions_row": 260,
+    "questions_file_sha256": "f3bbafab47e4ee3b54277c1e6966030f65ee2efbd0ad097bafb7ea21971bb0bb",
+    "brief_sha256": "a234ce20e7876ddb8684d3ca35e6b927e61f1ba15b4a8e9924a23917ffa0dc21",
+    "basis": "Q260 ANSWERED2Dec01:31UK; current approved golden is the comparison base, not old feature master.",
+    "allowed": [
+      "\u00a74b named page/Card/edge/Cardshadow/text ink tokens",
+      "\u00a74 side20 and \u00a74b cardpadding16",
+      "\u00a73 Helper13 row values and Label11 status; their row/card movement eachwithin3px"
+    ],
+    "unchanged": [
+      "words and row order",
+      "icons and chevrons",
+      "avatar and name",
+      "two cards",
+      "exact Mac checks/Q159 thresholds/skips/assertions"
+    ]
+  },
+  "method": [
+    "Viewed all4 original430\u00d7932PNG files.",
+    "Decoded original PNG scanlines using Python stdlib; measured RGB masks with maxchannel<180 (chevrons<220). Pixel bounds are exclusive at right/bottom.",
+    "Compared full rawRGBA identity patches independently; checked alpha255.",
+    "Measured left text anchor, right-aligned value anchor and y movement separately from glyph-width shrink under14\u219213.",
+    "Derived current candidate edge coordinates directly from PNG; no stale geometry_probe.log used.",
+    "Read targeted current and6112b675 baseline source to substantiate text/style jobs and unchanged content/guards."
+  ],
+  "fixtures": [
+    {
+      "fixture": "g11_seeker__adam_main",
+      "reference_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/golden_review/g11_seeker__adam_main__approved_reference.png",
+      "reference_sha256": "e1a59daed7da48adb6b08c250f6bf656f736a9196a44b19aaf3e7456bedd4118",
+      "candidate_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/golden_review/g11_seeker__adam_main__candidate.png",
+      "candidate_sha256": "6b3e368d3f5e1d4f698165271a945ec60cfe07e8c315a51a7025b01ed6b45172",
+      "png_size": [
+        430,
+        932
+      ],
+      "pixel_ratio": 1,
+      "text_scale": 1,
+      "original_images_viewed": true,
+      "raw_rgba_identity": [
+        {
+          "item": "avatar_and_name_region",
+          "rect_px": [
+            165,
+            130,
+            268,
+            267
+          ],
+          "rgba_identical": true,
+          "reference_rgba_sha256": "ef977c3dfa10454cf9a7b8967622a5f365aa4dea20b4cc8c0d0e2226479d1040",
+          "candidate_rgba_sha256": "ef977c3dfa10454cf9a7b8967622a5f365aa4dea20b4cc8c0d0e2226479d1040",
+          "alpha_values": [
+            [
+              255
+            ],
+            [
+              255
+            ]
+          ]
+        },
+        {
+          "item": "avatar",
+          "rect_px": [
+            173,
+            134,
+            257,
+            218
+          ],
+          "rgba_identical": true,
+          "reference_rgba_sha256": "ca7b237aaa49d3a815694d9e35664416dda44da1f9755b5690fa03624db56ae0",
+          "candidate_rgba_sha256": "ca7b237aaa49d3a815694d9e35664416dda44da1f9755b5690fa03624db56ae0",
+          "alpha_values": [
+            [
+              255
+            ],
+            [
+              255
+            ]
+          ]
+        },
+        {
+          "item": "name",
+          "rect_px": [
+            170,
+            230,
+            265,
+            265
+          ],
+          "rgba_identical": true,
+          "reference_rgba_sha256": "956e27cf670dd664cc96a57c5c6ac9c47f9a7c521816686e76fb5268448a4519",
+          "candidate_rgba_sha256": "956e27cf670dd664cc96a57c5c6ac9c47f9a7c521816686e76fb5268448a4519",
+          "alpha_values": [
+            [
+              255
+            ],
+            [
+              255
+            ]
+          ]
+        }
+      ],
+      "gold_status_line": {
+        "reference_ink_bounds_exclusive": [
+          125,
+          274,
+          304,
+          282
+        ],
+        "candidate_ink_bounds_exclusive": [
+          126,
+          274,
+          303,
+          282
+        ],
+        "all_bound_changes_within_3px": true,
+        "basis": "Label11 tracking1 replaces old1.1; same wording, same vertical extent."
+      },
+      "fact_rows": [
+        {
+          "row": "Status",
+          "label_reference_ink_bounds_exclusive": [
+            40,
+            354,
+            84,
+            364
+          ],
+          "label_candidate_ink_bounds_exclusive": [
+            38,
+            354,
+            82,
+            364
+          ],
+          "label_dx_dy": [
+            -2,
+            0
+          ],
+          "value_reference_ink_bounds_exclusive": [
+            187,
+            352,
+            390,
+            367
+          ],
+          "value_candidate_ink_bounds_exclusive": [
+            203,
+            353,
+            392,
+            367
+          ],
+          "right_aligned_value_right_anchor_dx": 2,
+          "value_top_dy": 1,
+          "value_left_glyph_edge_delta_due_to_14_to_13_size": 16,
+          "anchor_moves_within_3px": true
+        },
+        {
+          "row": "Role",
+          "label_reference_ink_bounds_exclusive": [
+            40,
+            425,
+            69,
+            436
+          ],
+          "label_candidate_ink_bounds_exclusive": [
+            38,
+            426,
+            67,
+            437
+          ],
+          "label_dx_dy": [
+            -2,
+            1
+          ],
+          "value_reference_ink_bounds_exclusive": [
+            285,
+            425,
+            390,
+            436
+          ],
+          "value_candidate_ink_bounds_exclusive": [
+            295,
+            426,
+            392,
+            436
+          ],
+          "right_aligned_value_right_anchor_dx": 2,
+          "value_top_dy": 1,
+          "value_left_glyph_edge_delta_due_to_14_to_13_size": 10,
+          "anchor_moves_within_3px": true
+        },
+        {
+          "row": "Journeys",
+          "label_reference_ink_bounds_exclusive": [
+            40,
+            498,
+            104,
+            512
+          ],
+          "label_candidate_ink_bounds_exclusive": [
+            38,
+            500,
+            102,
+            514
+          ],
+          "label_dx_dy": [
+            -2,
+            2
+          ],
+          "value_reference_ink_bounds_exclusive": [
+            285,
+            497,
+            391,
+            508
+          ],
+          "value_candidate_ink_bounds_exclusive": [
+            295,
+            499,
+            393,
+            509
+          ],
+          "right_aligned_value_right_anchor_dx": 2,
+          "value_top_dy": 2,
+          "value_left_glyph_edge_delta_due_to_14_to_13_size": 10,
+          "anchor_moves_within_3px": true
+        },
+        {
+          "row": "Journey requests",
+          "label_reference_ink_bounds_exclusive": [
+            40,
+            571,
+            163,
+            585
+          ],
+          "label_candidate_ink_bounds_exclusive": [
+            38,
+            573,
+            161,
+            587
+          ],
+          "label_dx_dy": [
+            -2,
+            2
+          ],
+          "value_reference_ink_bounds_exclusive": [
+            293,
+            570,
+            390,
+            581
+          ],
+          "value_candidate_ink_bounds_exclusive": [
+            302,
+            572,
+            392,
+            582
+          ],
+          "right_aligned_value_right_anchor_dx": 2,
+          "value_top_dy": 2,
+          "value_left_glyph_edge_delta_due_to_14_to_13_size": 9,
+          "anchor_moves_within_3px": true
+        },
+        {
+          "row": "Past summaries",
+          "label_reference_ink_bounds_exclusive": [
+            40,
+            642,
+            155,
+            653
+          ],
+          "label_candidate_ink_bounds_exclusive": [
+            38,
+            645,
+            153,
+            656
+          ],
+          "label_dx_dy": [
+            -2,
+            3
+          ],
+          "value_reference_ink_bounds_exclusive": [
+            286,
+            642,
+            390,
+            657
+          ],
+          "value_candidate_ink_bounds_exclusive": [
+            296,
+            645,
+            392,
+            658
+          ],
+          "right_aligned_value_right_anchor_dx": 2,
+          "value_top_dy": 3,
+          "value_left_glyph_edge_delta_due_to_14_to_13_size": 10,
+          "anchor_moves_within_3px": true
+        }
+      ],
+      "lower_card_items": [
+        {
+          "item": "Current Journey icon",
+          "search_rect_px": [
+            30,
+            745,
+            65,
+            790
+          ],
+          "reference_ink_bounds_exclusive": [
+            41,
+            757,
+            59,
+            774
+          ],
+          "candidate_ink_bounds_exclusive": [
+            39,
+            756,
+            57,
+            773
+          ],
+          "dx_dy": [
+            -2,
+            -1
+          ],
+          "right_edge_dx": -2,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        },
+        {
+          "item": "Current Journey title",
+          "search_rect_px": [
+            65,
+            745,
+            340,
+            769
+          ],
+          "reference_ink_bounds_exclusive": [
+            76,
+            751,
+            191,
+            765
+          ],
+          "candidate_ink_bounds_exclusive": [
+            74,
+            750,
+            189,
+            764
+          ],
+          "dx_dy": [
+            -2,
+            -1
+          ],
+          "right_edge_dx": -2,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        },
+        {
+          "item": "Current Journey detail",
+          "search_rect_px": [
+            65,
+            769,
+            340,
+            792
+          ],
+          "reference_ink_bounds_exclusive": [
+            76,
+            773,
+            232,
+            785
+          ],
+          "candidate_ink_bounds_exclusive": [
+            74,
+            772,
+            230,
+            784
+          ],
+          "dx_dy": [
+            -2,
+            -1
+          ],
+          "right_edge_dx": -2,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        },
+        {
+          "item": "Current Journey chevron",
+          "search_rect_px": [
+            370,
+            750,
+            399,
+            782
+          ],
+          "reference_ink_bounds_exclusive": [
+            378,
+            761,
+            384,
+            771
+          ],
+          "candidate_ink_bounds_exclusive": [
+            380,
+            760,
+            386,
+            770
+          ],
+          "dx_dy": [
+            2,
+            -1
+          ],
+          "right_edge_dx": 2,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        },
+        {
+          "item": "Guardian Circle icon",
+          "search_rect_px": [
+            30,
+            800,
+            65,
+            837
+          ],
+          "reference_ink_bounds_exclusive": [
+            40,
+            816,
+            60,
+            828
+          ],
+          "candidate_ink_bounds_exclusive": [
+            38,
+            815,
+            58,
+            827
+          ],
+          "dx_dy": [
+            -2,
+            -1
+          ],
+          "right_edge_dx": -2,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        },
+        {
+          "item": "Guardian Circle title",
+          "search_rect_px": [
+            65,
+            800,
+            350,
+            837
+          ],
+          "reference_ink_bounds_exclusive": [
+            76,
+            816,
+            247,
+            827
+          ],
+          "candidate_ink_bounds_exclusive": [
+            74,
+            815,
+            244,
+            826
+          ],
+          "dx_dy": [
+            -2,
+            -1
+          ],
+          "right_edge_dx": -3,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        },
+        {
+          "item": "Guardian Circle chevron",
+          "search_rect_px": [
+            370,
+            805,
+            399,
+            837
+          ],
+          "reference_ink_bounds_exclusive": [
+            378,
+            817,
+            384,
+            827
+          ],
+          "candidate_ink_bounds_exclusive": [
+            380,
+            816,
+            386,
+            826
+          ],
+          "dx_dy": [
+            2,
+            -1
+          ],
+          "right_edge_dx": 2,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        }
+      ],
+      "card_edge_metrics": {
+        "method": "Original strongest-gradient numeric proof retained. Left/right edge positions use straight-side gradients; the main-bottom darkward peak includes shadow/blending, and lower-top is the lightward-peak predecessor. Treat these as detected raster features, not exact Flutter card-layout bounds.",
+        "reference": {
+          "left_border_x": 22,
+          "right_border_exclusive_x": 408,
+          "main_top_border_y": 306,
+          "main_bottom_transition_y": 701,
+          "lower_top_border_y": 716,
+          "lower_bottom_edge_transition_y": 901
+        },
+        "candidate": {
+          "left_border_x": 20,
+          "right_border_exclusive_x": 410,
+          "main_top_border_y": 306,
+          "main_bottom_transition_y": 703,
+          "lower_top_border_y": 716,
+          "lower_bottom_edge_transition_y": 901
+        },
+        "deltas_px": {
+          "left_border_x": -2,
+          "right_border_exclusive_x": 2,
+          "main_top_border_y": 0,
+          "main_bottom_transition_y": 2,
+          "lower_top_border_y": 0,
+          "lower_bottom_edge_transition_y": 0
+        },
+        "every_edge_move_within_3px": true,
+        "card_gap_reference_px": 14,
+        "card_gap_candidate_px": 12,
+        "gap_note": "Gradient-feature inferred gap14\u219212; detected main-bottom+2/lower-top0. This arithmetic is separate from the source gap constant16\u219212 and from supplementary RGB-threshold feature rows."
+      },
+      "surface_rgb_samples": [
+        {
+          "surface": "page",
+          "xy": [
+            10,
+            500
+          ],
+          "reference_rgb": [
+            240,
+            234,
+            223
+          ],
+          "candidate_rgb": [
+            243,
+            236,
+            225
+          ],
+          "rgb_delta": [
+            3,
+            2,
+            2
+          ]
+        },
+        {
+          "surface": "upper_card",
+          "xy": [
+            215,
+            325
+          ],
+          "reference_rgb": [
+            245,
+            240,
+            231
+          ],
+          "candidate_rgb": [
+            248,
+            243,
+            234
+          ],
+          "rgb_delta": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "surface": "lower_card",
+          "xy": [
+            215,
+            880
+          ],
+          "reference_rgb": [
+            243,
+            238,
+            228
+          ],
+          "candidate_rgb": [
+            247,
+            241,
+            232
+          ],
+          "rgb_delta": [
+            4,
+            3,
+            4
+          ]
+        },
+        {
+          "surface": "upper_card_edge",
+          "xy": [
+            215,
+            306
+          ],
+          "reference_rgb": [
+            237,
+            231,
+            222
+          ],
+          "candidate_rgb": [
+            238,
+            232,
+            223
+          ],
+          "rgb_delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "surface": "card_shadow",
+          "xy": [
+            215,
+            710
+          ],
+          "reference_rgb": [
+            228,
+            220,
+            208
+          ],
+          "candidate_rgb": [
+            235,
+            228,
+            216
+          ],
+          "rgb_delta": [
+            7,
+            8,
+            8
+          ]
+        }
+      ],
+      "different_rgb_pixels": 273233,
+      "different_rgb_fraction": 0.6817871045014473,
+      "approved_golden_still_matches_comparison_reference": true,
+      "fresh_resume_candidate_matches_evidence_candidate": true,
+      "retained_content_inventory": {
+        "name": "Adam",
+        "status": "YOU ARE HIS MAIN GUARDIAN",
+        "rows": [
+          "Status: \u2713 Active \u00b7 linked 20 Sep 2026",
+          "Role: Main Guardian",
+          "Journeys: View and Chat",
+          "Journey requests: You see them",
+          "Past summaries: Always shared"
+        ],
+        "lower_card": [
+          "Current Journey",
+          "With Sara \u00b7 Family Review",
+          "Adam\u2019s Guardian Circle"
+        ],
+        "icons": [
+          "Current Journey people icon",
+          "Guardian Circle people icon"
+        ],
+        "chevrons": 2
+      },
+      "retained_card_count": 2,
+      "content_check": "Original pixels plus targeted current/baseline source read retain the same words, five fact-row order, icons, chevrons, avatar/name and two cards. No added/removed content found.",
+      "direct_scanline_feature_measurement": {
+        "method": "Original center-column RGB transitions, confirmed from each quoted scanline: main bottom is first row after y695 with red at least10 below interior red; lower top is one row before first red>=246 in y714..722. Straight-side borders x22/408\u219220/410 are confirmed by horizontal edge scanlines. These are raster feature rows, not stale Flutter probe doubles.",
+        "reference": {
+          "left_border_x": 22,
+          "right_border_exclusive_x": 408,
+          "main_top_border_y": 306,
+          "main_bottom_fill_to_edge_row_y": 700,
+          "lower_top_border_y": 717,
+          "lower_bottom_edge_transition_y": 901
+        },
+        "candidate": {
+          "left_border_x": 20,
+          "right_border_exclusive_x": 410,
+          "main_top_border_y": 306,
+          "main_bottom_fill_to_edge_row_y": 703,
+          "lower_top_border_y": 716,
+          "lower_bottom_edge_transition_y": 901
+        },
+        "deltas_px": {
+          "left_border_x": -2,
+          "right_border_exclusive_x": 2,
+          "main_top_border_y": 0,
+          "main_bottom_fill_to_edge_row_y": 3,
+          "lower_top_border_y": -1,
+          "lower_bottom_edge_transition_y": 0
+        },
+        "every_edge_move_within_3px": true,
+        "card_gap_reference_px": 16,
+        "card_gap_candidate_px": 12,
+        "gap_note": "The16\u219212 count here is between this method\u2019s separately defined raster features. It is not substituted for the original gradient-peak proof.",
+        "method_note": "Supplementary feature rows selected from explicit RGB changes; these are raster features, not measured Flutter layout doubles."
+      },
+      "source_constants_read": {
+        "baseline_page_side_padding": 22,
+        "candidate_page_side_padding": 20,
+        "card_padding_both": 16,
+        "baseline_card_gap": 16,
+        "candidate_card_gap": 12,
+        "qualification": "Constants read from source; no current Flutter layout probe was run or geometric-double delta asserted."
+      }
+    },
+    {
+      "fixture": "g12_seeker__yusuf_additional",
+      "reference_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/golden_review/g12_seeker__yusuf_additional__approved_reference.png",
+      "reference_sha256": "3e7428f7f5e9e10fb7cc5e8d10239fb82e9a152a348ce743b888bdd125e7c5b8",
+      "candidate_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/golden_review/g12_seeker__yusuf_additional__candidate.png",
+      "candidate_sha256": "be9f54b2e22f051a3baf051ddc83c23f956ce765ee2cd1c54870dc34fa697e9b",
+      "png_size": [
+        430,
+        932
+      ],
+      "pixel_ratio": 1,
+      "text_scale": 1,
+      "original_images_viewed": true,
+      "raw_rgba_identity": [
+        {
+          "item": "avatar_and_name_region",
+          "rect_px": [
+            165,
+            130,
+            268,
+            267
+          ],
+          "rgba_identical": true,
+          "reference_rgba_sha256": "afd12eae005df741d33dddbe8ec9d121868338e102a08862466acf09ac743912",
+          "candidate_rgba_sha256": "afd12eae005df741d33dddbe8ec9d121868338e102a08862466acf09ac743912",
+          "alpha_values": [
+            [
+              255
+            ],
+            [
+              255
+            ]
+          ]
+        },
+        {
+          "item": "avatar",
+          "rect_px": [
+            173,
+            134,
+            257,
+            218
+          ],
+          "rgba_identical": true,
+          "reference_rgba_sha256": "ca7b237aaa49d3a815694d9e35664416dda44da1f9755b5690fa03624db56ae0",
+          "candidate_rgba_sha256": "ca7b237aaa49d3a815694d9e35664416dda44da1f9755b5690fa03624db56ae0",
+          "alpha_values": [
+            [
+              255
+            ],
+            [
+              255
+            ]
+          ]
+        },
+        {
+          "item": "name",
+          "rect_px": [
+            170,
+            230,
+            265,
+            265
+          ],
+          "rgba_identical": true,
+          "reference_rgba_sha256": "699b124a5a6a09d3e3f5bc73d43296f834ba6ca2f173e1fc8c4ed4316001385a",
+          "candidate_rgba_sha256": "699b124a5a6a09d3e3f5bc73d43296f834ba6ca2f173e1fc8c4ed4316001385a",
+          "alpha_values": [
+            [
+              255
+            ],
+            [
+              255
+            ]
+          ]
+        }
+      ],
+      "gold_status_line": {
+        "reference_ink_bounds_exclusive": [
+          105,
+          274,
+          323,
+          282
+        ],
+        "candidate_ink_bounds_exclusive": [
+          107,
+          274,
+          322,
+          282
+        ],
+        "all_bound_changes_within_3px": true,
+        "basis": "Label11 tracking1 replaces old1.1; same wording, same vertical extent."
+      },
+      "fact_rows": [
+        {
+          "row": "Status",
+          "label_reference_ink_bounds_exclusive": [
+            40,
+            354,
+            84,
+            364
+          ],
+          "label_candidate_ink_bounds_exclusive": [
+            38,
+            354,
+            82,
+            364
+          ],
+          "label_dx_dy": [
+            -2,
+            0
+          ],
+          "value_reference_ink_bounds_exclusive": [
+            188,
+            352,
+            390,
+            363
+          ],
+          "value_candidate_ink_bounds_exclusive": [
+            204,
+            353,
+            392,
+            363
+          ],
+          "right_aligned_value_right_anchor_dx": 2,
+          "value_top_dy": 1,
+          "value_left_glyph_edge_delta_due_to_14_to_13_size": 16,
+          "anchor_moves_within_3px": true
+        },
+        {
+          "row": "Role",
+          "label_reference_ink_bounds_exclusive": [
+            40,
+            425,
+            69,
+            436
+          ],
+          "label_candidate_ink_bounds_exclusive": [
+            38,
+            426,
+            67,
+            437
+          ],
+          "label_dx_dy": [
+            -2,
+            1
+          ],
+          "value_reference_ink_bounds_exclusive": [
+            246,
+            425,
+            390,
+            436
+          ],
+          "value_candidate_ink_bounds_exclusive": [
+            258,
+            426,
+            392,
+            436
+          ],
+          "right_aligned_value_right_anchor_dx": 2,
+          "value_top_dy": 1,
+          "value_left_glyph_edge_delta_due_to_14_to_13_size": 12,
+          "anchor_moves_within_3px": true
+        },
+        {
+          "row": "Journeys",
+          "label_reference_ink_bounds_exclusive": [
+            40,
+            498,
+            104,
+            512
+          ],
+          "label_candidate_ink_bounds_exclusive": [
+            38,
+            500,
+            102,
+            514
+          ],
+          "label_dx_dy": [
+            -2,
+            2
+          ],
+          "value_reference_ink_bounds_exclusive": [
+            133,
+            497,
+            391,
+            512
+          ],
+          "value_candidate_ink_bounds_exclusive": [
+            153,
+            499,
+            393,
+            512
+          ],
+          "right_aligned_value_right_anchor_dx": 2,
+          "value_top_dy": 2,
+          "value_left_glyph_edge_delta_due_to_14_to_13_size": 20,
+          "anchor_moves_within_3px": true
+        },
+        {
+          "row": "Journey requests",
+          "label_reference_ink_bounds_exclusive": [
+            40,
+            571,
+            163,
+            585
+          ],
+          "label_candidate_ink_bounds_exclusive": [
+            38,
+            573,
+            161,
+            587
+          ],
+          "label_dx_dy": [
+            -2,
+            2
+          ],
+          "value_reference_ink_bounds_exclusive": [
+            251,
+            570,
+            391,
+            585
+          ],
+          "value_candidate_ink_bounds_exclusive": [
+            263,
+            572,
+            393,
+            585
+          ],
+          "right_aligned_value_right_anchor_dx": 2,
+          "value_top_dy": 2,
+          "value_left_glyph_edge_delta_due_to_14_to_13_size": 12,
+          "anchor_moves_within_3px": true
+        },
+        {
+          "row": "Past summaries",
+          "label_reference_ink_bounds_exclusive": [
+            40,
+            642,
+            155,
+            653
+          ],
+          "label_candidate_ink_bounds_exclusive": [
+            38,
+            645,
+            153,
+            656
+          ],
+          "label_dx_dy": [
+            -2,
+            3
+          ],
+          "value_reference_ink_bounds_exclusive": [
+            313,
+            642,
+            390,
+            653
+          ],
+          "value_candidate_ink_bounds_exclusive": [
+            320,
+            645,
+            392,
+            655
+          ],
+          "right_aligned_value_right_anchor_dx": 2,
+          "value_top_dy": 3,
+          "value_left_glyph_edge_delta_due_to_14_to_13_size": 7,
+          "anchor_moves_within_3px": true
+        }
+      ],
+      "lower_card_items": [
+        {
+          "item": "No current Journey",
+          "search_rect_px": [
+            30,
+            748,
+            350,
+            776
+          ],
+          "reference_ink_bounds_exclusive": [
+            40,
+            755,
+            176,
+            769
+          ],
+          "candidate_ink_bounds_exclusive": [
+            38,
+            754,
+            174,
+            768
+          ],
+          "dx_dy": [
+            -2,
+            -1
+          ],
+          "right_edge_dx": -2,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        },
+        {
+          "item": "Guardian Circle icon",
+          "search_rect_px": [
+            30,
+            795,
+            65,
+            830
+          ],
+          "reference_ink_bounds_exclusive": [
+            40,
+            804,
+            60,
+            816
+          ],
+          "candidate_ink_bounds_exclusive": [
+            38,
+            803,
+            58,
+            815
+          ],
+          "dx_dy": [
+            -2,
+            -1
+          ],
+          "right_edge_dx": -2,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        },
+        {
+          "item": "Guardian Circle title",
+          "search_rect_px": [
+            65,
+            795,
+            350,
+            830
+          ],
+          "reference_ink_bounds_exclusive": [
+            75,
+            804,
+            242,
+            815
+          ],
+          "candidate_ink_bounds_exclusive": [
+            73,
+            803,
+            240,
+            814
+          ],
+          "dx_dy": [
+            -2,
+            -1
+          ],
+          "right_edge_dx": -2,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        },
+        {
+          "item": "Guardian Circle chevron",
+          "search_rect_px": [
+            370,
+            795,
+            399,
+            830
+          ],
+          "reference_ink_bounds_exclusive": [
+            378,
+            805,
+            384,
+            815
+          ],
+          "candidate_ink_bounds_exclusive": [
+            380,
+            804,
+            386,
+            814
+          ],
+          "dx_dy": [
+            2,
+            -1
+          ],
+          "right_edge_dx": 2,
+          "bottom_edge_dy": -1,
+          "all_bound_changes_within_3px": true
+        }
+      ],
+      "card_edge_metrics": {
+        "method": "Original strongest-gradient numeric proof retained. Left/right edge positions use straight-side gradients; the main-bottom darkward peak includes shadow/blending, and lower-top is the lightward-peak predecessor. Treat these as detected raster features, not exact Flutter card-layout bounds.",
+        "reference": {
+          "left_border_x": 22,
+          "right_border_exclusive_x": 408,
+          "main_top_border_y": 306,
+          "main_bottom_transition_y": 701,
+          "lower_top_border_y": 716,
+          "lower_bottom_edge_transition_y": 901
+        },
+        "candidate": {
+          "left_border_x": 20,
+          "right_border_exclusive_x": 410,
+          "main_top_border_y": 306,
+          "main_bottom_transition_y": 703,
+          "lower_top_border_y": 716,
+          "lower_bottom_edge_transition_y": 901
+        },
+        "deltas_px": {
+          "left_border_x": -2,
+          "right_border_exclusive_x": 2,
+          "main_top_border_y": 0,
+          "main_bottom_transition_y": 2,
+          "lower_top_border_y": 0,
+          "lower_bottom_edge_transition_y": 0
+        },
+        "every_edge_move_within_3px": true,
+        "card_gap_reference_px": 14,
+        "card_gap_candidate_px": 12,
+        "gap_note": "Gradient-feature inferred gap14\u219212; detected main-bottom+2/lower-top0. This arithmetic is separate from the source gap constant16\u219212 and from supplementary RGB-threshold feature rows."
+      },
+      "surface_rgb_samples": [
+        {
+          "surface": "page",
+          "xy": [
+            10,
+            500
+          ],
+          "reference_rgb": [
+            240,
+            234,
+            223
+          ],
+          "candidate_rgb": [
+            243,
+            236,
+            225
+          ],
+          "rgb_delta": [
+            3,
+            2,
+            2
+          ]
+        },
+        {
+          "surface": "upper_card",
+          "xy": [
+            215,
+            325
+          ],
+          "reference_rgb": [
+            245,
+            240,
+            231
+          ],
+          "candidate_rgb": [
+            248,
+            243,
+            234
+          ],
+          "rgb_delta": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "surface": "lower_card",
+          "xy": [
+            215,
+            880
+          ],
+          "reference_rgb": [
+            243,
+            238,
+            228
+          ],
+          "candidate_rgb": [
+            247,
+            241,
+            232
+          ],
+          "rgb_delta": [
+            4,
+            3,
+            4
+          ]
+        },
+        {
+          "surface": "upper_card_edge",
+          "xy": [
+            215,
+            306
+          ],
+          "reference_rgb": [
+            237,
+            231,
+            222
+          ],
+          "candidate_rgb": [
+            238,
+            232,
+            223
+          ],
+          "rgb_delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "surface": "card_shadow",
+          "xy": [
+            215,
+            710
+          ],
+          "reference_rgb": [
+            228,
+            220,
+            208
+          ],
+          "candidate_rgb": [
+            235,
+            228,
+            216
+          ],
+          "rgb_delta": [
+            7,
+            8,
+            8
+          ]
+        }
+      ],
+      "different_rgb_pixels": 273414,
+      "different_rgb_fraction": 0.6822387463818744,
+      "approved_golden_still_matches_comparison_reference": true,
+      "fresh_resume_candidate_matches_evidence_candidate": true,
+      "retained_content_inventory": {
+        "name": "Yusuf",
+        "status": "YOU ARE AN ADDITIONAL GUARDIAN",
+        "rows": [
+          "Status: \u2713 Active \u00b7 linked 02 Oct 2026",
+          "Role: Additional Guardian",
+          "Journeys: As Yusuf allows, Journey by Journey",
+          "Journey requests: Main Guardian only",
+          "Past summaries: Not shared"
+        ],
+        "lower_card": [
+          "No current Journey",
+          "Yusuf\u2019s Guardian Circle"
+        ],
+        "icons": [
+          "Guardian Circle people icon"
+        ],
+        "chevrons": 1
+      },
+      "retained_card_count": 2,
+      "content_check": "Original pixels plus targeted current/baseline source read retain the same words, five fact-row order, icons, chevrons, avatar/name and two cards. No added/removed content found.",
+      "direct_scanline_feature_measurement": {
+        "method": "Original center-column RGB transitions, confirmed from each quoted scanline: main bottom is first row after y695 with red at least10 below interior red; lower top is one row before first red>=246 in y714..722. Straight-side borders x22/408\u219220/410 are confirmed by horizontal edge scanlines. These are raster feature rows, not stale Flutter probe doubles.",
+        "reference": {
+          "left_border_x": 22,
+          "right_border_exclusive_x": 408,
+          "main_top_border_y": 306,
+          "main_bottom_fill_to_edge_row_y": 700,
+          "lower_top_border_y": 717,
+          "lower_bottom_edge_transition_y": 901
+        },
+        "candidate": {
+          "left_border_x": 20,
+          "right_border_exclusive_x": 410,
+          "main_top_border_y": 306,
+          "main_bottom_fill_to_edge_row_y": 703,
+          "lower_top_border_y": 716,
+          "lower_bottom_edge_transition_y": 901
+        },
+        "deltas_px": {
+          "left_border_x": -2,
+          "right_border_exclusive_x": 2,
+          "main_top_border_y": 0,
+          "main_bottom_fill_to_edge_row_y": 3,
+          "lower_top_border_y": -1,
+          "lower_bottom_edge_transition_y": 0
+        },
+        "every_edge_move_within_3px": true,
+        "card_gap_reference_px": 16,
+        "card_gap_candidate_px": 12,
+        "gap_note": "The16\u219212 count here is between this method\u2019s separately defined raster features. It is not substituted for the original gradient-peak proof.",
+        "method_note": "Supplementary feature rows selected from explicit RGB changes; these are raster features, not measured Flutter layout doubles."
+      },
+      "source_constants_read": {
+        "baseline_page_side_padding": 22,
+        "candidate_page_side_padding": 20,
+        "card_padding_both": 16,
+        "baseline_card_gap": 16,
+        "candidate_card_gap": 12,
+        "qualification": "Constants read from source; no current Flutter layout probe was run or geometric-double delta asserted."
+      }
+    }
+  ],
+  "unauthorized_movements": [],
+  "limitations": [
+    "Exact PNGs remain DIFFERENT; no full pixel MATCH claim.",
+    "Text size changes legitimately alter a value glyph\u2019s left edge by7\u201320px while its right alignment anchor moves only2px. Those width changes are listed separately from position moves.",
+    "The source gap constant changes16\u219212. Original gradient-derived raster features imply14\u219212; a separate explicit RGB-threshold feature method implies16\u219212. Neither is claimed to be a measured Flutter layout bound. In both methods every individual detected card-edge feature moves at most3px.",
+    "Earlier previews misleadingly omitted some avatar/name content; rawRGBA patch identity is authoritative."
+  ],
+  "protected_edits_performed": false
+}

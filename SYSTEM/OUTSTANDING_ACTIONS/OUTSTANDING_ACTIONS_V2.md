@@ -2094,258 +2094,12 @@ Title:       Identity verification in the app — photo
              verification, ID-document verification, face
              verification (Founder directive 2026-08-28,
              recorded; definition round pending)
-Status:      OPEN — Stripe enquiry HELD by Founder 2026-09-13;
-             Gmail draft retained for the Founder to send manually
-             when ready. No provider message has been sent by Codex.
-             Current outreach note and release condition below.
-             HISTORICAL INTAKE STATUS (2026-08-28):
-             RECORDED, NOT YET SCOPED. Founder: "we
-             gotta add into app identification. photo
-             verification / id verification / face
-             verification." Nothing is built or promised in
-             current Terms wording (Legal Research V1
-             explicitly requires a best-efforts verification
-             disclaimer BECAUSE none exists). Definition
-             round must settle, in order: (1) product scope
-             — which of the three layers at launch, which
-             users (Seekers only? Guardians?), mandatory vs
-             badge; (2) provider vs in-house (candidates to
-             evaluate: Stripe Identity, Onfido, Veriff,
-             Persona — costs per check are a real unit-
-             economics input to pricing); (3) LEGAL GATE:
-             face verification/biometric matching is UK GDPR
-             special-category (Article 9) biometric data —
-             explicit consent + DPIA required; ID-document
-             images carry their own retention/security
-             duties; joins the existing solicitor
-             instruction list alongside the Art. 9
-             compatibility axes (OA-ZYRA-259 gate, Chapter 2
-             review section 6 — one instruction can cover
-             all); (4) "verified" badge product rules —
-             Guardian Page Review V1 gap 1 refusal ("no
-             verified badge — nothing to verify against")
-             becomes closable once this exists; (5) Terms/
-             privacy-policy wording update at build time;
-             (6) ADDED 2026-08-29 per DR-ZYRA-219 item 8:
-             the "full account activation" CAPABILITY MATRIX
-             — define exactly which capabilities require a
-             verified person identity, ruling at minimum on
-             onboarding, Browse, Consider/Save/Pass,
-             matching, Potential Journey, Active Journey,
-             Guardian linking, messaging, purchases;
-             ambiguity prohibited.
-             NOTE: Apple Developer membership (OA-ZYRA-267)
-             is unrelated technically but both were directed
-             in the same Founder message toward App Store
-             readiness.
-Evidence:    Founder chat directive 2026-08-28; ZYRA_LEGAL_
-             RESEARCH_CURRENT_VERSION_V1.md (verification
-             disclaimer + Art. 9 handling); ZYRA_GUARDIAN_
-             PAGE_REVIEW_CURRENT_VERSION_V1.md gap 1
-             PROGRESS 2026-08-29: provider evaluation
-             COMPLETE (OA-ZYRA-280 closed; 027 verified).
-             Sumsub = conditional launch lead per 027 §11;
-             eight acceptance conditions recorded there.
-             FOUNDER ACTIONS NOW THE CRITICAL PATH:
-             (a) create a Sumsub sandbox/trial account
-             (Founder-only — accounts/keys never touch the
-             AI seats) and request the written all-in quote
-             (IDV + liveness + face match + Similar Search
-             API + manual-review routing, chargeable-event
-             definitions) plus the DPA/retention/data-
-             location pack; (b) optionally request Stripe
-             Identity test access via the existing Stripe
-             onboarding + written answer on exposing
-             duplicate-selfie insight as an account-local
-             API/webhook flag (fallback path); (c) the
-             capability matrix (DR-ZYRA-219 item 8, listed
-             at (6) below) — Fable will draft the decision
-             sheet on request; (d) SUPERSEDED by DR-ZYRA-220
-             (2026-08-29): NO solicitor engagement — the
-             prepared pack was withdrawn/archived the same
-             day; its seven questions became the IN-HOUSE
-             compliance checklist (Fable drafts consent
-             wording, privacy policy and DPIA; Founder
-             reviews, accepts provider terms and signs;
-             risk acceptance recorded in DR-ZYRA-220). All
-             earlier "solicitor gate" mentions across this
-             register are historical text and read as
-             "DR-ZYRA-220 self-serve compliance path" from
-             2026-08-29 onward.
-             Profile-photo-vs-selfie matching stays OFF
-             until separately proved and approved (027 §11
-             condition 8).
-             FOUNDER DIRECTION 2026-08-29 (post-027 ruling,
-             recorded verbatim-in-substance): (1) Sumsub
-             stays CONDITIONAL lead — not finally selected
-             until written confirmation of: duplicate-person
-             detection capability; programmatic/API access
-             to the duplicate signal; duplicate = review/
-             flag only, NEVER automatic ban; human-review
-             workflow; search limited to ZYRA's own
-             population where required; full pricing; DPA;
-             retention; data location/residency;
-             sub-processors; deletion behaviour; UK/GDPR
-             position. Founder handles the account creation
-             when ready. (2) Stripe Identity stays LIVE
-             FALLBACK — route stays open; written answer
-             still needed on API/programmatic exposure of
-             the duplicate insight; no test access created
-             yet. (3) Veriff OUT while its documented
-             behaviour auto-declines duplicates — product
-             rule restated: duplicate signal -> human review
-             -> Founder/authorised resolution; NEVER an
-             automatic ban solely from duplicate detection.
-             Re-entry only on written non-blocking
-             configuration. (4) GO: Fable drafts the
-             capability matrix (Founder-first decision
-             sheet; UNKNOWN where written provider evidence
-             is absent). (5) GO: Fable prepares the
-             solicitor instruction pack from 027 §9 —
-             PREPARED ONLY, sent nowhere; engineering
-             assumptions separated from legal questions.
-             (6) OA-ZYRA-266 is the MASTER IDV record — no
-             further IDV OAs unless something becomes a
-             genuinely independent project. (7) CHECKPOINT:
-             matrix + solicitor pack return to the Founder
-             TOGETHER; he then rules on required
-             capabilities, Sumsub sandbox/commercial pack,
-             Stripe fallback status, and what goes to the
-             solicitor. No production implementation before
-             those decisions; no provider commitment; no new
-             Codex implementation.
-             GO-FORWARD PLAN SAVED AS DIRECTED (Founder,
-             2026-08-29, post-DR-ZYRA-220): (i) DONE 2026-08-29 —
-             matrix RULED as DR-ZYRA-221: verification
-             mandatory AT ONBOARDING, app closed to
-             unverified users; all rows inherit REQUIRED; (ii) Founder
-             creates the Sumsub account (Fable drives the
-             browser; Founder types credentials), sandbox
-             keys collected, written all-in quote requested
-             (Similar Search API inclusion + chargeable-
-             event definitions); (iii) Google Cloud Vision
-             SafeSearch API enabled on the existing ZYRA App
-             project for the nudity/NSFW profile-photo
-             checker (Edge Function at upload; ~1,000 free/
-             month then ~$1.50/1,000; also satisfies App
-             Store Guideline 1.2 moderation with a Report
-             button); (iv) PHASE A CODE COMPLETE +
-             FABLE-VERIFIED 2026-08-29 (030/031): consent
-             screen (verbatim copy, versioned consent),
-             fail-closed new-account onboarding for Seeker +
-             Guardian, coarse state machine (verified +
-             duplicate-clear needed for Active Journey),
-             report UI + dev-only INTERNAL PREVIEW
-             moderation queue, migration STAGED at
-             supabase/migrations/20260829183507_* and
-             LIVE-PROBED NOT APPLIED (0 tables/routines);
-             existing-account retrofit fuse dormant
-             (defaultValue: false) so current members are
-             not locked out pre-provider. 656/656 tests.
-             MIGRATION APPLIED 2026-08-29 under written
-             Founder GO (scope as stated: private schema, no
-             enforcement, no user impact, no provider
-             dependency, fuse off, reversible pre-
-             production). Applied by Fable via the Supabase
-             MCP with the byte-identical staged SQL (hash
-             re-verified 78eb82c8... before apply); history
-             row inserted under the EXACT local version
-             20260829183507 so the CLI stays in sync.
-             SIX-POINT POST-APPLY VERIFICATION ALL PASS:
-             (1) 2 private tables + 8 IDV routines created;
-             (2) RLS on both tables, zero anon/authenticated
-             grants, schema USAGE false for anon+
-             authenticated / true for service_role;
-             (3) auth/onboarding untouched (auth.users 150,
-             purely additive DDL); (4) no user blocked
-             (fuse dormant, 0 attempt rows, nothing live
-             reads the tables); (5) no provider call
-             possible (attach/record functions refuse
-             authenticated, no Edge Functions, no keys);
-             (6) feature OFF pending explicit Founder
-             activation — applying ≠ enabling, recorded.
-             FOUNDER ACTION — SUMSUB FORM NOT YET CONFIRMED:
-             mailbox searched in:anywhere for sumsub — ZERO
-             threads, so no submission acknowledgement
-             exists; treat the form as NOT submitted until
-             the Founder confirms or a Sumsub email lands
-             (daily triage watches). No provider keys/
-             accounts/commercial terms without the Founder.
-             VISION: GO to technically prepare/enable the
-             SafeSearch API at next console session
-             (required by the approved photo-checker
-             architecture); BEHAVIOURAL THRESHOLDS remain
-             Founder-controlled — 030 §8 values presented
-             for approval, NOT ratified. PENDING FOUNDER:
-             Sumsub form/account; threshold ruling. PENDING
-             FABLE: privacy policy + DPIA drafts. Codex
-             activation-audit release blocker recorded (030
-             §6): server-wide RLS/RPC enforcement audit
-             required before production enforcement.
-             DEV-SIGNUP CHECK ANSWERED (Codex, 2026-08-30,
-             accepted): dev signup completes VISUALLY via a
-             local verified state despite the unavailable
-             provider adapter, and devPreview deliberately
-             skips both profile-creation calls — no new
-             Supabase auth/profile test account is minted
-             (pre-existing preview behaviour, not an IDV
-             regression); seeded-account switching remains;
-             8/8 focused tests. PRACTICAL CONSEQUENCE:
-             visual flows + seeded accounts cover Founder
-             testing in the interim; creating NEW real test
-             accounts waits for Phase B (provider live).
-             Original brief: MESSAGES/029 (phased: A now;
-             B on keys; C on Vision). Plan history:
-             explicit-consent screen (DR-ZYRA-220 in-house
-             wording by Fable), Sumsub Flutter SDK
-             bank-style ID+face flow, verification gates per
-             the ruled matrix, SafeSearch photo pipeline +
-             review queue + report mechanism. Fable also
-             drafts privacy policy + DPIA for Founder
-             sign-off alongside.
-             CURRENT OUTREACH UPDATE 2026-09-13 — Founder prefers
-             Stripe for a small launch, with Sumsub a possible later
-             option; this is not provider activation or clearance of
-             eligibility, duplicate-review, privacy or spending gates.
-             Codex prepared and read-back verified one Gmail draft:
-             From admin@zyraconnect.app;
-             To shefat.fatma@growth.stripe.com (existing Stripe UKI
-             Growth contact); subject "ZYRA — Stripe Identity
-             eligibility and launch setup"; no CC/BCC, attachments
-             or links. Draft ID r-6221284074265540589;
-             message/thread ID 1a09a5c49f8230e4. Questions cover
-             matrimonial-use eligibility, duplicate API/manual review,
-             charge/retry bounds, and data-processing/retention terms.
-             FOUNDER HOLD: do not send. Founder wants to avoid further
-             external disclosure of the business name before securing
-             the company name; this records his stated concern, not
-             an independent company-name or trade-mark status check.
-             He has seen the draft and will send it himself when ready.
-             Gmail recheck: retained as DRAFT, unchanged and unsent.
-             Owner: Founder (manual send/readiness); Codex (record).
-             Release: Founder manually sends, or issues a fresh exact
-             instruction to send the then-reviewed draft. "Soon" is
-             not a deadline or authority to auto-send or schedule a send.
-             No alias/account, provider, app, database or pricing change;
-             no new OA identifier. Existing OA-ZYRA-266 remains OPEN.
-             PUBLIC-WEBSITE FOLLOW-UP 2026-09-20 — once mandatory identity
-             verification is genuinely provider-backed, enforced before app
-             use and post-verified, add prominent evidence-backed website copy
-             explaining that ZYRA members are verified before they can use the
-             member experience. Do not publish an absolute verification claim
-             while the provider, enforcement fuse, exceptions, terminology or
-             legal wording remain unresolved. The final website statement must
-             match the implemented capability and approved disclaimer exactly.
-             True pre-state and verification receipt: task-local
-             reviews/idv-2026/oa266-stripe-hold-prestate.VE6QA3/ and
-             reviews/idv-2026/OA_ZYRA_266_STRIPE_OUTREACH_HOLD_2026-09-13.md
-             under /Users/shakeelahmad/Documents/Codex/2026-08-29/
-             supabase-plugin-supabase-openai-curated-remote-3/.
-Target:      Fable definition brief (scope/provider/legal
-             gates) -> Founder decisions -> solicitor
-             confirmation for biometric path -> Codex build
-             OA(s)
-
+Status:      OPEN - held by the Founder. The working detail of this action (provider choice, outreach, legal and
+             set-up history) moved on 1 Dec 2026 to the group's private register, OA-AIOS-481, under the
+             public-files rule (Fable lesson F57). Founder 1 Dec (BLACK UMBRELLA GROUP Claude chat, clickable):
+             "Move it now (Recommended)".
+Owner:       Founder
+Next:        See OA-AIOS-481 in the group's private register.
 ------------------------------------------------------------
 
 OA-ZYRA-268
@@ -3438,9 +3192,15 @@ Priority:    MEDIUM. Nothing is broken today and no real member has been
              affected. It is a latent defect that becomes expensive the moment
              real members upload from modern phones, which is precisely when
              it would be hardest to fix quietly.
-Status:      OPEN - awaiting the Founder's decision on the cap. Codex
-             recommends 1440 on both axes. No code and no Supabase
-             configuration has been changed by anyone.
+Status:      OPEN - cap chosen 22 Nov 2026: 1440 px (Founder, clickable "1440 px
+             (Recommended)", DR-ZYRA-364). Fable's check 22 Nov: the app already
+             does it - final JPEG 1440 px, quality 85, metadata removed,
+             fails safe (zyra_profile_photo_processor.dart), so actions 1 and 2
+             are finished. LEFT: (3) measure real output sizes; (4) the storage
+             limits for the clean server - carried in the group's private
+             register (OA-AIOS-475); (5) the seeded PNGs
+             stay in the lab only - the clean server has none; and the
+             location re-test on a real upload (OA-AIOS-401).
 Owner:       Codex (implementation, both parts) - Founder (decides the cap and
              approves the bucket limits) - Fable (raised it, holds the record)
 Raised:      2026-09-24
@@ -3919,6 +3679,9 @@ Status:      OPEN - found by Fable while building blueprint part 1 (OA-ZYRA-309)
 Update:      25 Oct - blueprint part 5 found 4 shared widgets the app never uses (tests only or
              nothing): fab_continue_button, glass_icon_button, zyra_family_pricing_card,
              zyra_paused_limit_refusal. Same decision as the screens: use on purpose or retire.
+Update:      22 Nov (Fable, checked in the code): five of the six screens and all four widgets are already gone.
+             Only ZyraGuardianCirclesInboxScreen is left (old app, opened by nothing, one test). Founder 22 Nov:
+             "Retire it (Recommended)" (DR-ZYRA-365). Queue line 128 (DOC-ZYRA-0515). Close when line 128 is BUILT.
 Owner:       Founder decides per screen after the freeze · Codex retires with its tests
 Acceptance:  Each screen is either reachable on purpose or retired with its tests, and the
              screen inventory shows no unreached screens.
@@ -3930,7 +3693,10 @@ Title:       Developer test functions in the production database - check they ca
 Category:    Security / Database
 Priority:    MEDIUM - guarded today; the guard depends on a sign-up setting
 Date:        2026-10-25
-Status:      OPEN - found by Fable in blueprint part 3 (OA-ZYRA-309). 13 functions
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-360 (same subject:
+             developer test functions and test accounts on the live project). The open checks of this entry carry over
+             there.
+             Was: OPEN - found by Fable in blueprint part 3 (OA-ZYRA-309). 13 functions
              (zyra_dev_* and zyra_debug_grant_credits) run with owner rights and are granted to
              every signed-in member; each refuses unless the caller's email ends in @zyra.test.
              Safe only while no one can create or confirm an account with such an email. Also:
@@ -4042,6 +3808,28 @@ Status:      OPEN (choice made 25 Oct, DR-ZYRA-274; review next) - found by Fabl
              caps, 13 pause-lock triggers). So the Founder has been reviewing a different app from the
              one members would get. Scale: lib 171,658 lines / 342 files; lib/dev 45,620 lines / 84 files;
              the preview ~24,700 lines; Pause in 40 non-dev files; leftover Pause code inside the preview too.
+Update:      1 Dec 2026 (Fable): Founder decision, BLACK UMBRELLA GROUP Claude chat (clickable): the Codex chat starts
+             removing the old app "After phone batches (Recommended)" - lines 155-157 are BUILT. Step 1 is queue line 160
+             (read-only removal map, brief DOC-ZYRA-0537): every app file is reached from the planned app by imports, so
+             the removal slices are written from that map. Queue line 159 (DOC-ZYRA-0536) removes the files nothing uses.
+             Open product question for the Founder: what a non-Founder account opens once the old app is gone.
+Update:      1 Dec 2026, later (Fable): asked what a non-Founder account should open once the old app is removed, the
+             Founder answered: "the old purple app needds to completly go". Recorded as the direction: the old (purple)
+             member app is removed completely; no part of it is kept as a fallback. What other accounts open until the
+             Ivory app is connected is not decided yet - Fable brings one recommendation with the line 160 map.
+Update:      1 Dec 2026, 10:55 UTC (Fable): line 160 BUILT - the removal map
+             (REPORTS/CURRENT/ZYRA_OLD_APP_REMOVAL_MAP_2026-12-01_V1.md): 98 old-only files / 59,009 lines, 157 shared,
+             27 entry; slices E1-E6 (shared moves), T (test separation), C0 (route cutover), R01-R14 and C1/C2
+             (retirement). Founder on what other accounts open (Q253): "it should run normally liek how the app will run
+             in real life" and "the sample people are for me the tester but in real life the apps gotta be ready without
+             any test thigns inside". Direction: no interim page and no sample data for anyone but the Founder; every
+             other account opens the real, connected Ivory app. So E1-E6 and the T slices are queued now (no visible
+             change); C0 and the retirement lines run when the Ivory app is connected to real accounts (after DESIGN
+             COMPLETE, OA-ZYRA-317), and the purple app is retired then with no fallback.
+Update:      1 Dec 2026, 18:15 UTC (Fable): shared moves E1-E6 BUILT (queue lines 161-166). On the Founder's word ("Write
+             the queue lines for the real app's test separation; it can start now") the test separation T01-T18 is queued
+             as lines 167-184 (143 kept test files, 8 per line; old-app cases move unchanged into _old_app sibling
+             files). Still waiting for the real connection: C0, R01-R14, C1/C2.
 Next:        1 Founder decides which app is ZYRA (question asked 25 Oct). 2 Fable runs a read-only deep
              review: every feature in both apps side by side, dead code, dev-only code shipped to members,
              duplicates, retired features still wired (Pause, Save, restart), unused files. 3 One clean-up
@@ -4070,6 +3858,8 @@ Update:      26 Oct - From blueprint part 6 (DOC-ZYRA-0288 §9): merge the three
 Update:      26 Oct - DECIDED, DR-ZYRA-279: keep android/; remove web/, windows/, linux/, macos/.
 Update:      26 Oct - Add: old-app call to the dropped function wali_has_wali_one (zyra_entitlement_service.dart);
              old Browse tables saves/passes/likes once the request model replaces them.
+Update:      1 Dec 2026 (Fable): OA-ZYRA-368 (audit F-12) merged here: move the planned app out of the dev folder, then
+             remove old screens and tests feature by feature; acceptance - one app.
 Owner:       Founder decides · Fable reviews and plans · Codex removes after the freeze
 Acceptance:  One app; every line of code is used by it or by its tests; retired features gone from app
              and server.
@@ -4090,7 +3880,7 @@ Priority:    HIGH - the planned ZYRA cannot serve real members without it
 Date:        2026-10-26
 Update:      14 Nov (Fable): after the live apply, check on the iPhone that a real ZYRA code link opens the found card
              through `zyra_resolve_code_link` (line 109 tested it on throw-away only; line 117 checked sample codes).
-Status:      12 Nov (Fable): new server needs from the 11 Nov LOCKs (DR-ZYRA-344/345) - QUESTIONS 83-84, 87-89, 91-92, 94-95: 10 Guardians with one Basic place, plan flag for rings, resend expired invitation, Circle past topics (no 30-day close), topic scores only for One or an Unlock, ignore Basic Nationality/Ethnicity filters, invitation knows the Basic place is used, keep crop originals and delete Storage files when a photo is removed; profile video = queue line 85. Earlier: OPEN - found in the planned-app deep review (DOC-ZYRA-0285 §4). The database lacks:
+Status:      OPEN - 12 Nov (Fable): new server needs from the 11 Nov LOCKs (DR-ZYRA-344/345) - QUESTIONS 83-84, 87-89, 91-92, 94-95: 10 Guardians with one Basic place, plan flag for rings, resend expired invitation, Circle past topics (no 30-day close), topic scores only for One or an Unlock, ignore Basic Nationality/Ethnicity filters, invitation knows the Basic place is used, keep crop originals and delete Storage files when a photo is removed; profile video = queue line 85. Earlier: OPEN - found in the planned-app deep review (DOC-ZYRA-0285 §4). The database lacks:
              (1) Introductions - a request to BEGIN a Journey (today: mutual like + one tap);
              (2) Preparing - both ready, places reserved for both; (3) Basic = 1 place after the £4.99
              joining fee (today: Basic gets 0, 24 Sep paid-only migration); (4) Journey Bio step;
@@ -4217,6 +4007,9 @@ Scope:       (1) Paid Guardian chat is by the Seeker's permission, never guarant
              Basic one-off, One monthly with auto-renewal, the 14-day trial once per verified person, Family
              places, Unlocks (3 a month with Seeker One, DR-ZYRA-288). (3) The clause matrix in the legal
              research DOC-ZYRA-0148 (cooling-off, auto-renewal, Guardian notice, special-category data).
+Update:      1 Dec 2026 (Fable): OA-ZYRA-365 (audit F-09) merged here. It adds one step: the Founder sends the adviser
+             the audit section 7 checklist (audit Q2); pages are updated from the review. Legal wording stays parked
+             until the Founder says the app is done.
 Owner:       Fable drafts · a solicitor reviews · Founder approves
 Next:        After the freeze and before OA-ZYRA-317 item 7 (purchases). Needs the company formed (OA-AIOS-386)
              for the company details.
@@ -4233,6 +4026,8 @@ Founder; then solicitor review.
 Update 3 Nov (Fable, own action): clause 3.8 Phone access and location added to the draft terms
 (BLACK UMBRELLA GROUP/LEGAL/ZYRA/, DOC-ZYRA-0330) from LOCK 12 V2 (DOC-ZYRA-0375); matches DPIA risk R14;
 solicitor item 8. Still waiting: company details (OA-AIOS-386), ICO (OA-AIOS-381), solicitor, Founder approval.
+Update 24 Nov (Fable, Founder 24 Nov): member-facing Terms of Use written as a draft (DOC-ZYRA-0518, private, group
+repo), updated to the LOCKs of 1-24 Nov; to be published at zyraconnect.app/terms after review and approval (DR-ZYRA-369).
 ------------------------------------------------------------
 
 
@@ -4271,6 +4066,9 @@ DONE 31 Oct (Fable, own action): DPIA draft DOC-ZYRA-0331 gains R13 (first name 
 DONE 4 Nov (Fable, own action): safety response DOC-ZYRA-0332 checked against all six DOC-ZYRA-0297 §6 items - adds §5a member
 removal process (10 steps), notices A-D, §12 rows 8-10; finding: no server function to suspend/disable/remove a member
 (for OA-ZYRA-317 / OA-AIOS-413). Founder to decide: re-joining after removal permanent or a set period.
+Update 24 Nov (Fable, Founder 24 Nov): complete Privacy Policy (DOC-ZYRA-0517) and the member page "How photos are
+kept safe" (DOC-ZYRA-0519) written as drafts (private, group repo); the 21 Nov sections draft is now DOC-ZYRA-0520
+(its old number clashed). Web addresses zyraconnect.app/privacy and /photo-safety (DR-ZYRA-369).
 ------------------------------------------------------------
 
 OA-ZYRA-323
@@ -4278,7 +4076,7 @@ Title:       Codex's native iOS build route is held - phone and simulator builds
 Category:    Build tooling / Release
 Priority:    HIGH - iPad and iPhone SE pictures (DR-ZYRA-297), phone checks and any TestFlight build depend on it
 Date:        2026-10-30
-Status:      UPDATED 1 Nov (Fable): the Founder's one-time PROFILE install ran 1 Nov 00:03 (queue line 72, 83dcb15, DR-ZYRA-339) and is used up. Founder, 31 Oct: repair the protected install route before 21 Nov (he is abroad 21 Nov - 14 Dec, OA-AIOS-420). Deadline 20 Nov. Was: OPEN - from the 29 Oct ZYRA chat note (items l, n) and Codex tasks 6-24: the native route is "HELD" by
+Status:      OPEN - uPDATED 1 Nov (Fable): the Founder's one-time PROFILE install ran 1 Nov 00:03 (queue line 72, 83dcb15, DR-ZYRA-339) and is used up. Founder, 31 Oct: repair the protected install route before 21 Nov (he is abroad 21 Nov - 14 Dec, OA-AIOS-420). Deadline 20 Nov. Was: OPEN - from the 29 Oct ZYRA chat note (items l, n) and Codex tasks 6-24: the native route is "HELD" by
              a SwiftPM nested-sandbox refusal in Codex's no_git_driver.mjs; on 29 Oct the paired iPhone 15 Pro Max
              was disconnected and no matching simulator existed. Codex captured with the visual-test render
              instead (430x932 @3x, no native status bar) and, rightly, did not install, bypass or create a
@@ -4301,7 +4099,12 @@ Title:       Guardian Circle shows past Journey summaries with sharing off and f
 Category:    Privacy / Guardians
 Priority:    HIGH - breaks DR-ZYRA-233 (past Journey summaries only with the Seeker's consent)
 Date:        2026-10-30
-Status:      OPEN - found by Codex in the LOCK 3 preflight (queue line 7, 29 Oct; ZYRA/REPORTS/EVIDENCE/
+Status:      CLOSED 2026-11-22 (Fable, asked by the ZYRA chat and the Founder) - design done (GUARDIAN_INFO V2 section 3b;
+             GUARDIAN_CIRCLE V4 "Who sees Past"), preview built (lines 18 and 103), old app has no leak (30 Oct), and the
+             server rule is in the clean baseline (zyra_attempt_summary_for_guardian; Circle Past admission, line 107)
+             with tests oa291 and f02 in the repository (not re-run today). The one step left - the rule live on a
+             real server - is carried by OA-ZYRA-358/359 and the group's OA-AIOS-475.
+             Was: OPEN - found by Codex in the LOCK 3 preflight (queue line 7, 29 Oct; ZYRA/REPORTS/EVIDENCE/
              LOCK3_GUARDIAN_INFO_2026-10-29/): in the Founder preview Hassan (linked 20 Sep) sees topics from
              Hafsa's Journey that ended 10 Sep, with "Share past Journey summaries" off; the resolver gives 12 past
              topics with no consent or link-date check. Line 13's fix failed because it still showed named topics
@@ -4387,6 +4190,8 @@ Date:        2026-11-01
 Status:      OPEN - LATER. Founder, 31 Oct 06:57 (ZYRA chat): "i want added to oa but we wont do yet but when we get
              to section or clsoer to app finiashed is setting up adverts for basic users and a tour of app for first
              time users". No design or queue line yet.
+Update:      1 Dec 2026 (Fable): OA-ZYRA-395 merged here. Before any advert design or LOCK: the checks in OA-AIOS-472
+             (group register) are closed, and the app is connected to the server (DR-ZYRA-357).
 Owner:       ZYRA chat proposes when the app is near finished · Founder decides
 Next:        Nothing now; raise when the app is near finished.
 Acceptance:  An approved advert design for Seeker and Guardian Basic, LOCKed and queued.
@@ -4408,7 +4213,7 @@ Title:       Preview sample data disagrees between the Seeker and Guardian views
 Category:    Founder preview / sample data
 Priority:    LOW
 Date:        2026-11-01
-Status:      UPDATED 2 Nov (Fable): 1 Nov check item (d) - the build d02 now shows Sara 'Stage 1 of 8 · Salam
+Status:      OPEN - uPDATED 2 Nov (Fable): 1 Nov check item (d) - the build d02 now shows Sara 'Stage 1 of 8 · Salam
              Exchange · Your turn: send Salam' while master j02/d02, the prototype and the Guardian side show Stage 4
              Family Review, 41 hours left. Question 8 was answered 1 Nov (line 56 BUILT); the Seeker sample is still
              not aligned. Was: OPEN - ZYRA chat morning check 31 Oct, item (b): the Seeker Journey tab shows Sara 'Your turn: answer
@@ -4424,7 +4229,11 @@ Title:       Settings still lists 'Pause My Profile' though Pause is retired for
 Category:    Product rules / Settings
 Priority:    MEDIUM - app, masters and prototype contradict DR-ZYRA-274
 Date:        2026-11-01
-Status:      OPEN - ZYRA chat morning check 31 Oct, item (f): Settings shows 'Pause My Profile' in the app, the LOCK
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): Pause My Profile is kept by Founder
+             decision - LOCK 44, 23 Nov (Pause My Profile as a full break; Private mode for Seeker One;
+             PRODUCT/APPROVED/PAUSE_PRIVATE/RECORD/LOCK_RECORD.md). Guardian Settings has no such row (PRIVACY_SECURITY
+             spec V1). The exception is on record, so the acceptance is met.
+             Was: OPEN - ZYRA chat morning check 31 Oct, item (f): Settings shows 'Pause My Profile' in the app, the LOCK
              12 masters and the prototype, but DR-ZYRA-274 retired Pause. Needs a decision: remove the row, or record
              an exception.
 Owner:       ZYRA chat shows the choice · Founder decides
@@ -4437,7 +4246,7 @@ Title:       Masters to redraw at the next change of their feature
 Category:    Design records
 Priority:    LOW
 Date:        2026-11-01
-Status:      UPDATED 2 Nov (Fable): add 1 Nov check item (b) - LOCK 19 and LOCK 18 masters draw the bottom pill
+Status:      OPEN - uPDATED 2 Nov (Fable): add 1 Nov check item (b) - LOCK 19 and LOCK 18 masters draw the bottom pill
              label gold; the app shows it in ink everywhere (line 71 rule); the prototype now follows the app (V138).
              Was: OPEN - ZYRA chat morning check 31 Oct, items (c), (d), (e), (h): LOCK 12 master has a centred Settings
              title (app left-aligned); LOCK 10 Country row grey 'Change' + arrow (app gold 'Change ›'); LOCK 8
@@ -4454,7 +4263,10 @@ Title:       Main Guardian card built without its gold outline (LOCK 19 V2)
 Category:    Build fidelity / charters rule 8
 Priority:    MEDIUM - a LOCKed detail missing from the build
 Date:        2026-11-02
-Status:      OPEN - ZYRA chat 1 Nov 05:41 check of line 48, item (a): masters k01, k02, k03, k17, k18 draw the Main
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-419. The fixes for this
+             entry were built (line 125, BUILT 22 Nov, for OA-ZYRA-397; lines 129 and 145, BUILT 27 Nov, for the others);
+             only the per-item confirmation is left, and OA-ZYRA-419 carries it.
+             Was: OPEN - ZYRA chat 1 Nov 05:41 check of line 48, item (a): masters k01, k02, k03, k17, k18 draw the Main
              Guardian (Hassan) card with a gold border; the built cards have the plain border. LOCK 19 V2 and LOCK 14
              V5 ("gold borders stay gold") apply; the prototype keeps gold.
 Owner:       ZYRA chat writes a fix line (LOCKed already) · Codex builds
@@ -4467,7 +4279,10 @@ Title:       Line 48 ZYRA Family sheets sit higher than the masters; price sheet
 Category:    Build fidelity / charters rule 8
 Priority:    LOW
 Date:        2026-11-02
-Status:      OPEN - ZYRA chat 1 Nov 05:41 check of line 48, item (c): built ZYRA Family sheets sit about 30 pt higher,
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-419. The fixes for this
+             entry were built (line 125, BUILT 22 Nov, for OA-ZYRA-397; lines 129 and 145, BUILT 27 Nov, for the others);
+             only the per-item confirmation is left, and OA-ZYRA-419 carries it.
+             Was: OPEN - ZYRA chat 1 Nov 05:41 check of line 48, item (c): built ZYRA Family sheets sit about 30 pt higher,
              and the price sheet puts "Now" in its own row above the "New" card (masters: one card). Words and buttons
              match.
 Owner:       ZYRA chat (fix line, or record that the build is right and redraw) · Codex
@@ -4480,7 +4295,10 @@ Title:       Shared floating shadow is a hard grey slab, masters show a soft sha
 Category:    Build fidelity / charters rule 8
 Priority:    MEDIUM - app-wide
 Date:        2026-11-03
-Status:      OPEN - ZYRA chat 2 Nov 05:42 build check (2026-11-02_ZYRA_CHAT_NOTE.md), item (a): under the Guardian Journeys and Ended Journeys cards, the "for Adam" pill, the tab bar,
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-419. The fixes for this
+             entry were built (line 125, BUILT 22 Nov, for OA-ZYRA-397; lines 129 and 145, BUILT 27 Nov, for the others);
+             only the per-item confirmation is left, and OA-ZYRA-419 carries it.
+             Was: OPEN - ZYRA chat 2 Nov 05:42 build check (2026-11-02_ZYRA_CHAT_NOTE.md), item (a): under the Guardian Journeys and Ended Journeys cards, the "for Adam" pill, the tab bar,
              the Seeker-page cards and the Sent/Received switch the app draws a solid grey offset band about 10 pt
              deep; LOCK 14 V5 masters show a soft "floating look". Comes from the shared widget (Codex QA recorded it
              as shared styling it was not allowed to change).
@@ -4494,7 +4312,10 @@ Title:       Icons drawn filled in the app; masters use outline icons
 Category:    Build fidelity / charters rule 8
 Priority:    MEDIUM - app-wide
 Date:        2026-11-03
-Status:      OPEN - ZYRA chat 2 Nov 05:42 build check (2026-11-02_ZYRA_CHAT_NOTE.md), item (b): tab bar (Network, Journey, My ZYRA, Guardian, Profile), empty-state icons and the Ended
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-419. The fixes for this
+             entry were built (line 125, BUILT 22 Nov, for OA-ZYRA-397; lines 129 and 145, BUILT 27 Nov, for the others);
+             only the per-item confirmation is left, and OA-ZYRA-419 carries it.
+             Was: OPEN - ZYRA chat 2 Nov 05:42 build check (2026-11-02_ZYRA_CHAT_NOTE.md), item (b): tab bar (Network, Journey, My ZYRA, Guardian, Profile), empty-state icons and the Ended
              Journeys clock are filled; masters are outline.
 Owner:       ZYRA chat (fix line from the LOCK, or record the build as right) · Codex builds · Founder if a choice
 Next:        ZYRA chat: same fix line as OA-ZYRA-343, or ask Shakeel which style stays.
@@ -4518,7 +4339,10 @@ Title:       Guardian Journeys photo card about 24 pt shorter than the g09 maste
 Category:    Build fidelity / charters rule 8
 Priority:    LOW
 Date:        2026-11-03
-Status:      OPEN - ZYRA chat 2 Nov 05:42 build check (2026-11-02_ZYRA_CHAT_NOTE.md), item (d): the Ended Journeys card therefore sits higher.
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-419. The fixes for this
+             entry were built (line 125, BUILT 22 Nov, for OA-ZYRA-397; lines 129 and 145, BUILT 27 Nov, for the others);
+             only the per-item confirmation is left, and OA-ZYRA-419 carries it.
+             Was: OPEN - ZYRA chat 2 Nov 05:42 build check (2026-11-02_ZYRA_CHAT_NOTE.md), item (d): the Ended Journeys card therefore sits higher.
 Owner:       ZYRA chat (fix line from the LOCK, or record the build as right) · Codex builds
 Next:        ZYRA chat: decide at the next Guardian tabs change.
 Acceptance:  Card height matches g09 masters.
@@ -4560,7 +4384,9 @@ Title:       Line 44 build check: Guardian Settings has no LOCK master (paired w
 Category:    Build fidelity / charters rule 8
 Priority:    LOW
 Date:        2026-11-05
-Status:      OPEN - ZYRA chat 5 Nov 13:28 build check (2026-11-05_ZYRA_CHAT_NOTE.md), item (a): DEV_TOGGLES/BUILT/
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): Guardian Settings has its own masters:
+             PRODUCT/APPROVED/UNITY_PASS/MASTERS/s01g_guardian_settings__top.png and s02g_guardian_settings__bottom.png.
+             Was: OPEN - ZYRA chat 5 Nov 13:28 build check (2026-11-05_ZYRA_CHAT_NOTE.md), item (a): DEV_TOGGLES/BUILT/
              MASTER_BUILD_PAIRS guardian_settings was compared with Seeker master s01.
 Owner:       ZYRA chat (add a Guardian Settings master, or record that LOCK 22 V4 covers both roles)
 Next:        ZYRA chat, when ZYRA design restarts (AD-AIOS-123).
@@ -4583,7 +4409,14 @@ Title:       56 LOCK masters moved out by group line 30 must be re-rendered with
 Category:    Build fidelity / public repo (AD-AIOS-121, AD-AIOS-137)
 Priority:    MEDIUM - no build check of these LOCKs can compare master and build until it is done
 Date:        2026-11-11
-Status:      OPEN - ZYRA chat note 10 Nov 05:39 item (a): after line 30 the MASTERS folders of APP_COLOURS, GUARDIAN_CARD,
+Status:      CLOSED 2026-11-23 (Fable, on the Founder's words "close the 56-pictures task") - the ZYRA chat re-made the
+             masters on 23 Nov from prototype V324 with placeholder photos (Founder clickable "Re-make 56 pictures").
+             Fable's check: 54 of the 56 listed paths exist again, all written 23 Nov; the two TAB_BAR pictures are
+             replaced by `seeker_tab_bar__one_size` and `guardian_tab_bar__one_size` (LOCK 6 V3 has one size); none of
+             the 56 files is identical to a moved original (hash check against PICTURE_CLASSIFICATION.tsv); two looked
+             at by eye (JOURNEY_TAB j02, GUARDIAN_CARD k02) show placeholder silhouettes only. The BUILT half of this
+             action (201 pictures) is carried by OA-ZYRA-399.
+             Was: OPEN - ZYRA chat note 10 Nov 05:39 item (a): after line 30 the MASTERS folders of APP_COLOURS, GUARDIAN_CARD,
              GUARDIAN_CIRCLE, GUARDIAN_TABS, JOURNEY_BLOCK_HIDE, JOURNEY_TAB, PAGE_DOTS, PROFILE_TAB, REQUESTS_AND_GUARDIANS,
              TAB_BAR and UNITY_PASS miss the 56 pictures moved to the private LEGAL folder (list in PICTURE_CLASSIFICATION.tsv);
              201 BUILT pictures likewise. ZYRA restarted 10 Nov (DR-ZYRA-342), so this is now due.
@@ -4631,10 +4464,17 @@ Title:       Design ZYRA's emails in one session with the ZYRA chat; weekly remi
 Category:    Product / emails (DR-ZYRA-348)
 Priority:    LOW - no member email goes out before launch
 Date:        2026-11-13
-Status:      OPEN - Founder 12 Nov 17:09: "we will talk about email later ... just remind me as again every. 7 days".
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): every listed email is designed and LOCKed
+             (LOCK 39, DR-ZYRA-368) and queue line 133 was BUILT 24 Nov. The weekly reminder was never created, so there
+             is nothing to switch off.
+             Was: OPEN - Founder 12 Nov 17:09: "we will talk about email later ... just remind me as again every. 7 days".
              List: PRODUCT/APPROVED/EMAILS/RECORD/EMAIL_LIST_CURRENT_VERSION_V1.md (welcome, you subscribed, subscription
              ending, sorry to see you go, the five LOCK 32 inactivity emails, recovery). The ZYRA chat asked Fable to set a
              7-day reminder (first Thu 19 Nov); the 04:15 task does not create schedules on its own - asked Shakeel 13 Nov.
+Update:      23 Nov (Fable): every email is designed and LOCKed - LOCK 39 (DR-ZYRA-368), queue line 133. The weekly
+             reminder was never created (no yes was recorded after 13 Nov; the scheduled-task list was checked on 22
+             and 23 Nov and holds no such task), so there is nothing to switch off and no reminder will be sent.
+             Close when line 133 is BUILT.
 Owner:       Shakeel (session, yes to the reminder) · ZYRA chat (design) · Fable (reminder)
 Next:        Shakeel: yes to the weekly reminder; then Fable creates it and switches it off after the email session.
 Acceptance:  Every listed email designed and LOCKed; reminder switched off.
@@ -4645,7 +4485,9 @@ Title:       ZYRA queue tidy: two lines numbered 100; lines 93 and 97 marked QUE
 Category:    Design loop (charters rules 9-10)
 Priority:    MEDIUM
 Date:        2026-11-13
-Status:      OPEN - 13 Nov 04:15: BUILD_QUEUE has two "100" lines (Fable's name-limit server line and the ZYRA chat's
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): checked 1 Dec - every queue line number is
+             unique (158 rows), lines 93 and 97 are BUILT, QUESTIONS 88 and 89 are ANSWERED. Acceptance met.
+             Was: OPEN - 13 Nov 04:15: BUILD_QUEUE has two "100" lines (Fable's name-limit server line and the ZYRA chat's
              My ZYRA title fix, both BUILT). Lines 93 and 97 are QUESTION but their rows (132, 133, 136) are ANSWERED -
              the app side is BUILT and on the iPhone; only the live server apply waits (OA-ZYRA-317). QUESTIONS 88 and 89
              (Fable, server contracts, 11 Nov) are still OPEN - 2 days.
@@ -4663,6 +4505,7 @@ Priority:    CRITICAL
 Date:        2026-11-13
 Status:      IN PROGRESS - 13 Nov Fable (Q4): queue rule added - BUILT = Preview; server and wiring lines carry "Live:
              no" until the Founder applies them. Wiring plan (P0-3) not started.
+             22 Nov: launch plan APPROVED (DR-ZYRA-363); design first, then the app is connected flow by flow.
 Owner:       Fable (states, wiring plan with the ZYRA chat); Founder decides
 Next:        Fable + ZYRA chat: wiring plan - order of screens and a server contract for each (after line 110).
 Acceptance:  Every BUILT server line shows Live yes/no; a wiring plan exists and is approved.
@@ -4677,6 +4520,7 @@ Date:        2026-11-13
 Status:      OPEN - queue line 110 (DOC-ZYRA-0507, clean production server, Founder "Yes, clean new server").
 Owner:       Founder approves live; Codex prepares
 Next:        Codex builds line 110 on throw-away databases; live step only on the Founder's own words.
+             22 Nov: follow-ups after the live apply are listed in the group's private register (OA-AIOS-475).
 Acceptance:  Production project built from the repository; each server line records applied live.
 Source:      ZYRA audit 13 Nov 2026 (ZYRA chat doc, sections 13-14); Founder 13 Nov "Yes, file them all (Recommended)"
 ------------------------------------------------------------
@@ -4700,6 +4544,10 @@ Priority:    HIGH
 Date:        2026-11-13
 Status:      OPEN - line 110 removes shortcuts, test tables and accounts from production. Founder to-do (OA-AIOS-446):
              Supabase Confirm email ON; two-step sign-in on Supabase, GitHub, Apple, Cloudflare and Google (audit Q1).
+Update:      1 Dec 2026 (Fable): OA-ZYRA-312 merged here. Its open checks carry over: the developer test functions cannot
+             be reached on the live project; the seed test accounts and sample photos are not on the live project; the
+             list of server updates applied live is compared with the repository (the 1 Dec ZYRA deep review, private
+             group report, has the comparison). Full text of OA-ZYRA-312: the closed-entries archive.
 Owner:       Founder; Codex
 Next:        Founder: the two settings checks. Codex: line 110.
 Acceptance:  No test back door on production; both settings confirmed by the Founder.
@@ -4736,7 +4584,7 @@ Title:       F-07 No scheduler or email sender - five locked time rules need a c
 Category:    ZYRA audit finding
 Priority:    HIGH
 Date:        2026-11-13
-Status:      OPEN - design now, build after connect (AD-AIOS-149 fixes only).
+Status:      OPEN - email service chosen by the Founder 22 Nov (group record AD-AIOS-157). Jobs spec is Fable's.
 Owner:       Fable (Jobs spec); Founder (email service)
 Next:        Fable: one Jobs spec - each job, how often, what happens on failure, run log. Founder: choose the email
              service (with OA-ZYRA-355).
@@ -4749,7 +4597,8 @@ Title:       F-08 No purchase system
 Category:    ZYRA audit finding
 Priority:    HIGH
 Date:        2026-11-13
-Status:      OPEN - waits the Founder's route decision (Apple direct or a purchases service).
+Status:      OPEN - route chosen by the Founder 22 Nov (group record AD-AIOS-157). Purchases spec next; built
+             after the first flows are connected.
 Owner:       Founder; ZYRA chat (spec); Codex
 Next:        Purchases spec first (products, trial, restore, refunds, server receipt check, renewal reminders), after
              wiring.
@@ -4762,7 +4611,9 @@ Title:       F-09 Terms and privacy pack thin for launch
 Category:    ZYRA audit finding
 Priority:    HIGH
 Date:        2026-11-13
-Status:      OPEN - start now; longest wait.
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-320 (same subject:
+             member terms and privacy pack before launch). The adviser checklist step carries over there.
+             Was: OPEN - start now; longest wait.
 Owner:       Founder
 Next:        Founder sends the adviser the section 7 checklist (audit Q2).
 Acceptance:  Adviser review under way; pages updated from it.
@@ -4774,7 +4625,8 @@ Title:       F-10 No crash reporting; 248 swallowed errors
 Category:    ZYRA audit finding
 Priority:    HIGH
 Date:        2026-11-13
-Status:      OPEN - before outside testers.
+Status:      OPEN - service chosen by the Founder 22 Nov (group record AD-AIOS-157): Europe-hosted, personal data
+             removed before sending. Built when server work starts.
 Owner:       Founder decides; Codex
 Next:        Founder: Europe-hosted crash reporting with no personal data, or Apple's own reports for a first small
              group.
@@ -4801,7 +4653,9 @@ Title:       F-12 Two apps tangled; planned app inside the dev folder
 Category:    ZYRA audit finding
 Priority:    MEDIUM
 Date:        2026-11-13
-Status:      DEFERRED - after the first wired flows.
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-316 (same subject: two
+             apps in one code base). Nothing is lost - OA-ZYRA-316 carries the work.
+             Was: DEFERRED - after the first wired flows.
 Owner:       Codex
 Next:        Move the planned app out of the dev folder, then remove old screens and tests feature by feature.
 Acceptance:  One app.
@@ -4972,6 +4826,12 @@ Category:    ZYRA audit finding
 Priority:    MEDIUM
 Date:        2026-11-13
 Status:      OPEN - Founder 13 Nov "ZYRA chat designs, I approve (Recommended)" (DR-ZYRA-350).
+Update:      22 Nov (Fable, from the ZYRA chat note 17:30 and 17:45 KSA; Founder Decisions 5 and 5b): rule DECIDED -
+             a member's photos are for verified other-gender Seekers who can see the profile, and their Guardians;
+             never for an unverified account. An unverified account gets first name only, no surname, no town,
+             photos blurred, and the server refuses its Journey requests and Guardian links (SIGN_UP V2, line 127
+             builds the preview). Server side: Fable writes the photo-record and unverified-account rule into a
+             server brief when server work starts (after the design is complete, AD-AIOS-157 addendum).
 Owner:       ZYRA chat; Founder decides
 Next:        Decide who may see which photos (gender, blocks, hidden profiles), align the record rule with the file
              rule, decide on a screenshot notice.
@@ -5046,7 +4906,10 @@ Title:       Build-check differences 13 Nov - lines 88, 92, 95, 101 do not match
 Category:    Build check difference (core rule 11, charters rule 8)
 Priority:    MEDIUM
 Date:        2026-11-13
-Status:      OPEN - 14 Nov: waiting for the ZYRA chat's fix briefs (the chat sent items b-e to Shakeel on 13 Nov).
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-419. The fixes for this
+             entry were built (line 125, BUILT 22 Nov, for OA-ZYRA-397; lines 129 and 145, BUILT 27 Nov, for the others);
+             only the per-item confirmation is left, and OA-ZYRA-419 carries it.
+             Was: OPEN - 14 Nov: waiting for the ZYRA chat's fix briefs (the chat sent items b-e to Shakeel on 13 Nov).
 Owner:       ZYRA chat (fix briefs and queue lines); Codex (build)
 Next:        (b) line 88 Ended Journeys card: first name, short UK dates ("29 Oct 2026"), no "Ended Journey" or "Start
              date not recorded" wording; (c) line 92 Partner preferences "Save changes" / "Use this answer" as the gold
@@ -5087,7 +4950,10 @@ Title:       Build-check differences, 14 Nov morning check (lines 103, 105, 108;
 Category:    Build check (charters rule 8)
 Priority:    MEDIUM
 Date:        2026-11-15
-Status:      OPEN - filed by Fable 15 Nov 04:15 from the ZYRA chat note 14 Nov 05:46 (items a-e).
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-419. The fixes for this
+             entry were built (line 125, BUILT 22 Nov, for OA-ZYRA-397; lines 129 and 145, BUILT 27 Nov, for the others);
+             only the per-item confirmation is left, and OA-ZYRA-419 carries it.
+             Was: OPEN - filed by Fable 15 Nov 04:15 from the ZYRA chat note 14 Nov 05:46 (items a-e).
 Owner:       ZYRA chat (fix briefs, CODE_PAGE V3/V4 masters); Codex (build, pictures)
 Detail:      (a) built pictures for lines 103, 105, 113, 114 are only in REPORTS/EVIDENCE, not in <FEATURE>/BUILT/
              (third day); (b) line 105 selected My code / Their code pill has a darker taupe fill - prototype is ivory
@@ -5119,7 +4985,10 @@ Title:       Build-check differences, 15 Nov morning check (lines 109, 115; buil
 Category:    Build check (charters rule 8)
 Priority:    MEDIUM
 Date:        2026-11-16
-Status:      OPEN - filed by Fable 16 Nov 04:15 from the ZYRA chat note 15 Nov 05:42 (items a-d).
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-419. The fixes for this
+             entry were built (line 125, BUILT 22 Nov, for OA-ZYRA-397; lines 129 and 145, BUILT 27 Nov, for the others);
+             only the per-item confirmation is left, and OA-ZYRA-419 carries it.
+             Was: OPEN - filed by Fable 16 Nov 04:15 from the ZYRA chat note 15 Nov 05:42 (items a-d).
 Owner:       ZYRA chat (fix brief, queue row); Codex (build, pictures)
 Detail:      (a) Profile tab own-photo placeholder (lines 104/115, PROFILE_TAB V5 §7): app shows an ivory circle with a
              thin gold ring and a small person icon; spec and masters say the silhouette on the light gold circle (as on
@@ -5168,7 +5037,9 @@ Title:       Account recovery for a member who loses Apple or Google access (rec
 Category:    Security / accounts
 Priority:    MEDIUM - before public launch; not during 21 Nov - 14 Dec
 Date:        2026-11-19
-Status:      OPEN - filed by Fable 19 Nov 04:15 from the 18 Nov ZYRA chat note (DR-ZYRA-358). Founder: "we will talk
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): Founder choice recorded - LOCK 50 Account
+             recovery (support only), DR-ZYRA-385, 24 Nov. Acceptance met.
+             Was: OPEN - filed by Fable 19 Nov 04:15 from the 18 Nov ZYRA chat note (DR-ZYRA-358). Founder: "we will talk
              security further down line". 20 Nov (Fable 04:15): options paper drafted, kept private in the group repo
              (DOC-BUG-0065, BUSINESS/ZYRA/SECURITY). Waits for the later conversation he asked for.
 Owner:       Fable (options paper - done) then Founder (choice)
@@ -5183,7 +5054,9 @@ Title:       Adverts for Seeker Basic - checks before any design or build (DR-ZY
 Category:    Product
 Priority:    LOW - after the app is connected to the server (AD-AIOS-149)
 Date:        2026-11-19
-Status:      OPEN - filed by Fable 19 Nov 04:15 from the 18 Nov ZYRA chat note. 20 Nov (Fable 04:15): the planning
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-333 (same subject:
+             adverts for Basic members). The pointer to OA-AIOS-472 carries over there.
+             Was: OPEN - filed by Fable 19 Nov 04:15 from the 18 Nov ZYRA chat note. 20 Nov (Fable 04:15): the planning
              detail moved to the private group register (OA-AIOS-472) after Codex held the 20 Nov ZYRA sweep under
              public check B; this entry keeps only the pointer.
 Owner:       Fable (checks) and Founder (advert account)
@@ -5197,7 +5070,10 @@ Title:       Build-check differences, 19 Nov morning check (lines 119 and 122; n
 Category:    Build check (charters rule 8)
 Priority:    MEDIUM
 Date:        2026-11-20
-Status:      OPEN - filed by Fable 20 Nov 04:15 from the ZYRA chat note 19 Nov 05:40 (differences a-e).
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-419. The fixes for this
+             entry were built (line 125, BUILT 22 Nov, for OA-ZYRA-397; lines 129 and 145, BUILT 27 Nov, for the others);
+             only the per-item confirmation is left, and OA-ZYRA-419 carries it.
+             Was: OPEN - filed by Fable 20 Nov 04:15 from the ZYRA chat note 19 Nov 05:40 (differences a-e).
 Owner:       ZYRA chat (fix brief, queue row); Codex (build, pictures)
 Detail:      (a) Line 122 gs08: the Guardian Journeys card shows the placeholder person instead of the Seeker's photo -
              check whether the card loads the other person's photo or only the capture lacked it. (b) Nav bar: app bar
@@ -5218,7 +5094,10 @@ Title:       Build-check differences, 20 Nov morning check (lines 98, 121, 123, 
 Category:    Build check (charters rule 8)
 Priority:    MEDIUM (item i HIGH)
 Date:        2026-11-21
-Status:      OPEN - filed by Fable 21 Nov 04:15 from the ZYRA chat note 20 Nov 05:40 (differences a-k). Lines 98,
+Status:      CLOSED 1 Dec 2026 (Fable, ZYRA deep review; Founder "Tidy now"): merged into OA-ZYRA-419. The fixes for this
+             entry were built (line 125, BUILT 22 Nov, for OA-ZYRA-397; lines 129 and 145, BUILT 27 Nov, for the others);
+             only the per-item confirmation is left, and OA-ZYRA-419 carries it.
+             Was: OPEN - filed by Fable 21 Nov 04:15 from the ZYRA chat note 20 Nov 05:40 (differences a-k). Lines 98,
              99, 121, 123 and 124 were MATCH on flow, words and order; these are the remaining differences.
 Owner:       ZYRA chat (product calls, fix brief, queue row); Codex (build, pictures)
 Detail:      (a) Line 121 Verify page: the "Do this later" message shows all the time in the build; the master shows
@@ -5239,9 +5118,488 @@ Acceptance:  Each item MATCH in a later ZYRA chat build check.
 Source:      2026-11-20_ZYRA_CHAT_NOTE.md, 05:40 morning check
 ------------------------------------------------------------
 
+OA-ZYRA-398
+Title:       Launch plan - the Founder's own steps (detail in the group's private register)
+Category:    Launch plan (DR-ZYRA-363)
+Priority:    HIGH when the design is complete
+Date:        2026-11-22
+Status:      DEFERRED by the Founder 22 Nov until the design is 100%. The steps themselves are listed in the group's
+             private register (OA-AIOS-474). Do not remind daily.
+Owner:       Founder (Fable guides)
+Next:        Design first (ZYRA Claude chat). Fable raises the steps once the design is recorded complete.
+Acceptance:  OA-AIOS-474 closed.
+Source:      Founder 22 Nov; AD-AIOS-157
+------------------------------------------------------------
+
+OA-ZYRA-399
+Title:       201 BUILT pictures moved out on 9 Nov are still missing - recapture on each feature's next build
+Category:    Build fidelity / public repo (carried from OA-ZYRA-351)
+Priority:    LOW - masters are back, so new build checks can compare; old BUILT evidence is missing only
+Date:        2026-11-23
+Status:      OPEN - opened by Fable 23 Nov as the remaining half of OA-ZYRA-351. All 201 listed BUILT paths are still absent
+             (checked against PICTURE_CLASSIFICATION.tsv). Line 129 (fresh capture of the open build-check items)
+             will bring some of them back.
+Owner:       Codex (recapture with placeholder photos on each feature's next build) · ZYRA chat (build checks) · Fable (count)
+Next:        No separate line: each brief that touches one of these features recaptures its BUILT pictures.
+Acceptance:  Every feature with moved pictures has current BUILT pictures again, none showing sample photos of real people.
+Source:      OA-ZYRA-351; ZYRA chat note 23 Nov (19:40 KSA)
+OA-ZYRA-400
+Title:       Visual capture tests write into earlier BUILT evidence folders - give every capture run its own output folder
+Category:    Test tooling
+Priority:    MEDIUM - old evidence can change silently during a later line's capture
+Date:        2026-11-24
+Status:      OPEN - 24 Nov (Fable, from Codex's line 129 finding relayed by the Founder): legacy capture tests wrote 11 new PNGs and
+             changed 23 tracked PNGs in earlier BUILT evidence folders (Guardian Card 9, Guardian Seekers 10, Journey Block/Hide 4)
+             during line 129's "before" capture. Codex preserved all 34 with a path manifest and kept them out of the line 129
+             commit. The 23 tracked PNGs are not approved new evidence and stay out of every commit until their pre-run state
+             is reconciled.
+Owner:       Codex (fix and reconcile) · ZYRA Claude chat (decide which pictures are the approved evidence if they differ)
+Next:        A test-tooling queue line: every capture run writes to a run-specific output folder, never into a tracked BUILT
+             folder; then reconcile the 23 files against the last commit and restore or keep each with a reason.
+Acceptance:  A capture run changes no tracked evidence file; the 23 files reconciled and recorded.
+Source:      Codex line 129 owner, 24 Nov (Founder relay to the BLACK UMBRELLA GROUP Claude chat)
+------------------------------------------------------------
+OA-ZYRA-401
+Title:       Revisit reset tokens / paid extra browsing about three months after launch
+Category:    Product - pricing
+Priority:    LOW - not before launch + 3 months
+Date:        2026-11-25
+Status:      DEFERRED - 25 Nov (Fable): Founder chose "None at launch (Recommended)" on 24 Nov (DR-ZYRA-381). Nothing
+             to do until launch plus about three months.
+Owner:       Fable (numbers) · Founder (decision)
+Next:        With real usage numbers, show the Founder whether Basic members hit the 25-every-4-hours bar often enough
+             to justify a refill option.
+Acceptance:  A Founder decision recorded either way.
+Source:      ZYRA chat note 24 Nov; DR-ZYRA-381
+------------------------------------------------------------
+OA-ZYRA-402
+Title:       Server work from LOCKs 48-50 (limits, family introduction, account recovery, blurred photos)
+Category:    Server
+Priority:    MEDIUM - waits for the design to be recorded complete
+Date:        2026-11-25
+Status:      DEFERRED - 25 Nov (Fable): server enforcement of the 5/20 waiting-request limit and the hidden anti-
+             copying guard (LOCK 48); guardian contact server brief (DOC-ZYRA-0329) to follow LOCK 49 - no chat table,
+             set replies, approval step, private two-sided answers, auto-begin; signed-out support form and second
+             sign-in provider (LOCK 50); blurred photo version sent by the server for unverified viewers (Decision
+             5b). Per AD-AIOS-157 no server or connection spec starts before a ZYRA chat note records "DESIGN
+             COMPLETE" in the Founder's words. 28 Nov (Fable): add - LOCK 44 pause has no end time (DR-ZYRA-388);
+             LOCK 49 a "think about it" reply can be followed by yes or no later, no time limit (DR-ZYRA-389).
+Owner:       Fable
+Next:        After DESIGN COMPLETE: fold these into the server briefs in roadmap order.
+Acceptance:  Each item covered by a server brief and its test.
+Source:      ZYRA chat note 24 Nov (FOR FABLE items)
+------------------------------------------------------------
+------------------------------------------------------------
+
+OA-ZYRA-403
+Title:       Line 127 captures s31 and s35 do not show the blurred photo or the blurred photo page
+Category:    Build check
+Priority:    HIGH
+Date:        2026-11-28
+Status:      OPEN - filed 28 Nov by Fable (04:15 review of 25-27 Nov). Build shows the plain "S" monogram on s31; s35 has the same hash as s31.
+Owner:       ZYRA Claude chat (design call) -> Codex (fix line)
+Next:        Recapture with stand-in photos, or fix the build; then build check again.
+Acceptance:  s31/s35 captures match their masters (Q198 answer).
+Source:      ZYRA chat note 25 Nov 05:51 UK morning check (FOR FABLE item A)
+------------------------------------------------------------
+OA-ZYRA-404
+Title:       Red danger wording lost on h05, h06, h09, ps05, ps08, ps09
+Category:    Build check
+Priority:    HIGH
+Date:        2026-11-28
+Status:      OPEN - filed 28 Nov by Fable (04:15 review of 25-27 Nov). Dark brown in the build, red in the masters (Membership still red). Check whether line 126 changed the shared danger colour.
+Owner:       ZYRA Claude chat (design call) -> Codex (fix line)
+Next:        One shared danger colour restored in a fix line.
+Acceptance:  All six pictures show the master's red.
+Source:      ZYRA chat note 25 Nov 05:51 UK morning check (FOR FABLE item B)
+------------------------------------------------------------
+OA-ZYRA-405
+Title:       Line 139 s19: Continue is enabled with no photos
+Category:    Build check
+Priority:    HIGH
+Date:        2026-11-28
+Status:      OPEN - filed 28 Nov by Fable (04:15 review of 25-27 Nov). Master shows it pale/disabled.
+Owner:       ZYRA Claude chat (design call) -> Codex (fix line)
+Next:        Fix line.
+Acceptance:  s19 Continue disabled with no photos.
+Source:      ZYRA chat note 25 Nov 05:51 UK morning check (FOR FABLE item C)
+------------------------------------------------------------
+OA-ZYRA-406
+Title:       Line 139 Journey Bio counts read "0 of 4" for every section
+Category:    Build check
+Priority:    MEDIUM
+Date:        2026-11-28
+Status:      OPEN - filed 28 Nov by Fable (04:15 review of 25-27 Nov). Master: 2 of 3 / 1 of 3 / 1 of 2; Partner preferences 0 of 320 vs 120 of 320 - question count differs, not only sample answers.
+Owner:       ZYRA Claude chat (design call) -> Codex (fix line)
+Next:        Confirm the question count per section from the LOCK; fix or correct the master.
+Acceptance:  Counts match the LOCKed question lists.
+Source:      ZYRA chat note 25 Nov 05:51 UK morning check (FOR FABLE item D)
+------------------------------------------------------------
+OA-ZYRA-407
+Title:       Line 130 h11: "before 30 days" vs a date in the master; check circle black vs gold
+Category:    Build check
+Priority:    MEDIUM
+Date:        2026-11-28
+Status:      OPEN - filed 28 Nov by Fable (04:15 review of 25-27 Nov).
+Owner:       ZYRA Claude chat (design call) -> Codex (fix line)
+Next:        Confirm the LOCKed wording; fix line.
+Acceptance:  h11 matches its master.
+Source:      ZYRA chat note 25 Nov 05:51 UK morning check (FOR FABLE item E)
+------------------------------------------------------------
+OA-ZYRA-408
+Title:       Line 126 c14: "Open to this" vs "No preference"; never-introduce tick-box missing
+Category:    Build check
+Priority:    MEDIUM
+Date:        2026-11-28
+Status:      OPEN - filed 28 Nov by Fable (04:15 review of 25-27 Nov). Confirm which LOCK is current before any fix.
+Owner:       ZYRA Claude chat (design call) -> Codex (fix line)
+Next:        Name the current LOCK; fix line or supersede the master.
+Acceptance:  c14 matches the current LOCK.
+Source:      ZYRA chat note 25 Nov 05:51 UK morning check (FOR FABLE item F)
+------------------------------------------------------------
+OA-ZYRA-409
+Title:       Line 130 pictures not filed in HELP_SAFETY/BUILT; line 134 ps06 Face ID check not captured
+Category:    Build check
+Priority:    LOW
+Date:        2026-11-28
+Status:      OPEN - filed 28 Nov by Fable (04:15 review of 25-27 Nov).
+Owner:       Codex
+Next:        File the line 130 captures in BUILT; capture ps06.
+Acceptance:  Pictures present in the BUILT folders.
+Source:      ZYRA chat note 25 Nov 05:51 UK morning check (FOR FABLE item G)
+------------------------------------------------------------
+OA-ZYRA-410
+Title:       Small build-check differences to fix or accept: h04 bold reference, s33 shield outline, b06 extra Family line, b03 monogram, s20 frame weight
+Category:    Build check
+Priority:    LOW
+Date:        2026-11-28
+Status:      OPEN - filed 28 Nov by Fable (04:15 review of 25-27 Nov).
+Owner:       ZYRA Claude chat
+Next:        Accept each in the LOCK_RECORD or queue a fix.
+Acceptance:  Each item accepted or fixed.
+Source:      ZYRA chat note 25 Nov 05:51 UK morning check (FOR FABLE item H)
+------------------------------------------------------------
+OA-ZYRA-411
+Title:       Gentle way for members to share good news after a Journey (e.g. "we got married")
+Category:    Product idea
+Priority:    LOW
+Date:        2026-11-28
+Status:      DEFERRED - Founder 27 Nov: "we can talk about that later cos that comes across as a bit strong" (DR-ZYRA-390).
+Owner:       ZYRA Claude chat with Shakeel
+Next:        Raise only when Shakeel raises it.
+Acceptance:  A decision recorded in his words.
+Source:      ZYRA chat note 27 Nov 11:50 UK
+------------------------------------------------------------
+OA-ZYRA-412
+Title:       Languages: design the Language row and right-to-left rules, LOCK, then queue the build lines
+Category:    Design
+Priority:    HIGH
+Date:        2026-11-28
+Status:      OPEN - filed 28 Nov by Fable (04:15 review of 25-27 Nov). Decided in DR-ZYRA-391 (8 languages at launch, Arabic and Urdu mirrored).
+Owner:       ZYRA Claude chat with Shakeel
+Next:        Prototype the Language row and RTL; LOCK in his words; queue string extraction first, then translations with a native-speaker check per language.
+Acceptance:  LOCK recorded and queue lines added.
+Source:      ZYRA chat note 27 Nov 21:05 and 21:15 UK
+------------------------------------------------------------
+OA-ZYRA-413
+Title:       Prototype and spec follow-ups: Q244 wordmark rule; Profiles card name hidden under the tiles at 375 x 667 in prototype V378
+Category:    Design
+Priority:    MEDIUM
+Date:        2026-11-28
+Status:      OPEN - filed 28 Nov by Fable (04:15 review of 25-27 Nov).
+Owner:       ZYRA Claude chat
+Next:        Add the LOCK 14 V9 correction 4b rule to the spec and prototype (Welcome at 375 pt, largest text); fix the Profiles card overflow next time the prototype is touched.
+Acceptance:  Spec and prototype show both.
+Source:      ZYRA chat notes 27 Nov 18:38 UK and 28 Nov 01:55 UK
+------------------------------------------------------------
+
+OA-ZYRA-414
+Title:       Phone review: send batch 2 (PF-8 to PF-21 app side) and record the phone build check of lines 151 and 152
+Category:    Design
+Priority:    HIGH
+Date:        2026-11-29
+Status:      OPEN - 1 Dec (Fable): first half DONE - batch 2 sent ("send", DR-ZYRA-412) as queue line 156; line 155 (PF-21 B) BUILT 1 Dec. Still open: the phone build check of 151/152 (and now 155-157) after the next Founder-present phone update. Filed 29 Nov by Fable (04:15 review of 28 Nov). Decisions DR-ZYRA-394 to 410. Lines 151 and 152 BUILT 28 Nov in software only; the real-iPhone cold-start proof of PF-1 waits for the next Founder-present phone update (Q245). No build check of 151/152 in a chat note yet.
+Owner:       ZYRA Claude chat with Shakeel
+Next:        On his "send": one fix brief and one queue line for PF-8 to PF-20 (quote his exact words for PF-18 to PF-20, DR-ZYRA-409; confirm the PF-15 reading). After the next phone update: build check of 151/152 (MATCH or differences) in the chat note.
+Acceptance:  Batch 2 queue line exists; build check recorded.
+Source:      ZYRA chat notes 28 Nov 15:40 UK - 29 Nov 00:35 Riyadh
+------------------------------------------------------------
+OA-ZYRA-415
+Title:       Server needs from the 28 Nov design changes (Network photos and full names; Main Guardian reads past Journeys and past requests)
+Category:    Server
+Priority:    MEDIUM
+Date:        2026-11-29
+Status:      DEFERRED - filed 29 Nov by Fable. Design first (AD-AIOS-157 addendum 22 Nov, roadmap section 0): no server line until a ZYRA chat note records DESIGN COMPLETE in Shakeel's words. Queue line 153 (DOC-ZYRA-0517) was added on 28 Nov before that and is parked as QUESTION (Q246).
+Owner:       Fable
+Next:        When DESIGN COMPLETE is recorded, or Shakeel asks for it in his own words: answer Q246 from DR-ZYRA-399/403/404 and the Profiles photo rules, add the Main Guardian read rules to DOC-ZYRA-0517, release line 153. Include in OA-ZYRA-317.
+Acceptance:  Server brief covers all three needs; line 153 released only after DESIGN COMPLETE.
+Source:      ZYRA chat note 28 Nov 20:10, 20:25 UK, 23:20 and 23:25 Riyadh
+------------------------------------------------------------
+
+OA-ZYRA-416
+Title:       Build differences found by the 29 Nov morning check (lines 135-152, items A-J)
+Category:    Design
+Priority:    HIGH
+Date:        2026-12-01
+Status:      OPEN - filed 1 Dec by Fable (the 30 Nov review did not run). Differences seen side by side in REPORTS/DAILY/2026-11/ZYRA_MORNING_CHECK_2026-11-29/: (A) line 135 build pictures fp01-fp07 not filed; (B) danger red lost on ar03/ar04 (as 25 Nov item B); (C) line 146 rl04 three cards under "5 of 5", no tab bar rl03/rl04, rl02 title and count row, photo dot counts; (D) line 141 see-through sheets k10/k13/k14, k14 "14 days" vs 7, k15 tab bar, chat icon glyph, k06 dashed pill; (E) grid tab lit gold when not selected; (F) line 142 o01 App Store cancel row, icon set, o12 Preferences chip; (G) line 147 button styles, dark unselected tab, ci02 Sara tab/messages/unread divider, double-tick glyph, fi04 Maryam, fi05/fi06 avatar; (H) line 137 FAQ question set vs masters, Contact us colour; (I) line 140 ls01/ls03 captures cut, ls05 dots and badge; (J) small items (pp03-pp05 footer colour, lg00 dividers, x01 icon, ar01 G, ar04 Added, j01 empty state, 152 larger-text wrap and tile fill).
+Owner:       ZYRA Claude chat
+Next:        Sort each item: app fault (into the next fix brief and queue line, built from the LOCKed masters) or master out of date (re-render). Items that need a design choice go to Shakeel with the next batch. Some may be fixed by batches 2-3 (lines 156-157) - recheck after the phone update.
+Acceptance:  Every item has a fix line, a re-rendered master or a recorded MATCH.
+Source:      ZYRA chat note 2026-11-29 05:50 UK (morning check)
+------------------------------------------------------------
+OA-ZYRA-417
+Title:       iPhone Duo readiness check (Flutter and the iOS 27.1 SDK / Xcode 27.1, Duo simulator, April 2027 Duo screenshot rule)
+Category:    Engineering
+Priority:    LOW
+Date:        2026-12-01
+Status:      DEFERRED - filed 1 Dec by Fable. Founder paused the Duo work on 1 Dec (DR-ZYRA-417). No install or upgrade during the trip (standard V5 notice).
+Owner:       Fable
+Next:        When he resumes Duo work, or before the App Store submission plan: check the Flutter support for the new SDK and the Duo screen sizes, and the screenshot rule, as a document only.
+Acceptance:  A short readiness note with the facts and the steps; any install goes through a queue line he approves.
+Source:      ZYRA chat note 2026-12-01 03:50 and 03:45 Riyadh
+------------------------------------------------------------
+OA-ZYRA-418
+Title:       Spec gaps from the 1 Dec pre-flights: short-screen rule, tab bar on g02/g03/g03b and Ended Journeys, Guardian avatar style
+Category:    Design
+Priority:    MEDIUM
+Date:        2026-12-01
+Status:      OPEN - filed 1 Dec by Fable. Neither gap blocks lines 156-157.
+Owner:       ZYRA Claude chat
+Next:        (1) Write the short-screen rule into PROFILES_DETAILS_CARD V5, JOURNEY_TAB V3 and the GUARDIAN_TABS PF-8/PF-9 sections and their LOCK records; render 375 x 667 masters after line 157 is BUILT. (2) Re-render g02/g03/g03b from My ZYRA with the tab bar; add the tab bar to the Guardian Ended Journeys page and re-render g23/g24. (3) Fix the prototype's Clearer-text pass on gradients and re-render gc02, gc08, gc12, k23, k24. (4) Ask Shakeel once, with a side-by-side: Guardian avatars as dark gradient initials (1 Dec sheets) or the LOCK 19 monogram ring everywhere.
+Acceptance:  Specs, LOCK records and masters agree; his avatar choice recorded as a DR.
+Source:      ZYRA chat note 2026-12-01 00:42, 01:41 and 02:35 UK question checks
+------------------------------------------------------------
+
+OA-ZYRA-419
+Title:       Older build-check differences (1-21 Nov): confirm each item MATCH, FIXED or SUPERSEDED
+Category:    Build check (charters rule 8)
+Priority:    LOW - the fixes were built; only the per-item confirmation is missing
+Date:        2026-12-01
+Status:      OPEN - filed 1 Dec by Fable (ZYRA deep review; Founder "Tidy now"). Merges OA-ZYRA-341, 342, 343, 344, 346,
+             387, 390, 392, 396 and 397. Their fixes were built by line 125 (22 Nov) and lines 129 and 145 (27 Nov), but
+             the per-item record the line 129 brief asked for (MATCH, FIXED or SUPERSEDED for each of its 15 items) was
+             never written, and OA-ZYRA-397 asks for each of its items a-k to be MATCH in a later build check. Many of
+             these screens were redrawn since (phone batches 1-3), so most items are expected to be SUPERSEDED.
+Owner:       ZYRA Claude chat (one morning check); Codex only if something still differs
+Next:        ZYRA Claude chat: go through the 15 items of
+             PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-22_OPEN_CHECKS.md and items a-k of OA-ZYRA-397
+             against the current masters and the newest built pictures; write one line per item in the chat note.
+Acceptance:  One line per item: MATCH, FIXED, SUPERSEDED (naming the current master) or STILL DIFFERS. Anything that
+             still differs goes into one fix brief.
+Source:      ZYRA deep review 1 Dec 2026 (BLACK UMBRELLA GROUP/REPORTS/CURRENT/ZYRA_DEEP_REVIEW_2026-12-01_V1.md, H1);
+             the full text of the merged entries is in the closed-entries archive.
+------------------------------------------------------------
+
+OA-ZYRA-420
+Title:       GUARDIAN_CARD spec still reads as thirteen stacked versions - one clean rewrite
+Category:    Design records (charters rule 8)
+Priority:    MEDIUM - a Codex owner reads the one-page card rules (V6-V13) above the older two-sided card sections
+Date:        2026-12-01
+Status:      OPEN - filed 1 Dec by Fable (ZYRA deep review; Founder "Yes, new versions"). On 1 Dec the corrections in 25
+             specs were written into clean new versions. GUARDIAN_CARD V14 has its two corrections (PF-12, PF-24) written
+             in, but its body is still the V1 two-sided card (sections 2-5) with the V5-V13 notes stacked above section 1
+             (6.0, 6.0b, 6.0c).
+Owner:       ZYRA Claude chat (it has the prototype); Fable checks the result
+Next:        ZYRA Claude chat: write GUARDIAN_CARD V15 as one current text (the one-page card first; remove what V6
+             replaced; history in the version table), no change of meaning. Also settle the two wording points in the 1
+             Dec chat note ("topic" or "area" in the upgrade tables; the Settings Privacy row order in PHONE_ACCESS), and
+             restate the My ZYRA "Connect accepted" item after LOCK 49.
+Update:      1 Dec 2026, 22:07 UTC (Fable): GUARDIAN_CARD V15 written by Fable as one current text (DOC-ZYRA-0576),
+             with DV-3 written in and the three leftover "7 days" made 14 days (V12). Left for the ZYRA Claude chat: the
+             three wording points above, and "7 days" in the prototype's invited Guardian card.
+Acceptance:  GUARDIAN_CARD has one current text with each rule stated once; the three wording points are answered in a
+             chat note.
+Source:      ZYRA deep review 1 Dec 2026 (BLACK UMBRELLA GROUP/REPORTS/CURRENT/ZYRA_DEEP_REVIEW_2026-12-01_V1.md, X1-X5);
+             chat note 2026-12-01.
+------------------------------------------------------------
+
+OA-ZYRA-421
+Title:       Seeker One shown more - design the page row and Help answer now; server ordering rule after DESIGN COMPLETE
+             (DR-ZYRA-419)
+Category:    Product / Browse order
+Priority:    MEDIUM - a Seeker One selling point; nothing to build on the server before DESIGN COMPLETE
+Date:        2026-12-01
+Status:      OPEN - filed 1 Dec by Fable from DR-ZYRA-419 (Founder: Seeker One always shown more than Seeker Basic; 4 for
+             every 1 among similar matches; same rule in Network). Blueprint Browse rules V4 and Membership rules V4
+             carry the rule.
+Owner:       ZYRA Claude chat (row and Help wording, LOCK) · Fable (server design) · Codex (build, later)
+Next:        (1) ZYRA Claude chat: one row for the Seeker One upgrade page and one Help answer that says plainly how the
+             order works, shown in the prototype for the Founder to LOCK; no "x times more" figure; restate UPGRADE_PAGES
+             section 7 (boost is declined only as something bought). The row stays hidden until the server rule is live
+             (honest-table rule). (2) Fable, after DESIGN COMPLETE: the ordering rule in the Browse ranking function and
+             the Network read, in the same server update that moves Browse off the legacy scorer; the 4 : 1 mix as one
+             setting. (3) Review the mix about 3 months after launch.
+Acceptance:  Row and Help answer LOCKed; the server orders Profiles and Network by the DR-ZYRA-419 rule on a throw-away
+             database, then live with the Founder's go.
+Source:      ZYRA chat note 2026-12-01 (11:55 Riyadh item and Fable's answer); DR-ZYRA-419.
+------------------------------------------------------------
+
+OA-ZYRA-422
+Title:       Design review of 1 Dec (DV-1 to DV-24) - specs, masters and one phone batch for the ZYRA Codex chat
+Category:    Design loop (charters rules 8-10)
+Priority:    HIGH - 24 locked design decisions exist only in the prototype (V473) until the specs and the batch are
+             written
+Date:        2026-12-01
+Status:      OPEN - filed 1 Dec by Fable from the ZYRA Claude chat hand-off (chat note 1 Dec, "FOR FABLE - DESIGN REVIEW
+             HANDOFF"; Founder chose "Hand off to Fable"). All 24 findings are closed in the prototype, fixed copy
+             PROTOTYPE/ZYRA_PROTOTYPE_CURRENT_VERSION_V473.html. Fable's part: new spec versions with each decision
+             written into the body (no "Correction" sections), masters from V473, and one phone batch (brief and queue
+             line).
+Update:      1 Dec 2026, 21:44 UTC (Fable; first written as "22:10" by mistake): DR-ZYRA-421 to 431 filed (DR-ZYRA-420 larger text). New spec DESIGN_RULES V1
+             (LOCK 52, DOC-ZYRA-0562) with LOCK_RECORD; PARTNER_PREFERENCES V6 (Quick check removed) and EDIT_PROFILE V3
+             (one Edit profile, 23 Nov sections - Founder "Keep 23 Nov version (Recommended)" when Fable showed the YOUR
+             ANSWERS rows clashed with LOCK 45). Queue lines 185 (app-wide rules) and 186 (page changes) WAITING, both
+             start only when masters dr01-dr30 exist. Left: (a) ZYRA Claude chat - remove YOUR ANSWERS from the
+             prototype, Hassan Khan surname, render dr01-dr30 (DESIGN_RULES spec section 14); (b) Fable - fold section 13
+             into the page specs (GUARDIAN_TABS, GUARDIAN_CARD, GUARDIAN_SEEKERS, MY_ZYRA, SIGN_UP, JOURNEY_TAB,
+             COMPATIBILITY_TOPICS, WHAT_GUARDIANS_CAN_DO, FILTERS, UNITY_PASS) when each is next touched.
+Owner:       Fable (specs, masters, batch) · Codex (build) · ZYRA Claude chat (prototype)
+Next:        (1) File the 24 decisions as DR rows. (2) New versions of the specs they change (APP_COLOURS for the text
+             rule DV-17, buttons DV-2, tabs DV-5, sheets DV-8, section labels DV-10, corners DV-18 and the larger-text
+             limit DR-ZYRA-420; GUARDIAN_CARD / GUARDIAN_SEEKERS for DV-3; SIGN_UP for DV-12; PARTNER_PREFERENCES for
+             DV-13; MY_ZYRA for DV-14; EDIT_PROFILE for DV-22 to DV-24; the rest as the hand-off table names). (3)
+             Masters rendered from V473. (4) One phone batch for the ZYRA Codex chat, including the larger-text limit and
+             the sample-family surname fix: Adam Khan's father is Hassan Khan everywhere (today the Guardian account is
+             "Hassan Rahman": lib/dev/zyra_request_account_session.dart, zyra_view_request_draft_model.dart,
+             zyra_one_journey_concept_shell.dart). (5) ZYRA Claude chat: the same surname fix in the prototype.
+Update:      1 Dec 2026, 22:07 UTC (Fable): (b) done - every page spec in DESIGN_RULES section 13 rewritten as one
+             text: FILTERS V9, WHAT_GUARDIANS_CAN_DO V4, UNITY_PASS V9, COMPATIBILITY_TOPICS V5, JOURNEY_TAB V5,
+             REQUESTS_AND_GUARDIANS V6, MY_ZYRA V8, SIGN_UP V4, ACCOUNT_RECOVERY V2, GUARDIAN_SEEKERS V2 (the only
+             description of the Seekers tab), GUARDIAN_TABS V11, GUARDIAN_CARD V15; section 13 brought up to date. The ZYRA
+             chat's three Correction sections of 1 Dec folded in and filed as DR-ZYRA-432 to 435. DV-25 (surface rule,
+             locked 21:59 UTC) filed as DR-ZYRA-436: DESIGN_RULES V2 section 4b, APP_COLOURS V11, HELP_SUPPORT_PAGE V3.
+             (a) done by the ZYRA Claude chat 22:05 UTC: prototype V476, dr01-dr30 rendered. Briefs 185/186 name V476 and
+             DESIGN_RULES V2; both may start (185 first). Left: build 185 then 186; the Founder's answer on Advanced
+             (Delete my account) as a sheet; two prototype points (invited card 14 days; Seeker page Circle row).
+Update:      1 Dec 2026, 22:12 UTC (Fable): Founder answered - Advanced stays a full page (DR-ZYRA-437, DESIGN_RULES V3);
+             no Circle row on the Guardian's Seeker page (DR-ZYRA-438, GUARDIAN_SEEKERS V3). Left: build 185 then 186;
+             ZYRA Claude chat: both in the prototype, invited card 14 days, re-render any master that shows the old way.
+Update:      2 Dec 2026, 04:40 UTC (04:15 review, Fable role): line 185 BUILT 2 Dec (6f7eded5, Live: no); 186 WAITING, NEEDS met.
+             Founder 2 Dec decisions filed as DR-ZYRA-439 (Basic full sheet), 440 (no card edges), 441 (gold caps); QUESTIONS
+             257 (5) ANSWERED. Left for the main chat: new spec versions (no Correction sections, F78) - GUARDIAN_CARD V15
+             lines 27/64 and DESIGN_RULES §9 (no edges), DESIGN_RULES §5/§8/§4b/§14, LIMITS V1 (dr13b), APP_COLOURS V11
+             line 80 edges .70/.35 and the #4F443A example -> Ink; then any brief that names the old versions.
+Acceptance:  Every DV decision is in a CURRENT spec with its master; the batch is BUILT and passes the morning check; the
+             sample family has one surname.
+Source:      ZYRA chat note 2026-12-01 (20:42-21:20 UTC entries); DR-ZYRA-420.
+------------------------------------------------------------
+
+OA-ZYRA-423
+Title:       Seeker Journey stages 5-8 - answer limit in the app, gendered question wording, who the stage 8 line names
+Category:    Design loop (charters rules 8-10)
+Priority:    MEDIUM - prototype only (V478-V480); nothing is built yet
+Date:        2026-12-02
+Status:      OPEN - filed 2 Dec by the 04:15 review (Fable role) from the ZYRA Claude chat note 1 Dec (22:16 and 22:39 UTC
+             entries, FOR FABLE). Owner: ZYRA Claude chat (main chat). (1) DR-ZYRA-442: the 400-character limit exists in the
+             app for stage 4 only - write a brief and queue line when the stages 5-8 design is LOCKed. (2) Question wording:
+             journey_questions.dart says "my son/daughter" and "your daughter/son"; the prototype shows one gender to the
+             answering Seeker and "son or daughter" when both answers show - needs a wording rule and the Founder's choice.
+             (3) DR-ZYRA-444: how the always-visible line names included Additional Guardians (names or "and N more") -
+             Founder's choice later.
+Acceptance:  Stages 5-8 LOCKed with specs and masters; the three points decided in his words; a queue line for the limit.
+Source:      ZYRA chat note 2026-12-01; DR-ZYRA-442 to 444.
+------------------------------------------------------------
+
+OA-ZYRA-424
+Title:       Line 185 build check - differences between the build and masters dr01 to dr13 (items A to O)
+Category:    Design loop (charters rules 8-10)
+Priority:    MEDIUM - the app-wide design rules are built; these are the leftover differences
+Date:        2026-12-02
+Status:      OPEN - filed 2 Dec 08:40 UTC by Fable from the ZYRA Claude chat's Morning check (chat note 2 Dec, 05:58 UK row,
+             "ITEMS FOR FABLE"). MATCH: dr02, dr07, dr08 (apart from C). Build differences for a fix line: A dr01 sheet
+             opens over Settings, master over the Profile tab · B row chevrons and icons darker and heavier; dr01 READ
+             card has extra dividers · D dr03 locked rows not greyed · E dr03 Report flag red, master gold · G dr04
+             Decline has the gold edge, master soft no-edge; flag icon style · H dr05 reference line "REFERENCE: ZS-48213"
+             against "Reference ZY-4Z99" · K dr10 Any age / Set range switch flat, master raised · L inactive page dots
+             dark grey, master light grey (dr06, dr10-dr13) · M dr11 rows dark ink, master grey; last divider missing ·
+             N dr12 behind the sheet: no gold edge, 2 dots, gold ••• · O dr13 behind the sheet shows Profiles, master
+             Journey requests (Sent). Capture fixtures only (no app fault proven): C request card status line, F dr03
+             stage line, J dr09 Circle fixture (the gold unread marker and topic chips are not proven by the capture).
+             Item I is closed by the Founder: UNREAD MESSAGES gold, OVERALL COMPATIBILITY and ANY AGE (18+) grey
+             (DR-ZYRA-445, queue line 187).
+Owner:       ZYRA Claude chat (main chat): decide which are app faults and which are master or fixture faults, then one
+             fix brief and queue line · Codex (build)
+Next:        One fix line for the true app differences after lines 186 and 187; re-capture C, F and J with the fixtures
+             the masters use.
+Acceptance:  Every item A to O is fixed, or recorded as an allowed difference with the reason.
+Source:      ZYRA chat note 2026-12-02 (05:58 UK Morning check; 08:33 and 08:36 UK rows); DESIGN_RULES/BUILT/LINE185.
+------------------------------------------------------------
+
+OA-ZYRA-425
+Title:       App Journey options (•••) follow the stage rule of DR-ZYRA-446
+Category:    Design loop (charters rules 8-11)
+Priority:    MEDIUM - prototype changed 2 Dec (V501); the app still shows the old locked items
+Date:        2026-12-03
+Status:      OPEN - filed 3 Dec by the 04:15 review from the chat note 2 Dec (20:50 UK row: "App check for Codex later").
+Owner:       BLACK UMBRELLA GROUP Claude chat (main chat): check the app against V501, then LOCK record + brief + queue line
+             if it differs · Codex (build, Founder preview only, Live: no)
+Next:        Main chat compares the app's Journey options page with V501 at its next ZYRA session.
+Acceptance:  The app opens Compatibility score after stage 2 and Journey Bio after stage 2b, as DR-ZYRA-446, or the
+             main chat records that it already does.
+Source:      ZYRA chat note 2026-12-02 (23:50 Saudi / 20:50 UK row); DR-ZYRA-446.
+------------------------------------------------------------
+
+OA-ZYRA-426
+Title:       Make the line 155 audit report capture-gated so test runs stop rewriting it (Q264 follow-up)
+Category:    Test tooling (OA-ZYRA-316 follow-up)
+Priority:    LOW - Q264 answered: the 22 files in the ignored SOURCE/build/line155/audit/ are rebuilt output, not evidence
+Date:        2026-12-03
+Status:      OPEN - filed 3 Dec by the 04:15 review; the main chat noted it "To file ... needs a brief; next" at 19:47 UK
+             2 Dec and it was not yet in the register.
+Owner:       BLACK UMBRELLA GROUP Claude chat (main chat): brief + queue line (Founder-named test work under OA-ZYRA-316) ·
+             Codex (build)
+Next:        Brief: only write the audit report when captures are switched on (as the PNG already is); no other test change.
+Acceptance:  A normal test run leaves SOURCE/build/line155/audit/ unchanged; the capture run still writes it.
+Source:      ZYRA chat note 2026-12-02 (19:47 UK row); QUESTIONS 264; queue line 182.
+------------------------------------------------------------
+
+OA-ZYRA-427
+Title:       Line 186 build check - differences between the build and masters dr14 to dr30 (items A to K)
+Category:    Design loop (charters rules 8-10)
+Priority:    MEDIUM - LOCK 52 part 2 is built; these are the leftover differences
+Date:        2026-12-03
+Status:      OPEN - filed 4 Dec by the 04:15 review from the main chat's Morning check (ZYRA chat note 3 Dec, 05:38 UK row,
+             "ITEMS FOR FABLE"). MATCH: dr27, dr28 (one row wraps differently); line 187 MATCH for what it changed.
+             Build differences: A header Circle button - master gold unread badge "2" and light outline icon, build no
+             badge and heavier icon (dr14-dr18; badge not proven by the capture) · B dr15 three Journeys: master big
+             centred monogram, build small monogram left of the name · D dr19/dr20 My ZYRA: master page dots and
+             "NEEDS YOU · 1 OF 2", three chips (incl. Notifications off), one-line tile names with gold "1 new"; build no
+             dots, "NEEDS YOU", two chips, names wrap, values dark · E dr21 Your name: subtitle wording differs; fields
+             filled with no edge, master outlined · F sign-up top bar (dr21, dr22, dr24): master dashed Skip and light
+             chevron, build solid Skip, heavier chevron, thinner progress line · G dr23 Welcome: master tick circles and
+             card edge, build empty circles and shadow · H dr24 Can't sign in: title and intro inside the card in the
+             build, above it in the master · I dr26 No Journey yet: build icon circle larger; Browse profiles filled
+             cream, master gold edge no fill · J dr29/dr30 notes dark ink (master grey); bio preview cut without "…" ·
+             K page dots dark grey (dr14-dr18, dr06, dr10; same as OA-ZYRA-424 item L). Capture fixtures only (no app
+             fault proven): C stage lines, Ended Journey names and dates, Journey Bio counts, "1 new" vs "2 new".
+Owner:       BLACK UMBRELLA GROUP Claude chat (main chat): decide which are app faults and which are master or fixture
+             faults, then one fix brief and queue line (with OA-ZYRA-424) · Codex (build, Founder preview, Live: no)
+Next:        One fix line for the true app differences; re-capture C with the fixtures the masters use.
+Acceptance:  Every item A to K is fixed, or recorded as an allowed difference with the reason.
+Source:      ZYRA chat note 2026-12-03 (05:38 UK Morning check); REPORTS/DAILY/2026-12/ZYRA_MORNING_CHECK_2026-12-03/.
+------------------------------------------------------------
+
+OA-ZYRA-428
+Title:       Line 189 pre-flight - four design questions for the Founder (Guardian Journey inside)
+Category:    Design loop (charters rules 8-10, 15)
+Priority:    HIGH for line 189 (questions 1-3); question 4 is needed before real data
+Date:        2026-12-03
+Status:      OPEN - filed 4 Dec by the 04:15 review from the question check's pre-flight (ZYRA chat note 3 Dec, 21:39 UK
+             row, "NEEDS SHAKEEL (4)"). Line 189 stays WAITING (it also needs line 188 BUILT and a daytime GO).
+Owner:       Founder (answers in the BLACK UMBRELLA GROUP Claude chat, ZYRA tab) · main chat (records his answers in the
+             brief, renders the My ZYRA master if he picks 1A)
+Next:        Ask him: (1) My ZYRA Salam item ("Sara sent Salam to your family") - A build it in 189 from the prototype
+             (Recommended) / B only the button inside the Journey, item later; (2) Guardian title card - A first time
+             each Guardian opens that Journey (Recommended) / B only at stage 1 / C never; (3) stage 7 reader label -
+             A "HASSAN · TO SARA" for every Guardian except Hassan (Recommended) / B keep "YOU · TO SARA"; (4) empty
+             conversation, Guardian view - A centred two lines like sj22 (Recommended) / B head and caption only.
+Acceptance:  His four answers recorded in his words (DR-ZYRA) and in the line 189 brief before Codex starts it.
+Source:      ZYRA chat note 2026-12-03 (21:39 UK Question check); brief DOC-ZYRA-0589; LOCK 53 (DR-ZYRA-447).
+------------------------------------------------------------
+
 TOTAL REGISTERED (this file): 309 (OA-001 through OA-ZYRA-309,
   Historical Identifiers, permanent — plus this note)
-NEXT IDENTIFIER: OA-ZYRA-398 (Enterprise format, active
+NEXT IDENTIFIER: OA-ZYRA-429 (Enterprise format, active
   2026-07-12 — see BLACK UMBRELLA GROUP/SYSTEM/OUTSTANDING_
   ACTIONS/OUTSTANDING_ACTIONS_V1.md, OA-127)
 GOVERNING STANDARD: ENTERPRISE_OBJECT_IDENTITY_STANDARD_

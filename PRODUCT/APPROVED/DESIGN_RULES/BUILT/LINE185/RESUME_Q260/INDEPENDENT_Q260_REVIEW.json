@@ -1,0 +1,1165 @@
+{
+  "schema_version": 1,
+  "review_id": "INDEPENDENT_Q260_REVIEW_LINE185",
+  "oa": "OA-ZYRA-422",
+  "queue_line": 185,
+  "reviewed_at_utc": "2026-12-02T01:57:25.379304+00:00",
+  "reviewer": "q260_review",
+  "result": "PASS",
+  "scope": "Fresh1x g11/g12 captures versus current approved Mac PNGs, with Q260 named-rule deltas only. Review completed before either reference refresh.",
+  "authority": [
+    "DOC-ZYRA-0565 current brief",
+    "LOCK52 DESIGN_RULES V3 sections3,4,4b,14",
+    "Q260 answered2Dec01:31UK",
+    "Q214 comparison method",
+    "Q159 exact Mac checks"
+  ],
+  "capture_provenance": {
+    "method": "Owner generated fresh candidate PNGs through the unchanged protected visual test in candidate-capture mode, with real shadows enabled. Independent reviewer inspected the applied source, harness and capture log and independently verified every fresh/reference file hash and byte identity.",
+    "driver": "node tooling/no_git_driver.mjs flutter test --no-pub",
+    "test": "test/visual/zyra_visual_regression_test.dart",
+    "selection": "Round 2 LOCK master g1",
+    "candidate_mode": "ZYRA_CAPTURE_CANDIDATES=true with dedicated ZYRA_VISUAL_CANDIDATE_DIRECTORY; --update-goldens writes candidates only",
+    "capture_log": "/Users/shakeelahmad/Documents/Codex/2026-12-02/zyra-line-185-q260-resume/work/fresh_g11_g12_capture.log",
+    "capture_log_sha256": "c173dd78d616a1b92fe2d6cb31bf1f05fa6b5c4f7d3d3928b556a6510e08a38e",
+    "observed_log_result": "8 passed,0 failed; candidate-generation run. This does not claim the original exact references already pass the changed source.",
+    "test_sha256": "a95b7925eb2f8ab6e8c3c895bbbc7bfee1fd012cb67d2556c60536cdfab8fb74",
+    "test_byte_equal_HEAD": true,
+    "framework": "Flutter3.44.2 stable",
+    "size": [
+      430,
+      932
+    ],
+    "device_pixel_ratio": 1,
+    "text_scale": 1.0,
+    "real_shadows": "debugDisableShadows=false in existing test",
+    "current_guardian_seeker_source_sha256": "4087bd97e7ea42eef69d50e68d50ba43d587a6c02fa1224fe88289ce00dcbb42"
+  },
+  "method": {
+    "visual": "Independently viewed both current references and archived candidates, then fresh captures. The app inline preview intermittently omits header display, so avatar/name conclusions use decoded PNG bytes and identical header pixels.",
+    "pixels": "Pure Python PNG filter/decompression into RGB pixels; no image content changed. Dark glyph bounds use all RGB channels below180 inside named boxes. Bounds are inclusive; search boxes are half-open.",
+    "mask": "Q214 outer40px corners masked only for the RGBdelta>10 metric; invariant header additionally checked without a mask.",
+    "icon_masks": "Gold mask uses R-G>15,G-B>15,minRGB<180; chevron mask uses local-background summedRGB minus pixel summedRGB>80. Translation search dx[-4,4],dy[-3,3]. These are review measurements, not changes to any test threshold.",
+    "body_row_extent": "Glyph bounds are not text layout-box bounds. Helper13 naturally shortens values; their left glyph edges can move more than3px while fixed right edges move2px. The3px cap applies to resulting row/card movement, not the approved font-size width reduction."
+  },
+  "named_permitted_deltas": [
+    {
+      "rule": "section4b Card,edgeSoft,Card shadow,inks",
+      "finding": "Current shared Card rgba(250,245,236,.85),Soft edge rgba(62,46,30,.06),Card shadow offset(0,6),blur14.72,color0x0F3E2E1E replace the prior treatment. Composited card pixels lighten2-3RGB units; removed shadow darkness causes larger local differences. Fixed page background at(0,0) remains#FBF7F0; nearby page pixels change with the shadow. Grey and Ink use named roles.",
+      "pass": true
+    },
+    {
+      "rule": "section4 side spacing20; section4b padding16",
+      "finding": "Source page padding22->20 gives hard card sides22->20 and408->410. Border1 plus unchanged internal16 means content left39->37,right391->393. Raster glyph bearings are listed separately. Both sides are accounted by named spacing; card padding16 and radius20 remain unchanged.",
+      "pass": true
+    },
+    {
+      "rule": "section4b gap12 and consequent row/card movement",
+      "finding": "Existing gap16->12 is redistributed by unchanged5:2 stretched-card allocation. First card gains20/7=2.857143px; lower-card top moves-8/7=-1.142857px; overall bottom is unchanged. Top card origin is unchanged. Fact glyph vertical movement0,+1,+2,+2,+3px; lower glyph/icon movement-1px. Every consequent card/row vertical move is within3px.",
+      "pass": true
+    },
+    {
+      "rule": "section3 text jobs",
+      "finding": "Five right-aligned fact values14->Helper13; labels retain Main text14; gold role/status uses Label11 with letter gap1 instead of1.1. Name stays24 in unchanged header pixels. Lower primary text remains14 and detail12; existing minimum reading weight400 is retained. Status glyph top/bottom unchanged and width contracts1-3px.",
+      "pass": true
+    }
+  ],
+  "invariants": {
+    "content": "Same names,linked dates,words,five facts and order. Literal comparison against released HEAD adds only an import string; no displayed string is added or removed.",
+    "g11_facts": [
+      "Status: Active linked20Sep2026",
+      "Role: Main Guardian",
+      "Journeys: View and Chat",
+      "Journey requests: You see them",
+      "Past summaries: Always shared"
+    ],
+    "g12_facts": [
+      "Status: Active linked02Oct2026",
+      "Role: Additional Guardian",
+      "Journeys: As Yusuf allows,Journey by Journey",
+      "Journey requests: Main Guardian only",
+      "Past summaries: Not shared"
+    ],
+    "lower_card": "Adam retains Current Journey,With Sara \u00b7 Family Review,and Adam\u2019s Guardian Circle with both icons/chevrons. Yusuf retains No current Journey and Yusuf\u2019s Guardian Circle with its icon/chevron.",
+    "avatar_and_name": "Header[0,0,430,270) is identical for both; same silhouette,gold circle,name and placement.",
+    "cards": "Exactly two cards retained; their structure,corner20,rows and controls unchanged except named metrics.",
+    "icons_and_chevrons": "Source preserves existing Journey icon22,people_outline22,chevron_right20 and actions. Circle icon masks and all present chevrons match exactly after expected translations. Adam Journey icon mask130vs132 pixels with.92647overlap follows fractional-vertical rastering; same icon code,size,orientation and content.",
+    "other_regions": "No new navigation,control,row,or page content. Surrounding page and card changes are named surfaces/shadow; no unauthorized geometric region was found.",
+    "line186": "Circle rows remain; no part2 card redesign or removal is used.",
+    "exact_tests": "Visual test file is byte-equal current HEAD. No assertion,threshold,skip or Q159 platform rule was changed by this review. Golden refresh still requires owner to update only these2PNG/hash rows and then run original exact Mac comparisons."
+  },
+  "fixtures": [
+    {
+      "fixture": "g11_seeker__adam_main",
+      "fresh_path": "SOURCE/build/line185_resume/candidates/g11_seeker__adam_main.png",
+      "fresh_sha256": "6b3e368d3f5e1d4f698165271a945ec60cfe07e8c315a51a7025b01ed6b45172",
+      "approved_path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "approved_sha256": "e1a59daed7da48adb6b08c250f6bf656f736a9196a44b19aaf3e7456bedd4118",
+      "fresh_byte_identical_to_archived_candidate": true,
+      "current_approved_byte_identical_to_recorded_reference": true,
+      "dimensions": [
+        430,
+        932
+      ],
+      "header_0_270_changed_RGB_pixels": 0,
+      "measured_glyph_regions": {
+        "avatar_and_name": {
+          "search_box_half_open": [
+            0,
+            0,
+            430,
+            270
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            173,
+            134,
+            256,
+            255
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            173,
+            134,
+            256,
+            255
+          ],
+          "bound_delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "status": {
+          "search_box_half_open": [
+            70,
+            270,
+            360,
+            290
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            125,
+            274,
+            303,
+            281
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            126,
+            274,
+            302,
+            281
+          ],
+          "bound_delta": [
+            1,
+            0,
+            -1,
+            0
+          ]
+        },
+        "status_label": {
+          "search_box_half_open": [
+            30,
+            340,
+            180,
+            380
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            40,
+            354,
+            83,
+            363
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            38,
+            354,
+            81,
+            363
+          ],
+          "bound_delta": [
+            -2,
+            0,
+            -2,
+            0
+          ]
+        },
+        "status_value": {
+          "search_box_half_open": [
+            180,
+            340,
+            400,
+            380
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            187,
+            352,
+            389,
+            366
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            203,
+            353,
+            391,
+            366
+          ],
+          "bound_delta": [
+            16,
+            1,
+            2,
+            0
+          ]
+        },
+        "role_label": {
+          "search_box_half_open": [
+            30,
+            415,
+            180,
+            450
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            40,
+            425,
+            68,
+            435
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            38,
+            426,
+            66,
+            436
+          ],
+          "bound_delta": [
+            -2,
+            1,
+            -2,
+            1
+          ]
+        },
+        "role_value": {
+          "search_box_half_open": [
+            180,
+            415,
+            400,
+            450
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            285,
+            425,
+            389,
+            435
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            295,
+            426,
+            391,
+            435
+          ],
+          "bound_delta": [
+            10,
+            1,
+            2,
+            0
+          ]
+        },
+        "journeys_label": {
+          "search_box_half_open": [
+            30,
+            485,
+            130,
+            525
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            40,
+            498,
+            103,
+            511
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            38,
+            500,
+            101,
+            513
+          ],
+          "bound_delta": [
+            -2,
+            2,
+            -2,
+            2
+          ]
+        },
+        "journeys_value": {
+          "search_box_half_open": [
+            130,
+            485,
+            400,
+            525
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            285,
+            497,
+            390,
+            507
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            295,
+            499,
+            392,
+            508
+          ],
+          "bound_delta": [
+            10,
+            2,
+            2,
+            1
+          ]
+        },
+        "requests_label": {
+          "search_box_half_open": [
+            30,
+            555,
+            200,
+            600
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            40,
+            571,
+            162,
+            584
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            38,
+            573,
+            160,
+            586
+          ],
+          "bound_delta": [
+            -2,
+            2,
+            -2,
+            2
+          ]
+        },
+        "requests_value": {
+          "search_box_half_open": [
+            200,
+            555,
+            400,
+            600
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            293,
+            570,
+            389,
+            580
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            302,
+            572,
+            391,
+            581
+          ],
+          "bound_delta": [
+            9,
+            2,
+            2,
+            1
+          ]
+        },
+        "past_label": {
+          "search_box_half_open": [
+            30,
+            630,
+            200,
+            670
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            40,
+            642,
+            154,
+            652
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            38,
+            645,
+            152,
+            655
+          ],
+          "bound_delta": [
+            -2,
+            3,
+            -2,
+            3
+          ]
+        },
+        "past_value": {
+          "search_box_half_open": [
+            200,
+            630,
+            400,
+            670
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            286,
+            642,
+            389,
+            656
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            296,
+            645,
+            391,
+            657
+          ],
+          "bound_delta": [
+            10,
+            3,
+            2,
+            1
+          ]
+        },
+        "lower_first_text": {
+          "search_box_half_open": [
+            65,
+            740,
+            370,
+            790
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            76,
+            751,
+            231,
+            784
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            74,
+            750,
+            229,
+            783
+          ],
+          "bound_delta": [
+            -2,
+            -1,
+            -2,
+            -1
+          ]
+        },
+        "lower_circle_text": {
+          "search_box_half_open": [
+            65,
+            795,
+            370,
+            840
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            76,
+            816,
+            246,
+            826
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            74,
+            815,
+            243,
+            825
+          ],
+          "bound_delta": [
+            -2,
+            -1,
+            -3,
+            -1
+          ]
+        }
+      },
+      "icon_and_chevron_shape_checks": {
+        "journey_icon": {
+          "approved_mask_bounds": [
+            40,
+            757,
+            59,
+            774
+          ],
+          "fresh_mask_bounds": [
+            38,
+            756,
+            57,
+            773
+          ],
+          "mask_pixel_counts": [
+            132,
+            130
+          ],
+          "best_mask_overlap": 0.9264705882352942,
+          "best_translation": [
+            -2,
+            -1
+          ],
+          "present": true
+        },
+        "circle_icon": {
+          "approved_mask_bounds": [
+            40,
+            815,
+            59,
+            828
+          ],
+          "fresh_mask_bounds": [
+            38,
+            814,
+            57,
+            827
+          ],
+          "mask_pixel_counts": [
+            162,
+            162
+          ],
+          "best_mask_overlap": 1.0,
+          "best_translation": [
+            -2,
+            -1
+          ],
+          "present": true
+        },
+        "journey_chevron": {
+          "approved_mask_bounds": [
+            378,
+            761,
+            383,
+            770
+          ],
+          "fresh_mask_bounds": [
+            380,
+            760,
+            385,
+            769
+          ],
+          "mask_pixel_counts": [
+            27,
+            27
+          ],
+          "best_mask_overlap": 1.0,
+          "best_translation": [
+            2,
+            -1
+          ],
+          "present": true
+        },
+        "circle_chevron": {
+          "approved_mask_bounds": [
+            378,
+            817,
+            383,
+            826
+          ],
+          "fresh_mask_bounds": [
+            380,
+            816,
+            385,
+            825
+          ],
+          "mask_pixel_counts": [
+            27,
+            27
+          ],
+          "best_mask_overlap": 1.0,
+          "best_translation": [
+            2,
+            -1
+          ],
+          "present": true
+        }
+      },
+      "RGB_delta_over_10_pixels_after_40px_corner_mask": 21356,
+      "sample_RGB_changes": [
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "approved": [
+            251,
+            247,
+            240
+          ],
+          "fresh": [
+            251,
+            247,
+            240
+          ]
+        },
+        {
+          "xy": [
+            0,
+            500
+          ],
+          "approved": [
+            243,
+            237,
+            226
+          ],
+          "fresh": [
+            244,
+            238,
+            227
+          ]
+        },
+        {
+          "xy": [
+            100,
+            320
+          ],
+          "approved": [
+            246,
+            240,
+            231
+          ],
+          "fresh": [
+            248,
+            243,
+            234
+          ]
+        },
+        {
+          "xy": [
+            215,
+            690
+          ],
+          "approved": [
+            244,
+            238,
+            229
+          ],
+          "fresh": [
+            247,
+            242,
+            232
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "g12_seeker__yusuf_additional",
+      "fresh_path": "SOURCE/build/line185_resume/candidates/g12_seeker__yusuf_additional.png",
+      "fresh_sha256": "be9f54b2e22f051a3baf051ddc83c23f956ce765ee2cd1c54870dc34fa697e9b",
+      "approved_path": "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png",
+      "approved_sha256": "3e7428f7f5e9e10fb7cc5e8d10239fb82e9a152a348ce743b888bdd125e7c5b8",
+      "fresh_byte_identical_to_archived_candidate": true,
+      "current_approved_byte_identical_to_recorded_reference": true,
+      "dimensions": [
+        430,
+        932
+      ],
+      "header_0_270_changed_RGB_pixels": 0,
+      "measured_glyph_regions": {
+        "avatar_and_name": {
+          "search_box_half_open": [
+            0,
+            0,
+            430,
+            270
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            173,
+            134,
+            256,
+            255
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            173,
+            134,
+            256,
+            255
+          ],
+          "bound_delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "status": {
+          "search_box_half_open": [
+            70,
+            270,
+            360,
+            290
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            105,
+            274,
+            322,
+            281
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            107,
+            274,
+            321,
+            281
+          ],
+          "bound_delta": [
+            2,
+            0,
+            -1,
+            0
+          ]
+        },
+        "status_label": {
+          "search_box_half_open": [
+            30,
+            340,
+            180,
+            380
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            40,
+            354,
+            83,
+            363
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            38,
+            354,
+            81,
+            363
+          ],
+          "bound_delta": [
+            -2,
+            0,
+            -2,
+            0
+          ]
+        },
+        "status_value": {
+          "search_box_half_open": [
+            180,
+            340,
+            400,
+            380
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            188,
+            352,
+            389,
+            362
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            204,
+            353,
+            391,
+            362
+          ],
+          "bound_delta": [
+            16,
+            1,
+            2,
+            0
+          ]
+        },
+        "role_label": {
+          "search_box_half_open": [
+            30,
+            415,
+            180,
+            450
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            40,
+            425,
+            68,
+            435
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            38,
+            426,
+            66,
+            436
+          ],
+          "bound_delta": [
+            -2,
+            1,
+            -2,
+            1
+          ]
+        },
+        "role_value": {
+          "search_box_half_open": [
+            180,
+            415,
+            400,
+            450
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            246,
+            425,
+            389,
+            435
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            258,
+            426,
+            391,
+            435
+          ],
+          "bound_delta": [
+            12,
+            1,
+            2,
+            0
+          ]
+        },
+        "journeys_label": {
+          "search_box_half_open": [
+            30,
+            485,
+            130,
+            525
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            40,
+            498,
+            103,
+            511
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            38,
+            500,
+            101,
+            513
+          ],
+          "bound_delta": [
+            -2,
+            2,
+            -2,
+            2
+          ]
+        },
+        "journeys_value": {
+          "search_box_half_open": [
+            130,
+            485,
+            400,
+            525
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            133,
+            497,
+            390,
+            511
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            153,
+            499,
+            392,
+            511
+          ],
+          "bound_delta": [
+            20,
+            2,
+            2,
+            0
+          ]
+        },
+        "requests_label": {
+          "search_box_half_open": [
+            30,
+            555,
+            200,
+            600
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            40,
+            571,
+            162,
+            584
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            38,
+            573,
+            160,
+            586
+          ],
+          "bound_delta": [
+            -2,
+            2,
+            -2,
+            2
+          ]
+        },
+        "requests_value": {
+          "search_box_half_open": [
+            200,
+            555,
+            400,
+            600
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            251,
+            570,
+            390,
+            584
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            263,
+            572,
+            392,
+            584
+          ],
+          "bound_delta": [
+            12,
+            2,
+            2,
+            0
+          ]
+        },
+        "past_label": {
+          "search_box_half_open": [
+            30,
+            630,
+            200,
+            670
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            40,
+            642,
+            154,
+            652
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            38,
+            645,
+            152,
+            655
+          ],
+          "bound_delta": [
+            -2,
+            3,
+            -2,
+            3
+          ]
+        },
+        "past_value": {
+          "search_box_half_open": [
+            200,
+            630,
+            400,
+            670
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            313,
+            642,
+            389,
+            652
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            320,
+            645,
+            391,
+            654
+          ],
+          "bound_delta": [
+            7,
+            3,
+            2,
+            2
+          ]
+        },
+        "lower_first_text": {
+          "search_box_half_open": [
+            65,
+            740,
+            370,
+            790
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            65,
+            755,
+            175,
+            768
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            65,
+            754,
+            173,
+            767
+          ],
+          "bound_delta": [
+            0,
+            -1,
+            -2,
+            -1
+          ]
+        },
+        "lower_circle_text": {
+          "search_box_half_open": [
+            65,
+            795,
+            370,
+            840
+          ],
+          "approved_dark_glyph_bounds_inclusive": [
+            75,
+            804,
+            241,
+            814
+          ],
+          "fresh_dark_glyph_bounds_inclusive": [
+            73,
+            803,
+            239,
+            813
+          ],
+          "bound_delta": [
+            -2,
+            -1,
+            -2,
+            -1
+          ]
+        }
+      },
+      "icon_and_chevron_shape_checks": {
+        "journey_icon": {
+          "approved_mask_bounds": null,
+          "fresh_mask_bounds": null,
+          "mask_pixel_counts": [
+            0,
+            0
+          ],
+          "best_mask_overlap": 1,
+          "best_translation": [
+            -4,
+            -3
+          ],
+          "present": false
+        },
+        "circle_icon": {
+          "approved_mask_bounds": [
+            40,
+            803,
+            59,
+            816
+          ],
+          "fresh_mask_bounds": [
+            38,
+            802,
+            57,
+            815
+          ],
+          "mask_pixel_counts": [
+            162,
+            162
+          ],
+          "best_mask_overlap": 1.0,
+          "best_translation": [
+            -2,
+            -1
+          ],
+          "present": true
+        },
+        "journey_chevron": {
+          "approved_mask_bounds": null,
+          "fresh_mask_bounds": null,
+          "mask_pixel_counts": [
+            0,
+            0
+          ],
+          "best_mask_overlap": 1,
+          "best_translation": [
+            -4,
+            -3
+          ],
+          "present": false
+        },
+        "circle_chevron": {
+          "approved_mask_bounds": [
+            378,
+            805,
+            383,
+            814
+          ],
+          "fresh_mask_bounds": [
+            380,
+            804,
+            385,
+            813
+          ],
+          "mask_pixel_counts": [
+            27,
+            27
+          ],
+          "best_mask_overlap": 1.0,
+          "best_translation": [
+            2,
+            -1
+          ],
+          "present": true
+        }
+      },
+      "RGB_delta_over_10_pixels_after_40px_corner_mask": 21718,
+      "sample_RGB_changes": [
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "approved": [
+            251,
+            247,
+            240
+          ],
+          "fresh": [
+            251,
+            247,
+            240
+          ]
+        },
+        {
+          "xy": [
+            0,
+            500
+          ],
+          "approved": [
+            243,
+            237,
+            226
+          ],
+          "fresh": [
+            244,
+            238,
+            227
+          ]
+        },
+        {
+          "xy": [
+            100,
+            320
+          ],
+          "approved": [
+            246,
+            240,
+            231
+          ],
+          "fresh": [
+            248,
+            243,
+            234
+          ]
+        },
+        {
+          "xy": [
+            215,
+            690
+          ],
+          "approved": [
+            244,
+            238,
+            229
+          ],
+          "fresh": [
+            247,
+            242,
+            232
+          ]
+        }
+      ]
+    }
+  ],
+  "unauthorized_deltas": [],
+  "decision": "Both fresh captures meet Q260. Owner may refresh these exact two approved PNGs and their recorded hashes under the written Q260 authorization, retaining exact tests and running them after refresh. This review itself changes no golden,source,test,index,or approval rule."
+}

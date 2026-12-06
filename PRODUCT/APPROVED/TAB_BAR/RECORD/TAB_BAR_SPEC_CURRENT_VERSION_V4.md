@@ -18,7 +18,7 @@ V1 (DOC-ZYRA-0320, built 29 Oct, queue line 14) is in `../ARCHIVE/TAB_BAR_SPEC_2
 `../ARCHIVE/MASTERS_V1/`. **Only change:** the small idle state is **60%** of the full width instead of 40% (Founder 30 Oct:
 "can we change this to 60% when small" → "LOCK 60%").
 
-Masters (430 × 932 @3x): `../MASTERS/seeker_tab_bar__idle_small.png`, `seeker_tab_bar__touched_full.png`,
+**Masters now (23 Nov, OA-ZYRA-351):** `../MASTERS/seeker_tab_bar__one_size.png`, `guardian_tab_bar__one_size.png` (prototype V324, placeholder photos). The V2 pair below is history; the Guardian pair is in `../ARCHIVE/MASTERS_V2/`. V2 masters were: `../MASTERS/seeker_tab_bar__idle_small.png`, `seeker_tab_bar__touched_full.png`,
 `guardian_tab_bar__idle_small.png`, `guardian_tab_bar__touched_full.png` (prototype V59).
 
 | Item | Rule (logical points) |

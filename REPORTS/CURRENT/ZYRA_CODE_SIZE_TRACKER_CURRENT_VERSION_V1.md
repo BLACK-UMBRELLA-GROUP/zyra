@@ -18,13 +18,15 @@ to measure honestly by search; it will be counted file by file in the deep revie
 
 | What | Size |
 |---|---|
-| All app code | 174,633 lines in 344 files |
-| Developer and preview code inside it | 54,545 lines in 102 files |
-| The Founder preview (planned app) | 35,336 lines in 52 files |
-| Test code | 227,311 lines in 535 files |
-| Test screenshots (goldens) | 2,612 images, 307 MB |
-| Old-app files that still mention Pause | 39 |
+| All app code | 185,265 lines in 357 files |
+| Developer and preview code inside it | 56,121 lines in 86 files |
+| The Founder preview (planned app) | 41,709 lines in 51 files |
+| Test code | 259,719 lines in 626 files |
+| Test screenshots (goldens) | not counted on 24 Nov (3,061 images, 335 MB on 18 Nov) |
+| Old-app files that still mention Pause | 41 |
 | Old-app files that still mention Restart | 1 |
+
+Measured after queue line 132 (24 Nov 2026), from Codex's task note.
 
 ## History
 
@@ -66,9 +68,24 @@ to measure honestly by search; it will be counted file by file in the deep revie
 | 2026-10-30 | Queue 37 LOCK10 V6: Filters cards, public sets and preferences (AD-AIOS-115 / OA-ZYRA-316) | 165,880 / 326 | 46,408 / 85 | 27,289 / 35 | 212,438 / 490 | 2,612 / 307 MB | 39 | 1 |
 | 2026-10-30 | Queue 26 LOCK11: optional coarse foreground area and actual profile hometown (OA-ZYRA-321 / OA-ZYRA-323) | 166,377 / 328 | 46,905 / 87 | 27,784 / 37 | 213,091 / 492 | 2,612 / 307 MB | 39 | 1 |
 | 2026-10-30 | Queue 38 LOCK13 V2: Journey place cards and ordinary options page (AD-AIOS-115 / OA-ZYRA-317) | 167,295 / 330 | 47,823 / 89 | 28,698 / 39 | 213,972 / 494 | 2,612 / 307 MB | 39 | 1 |
+| 2026-11-24 | Queue 132: old Guardian Circle inbox screen and its one test removed (OA-ZYRA-311, DR-ZYRA-365; commits b90d4e19, 07d2778e) | 185,265 / 357 (was 185,483) | 56,121 / 86 | 41,709 / 51 | 259,719 / 626 (was 259,731) | not counted | 41 | 1 |
+
+| 2026-12-01 | Queue159 scoped cleanup (OA-ZYRA-316, DOC-ZYRA-0536; Q252 keeps onboarding fixtures) | 198,707 / 383 | 66,176 / 102 | 46,023 / 51 | 276,547 / 679 | 3,061 / 335 MB | 41 | 1 |
+| 2026-12-01 | Queue161 E1 pure shared move (OA-ZYRA-316, DOC-ZYRA-0538; 1,871 declaration lines; +12 imports/spacing/format) | 198,719 / 386 | 68,114 / 105 | 46,023 / 51 | 276,554 / 679 | 3,061 / 335 MB | 41 | 1 |
+| 2026-12-01 | Queue162 E2 pure shared move (OA-ZYRA-316, DOC-ZYRA-0539; 1,045 declaration lines; +3 forwarding-export lines) | 198,722 / 388 | 69,230 / 107 | 46,023 / 51 | 276,554 / 679 | 3,061 / 335 MB | 41 | 1 |
 
 Note: the first count given to the Founder on 25 Oct said 45,620 lines / 84 files of developer code; it missed the three
 developer screens in `screens/dev/`. The baseline above is the corrected figure.
+| 2026-12-01 | Queue163 E3 pure shared move (OA-ZYRA-316, DOC-ZYRA-0540; 3,460 declaration lines; +3 forwarding-export lines) | 198,725 / 391 | 72,811 / 110 | 46,023 / 51 | 276,554 / 679 | 3,061 / 335 MB | 41 | 1 |
+
+| 2026-12-01 | Queue164 E4 pure shared move (OA-ZYRA-316, DOC-ZYRA-0541; 2,049 declaration lines; +1 forwarding-export line) | 198,726 / 392 | 74,913 / 111 | 46,023 / 51 | 276,554 / 679 | 3,061 / 335 MB | 41 | 1 |
+
+| 2026-12-01 | Queue165 E5 pure shared move (OA-ZYRA-316, DOC-ZYRA-0542; 2,166 declaration lines; +2 forwarding-export lines) | 198,728 / 394 | 77,155 / 113 | 46,023 / 51 | 276,554 / 679 | 3,061 / 335 MB | 41 | 1 |
+
+| 2026-12-01 | Queue166 E6 pure shared move (OA-ZYRA-316, DOC-ZYRA-0543; 4,052 declaration lines; +3 exports,+2 imports,+1 blank) | 198,734 / 397 | 81,319 / 116 | 46,023 / 51 | 276,554 / 679 | 3,061 / 335 MB | 40 | 1 |
+| 2026-12-01 | Queue167 T01 test separation (OA-ZYRA-316, DOC-ZYRA-0544; 26 old cases moved,62 declarations/110cases exact; app unchanged) | 198,734 / 397 | 81,319 / 116 | 46,023 / 51 | 276,597 / 683 | 3,061 / 335 MB | 40 | 1 |
+| 2026-12-02 | Queue168 T02 partial separation (OA-ZYRA-316, DOC-ZYRA-0545;29old cases moved,68declarations/99cases exact;2files intact Q261;app unchanged) | 198,734 / 397 | 81,319 / 116 | 46,023 / 51 | 276,659 / 687 | 3,061 / 335 MB | 40 | 1 |
+| 2026-12-02 | Queue169 T03 partial separation (OA-ZYRA-316, DOC-ZYRA-0546;3old cases moved,100declarations/129cases exact;2files intact Q262;app unchanged) | 198,734 / 397 | 81,319 / 116 | 46,023 / 51 | 276,672 / 688 | 3,061 / 335 MB | 40 | 1 |
 
 ## Tier 1 — 29 Oct 2026 (OA-ZYRA-316 / DR-ZYRA-274)
 

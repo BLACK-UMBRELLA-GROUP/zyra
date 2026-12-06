@@ -1,0 +1,148 @@
+{
+  "headSha": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+  "shard": 0,
+  "job_id": 143159753230,
+  "observed_at_utc": "2026-12-02T02:31:20.127350+00:00",
+  "download_exit": 0,
+  "download_stderr": "",
+  "log_bytes": 643274,
+  "raw_log": "build/line185/ACTIVATION_CI_REQUIRED_SHARD0_COMPLETE.log",
+  "final_progress": "10:50 +2840 ~34 -5: Some tests failed.",
+  "failing_tests": [
+    "  /home/runner/work/zyra/zyra/SOURCE/test/app_shell_correctness_test.dart: ordinary filled actions use the shared opaque ivory theme",
+    "  /home/runner/work/zyra/zyra/SOURCE/test/floating_nav_dot_clearance_test.dart: labelled nav gold glyph stays clear of its label",
+    "  /home/runner/work/zyra/zyra/SOURCE/test/visual/lock22_safety_advice_v5_capture_test.dart: V5 actual advice: scale=1.0, narrow=false",
+    "  /home/runner/work/zyra/zyra/SOURCE/test/widget_test.dart: ZyraColors unified background every bottom sheet and popup shares the locked Ivory surface",
+    "  /home/runner/work/zyra/zyra/SOURCE/test/zyra_quiet_dashboard_test.dart: My ZYRA header uses the Connections spacing and typography"
+  ],
+  "failure_blocks": [
+    {
+      "description": "ordinary filled actions use the shared opaque ivory theme",
+      "excerpt": [
+        "The following TestFailure was thrown running a test:",
+        "Expected: <48>",
+        "  Actual: <52.0>",
+        "When the exception was thrown, this was the stack:",
+        "#4      main.<anonymous closure> (file:///home/runner/work/zyra/zyra/SOURCE/test/app_shell_correctness_test.dart:53:5)",
+        "<asynchronous suspension>",
+        "#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)",
+        "<asynchronous suspension>",
+        "#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)",
+        "<asynchronous suspension>",
+        "<asynchronous suspension>",
+        "(elided one frame from package:stack_trace)",
+        "This was caught by the test expectation on the following line:",
+        "  file:///home/runner/work/zyra/zyra/SOURCE/test/app_shell_correctness_test.dart line 53",
+        "The test description was:",
+        "  ordinary filled actions use the shared opaque ivory theme"
+      ],
+      "start_log_line": 411
+    },
+    {
+      "description": "labelled nav gold glyph stays clear of its label",
+      "excerpt": [
+        "The following TestFailure was thrown running a test:",
+        "Expected: null",
+        "  Actual: 'Multiple exceptions (5) were detected during the running of the current test, and at",
+        "least one was unexpected.'",
+        "When the exception was thrown, this was the stack:",
+        "#4      _mount (file:///home/runner/work/zyra/zyra/SOURCE/test/floating_nav_dot_clearance_test.dart:156:3)",
+        "<asynchronous suspension>",
+        "#5      main.<anonymous closure> (file:///home/runner/work/zyra/zyra/SOURCE/test/floating_nav_dot_clearance_test.dart:627:5)",
+        "<asynchronous suspension>",
+        "#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)",
+        "<asynchronous suspension>",
+        "#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)",
+        "<asynchronous suspension>",
+        "<asynchronous suspension>",
+        "(elided one frame from package:stack_trace)",
+        "This was caught by the test expectation on the following line:",
+        "  file:///home/runner/work/zyra/zyra/SOURCE/test/floating_nav_dot_clearance_test.dart line 156",
+        "The test description was:",
+        "  labelled nav gold glyph stays clear of its label"
+      ],
+      "start_log_line": 1073
+    },
+    {
+      "description": "V5 actual advice: scale=1.0, narrow=false",
+      "excerpt": [
+        "The following TestFailure was thrown running a test:",
+        "Expected: <0>",
+        "  Actual: <76.0>",
+        "When the exception was thrown, this was the stack:",
+        "#4      main.<anonymous closure> (file:///home/runner/work/zyra/zyra/SOURCE/test/visual/lock22_safety_advice_v5_capture_test.dart:77:11)",
+        "<asynchronous suspension>",
+        "#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)",
+        "<asynchronous suspension>",
+        "#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)",
+        "<asynchronous suspension>",
+        "<asynchronous suspension>",
+        "(elided one frame from package:stack_trace)",
+        "This was caught by the test expectation on the following line:",
+        "  file:///home/runner/work/zyra/zyra/SOURCE/test/visual/lock22_safety_advice_v5_capture_test.dart line 77",
+        "The test description was:",
+        "  V5 actual advice: scale=1.0, narrow=false"
+      ],
+      "start_log_line": 2712
+    },
+    {
+      "description": "My ZYRA header uses the Connections spacing and typography",
+      "excerpt": [
+        "The following TestFailure was thrown running a test:",
+        "Expected: TextStyle:<TextStyle(inherit: true, color: Color(alpha: 1.0000, red: 0.1686, green:",
+        "0.1412, blue: 0.1255, colorSpace: ColorSpace.sRGB), family: Poppins, size: 26.0, weight: 200)>",
+        "  Actual: TextStyle:<TextStyle(inherit: true, color: Color(alpha: 1.0000, red: 0.1686, green:",
+        "0.1412, blue: 0.1255, colorSpace: ColorSpace.sRGB), family: Poppins, size: 28.0, weight: 300,",
+        "letterSpacing: 0.2, height: 1.2x)>",
+        "When the exception was thrown, this was the stack:",
+        "#4      main.<anonymous closure> (file:///home/runner/work/zyra/zyra/SOURCE/test/zyra_quiet_dashboard_test.dart:260:5)",
+        "<asynchronous suspension>",
+        "#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)",
+        "<asynchronous suspension>",
+        "#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)",
+        "<asynchronous suspension>",
+        "<asynchronous suspension>",
+        "(elided one frame from package:stack_trace)",
+        "This was caught by the test expectation on the following line:",
+        "  file:///home/runner/work/zyra/zyra/SOURCE/test/zyra_quiet_dashboard_test.dart line 260",
+        "The test description was:",
+        "  My ZYRA header uses the Connections spacing and typography"
+      ],
+      "start_log_line": 3399
+    }
+  ],
+  "additional_pure_test_failure": {
+    "description": "ZyraColors unified background every bottom sheet and popup shares the locked Ivory surface",
+    "test": "test/widget_test.dart",
+    "assertion_line": 72,
+    "expected": "#FBF7F0",
+    "actual": "#F7F2EA",
+    "excerpt": [
+      "08:59 +2022 ~33 -4: /home/runner/work/zyra/zyra/SOURCE/test/widget_test.dart: ZyraColors unified background every bottom sheet and popup shares the locked Ivory surface [E]",
+      "  Expected: Color:<Color(alpha: 1.0000, red: 0.9843, green: 0.9686, blue: 0.9412, colorSpace: ColorSpace.sRGB)>",
+      "    Actual: Color:<Color(alpha: 1.0000, red: 0.9686, green: 0.9490, blue: 0.9176, colorSpace: ColorSpace.sRGB)>",
+      "  ",
+      "  package:matcher                                     expect",
+      "  package:flutter_test/src/widget_tester.dart 473:18  expect",
+      "  test/widget_test.dart 72:7                          main.<fn>.<fn>",
+      "  ",
+      "08:59 +2023 ~33 -4: /home/runner/work/zyra/zyra/SOURCE/test/welcome_splash_palette_test.dart: settled main splash uses the canonical brand text colours"
+    ]
+  },
+  "rendering_exception_detail": {
+    "test": "test/floating_nav_dot_clearance_test.dart",
+    "case": "labelled nav gold glyph stays clear of its label",
+    "count": 5,
+    "actual_overflow_pixels": 0.12,
+    "source": "lib/widgets/floating_nav_bar.dart:819:51",
+    "affected_items": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "constraints": "BoxConstraints(0<=w<=64.6,0<=h<=47.9)",
+    "classification": "Actualrenderoverflows; keeptestexceptionchecks, no tolerance/thresholdwaiver."
+  }
+}

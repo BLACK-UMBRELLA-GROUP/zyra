@@ -1,0 +1,18 @@
+{
+  "files": 206,
+  "checker_exit": 1,
+  "hits": 197,
+  "kinds": {
+    "money": 190,
+    "email": 6,
+    "wording": 1
+  },
+  "new_matched_expressions": [],
+  "review": "All source bytes match previously reviewed candidate; compare matched expressions against currentHEAD. Public app wording retained; no new member wording or private material. README shared-rule behavior documented.",
+  "A": "mandatory committed-range scan before push",
+  "B": "source/app test-only; no private material",
+  "C": "none",
+  "D": "none",
+  "E": "new prose neutral; inherited member copy unchanged",
+  "F": "README updated in source commit"
+}

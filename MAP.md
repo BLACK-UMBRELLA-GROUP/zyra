@@ -50,7 +50,7 @@ re-run the tool.
 | DOC-ZYRA-0255 (large - search it) | `SYSTEM/DOCUMENTS/ZYRA_DEVELOPER_CONTROL_SYSTEM_HANDOVER_CURRENT_VERSION_V2.md` | 228 |
 | DOC-ZYRA-0289 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_7_TRACE_CURRENT_VERSION_V2.md` | 10 |
 | DOC-ZYRA-0278 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_1_SCREEN_MAP_CURRENT_VERSION_V3.md` | 9 |
-| DOC-ZYRA-0286 | `PRODUCT/BLUEPRINT/ZYRA_PLANNED_SCREEN_INVENTORY_GENERATED.md` | 18 |
+| DOC-ZYRA-0286 | `PRODUCT/BLUEPRINT/ZYRA_PLANNED_SCREEN_INVENTORY_GENERATED.md` | 20 |
 | DOC-ZYRA-0279 (large - search it) | `PRODUCT/BLUEPRINT/ZYRA_SCREEN_INVENTORY_GENERATED.md` | 54 |
 | DOC-ZYRA-0248 | `SYSTEM/DOCUMENTS/PROJECT_OVERVIEW_V1.md` | 2 |
 | DOC-ZYRA-0252 (large - search it) | `SYSTEM/DOCUMENTS/ZYRA_PRODUCT_SPEC_CURRENT_VERSION_V5.md` | 87 |
@@ -59,15 +59,15 @@ re-run the tool.
 | DOC-ZYRA-0290 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_GUARDIAN_RULES_CURRENT_VERSION_V5.md` | 14 |
 | DOC-ZYRA-0178 (large - search it) | `SYSTEM/DOCUMENTS/ZYRA_GUARDIAN_NETWORK_CURRENT_VERSION_V2.md` | 50 |
 | DOC-ZYRA-0293 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_MESSAGING_RULES_CURRENT_VERSION_V2.md` | 7 |
-| DOC-ZYRA-0292 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_BROWSE_RULES_CURRENT_VERSION_V3.md` | 10 |
+| DOC-ZYRA-0292 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_BROWSE_RULES_CURRENT_VERSION_V4.md` | 11 |
 | DOC-ZYRA-0295 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_PROFILE_RULES_CURRENT_VERSION_V3.md` | 9 |
 | DOC-ZYRA-0296 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_ONBOARDING_RULES_CURRENT_VERSION_V1.md` | 6 |
 | DOC-ZYRA-0283 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_JOURNEY_RULES_CURRENT_VERSION_V4.md` | 11 |
-| DOC-ZYRA-0291 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_MEMBERSHIP_RULES_CURRENT_VERSION_V3.md` | 10 |
+| DOC-ZYRA-0291 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_MEMBERSHIP_RULES_CURRENT_VERSION_V4.md` | 11 |
 | DOC-ZYRA-0071 | `APP/UX Writing/Summary.md` | 9 |
 | DOC-ZYRA-0070 | `APP/UX Writing/ERROR_AND_EMPTY_STATE_STANDARD_CURRENT_VERSION_V1.md` | 6 |
 | DOC-ZYRA-0285 | `REPORTS/CURRENT/ZYRA_PLANNED_APP_DEEP_REVIEW_2026-10-26_V1.md` | 9 |
-| DOC-ZYRA-0284 (large - search it) | `REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md` | 84 |
+| DOC-ZYRA-0284 (large - search it) | `REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md` | 87 |
 | DOC-ZYRA-0282 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_5_LOOK_AND_FEEL_CURRENT_VERSION_V1.md` | 17 |
 | DOC-ZYRA-0266 | `SYSTEM/DOCUMENTS/ZYRA_UI_CONSISTENCY_GATE_CURRENT_VERSION_V1.md` | 10 |
 | DOC-ZYRA-0172 | `SYSTEM/DOCUMENTS/ZYRA_WIDGET_LIBRARY_CURRENT_VERSION_V1.md` | 8 |
@@ -79,7 +79,13 @@ re-run the tool.
 
 _Stop here unless you need to look up another ID._
 
-## Documents (420 live)
+## Documents (486 live)
+
+### ACCOUNT RECOVERY
+
+| ID | File | Type | Purpose | KB |
+|---|---|---|---|---|
+| DOC-ZYRA-ACCOUNTRECOVERY-V2 | `PRODUCT/APPROVED/ACCOUNT_RECOVERY/RECORD/ACCOUNT_RECOVERY_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 50 - what a member does when they cannot sign in, and the backup sign-in that prevents it | 3 |
 
 ### APP SPACING
 
@@ -296,7 +302,7 @@ _Stop here unless you need to look up another ID._
 
 | ID | File | Type | Purpose | KB |
 |---|---|---|---|---|
-| DOC-ZYRA-0127 | `SOURCE/README.md` | GUIDE | ZYRA — Flutter Source | 5 |
+| DOC-ZYRA-0127 | `SOURCE/README.md` | GUIDE | ZYRA — Flutter Source | 27 |
 | DOC-ZYRA-0128 | `SOURCE/tools/compatibility_stage2/README.md` | GUIDE | Compatibility Stage 2 — isolated synthetic server candidate | 6 |
 | DOC-ZYRA-0129 | `SYSTEM/tools/zyra_marketing_web/README.md` | GUIDE | ZYRA Marketing Command Centre | 1 |
 
@@ -304,7 +310,7 @@ _Stop here unless you need to look up another ID._
 
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
-| DOC-ZYRA-0284 | `REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md` | REPORT | ZYRA code-size tracker - how much code the app has, how much is developer/preview code, and how many old-app… | OA-ZYRA-316, DR-ZYRA-274 | 84 |
+| DOC-ZYRA-0284 | `REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md` | REPORT | ZYRA code-size tracker - how much code the app has, how much is developer/preview code, and how many old-app… | OA-ZYRA-316, DR-ZYRA-274 | 87 |
 | DOC-ZYRA-0285 | `REPORTS/CURRENT/ZYRA_PLANNED_APP_DEEP_REVIEW_2026-10-26_V1.md` | REPORT | Deep review of the planned ZYRA app (the Founder preview) against the old member app and the database - what… | OA-ZYRA-316, OA-ZYRA-317, DR-ZYRA-274, DOC-ZYRA-0284 | 9 |
 
 ### CODE PAGE
@@ -338,6 +344,26 @@ _Stop here unless you need to look up another ID._
 | AS-BUILT-ZYRA-LOCK31 | `REPORTS/CURRENT/ZYRA_DEVELOPER_PANEL_AS_BUILT_CURRENT_VERSION_V1.md` | HANDOVER | As-built handover for LOCK 31 V2 Developer panel, queue line 123; includes line 96 history | OA-ZYRA-325, OA-ZYRA-317, AD-AIOS-115, AD-AIOS-147 | 15 |
 | DOC-ZYRA-9017 | `PRODUCT/APPROVED/DEV_TOGGLES/INDEX.md` | INDEX | Feature evidence index | OA-AIOS-430 | 1 |
 
+### EDIT PROFILE
+
+| ID | File | Type | Purpose | KB |
+|---|---|---|---|---|
+| DOC-ZYRA-EDITPROFILE-V3 | `PRODUCT/APPROVED/EDIT_PROFILE/RECORD/EDIT_PROFILE_SPEC_CURRENT_VERSION_V3.md` | SPEC | Spec for LOCK 45 - Profile → Edit; replaces the old dark edit_profile page and supersedes the UNITY_PASS s03… | 4 |
+
+### EMAILS
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-EMAILS-V1 | `PRODUCT/APPROVED/EMAILS/RECORD/EMAILS_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 39 - every email ZYRA sends (one look), and Settings → Notifications & emails |  | 6 |
+| DOC-ZYRA-LINE133-HANDOVER-2026-11-24 | `PRODUCT/APPROVED/EMAILS/BUILT/LINE133/HANDOVER_2026-11-24.md` | HANDOVER | As-built preview behavior and checks for LOCK 39 line 133 | DOC-ZYRA-EMAILS-V1, OA-ZYRA-355 | 6 |
+| DOC-ZYRA-LINE133-TASK-2026-11-24 | `PRODUCT/APPROVED/EMAILS/BUILT/LINE133/TASK_NOTE_2026-11-24.md` | REPORT | Completion trace and public checks for LOCK 39 line 133 | DOC-ZYRA-EMAILS-V1, DOC-ZYRA-LINE133-HANDOVER-2026-11-24, OA-ZYRA-355 | 2 |
+
+### FAMILY INTRODUCTION
+
+| ID | File | Type | Purpose | KB |
+|---|---|---|---|---|
+| DOC-ZYRA-FAMILYINTRO-V2 | `PRODUCT/APPROVED/FAMILY_INTRODUCTION/RECORD/FAMILY_INTRODUCTION_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 49 - Connect with Guardian becomes a family introduction - both Main Guardians agree with set… | 8 |
+
 ### FILTERS
 
 | ID | File | Type | Purpose | Links | KB |
@@ -349,6 +375,18 @@ _Stop here unless you need to look up another ID._
 | ID | File | Type | Purpose | KB |
 |---|---|---|---|---|
 | DOC-ZYRA-FTOUR-V1 | `PRODUCT/APPROVED/FIRST_TOUR/RECORD/FIRST_TOUR_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 36 - the one-time walkthrough shown after a member's first sign-up | 8 |
+
+### FULL PROFILE (another member's profile page)
+
+| ID | File | Type | Purpose | KB |
+|---|---|---|---|---|
+| DOC-ZYRA-FULLPROFILE-V3 | `PRODUCT/APPROVED/FULL_PROFILE/RECORD/FULL_PROFILE_SPEC_CURRENT_VERSION_V3.md` | SPEC | Spec for LOCK 41 V2 - the page that opens when a member taps another Seeker outside the Profiles tab, now in… | 6 |
+
+### FULL PROFILE AND SHARED PROFILES CARD
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-LINE135-HANDOVER-2026-11-24 | `PRODUCT/APPROVED/FULL_PROFILE/BUILT/LINE135/HANDOVER_2026-11-24.md` | HANDOVER | As-built Founder preview behavior for LOCK 41 V2 and LOCK 4 V5 | DOC-ZYRA-FULLPROFILE-V2 | 3 |
 
 ### GENERAL
 
@@ -394,10 +432,10 @@ _Stop here unless you need to look up another ID._
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
 | DOC-ZYRA-0300 | `REPORTS/CURRENT/ZYRA_CHAT_HANDOVER_2026-10-27_V1.md` | REPORT | Handover from Fable to the new ZYRA chat (lead designer) - who you are, how Shakeel works, what ZYRA is… | AD-AIOS-115, DOC-BUG-0009, DOC-ZYRA-0278, DOC-ZYRA-0291, OA-ZYRA-320, OA-ZYRA-321 | 9 |
-| DOC-ZYRA-0302 | `PRODUCT/APPROVED/BUILD_QUEUE.md` | REGISTER | Build queue - every ZYRA instruction for Codex (LOCKed builds and Founder-named tasks) waits here; Codex… | AD-AIOS-115 | 73 |
-| DOC-ZYRA-0335 | `PRODUCT/APPROVED/QUESTIONS.md` | REGISTER | Codex's questions for the ZYRA chat - Codex never asks Shakeel in chat; he files the question here, marks… | AD-AIOS-116 | 221 |
-| INDEX-DECISIONS_V1 | `SYSTEM/DECISIONS_REGISTER/DECISIONS_V1_INDEX.md` | INDEX | Generated one-line index of DECISIONS_V1.md; find the ID here, then search the register for it |  | 48 |
-| INDEX-OUTSTANDING_ACTIONS_V2 | `SYSTEM/OUTSTANDING_ACTIONS/OUTSTANDING_ACTIONS_V2_INDEX.md` | INDEX | Generated one-line index of OUTSTANDING_ACTIONS_V2.md; find the ID here, then search the register for it |  | 19 |
+| DOC-ZYRA-0302 | `PRODUCT/APPROVED/BUILD_QUEUE.md` | REGISTER | Build queue - every ZYRA instruction for Codex (LOCKed builds and Founder-named tasks) waits here; Codex… | AD-AIOS-115 | 232 |
+| DOC-ZYRA-0335 | `PRODUCT/APPROVED/QUESTIONS.md` | REGISTER | Codex's questions for the ZYRA chat - Codex never asks Shakeel in chat; he files the question here, marks… | AD-AIOS-116 | 431 |
+| INDEX-DECISIONS_V1 | `SYSTEM/DECISIONS_REGISTER/DECISIONS_V1_INDEX.md` | INDEX | Generated one-line index of DECISIONS_V1.md; find the ID here, then search the register for it |  | 59 |
+| INDEX-OUTSTANDING_ACTIONS_V2 | `SYSTEM/OUTSTANDING_ACTIONS/OUTSTANDING_ACTIONS_V2_INDEX.md` | INDEX | Generated one-line index of OUTSTANDING_ACTIONS_V2.md; find the ID here, then search the register for it |  | 21 |
 
 ### GUARDIAN CIRCLE
 
@@ -439,13 +477,26 @@ _Stop here unless you need to look up another ID._
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
 | DOC-ZYRA-GSEEKERS-ASBUILT-V1 | `PRODUCT/APPROVED/GUARDIAN_SEEKERS/BUILT/AS_BUILT_CURRENT_VERSION_V1.md` | HANDOVER | As-built LOCK 35 Founder-preview Seekers swipe cards, queue line 122 | DOC-ZYRA-GSEEKERS-V1, AD-AIOS-115, AD-AIOS-147, OA-ZYRA-317 | 4 |
-| DOC-ZYRA-GSEEKERS-V1 | `PRODUCT/APPROVED/GUARDIAN_SEEKERS/RECORD/GUARDIAN_SEEKERS_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 35 - Guardian's Seekers tab as full-height swipe cards like the Seeker's Guardian page |  | 2 |
+| DOC-ZYRA-GSEEKERS-V4 | `PRODUCT/APPROVED/GUARDIAN_SEEKERS/RECORD/GUARDIAN_SEEKERS_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 35 - Guardian's Seekers tab as full-height swipe cards like the Seeker's Guardian page |  | 7 |
 
 ### GUARDIANS
 
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
 | AS-BUILT-ZYRA-LOCK8 | `REPORTS/CURRENT/ZYRA_GUARDIAN_TABS_AS_BUILT_CURRENT_VERSION_V1.md` | HANDOVER | As-built handover for queue 29, Guardian tabs LOCK 8 V2, local Founder preview | DR-ZYRA-306, DR-ZYRA-280, DR-ZYRA-292, DR-ZYRA-233, OA-ZYRA-325, OA-ZYRA-317, OA-ZYRA-316 | 7 |
+
+### HELP AND SAFETY PAGES
+
+| ID | File | Type | Purpose | KB |
+|---|---|---|---|---|
+| DOC-ZYRA-HELPSAFETY-V2 | `PRODUCT/APPROVED/HELP_SAFETY/RECORD/HELP_SAFETY_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 37 - Contact support, Report sent, Advanced (Download my data, Delete my account), Privacy &… | 8 |
+
+### HELP AND SUPPORT PAGE
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-HELPPAGE-BUILT137 | `PRODUCT/APPROVED/HELP_SUPPORT_PAGE/BUILT/LINE137/HANDOVER_2026-11-25.md` | HANDOVER | As-built LOCK 43 shared FAQ and Founder Help page, queue line 137 | DR-ZYRA-375, DOC-ZYRA-HELPPAGE-V1 | 11 |
+| DOC-ZYRA-HELPPAGE-V3 | `PRODUCT/APPROVED/HELP_SUPPORT_PAGE/RECORD/HELP_SUPPORT_PAGE_SPEC_CURRENT_VERSION_V3.md` | SPEC | Spec for LOCK 43 - Settings → Help & support (search, topics, answers in place, Contact us); replaces the… |  | 7 |
 
 ### IDENTITY AND SIGN-IN
 
@@ -477,25 +528,50 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0221 | `SYSTEM/DOCUMENTS/ZYRA_OA159_REQUEST_NEW_JOURNEY_IMPLEMENTATION_PLAN_2026-08-10.md` | PLAN | OA-ZYRA-159 — Request New Journey · Implementation Plan | 9 |
 | DOC-ZYRA-0222 | `SYSTEM/DOCUMENTS/ZYRA_STEP1B_BLOCK_ENDS_JOURNEY_PLAN_2026-08-08.md` | PLAN | ZYRA — Step 1b plan: blocking ends the Journey | 9 |
 
+### JOURNEY INSIDE
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-0586 | `PRODUCT/APPROVED/JOURNEY_INSIDE/RECORD/JOURNEY_INSIDE_SPEC_CURRENT_VERSION_V1.md` | SPEC | LOCK 53 - inside the Journey - the Seeker's eight-stage Journey scene and the Guardian's view of the same… | DOC-ZYRA-0587, DR-ZYRA-447, DR-ZYRA-433, DR-ZYRA-434, DR-ZYRA-435, DR-ZYRA-436, DR-ZYRA-444, DR-ZYRA-446, DOC-ZYRA-0283 | 12 |
+| DOC-ZYRA-0587 | `PRODUCT/APPROVED/JOURNEY_INSIDE/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 53 - inside the Journey, Seeker and Guardian (stages 1-8, hold, ended) | DOC-ZYRA-0586, DR-ZYRA-447 | 1 |
+| DOC-ZYRA-0588 | `PRODUCT/APPROVED/JOURNEY_INSIDE/BRIEFS/BUILD_BRIEF_2026-12-03_SEEKER_JOURNEY_INSIDE.md` | PLAN | Codex brief - LOCK 53 part 1 - the Seeker's Journey scene, stages 1-8 and the Main Guardian hold, in the… | DOC-ZYRA-0586, DOC-ZYRA-0587, DR-ZYRA-447 | 3 |
+| DOC-ZYRA-0589 | `PRODUCT/APPROVED/JOURNEY_INSIDE/BRIEFS/BUILD_BRIEF_2026-12-03_GUARDIAN_JOURNEY_INSIDE.md` | PLAN | Codex brief - LOCK 53 part 2 - the Guardian's view of a Journey (Journeys tab card, stages 1-8, Family… | DOC-ZYRA-0586, DOC-ZYRA-0587, DOC-ZYRA-0588, DR-ZYRA-447 | 7 |
+
+### LEGAL PAGES
+
+| ID | File | Type | Purpose | KB |
+|---|---|---|---|---|
+| DOC-ZYRA-LEGALPAGES-V1 | `PRODUCT/APPROVED/LEGAL_PAGES/RECORD/LEGAL_PAGES_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 51 - the in-app page that shows the Privacy policy, Terms of use and How photos are kept safe | 3 |
+
+### LIMITS
+
+| ID | File | Type | Purpose | KB |
+|---|---|---|---|---|
+| DOC-ZYRA-LIMITS-V1 | `PRODUCT/APPROVED/LIMITS/RECORD/LIMITS_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 48 - how many Journey requests a Seeker can have waiting, and how many profiles a Seeker can… | 3 |
+
 ### LOCATION
 
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
 | ASBUILT-ZYRA-QUEUE26 | `REPORTS/CURRENT/ZYRA_LOCATION_AS_BUILT_CURRENT_VERSION_V1.md` | HANDOVER | Implementation, privacy boundary and evidence for queue 26, LOCK11 Location app part | AD-AIOS-115, OA-ZYRA-321, OA-ZYRA-323, OA-ZYRA-317 | 9 |
 
+### LOCK 37 HELP AND SAFETY
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-HELP-SAFETY-AS-BUILT-V1 | `PRODUCT/APPROVED/HELP_SAFETY/BUILT/HELP_SAFETY_AS_BUILT_CURRENT_VERSION_V1.md` | HANDOVER | Founder preview implementation and verification of Help and safety pages | DR-ZYRA-366, Q200, Q203, Q204, AD-AIOS-115 | 5 |
+
 ### MEMBERSHIP PAGE
 
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
-| DOC-ZYRA-HELPPAGE-BUILT137 | `PRODUCT/APPROVED/HELP_SUPPORT_PAGE/BUILT/LINE137/HANDOVER_2026-11-25.md` | HANDOVER | As-built LOCK 43 shared FAQ and Founder Help page, queue line 137 | DR-ZYRA-375, DOC-ZYRA-HELPPAGE-V1 | 10 |
-| DOC-ZYRA-HELPPAGE-V1 | `PRODUCT/APPROVED/HELP_SUPPORT_PAGE/RECORD/HELP_SUPPORT_PAGE_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 43 - Settings → Help & support (search, topics, answers in place, Contact us); replaces the… |  | 6 |
 | DOC-ZYRA-LINE136-HANDOVER-2026-11-24 | `PRODUCT/APPROVED/MEMBERSHIP_PAGE/BUILT/LINE136/HANDOVER_2026-11-24.md` | HANDOVER | As-built local Founder preview for LOCK 42 | DR-ZYRA-374 | 4 |
 
 ### MEMBERSHIP PAGE (paid members)
 
 | ID | File | Type | Purpose | KB |
 |---|---|---|---|---|
-| DOC-ZYRA-MEMBERSHIPPAGE-V1 | `PRODUCT/APPROVED/MEMBERSHIP_PAGE/RECORD/MEMBERSHIP_PAGE_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 42 - Profile → Membership for Seeker One and Guardian One; replaces the old dark… | 4 |
+| DOC-ZYRA-MEMBERSHIPPAGE-V2 | `PRODUCT/APPROVED/MEMBERSHIP_PAGE/RECORD/MEMBERSHIP_PAGE_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 42 - Profile → Membership for Seeker One and Guardian One; replaces the old dark… | 5 |
 
 ### MESSAGING AND NOTIFICATIONS
 
@@ -515,6 +591,13 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0230 | `SYSTEM/DOCUMENTS/ZYRA_NAVIGATION_HAPTICS_HANDOVER_CURRENT_VERSION_V1.md` | HANDOVER | ZYRA — Navigation Haptics Implementation Handover |  | 680 |
 | DOC-ZYRA-0231 | `SYSTEM/DOCUMENTS/ZYRA_NAV_DOT_CLEARANCE_HANDOVER_CURRENT_VERSION_V1.md` | HANDOVER | ZYRA Navigation Dot Clearance Handover |  | 16 |
 
+### OFFERS
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-LINE142-HANDOVER-2026-11-27 | `PRODUCT/APPROVED/OFFERS/BUILT/LINE142/HANDOVER_2026-11-27.md` | HANDOVER | LOCK47 Offers built in the local Founder preview with Q230 account entry repair | DR-ZYRA-379, OA-ZYRA-371 | 7 |
+| DOC-ZYRA-OFFERS-V1 | `PRODUCT/APPROVED/OFFERS/RECORD/OFFERS_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 47 - Delete page "Need a break instead?" card, cancel offer (Growth / Normal), Eid gifts,… |  | 7 |
+
 ### ONBOARDING
 
 | ID | File | Type | Purpose | KB |
@@ -525,7 +608,18 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0243 | `SYSTEM/DOCUMENTS/ZYRA_ONBOARDING_DIRECTION_OPTIONS_2026-08-10.md` | SPEC | ZYRA — Onboarding Redesign: Direction Options | 16 |
 | DOC-ZYRA-0244 | `SYSTEM/DOCUMENTS/ZYRA_ONBOARDING_PERSISTENCE_AUDIT_CURRENT_VERSION_V1.md` | REPORT | ZYRA — Onboarding Persistence Audit | 9 |
 | DOC-ZYRA-0245 | `SYSTEM/DOCUMENTS/ZYRA_ONBOARDING_PREVIEW_HANDOVER_CURRENT_VERSION_V1.md` | HANDOVER | ZYRA — Onboarding Preview Lab Handover | 413 |
-| DOC-ZYRA-LINE138-HANDOVER-2026-11-25 | `PRODUCT/APPROVED/PAUSE_PRIVATE/BUILT/LINE138/HANDOVER_2026-11-25.md` | HANDOVER | Held candidate and resume contract for LOCK 44, queue line 138 | DR-ZYRA-376 | 8 |
+
+### PAUSE AND PRIVATE PREVIEW
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-LINE138-HANDOVER-2026-11-25 | `PRODUCT/APPROVED/PAUSE_PRIVATE/BUILT/LINE138/HANDOVER_2026-11-25.md` | HANDOVER | Held candidate and resume contract for LOCK 44, queue line 138 | DR-ZYRA-376 | 11 |
+
+### PAUSE MY PROFILE AND PRIVATE MODE
+
+| ID | File | Type | Purpose | KB |
+|---|---|---|---|---|
+| DOC-ZYRA-PAUSEPRIVATE-V2 | `PRODUCT/APPROVED/PAUSE_PRIVATE/RECORD/PAUSE_PRIVATE_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 44 - Pause My Profile (full break) and Private mode (Seeker One); replaces the old dark… | 5 |
 
 ### PHONE ACCESS
 
@@ -545,13 +639,23 @@ _Stop here unless you need to look up another ID._
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
 | DOC-ZYRA-0438 | `PRODUCT/APPROVED/PHONE_INSTALL/BRIEFS/ROUTE_REPAIR_BRIEF_2026-11-10.md` | PLAN | Founder-named task - repair ZYRA's protected iPhone install route (QUESTIONS row 58) so the newest BUILT… | DOC-ZYRA-0416, AD-AIOS-116, OA-AIOS-420 | 5 |
+| DOC-ZYRA-0590 | `PRODUCT/APPROVED/PHONE_INSTALL/BRIEFS/PHONE_UPDATE_BRIEF_2026-12-03.md` | PLAN | Codex task - one fresh signed iPhone build after lines 185-189 (design rules batch 4 and inside the… | DOC-ZYRA-0514, DOC-ZYRA-PHONEUPDATE-2026-11-27, DOC-ZYRA-0588, DOC-ZYRA-0589 | 4 |
 | DOC-ZYRA-9018 | `PRODUCT/APPROVED/PHONE_INSTALL/INDEX.md` | INDEX | Feature evidence index | OA-AIOS-430 | 1 |
+| DOC-ZYRA-PHONEUPDATE-2026-11-27 | `PRODUCT/APPROVED/PHONE_INSTALL/BRIEFS/PHONE_UPDATE_BRIEF_2026-11-27.md` | PLAN | Codex task - one fresh signed iPhone build after lines 147-149, installed on the Founder's iPhone over USB… | DOC-ZYRA-0514 | 2 |
 
 ### PRICING AND MEMBERSHIP
 
 | ID | File | Type | Purpose | KB |
 |---|---|---|---|---|
 | DOC-ZYRA-0246 | `SYSTEM/DOCUMENTS/ZYRA_PRICING_DRIFT_FINDING_2026-08-08.md` | SPEC | ZYRA — Pricing drift on the upgrade screen | 5 |
+
+### PRIVACY AND SECURITY SETTINGS
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-LINE134-HANDOVER-2026-11-24 | `PRODUCT/APPROVED/PRIVACY_SECURITY/BUILT/LINE134/HANDOVER_2026-11-24.md` | HANDOVER | As-built Founder preview behavior for LOCK 40 line 134 | DOC-ZYRA-PRIVSEC-V1 | 4 |
+| DOC-ZYRA-LINE134-TASK-2026-11-24 | `PRODUCT/APPROVED/PRIVACY_SECURITY/BUILT/LINE134/TASK_NOTE_2026-11-24.md` | REPORT | Completion trace and public checks for LOCK 40 line 134 | DOC-ZYRA-PRIVSEC-V1, DOC-ZYRA-LINE134-HANDOVER-2026-11-24 | 3 |
+| DOC-ZYRA-PRIVSEC-V1 | `PRODUCT/APPROVED/PRIVACY_SECURITY/RECORD/PRIVACY_SECURITY_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 40 - Hidden and blocked, App lock, Sign-in & security (devices), Face ID check before… |  | 6 |
 
 ### PRODUCT
 
@@ -574,13 +678,13 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0281 | `PRODUCT/BLUEPRINT/ZYRA_DATA_INVENTORY_GENERATED.md` | REPORT | Generated inventory of ZYRA data from the migrations - every table, column, link, security rule, database… | OA-ZYRA-309, DOC-ZYRA-0280 | 81 |
 | DOC-ZYRA-0282 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_5_LOOK_AND_FEEL_CURRENT_VERSION_V1.md` | SPEC | Blueprint part 5 - ZYRA's look and feel from the code: every colour (hex), background, font and weight, text… | OA-ZYRA-309, DOC-ZYRA-0102, DOC-ZYRA-0278, OA-ZYRA-313, OA-ZYRA-314 | 17 |
 | DOC-ZYRA-0283 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_JOURNEY_RULES_CURRENT_VERSION_V4.md` | SPEC | Blueprint part 2 V2 (Journey) - the planned app's Journey rules - browsing and visibility, requests, places,… | OA-ZYRA-309, OA-ZYRA-317, OA-ZYRA-315, DR-ZYRA-274, DR-ZYRA-275, DOC-ZYRA-0278, DOC-ZYRA-0285, OA-ZYRA-352, DR-ZYRA-345 | 11 |
-| DOC-ZYRA-0286 | `PRODUCT/BLUEPRINT/ZYRA_PLANNED_SCREEN_INVENTORY_GENERATED.md` | REPORT | Generated screen inventory of the planned app (Founder preview) - every tab and page, its title, what opens… | DOC-ZYRA-0278, DR-ZYRA-274 | 18 |
+| DOC-ZYRA-0286 | `PRODUCT/BLUEPRINT/ZYRA_PLANNED_SCREEN_INVENTORY_GENERATED.md` | REPORT | Generated screen inventory of the planned app (Founder preview) - every tab and page, its title, what opens… | DOC-ZYRA-0278, DR-ZYRA-274 | 20 |
 | DOC-ZYRA-0287 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_4_OUTSIDE_CONNECTIONS_CURRENT_VERSION_V1.md` | SPEC | Blueprint part 4 - every outside service ZYRA depends on - what it is for, which part of the code uses it,… | OA-ZYRA-309, OA-ZYRA-317, DOC-ZYRA-0280, DR-ZYRA-274, DR-ZYRA-275 | 7 |
 | DOC-ZYRA-0288 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_6_BUILD_AND_RELEASE_CURRENT_VERSION_V1.md` | SPEC | Blueprint part 6 - how ZYRA gets from code to a phone - what you need, the app's identity, the daily… | OA-ZYRA-309, OA-ZYRA-312, OA-ZYRA-317, DOC-ZYRA-0287 | 8 |
 | DOC-ZYRA-0289 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_7_TRACE_CURRENT_VERSION_V2.md` | SPEC | Blueprint part 7 - trace - for each rule of the planned app, the decision that set it (DR) and the code that… | OA-ZYRA-309, DOC-ZYRA-0278, DOC-ZYRA-0283, DOC-ZYRA-0287, DOC-ZYRA-0288, DR-ZYRA-274, OA-ZYRA-352, DR-ZYRA-345 | 10 |
 | DOC-ZYRA-0290 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_GUARDIAN_RULES_CURRENT_VERSION_V5.md` | SPEC | Blueprint part 2 (Guardians) - every Guardian rule of the planned app - linking by ZYRA Code, Main and… | OA-ZYRA-309, OA-ZYRA-317, DOC-ZYRA-0283, DOC-ZYRA-0289, DR-ZYRA-280 | 14 |
-| DOC-ZYRA-0291 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_MEMBERSHIP_RULES_CURRENT_VERSION_V3.md` | SPEC | Blueprint part 2 (Membership and payments) - plans and prices, the joining fee, the trial, Family places,… | OA-ZYRA-309, OA-ZYRA-317, OA-ZYRA-352, DOC-ZYRA-0287, DOC-ZYRA-0289, DR-ZYRA-252, DR-ZYRA-275, DR-ZYRA-344, DR-ZYRA-345 | 10 |
-| DOC-ZYRA-0292 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_BROWSE_RULES_CURRENT_VERSION_V3.md` | SPEC | Blueprint part 2 (Browse) - how Seekers find each other in the planned app - who appears and in what order,… | OA-ZYRA-309, OA-ZYRA-317, OA-ZYRA-312, OA-ZYRA-352, DOC-ZYRA-0283, DOC-ZYRA-0291, DR-ZYRA-280, DR-ZYRA-282, DR-ZYRA-344, DR-ZYRA-345 | 10 |
+| DOC-ZYRA-0291 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_MEMBERSHIP_RULES_CURRENT_VERSION_V4.md` | SPEC | Blueprint part 2 (Membership and payments) - plans and prices, the joining fee, the trial, Family places,… | OA-ZYRA-309, OA-ZYRA-317, OA-ZYRA-352, DOC-ZYRA-0287, DOC-ZYRA-0289, DR-ZYRA-252, DR-ZYRA-275, DR-ZYRA-344, DR-ZYRA-345, DR-ZYRA-419 | 11 |
+| DOC-ZYRA-0292 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_BROWSE_RULES_CURRENT_VERSION_V4.md` | SPEC | Blueprint part 2 (Browse) - how Seekers find each other in the planned app - who appears and in what order,… | OA-ZYRA-309, OA-ZYRA-317, OA-ZYRA-312, OA-ZYRA-352, DOC-ZYRA-0283, DOC-ZYRA-0291, DR-ZYRA-280, DR-ZYRA-282, DR-ZYRA-344, DR-ZYRA-345, DR-ZYRA-419 | 11 |
 | DOC-ZYRA-0293 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_MESSAGING_RULES_CURRENT_VERSION_V2.md` | SPEC | Blueprint part 2 (Messaging) - when Seekers can message in a Journey, what Guardians can read and write,… | OA-ZYRA-309, OA-ZYRA-317, OA-ZYRA-319, DOC-ZYRA-0283, DOC-ZYRA-0290 | 7 |
 | DOC-ZYRA-0295 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_PROFILE_RULES_CURRENT_VERSION_V3.md` | SPEC | Blueprint part 2 (Profile and account) - what a profile holds and who sees what, photos, identity freeze,… | OA-ZYRA-309, OA-ZYRA-317, DOC-ZYRA-0294, DOC-ZYRA-0278, DOC-ZYRA-0292 | 9 |
 | DOC-ZYRA-0296 | `PRODUCT/BLUEPRINT/ZYRA_BLUEPRINT_2_ONBOARDING_RULES_CURRENT_VERSION_V1.md` | SPEC | Blueprint part 2 (Onboarding) - how a new member gets in - welcome, choosing Seeker or Guardian first,… | OA-ZYRA-309, OA-ZYRA-317, DOC-ZYRA-0294, DOC-ZYRA-0295, DOC-ZYRA-0291 | 6 |
@@ -591,65 +695,54 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0304 | `PRODUCT/APPROVED/BASELINE/PROFILES_PHOTOS_BRIEF_2026-10-29.md` | PLAN | Codex task - remove the unused "Original photos" Profiles layout (DR-ZYRA-276 consequence) and capture the… | DR-ZYRA-276, OA-ZYRA-316 | 2 |
 | DOC-ZYRA-0305 | `PRODUCT/APPROVED/BASELINE/SIGNUP_CAPTURE_BRIEF_2026-10-29.md` | PLAN | Codex task - capture the current sign-up and onboarding screens (Seeker and Guardian) for the baseline,… | DR-ZYRA-286, DOC-ZYRA-0296 | 1 |
 | DOC-ZYRA-0306 | `PRODUCT/APPROVED/BASELINE/BASIC_AND_GUARDIAN_JOURNEY_CAPTURE_BRIEF_2026-10-29.md` | PLAN | Codex task - capture Seeker Basic, Guardian Basic and the Guardian's view of a Journey in every reachable… | DR-ZYRA-252, DR-ZYRA-282, DR-ZYRA-268, DOC-ZYRA-0301 | 2 |
-| DOC-ZYRA-0307 | `PRODUCT/APPROVED/REQUESTS_AND_GUARDIANS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 2 - Journey requests and Guardians (Seeker side) - the Founder's words, what is locked,… | AD-AIOS-115, DR-ZYRA-284, DR-ZYRA-292, DR-ZYRA-162, DOC-ZYRA-0290, DOC-ZYRA-0283 | 5 |
-| DOC-ZYRA-0308 | `PRODUCT/APPROVED/REQUESTS_AND_GUARDIANS/RECORD/REQUESTS_AND_GUARDIANS_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 2 V4 - Journey requests and Guardians (Seeker side) - V3 plus one card style for Ended… | DR-ZYRA-284, DR-ZYRA-292, DR-ZYRA-162, DOC-ZYRA-0283, DOC-ZYRA-0290, DOC-ZYRA-0126 | 20 |
+| DOC-ZYRA-0307 | `PRODUCT/APPROVED/REQUESTS_AND_GUARDIANS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 2 - Journey requests and Guardians (Seeker side) - the Founder's words, what is locked,… | AD-AIOS-115, DR-ZYRA-284, DR-ZYRA-292, DR-ZYRA-162, DOC-ZYRA-0290, DOC-ZYRA-0283 | 6 |
 | DOC-ZYRA-0309 | `PRODUCT/APPROVED/REQUESTS_AND_GUARDIANS/BRIEFS/BUILD_BRIEF_2026-10-29.md` | PLAN | Codex build brief for LOCK 2 - Journey requests and Guardians - copy the locked spec and masters exactly… | AD-AIOS-115, DR-ZYRA-284, DR-ZYRA-292 | 2 |
-| DOC-ZYRA-0310 | `PRODUCT/APPROVED/GUARDIAN_INFO/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 3 - "What Guardians can do" (Seeker Profile tab) - the Founder's words and the locked… | AD-AIOS-115, DR-ZYRA-292, DR-ZYRA-232, DR-ZYRA-233, DOC-ZYRA-0290 | 1 |
-| DOC-ZYRA-0311 | `PRODUCT/APPROVED/GUARDIAN_INFO/RECORD/WHAT_GUARDIANS_CAN_DO_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 3 - the "What Guardians can do" row in the Seeker Profile tab and its four swipeable cards | DR-ZYRA-292, DR-ZYRA-232, DR-ZYRA-233, DR-ZYRA-110, DOC-ZYRA-0290 | 5 |
+| DOC-ZYRA-0310 | `PRODUCT/APPROVED/GUARDIAN_INFO/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 3 - "What Guardians can do" (Seeker Profile tab) - the Founder's words and the locked… | AD-AIOS-115, DR-ZYRA-292, DR-ZYRA-232, DR-ZYRA-233, DOC-ZYRA-0290 | 2 |
 | DOC-ZYRA-0312 | `PRODUCT/APPROVED/GUARDIAN_INFO/BRIEFS/BUILD_BRIEF_2026-10-30.md` | PLAN | Codex build brief for LOCK 3 - What Guardians can do - copy the locked spec and masters exactly into the… | AD-AIOS-115, DR-ZYRA-292 | 1 |
-| DOC-ZYRA-0313 | `PRODUCT/APPROVED/PROFILES_DETAILS_CARD/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 4 - Profiles details card shows the person's profile photo above the name | AD-AIOS-115, DR-ZYRA-276 | 1 |
-| DOC-ZYRA-0314 | `PRODUCT/APPROVED/PROFILES_DETAILS_CARD/RECORD/PROFILES_DETAILS_CARD_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 4 - the circle above the name on the Profiles details card shows the person's own profile photo | DR-ZYRA-276, DOC-ZYRA-0292 | 3 |
+| DOC-ZYRA-0313 | `PRODUCT/APPROVED/PROFILES_DETAILS_CARD/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 4 - Profiles details card shows the person's profile photo above the name | AD-AIOS-115, DR-ZYRA-276 | 3 |
 | DOC-ZYRA-0315 | `PRODUCT/APPROVED/PROFILES_DETAILS_CARD/BRIEFS/BUILD_BRIEF_2026-10-29.md` | PLAN | Codex build brief for LOCK 4 - profile photo in the Profiles details card circle | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0316 | `PRODUCT/APPROVED/TAB_ATTENTION/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 5 - a gold tab icon means something new; opening that tab clears the gold | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0317 | `PRODUCT/APPROVED/TAB_ATTENTION/RECORD/TAB_ATTENTION_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 5 - gold tab icons signal new activity and clear when the tab is opened | DOC-ZYRA-0282 | 1 |
 | DOC-ZYRA-0318 | `PRODUCT/APPROVED/TAB_ATTENTION/BRIEFS/BUILD_BRIEF_2026-10-29.md` | PLAN | Codex build brief for LOCK 5 - tab icon gold clears when the tab is opened | AD-AIOS-115 | 1 |
-| DOC-ZYRA-0319 | `PRODUCT/APPROVED/TAB_BAR/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 6 - the bottom tab bar - gold underline for the current tab; the bar shrinks to 40%… | AD-AIOS-115, DR-ZYRA-276 | 1 |
+| DOC-ZYRA-0319 | `PRODUCT/APPROVED/TAB_BAR/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 6 - the bottom tab bar - gold underline for the current tab; the bar shrinks to 40%… | AD-AIOS-115, DR-ZYRA-276 | 2 |
 | DOC-ZYRA-0322 | `PRODUCT/APPROVED/REQUEST_ROW/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 7 - the Profiles request row - one pill holding Previous, Request a Journey and Next… | AD-AIOS-115, DR-ZYRA-276 | 2 |
 | DOC-ZYRA-0323 | `PRODUCT/APPROVED/REQUEST_ROW/RECORD/REQUEST_ROW_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 7 - the Profiles Request a Journey button (inside the card, under the tiles) and swipe to… | DR-ZYRA-276, DOC-ZYRA-0282 | 6 |
 | DOC-ZYRA-0324 | `PRODUCT/APPROVED/REQUEST_ROW/BRIEFS/BUILD_BRIEF_2026-10-30.md` | PLAN | Codex build brief for LOCK 7 - Profiles request row as one pill | AD-AIOS-115 | 1 |
-| DOC-ZYRA-0325 | `PRODUCT/APPROVED/GUARDIAN_TABS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 8 - the Guardian app's five tabs (Network, Journeys, My ZYRA, Seekers, Profile) and… | AD-AIOS-115, DR-ZYRA-280, DR-ZYRA-292, DR-ZYRA-233, DOC-ZYRA-0278 | 4 |
+| DOC-ZYRA-0325 | `PRODUCT/APPROVED/GUARDIAN_TABS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 8 - the Guardian app's five tabs (Network, Journeys, My ZYRA, Seekers, Profile) and… | AD-AIOS-115, DR-ZYRA-280, DR-ZYRA-292, DR-ZYRA-233, DOC-ZYRA-0278 | 7 |
 | DOC-ZYRA-0337 | `PRODUCT/APPROVED/APP_COLOURS/BRIEFS/BUILD_BRIEF_2026-10-30.md` | PLAN | Codex build brief for LOCK 14 - app colours Ivory (planned app, icon, launch, splash) | AD-AIOS-115 | 2 |
-| DOC-ZYRA-0339 | `PRODUCT/APPROVED/APP_COLOURS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 14 - ZYRA app colours (Ivory, gold, warm neutrals; matching icon and splash; no member… | AD-AIOS-115 | 4 |
-| DOC-ZYRA-0338 | `PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V9.md` | SPEC | Spec for LOCK 14 - ZYRA app colours: Ivory, gold and warm neutrals, no purple; matching app icon and splash;… | DR-ZYRA-276, AD-AIOS-115 | 10 |
+| DOC-ZYRA-0339 | `PRODUCT/APPROVED/APP_COLOURS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 14 - ZYRA app colours (Ivory, gold, warm neutrals; matching icon and splash; no member… | AD-AIOS-115 | 7 |
 | DOC-ZYRA-0342 | `PRODUCT/APPROVED/CODE_PAGE/BRIEFS/BUILD_BRIEF_2026-10-30_V2.md` | PLAN | Codex build brief for LOCK 9 - ZYRA Code page, second attempt after queue line 24 stopped | AD-AIOS-115, DR-ZYRA-231 | 1 |
 | DOC-ZYRA-0343 | `PRODUCT/APPROVED/CODE_PAGE/RECORD/CODE_PAGE_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 9 - ZYRA Code pages (V4 - V3 refresh plus the shared code link - exact zyraconnect.app… | DOC-ZYRA-0282, DR-ZYRA-231, AD-AIOS-115 | 13 |
 | DOC-ZYRA-0344 | `PRODUCT/APPROVED/CODE_PAGE/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 9 - the ZYRA Code page (find or link someone by code), used on Scan, Add a Guardian and… | AD-AIOS-115 | 2 |
 | DOC-ZYRA-0345 | `PRODUCT/APPROVED/COMPATIBILITY_LOOP/BRIEFS/COMPATIBILITY_LOOP_BRIEF_2026-10-30.md` | PLAN | Codex task - the Compatibility score reader's 7 pages loop instead of stopping at the ends | DR-ZYRA-288, OA-ZYRA-286 | 1 |
 | DOC-ZYRA-0346 | `PRODUCT/APPROVED/DEV_TOGGLES/BRIEFS/DEV_TOGGLES_REMOVAL_BRIEF_2026-10-30.md` | PLAN | Codex brief - remove every developer toggle and developer control from the ZYRA app, completely | OA-ZYRA-325 | 4 |
 | DOC-ZYRA-0355 | `PRODUCT/APPROVED/FILTERS/BRIEFS/BUILD_BRIEF_2026-10-30_V4.md` | PLAN | Codex build brief for LOCK 10 V4 - Filters as swipe cards | AD-AIOS-115 | 2 |
-| DOC-ZYRA-0356 | `PRODUCT/APPROVED/FILTERS/RECORD/FILTERS_SPEC_CURRENT_VERSION_V8.md` | SPEC | Spec for LOCK 10 - Filters page (V4 - swipe cards, one filter per card; Where; searchable Nationality and… | DOC-ZYRA-0284, DOC-ZYRA-0329, AD-AIOS-115 | 9 |
-| DOC-ZYRA-0357 | `PRODUCT/APPROVED/FILTERS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 10 - Filters page redesign (cards, sliders, city search, no counts) | AD-AIOS-115 | 3 |
+| DOC-ZYRA-0357 | `PRODUCT/APPROVED/FILTERS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 10 - Filters page redesign (cards, sliders, city search, no counts) | AD-AIOS-115 | 4 |
 | DOC-ZYRA-0358 | `PRODUCT/APPROVED/GUARDIAN_TABS/BRIEFS/BUILD_BRIEF_2026-10-30_V2.md` | PLAN | Codex build brief for LOCK 8 - Guardian tabs, second attempt after queue line 20 stopped | DR-ZYRA-306, DR-ZYRA-110, OA-ZYRA-325 | 3 |
 | DOC-ZYRA-0359 | `PRODUCT/APPROVED/HAPTICS/BRIEFS/HAPTICS_BRIEF_2026-10-30.md` | PLAN | Codex task - every tappable control in the planned app gives haptic feedback at the member's chosen level | DOC-ZYRA-0282, OA-ZYRA-314 | 2 |
 | DOC-ZYRA-0361 | `PRODUCT/APPROVED/JOURNEY_TAB/BRIEFS/BUILD_BRIEF_2026-10-30.md` | PLAN | Codex build brief for LOCK 13 - Seeker Journey tab swipe cards | AD-AIOS-115 | 1 |
-| DOC-ZYRA-0362 | `PRODUCT/APPROVED/JOURNEY_TAB/RECORD/JOURNEY_TAB_SPEC_CURRENT_VERSION_V3.md` | SPEC | Spec for LOCK 13 - Seeker Journey tab (swipe cards, one per Journey place) | DOC-ZYRA-0283, DR-ZYRA-277, AD-AIOS-115 | 5 |
-| DOC-ZYRA-0363 | `PRODUCT/APPROVED/JOURNEY_TAB/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 13 - Seeker Journey tab as swipe cards (design 2) | AD-AIOS-115 | 2 |
+| DOC-ZYRA-0363 | `PRODUCT/APPROVED/JOURNEY_TAB/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 13 - Seeker Journey tab as swipe cards (design 2) | AD-AIOS-115 | 4 |
 | DOC-ZYRA-0365 | `PRODUCT/APPROVED/LOCATION/BRIEFS/BUILD_BRIEF_2026-10-30.md` | PLAN | Codex build brief for LOCK 11 - Location for distance (app part) | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0366 | `PRODUCT/APPROVED/LOCATION/RECORD/LOCATION_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 11 - location for distance (V2 - sits in the Filters Where card under Near me; real geography) | DOC-ZYRA-0329, OA-ZYRA-321 | 2 |
 | DOC-ZYRA-0367 | `PRODUCT/APPROVED/LOCATION/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 11 - Location for distance (home town by default, optional approximate current area) | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0368 | `PRODUCT/APPROVED/MY_ZYRA/BRIEFS/BUILD_BRIEF_2026-10-30.md` | PLAN | Codex build brief for LOCK 15 - Seeker My ZYRA tab, Focus design | AD-AIOS-115 | 2 |
-| DOC-ZYRA-0369 | `PRODUCT/APPROVED/MY_ZYRA/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 15 - Seeker My ZYRA tab (Focus design) and everything that lives there | AD-AIOS-115 | 2 |
-| DOC-ZYRA-0370 | `PRODUCT/APPROVED/MY_ZYRA/RECORD/MY_ZYRA_SPEC_CURRENT_VERSION_V6.md` | SPEC | Spec for LOCK 15 - My ZYRA tab (Seeker and Guardian), "Focus" design, and the full list of what lives there | DR-ZYRA-274, AD-AIOS-115 | 11 |
+| DOC-ZYRA-0369 | `PRODUCT/APPROVED/MY_ZYRA/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 15 - Seeker My ZYRA tab (Focus design) and everything that lives there | AD-AIOS-115 | 3 |
 | DOC-ZYRA-0373 | `PRODUCT/APPROVED/PHONE_ACCESS/BRIEFS/BUILD_BRIEF_2026-10-30_V2.md` | PLAN | Codex build brief for LOCK 12 V2 - Phone access page (replaces queue line 27) | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0374 | `PRODUCT/APPROVED/PHONE_ACCESS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 12 - Phone access page in Settings | AD-AIOS-115 | 1 |
-| DOC-ZYRA-0375 | `PRODUCT/APPROVED/PHONE_ACCESS/RECORD/PHONE_ACCESS_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 12 - Phone access page | DOC-ZYRA-0287 | 2 |
 | DOC-ZYRA-0378 | `PRODUCT/APPROVED/TAB_BAR/BRIEFS/BUILD_BRIEF_2026-10-30.md` | PLAN | Codex build brief for LOCK 6 V2 - tab bar small state 40% to 60% | DR-ZYRA-276 | 1 |
 | DOC-ZYRA-0381 | `PRODUCT/APPROVED/FILTERS/BRIEFS/BUILD_BRIEF_2026-10-31_V7.md` | PLAN | Codex build brief for LOCK 10 V7 - Filters cards in the Monogram style | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0382 | `PRODUCT/APPROVED/FILTERS/BRIEFS/BUILD_BRIEF_2026-10-31_V7FIX.md` | PLAN | Codex fix brief - the shared ‹ · label · › bottom pill must be the ivory pill of the LOCK 14 V5 and LOCK 10… | AD-AIOS-115 | 2 |
 | DOC-ZYRA-0385 | `PRODUCT/APPROVED/GUARDIAN_CARD/BRIEFS/BUILD_BRIEF_2026-10-31.md` | PLAN | Codex build brief for LOCK 19 - Seeker Guardian tab Monogram cards and Guardian Basic chat sheet | AD-AIOS-115 | 2 |
 | DOC-ZYRA-0386 | `PRODUCT/APPROVED/GUARDIAN_CARD/BRIEFS/BUILD_BRIEF_2026-10-31_V3.md` | PLAN | Codex build brief for LOCK 19 V3 - the Guardian accepts or declines a ZYRA Family place (Guardian app, local… | AD-AIOS-115, DR-ZYRA-291, DR-ZYRA-221 | 1 |
-| DOC-ZYRA-0387 | `PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/GUARDIAN_CARD_SPEC_CURRENT_VERSION_V13.md` | SPEC | Spec for LOCK 19 - Seeker Guardian tab as Monogram Guardian cards, with Journey access side, the Guardian… | AD-AIOS-115, DR-ZYRA-233, DR-ZYRA-248, DR-ZYRA-252, DR-ZYRA-268, DR-ZYRA-289, DR-ZYRA-291 | 25 |
-| DOC-ZYRA-0388 | `PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 19 - Seeker Guardian tab Monogram cards and Guardian Basic chat sheet | AD-AIOS-115 | 6 |
+| DOC-ZYRA-0388 | `PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 19 - Seeker Guardian tab Monogram cards and Guardian Basic chat sheet | AD-AIOS-115 | 8 |
 | DOC-ZYRA-0390 | `PRODUCT/APPROVED/GUARDIAN_CIRCLE/BRIEFS/BUILD_BRIEF_2026-10-31.md` | PLAN | Codex build brief for LOCK 20 - Guardian Circle as Topics | AD-AIOS-115 | 2 |
-| DOC-ZYRA-0391 | `PRODUCT/APPROVED/GUARDIAN_CIRCLE/RECORD/GUARDIAN_CIRCLE_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 20 - Guardian Circle as Topics (All, one tab per Journey, Past), Seeker and Guardian sides;… | AD-AIOS-115, DR-ZYRA-233, DR-ZYRA-248, DR-ZYRA-268 | 10 |
-| DOC-ZYRA-0392 | `PRODUCT/APPROVED/GUARDIAN_CIRCLE/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 20 - Guardian Circle as Topics | AD-AIOS-115 | 2 |
+| DOC-ZYRA-0392 | `PRODUCT/APPROVED/GUARDIAN_CIRCLE/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 20 - Guardian Circle as Topics | AD-AIOS-115 | 3 |
 | DOC-ZYRA-0400 | `PRODUCT/APPROVED/GUARDIAN_TABS/BRIEFS/BUILD_BRIEF_2026-10-31_V4.md` | PLAN | Codex build brief for LOCK 8 V4 - Guardian chat header (Guardian app) | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0401 | `PRODUCT/APPROVED/GUARDIAN_TABS/BRIEFS/BUILD_BRIEF_2026-10-31_V4R.md` | PLAN | Codex build brief for LOCK 8 V4 - Guardian chat header (Guardian app) - reissue after line 54 preflight… | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0402 | `PRODUCT/APPROVED/GUARDIAN_TABS/BRIEFS/BUILD_BRIEF_2026-10-31_V5.md` | PLAN | Codex build brief for LOCK 8 V5 - Guardian Journeys tab as a photo card | AD-AIOS-115 | 2 |
 | DOC-ZYRA-0403 | `PRODUCT/APPROVED/GUARDIAN_TABS/BRIEFS/BUILD_BRIEF_2026-10-31_V6.md` | PLAN | Codex build brief for LOCK 8 V6 - Guardian's Seeker page in Monogram + cards | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0404 | `PRODUCT/APPROVED/GUARDIAN_TABS/BRIEFS/BUILD_BRIEF_2026-10-31_V7.md` | PLAN | Codex build brief for LOCK 8 V7 - Connect with Guardian and Introduce to Adam confirm pages in Monogram + card | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0405 | `PRODUCT/APPROVED/GUARDIAN_TABS/BRIEFS/BUILD_BRIEF_2026-10-31_V9.md` | PLAN | Codex build brief for LOCK 8 V9 - Network card gold-ring monogram | AD-AIOS-115 | 1 |
-| DOC-ZYRA-0406 | `PRODUCT/APPROVED/GUARDIAN_TABS/RECORD/GUARDIAN_TABS_SPEC_CURRENT_VERSION_V9.md` | SPEC | Spec for LOCK 8 - Guardian tabs and pages (Guardian One), V2 - Family Review pause, Connect received +… | DR-ZYRA-280, DR-ZYRA-292, DR-ZYRA-233, DR-ZYRA-110, DR-ZYRA-277, DR-ZYRA-306, DOC-ZYRA-0278, DOC-ZYRA-0283 | 15 |
 | DOC-ZYRA-0408 | `PRODUCT/APPROVED/JOURNEY_BLOCK_HIDE/BRIEFS/BUILD_BRIEF_2026-10-31_V2.md` | PLAN | Codex build brief for LOCK 16 V2 - blocking or hiding someone you are in a Journey with ends that Journey… | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0409 | `PRODUCT/APPROVED/JOURNEY_BLOCK_HIDE/RECORD/JOURNEY_BLOCK_HIDE_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 16 - blocking or hiding someone you are in a Journey with ends the Journey, after a warning | AD-AIOS-115 | 3 |
 | DOC-ZYRA-0410 | `PRODUCT/APPROVED/JOURNEY_BLOCK_HIDE/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 16 - block or hide during a Journey ends it, after a warning | AD-AIOS-115 | 1 |
@@ -669,8 +762,7 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0430 | `PRODUCT/APPROVED/UNITY_PASS/BRIEFS/BUILD_BRIEF_2026-10-31_V4.md` | PLAN | Codex build brief for LOCK 22 V4 - Settings and Edit profile tidy | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0431 | `PRODUCT/APPROVED/UNITY_PASS/BRIEFS/BUILD_BRIEF_2026-10-31_V5.md` | PLAN | Codex build brief for LOCK 22 V5 - Safety & advice page (Seeker) | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0432 | `PRODUCT/APPROVED/UNITY_PASS/BRIEFS/BUILD_BRIEF_2026-10-31_V6.md` | PLAN | Codex build brief for LOCK 22 V6 - Guardian Safety & advice page (Guardian One and Guardian Basic) | AD-AIOS-115 | 1 |
-| DOC-ZYRA-0433 | `PRODUCT/APPROVED/UNITY_PASS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 22 - Unity pass (pages without their own LOCK) | AD-AIOS-115 | 2 |
-| DOC-ZYRA-0434 | `PRODUCT/APPROVED/UNITY_PASS/RECORD/UNITY_PASS_SPEC_CURRENT_VERSION_V7.md` | SPEC | Spec for LOCK 22 - Unity pass, pages with no LOCK of their own moved into ZYRA's styles (V1 - Compatibility… | AD-AIOS-115 | 11 |
+| DOC-ZYRA-0433 | `PRODUCT/APPROVED/UNITY_PASS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 22 - Unity pass (pages without their own LOCK) | AD-AIOS-115 | 4 |
 | DOC-ZYRA-0435 | `PRODUCT/APPROVED/UNREAD_BADGE/BRIEFS/BUILD_BRIEF_2026-10-31.md` | PLAN | Codex build brief for LOCK 17 - unread-count bubble | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0436 | `PRODUCT/APPROVED/UNREAD_BADGE/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 17 - unread-count bubble (gold) | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0437 | `PRODUCT/APPROVED/UNREAD_BADGE/RECORD/UNREAD_BADGE_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 17 - unread-count bubble on conversation icons (gold) | AD-AIOS-115 | 1 |
@@ -681,11 +773,10 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0443 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/TEST_CLEANUP_BRIEF_2026-11-02.md` | PLAN | Founder-named task - clean up the app tests that already failed before line 44 (649 at app source 60b1ab9),… | AD-AIOS-116 | 2 |
 | DOC-ZYRA-0444 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/TEST_CLEANUP_BRIEF_2026-11-10_R2.md` | PLAN | Test clean-up round 2 — apply the ZYRA chat's answers to QUESTIONS rows 13–55 (line 73) and make the small… | AD-AIOS-116 | 4 |
 | DOC-ZYRA-0445 | `PRODUCT/APPROVED/SERVER/BRIEFS/PROFILE_VIDEO_SERVER_BRIEF_2026-11-11.md` | PLAN | Codex build brief - server side of the silent profile video (LOCK 29 V2, OA-ZYRA-317), throw-away databases… | AD-AIOS-115, AD-AIOS-142, OA-ZYRA-317, DOC-ZYRA-0329 | 7 |
-| DOC-ZYRA-0446 | `PRODUCT/APPROVED/PROFILE_VIDEO/RECORD/PROFILE_VIDEO_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 29 - one silent profile video for Seeker One | AD-AIOS-115 | 5 |
-| DOC-ZYRA-0447 | `PRODUCT/APPROVED/PROFILE_VIDEO/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 29 - silent profile video | AD-AIOS-115 | 1 |
+| DOC-ZYRA-0447 | `PRODUCT/APPROVED/PROFILE_VIDEO/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 29 - silent profile video | AD-AIOS-115 | 2 |
 | DOC-ZYRA-0448 | `PRODUCT/APPROVED/PROFILE_VIDEO/BRIEFS/BUILD_BRIEF_2026-11-11_V2.md` | PLAN | Codex build brief - silent profile video for Seeker One (LOCK 29), app side | AD-AIOS-115 | 8 |
 | DOC-ZYRA-0449 | `PRODUCT/APPROVED/APP_CONFIRM/BRIEFS/BUILD_BRIEF_2026-11-11.md` | PLAN | Codex build brief - one confirm sheet (LOCK 28), no darker fills (APP COLOURS V8), Preview = Profiles card… | AD-AIOS-115 | 2 |
-| DOC-ZYRA-0450 | `PRODUCT/APPROVED/APP_CONFIRM/RECORD/APP_CONFIRM_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 28 - one confirm sheet for every "Are you sure?" in the app | AD-AIOS-115 | 2 |
+| DOC-ZYRA-0450 | `PRODUCT/APPROVED/APP_CONFIRM/RECORD/APP_CONFIRM_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 28 - one confirm sheet for every "Are you sure?" in the app | AD-AIOS-115 | 3 |
 | DOC-ZYRA-0451 | `PRODUCT/APPROVED/APP_CONFIRM/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 28 - one confirm sheet | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0453 | `PRODUCT/APPROVED/APP_SPACING/BRIEFS/BUILD_BRIEF_2026-11-11.md` | PLAN | Codex build brief - Founder's iPhone bug pass 11 Nov - Guardian dots, pills and static card (LOCK 19 V5),… | AD-AIOS-115 | 12 |
 | DOC-ZYRA-0455 | `PRODUCT/APPROVED/APP_SPACING/RECORD/APP_SPACING_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 24 - one even spacing rule across the app (16 pt above the tab bar; same gap for the same pair… | AD-AIOS-115 | 3 |
@@ -693,15 +784,13 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0458 | `PRODUCT/APPROVED/APP_SWIPE/BRIEFS/BUILD_BRIEF_2026-11-11_V2.md` | PLAN | Codex build brief - remove the line / straight edges around cards while swiping, on every swipe surface… | AD-AIOS-115 | 2 |
 | DOC-ZYRA-0459 | `PRODUCT/APPROVED/APP_SWIPE/RECORD/APP_SWIPE_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 26 - one sideways-swipe and scrolling feel for the whole app (smooth settle that follows the… | AD-AIOS-115 | 6 |
 | DOC-ZYRA-0460 | `PRODUCT/APPROVED/APP_SWIPE/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 26 - one swipe behaviour across the app | AD-AIOS-115 | 1 |
-| DOC-ZYRA-0461 | `PRODUCT/APPROVED/COMPATIBILITY_TOPICS/RECORD/COMPATIBILITY_TOPICS_SPEC_CURRENT_VERSION_V3.md` | SPEC | Spec for LOCK 27 - who sees every compatibility topic (Seeker One, Guardian One, or one Unlock) and the… | AD-AIOS-115, DR-ZYRA-250, DR-ZYRA-288 | 6 |
-| DOC-ZYRA-0462 | `PRODUCT/APPROVED/COMPATIBILITY_TOPICS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 27 - compatibility topics by plan | AD-AIOS-115 | 1 |
+| DOC-ZYRA-0462 | `PRODUCT/APPROVED/COMPATIBILITY_TOPICS/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 27 - compatibility topics by plan | AD-AIOS-115 | 3 |
 | DOC-ZYRA-0463 | `PRODUCT/APPROVED/GUARDIAN_CARD/BRIEFS/BUILD_BRIEF_2026-11-11_V6.md` | PLAN | Codex build brief - one-page Guardian card (LOCK 19 V6), spacing values (LOCK 24 V2), haptics start on… | AD-AIOS-115 | 6 |
 | DOC-ZYRA-0464 | `PRODUCT/APPROVED/GUARDIAN_CARD/BRIEFS/BUILD_BRIEF_2026-11-11_V7.md` | PLAN | Codex build brief - Guardians per Seeker and the Seeker Basic Add card (LOCK 19 V7); gold ring only on… | AD-AIOS-115 | 3 |
 | DOC-ZYRA-0465 | `PRODUCT/APPROVED/PHOTO_CROP/BRIEFS/FIX_BRIEF_2026-11-11.md` | PLAN | Codex fix brief - profile photo crop zoomed in, Adjust only re-crops the crop, ZY-PH-04 on adding a photo | AD-AIOS-115 | 3 |
 | DOC-ZYRA-0466 | `PRODUCT/APPROVED/PROFILES_DETAILS_CARD/BRIEFS/BUILD_BRIEF_2026-11-11_V4.md` | PLAN | Codex build brief - Profiles details card tile sizes (PROFILES_DETAILS_CARD V4) the Guardian card carousel… | AD-AIOS-115 | 7 |
 | DOC-ZYRA-0469 | `PRODUCT/APPROVED/UPGRADE_PAGES/BRIEFS/BUILD_BRIEF_2026-11-11.md` | PLAN | Codex build brief - LOCK 25 Seeker One and Guardian One upgrade pages and the Guardian One monogram ring | AD-AIOS-115 | 3 |
 | DOC-ZYRA-0470 | `PRODUCT/APPROVED/UPGRADE_PAGES/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 25 - Seeker One and Guardian One upgrade pages | AD-AIOS-115 | 1 |
-| DOC-ZYRA-0471 | `PRODUCT/APPROVED/UPGRADE_PAGES/RECORD/UPGRADE_PAGES_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 25 - Seeker One and Guardian One upgrade pages (Basic vs One table), plus the Guardian One… | AD-AIOS-115 | 5 |
 | DOC-ZYRA-0472 | `PRODUCT/APPROVED/SERVER/BRIEFS/SERVER_CONTRACTS_BRIEF_2026-11-12_V4.md` | PLAN | Codex server brief V4 - the server contracts Fable answered in QUESTIONS rows 91, 92, 94, 95 and 97-99… | AD-AIOS-115, AD-AIOS-142, OA-ZYRA-317, OA-ZYRA-302, DOC-ZYRA-0329 | 6 |
 | DOC-ZYRA-0473 | `PRODUCT/APPROVED/SERVER/BRIEFS/TIME_RULES_SERVER_BRIEF_2026-11-12_V4.md` | PLAN | Codex server brief V4 - Founder 12 Nov time rules and account deletion (Q134) on the server, throw-away… | AD-AIOS-115, AD-AIOS-142, OA-ZYRA-317, DOC-ZYRA-0329 | 4 |
 | DOC-ZYRA-0474 | `PRODUCT/APPROVED/SERVER/BRIEFS/NAME_LIMITS_SERVER_BRIEF_2026-11-12.md` | PLAN | Codex server brief - name length limits first 30 / surname 40 for new or edited names (LOCK 33, QUESTIONS… | AD-AIOS-115, OA-ZYRA-317 | 1 |
@@ -713,10 +802,8 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0480 | `PRODUCT/APPROVED/DEV_TOGGLES/BRIEFS/DEV_PANEL_BRIEF_2026-11-12.md` | PLAN | Codex build brief for LOCK 31 - the admin-only Developer panel opened by tapping a page title (sample… | OA-ZYRA-325, AD-AIOS-115 | 3 |
 | DOC-ZYRA-0481 | `PRODUCT/APPROVED/DEV_TOGGLES/RECORD/DEV_PANEL_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 31 - the admin-only Developer panel (opened by tapping a page title) that loads sample… | OA-ZYRA-325, AD-AIOS-115 | 9 |
 | DOC-ZYRA-0482 | `PRODUCT/APPROVED/DEV_TOGGLES/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 31 - admin-only Developer panel - the Founder's words, what is locked, and where the… | OA-ZYRA-325, AD-AIOS-115 | 1 |
-| DOC-ZYRA-0483 | `PRODUCT/APPROVED/EMAILS/RECORD/EMAIL_LIST_CURRENT_VERSION_V1.md` | PLAN | Every email ZYRA will send - which are written and which are still to design - parked by the Founder on 12… | OA-ZYRA-317, AD-AIOS-115 | 1 |
 | DOC-ZYRA-0484 | `PRODUCT/APPROVED/GUARDIAN_CARD/BRIEFS/BUILD_BRIEF_2026-11-12_V13.md` | PLAN | Codex build brief for LOCK 19 V13 - Add card without pill, 104 pt round + button, 14 pt gaps in Journey… | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0485 | `PRODUCT/APPROVED/GUARDIAN_CIRCLE/BRIEFS/BUILD_BRIEF_2026-11-12_V4.md` | PLAN | Codex build brief for LOCK 20 V4 - unread bubbles on Circle tab pills and Past rows, unread first, mute one… | AD-AIOS-115 | 1 |
-| DOC-ZYRA-0486 | `PRODUCT/APPROVED/HELP_FAQ/RECORD/HELP_FAQ_SPEC_CURRENT_VERSION_V1.md` | SPEC | Approved Help & Support FAQ entries added by Founder decisions (each entry's exact words and where it sits) | AD-AIOS-115, DR-ZYRA-233 | 1 |
 | DOC-ZYRA-0487 | `PRODUCT/APPROVED/INACTIVITY_NOTICE/BRIEFS/BUILD_BRIEF_2026-11-12.md` | PLAN | Codex build brief for LOCK 32 app side - the one-time "Welcome back" item in My ZYRA after a 2-year… | OA-ZYRA-317, AD-AIOS-115 | 1 |
 | DOC-ZYRA-0488 | `PRODUCT/APPROVED/INACTIVITY_NOTICE/RECORD/INACTIVITY_NOTICE_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 32 - the 2-year inactivity notice - five emails before and after an account reaches 2 years… | OA-ZYRA-317, AD-AIOS-115 | 3 |
 | DOC-ZYRA-0489 | `PRODUCT/APPROVED/INACTIVITY_NOTICE/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 32 - 2-year inactivity notice (emails and My ZYRA item) - the Founder's words and where… | OA-ZYRA-317, AD-AIOS-115 | 1 |
@@ -726,7 +813,6 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0493 | `PRODUCT/APPROVED/NAME_DISPLAY/RECORD/NAME_DISPLAY_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 33 - how member names show everywhere so long or multi-part names keep the layout clean, and… | AD-AIOS-115 | 2 |
 | DOC-ZYRA-0498 | `PRODUCT/APPROVED/PARTNER_PREFERENCES/BRIEFS/BUILD_BRIEF_2026-11-12.md` | PLAN | Codex build brief - amber reads "Open to this" and the legacy amber quick check (LOCK 30) | AD-AIOS-115, DR-ZYRA-250 | 3 |
 | DOC-ZYRA-0499 | `PRODUCT/APPROVED/PARTNER_PREFERENCES/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 30 - amber "Open to this" and the legacy amber quick check | AD-AIOS-115, DR-ZYRA-250 | 2 |
-| DOC-ZYRA-0500 | `PRODUCT/APPROVED/PARTNER_PREFERENCES/RECORD/PARTNER_PREFERENCES_SPEC_CURRENT_VERSION_V5.md` | SPEC | Spec for LOCK 30 - amber light reads "Open to this" (DR-ZYRA-250 D1) and the one-time quick check of legacy… | AD-AIOS-115, DR-ZYRA-250 | 9 |
 | DOC-ZYRA-0501 | `PRODUCT/APPROVED/PHOTO_CROP/BRIEFS/FIX_BRIEF_2026-11-12.md` | PLAN | Codex fix brief - photos must fill the whole Profiles card again (line 86 letterboxed them) | AD-AIOS-115 | 2 |
 | DOC-ZYRA-0502 | `PRODUCT/APPROVED/PROFILE_TAB/BRIEFS/FIX_BRIEF_2026-11-12_OWN_PHOTO.md` | PLAN | Codex fix brief - a member's own picture everywhere is their profile photo 1 (or the Profile-tab… | AD-AIOS-115 | 1 |
 | DOC-ZYRA-0503 | `PRODUCT/APPROVED/PROTOTYPE_PARITY/BRIEFS/CAPTURE_BRIEF_2026-11-12.md` | PLAN | Codex task - render every page of the Founder preview app so the ZYRA chat can make the prototype match the… | AD-AIOS-115, AD-AIOS-146 | 2 |
@@ -741,13 +827,72 @@ _Stop here unless you need to look up another ID._
 | DOC-ZYRA-0512 | `PRODUCT/APPROVED/CODE_PAGE/BRIEFS/CODE_LINK_APP_BRIEF_2026-11-13.md` | PLAN | Codex build brief for LOCK 9 V4 app side - ZYRA opens the shared code link, the scanner reads it, and Share… | AD-AIOS-115, DR-ZYRA-231 | 5 |
 | DOC-ZYRA-0513 | `PRODUCT/APPROVED/CODE_PAGE/BRIEFS/SITE_PUBLISH_BRIEF_2026-11-14.md` | PLAN | Codex task - publish the ZYRA website (line 108 code-link page and Apple app-link file) by pushing ZYRA/SITE… | OA-AIOS-407, DR-ZYRA-352, DOC-ZYRA-0511 | 2 |
 | DOC-ZYRA-0514 | `PRODUCT/APPROVED/PHONE_INSTALL/BRIEFS/FINAL_BUILD_INSTALL_BRIEF_2026-11-14.md` | PLAN | Codex task - one fresh signed iPhone build from the newest ZYRA commit after line 109, verified and… | DR-ZYRA-352, OA-ZYRA-317, OA-AIOS-420, DOC-ZYRA-0448 | 3 |
+| DOC-ZYRA-0515 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/RETIRE_OLD_CIRCLE_INBOX_BRIEF_2026-11-22.md` | PLAN | Codex brief - retire the last unused screen of OA-ZYRA-311 (the old Guardian Circle inbox,… | OA-ZYRA-311, DR-ZYRA-365, AD-AIOS-157 | 2 |
+| DOC-ZYRA-0516 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/SCREEN_AUDIT_HOSTED_CI_BRIEF_2026-11-24.md` | PLAN | Codex brief - take the every-screen text audit (added by queue line 126) out of each line's local gate and… | OA-ZYRA-371, AD-AIOS-154 | 3 |
+| DOC-ZYRA-0517 | `PRODUCT/APPROVED/SERVER/BRIEFS/NETWORK_CARDS_SERVER_BRIEF_2026-11-28.md` | PLAN | Codex server brief - Guardian Network cards get the other Seeker's photos and full name from the server… | AD-AIOS-115, OA-ZYRA-317 | 2 |
+| DOC-ZYRA-0518 | `PRODUCT/APPROVED/PACKAGES/BRIEFS/PACKAGE_CHECK_BRIEF_2026-12-01.md` | PLAN | Codex brief - monthly package check for December 2026 (read-only report of outdated and flagged packages);… | AD-AIOS-149, DOC-BUG-0027, DOC-ZYRA-0509, OA-ZYRA-386 | 3 |
+| DOC-ZYRA-0525 | `PRODUCT/APPROVED/HELP_FAQ/RECORD/HELP_FAQ_SPEC_CURRENT_VERSION_V2.md` | SPEC | Approved Help & Support FAQ entries added by Founder decisions (each entry's exact words and where it sits) | AD-AIOS-115, DR-ZYRA-233, DOC-ZYRA-0486 | 1 |
+| DOC-ZYRA-0526 | `PRODUCT/APPROVED/PHONE_ACCESS/RECORD/PHONE_ACCESS_SPEC_CURRENT_VERSION_V3.md` | SPEC | Spec for LOCK 12 - Phone access page | DOC-ZYRA-0287, DOC-ZYRA-0375 | 3 |
+| DOC-ZYRA-0527 | `PRODUCT/APPROVED/PROFILE_VIDEO/RECORD/PROFILE_VIDEO_SPEC_CURRENT_VERSION_V5.md` | SPEC | Spec for LOCK 29 - one silent profile video for Seeker One | AD-AIOS-115, DOC-ZYRA-0446 | 6 |
+| DOC-ZYRA-0528 | `PRODUCT/APPROVED/UPGRADE_PAGES/RECORD/UPGRADE_PAGES_SPEC_CURRENT_VERSION_V5.md` | SPEC | Spec for LOCK 25 - Seeker One and Guardian One upgrade pages (Basic vs One table), plus the Guardian One… | AD-AIOS-115, DOC-ZYRA-0471 | 6 |
+| DOC-ZYRA-0529 | `PRODUCT/APPROVED/PROFILES_DETAILS_CARD/RECORD/PROFILES_DETAILS_CARD_SPEC_CURRENT_VERSION_V6.md` | SPEC | Spec for LOCK 4 V5 - page 1 of the Profiles card, shared with the full profile (same photo, name, tiles,… | DR-ZYRA-276, DOC-ZYRA-0292, DOC-ZYRA-0314 | 5 |
+| DOC-ZYRA-0532 | `PRODUCT/APPROVED/GUARDIAN_CIRCLE/RECORD/GUARDIAN_CIRCLE_SPEC_CURRENT_VERSION_V5.md` | SPEC | Spec for LOCK 20 - Guardian Circle as Topics (All, one tab per Journey, Past), Seeker and Guardian sides;… | AD-AIOS-115, DR-ZYRA-233, DR-ZYRA-248, DR-ZYRA-268, DOC-ZYRA-0391 | 12 |
+| DOC-ZYRA-0536 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/CODE_CLEANUP_BRIEF_2026-12-01.md` | PLAN | Codex brief - small code clean-up from the 1 Dec ZYRA deep review - four unused app files, seven unused… | OA-ZYRA-316, DR-ZYRA-418, AD-AIOS-157 | 6 |
+| DOC-ZYRA-0537 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_REMOVAL_MAP_BRIEF_2026-12-01.md` | PLAN | Codex brief - old member app removal, step 1 - a read-only removal map (which old files the planned app… | OA-ZYRA-316, DR-ZYRA-274, DOC-ZYRA-0279, DOC-ZYRA-0285, DOC-ZYRA-0286, AD-AIOS-157 | 6 |
+| DOC-ZYRA-0538 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_SHARED_MOVE_E1_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, shared move E1 - move Guardian confirm actions, the expansion controller and… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 5 |
+| DOC-ZYRA-0539 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_SHARED_MOVE_E2_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, shared move E2 - move the upgrade page and the Help & support page that the… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 5 |
+| DOC-ZYRA-0540 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_SHARED_MOVE_E3_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, shared move E3 - move the compatibility editors, Edit profile and the… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 5 |
+| DOC-ZYRA-0541 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_SHARED_MOVE_E4_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, shared move E4 - move the photo editor that the planned app uses out of… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 4 |
+| DOC-ZYRA-0542 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_SHARED_MOVE_E5_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, shared move E5 - move the identity check page and the Journey Bio editor that… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 5 |
+| DOC-ZYRA-0543 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_SHARED_MOVE_E6_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, shared move E6 - move the Guardian Circle screen, the code page and the link… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 5 |
+| DOC-ZYRA-0544 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T01_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T01 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0545 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T02_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T02 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 9 |
+| DOC-ZYRA-0546 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T03_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T03 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0547 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T04_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T04 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 9 |
+| DOC-ZYRA-0548 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T05_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T05 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0549 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T06_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T06 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0550 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T07_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T07 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0551 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T08_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T08 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 10 |
+| DOC-ZYRA-0552 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T09_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T09 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 9 |
+| DOC-ZYRA-0553 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T10_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T10 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0554 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T11_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T11 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0555 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T12_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T12 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 9 |
+| DOC-ZYRA-0556 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T13_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T13 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0557 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T14_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T14 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0558 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T15_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T15 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 9 |
+| DOC-ZYRA-0559 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T16_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T16 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0560 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T17_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T17 - in 8 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0561 | `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/OLD_APP_TEST_SEPARATION_T18_BRIEF_2026-12-01.md` | PLAN | Codex brief - old app removal, test separation T18 - in 7 kept test files, separate the cases that test… | OA-ZYRA-316, DOC-ZYRA-0537, DR-ZYRA-274, AD-AIOS-157 | 8 |
+| DOC-ZYRA-0563 | `PRODUCT/APPROVED/DESIGN_RULES/RECORD/LOCK_RECORD.md` | DECISION | LOCK record for LOCK 52 - the app-wide design rules from the 1 Dec design review (DV-1 to DV-24) | DOC-ZYRA-0562, OA-ZYRA-422 | 2 |
+| DOC-ZYRA-0564 | `PRODUCT/APPROVED/PARTNER_PREFERENCES/RECORD/PARTNER_PREFERENCES_SPEC_CURRENT_VERSION_V6.md` | SPEC | Spec for LOCK 30 - Partner preferences - the light words (amber reads "Open to this", DR-ZYRA-250 D1), rows… | AD-AIOS-115, DR-ZYRA-250, DOC-ZYRA-0500 | 5 |
+| DOC-ZYRA-0565 | `PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_APP_WIDE.md` | PLAN | Codex brief - phone batch 4, part 1 - the app-wide design rules of LOCK 52 (page height and sheets, buttons,… | DOC-ZYRA-0562, DOC-ZYRA-0563, DR-ZYRA-420, DR-ZYRA-421, DR-ZYRA-422, DR-ZYRA-424, DR-ZYRA-425, DR-ZYRA-426, DR-ZYRA-430, OA-ZYRA-422 | 8 |
+| DOC-ZYRA-0566 | `PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_PAGES.md` | PLAN | Codex brief - phone batch 4, part 2 - the page changes of the 1 Dec design review (Guardian tab and Seekers… | DOC-ZYRA-0562, DOC-ZYRA-0564, DR-ZYRA-421, DR-ZYRA-423, DR-ZYRA-427, DR-ZYRA-428, DR-ZYRA-429, DR-ZYRA-431, OA-ZYRA-422 | 8 |
+| DOC-ZYRA-0569 | `PRODUCT/APPROVED/GUARDIAN_INFO/RECORD/WHAT_GUARDIANS_CAN_DO_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 3 - the "What Guardians can do" row in the Seeker Profile tab and its four swipeable cards | DR-ZYRA-292, DR-ZYRA-232, DR-ZYRA-233, DR-ZYRA-110, DOC-ZYRA-0290, DOC-ZYRA-0311, DOC-ZYRA-0524 | 7 |
+| DOC-ZYRA-0570 | `PRODUCT/APPROVED/UNITY_PASS/RECORD/UNITY_PASS_SPEC_CURRENT_VERSION_V9.md` | SPEC | Spec for LOCK 22 - Unity pass, pages with no LOCK of their own moved into ZYRA's styles (V1 - Compatibility… | AD-AIOS-115, DOC-ZYRA-0434, DOC-ZYRA-0523 | 13 |
+| DOC-ZYRA-0572 | `PRODUCT/APPROVED/JOURNEY_TAB/RECORD/JOURNEY_TAB_SPEC_CURRENT_VERSION_V5.md` | SPEC | Spec for LOCK 13 - Seeker Journey tab (swipe cards, one per Journey place) | DOC-ZYRA-0283, DR-ZYRA-277, AD-AIOS-115, DOC-ZYRA-0362, DOC-ZYRA-0530 | 10 |
+| DOC-ZYRA-0573 | `PRODUCT/APPROVED/REQUESTS_AND_GUARDIANS/RECORD/REQUESTS_AND_GUARDIANS_SPEC_CURRENT_VERSION_V6.md` | SPEC | Spec for LOCK 2 V4 - Journey requests and Guardians (Seeker side) - V3 plus one card style for Ended… | DR-ZYRA-284, DR-ZYRA-292, DR-ZYRA-162, DOC-ZYRA-0283, DOC-ZYRA-0290, DOC-ZYRA-0126, DOC-ZYRA-0308, DOC-ZYRA-0533 | 24 |
+| DOC-ZYRA-0574 | `PRODUCT/APPROVED/MY_ZYRA/RECORD/MY_ZYRA_SPEC_CURRENT_VERSION_V8.md` | SPEC | Spec for LOCK 15 - My ZYRA tab (Seeker and Guardian), "Focus" design, and the full list of what lives there | DR-ZYRA-274, AD-AIOS-115, DOC-ZYRA-0370, DOC-ZYRA-0531 | 15 |
+| DOC-ZYRA-0575 | `PRODUCT/APPROVED/GUARDIAN_TABS/RECORD/GUARDIAN_TABS_SPEC_CURRENT_VERSION_V11.md` | SPEC | Spec for LOCK 8 - the Guardian app's five tabs and their pages (Network, Journeys, My ZYRA, Seekers,… | DR-ZYRA-280, DR-ZYRA-292, DR-ZYRA-233, DR-ZYRA-110, DR-ZYRA-277, DR-ZYRA-306, DOC-ZYRA-0278, DOC-ZYRA-0283, DOC-ZYRA-0406, DOC-ZYRA-0521 | 15 |
+| DOC-ZYRA-0578 | `PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V11.md` | SPEC | Spec for LOCK 14 - ZYRA app colours: Ivory, gold and warm neutrals, no purple; matching app icon and splash;… | DR-ZYRA-276, AD-AIOS-115, DOC-ZYRA-0338, DOC-ZYRA-0535 | 20 |
+| DOC-ZYRA-0580 | `PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/GUARDIAN_CARD_SPEC_CURRENT_VERSION_V16.md` | SPEC | Spec for LOCK 19 - Seeker Guardian tab as Monogram Guardian cards, with Journey access side, the Guardian… | AD-AIOS-115, DR-ZYRA-233, DR-ZYRA-248, DR-ZYRA-252, DR-ZYRA-268, DR-ZYRA-289, DR-ZYRA-291, DOC-ZYRA-0387, DOC-ZYRA-0534, DOC-ZYRA-0576 | 21 |
+| DOC-ZYRA-0581 | `PRODUCT/APPROVED/DESIGN_RULES/RECORD/DESIGN_RULES_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 52 - the app-wide design rules from the 1 Dec design review (DV-1 to DV-24) - page height and… | DR-ZYRA-420, DR-ZYRA-421, DR-ZYRA-422, DR-ZYRA-423, DR-ZYRA-424, DR-ZYRA-425, DR-ZYRA-426, DR-ZYRA-427, DR-ZYRA-428, DR-ZYRA-429, DR-ZYRA-430, DR-ZYRA-431, DR-ZYRA-436, OA-ZYRA-422, DOC-ZYRA-0562, DOC-ZYRA-0577, DOC-ZYRA-0579 | 16 |
+| DOC-ZYRA-0582 | `PRODUCT/APPROVED/COMPATIBILITY_TOPICS/RECORD/COMPATIBILITY_TOPICS_SPEC_CURRENT_VERSION_V6.md` | SPEC | Spec for LOCK 27 - who sees every compatibility topic (Seeker One, Guardian One, or one Unlock) and the… | AD-AIOS-115, DR-ZYRA-250, DR-ZYRA-288, DOC-ZYRA-0461, DOC-ZYRA-0522, DOC-ZYRA-0571 | 9 |
+| DOC-ZYRA-0583 | `PRODUCT/APPROVED/FILTERS/RECORD/FILTERS_SPEC_CURRENT_VERSION_V10.md` | SPEC | Spec for LOCK 10 - Filters page (V4 - swipe cards, one filter per card; Where; searchable Nationality and… | DOC-ZYRA-0284, DOC-ZYRA-0329, AD-AIOS-115, DOC-ZYRA-0356, DOC-ZYRA-0567 | 9 |
+| DOC-ZYRA-0584 | `PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-02_LABELS_GREY.md` | PLAN | Codex brief - small follow-up to line 185 - two caps labels built gold go grey (OVERALL COMPATIBILITY and… | DOC-ZYRA-0581, DOC-ZYRA-0582, DOC-ZYRA-0583, DR-ZYRA-441, DR-ZYRA-445, OA-ZYRA-422 | 3 |
 | OA-ZYRA-316-BASELINE-2026-10-29 | `PRODUCT/APPROVED/BASELINE/SCREENSHOTS/INDEX.md` | INDEX | Generated capture artifact for DOC-ZYRA-0301; every available planned-app page and local preview state | DOC-ZYRA-0301, DOC-ZYRA-0278, DOC-ZYRA-0286, OA-ZYRA-316 | 405 |
+| OA-ZYRA-316-REMOVAL-MAP-2026-12-01 | `REPORTS/CURRENT/ZYRA_OLD_APP_REMOVAL_MAP_2026-12-01_V1.md` | REPORT | Read-only old member app removal map and proposal slices; queue 160 / DOC-ZYRA-0537 | OA-ZYRA-316, DR-ZYRA-274, DOC-ZYRA-0537, DOC-ZYRA-0279, DOC-ZYRA-0285, DOC-ZYRA-0286 | 542 |
 
 ### PROFILE AND MEMBERSHIP
 
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
 | ASBUILT-ZYRA-LINE119 | `REPORTS/CURRENT/ZYRA_PROFILE_MEMBERSHIP_AS_BUILT_CURRENT_VERSION_V1.md` | HANDOVER | As-built record of the Founder-requested Profile, Membership and Guardian visual fixes in queue line 119 | AD-AIOS-115, AD-AIOS-149, OA-ZYRA-317, DOC-ZYRA-0419 | 4 |
+
+### PROFILE SMALL PAGES
+
+| ID | File | Type | Purpose | KB |
+|---|---|---|---|---|
+| DOC-ZYRA-SMALLPAGES-V2 | `PRODUCT/APPROVED/PROFILE_SMALL_PAGES/RECORD/PROFILE_SMALL_PAGES_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 46 - Your places, Switch profile, Invite someone to ZYRA, Request restart, Make Main Guardian… | 6 |
 
 ### PROFILE TAB
 
@@ -760,6 +905,13 @@ _Stop here unless you need to look up another ID._
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
 | ASBUILT-ZYRA-LINE85-PROFILE-VIDEO | `PRODUCT/APPROVED/SERVER/RECORD/PROFILE_VIDEO_SERVER_CONTRACT_2026-11-11.md` | HANDOVER | Line 84 integration contract for LOCK 29 V2 | DOC-ZYRA-0445, DOC-ZYRA-0446, DOC-ZYRA-0447, DOC-ZYRA-0329, OA-ZYRA-317 | 4 |
+
+### PURCHASE WORDING
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-LINE131-HANDOVER-2026-11-24 | `PRODUCT/APPROVED/PURCHASE_WORDING/BUILT/LINE131/HANDOVER_2026-11-24.md` | HANDOVER | As-built behavior, boundaries and verification for LOCK 38 line 131 | DOC-ZYRA-PURCHASEWORDING-V1, OA-ZYRA-317, OA-ZYRA-320 | 7 |
+| DOC-ZYRA-PURCHASEWORDING-V2 | `PRODUCT/APPROVED/PURCHASE_WORDING/RECORD/PURCHASE_WORDING_SPEC_CURRENT_VERSION_V2.md` | SPEC | Spec for LOCK 38 - what every buy screen says (price, trial, renewal, cancelling, Terms/Privacy/Restore) and… |  | 7 |
 
 ### RELEASE
 
@@ -775,6 +927,12 @@ _Stop here unless you need to look up another ID._
 |---|---|---|---|---|---|
 | DOC-ZYRA-0274 | `REPORTS/CURRENT/ZYRA_RESTRUCTURE_PLAN_2026-10-25_V1.md` | PLAN | Where each folder in SYSTEM/RESOURCES should live under the app foundation layout, what reads it, and which… | OA-AIOS-406, OA-AIOS-397 | 4 |
 | DOC-ZYRA-9016 | `REPORTS/CURRENT/ZYRA_PAPER_WALKTHROUGHS_2026-10-07_V1.md` | REPORT | ZYRA — eight private paper walkthroughs |  | 13 |
+
+### RETIRED GUARDIAN CIRCLE INBOX
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-LINE132-HANDOVER-2026-11-24 | `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE132/TASK_NOTE_2026-11-24.md` | HANDOVER |  | DOC-ZYRA-0515, OA-ZYRA-311, DR-ZYRA-365 | 3 |
 
 ### SAFETY AND PRIVACY
 
@@ -803,8 +961,8 @@ _Stop here unless you need to look up another ID._
 
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
-| AS-BUILT-ZYRA-LOCK34 | `PRODUCT/APPROVED/SIGN_UP/BUILT/AS_BUILT_CURRENT_VERSION_V1.md` | HANDOVER | As-built LOCK 34 local sign-up and setup, queue line 121 | DOC-ZYRA-SIGNUP-V1, DR-ZYRA-355, OA-ZYRA-317, OA-ZYRA-325, AD-AIOS-115, AD-AIOS-147 | 8 |
-| DOC-ZYRA-SIGNUP-V1 | `PRODUCT/APPROVED/SIGN_UP/RECORD/SIGN_UP_SPEC_CURRENT_VERSION_V1.md` | SPEC | Spec for LOCK 34 - splash, Apple/Google account creation, sign-up steps, identity check before membership,… |  | 10 |
+| AS-BUILT-ZYRA-LOCK34 | `PRODUCT/APPROVED/SIGN_UP/BUILT/AS_BUILT_CURRENT_VERSION_V1.md` | HANDOVER | Current as-built LOCK 34 sign-up, including queue lines 121 and 127 | DOC-ZYRA-SIGNUP-V2, DR-ZYRA-355, OA-ZYRA-317, OA-ZYRA-325, OA-ZYRA-381, AD-AIOS-115, AD-AIOS-147 | 13 |
+| DOC-ZYRA-SIGNUP-V4 | `PRODUCT/APPROVED/SIGN_UP/RECORD/SIGN_UP_SPEC_CURRENT_VERSION_V4.md` | SPEC | Spec for LOCK 34 - splash, Apple/Google account creation, sign-up steps, identity check before membership,… |  | 16 |
 
 ### TEST CLEAN-UP
 
@@ -864,22 +1022,108 @@ _Stop here unless you need to look up another ID._
 
 ## Needs attention
 
-- Over the 30 KB limit (40) — split or trim when next edited: DOC-ZYRA-0005, DOC-ZYRA-0011, DOC-ZYRA-0012, DOC-ZYRA-0018, DOC-ZYRA-0034, DOC-ZYRA-0040, DOC-ZYRA-0044, DOC-ZYRA-0052, DOC-ZYRA-0454, OA-ZYRA-316-BASELINE-2026-10-29, DOC-ZYRA-0281, DOC-ZYRA-0279, DOC-ZYRA-0284, DOC-ZYRA-0329, INDEX-DECISIONS_V1, DOC-ZYRA-0263, DOC-ZYRA-0229, DOC-ZYRA-0174, DOC-ZYRA-0133, DOC-ZYRA-0255, DOC-ZYRA-0076, DOC-ZYRA-0226, DOC-ZYRA-0142, DOC-ZYRA-0143, DOC-ZYRA-0144, DOC-ZYRA-0176, DOC-ZYRA-0178, DOC-ZYRA-0189, DOC-ZYRA-0215, DOC-ZYRA-0230, DOC-ZYRA-0245, DOC-ZYRA-0084, DOC-ZYRA-0154, DOC-ZYRA-0196, DOC-ZYRA-0252, DOC-ZYRA-0209, DOC-ZYRA-0161, DOC-ZYRA-0137, DOC-ZYRA-0210, DOC-ZYRA-0267
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE132/TASK_NOTE_2026-11-24.md` — header is missing `purpose`
+- Over the 30 KB limit (41) — split or trim when next edited: DOC-ZYRA-0005, DOC-ZYRA-0011, DOC-ZYRA-0012, DOC-ZYRA-0018, DOC-ZYRA-0034, DOC-ZYRA-0040, DOC-ZYRA-0044, DOC-ZYRA-0052, DOC-ZYRA-0454, OA-ZYRA-316-BASELINE-2026-10-29, DOC-ZYRA-0281, DOC-ZYRA-0279, DOC-ZYRA-0284, OA-ZYRA-316-REMOVAL-MAP-2026-12-01, DOC-ZYRA-0329, INDEX-DECISIONS_V1, DOC-ZYRA-0263, DOC-ZYRA-0229, DOC-ZYRA-0174, DOC-ZYRA-0133, DOC-ZYRA-0255, DOC-ZYRA-0076, DOC-ZYRA-0226, DOC-ZYRA-0142, DOC-ZYRA-0143, DOC-ZYRA-0144, DOC-ZYRA-0176, DOC-ZYRA-0178, DOC-ZYRA-0189, DOC-ZYRA-0215, DOC-ZYRA-0230, DOC-ZYRA-0245, DOC-ZYRA-0084, DOC-ZYRA-0154, DOC-ZYRA-0196, DOC-ZYRA-0252, DOC-ZYRA-0209, DOC-ZYRA-0161, DOC-ZYRA-0137, DOC-ZYRA-0210, DOC-ZYRA-0267
 
-Documents without a header (14) — add one so they appear above:
+Documents without a header (100) — add one so they appear above:
 
+- `PRODUCT/APPROVED/ACCOUNT_RECOVERY/BRIEFS/BUILD_BRIEF_2026-11-24_V1.md` (6 KB)
+- `PRODUCT/APPROVED/ACCOUNT_RECOVERY/RECORD/LOCK_RECORD.md` (1 KB)
 - `PRODUCT/APPROVED/APP_COLOURS/BRIEFS/FIX_BRIEF_2026-11-13_ONE_CARD_COLOUR.md` (2 KB)
-- `PRODUCT/APPROVED/APP_COLOURS/BRIEFS/FIX_BRIEF_2026-11-22_CLEARER_TEXT.md` (1 KB)
+- `PRODUCT/APPROVED/APP_COLOURS/BRIEFS/FIX_BRIEF_2026-11-22_CLEARER_TEXT.md` (5 KB)
+- `PRODUCT/APPROVED/APP_COLOURS/BRIEFS/FIX_BRIEF_2026-11-23_SMALL_SCREEN_FIT.md` (5 KB)
+- `PRODUCT/APPROVED/APP_COLOURS/BUILT/LINE141/HANDOVER_2026-11-27.md` (5 KB)
+- `PRODUCT/APPROVED/APP_COLOURS/BUILT/LINE141/TASK_NOTE_2026-11-27.md` (2 KB)
 - `PRODUCT/APPROVED/APP_SWIPE/BRIEFS/FIX_BRIEF_2026-11-13_STILL_PAGES.md` (1 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-22_OA397.md` (2 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-22_OPEN_CHECKS.md` (8 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-24_LINE129_FOLLOWUP.md` (6 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-28_PHONE_BATCH_1.md` (3 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-28_PHONE_PF7.md` (3 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-11-29_JOURNEY_TAB_4_DESIGNS.md` (3 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-12-01_PHONE_BATCH_2.md` (8 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BRIEFS/FIX_BRIEF_2026-12-01_PHONE_BATCH_3.md` (6 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE145/Q232_POST142_2026-11-27/HANDOVER.md` (9 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE151/TASK_NOTE_2026-11-28.md` (2 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE151/Q245_ADMISSION_2026-11-28/TASK_NOTE_2026-11-28.md` (2 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE151/Q245_RESTART_2026-11-28/TASK_NOTE_2026-11-28.md` (3 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE152/TASK_NOTE_2026-11-28.md` (2 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/HANDOVER_2026-12-01.md` (9 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE156/TASK_NOTE_2026-12-01.md` (4 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/HANDOVER_2026-12-01.md` (8 KB)
+- `PRODUCT/APPROVED/BUILD_CHECK_FIXES/BUILT/LINE157/TASK_NOTE_2026-12-01.md` (3 KB)
+- `PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/TASK_NOTE_2026-12-01.md` (3 KB)
+- `PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE186/TASK_NOTE_2026-12-02.md` (3 KB)
+- `PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE187/TASK_NOTE_2026-12-02.md` (3 KB)
 - `PRODUCT/APPROVED/DEV_TOGGLES/BRIEFS/DEV_PANEL_BRIEF_2026-11-18_V2.md` (1 KB)
+- `PRODUCT/APPROVED/EDIT_PROFILE/BRIEFS/BUILD_BRIEF_2026-11-23_V1.md` (1 KB)
+- `PRODUCT/APPROVED/EDIT_PROFILE/BUILT/LINE139/HANDOVER_2026-11-24.md` (3 KB)
+- `PRODUCT/APPROVED/EDIT_PROFILE/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/EMAILS/BRIEFS/BUILD_BRIEF_2026-11-23_V1.md` (3 KB)
+- `PRODUCT/APPROVED/EMAILS/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/FAMILY_INTRODUCTION/BRIEFS/BUILD_BRIEF_2026-11-24_V1.md` (13 KB)
+- `PRODUCT/APPROVED/FAMILY_INTRODUCTION/BUILT/LINE147/Q236_POST146_2026-11-27/COMPARISONS.md` (2 KB)
+- `PRODUCT/APPROVED/FAMILY_INTRODUCTION/BUILT/LINE147/Q236_POST146_2026-11-27/VISUAL_COMPARISON.md` (13 KB)
+- `PRODUCT/APPROVED/FAMILY_INTRODUCTION/RECORD/LOCK_RECORD.md` (1 KB)
 - `PRODUCT/APPROVED/FIRST_TOUR/BRIEFS/BUILD_BRIEF_2026-11-19_V1.md` (2 KB)
 - `PRODUCT/APPROVED/FIRST_TOUR/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/FULL_PROFILE/BRIEFS/BUILD_BRIEF_2026-11-23_V1.md` (2 KB)
+- `PRODUCT/APPROVED/FULL_PROFILE/BRIEFS/BUILD_BRIEF_2026-11-24_V2.md` (6 KB)
+- `PRODUCT/APPROVED/FULL_PROFILE/BRIEFS/FIX_BRIEF_2026-11-25_LINE135_FACT_FIT.md` (2 KB)
+- `PRODUCT/APPROVED/FULL_PROFILE/BUILT/LINE135/TASK_NOTE_2026-11-25.md` (9 KB)
+- `PRODUCT/APPROVED/FULL_PROFILE/RECORD/LOCK_RECORD.md` (1 KB)
 - `PRODUCT/APPROVED/GUARDIAN_CARD/BRIEFS/FIX_BRIEF_2026-11-18_MENU_SHEET_SIZE.md` (2 KB)
 - `PRODUCT/APPROVED/GUARDIAN_SEEKERS/BRIEFS/BUILD_BRIEF_2026-11-18_V1.md` (1 KB)
 - `PRODUCT/APPROVED/GUARDIAN_SEEKERS/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/HELP_SAFETY/BRIEFS/BUILD_BRIEF_2026-11-22_V1.md` (2 KB)
+- `PRODUCT/APPROVED/HELP_SAFETY/BUILT/LINE130_TASK_NOTE_2026-11-24.md` (1 KB)
+- `PRODUCT/APPROVED/HELP_SAFETY/BUILT/QUEUE130_PREFLIGHT_2026-11-24.md` (1 KB)
+- `PRODUCT/APPROVED/HELP_SAFETY/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/HELP_SUPPORT_PAGE/BRIEFS/BUILD_BRIEF_2026-11-23_V1.md` (7 KB)
+- `PRODUCT/APPROVED/HELP_SUPPORT_PAGE/BUILT/LINE137/TASK_NOTE_2026-11-25.md` (5 KB)
+- `PRODUCT/APPROVED/HELP_SUPPORT_PAGE/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/HANDOVER_2026-12-01.md` (11 KB)
+- `PRODUCT/APPROVED/JOURNEY_TAB/BUILT/LINE155/TASK_NOTE_2026-12-01.md` (2 KB)
+- `PRODUCT/APPROVED/LEGAL_PAGES/BRIEFS/BUILD_BRIEF_2026-11-25_V1.md` (6 KB)
+- `PRODUCT/APPROVED/LEGAL_PAGES/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/LIMITS/BRIEFS/BUILD_BRIEF_2026-11-24_V1.md` (3 KB)
+- `PRODUCT/APPROVED/LIMITS/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/MEMBERSHIP_PAGE/BRIEFS/BUILD_BRIEF_2026-11-23_V1.md` (5 KB)
+- `PRODUCT/APPROVED/MEMBERSHIP_PAGE/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/OFFERS/BRIEFS/BUILD_BRIEF_2026-11-23_V1.md` (2 KB)
+- `PRODUCT/APPROVED/OFFERS/BUILT/LINE142/TASK_NOTE_2026-11-27.md` (2 KB)
+- `PRODUCT/APPROVED/OFFERS/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/PAUSE_PRIVATE/BRIEFS/BUILD_BRIEF_2026-11-23_V1.md` (9 KB)
+- `PRODUCT/APPROVED/PAUSE_PRIVATE/BUILT/LINE138/TASK_NOTE_2026-11-25.md` (10 KB)
+- `PRODUCT/APPROVED/PAUSE_PRIVATE/BUILT/LINE138_RESTART_2026-11-27_070015/HANDOVER_2026-11-27.md` (7 KB)
+- `PRODUCT/APPROVED/PAUSE_PRIVATE/BUILT/LINE138_RESTART_2026-11-27_070015/TASK_NOTE_2026-11-27.md` (1 KB)
+- `PRODUCT/APPROVED/PAUSE_PRIVATE/RECORD/LOCK_RECORD.md` (1 KB)
 - `PRODUCT/APPROVED/PHONE_ACCESS/BRIEFS/FIX_BRIEF_2026-11-18_REMOVE_RECOVERY_EMAIL.md` (1 KB)
+- `PRODUCT/APPROVED/PRIVACY_SECURITY/BRIEFS/BUILD_BRIEF_2026-11-23_V1.md` (6 KB)
+- `PRODUCT/APPROVED/PRIVACY_SECURITY/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/PROFILE_SMALL_PAGES/BRIEFS/BUILD_BRIEF_2026-11-23_V1.md` (10 KB)
+- `PRODUCT/APPROVED/PROFILE_SMALL_PAGES/BUILT/LINE140/HANDOVER_2026-11-27.md` (4 KB)
+- `PRODUCT/APPROVED/PROFILE_SMALL_PAGES/BUILT/LINE140/TASK_NOTE_2026-11-27.md` (4 KB)
+- `PRODUCT/APPROVED/PROFILE_SMALL_PAGES/RECORD/LOCK_RECORD.md` (1 KB)
 - `PRODUCT/APPROVED/PROFILE_TAB/BRIEFS/BUILD_BRIEF_2026-11-13_ONE_SCREEN.md` (1 KB)
 - `PRODUCT/APPROVED/PROFILE_TAB/BRIEFS/FIX_BRIEF_2026-11-18_MEMBERSHIP_ROW.md` (3 KB)
+- `PRODUCT/APPROVED/PURCHASE_WORDING/BRIEFS/BUILD_BRIEF_2026-11-22_V1.md` (2 KB)
+- `PRODUCT/APPROVED/PURCHASE_WORDING/RECORD/LOCK_RECORD.md` (1 KB)
 - `PRODUCT/APPROVED/SIGN_UP/BRIEFS/BUILD_BRIEF_2026-11-18_V1.md` (1 KB)
+- `PRODUCT/APPROVED/SIGN_UP/BRIEFS/BUILD_BRIEF_2026-11-22_V2.md` (2 KB)
+- `PRODUCT/APPROVED/SIGN_UP/BUILT/LINE127/TASK_NOTE_2026-11-24.md` (3 KB)
 - `PRODUCT/APPROVED/SIGN_UP/RECORD/LOCK_RECORD.md` (1 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/AUDIT_TOOL_REPAIR_BRIEF_2026-11-24.md` (3 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE143/TASK_NOTE_2026-11-24.md` (3 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/HANDOVER_2026-11-27.md` (1 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/TASK_NOTE_2026-11-27.md` (1 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/Q231_POST140_2026-11-27/ADDITIONAL-HOSTED-BLOCKERS-INDEPENDENT.md` (2 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/Q231_POST140_2026-11-27/EID-CORPUS-GAP-INVESTIGATION.md` (3 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/Q231_POST140_2026-11-27/HANDOVER.md` (7 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/Q231_POST140_2026-11-27/HOSTED_ACCOUNTING_INDEPENDENT.md` (2 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/Q231_POST140_2026-11-27/INDEPENDENT_REVIEW.md` (5 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/Q239_POST145_2026-11-27/HANDOVER.md` (7 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/Q239_POST145_2026-11-27/HOSTED_INDEPENDENT_ACCOUNTING.md` (1 KB)
+- `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/Q239_POST145_2026-11-27/TASK_NOTE_2026-11-27.md` (1 KB)
 - `REPORTS/CURRENT/PACKAGE_CHECK_2026-11.md` (6 KB)
+- `REPORTS/CURRENT/PACKAGE_CHECK_2026-12.md` (25 KB)

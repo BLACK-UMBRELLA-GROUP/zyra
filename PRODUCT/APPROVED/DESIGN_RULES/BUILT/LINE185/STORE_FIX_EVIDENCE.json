@@ -1,0 +1,29 @@
+{
+  "oa": "OA-ZYRA-422",
+  "source_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "scope": "Store helper text measured with the actual inherited button style. Both original375x667 captures inspected independently.",
+  "result": "Scoped PASS: all3 offer tiles, labels, disclosure and footer controls fit; natural wrapping retained.",
+  "capture_context": "Existing visual test ensures the preview row is visible before capturing. The normal title is partially above the viewport; cap title and most of the balance ring are above it. This is a recorded scroll position, not clipped card text.",
+  "tests": "All14 pages at6 existing/added width-scale combinations pass strict render and contrast checks. Two375 normal/cap capture cases also passed.",
+  "review_file": "checks/STORE_FIX_VISUAL_REVIEW.json",
+  "images": [
+    {
+      "path": "store_fix/375_normal.png",
+      "sha256": "153f571ad4ba9a4d04cadb10a20638357bb0d715c0f78575ed5759e519e1eeeb",
+      "dimensions": [
+        1125,
+        2001
+      ],
+      "metadata_text_chunks": 0
+    },
+    {
+      "path": "store_fix/375_cap.png",
+      "sha256": "8a9a7c59cdf617a8b1b70c076bfa4c7bc1a3648cf7ef0f6cacafa8c4a5d03c0d",
+      "dimensions": [
+        1125,
+        2001
+      ],
+      "metadata_text_chunks": 0
+    }
+  ]
+}

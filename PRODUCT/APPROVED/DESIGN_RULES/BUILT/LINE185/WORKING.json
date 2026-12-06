@@ -1,6 +1,6 @@
 {
   "taken_at": "2026-12-01T22:11:56.928268+00:00",
-  "head": "6112b675749841cdd8086c6ed3a6403be60515a7",
+  "head": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
   "masters": [
     {
       "path": "PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr01_sheet__privacy_data.png",
@@ -251,15 +251,14 @@
   "source_owner_since": "2026-12-01T22:11:56.928268+00:00",
   "line": 185,
   "oa": "OA-ZYRA-422",
-  "status": "QUESTION \u2014 candidate parked; active baseline restored",
+  "status": "BUILT",
   "max_hours": 6,
-  "full_gate_failures": 0,
+  "full_gate_failures": 1,
   "questions": [
-    257,
-    260
+    257
   ],
-  "phase": "Source released; final evidence commit/publication coordination",
-  "updated_at": "2026-12-02T01:11:06.484292+00:00",
+  "phase": "handover complete; final evidence publication",
+  "updated_at": "2026-12-02T03:03:53.290332+00:00",
   "source_owner_active": false,
   "source_released": true,
   "latest_completed_runs": [
@@ -292,13 +291,14 @@
     }
   ],
   "held_design_items": [
-    "Q257(5)",
-    "Q260"
+    "Q257(5) \u2014 retain existing two actions per updated brief"
   ],
   "commits": [
-    "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96"
+    "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
+    "b399f9f956c1cb0271e45744969d3a373f33476e",
+    "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+    "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a"
   ],
-  "source_released_at": "2026-12-02T01:11:06.484292+00:00",
   "parked_candidate": "SOURCE/build/held/LINE185/PARK_MANIFEST.json",
   "active_source_base": "6112b675749841cdd8086c6ed3a6403be60515a7",
   "archive_ci": {
@@ -310,5 +310,67 @@
     "commit": "6112b675749841cdd8086c6ed3a6403be60515a7",
     "run": 46756582900,
     "required_shards": "3PASS"
+  },
+  "resume": {
+    "timestamp": "2026-12-02T01:58:32.131481+00:00",
+    "resume_head": "b399f9f956c1cb0271e45744969d3a373f33476e",
+    "origin_main": "275a7a041905e4b4e4b9003c86a91036e2075156",
+    "held_candidate_targets_206_exact": true,
+    "T02_T03_target_overlap": 0,
+    "authorization": "Q260 answered 2Dec01:31; queue185 WAITING, design-first priority; Q257(5) explicitly retains both existing actions."
+  },
+  "answers_applied": [
+    "Q255",
+    "Q256",
+    "Q257(1)-(4)",
+    "Q259",
+    "Q260"
+  ],
+  "current_local_verification": "Protected analyzer clean;23 repair files411PASS,29 capture checksPASS,9 exact Mac/manifest checksPASS.",
+  "park_source_released_at": "2026-12-02T01:11:06.484292+00:00",
+  "source_released_at": "2026-12-02T03:03:53.290332+00:00",
+  "current_required_ci": {
+    "observed_at_utc": "2026-12-02T03:04:56.582342+00:00",
+    "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run_id": 46796954074,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+    "workflow_status": "completed",
+    "workflow_conclusion": "success",
+    "required_jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "required_all_passed": true,
+    "required_all_completed": true,
+    "required_failures": [],
+    "previous_failed_full_required_runs": 1,
+    "failed_full_required_runs_including_this": 1,
+    "report_only_job_status_counts": {
+      "completed:success": 20
+    },
+    "report_only_failures": [],
+    "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
   }
 }

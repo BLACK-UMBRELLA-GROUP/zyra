@@ -28,9 +28,10 @@ Names are shown exactly as typed: no automatic cutting of "middle" words (compou
 |---|---|
 | First name | **30** characters |
 | Surname | **40** characters |
-The field counter shows when 5 characters are left. Existing members with longer names keep them; the display rules above keep their cards clean. Server check: QUESTIONS 135 (Fable).
+The field counter shows when 5 characters are left. **Correction 1 (2 Dec 2026, QUESTIONS 263):** on the sign-up **Your name** step (both roles) the count shows from 0 ("0/30", gold at the limit): SIGN_UP spec §3.4, that page's own and later LOCK (LOCK 34, 18 Nov), masters s06, s07 and dr21. The 5-left counter is for any other name field. Existing members with longer names keep them; the display rules above keep their cards clean. Server check: QUESTIONS 135 (Fable).
 
 ## Change log
 | Date | Version | Change |
 |---|---|---|
 | 2026-11-12 | V1 | LOCKed by the Founder (`LOCK_RECORD.md`, LOCK 33) |
+| 2026-12-02 | V1 | Correction 1 (QUESTIONS 263): the sign-up Your name step follows SIGN_UP §3.4, count from 0. No design change |

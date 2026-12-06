@@ -17,3 +17,4 @@ owner: ZYRA chat
 | 2026-11-11 20:33 | Filters choice A (LOCK 10 V8) | **LOCK 25 V2**: table row Filters "Age and location · All filters" |
 | 2026-11-11 22:02 | Silent profile video LOCK 29 | **LOCK 25 V3**: Seeker One row "Profile video" |
 | 2026-11-12 16:05 | "seeker one and guardian one free trial should both be 14 days" | **LOCK 25 V4**: Guardian One "14 days free to start". QUESTIONS 118, queue line 93 |
+| 2026-12-01 | Founder (BLACK UMBRELLA GROUP Claude chat, clickable, after the ZYRA deep review): "Yes, new versions (Recommended)" - fold the spec corrections into clean versions | **Spec V5** (`RECORD/UPGRADE_PAGES_SPEC_CURRENT_VERSION_V5.md`): the corrections of 24 Nov (LOCK 48) and the LOCK 38 wording of 22 Nov are written into the body and the sentences they overruled are removed. No change of meaning, no new design, masters unchanged. V4 is in `ARCHIVE/UPGRADE_PAGES_SPEC_2026-12-01_V4.md` |

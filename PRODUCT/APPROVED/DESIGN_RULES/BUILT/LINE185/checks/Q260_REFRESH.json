@@ -1,0 +1,49 @@
+{
+  "oa": "OA-ZYRA-422",
+  "line": 185,
+  "status": "REFRESHED_AND_EXACT_MAC_TESTS_PASS",
+  "decision_at": "2026-12-02T02:04:29.795734+00:00",
+  "authority": "Founder LOCK52; DESIGN_RULES V3 section14; Q260 answered 2Dec01:31; current brief Masters",
+  "comparison": "430x932@1x scale1; current approved golden as Q214 base",
+  "allowed": "Section4b named colours/surfaces/edge/shadow; section4 side20/padding16; section3 Helper13 and Label11; resulting position moves within3px",
+  "root_review": "RawRGBA measurements and source-rule mapping checked: avatars/name byte-identical; words/row order/icons/chevrons/two cards retained; all position moves within3px. Font width changes recorded separately. No other movement identified.",
+  "review_file": "Q260_INDEPENDENT_REVIEW.json",
+  "review_sha256": "30404315f1b1894dcede8e931ab4fc39fd45b7c19544b6968910f8fd96f9a090",
+  "targets": [
+    {
+      "id": "g11_seeker__adam_main",
+      "path": "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+      "before_sha256": "e1a59daed7da48adb6b08c250f6bf656f736a9196a44b19aaf3e7456bedd4118",
+      "after_sha256": "6b3e368d3f5e1d4f698165271a945ec60cfe07e8c315a51a7025b01ed6b45172",
+      "before_bytes": 94957,
+      "after_bytes": 87170
+    },
+    {
+      "id": "g12_seeker__yusuf_additional",
+      "path": "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png",
+      "before_sha256": "3e7428f7f5e9e10fb7cc5e8d10239fb82e9a152a348ce743b888bdd125e7c5b8",
+      "after_sha256": "be9f54b2e22f051a3baf051ddc83c23f956ce765ee2cd1c54870dc34fa697e9b",
+      "before_bytes": 93596,
+      "after_bytes": 85579
+    }
+  ],
+  "test_policy": "Q159 exact Mac checks, thresholds, skips and every assertion unchanged.",
+  "Q257_5": "Both original Basic Requests actions retained pending Founder.",
+  "refreshed_at": "2026-12-02T02:08:30.838089+00:00",
+  "updated_paths": [
+    "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+    "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png",
+    "SOURCE/test/visual/approved/manifest.json",
+    "SYSTEM/tools/ui_gate/BASELINES/manifest.json"
+  ],
+  "changed_golden_paths": [
+    "SOURCE/test/visual/approved/queue75/g11_seeker__adam_main.png",
+    "SOURCE/test/visual/approved/queue75/g12_seeker__yusuf_additional.png"
+  ],
+  "regression_test_file_unchanged": true,
+  "source_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "verification_log": "CI_REPAIR_exactMac9.log",
+  "verification_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "repair_golden_change": "None: same2 approved PNGs and recorded hashes as5ca4e8eb.",
+  "refresh_origin_commit": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c"
+}

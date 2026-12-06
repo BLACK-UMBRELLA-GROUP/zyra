@@ -1,0 +1,51 @@
+{
+  "oa": "OA-ZYRA-422",
+  "checked_at": "2026-12-02T02:15:49.288429+00:00",
+  "scope": "Changed/new evidence only; allPNG bytes unchanged from independently reviewed and previously scanned evidence.",
+  "files": 30,
+  "fable_exit": 1,
+  "hits": [
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 1846,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2044,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2045,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2046,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2047,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2048,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2741,
+      "kind": "money"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/checks/RESUME_FOCUSED341.log",
+      "line": 2742,
+      "kind": "money"
+    }
+  ],
+  "classification": "Generated protected test logs retain existing public test names/app-copy references. Existing SHA/provenance records and test-expression mentions are technical metadata. No business or private document introduced.",
+  "unresolved": []
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "review_id": "RESUME_MERGE_AUDIT_LINE185_OA_ZYRA_422",
+  "reviewed_at_utc": "2026-12-02T02:01:28.553246+00:00",
+  "result": "NO_LOST_T02_T03_CHANGES_OR_CANDIDATE_DEVIATION; BOUNDED_TEST_SELECTION_FOLLOWUP_REQUIRED",
+  "mode": "Read-only SOURCE audit; only ignored review JSON written; no Flutter or git mutation.",
+  "authority": {
+    "question_260": "ANSWERED 2Dec2026 01:31UK; currentapprovedgolden is comparisonbase; only named\u00a7\u00a73/4/4bchanges andcausedrow/cardmoveswithin3px mayberefreshed afterpairedrecord; exactMacchecks/cases/skips/thresholds unchanged.",
+    "brief_masters": "Current line185 brief Masters repeats Q260/Q214 procedure; no newfeaturemaster needed.",
+    "basic_ending": "Q257(5)stillOPEN; retainbothoriginalBasicmainactions+Notnow.",
+    "scope_exclusion": "No line186 removal ofCircle orpart2layout; no phone/server/package/native action."
+  },
+  "provenance": {
+    "current_HEAD": "b399f9f956c1cb0271e45744969d3a373f33476e",
+    "T02_source_commit": "920028f9",
+    "T03_source_commit": "6345374f",
+    "park_base": "6112b675",
+    "park_manifest": "SOURCE/build/held/LINE185/PARK_MANIFEST.json",
+    "park_targets": 206,
+    "current_matches_held_candidate": true,
+    "candidate_hash_deviations": [],
+    "HEAD_paths_changed_since_recorded_base_in_candidate_overlap": [],
+    "candidate_patch_hash_matches": true,
+    "qualification": "Contentidentity establisheswhat ispresent, notwho restoredit. Parent coordinatesexclusiveSOURCEownership."
+  },
+  "T02_T03_preservation": {
+    "changed_commit_test_paths": [
+      {
+        "path": "test/browse_more_actions_haptics_old_app_test.dart",
+        "commit": "920028f9",
+        "byte_identical_to_HEAD": true,
+        "HEAD_case_declarations": 3,
+        "current_case_declarations": 3,
+        "in_saved_342": false,
+        "sha256": "62134d428cda59e5f8fd7a332dcdca8be201ccb8b3e0a3379be63692c81f4d7e"
+      },
+      {
+        "path": "test/browse_more_actions_haptics_test.dart",
+        "commit": "920028f9",
+        "byte_identical_to_HEAD": true,
+        "HEAD_case_declarations": 2,
+        "current_case_declarations": 2,
+        "in_saved_342": false,
+        "sha256": "175e5217f401f7800baaf2a475865553ce506a1c448ad7648e53960f9e6380a4"
+      },
+      {
+        "path": "test/compatibility_product_consolidation_old_app_test.dart",
+        "commit": "920028f9",
+        "byte_identical_to_HEAD": true,
+        "HEAD_case_declarations": 2,
+        "current_case_declarations": 2,
+        "in_saved_342": false,
+        "sha256": "083b3cd81e31f673ca39d1a34ee306c04c655d676a4987e943a3359b10180616"
+      },
+      {
+        "path": "test/compatibility_product_consolidation_test.dart",
+        "commit": "920028f9",
+        "byte_identical_to_HEAD": true,
+        "HEAD_case_declarations": 3,
+        "current_case_declarations": 3,
+        "in_saved_342": false,
+        "sha256": "84503c913fd98ac8eb2ae79ff3f080ab115758aa0426a2b22346fc8dd2daae9b"
+      },
+      {
+        "path": "test/connections_design_defaults_old_app_test.dart",
+        "commit": "920028f9",
+        "byte_identical_to_HEAD": true,
+        "HEAD_case_declarations": 20,
+        "current_case_declarations": 20,
+        "in_saved_342": false,
+        "sha256": "f51f5b6d0ce727919c2b70354d679b42d02dc0e2c4442787e43b68cb3c359ecd"
+      },
+      {
+        "path": "test/connections_design_defaults_test.dart",
+        "commit": "920028f9",
+        "byte_identical_to_HEAD": true,
+        "HEAD_case_declarations": 3,
+        "current_case_declarations": 3,
+        "in_saved_342": true,
+        "sha256": "ae2a85ec4e4dce5ebf4e310790e94c1fb5a3ade3cefc92b1954db9d5de7c9a0b"
+      },
+      {
+        "path": "test/deferred_onboarding_preview_safety_old_app_test.dart",
+        "commit": "920028f9",
+        "byte_identical_to_HEAD": true,
+        "HEAD_case_declarations": 4,
+        "current_case_declarations": 4,
+        "in_saved_342": false,
+        "sha256": "208349972e436fb04a752f7a3220561fa75b764ab6b26b81ec4abaa3d1d77cd5"
+      },
+      {
+        "path": "test/deferred_onboarding_preview_safety_test.dart",
+        "commit": "920028f9",
+        "byte_identical_to_HEAD": true,
+        "HEAD_case_declarations": 3,
+        "current_case_declarations": 3,
+        "in_saved_342": true,
+        "sha256": "584e1cc2b184aedb059313ab0c058e052d3d55d0e0956fc8f6888c40392c003a"
+      },
+      {
+        "path": "test/dev_settings_design_old_app_test.dart",
+        "commit": "6345374f",
+        "byte_identical_to_HEAD": true,
+        "HEAD_case_declarations": 3,
+        "current_case_declarations": 3,
+        "in_saved_342": false,
+        "sha256": "8b0ab997b3002b4672209bd1693c84c33f1c1ec23f174c7304e23d6a66a16b35"
+      },
+      {
+        "path": "test/dev_settings_design_test.dart",
+        "commit": "6345374f",
+        "byte_identical_to_HEAD": true,
+        "HEAD_case_declarations": 1,
+        "current_case_declarations": 1,
+        "in_saved_342": false,
+        "sha256": "dc377231f18cafde394247a2aebf02db6a54eb0a1f2547a82890c69554ee70bc"
+      }
+    ],
+    "all_10_changed_paths_identical_HEAD": true,
+    "changed_paths_case_declarations": {
+      "HEAD": 44,
+      "current": 44
+    },
+    "all_originals_and_siblings_paths": 21,
+    "all_21_paths_identical_HEAD": true,
+    "full_slice_case_declarations": {
+      "before_T02_cases": 168,
+      "HEAD_cases": 168,
+      "current_cases": 168
+    },
+    "candidate_overlap": [],
+    "case_name_assertion_import_helper_lifetime_preservation": "ByteidentitytoHEAD preservesnames/assertions/imports/helpers/guards exactly, includingallnewold_appsiblings. No SourcecodewaschangedbyT02/T03.",
+    "proof": "build/line185/RESUME_MERGE_AUDIT_TEST_PROOF.json"
+  },
+  "actionable_findings": [
+    {
+      "id": "OA-ZYRA-422/resume-selection",
+      "severity": "verification_scope",
+      "detail": "Saved342selection predatestestseparation. Itstillrunskeptconnections/deferredfilesbutomitsnewold_appsiblingsthatnowhold20+4previouslyselecteddeclarations. ItalsoomitsotherT02/T03changedfiles, includingrealsharedconfirmandplannedSettingsconsumers.",
+      "required_extra_selection": [
+        "test/browse_more_actions_haptics_old_app_test.dart",
+        "test/browse_more_actions_haptics_test.dart",
+        "test/compatibility_product_consolidation_old_app_test.dart",
+        "test/compatibility_product_consolidation_test.dart",
+        "test/connections_design_defaults_old_app_test.dart",
+        "test/deferred_onboarding_preview_safety_old_app_test.dart",
+        "test/dev_settings_design_old_app_test.dart",
+        "test/dev_settings_design_test.dart"
+      ],
+      "required_extra_files": 8,
+      "required_extra_case_declarations": 38,
+      "preserve": "Runexistingfilesunchanged; no skip/assertion/geometry/threshold editsinferred.",
+      "parent_status": "Rootrunning341excludingregressionandwillrun8omittedsplitfilesafterward."
+    }
+  ],
+  "stale_evidence": [
+    {
+      "path": "SOURCE/README.md",
+      "detail": "Parked/restored6112statusandQ260openwordingis historical andnolongercurrentafterresume; refreshhandovertextafteractualverification."
+    },
+    {
+      "path": "SOURCE/build/held/LINE185/PARK_MANIFEST.json",
+      "detail": "Keepimmutablehistoricalparkrecord, includingQ260thenOPENand0goldensrefreshed; appendresumeevidenceinstead ofrewritingprovenance."
+    },
+    {
+      "path": "SOURCE/build/line185/FINAL_FOCUSED_TESTS.json",
+      "detail": "Saved342filelistmustbesupplementedwith8splitfilesforcurrentHEADcoverage."
+    }
+  ],
+  "semantic_review": "No additional staleassertion, endpoint, authority orlifetime defect found in thepreservedT02/T03cases; sharedstylechangesmaystillproduce runtimefailures andtheboundedrerun decides. Do not preemptivelyrewriteoldercases.",
+  "golden_review": "No PNG/hashchangesinthisaudit. Q260authorizesonlythetwopairsafterstrictcomparisonconditions; oldreferencePNGanditshashmuststaypaired, exactMactestsretained.",
+  "ownership": "ParentreservedSOURCEforthisoriginal185chat; reviewerandchildmade noSOURCEwrites duringaudit."
+}

@@ -1,158 +1,507 @@
 {
-  "schema_version": 1,
-  "review_id": "HANDOVER_REVIEW_LINE185_OA_ZYRA_422",
+  "schema_version": 3,
+  "review_id": "HANDOVER_REVIEW_LINE185_REPAIRED_SOURCE_OA_ZYRA_422",
+  "reviewed_at_utc": "2026-12-02T02:52:17.883022+00:00",
+  "result": "BOUNDED_METADATA_QA_PASS_REQUIRED_REPAIRED_SOURCE_CI_PENDING",
+  "reviewer": "confirm_endpoint_audit independent review",
   "oa": "OA-ZYRA-422",
-  "queue_line": 185,
-  "reviewed_at_utc": "2026-12-02T01:16:51.190129+00:00",
-  "reviewer": "confirm_endpoint_audit",
-  "scope": "Read-only documentation and archived evidence. Current app Source was not inspected or changed; no Flutter or Git writes. This file is the only review write.",
-  "result": "PASS \u2014 handover evidence scope; candidate remains QUESTION/inactive under Q260 and Q257(5)",
-  "release_state": {
-    "candidate_status": "parked, not activated or hosted-CI-approved",
-    "active_base_recorded": "6112b675749841cdd8086c6ed3a6403be60515a7",
-    "held_commit": "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
-    "held_commit_local_tree_verified": true,
-    "held_commit_archive_files": 7,
-    "push_status": "Reported pushed by root; no independent remote query in this review.",
-    "current_owner_boundary": "Source released; no assertions about any changes by the next owner."
-  },
-  "candidate_preservation": {
-    "target_rows": 206,
-    "source_targets": 205,
-    "lib_targets": 105,
-    "test_support_targets": 100,
-    "readme_targets": 1,
-    "tracked_patch_targets": 202,
-    "separately_held_new_files": 4,
-    "park_vs_source_files_path_sets_and_base_candidate_hashes": "PASS",
-    "as_built_candidate_targets_vs_park": "PASS",
-    "patch_sha256": "d24bca6d607a7d1e4762140837be02c27f6c8708f14c19405a2a3d22aac9d534",
-    "patch_sha256_vs_park": "PASS",
-    "patch_unique_headers_vs_tracked_park_rows": "PASS",
-    "held_new_file_hashes_vs_park": "PASS",
-    "candidate_final_source_hash_snapshot_vs_park_205": "PASS",
-    "lost_work_findings": []
-  },
-  "code_size_review": {
-    "archive_reconstruction": "Deltas computed from archived patch additions/removals plus the four held new files; blueprint classification includes widgets/zyra_focus_dashboard.dart as developer/planned preview.",
-    "candidate_minus_before_lines": {
-      "all_app": 45,
-      "developer_preview": -209,
-      "planned_preview": -88,
-      "tests": 2239
-    },
-    "document_deltas_vs_archive": "PASS",
-    "before_table_vs_active_after_park_table": "IDENTICAL"
-  },
-  "validation_claim_review": {
-    "candidate_mac_goldens": "FAIL remains explicit: two exact g11/g12 mismatches; not waived or refreshed.",
-    "candidate_focused": "AS_BUILT records5030PASS/239existingSKIP/2FAIL, then a named final6PASS/2FAIL role-spacing selection.",
-    "restored_baseline": "AS_BUILT and held PUBLIC_CHECKS record protected analyzer clean and all original8 Mac cases passing after restoration. Reviewer did not rerun tests.",
-    "hosted_ci": "AS_BUILT explicitly says candidate NOT RUN; any archive-commit CI verifies restored baseline and cannot approve the inactive candidate.",
-    "active_change": "AS_BUILT livefalse, source_files empty, active_app_change none; all candidate targets remain separately named.",
-    "approval": "No new Founder, designer or Fable sign-off is claimed."
-  },
-  "findings": [
-    {
-      "id": "HR185-01",
-      "severity": "P2",
-      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/BUILD.json",
-      "status": "RESOLVED",
-      "finding": "Required capture/build provenance file is absent. INPUT_MANIFEST and CAPTURE_MANIFEST do not supply the required commit SHA, Flutter version, build mode and timestamp together.",
-      "required_action": "Add a text BUILD.json identifying the baseline commit and parked candidate patch/commit, exact Flutter version, widget-test/debug capture mode and timestamp; distinguish candidate captures from restored-baseline validation.",
-      "authority": "Standing global core rule8 requires screenshots, JSON and a text BUILD.json with commit SHA, Flutter version, build mode and timestamp.",
-      "resolved_at_utc": "2026-12-02T01:46:47.120779+00:00",
-      "resolution": "BUILD.json now records archive/base commits, pinned Flutter3.44.2, widget-test raster mode, capture timestamp/command/viewport and explicit205-record snapshot file with verified SHA256 over its UTF-8 file bytes. Its separately defined logical digest also reproduces. Candidate captures before parking are explicitly distinguished from inactive candidate and restored baseline."
-    },
-    {
-      "id": "HR185-02",
-      "severity": "P3",
-      "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/AS_BUILT.json",
-      "field": "live_files",
-      "status": "RESOLVED",
-      "finding": "The six-entry archive inventory omits SOURCE/build/held/LINE185/PUBLIC_CHECKS.json, although the held commit contains seven files including this proof. The proof exists; no work is lost.",
-      "required_action": "Include the held PUBLIC_CHECKS.json in live_files, or explicitly label the list as excluding proof metadata.",
-      "resolved_at_utc": "2026-12-02T01:46:47.120779+00:00",
-      "resolution": "AS_BUILT.live_files now includes all seven held-commit paths, including PUBLIC_CHECKS.json."
-    }
-  ],
-  "final_recheck_at_utc": "2026-12-02T01:46:47.120779+00:00",
+  "source_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+  "scope": "Read-only committed-blob hashes, saved verification evidence and current handover documents. Only this HANDOVER_REVIEW.json written; no Source edits, Flutter, golden refresh or Git mutations by this reviewer.",
+  "findings": [],
   "open_review_findings": 0,
-  "final_recheck": {
-    "BUILD_snapshot_file": "checks/CANDIDATE_FINAL_SOURCE_HASHES.json",
-    "BUILD_snapshot_sha256": "4363561f9c7e9d5a85972c409b5588823ddbf3adef313beb9cdddfecc1dac96a",
-    "BUILD_digest_encoding": "SHA256 of the exact UTF-8 bytes of candidate_source_snapshot_file; public record-array encoding retains all205before/afterpath/digestpairs.",
-    "BUILD_logical_digest_reproduced": true,
-    "all_205_snapshot_records_match_park": true,
-    "eight_reencoded_false_positive_values_match_park": true,
-    "task_note_bytes": 3801,
-    "task_note_case_counts_match_preservation_proof": {
-      "HEAD": {
-        "case_declarations": 1027,
-        "skip_arguments": 1,
-        "golden_calls": 7
+  "required_gate_pending": {
+    "gate": "Exact repaired source selector plus required Flutter shards 0/1/2",
+    "snapshot": {
+      "observed_at_utc": "2026-12-02T02:43:51.228623+00:00",
+      "headSha": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+      "run_id": 46796954074,
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/46796954074",
+      "workflow_status": "queued",
+      "workflow_conclusion": "",
+      "required_jobs": [
+        {
+          "name": "Select Flutter tests",
+          "id": 143173316950,
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Flutter checks (shard 0)",
+          "id": 143173616819,
+          "status": "in_progress",
+          "conclusion": ""
+        },
+        {
+          "name": "Flutter checks (shard 1)",
+          "id": 143173616834,
+          "status": "queued",
+          "conclusion": ""
+        },
+        {
+          "name": "Flutter checks (shard 2)",
+          "id": 143173616895,
+          "status": "queued",
+          "conclusion": ""
+        }
+      ],
+      "required_all_passed": false,
+      "required_all_completed": false,
+      "required_failures": [],
+      "previous_failed_full_required_runs": 1,
+      "failed_full_required_runs_including_this": 1,
+      "report_only_job_status_counts": {
+        "in_progress": 19
       },
-      "candidate": {
-        "case_declarations": 1052,
-        "skip_arguments": 1,
-        "golden_calls": 7
+      "report_only_failures": [],
+      "qualification": "Required gates are exactly selector plusFluttershards0/1/2. Full text audit and strict union remainreport-only."
+    },
+    "qualification": "Selector PASS; required shards are not yet recorded PASS. Root finalizes CI, release, queue and task note after the gate. No hosted PASS, completed handover, Fable review or Founder approval is inferred."
+  },
+  "verified": {
+    "source_inventory": {
+      "owned_paths": 219,
+      "dart_source_targets": 214,
+      "lib": 105,
+      "test_support": 109,
+      "extra_paths": "README, two approved PNGs and two recorded hash manifests.",
+      "all_219_active_sha256_match_committed_E": true,
+      "all_205_capture_source_sha256_match_committed_E": true,
+      "restored_legacy_nav_byte_identical_to_initial_6112": true
+    },
+    "Q260_refresh": {
+      "source_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+      "refresh_origin_commit": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+      "verification_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+      "approved_pngs_refreshed": 2,
+      "tracked_pngs": 157,
+      "unchanged_pngs": 155,
+      "all_157_active_golden_hashes_match_committed_E": true,
+      "both_manifest_blobs_unchanged_from_authorized_refresh_C": true,
+      "runtime_and_governed_baseline_arrays_identical": true,
+      "regression_test_file_byte_identical_to_b399": true,
+      "thresholds_skips_assertions_unchanged": true,
+      "governing_reference_and_historical_rows_preserved": true,
+      "new_approved_goldens_in_repair": 0
+    },
+    "case_preservation": {
+      "scope": "All 109 touched test/support paths compared independently from committed b399 to E.",
+      "case_declarations": {
+        "before": 1088,
+        "after": 1113
+      },
+      "skip_arguments": {
+        "before": 1,
+        "after": 1
+      },
+      "golden_calls": {
+        "before": 7,
+        "after": 7
+      },
+      "removed_case_paths": [],
+      "new_skip_paths": [],
+      "saved_proof_matches_independent_counts": true,
+      "store_generated_variants": {
+        "before": 4,
+        "after": 6,
+        "added": "Exact 23/17 scaler at both existing widths; original variants and assertions retained."
       }
     },
-    "candidate_mac_golden_result": "6 PASS / 2 FAIL, not waived",
-    "restored_mac_result": "8 PASS; owner-run saved verification, not rerun by reviewer",
-    "base_ci": "46756582900 selector and all three required Flutter shards passed",
-    "archive_ci": "46785012583 canceled after selector passed; canceled shards are not PASS",
-    "candidate_ci": "NOT RUN; no active/green candidate claim",
-    "current_app_source_inspected": false,
-    "source_or_git_writes": false,
-    "Flutter_runs": false,
-    "reviewer_scope": "Bounded existing documents, parked archive and evidence only; no Fable design sign-off or Founder approval."
+    "T02_T03": {
+      "ten_changed_paths_byte_identical_to_b399_in_E": true,
+      "ten_path_declarations": 44,
+      "broader_21_path_slice_declarations": "168\u2192168, retained resume audit.",
+      "eight_omitted_files_added_to_recorded_rerun": true,
+      "lost_cases_imports_helpers_lifecycle_or_endpoints_found": false
+    },
+    "local_validation": {
+      "protected_analyzer": "clean per saved owner-run evidence",
+      "repair_files": 23,
+      "repair_passed": 411,
+      "repair_failed": 0,
+      "capture_checks_passed": 29,
+      "exact_Mac_and_manifest_checks_passed": 9,
+      "qualification": "Saved logs inspected; no tests rerun by reviewer. Initial 350-file 5046 PASS / 239 existing SKIP / 0 FAIL predates the first full hosted run. Required initial source C failed 13 cases in one full run; these repairs pass locally. Reruns overlap and are not summed."
+    },
+    "initial_hosted_failure": {
+      "headSha": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+      "run_id": 46792888423,
+      "required_result": "FAILURE",
+      "required_run_failure_count": 1,
+      "selector": "PASS",
+      "shards": [
+        {
+          "shard": 0,
+          "passed": 2840,
+          "existing_skips": 34,
+          "failed": 5,
+          "evidence": "build/line185/ACTIVATION_CI_REQUIRED_SHARD0_FAILURES.json"
+        },
+        {
+          "shard": 1,
+          "passed": 2783,
+          "existing_skips": 134,
+          "failed": 5,
+          "evidence": "build/line185/ACTIVATION_CI_REQUIRED_SHARD1_FAILURES.json"
+        },
+        {
+          "shard": 2,
+          "passed": 2702,
+          "existing_skips": 83,
+          "failed": 3,
+          "evidence": "build/line185/ACTIVATION_CI_REQUIRED_SHARD2_FAILURES.json"
+        }
+      ],
+      "totals": {
+        "passed": 8325,
+        "existing_skips": 251,
+        "failed": 13
+      },
+      "report_only_audit": "No failureobservedat02:30:55UTC snapshot; workflowmaystillrun. Do notconflateitwithrequired13failurecases.",
+      "monitoring_stopped_at_parent_instruction": true,
+      "no_run_mutations": true
+    },
+    "captures": {
+      "normal_and_capped_screens": 26,
+      "comparisons": 13,
+      "all_39_public_and_fresh_PNG_hashes_match_reviewed_bytes": true,
+      "source_paths_bound_to_E": 205,
+      "capture_checks_passed": 29,
+      "full_pixel_MATCH_or_design_approval_claimed": false,
+      "qualification": "All 13 master/build comparisons remain pixel DIFFERENT with scoped documented native/context/job differences."
+    },
+    "store_review": {
+      "public_frames": [
+        {
+          "path": "store_fix/375_normal.png",
+          "sha256": "20f2df49ca7b6b1bcd8ee6774d8dfabdea694d642f2916bf5f84bbac0a799acd"
+        },
+        {
+          "path": "store_fix/375_cap.png",
+          "sha256": "8a9a7c59cdf617a8b1b70c076bfa4c7bc1a3648cf7ef0f6cacafa8c4a5d03c0d"
+        }
+      ],
+      "both_frame_hashes_match_saved_captures": true,
+      "scope": "375\u00d7667, normal/exact-cap, page1 scrolled tile/footer review; full14-page checks retained. Frames are not an unscrolled full-top layout MATCH."
+    },
+    "build_provenance": {
+      "active_snapshot_paths": 219,
+      "active_snapshot_file_bytes_SHA256_matches_BUILD": true,
+      "capture_manifest_file_bytes_SHA256_matches_BUILD": true,
+      "flutter_version": "3.44.2 stable (pinned protected driver)",
+      "mode": "Flutter widget-test raster, offline Founder preview; no native app build.",
+      "historical_candidate_205_snapshot_clearly_pre_repair": true,
+      "historical_snapshot_claims_same_bytes_as_active": false
+    },
+    "code_size": {
+      "independently_reconstructed_b399_to_E_delta_lines": {
+        "all_app": 73,
+        "developer_preview": -181,
+        "planned_preview": -60,
+        "tests": 2292
+      },
+      "matches_final_after_repair_table": true
+    },
+    "task_note": {
+      "bytes": 3645,
+      "under4KiB": true,
+      "source_E_local_results_and_required_CI_pending_consistent": true,
+      "first_hosted_13_failures_disclosed": true,
+      "Q257_5_both_original_Basic_actions_retained": true,
+      "Fable_review_pending_explicit": true
+    },
+    "current_vs_history": {
+      "current_docs_name_E_not_C_or_park_as_active": true,
+      "initial_C_failure_baseline_6112_and_park_bed_logs_are_historical": true,
+      "current_golden_refresh_count": 2,
+      "source_release_pending": true,
+      "live": false
+    },
+    "public_hash_encoding": {
+      "active_snapshot_capture_source_and_image_ledgers": "Explicit path/sha256 record arrays; no raw path-to-SHA code-name maps in reviewed active proof.",
+      "qualification": "Owner-run scan evidence only; reviewer did not rerun credential scanners."
+    }
   },
-  "validation_note": "Saved CI and test evidence reviewed; no new runtime or network check was performed. Source ownership is released and no current app source was inspected.",
-  "reviewed_inputs": [
+  "resolved_evidence_labels": [
     {
-      "path": "AS_BUILT.json",
-      "sha256": "42313d7327d8c0438b85b9d3bf91668758a542ab41ccf03491f421660b8c9fd9"
+      "path": "checks/FINAL_GOLDENS.json",
+      "resolution": "Current source_commit/verification_commit E, refresh_origin_commit C; 155 unchanged and two Q260 refreshes, historical original proof separately nested."
     },
     {
-      "path": "SOURCE_FILES.json",
-      "sha256": "27ffaa398656980a9b750c3c7f47af2ad936c9853334bb91bc157264f7427ed5"
-    },
-    {
-      "path": "CODE_SIZE.json",
-      "sha256": "74b43e80101c75621cd398bb184314e1d9582a88bf6dd9389c58d5bf55945215"
+      "path": "checks/Q260_REFRESH.json",
+      "resolution": "E verification and C refresh origin are explicit; repair refresh count zero."
     },
     {
       "path": "BUILD.json",
-      "sha256": "10f3aaafa1b3b443b9791ac6a9bbc44d17ad75c99cbc8b89c18bedd193958a50"
+      "resolution": "Active 219-path snapshot, source parent C, initial/resume bases and historical-only 205-path candidate snapshot are distinguished; differing Store/nav paths explicit."
+    }
+  ],
+  "remaining_design_items": [
+    "Q257(5) remains Founder-owned: both original Basic Requests full actions and quiet Not now retained.",
+    "Designer reconciliation of Grey master status/current-choice labels versus answered Gold remains documented; no arbitrary MATCH claim."
+  ],
+  "historical_pre_repair_review": {
+    "source_commit": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+    "reviewed_at_utc": "2026-12-02T02:19:22.756866+00:00",
+    "qualification": "Prior local PASS and pending gate snapshot only; subsequently required hosted C run failed 13 cases. Current repair E proof above supersedes its active status."
+  },
+  "historical_park_review": {
+    "schema_version": 1,
+    "review_id": "HANDOVER_REVIEW_LINE185_OA_ZYRA_422",
+    "oa": "OA-ZYRA-422",
+    "queue_line": 185,
+    "reviewed_at_utc": "2026-12-02T01:16:51.190129+00:00",
+    "reviewer": "confirm_endpoint_audit",
+    "scope": "Read-only documentation and archived evidence. Current app Source was not inspected or changed; no Flutter or Git writes. This file is the only review write.",
+    "result": "PASS \u2014 handover evidence scope; candidate remains QUESTION/inactive under Q260 and Q257(5)",
+    "release_state": {
+      "candidate_status": "parked, not activated or hosted-CI-approved",
+      "active_base_recorded": "6112b675749841cdd8086c6ed3a6403be60515a7",
+      "held_commit": "bedbe9c66479ed3cf0b0d903f57a634bf7ad0f96",
+      "held_commit_local_tree_verified": true,
+      "held_commit_archive_files": 7,
+      "push_status": "Reported pushed by root; no independent remote query in this review.",
+      "current_owner_boundary": "Source released; no assertions about any changes by the next owner."
+    },
+    "candidate_preservation": {
+      "target_rows": 206,
+      "source_targets": 205,
+      "lib_targets": 105,
+      "test_support_targets": 100,
+      "readme_targets": 1,
+      "tracked_patch_targets": 202,
+      "separately_held_new_files": 4,
+      "park_vs_source_files_path_sets_and_base_candidate_hashes": "PASS",
+      "as_built_candidate_targets_vs_park": "PASS",
+      "patch_sha256": "d24bca6d607a7d1e4762140837be02c27f6c8708f14c19405a2a3d22aac9d534",
+      "patch_sha256_vs_park": "PASS",
+      "patch_unique_headers_vs_tracked_park_rows": "PASS",
+      "held_new_file_hashes_vs_park": "PASS",
+      "candidate_final_source_hash_snapshot_vs_park_205": "PASS",
+      "lost_work_findings": []
+    },
+    "code_size_review": {
+      "archive_reconstruction": "Deltas computed from archived patch additions/removals plus the four held new files; blueprint classification includes widgets/zyra_focus_dashboard.dart as developer/planned preview.",
+      "candidate_minus_before_lines": {
+        "all_app": 45,
+        "developer_preview": -209,
+        "planned_preview": -88,
+        "tests": 2239
+      },
+      "document_deltas_vs_archive": "PASS",
+      "before_table_vs_active_after_park_table": "IDENTICAL"
+    },
+    "validation_claim_review": {
+      "candidate_mac_goldens": "FAIL remains explicit: two exact g11/g12 mismatches; not waived or refreshed.",
+      "candidate_focused": "AS_BUILT records5030PASS/239existingSKIP/2FAIL, then a named final6PASS/2FAIL role-spacing selection.",
+      "restored_baseline": "AS_BUILT and held PUBLIC_CHECKS record protected analyzer clean and all original8 Mac cases passing after restoration. Reviewer did not rerun tests.",
+      "hosted_ci": "AS_BUILT explicitly says candidate NOT RUN; any archive-commit CI verifies restored baseline and cannot approve the inactive candidate.",
+      "active_change": "AS_BUILT livefalse, source_files empty, active_app_change none; all candidate targets remain separately named.",
+      "approval": "No new Founder, designer or Fable sign-off is claimed."
+    },
+    "findings": [
+      {
+        "id": "HR185-01",
+        "severity": "P2",
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/BUILD.json",
+        "status": "RESOLVED",
+        "finding": "Required capture/build provenance file is absent. INPUT_MANIFEST and CAPTURE_MANIFEST do not supply the required commit SHA, Flutter version, build mode and timestamp together.",
+        "required_action": "Add a text BUILD.json identifying the baseline commit and parked candidate patch/commit, exact Flutter version, widget-test/debug capture mode and timestamp; distinguish candidate captures from restored-baseline validation.",
+        "authority": "Standing global core rule8 requires screenshots, JSON and a text BUILD.json with commit SHA, Flutter version, build mode and timestamp.",
+        "resolved_at_utc": "2026-12-02T01:46:47.120779+00:00",
+        "resolution": "BUILD.json now records archive/base commits, pinned Flutter3.44.2, widget-test raster mode, capture timestamp/command/viewport and explicit205-record snapshot file with verified SHA256 over its UTF-8 file bytes. Its separately defined logical digest also reproduces. Candidate captures before parking are explicitly distinguished from inactive candidate and restored baseline."
+      },
+      {
+        "id": "HR185-02",
+        "severity": "P3",
+        "path": "PRODUCT/APPROVED/DESIGN_RULES/BUILT/LINE185/AS_BUILT.json",
+        "field": "live_files",
+        "status": "RESOLVED",
+        "finding": "The six-entry archive inventory omits SOURCE/build/held/LINE185/PUBLIC_CHECKS.json, although the held commit contains seven files including this proof. The proof exists; no work is lost.",
+        "required_action": "Include the held PUBLIC_CHECKS.json in live_files, or explicitly label the list as excluding proof metadata.",
+        "resolved_at_utc": "2026-12-02T01:46:47.120779+00:00",
+        "resolution": "AS_BUILT.live_files now includes all seven held-commit paths, including PUBLIC_CHECKS.json."
+      }
+    ],
+    "final_recheck_at_utc": "2026-12-02T01:46:47.120779+00:00",
+    "open_review_findings": 0,
+    "final_recheck": {
+      "BUILD_snapshot_file": "checks/CANDIDATE_FINAL_SOURCE_HASHES.json",
+      "BUILD_snapshot_sha256": "4363561f9c7e9d5a85972c409b5588823ddbf3adef313beb9cdddfecc1dac96a",
+      "BUILD_digest_encoding": "SHA256 of the exact UTF-8 bytes of candidate_source_snapshot_file; public record-array encoding retains all205before/afterpath/digestpairs.",
+      "BUILD_logical_digest_reproduced": true,
+      "all_205_snapshot_records_match_park": true,
+      "eight_reencoded_false_positive_values_match_park": true,
+      "task_note_bytes": 3801,
+      "task_note_case_counts_match_preservation_proof": {
+        "HEAD": {
+          "case_declarations": 1027,
+          "skip_arguments": 1,
+          "golden_calls": 7
+        },
+        "candidate": {
+          "case_declarations": 1052,
+          "skip_arguments": 1,
+          "golden_calls": 7
+        }
+      },
+      "candidate_mac_golden_result": "6 PASS / 2 FAIL, not waived",
+      "restored_mac_result": "8 PASS; owner-run saved verification, not rerun by reviewer",
+      "base_ci": "46756582900 selector and all three required Flutter shards passed",
+      "archive_ci": "46785012583 canceled after selector passed; canceled shards are not PASS",
+      "candidate_ci": "NOT RUN; no active/green candidate claim",
+      "current_app_source_inspected": false,
+      "source_or_git_writes": false,
+      "Flutter_runs": false,
+      "reviewer_scope": "Bounded existing documents, parked archive and evidence only; no Fable design sign-off or Founder approval."
+    },
+    "validation_note": "Saved CI and test evidence reviewed; no new runtime or network check was performed. Source ownership is released and no current app source was inspected.",
+    "reviewed_inputs": [
+      {
+        "path": "AS_BUILT.json",
+        "sha256": "42313d7327d8c0438b85b9d3bf91668758a542ab41ccf03491f421660b8c9fd9"
+      },
+      {
+        "path": "SOURCE_FILES.json",
+        "sha256": "27ffaa398656980a9b750c3c7f47af2ad936c9853334bb91bc157264f7427ed5"
+      },
+      {
+        "path": "CODE_SIZE.json",
+        "sha256": "74b43e80101c75621cd398bb184314e1d9582a88bf6dd9389c58d5bf55945215"
+      },
+      {
+        "path": "BUILD.json",
+        "sha256": "10f3aaafa1b3b443b9791ac6a9bbc44d17ad75c99cbc8b89c18bedd193958a50"
+      },
+      {
+        "path": "TASK_NOTE_2026-12-01.md",
+        "sha256": "9445452f6647cca792524950b6b5bf558624bdb59b9a86367769e4b943e9b2cb"
+      },
+      {
+        "path": "CI.json",
+        "sha256": "14f3fb96c3a2f978f04dd8bb87bfa2c2c9ba3ccceb78672039d5ab29b84c9e19"
+      },
+      {
+        "path": "SECRET_SCAN_FORMAT_FIX.json",
+        "sha256": "7f6adcb5dac3ef790ee1539d47f790465c8e0e825b7bca9050271d088d3bfcb7"
+      },
+      {
+        "path": "FINAL_EVIDENCE_FENCE.json",
+        "sha256": "8ef9acb9b924c65b14189e94f7c80cc0d0778f472836cc8bfdb3e953f5527bad"
+      },
+      {
+        "path": "checks/CANDIDATE_FINAL_SOURCE_HASHES.json",
+        "sha256": "4363561f9c7e9d5a85972c409b5588823ddbf3adef313beb9cdddfecc1dac96a"
+      },
+      {
+        "path": "checks/CAPTURE_MANIFEST.json",
+        "sha256": "8847f510f8c2289ce9a9c3996bd28cf1fcba9cae75810bb851c0fce97c5a7eb0"
+      },
+      {
+        "path": "checks/FINAL_SPEC_TEST_CASE_PRESERVATION.json",
+        "sha256": "83d07125ddb1ef34dceaf54af7ed183f744db2be1aaa6ec6c620e32d7f9f0292"
+      }
+    ]
+  },
+  "reviewed_inputs": [
+    {
+      "path": "AS_BUILT.json",
+      "sha256": "1d0008082db5c5936b6560f02bfd917f9df1cd195c2df22115169074cc16de53"
     },
     {
-      "path": "TASK_NOTE_2026-12-01.md",
-      "sha256": "9445452f6647cca792524950b6b5bf558624bdb59b9a86367769e4b943e9b2cb"
+      "path": "SOURCE_FILES.json",
+      "sha256": "15019d64f723594725e4b915df343ec9143bf6145ab96f0704797c5bfed70555"
+    },
+    {
+      "path": "BUILD.json",
+      "sha256": "c9746bde559fa5f5916023d9ec97a9fa000e572811c7ebd04f772870431bb9ed"
+    },
+    {
+      "path": "CODE_SIZE.json",
+      "sha256": "adb21df19b1feb8977e0b6437b4e92e2903ac066fa5c35dd55e6623faef769a2"
     },
     {
       "path": "CI.json",
-      "sha256": "14f3fb96c3a2f978f04dd8bb87bfa2c2c9ba3ccceb78672039d5ab29b84c9e19"
+      "sha256": "ce1678628b58444b1d1331328b8b79f8f92d4daa57b189a24ccbf85d94961671"
     },
     {
-      "path": "SECRET_SCAN_FORMAT_FIX.json",
-      "sha256": "7f6adcb5dac3ef790ee1539d47f790465c8e0e825b7bca9050271d088d3bfcb7"
+      "path": "TASK_NOTE_2026-12-01.md",
+      "sha256": "8ab3d834aae10053d773c4a891496bd6283997672d6f3383105572846c63ab2e"
     },
     {
       "path": "FINAL_EVIDENCE_FENCE.json",
-      "sha256": "8ef9acb9b924c65b14189e94f7c80cc0d0778f472836cc8bfdb3e953f5527bad"
+      "sha256": "b1e41a43a6422a0ffea012d9f241312846ff1a830602650e06e3e685f8731e14"
     },
     {
-      "path": "checks/CANDIDATE_FINAL_SOURCE_HASHES.json",
-      "sha256": "4363561f9c7e9d5a85972c409b5588823ddbf3adef313beb9cdddfecc1dac96a"
+      "path": "checks/ACTIVE_SOURCE_HASHES.json",
+      "sha256": "4b9b6c10f24cd6f49628c1a62dafeac945bf0655eea58b35b772ff10e62d9b71"
     },
     {
       "path": "checks/CAPTURE_MANIFEST.json",
-      "sha256": "8847f510f8c2289ce9a9c3996bd28cf1fcba9cae75810bb851c0fce97c5a7eb0"
+      "sha256": "8d93fc444ae9d1e8fb69350a8139469c814690048b9b069f3bc14fe930e2efe7"
     },
     {
-      "path": "checks/FINAL_SPEC_TEST_CASE_PRESERVATION.json",
-      "sha256": "83d07125ddb1ef34dceaf54af7ed183f744db2be1aaa6ec6c620e32d7f9f0292"
+      "path": "checks/Q260_REFRESH.json",
+      "sha256": "4f250e326d3728b68924c6a1c25e9e804c4b05f6255d2f724606c203fa740324"
+    },
+    {
+      "path": "checks/FINAL_GOLDENS.json",
+      "sha256": "97fa023419ac2ec86bdb8cefacef8e15107e0895fd0b09d797e1c544eb95a697"
+    },
+    {
+      "path": "checks/CI_REPAIR_TEST_PRESERVATION.json",
+      "sha256": "dea6a06f94c96fdad221e43ebc651c4522dd937274e5ce712ea22cdd2921d070"
+    },
+    {
+      "path": "checks/RESUME_MERGE_AUDIT.json",
+      "sha256": "7192d719abfe297a33ea31d29ea3f08883f2783b7c1f931f16fd24393ac0be0d"
+    },
+    {
+      "path": "checks/STORE_FIX_VISUAL_REVIEW.json",
+      "sha256": "c12ce66a1619d46924ad848d1af4c455cc73c198f043b56a7054b5b3e7c7bd6d"
+    },
+    {
+      "path": "checks/CI_REPAIR_RESULTS.json",
+      "sha256": "3ee08feb5d60582d44dacec28390582fc64bab809dbba44c7524d57f08410496"
     }
-  ]
+  ],
+  "post_review_required_ci": {
+    "verified_by": "Root",
+    "verified_at": "2026-12-02T03:03:53.290332+00:00",
+    "source_commit": "6f7eded56944a09fbb959c5b958fb1d2e3a28e9a",
+    "run": 46796954074,
+    "required_all_passed": true,
+    "jobs": [
+      {
+        "name": "Select Flutter tests",
+        "id": 143173316950,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "id": 143173616819,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "id": 143173616834,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "id": 143173616895,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "all_report_only_jobs_passed": true,
+    "totals": {
+      "pass": 7266,
+      "existing_skip": 251,
+      "fail": 0,
+      "selected_paths": 576
+    }
+  }
 }

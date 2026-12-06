@@ -1,0 +1,16 @@
+{
+  "files": [
+    "test/visual/zyra_visual_regression_test.dart",
+    "test/browse_more_actions_haptics_old_app_test.dart",
+    "test/browse_more_actions_haptics_test.dart",
+    "test/compatibility_product_consolidation_old_app_test.dart",
+    "test/compatibility_product_consolidation_test.dart",
+    "test/connections_design_defaults_old_app_test.dart",
+    "test/deferred_onboarding_preview_safety_old_app_test.dart",
+    "test/dev_settings_design_old_app_test.dart",
+    "test/dev_settings_design_test.dart"
+  ],
+  "exit": 0,
+  "finished_at": "2026-12-02T02:08:20.661087+00:00",
+  "log": "build/line185/RESUME_REGRESSION_AND_SPLIT8.log"
+}

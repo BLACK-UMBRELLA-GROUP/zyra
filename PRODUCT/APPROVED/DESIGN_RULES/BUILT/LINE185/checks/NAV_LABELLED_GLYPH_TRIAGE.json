@@ -1,0 +1,185 @@
+{
+  "review": "Labelled navigation glyph/label clearance triage",
+  "action": "OA-ZYRA-422",
+  "queue_line": 185,
+  "reviewed_at_utc": "2026-12-02T02:35:27.592351+00:00",
+  "status": "CONFIRMED_ACCIDENTAL_OUT_OF_SCOPE_LEGACY_LABEL_CHANGE; RESTORE_PRETASK_10_ONLY",
+  "scope": "Read-only failure log, source, tests and locked rules. One evidence JSON only; no Flutter invocation or source/test/golden/master edits by reviewer.",
+  "failure": {
+    "case": "labelled nav gold glyph stays clear of its label",
+    "test": "test/floating_nav_dot_clearance_test.dart:627",
+    "first_assertion": "_mount line156 expects no exception after mounting the real shared bar.",
+    "hosted_log_lines": [
+      906,
+      1098
+    ],
+    "exception_count": 5,
+    "each_exception": "RenderFlex overflowed by0.120pixels on the bottom.",
+    "offending_widget": "Column at lib/widgets/floating_nav_bar.dart:819 in widget.showLabels branch",
+    "constraint": {
+      "cell_width": 64.6,
+      "cell_inner_height": 47.88
+    },
+    "message_rounded_size": [
+      64.6,
+      47.9
+    ]
+  },
+  "numeric_cause": {
+    "legacy_resting_bar_height": 49.88,
+    "top_and_bottom_border": 2,
+    "actual_inner_height": 47.88,
+    "legacy_icon_size": 22,
+    "icon_label_gap": 2,
+    "label_height_implied_by_overflow": 24,
+    "total_needed_height": 48,
+    "overflow": 0.12,
+    "derivation": "49.88\u22122=47.88; icon22+gap2+wrapped label24=48. Five labelled cells share this vertical budget.",
+    "label_wrap_qualification": "The default no-capture fixture does not load bundled Poppins: its setUpAll loads fonts only when the capture directory is supplied. With 12pt fallback test glyphs and64.6pt cells, the longer labels wrap. The24pt label height is derived from the logged overflow and known icon/gap budget; no additional runtime probe was run by this reviewer."
+  },
+  "source_delta": {
+    "baseline": "pre-task6112b675 source read from the existing isolated baseline",
+    "only_floating_nav_bar_delta_before_root_fix": "Legacy showLabels ZyraText.subtext size10\u219212. No bar, icon or gesture geometry change.",
+    "current_legacy_label_size_observed": 10,
+    "baseline10_budget": "A two-line10pt fallback label needs20pt; icon22+gap2+label20=44, within47.88. This preserves the strict existing exception and clearance assertions."
+  },
+  "independent_callsite_proof": {
+    "no_lib_callsite_passes_showLabels": true,
+    "search": "rg across lib for showLabels: returned no caller; only declaration/default and internal branch exist.",
+    "wrapper": "ZyraShellNavigation does not expose showLabels and never passes it, so FloatingNavBar defaults false.",
+    "calls": [
+      {
+        "file": "lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 3515,
+        "kind": "Planned Seeker/Guardian root tabs",
+        "configuration": "lockedTabBar:true; commitOnRelease defaults false; returns _LockedFloatingTabBar before the legacy branch."
+      },
+      {
+        "file": "lib/dev/zyra_planned_my_profile_preview_screen.dart",
+        "line": 372,
+        "kind": "Planned profile preview navigation",
+        "configuration": "lockedTabBar:true; showLabels omitted/false; fixed locked renderer."
+      },
+      {
+        "file": "lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 2903,
+        "kind": "Browse actions",
+        "configuration": "commitOnRelease:true; showLabels omitted/false."
+      },
+      {
+        "file": "lib/screens/home/home_shell.dart",
+        "line": 650,
+        "kind": "Retired member shell and its action navigation",
+        "configuration": "ZyraShellNavigation; showLabels not exposed, default false."
+      },
+      {
+        "file": "lib/screens/wali/wali_home_shell.dart",
+        "line": 393,
+        "kind": "Old Guardian shell",
+        "configuration": "ZyraShellNavigation; showLabels not exposed, default false."
+      }
+    ],
+    "locked_branch": "FloatingNavBar.build first checks lockedTabBar && !commitOnRelease, returning _LockedFloatingTabBar without a labelled layout.",
+    "actual_failure_opt_in": "Only tests explicitly construct the retained showLabels:true variant."
+  },
+  "locked_basis": [
+    {
+      "source": "TAB_BAR_SPEC_CURRENT_VERSION_V4",
+      "rule": "The planned bar is fixed58pt, icons21pt, tap slots44pt, gold underline; screen-reader names retained. Profiles action bar remains icons only."
+    },
+    {
+      "source": "floating_nav_bar.dart standing source record",
+      "rule": "Founder26July: drop the text. showLabels defaults false; the optional labelled parameter was retained for possible future contexts."
+    },
+    {
+      "source": "Brief185 What to build row1",
+      "rule": "The eight text jobs apply to planned-app text. The unused retained labelled variant is not a planned-app screen or a new approved nav design."
+    },
+    {
+      "source": "DESIGN_RULES \u00a73",
+      "rule": "Glyphs are outside the text-size rule. This failure comes from optional label wrapping, not icon/glyph resizing."
+    },
+    {
+      "source": "DESIGN_RULES \u00a72 Font",
+      "rule": "App-font requirement for buttons including round\u2022\u2022\u2022 is independent of this unused navigation label. Restoring its prior10 does not change the round\u2022\u2022\u2022 implementation."
+    }
+  ],
+  "classification": {
+    "production_planned_navigation_regression": false,
+    "retained_api_regression_from_out_of_scope_migration": true,
+    "obsolete_test_expectation": false,
+    "rationale": "The strict test correctly detects a newly introduced overflow in the retained variant. The unwanted source migration is out of this planned-app task; remove it instead of redesigning an unused variant or weakening coverage."
+  },
+  "targeted_fix": {
+    "recommendation": "Restore only legacy showLabels label size12\u2192the exact pre-task10.",
+    "must_preserve": [
+      "Legacy resting49.88 and inner47.88 geometry",
+      "Legacy22pt glyph and fixed planned21pt glyph",
+      "Fixed planned58pt bar,44pt slots and underline",
+      "Existing label words and gap2",
+      "All gestures, activity semantics, haptic counts and interaction guards",
+      "Every existing test assertion, skip and threshold",
+      "Current app-font round\u2022\u2022\u2022 implementation"
+    ],
+    "do_not": [
+      "Increase bar height or alter leading/spacing to force a fit",
+      "Shrink icons or invent a new glyph size",
+      "Add ellipsis, clipping or a larger-text override",
+      "Load a different test font merely to hide this accidental source delta",
+      "Change the strict mount, containment, overlap, target-size or semantics assertions"
+    ]
+  },
+  "verification_for_owner": [
+    "Run unchanged floating_nav_dot_clearance_test.dart, especially the labelled case, after restoring10.",
+    "Run existing floating_nav_bar_haptics_test.dart and the shared planned-tab navigation checks.",
+    "Keep real planned navigation captures unchanged; the restored branch has no app caller.",
+    "Root serializes Flutter and required CI; this reviewer ran none."
+  ],
+  "inputs": [
+    {
+      "path": "SOURCE/build/line185/ACTIVATION_CI_REQUIRED_SHARD0_COMPLETE.log",
+      "sha256": "1968dbab9e8a85c47e895a0f655e46de68a776832cee662492efa3ed06a969d0"
+    },
+    {
+      "path": "SOURCE/test/floating_nav_dot_clearance_test.dart",
+      "sha256": "c0b20236d5c873fd16efd501ef202059672b1b6e645d8b813b541bf5ce1cbd46"
+    },
+    {
+      "path": "SOURCE/lib/widgets/floating_nav_bar.dart",
+      "sha256": "d9f8bdc0c338068492743e6878394520264cee72093c41225bb96a164aaf225d"
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_shell_navigation.dart",
+      "sha256": "ff0da828a4550ebaf14dd8de6bf3080ba9e3c559766a6aa1d7fefdb803c8d862"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "bf36f0eaa42432e76914071b4f00a41620375b23d1f57711ca4217493cf7b4f2"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_my_profile_preview_screen.dart",
+      "sha256": "85edfdfa9515b1a6ceed60ce2ffed2facbfab9ed412beeef69a21b8f6e37474c"
+    },
+    {
+      "path": "SOURCE/lib/screens/home/home_shell.dart",
+      "sha256": "ead5ee340981537d220b20bdfdd672fe8ec837afe2fb42db638c948e2a46060a"
+    },
+    {
+      "path": "SOURCE/lib/screens/wali/wali_home_shell.dart",
+      "sha256": "e55c32004d4cc7ea66e69c98bc81bcd99bc580d23c593731e3da7c038a7c6237"
+    },
+    {
+      "path": "PRODUCT/APPROVED/TAB_BAR/RECORD/TAB_BAR_SPEC_CURRENT_VERSION_V4.md",
+      "sha256": "8effd1fb9c4b0481c13fa7782a454e75d02a80616e41d2d39e6eb514b1d33da4"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_APP_WIDE.md",
+      "sha256": "a234ce20e7876ddb8684d3ca35e6b927e61f1ba15b4a8e9924a23917ffa0dc21"
+    },
+    {
+      "path": "PRODUCT/APPROVED/DESIGN_RULES/RECORD/DESIGN_RULES_SPEC_CURRENT_VERSION_V3.md",
+      "sha256": "400cfc54e96fa22fa1dd1308da66bde2aa8d7fbb08c699b20a2d4151d23cd92f"
+    }
+  ],
+  "protected_edits_by_reviewer": []
+}

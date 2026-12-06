@@ -1,0 +1,11 @@
+{
+  "commit": "5ca4e8eb6d5d28e5ec3a5f071b37413998a77c2c",
+  "files": 210,
+  "source_dart": 205,
+  "README": 1,
+  "goldens": 2,
+  "hash_manifests": 2,
+  "foreign_index_changes": [],
+  "local": "350namedfiles5046PASS/239existingSKIP/0FAIL; analyzerclean",
+  "timestamp": "2026-12-02T02:08:53.242432+00:00"
+}

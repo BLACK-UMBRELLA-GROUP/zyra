@@ -222,5 +222,11 @@
   ],
   "held": [
     "Q257(5)"
-  ]
+  ],
+  "resume_authority": {
+    "brief_path": "PRODUCT/APPROVED/DESIGN_RULES/BRIEFS/BUILD_BRIEF_2026-12-01_DESIGN_RULES_APP_WIDE.md",
+    "brief_sha256": "a234ce20e7876ddb8684d3ca35e6b927e61f1ba15b4a8e9924a23917ffa0dc21",
+    "Q260_status": "ANSWERED01:31UK2Dec",
+    "Q257_5": "KeepbothoriginalBasicRequestactions untilFounderchoice;part2unchanged."
+  }
 }

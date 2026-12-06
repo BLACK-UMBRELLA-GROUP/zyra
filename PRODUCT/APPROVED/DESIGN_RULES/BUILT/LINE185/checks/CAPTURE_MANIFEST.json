@@ -5,20 +5,16 @@
       "sha256": "a0c45f70333b79e9b1cd7c75153e351f3f287fe296a1f4860d0fc670d5f87838"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr13_sheet__requests_full.png",
-      "sha256": "61750448a9bc5c61bc437170419dea9ed6dafcbcdaa23511ef52bf97258367e8"
-    },
-    {
       "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr02_full__notifications_emails.png",
       "sha256": "f24aac6ea71a54cc6aa475b6ed56da77c3517b947bdd39b37e20656c6cdfad86"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr11_what_guardians_can_do.png",
-      "sha256": "d1ed7237e944b8a99dd77662f3c6e5c7700c90588215bffe5c0c980dbca14765"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr03_buttons__journey_options.png",
+      "sha256": "2cc73f5ce0a79fd93c12741163659f9fa7d14140d7c02106e234b7d80dede181"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr08_tabs__journey_requests.png",
-      "sha256": "13d598f577e2ee56f1b41bad9af732c1604eb6cb42b7111ea1a61420a2d67180"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr04_buttons__request_card_open.png",
+      "sha256": "4a9d8f044cdab19a0b69664a006d1eb9319b4f5bdc1068d16a515fc70ff99850"
     },
     {
       "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr05_error__offline.png",
@@ -29,28 +25,32 @@
       "sha256": "a2934fa72cca35ad16e6ec5edf874cc08929b91fd7e3ec274c0a50c36cad7111"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr10_filters__show_profiles.png",
-      "sha256": "d0a1481d140f333dfc2fd47c14cfb57c1f0aee3c38352409813ef5a6eee459f6"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr07_text__settings.png",
+      "sha256": "4ab901beaa2bf66c56c4fc9e74b595ef702afe964c11adcf9f3a658681f78781"
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr08_tabs__journey_requests.png",
+      "sha256": "13d598f577e2ee56f1b41bad9af732c1604eb6cb42b7111ea1a61420a2d67180"
     },
     {
       "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr09_tabs__guardian_circle.png",
       "sha256": "a7caf9d1f4256f4be3fac79a8bc4bdbda5af427ec2e3e524d79262bd71143387"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr04_buttons__request_card_open.png",
-      "sha256": "4a9d8f044cdab19a0b69664a006d1eb9319b4f5bdc1068d16a515fc70ff99850"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr10_filters__show_profiles.png",
+      "sha256": "d0a1481d140f333dfc2fd47c14cfb57c1f0aee3c38352409813ef5a6eee459f6"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr03_buttons__journey_options.png",
-      "sha256": "2cc73f5ce0a79fd93c12741163659f9fa7d14140d7c02106e234b7d80dede181"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr11_what_guardians_can_do.png",
+      "sha256": "d1ed7237e944b8a99dd77662f3c6e5c7700c90588215bffe5c0c980dbca14765"
     },
     {
       "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr12_sheet__confirm_hide.png",
       "sha256": "49311b3ace2c129aa357a28087fd3101baa41fd22023d4c40692e79c89728ba4"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr07_text__settings.png",
-      "sha256": "4ab901beaa2bf66c56c4fc9e74b595ef702afe964c11adcf9f3a658681f78781"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr13_sheet__requests_full.png",
+      "sha256": "61750448a9bc5c61bc437170419dea9ed6dafcbcdaa23511ef52bf97258367e8"
     }
   ],
   "masters_after": [
@@ -59,20 +59,16 @@
       "sha256": "a0c45f70333b79e9b1cd7c75153e351f3f287fe296a1f4860d0fc670d5f87838"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr13_sheet__requests_full.png",
-      "sha256": "61750448a9bc5c61bc437170419dea9ed6dafcbcdaa23511ef52bf97258367e8"
-    },
-    {
       "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr02_full__notifications_emails.png",
       "sha256": "f24aac6ea71a54cc6aa475b6ed56da77c3517b947bdd39b37e20656c6cdfad86"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr11_what_guardians_can_do.png",
-      "sha256": "d1ed7237e944b8a99dd77662f3c6e5c7700c90588215bffe5c0c980dbca14765"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr03_buttons__journey_options.png",
+      "sha256": "2cc73f5ce0a79fd93c12741163659f9fa7d14140d7c02106e234b7d80dede181"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr08_tabs__journey_requests.png",
-      "sha256": "13d598f577e2ee56f1b41bad9af732c1604eb6cb42b7111ea1a61420a2d67180"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr04_buttons__request_card_open.png",
+      "sha256": "4a9d8f044cdab19a0b69664a006d1eb9319b4f5bdc1068d16a515fc70ff99850"
     },
     {
       "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr05_error__offline.png",
@@ -83,28 +79,32 @@
       "sha256": "a2934fa72cca35ad16e6ec5edf874cc08929b91fd7e3ec274c0a50c36cad7111"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr10_filters__show_profiles.png",
-      "sha256": "d0a1481d140f333dfc2fd47c14cfb57c1f0aee3c38352409813ef5a6eee459f6"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr07_text__settings.png",
+      "sha256": "4ab901beaa2bf66c56c4fc9e74b595ef702afe964c11adcf9f3a658681f78781"
+    },
+    {
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr08_tabs__journey_requests.png",
+      "sha256": "13d598f577e2ee56f1b41bad9af732c1604eb6cb42b7111ea1a61420a2d67180"
     },
     {
       "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr09_tabs__guardian_circle.png",
       "sha256": "a7caf9d1f4256f4be3fac79a8bc4bdbda5af427ec2e3e524d79262bd71143387"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr04_buttons__request_card_open.png",
-      "sha256": "4a9d8f044cdab19a0b69664a006d1eb9319b4f5bdc1068d16a515fc70ff99850"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr10_filters__show_profiles.png",
+      "sha256": "d0a1481d140f333dfc2fd47c14cfb57c1f0aee3c38352409813ef5a6eee459f6"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr03_buttons__journey_options.png",
-      "sha256": "2cc73f5ce0a79fd93c12741163659f9fa7d14140d7c02106e234b7d80dede181"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr11_what_guardians_can_do.png",
+      "sha256": "d1ed7237e944b8a99dd77662f3c6e5c7700c90588215bffe5c0c980dbca14765"
     },
     {
       "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr12_sheet__confirm_hide.png",
       "sha256": "49311b3ace2c129aa357a28087fd3101baa41fd22023d4c40692e79c89728ba4"
     },
     {
-      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr07_text__settings.png",
-      "sha256": "4ab901beaa2bf66c56c4fc9e74b595ef702afe964c11adcf9f3a658681f78781"
+      "path": "../PRODUCT/APPROVED/DESIGN_RULES/MASTERS/dr13_sheet__requests_full.png",
+      "sha256": "61750448a9bc5c61bc437170419dea9ed6dafcbcdaa23511ef52bf97258367e8"
     }
   ],
   "masters_unchanged_during_capture": true,
@@ -135,7 +135,7 @@
     },
     {
       "path": "lib/dev/zyra_draft_compatibility_store_presentation.dart",
-      "sha256": "46dd44ff1e6785ad40d604dab6726eba0721a068855d5a49ca4d99ae13f91e44"
+      "sha256": "04fa3e361e670b3b3b92bfe1ef7e5807ef1668e8556f76a01b0170bc3eb254a2"
     },
     {
       "path": "lib/dev/zyra_draft_journey_bio_presentation.dart",
@@ -403,7 +403,7 @@
     },
     {
       "path": "lib/widgets/floating_nav_bar.dart",
-      "sha256": "ffc9a44963074861453382a939dfcd5a7f2af673bb934bec1c871b8fe1d79cfe"
+      "sha256": "d9f8bdc0c338068492743e6878394520264cee72093c41225bb96a164aaf225d"
     },
     {
       "path": "lib/widgets/onboarding_scaffold.dart",
@@ -957,7 +957,7 @@
     },
     {
       "path": "lib/dev/zyra_draft_compatibility_store_presentation.dart",
-      "sha256": "46dd44ff1e6785ad40d604dab6726eba0721a068855d5a49ca4d99ae13f91e44"
+      "sha256": "04fa3e361e670b3b3b92bfe1ef7e5807ef1668e8556f76a01b0170bc3eb254a2"
     },
     {
       "path": "lib/dev/zyra_draft_journey_bio_presentation.dart",
@@ -1225,7 +1225,7 @@
     },
     {
       "path": "lib/widgets/floating_nav_bar.dart",
-      "sha256": "ffc9a44963074861453382a939dfcd5a7f2af673bb934bec1c871b8fe1d79cfe"
+      "sha256": "d9f8bdc0c338068492743e6878394520264cee72093c41225bb96a164aaf225d"
     },
     {
       "path": "lib/widgets/onboarding_scaffold.dart",
@@ -2437,9 +2437,9 @@
   },
   "goldens_refreshed": [],
   "public_encoding": {
-    "schema": "path-sha256-record-arrays",
-    "raw_generated_file_sha256": "19c377615d2208d6a8ef8d0116cf5a3d958593d491695710d6df632c1ed79fd5",
-    "reason": "Explicitly identify digest values as file checksums; preserve every path/value and before/after comparison. Original raw generation remains in ignored SOURCE/build/line185.",
+    "format": "Path/hash record arrays preserve every raw map entry.",
+    "raw_manifest_sha256": "1950c58f5af57d3ba49433d9a72bbf65e9aca32368e030061a27415623dae989",
     "information_loss": false
-  }
+  },
+  "golden_refresh_scope": "This capture command changes no goldens; the two Q260 refreshes are recorded in Q260_REFRESH.json."
 }

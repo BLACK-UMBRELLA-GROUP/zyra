@@ -1,0 +1,6 @@
+# PROFILE SMALL PAGES — LOCK RECORD
+| Date | Founder's words | What it locks |
+|---|---|---|
+| 2026-11-23 | "Lock and queue all five (Recommended)" (clickable, Claude chat; pages shown A–E in prototype V321); B1 Make Main wording approved 29 Oct | LOCK 46: Your places, Switch profile, Invite someone to ZYRA, Request restart, Make Main sheet; spec V1, masters ls01–ls05 |
+| 2026-11-25 | Q222 clickable answers (Claude chat): (1) "Add them as drawn (Recommended)"; (2) "A · Gold Add button (Recommended)" after seeing A/B in the prototype; (3) "A · Same page, says it (Recommended)" — prototype V366–V369 | LOCK 46 addendum: Guardian Your places + Invite (ls06–ls07) now Founder-locked; one-role Switch profile (ls08–ls09); Guardian Basic / no-Seeker Your places (ls10–ls11). Spec correction 25 Nov |
+| 2026-12-01 | Founder (BLACK UMBRELLA GROUP Claude chat, clickable, after the ZYRA deep review): "Yes, new versions (Recommended)" - fold the spec corrections into clean versions | **Spec V2** (`RECORD/PROFILE_SMALL_PAGES_SPEC_CURRENT_VERSION_V2.md`): the corrections of 25 Nov (Q222) are written into the body and the sentences they overruled are removed. No change of meaning, no new design, masters unchanged. V1 is in `ARCHIVE/PROFILE_SMALL_PAGES_SPEC_2026-12-01_V1.md` |

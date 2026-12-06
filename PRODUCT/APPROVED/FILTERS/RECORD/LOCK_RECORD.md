@@ -27,3 +27,5 @@ owner: ZYRA chat
 
 Pictures showing sample photos moved to the private group folder 9 Nov 2026 (OA-AIOS-430); recaptured with placeholders when ZYRA restarts.
 | 2026-11-11 20:33 | Design 3 of 3: Seeker One-only filters → prototype V182 (A Nationality + Ethnicity are One / B all 4 free, other country + Worldwide One) → clickable **"A · Nationality + Ethnicity are Seeker One (Recommended)"** | **LOCK 10 V8**: Basic = Age + Location; Nationality + Ethnicity locked cards → See Seeker One. Spec V8; queue line 81 step 1i |
+| 2026-12-01 | the 1 Dec design review (ZYRA Claude chat; DESIGN_RULES spec, LOCK 52): DV-4 no arrows between cards; DV-22 Filters link opens Partner preferences | **Spec V9** (`RECORD/FILTERS_SPEC_CURRENT_VERSION_V9.md`): DR-ZYRA-424, DR-ZYRA-431 written into the body. V8 in `ARCHIVE/FILTERS_SPEC_2026-12-01_V8.md` |
+| 2026-12-02 | Founder 2 Dec (ZYRA Claude chat, clickable) "Unread gold, other two grey (Recommended)": Filters current-choice captions grey | **Spec V10** (`RECORD/FILTERS_SPEC_CURRENT_VERSION_V10.md`): DR-ZYRA-441, DR-ZYRA-445 written into the body. V9 in `ARCHIVE/FILTERS_SPEC_2026-12-02_V9.md` |

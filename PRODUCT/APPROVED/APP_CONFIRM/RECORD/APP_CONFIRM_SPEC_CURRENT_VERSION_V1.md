@@ -19,9 +19,10 @@ owner: ZYRA chat
 | Buttons | Full-width **danger row** (thin divider above, 52 high, text `#AC453E`, the action words, e.g. "Cancel invitation", "Remove Hassan", "Hide profile") then a full-width **ivory pill** to keep (52, fill `#FBF7F0`, thin border, soft shadow, muted text: "Keep invitation", "Keep Hassan", "Keep profile") |
 | Must work | Both buttons and the dim layer **must do their job**: the action runs and the sheet closes (toast confirms, the item disappears / changes at once); keep closes and changes nothing. Tested on every confirm |
 | Accessibility | VoiceOver reads the title first; the danger button says what it does; Escape / swipe down = keep; Reduce Motion: no slide |
-| Words today | Cancel invitation: "Cancel Omar’s invitation?" · "Omar won’t be able to accept it. You can invite him again at any time." · Remove: "Remove Hassan?" · "Hassan loses all access to your Journeys and the Guardian Circle. You can invite Hassan again later." · Main: "Remove Hassan as Main Guardian?" · "Without a Main Guardian no Journey can move on. You can choose a new Main Guardian at any time." · Hide: "Hide Sara?" · "Sara won’t appear in your Profiles again. You can show her again from Settings → Hidden Profiles." Other confirms keep today's meaning in this layout |
+| Words today | Cancel invitation: "Cancel Omar’s invitation?" · "Omar won’t be able to accept it. You can invite him again at any time." · Remove: "Remove Hassan?" · "Hassan loses all access to your Journeys and the Guardian Circle. You can invite Hassan again later." · Main: "Remove Hassan as Main Guardian?" · "Without a Main Guardian no Journey can move on. You can choose a new Main Guardian at any time." · Hide: "Hide Sara?" · "Sara won’t appear in your Profiles again. You can show her again from Settings → Hidden and blocked." Other confirms keep today's meaning in this layout |
 
 ## Change log
 | Date | Version | Change |
 |---|---|---|
 | 2026-11-11 | V1 | First version |
+| — | 2026-11-23 | Wording: the Settings row is now "Hidden and blocked" (LOCK 40). No design change |

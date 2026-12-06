@@ -4,5 +4,6 @@
   "tracked_files_reconstructed_in_memory": 202,
   "new_file_hashes_verified": 4,
   "all206_candidate_bytes_recoverable": true,
-  "method": "Parse/apply exact unified hunks in memory to recorded Git base; compare every result to captured candidateSHA. No gitapply/reset/restore or source-tree copy."
+  "method": "Parse/apply exact unified hunks in memory to recorded Git base; compare every result to captured candidateSHA. No gitapply/reset/restore or source-tree copy.",
+  "record_scope": "Historical immutable held archive. Current app source is6f7eded5; no current park/activation restriction is implied."
 }

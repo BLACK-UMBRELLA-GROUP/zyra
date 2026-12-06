@@ -20,6 +20,7 @@ owner: ZYRA chat
 Replaces the Floating Glass bar's gold selection ring (DR-ZYRA-276 kept Floating Glass as the chosen style; this changes how
 the current tab is shown and adds the small idle state).
 
-Pictures showing sample photos moved to the private group folder 9 Nov 2026 (OA-AIOS-430); recaptured with placeholders when ZYRA restarts.
+Pictures showing sample photos moved to the private group folder 9 Nov 2026 (OA-AIOS-430); recaptured with placeholders when ZYRA restarts. **Done 23 Nov (OA-ZYRA-351), see the row below.**
 | 2026-11-11 14:39 | "im also thinking of remeing the shrinking tab bar options and leaving it the one sizde - (bigger size)" → prototype V154 (New one size / Today shrinks) → clickable **"LOCK one size (Recommended)"** | **LOCK 6 V3**: always full size, no shrink, no touch growth, first tap switches tab. Built by queue line 77 step 5g |
 | 2026-11-11 14:45 | Same decision as LOCK 15 V4 ("leave bottom nav bar showing on them pages" → "LOCK it (Recommended)") | **LOCK 6 V4**: "Where" row adds the My ZYRA quick-access pages |
+| 2026-11-23 19:40 KSA | OA-ZYRA-351 (Founder clickable "Re-make 56 pictures") | Masters re-rendered with placeholder photos from prototype V324 (fixed copy ARCHIVE/ZYRA_PROTOTYPE_2026-11-23_V324.html), 430 × 932 @3x: seeker_tab_bar__one_size, guardian_tab_bar__one_size (the idle-small / touched-full pair no longer exists since V3 one size; the old Guardian pair moved to ARCHIVE/MASTERS_V2). They show the current design (Ivory, current LOCKs), so where a later LOCK changed a page the master follows the later LOCK. Read back and hash-checked on the Mac. |

@@ -1,0 +1,7 @@
+{
+  "files": 341,
+  "excluded_for_separate_exact_refresh_check": "test/visual/zyra_visual_regression_test.dart",
+  "exit": 0,
+  "finished_at": "2026-12-02T02:07:56.881263+00:00",
+  "log": "build/line185/RESUME_FOCUSED341.log"
+}

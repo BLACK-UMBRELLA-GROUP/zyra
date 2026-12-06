@@ -31,7 +31,7 @@ Founder 19 Nov 18:40: "ok for now lets lock in and we will improve further down 
 | 3 | Profiles | profile card, tap near top (tap) | See their photos | Tap the card to move through their photos, one after another. |
 | 4 | Profiles | Request button (tap) | Ready to begin? | When it feels right, tap here to ask for a Journey. They’ll receive your request. |
 | 5 | Journey | tab icon (tap) | This is Journey | When someone accepts, your Journey happens here. It moves in stages, with your families beside you. |
-| 6 | Journey | Browse profiles (tap) | Nothing here yet | That’s normal. Your first Journey starts from a profile you like, so this takes you back to Profiles. |
+| 6 | Journey | Browse profiles pill (tap) | Nothing here yet | That’s normal. Your first Journey starts from a profile you like, so this takes you back to Profiles. |
 | 7 | My ZYRA | tab icon (tap) | This is My ZYRA | Your home page. Whenever something needs you, you’ll find it here first. |
 | 8 | My ZYRA | Needs you card (swipe) | Needs you | Requests, replies and next steps show here, newest first. Swipe if there’s more than one. |
 | 9 | My ZYRA | status pills (tap) | At a glance | The Journey places you’re using, your notifications and your partner preferences. |
@@ -74,4 +74,5 @@ Founder: "we will improve further down line" — later versions may change wordi
 | Version | Date | Change |
 |---|---|---|
 | V1 | 2026-11-19 | First version (LOCK 36), prototype V289 |
+| V1 | 2026-11-22 | Journey empty state is the small pill (Decision 3); t05, t06 re-rendered |
 | V1 | 2026-11-19 | QUESTIONS 175: one placement rule (never cover the lit item or the tab icon; tall items lit at the top part only); all 37 masters re-rendered from V290. No change to wording or steps |

@@ -30,7 +30,7 @@ Report, View profile → Report, Profiles ••• → Report) and any other Hi
 | Title | "Block Sara and end your Journey?" | "Hide Sara and end your Journey?" |
 | Line | "You're in a Journey with Sara. Blocking ends it first." | "You're in a Journey with Sara. Hiding ends it first." |
 | Row 1 (chat icon) | "Your Journey ends" · "It ends for both of you and can't be reopened. Your Timeline stays." | same |
-| Row 2 | (shield) "Sara is blocked" · "Sara can't see you, send you a request or message you again. Sara isn't told you blocked them." | (eye-off) "Sara is hidden" · "Sara won't appear in Profiles again. You can undo this in Settings → Hidden Profiles." |
+| Row 2 | (shield) "Sara is blocked" · "Sara can't see you, send you a request or message you again. Sara isn't told you blocked them." | (eye-off) "Sara is hidden" · "Sara won't appear in Profiles again. You can undo this in Settings → Hidden and blocked." |
 | Buttons | "Keep this Journey" (outline) · "End Journey and block" (red text `#B84A42`, red border) | "Keep this Journey" · "End Journey and hide" |
 
 Names are the person's first name. The two rows sit in one floating card like the End Journey page.
@@ -47,7 +47,7 @@ Change these two texts **only where they already exist** (today: the older membe
 
 | Where | Today | New |
 |---|---|---|
-| Settings → Hidden Profiles, intro line | "These profiles are hidden from your view. Hiding does not block them or end a Journey." | "These profiles are hidden from your view. Hiding does not block them. Hiding someone you're in a Journey with ends that Journey." |
+| Settings → Hidden and blocked, intro line | "These profiles are hidden from your view. Hiding does not block them or end a Journey." | "These profiles are hidden from your view. Hiding does not block them. Hiding someone you're in a Journey with ends that Journey." |
 | Unhide sheet body | "This profile may appear for you in Profiles again. This does not change blocks or Journeys." | "This profile may appear for you in Profiles again. This does not change blocks or bring back an ended Journey." |
 
 ## Version history
@@ -55,3 +55,4 @@ Change these two texts **only where they already exist** (today: the older membe
 |---|---|---|
 | 2026-10-31 | V1 | Founder: "Hide ends the Journey", "LOCK it" |
 | 2026-10-31 | V2 | Codex line 45 stop (report can't be sent in today's app). Founder: "Keep draft as today"; Hidden Profiles texts only where they exist |
+| — | 2026-11-23 | Wording: the Settings row is now "Hidden and blocked" (LOCK 40). No design change |
