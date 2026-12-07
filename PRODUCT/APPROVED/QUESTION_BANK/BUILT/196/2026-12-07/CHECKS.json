@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-12-07T21:09:52.732565+00:00",
+  "analyzer": "No issues; protected --no-pub;16s",
+  "focused": {
+    "passed": 127,
+    "failed": 0,
+    "elapsed_ms": 11400,
+    "files": [
+      "test/onboarding_structure_test.dart",
+      "test/compatibility_stage1_manifest_test.dart",
+      "test/compatibility_stage1_validation_test.dart",
+      "test/compatibility_stage1_applicability_test.dart",
+      "test/compatibility_editors_test.dart",
+      "test/onboarding_checkpoint_persistence_test.dart",
+      "test/onboarding_compatibility_flow_test.dart",
+      "test/onboarding_progress_consistency_test.dart",
+      "test/visual/line92_result_quick_check_test.dart",
+      "test/visual/line92_preference_quick_check_test.dart"
+    ],
+    "command_prefix": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json"
+  },
+  "baseline": {
+    "passed": 88,
+    "files": 4,
+    "scope": "unchanged baseline, not final implementation"
+  },
+  "initial_focused": {
+    "passed": 126,
+    "failed": 1,
+    "failure": "applicability referenced removed q62; changed to retained q19 single/unscored; final127pass"
+  },
+  "protected_driver": "check PASS; SDK3.44.2 fivepins and nested exec denial",
+  "independent_review": "PASS; static exact-removal,retained-block,group-order,SQL-scope,manifest,opaque-saved-value review; runtime limited to protected focused tests",
+  "public_check": {
+    "new_markdown_hits": 0,
+    "inherited_markdown_hits": 17,
+    "scope": "two named historical documents; original bodies retained byteidentically",
+    "refusal": "Do not rewrite named document history or unrelated existing wording/pricing in this line; brief expressly requires dated top notes only"
+  },
+  "languages": "191notBUILT; no live catalogs/scanners installed; fresh-inventory/samekeys/untranslated-literal gates belong to191 when built; held191 untouched",
+  "live": false,
+  "hosted": "pending source publication"
+}

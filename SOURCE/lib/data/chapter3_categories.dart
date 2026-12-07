@@ -1,6 +1,6 @@
 // Chapter 3 — Your Values. Transcribed from ZYRA/APP/Onboarding/
 // SEEKER ONBOARDING QUESTIONS/Questions Chapter 3 Your Values.md (Draft V2,
-// 2026-06-28) — Q1-Q104. ch4Status per Chapter 3
+// 2026-06-28), retaining original IDs. ch4Status per Chapter 3
 // Classification — Ch4 Mapping.md (V3 Approved). This is the single
 // source of data for both Chapter 3 (About You) and Chapter 4 (Your
 // Preferences, auto-derived from every question with ch4Status != none).
@@ -13,6 +13,43 @@
 // is ever visible for a given user (genderVisibility handles this).
 
 import '../models/onboarding_question.dart';
+
+// DR-ZYRA-459, amended 7 Dec 2026: removed from the active bank.
+// Existing saved values pass through unchanged and never count as active answers.
+const retiredChapter3QuestionIds = <String>{
+  'ch3_q10',
+  'ch3_q17',
+  'ch3_q21',
+  'ch3_q27',
+  'ch3_q32',
+  'ch3_q41',
+  'ch3_q42',
+  'ch3_q45',
+  'ch3_q58',
+  'ch3_q59',
+  'ch3_q62',
+  'ch3_q69',
+  'ch3_q76',
+  'ch3_q77',
+  'ch3_q79',
+  'ch3_q80',
+  'ch3_q82',
+  'ch3_q83',
+  'ch3_q88',
+  'ch3_q89',
+  'ch3_q91',
+  'ch3_q92',
+  'ch3_q93',
+  'ch3_q94',
+  'ch3_q96',
+  'ch3_q98',
+  'ch3_q99',
+  'ch3_q100',
+  'ch3_q101',
+  'ch3_q102',
+  'ch3_q103',
+  'ch3_q104',
+};
 
 const List<OnboardingCategory> _sourceQuestionGroups = [
   OnboardingCategory(
@@ -112,11 +149,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         options: ['Yes', 'For a short period only', 'Only if necessary', 'No'],
         ch4Status: Ch4Status.required,
       ),
-      OnboardingQuestion(
-        id: 'ch3_q10',
-        prompt: 'Do you have any siblings?',
-        options: ['No', 'One', 'Two', 'Three', 'Four', 'Five or more'],
-      ),
     ],
   ),
   OnboardingCategory(
@@ -197,11 +229,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         ch4Status: Ch4Status.optional,
       ),
       OnboardingQuestion(
-        id: 'ch3_q17',
-        prompt: 'Are you currently studying?',
-        options: ['Full-Time', 'Part-Time', 'No'],
-      ),
-      OnboardingQuestion(
         id: 'ch3_q18',
         prompt: 'Which best describes your view on working after marriage?',
         options: [
@@ -234,11 +261,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
           'Multiple types of debt',
         ],
         ch4Status: Ch4Status.optional,
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q21',
-        prompt: 'Do you currently have a mortgage?',
-        options: ['Yes', 'No', 'Planning to in the future'],
       ),
       OnboardingQuestion(
         id: 'ch3_q22',
@@ -324,18 +346,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         genderVisibility: GenderVisibility.womenOnly,
       ),
       OnboardingQuestion(
-        id: 'ch3_q27',
-        prompt: 'What is your main motivation for seeking marriage?',
-        options: [
-          'To build a righteous Muslim family',
-          'Companionship',
-          'To complete half my Deen',
-          'To have children',
-          'Personal growth and partnership',
-          'All of the above equally',
-        ],
-      ),
-      OnboardingQuestion(
         id: 'ch3_q28',
         prompt: 'Would you be willing to relocate after marriage?',
         options: [
@@ -379,17 +389,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
           'It depends on the situation',
         ],
         ch4Status: Ch4Status.optional,
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q32',
-        prompt: 'Which best describes your long-term vision for marriage?',
-        options: [
-          'Building a large family',
-          'Building a small close-knit family',
-          'Focusing on serving the community together',
-          'Growing together in faith above all else',
-          'A balanced combination of family, faith and personal growth',
-        ],
       ),
     ],
   ),
@@ -503,21 +502,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         ch4Status: Ch4Status.optional,
       ),
       OnboardingQuestion(
-        id: 'ch3_q41',
-        prompt: 'Have you performed Umrah?',
-        options: ['Yes', 'No', "Planning to, In Sha' Allah"],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q42',
-        prompt: 'Have you performed Hajj?',
-        options: [
-          'Yes',
-          'No',
-          "Planning to when able, In Sha' Allah",
-          'Not currently able',
-        ],
-      ),
-      OnboardingQuestion(
         id: 'ch3_q43',
         prompt: 'How important is seeking Islamic knowledge to you?',
         options: [
@@ -540,17 +524,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
           'Not currently',
         ],
         ch4Status: Ch4Status.optional,
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q45',
-        prompt: 'How often do you listen to Islamic lectures or reminders?',
-        options: [
-          'Daily',
-          'Several times a week',
-          'Weekly',
-          'Occasionally',
-          'Rarely',
-        ],
       ),
       OnboardingQuestion(
         id: 'ch3_q46',
@@ -697,26 +670,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         ch4Status: Ch4Status.optional,
       ),
       OnboardingQuestion(
-        id: 'ch3_q58',
-        prompt: 'How would you describe yourself at home?',
-        options: [
-          'Very tidy and organised',
-          'Generally tidy',
-          'Fairly relaxed',
-          "I'm working on becoming more organised",
-        ],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q59',
-        prompt: 'Which best describes you?',
-        options: [
-          'Early bird',
-          'Mostly an early bird',
-          'Night owl',
-          'It depends on my schedule',
-        ],
-      ),
-      OnboardingQuestion(
         id: 'ch3_q60',
         prompt: 'How do you feel about hosting family and guests?',
         options: [
@@ -732,26 +685,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         prompt: 'Which best describes your personality?',
         options: ['Introvert', 'Ambivert', 'Extrovert'],
         ch4Status: Ch4Status.optional,
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q62',
-        prompt: 'How do you usually prefer to spend your free time?',
-        options: [
-          'Spending time with family',
-          'Spending time with friends',
-          'Reading',
-          'Islamic learning',
-          'Sports & Fitness',
-          'Travelling',
-          'Nature & Outdoors',
-          'Gaming',
-          'Cooking & Baking',
-          'Volunteering',
-          'Arts & Creativity',
-          'Learning new skills',
-          'Relaxing at home',
-        ],
-        selectionType: QuestionSelectionType.multi,
       ),
       OnboardingQuestion(
         id: 'ch3_q63',
@@ -831,17 +764,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         ch4Status: Ch4Status.required,
       ),
       OnboardingQuestion(
-        id: 'ch3_q69',
-        prompt:
-            'How do you feel about hiring domestic help if financially possible?',
-        options: [
-          "I'd definitely consider it",
-          'Only if genuinely needed',
-          'Only occasionally',
-          "I'd rather manage ourselves",
-        ],
-      ),
-      OnboardingQuestion(
         id: 'ch3_q70',
         prompt: 'How should important household decisions be made?',
         options: [
@@ -915,26 +837,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         ch4Status: Ch4Status.optional,
       ),
       OnboardingQuestion(
-        id: 'ch3_q76',
-        prompt: 'How do you usually approach apologising after a disagreement?',
-        options: [
-          "I apologise quickly when I'm wrong",
-          'I prefer to talk things through first',
-          'I need time before apologising',
-          'It depends on the situation',
-        ],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q77',
-        prompt: 'How comfortable are you having difficult conversations?',
-        options: [
-          'Very comfortable',
-          'Comfortable',
-          'Somewhat comfortable',
-          'I find them difficult but I am improving',
-        ],
-      ),
-      OnboardingQuestion(
         id: 'ch3_q78',
         prompt: 'How do you prefer to make important life decisions?',
         options: [
@@ -944,27 +846,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
           'It depends on the situation',
         ],
         ch4Status: Ch4Status.optional,
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q79',
-        prompt: 'How do you usually respond to constructive feedback?',
-        options: [
-          'I appreciate honest feedback',
-          'I need a little time to process it',
-          "It depends how it's delivered",
-          "I'm working on becoming more open",
-        ],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q80',
-        prompt:
-            'How often do you naturally express appreciation to those close to you?',
-        options: [
-          'Very often',
-          'Quite often',
-          'Occasionally',
-          "I'm trying to improve",
-        ],
       ),
       OnboardingQuestion(
         id: 'ch3_q81',
@@ -977,27 +858,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
           'A combination depending on the situation',
         ],
         ch4Status: Ch4Status.optional,
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q82',
-        prompt:
-            'How important is continuously improving yourself within marriage?',
-        options: [
-          'Extremely important',
-          'Very important',
-          'Somewhat important',
-          "I'm still developing this mindset",
-        ],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q83',
-        prompt: 'Which statement best reflects your approach to forgiveness?',
-        options: [
-          'I forgive quickly',
-          'I usually forgive after discussion',
-          'It takes me time',
-          'It depends on the situation',
-        ],
       ),
       OnboardingQuestion(
         id: 'ch3_q84',
@@ -1051,27 +911,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         ch4Status: Ch4Status.required,
       ),
       OnboardingQuestion(
-        id: 'ch3_q88',
-        prompt:
-            'How would you describe your daily screen time outside of work or study?',
-        options: [
-          'Very little',
-          'Moderate',
-          'Quite a lot',
-          'It varies depending on the day',
-        ],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q89',
-        prompt: 'Which statement best reflects your use of technology at home?',
-        options: [
-          'I prefer technology only when necessary',
-          'I enjoy a balanced use of technology',
-          'I enjoy using technology regularly',
-          'Technology is a major part of my lifestyle',
-        ],
-      ),
-      OnboardingQuestion(
         id: 'ch3_q90',
         prompt:
             'How important are healthy phone boundaries during family time?',
@@ -1083,44 +922,12 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         ],
         ch4Status: Ch4Status.optional,
       ),
-      OnboardingQuestion(
-        id: 'ch3_q91',
-        prompt: 'Which best describes your gaming habits?',
-        options: ["I don't play games", 'Occasionally', 'Weekly', 'Most days'],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q92',
-        prompt: 'How often do you watch television or streaming services?',
-        options: ['Rarely', 'Occasionally', 'Weekly', 'Most days'],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q93',
-        prompt:
-            'How often do you use technology to learn new skills or gain knowledge?',
-        options: [
-          'Daily',
-          'Several times a week',
-          'Weekly',
-          'Occasionally',
-          'Rarely',
-        ],
-      ),
     ],
   ),
   OnboardingCategory(
     id: 'health',
     name: 'Health & Well-being',
     questions: [
-      OnboardingQuestion(
-        id: 'ch3_q94',
-        prompt: 'How would you describe your overall health?',
-        options: [
-          'Excellent',
-          'Good',
-          'Fair',
-          "I'm currently working on improving my health",
-        ],
-      ),
       OnboardingQuestion(
         id: 'ch3_q95',
         prompt: 'How important is maintaining your physical health?',
@@ -1131,16 +938,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
           "I'm trying to make it more important",
         ],
         ch4Status: Ch4Status.optional,
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q96',
-        prompt: 'Which best describes your eating habits?',
-        options: [
-          'Very healthy',
-          'Mostly healthy',
-          'Fairly balanced',
-          "I'm working on improving my diet",
-        ],
       ),
       OnboardingQuestion(
         id: 'ch3_q97',
@@ -1157,73 +954,6 @@ const List<OnboardingCategory> _sourceQuestionGroups = [
         ],
         selectionType: QuestionSelectionType.multi,
         ch4Status: Ch4Status.optional,
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q98',
-        prompt: 'How would you describe your sleeping habits?',
-        options: [
-          'Very consistent',
-          'Mostly consistent',
-          'Irregular due to work or study',
-          "I'm working on improving my routine",
-        ],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q99',
-        prompt: 'When life becomes stressful, what helps you the most?',
-        options: [
-          "Worship and Du'a",
-          'Talking with family or friends',
-          'Exercise',
-          'Quiet time and reflection',
-          'Keeping busy',
-          'A combination of these',
-        ],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q100',
-        prompt:
-            'How much time do you intentionally make for your personal well-being?',
-        options: [
-          'Every day',
-          'Several times a week',
-          'Weekly',
-          'Occasionally',
-          'Rarely',
-        ],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q101',
-        prompt:
-            'Do you currently have any long-term medical conditions that may affect your daily life?',
-        options: ['No', 'Yes', "I'd prefer to discuss this privately later"],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q102',
-        prompt:
-            'Do you have any disabilities or accessibility requirements that may affect daily life?',
-        options: ['No', 'Yes', "I'd prefer to discuss this privately later"],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q103',
-        prompt:
-            'Which statement best describes your approach to looking after your long-term health?',
-        options: [
-          'I actively prioritise my health',
-          'I try my best to stay healthy',
-          'I am gradually improving my habits',
-          "I haven't focused on this much yet",
-        ],
-      ),
-      OnboardingQuestion(
-        id: 'ch3_q104',
-        prompt: 'Which statement best describes you today?',
-        options: [
-          "I'm happy with who I am and ready for marriage.",
-          "I'm always striving to become a better Muslim.",
-          "I'm still growing and improving every day.",
-          'I believe marriage will help me become a better person.',
-        ],
       ),
     ],
   ),
@@ -1253,11 +983,8 @@ final List<OnboardingCategory> chapter3Categories = [
       'ch3_q38',
       'ch3_q39',
       'ch3_q40',
-      'ch3_q41',
-      'ch3_q42',
       'ch3_q43',
       'ch3_q44',
-      'ch3_q45',
       'ch3_q46',
       'ch3_q49',
       'ch3_q50',
@@ -1272,10 +999,8 @@ final List<OnboardingCategory> chapter3Categories = [
       'ch3_q23',
       'ch3_q25',
       'ch3_q26',
-      'ch3_q27',
       'ch3_q28',
       'ch3_q31',
-      'ch3_q32',
     ]),
   ),
   OnboardingCategory(
@@ -1299,7 +1024,6 @@ final List<OnboardingCategory> chapter3Categories = [
       'ch3_q7',
       'ch3_q8',
       'ch3_q9',
-      'ch3_q10',
     ]),
   ),
   OnboardingCategory(
@@ -1312,7 +1036,6 @@ final List<OnboardingCategory> chapter3Categories = [
       'ch3_q15',
       'ch3_q19',
       'ch3_q20',
-      'ch3_q21',
       'ch3_q22',
       'ch3_q47',
       'ch3_q67',
@@ -1322,13 +1045,7 @@ final List<OnboardingCategory> chapter3Categories = [
   OnboardingCategory(
     id: 'education_career',
     name: 'Education, Career & Work',
-    questions: _questions([
-      'ch3_q11',
-      'ch3_q16',
-      'ch3_q17',
-      'ch3_q18',
-      'ch3_q63',
-    ]),
+    questions: _questions(['ch3_q11', 'ch3_q16', 'ch3_q18', 'ch3_q63']),
   ),
   OnboardingCategory(
     id: 'home_roles',
@@ -1337,7 +1054,6 @@ final List<OnboardingCategory> chapter3Categories = [
       'ch3_q64',
       'ch3_q65',
       'ch3_q66',
-      'ch3_q69',
       'ch3_q70',
       'ch3_q71',
       'ch3_q72',
@@ -1347,23 +1063,12 @@ final List<OnboardingCategory> chapter3Categories = [
   OnboardingCategory(
     id: 'communication_conflict',
     name: 'Communication & Conflict',
-    questions: _questions([
-      'ch3_q74',
-      'ch3_q75',
-      'ch3_q76',
-      'ch3_q77',
-      'ch3_q78',
-      'ch3_q79',
-      'ch3_q80',
-      'ch3_q81',
-      'ch3_q82',
-      'ch3_q83',
-    ]),
+    questions: _questions(['ch3_q74', 'ch3_q75', 'ch3_q78', 'ch3_q81']),
   ),
   OnboardingCategory(
     id: 'personality_connection',
     name: 'Personality & Connection',
-    questions: _questions(['ch3_q61', 'ch3_q62', 'ch3_q84']),
+    questions: _questions(['ch3_q61', 'ch3_q84']),
   ),
   OnboardingCategory(
     id: 'lifestyle_wellbeing',
@@ -1376,35 +1081,14 @@ final List<OnboardingCategory> chapter3Categories = [
       'ch3_q55',
       'ch3_q56',
       'ch3_q57',
-      'ch3_q58',
-      'ch3_q59',
       'ch3_q60',
-      'ch3_q94',
       'ch3_q95',
-      'ch3_q96',
       'ch3_q97',
-      'ch3_q98',
-      'ch3_q99',
-      'ch3_q100',
-      'ch3_q101',
-      'ch3_q102',
-      'ch3_q103',
-      'ch3_q104',
     ]),
   ),
   OnboardingCategory(
     id: 'digital_boundaries',
     name: 'Digital Life, Privacy & Boundaries',
-    questions: _questions([
-      'ch3_q85',
-      'ch3_q86',
-      'ch3_q87',
-      'ch3_q88',
-      'ch3_q89',
-      'ch3_q90',
-      'ch3_q91',
-      'ch3_q92',
-      'ch3_q93',
-    ]),
+    questions: _questions(['ch3_q85', 'ch3_q86', 'ch3_q87', 'ch3_q90']),
   ),
 ];

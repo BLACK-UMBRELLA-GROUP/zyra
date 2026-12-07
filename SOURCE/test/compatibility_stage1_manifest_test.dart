@@ -4,6 +4,41 @@ import '../tools/compatibility_stage1/bank_adapter.dart';
 import '../tools/compatibility_stage1/manifest.dart';
 import '../tools/compatibility_stage1/models.dart';
 
+const _retiredQuestionNumbers = <int>{
+  10,
+  17,
+  21,
+  27,
+  32,
+  41,
+  42,
+  45,
+  58,
+  59,
+  62,
+  69,
+  76,
+  77,
+  79,
+  80,
+  82,
+  83,
+  88,
+  89,
+  91,
+  92,
+  93,
+  94,
+  96,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+};
+
 void main() {
   group('Unwired Stage 1 canonical manifest', () {
     test(
@@ -12,14 +47,12 @@ void main() {
         final bank = readStaticBankSnapshot();
         final manifest = buildManifest(bank);
         expect(validateManifest(manifest), isNull);
-        expect(bank.answers, hasLength(105));
+        expect(bank.answers, hasLength(73));
         expect(bank.answers.map((answer) => answer.questionId).toSet(), {
-          for (var number = 1; number <= 104; number++) 'ch3_q$number',
+          for (var number = 1; number <= 104; number++)
+            if (!_retiredQuestionNumbers.contains(number)) 'ch3_q$number',
         });
-        expect(
-          bank.answers.map((answer) => answer.key).toSet(),
-          hasLength(105),
-        );
+        expect(bank.answers.map((answer) => answer.key).toSet(), hasLength(73));
         final eligible = bank.answers.where(
           (answer) => answer.preferenceEligible,
         );
@@ -107,9 +140,10 @@ void main() {
         final mapped = canonicalOwnAnswerQuestionNumbers.values
             .expand((numbers) => numbers)
             .toList();
-        expect(mapped, hasLength(104));
+        expect(mapped, hasLength(72));
         expect(mapped.toSet(), {
-          for (var number = 1; number <= 104; number++) number,
+          for (var number = 1; number <= 104; number++)
+            if (!_retiredQuestionNumbers.contains(number)) number,
         });
       },
     );
@@ -145,7 +179,7 @@ void main() {
         final informationOnly = manifest.answers
             .where((answer) => !answer.preferenceEligible)
             .toList();
-        expect(informationOnly, hasLength(33));
+        expect(informationOnly, hasLength(1));
         expect(
           informationOnly
               .map((answer) => answer.key)
@@ -361,7 +395,7 @@ void main() {
           'unscored target': _replaceControl(
             manifest,
             first.id,
-            _copyControl(first, targetKey: 'ch3_q62'),
+            _copyControl(first, targetKey: 'ch3_q19'),
           ),
           'unmapped category': _replaceControl(
             manifest,

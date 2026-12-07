@@ -8,6 +8,18 @@ links: []
 owner: ZYRA chat
 ---
 
+QUESTION REMOVAL — 6 DEC 2026 DECISION, IMPLEMENTED 7 DEC 2026 / DR-ZYRA-459:
+32 of the 33 NONE questions were removed from the app bank following the
+6 Dec decision. `ch3_q19` Mahr is kept unchanged (Founder, 7 Dec), still with
+no partner question until its own line. Chapter 3 now has 72 retained IDs:
+72 questions for brothers and 71 for sisters (Q39 is men-only). Chapter 4
+is unchanged: 71 preference IDs, 70 screens for brothers and 71 for sisters.
+Retained IDs and saved values are unchanged; retired saved answers pass
+through ordinary app saves without joining visible lists, counts or scoring.
+The historical classification and totals below remain as recorded. Server
+catch-up stays pending in DOC-ZYRA-0605 row 1; no live change was made.
+
+
 FEATURE NAME
 SEEKER ONBOARDING QUESTIONS
 Document: Chapter 3 Classification — Chapter 4 Mapping

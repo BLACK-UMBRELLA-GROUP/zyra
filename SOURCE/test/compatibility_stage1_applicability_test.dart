@@ -352,7 +352,7 @@ void main() {
     });
 
     test(
-      'None exclusivity is explicit only for q37/q97, not inferred for q62',
+      'None exclusivity is explicit only for q37/q97; Mahr stays unscored',
       () {
         for (final answer in manifest.answers) {
           expect(
@@ -363,13 +363,13 @@ void main() {
             reason: answer.key,
           );
         }
-        final q62 = manifest.answers.singleWhere(
-          (answer) => answer.key == 'ch3_q62',
+        final q19 = manifest.answers.singleWhere(
+          (answer) => answer.key == 'ch3_q19',
         );
-        expect(q62.selection, Selection.multi);
-        expect(q62.preferenceEligible, isFalse);
+        expect(q19.selection, Selection.single);
+        expect(q19.preferenceEligible, isFalse);
         expect(
-          manifest.preferences.any((control) => control.targetKey == q62.key),
+          manifest.preferences.any((control) => control.targetKey == q19.key),
           isFalse,
         );
       },

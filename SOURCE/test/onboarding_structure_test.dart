@@ -7,9 +7,44 @@ import 'package:zyra/models/journey_bio.dart';
 import 'package:zyra/models/onboarding_question.dart';
 import 'package:zyra/services/zyra_onboarding_answers_service.dart';
 
+const _retiredQuestionNumbers = <int>{
+  10,
+  17,
+  21,
+  27,
+  32,
+  41,
+  42,
+  45,
+  58,
+  59,
+  62,
+  69,
+  76,
+  77,
+  79,
+  80,
+  82,
+  83,
+  88,
+  89,
+  91,
+  92,
+  93,
+  94,
+  96,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+};
+
 void main() {
   group('Founder-approved onboarding structure', () {
-    test('keeps every original Values question exactly once per gender', () {
+    test('keeps every retained Values question exactly once per gender', () {
       List<OnboardingQuestion> visibleFor(String gender) => [
         for (final category in chapter3Categories)
           ...category.questions.where(
@@ -21,14 +56,56 @@ void main() {
       final women = visibleFor('female');
 
       expect(chapter3Categories, hasLength(11));
-      expect(men.map((question) => question.id).toSet(), hasLength(104));
-      expect(men, hasLength(104));
-      expect(women.map((question) => question.id).toSet(), hasLength(103));
-      expect(women, hasLength(103));
+      expect(men.map((question) => question.id).toSet(), hasLength(72));
+      expect(men, hasLength(72));
+      expect(women.map((question) => question.id).toSet(), hasLength(71));
+      expect(women, hasLength(71));
       expect(men.map((question) => question.id).toSet(), {
-        for (var index = 1; index <= 104; index++) 'ch3_q$index',
+        for (var index = 1; index <= 104; index++)
+          if (!_retiredQuestionNumbers.contains(index)) 'ch3_q$index',
       });
     });
+
+    test(
+      'only retained Mahr lacks a partner question and counts follow the bank',
+      () {
+        final questions = chapter3Categories.expand(
+          (category) => category.questions,
+        );
+        expect(
+          questions
+              .where((question) => question.ch4Status == Ch4Status.none)
+              .map((question) => question.id),
+          ['ch3_q19'],
+        );
+        expect(retiredChapter3QuestionIds, {
+          for (final number in _retiredQuestionNumbers) 'ch3_q$number',
+        });
+        for (final category in chapter3Categories) {
+          expect(
+            category.questions.length,
+            greaterThanOrEqualTo(2),
+            reason: category.id,
+          );
+        }
+        final preferences = questions.where(
+          (question) => question.ch4Status != Ch4Status.none,
+        );
+        expect(
+          preferences.map((question) => question.id).toSet(),
+          hasLength(71),
+        );
+        expect(
+          preferences.where((question) => question.visibleFor('female')),
+          hasLength(70),
+        );
+        expect(
+          preferences.where((question) => question.visibleFor('male')),
+          hasLength(71),
+        );
+        // Chapter 4 asks about the counterpart: brothers see the female bank.
+      },
+    );
 
     test('keeps the two ch3_q26 client variants distinct', () {
       final variants = chapter3Categories
@@ -78,12 +155,12 @@ void main() {
 
       final actual = generatedBlock(sql);
       expect(actual, onboardingBankExpectedSqlValues());
-      expect(onboardingBankContract, hasLength(105));
+      expect(onboardingBankContract, hasLength(73));
 
       // Evidence for OA-ZYRA-196's failure mode: simulate one question being
       // removed from only the SQL copy. The exact detector must disagree.
       final oneSidedSql = sql.replaceFirst(
-        "    ('ch3_q104', 'all', false, NULL, '[]'::jsonb)",
+        "    ('ch3_q19', 'all', false, NULL, '[]'::jsonb),",
         '',
       );
       expect(

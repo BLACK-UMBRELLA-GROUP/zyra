@@ -1,0 +1,54 @@
+{
+  "question": 275,
+  "line": 196,
+  "found_at": "2026-12-07T21:05:09.774139+00:00",
+  "scope": "static source review; no live connection or source mutation",
+  "evidence": [
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "lines": [
+        126,
+        141,
+        322,
+        330
+      ],
+      "finding": "restore filters to current bank; prune drops all non-bank non-bio answers"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+      "lines": [
+        79,
+        88,
+        444,
+        479
+      ],
+      "finding": "ordinary repository saves draft.answers through syncAnswers"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/values_preferences_flow.dart",
+      "lines": [
+        176,
+        184,
+        292,
+        301
+      ],
+      "finding": "ordinary restore filters current bank then checkpoint saves the filtered map"
+    },
+    {
+      "path": "SOURCE/lib/services/zyra_onboarding_answers_service.dart",
+      "lines": [
+        398,
+        405,
+        433,
+        435
+      ],
+      "finding": "upsert replaces supplied JSON section; defaultToNull false preserves omitted columns, not omitted JSON keys"
+    }
+  ],
+  "required_invariant": "Exactly32removed saved values remain where they are; no source implementation until scope reconciled",
+  "candidate": "implementing authorized line196",
+  "line191": "notmodified; Q274 remains external",
+  "approval": "Main-chat implementation-scope question; not a new Founder-only protective approval",
+  "checks": "pending baseline named checks; no implementation proof claimed",
+  "resolution": "OWNER WITHDRAWN; explicit requirement authorizes exact32 unchanged opaque carry-through in app drafts/checkpoints; no new approval or server change"
+}

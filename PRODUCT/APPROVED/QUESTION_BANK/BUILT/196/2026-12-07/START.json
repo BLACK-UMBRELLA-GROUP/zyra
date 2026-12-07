@@ -1,0 +1,16 @@
+{
+  "line": 196,
+  "started": "2026-12-07T21:03:13.577648+00:00",
+  "state": "ACTIVE; sole SOURCE/index writer for line196",
+  "baseline": "245b49382f4b8b8dff58f5984cc4b5a5ac7809c9",
+  "origin_main": "245b49382f4b8b8dff58f5984cc4b5a5ac7809c9",
+  "start_pack_bytes": 25376,
+  "mandatory_lessons_bytes": 28473,
+  "index_entries": 11590,
+  "index_sha256": "ad9f2caf89dc8c79e86db6cec45e872df3187e4d50cc81bb5b29c17cd2442c8e",
+  "line191": "QUESTION Q274; released; candidate untouched",
+  "authority": "Founder7DecGO; DOC-ZYRA-0604; DR-ZYRA-459/462; q19 exception7Dec; App now, server list later",
+  "disk_available_gib": 21,
+  "live": false,
+  "translations": "191notBUILT; no language edits; fresh inventory required191"
+}

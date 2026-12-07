@@ -504,3 +504,19 @@ Supabase project `sxoaxonzjqkgajmlagyk`. Config in
 `lib/config/supabase_config.dart` (gitignored, real values in place).
 Migrations source-controlled in `supabase/migrations/` — keep them in
 sync with the live project (`list_migrations`) after any DB change.
+
+## Chapter 3 bank — line 196
+
+The app asks the retained 72 Chapter 3 questions for brothers and 71 for
+sisters. Chapter 4 keeps 70 counterpart questions for brothers and 71 for
+sisters. Counts and progress derive from the active bank; retained IDs and
+values keep their meaning. Exactly 32 retired IDs remain opaque in restored
+answer drafts and checkpoints so a later ordinary save keeps their saved
+values. They appear in no active question, progress total or scoring unit.
+This app change and the marked SQL test mirror do not update the server’s
+question list; SERVER_CATCH_UP row 1 remains open until server work is authorized.
+Line 191 must take a fresh source inventory before adding translations.
+
+Focused checks use the protected driver with `--no-pub`: onboarding structure,
+Stage 1 manifest/validation/applicability, compatibility editors and onboarding
+checkpoint persistence. No live database or migration is involved.

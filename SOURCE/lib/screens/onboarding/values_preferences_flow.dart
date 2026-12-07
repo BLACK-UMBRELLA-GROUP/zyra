@@ -173,6 +173,12 @@ class _ValuesPreferencesFlowState extends State<ValuesPreferencesFlow> {
 
       AppState.instance.saveJourneyBio(snapshot.journeyBio);
       _canonicalAmberOptions = snapshot.canonicalAmberOptions;
+      // Retired questions stay out of steps/counts; retain their saved values.
+      for (final entry in snapshot.ch3Answers.entries) {
+        if (retiredChapter3QuestionIds.contains(entry.key)) {
+          _ch3Answers[entry.key] = entry.value;
+        }
+      }
       for (final category in chapter3Categories) {
         for (final question in category.questions) {
           final persisted = ZyraOnboardingAnswersService.persistedQuestionId(
@@ -274,7 +280,11 @@ class _ValuesPreferencesFlowState extends State<ValuesPreferencesFlow> {
         for (final category in chapter3Categories)
           for (final question in _visible(category)) question.responseKey,
       };
-      _ch3Answers.removeWhere((id, _) => !stillVisible.contains(id));
+      _ch3Answers.removeWhere(
+        (id, _) =>
+            !retiredChapter3QuestionIds.contains(id) &&
+            !stillVisible.contains(id),
+      );
       _ch4Preferences.removeWhere((id, _) => !stillVisible.contains(id));
       _ch4HardRequirement.removeWhere((id, _) => !stillVisible.contains(id));
 

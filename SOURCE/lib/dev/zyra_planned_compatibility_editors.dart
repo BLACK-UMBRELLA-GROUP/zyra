@@ -127,7 +127,8 @@ class ZyraCompatibilityDraft {
     };
 
     for (final entry in rawAnswers.entries) {
-      if (entry.key.startsWith('bio_')) {
+      if (entry.key.startsWith('bio_') ||
+          retiredChapter3QuestionIds.contains(entry.key)) {
         answers[entry.key] = _copyAnswerValue(entry.value);
       }
     }
@@ -325,7 +326,10 @@ class ZyraCompatibilityDraft {
         for (final question in visibleQuestions(category)) question.responseKey,
     };
     answers.removeWhere(
-      (key, _) => !key.startsWith('bio_') && !visibleKeys.contains(key),
+      (key, _) =>
+          !key.startsWith('bio_') &&
+          !retiredChapter3QuestionIds.contains(key) &&
+          !visibleKeys.contains(key),
     );
     // Hidden preference values keep their original keys and are excluded from
     // the visible bank. A plain save must not clear an unmatched legacy light.

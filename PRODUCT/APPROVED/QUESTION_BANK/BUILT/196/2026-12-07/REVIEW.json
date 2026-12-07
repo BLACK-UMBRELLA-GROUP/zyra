@@ -1,0 +1,11 @@
+{
+  "verdict": "PASS",
+  "method": "independent read-only source/diff review",
+  "retired": 32,
+  "old_definitions": 105,
+  "retained_definitions": 73,
+  "retained_blocks_and_group_order": "exact baseline minus32; q19unchanged",
+  "sql": "outside marked block exact;32rows removed; finalcomma adjusted",
+  "saved_answers": "exact32opaque passthrough; unknown unrelated keys still pruned; all127focusedchecks PASS",
+  "limits": "No live database, native build, phone or whole local suite"
+}

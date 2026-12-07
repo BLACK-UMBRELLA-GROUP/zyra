@@ -217,7 +217,7 @@ void main() {
   test(
     'an information-only answer does not acquire a hard or scoring control',
     () {
-      final answer = manifest.answers.singleWhere((a) => a.key == 'ch3_q62');
+      final answer = manifest.answers.singleWhere((a) => a.key == 'ch3_q19');
       expect(answer.preferenceEligible, isFalse);
       final input = fresh();
       final unsupported = RawPreference(

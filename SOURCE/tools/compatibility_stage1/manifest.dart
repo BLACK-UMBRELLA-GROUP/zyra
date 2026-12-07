@@ -37,57 +37,17 @@ const canonicalCategoryNames = <String, String>{
 /// grants ownership. Information-only answers are accounted for here but do
 /// not thereby gain a scoring unit. This does not regroup onboarding UI.
 const canonicalOwnAnswerQuestionNumbers = <String, List<int>>{
-  'deen_practice': [
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    49,
-    50,
-    51,
-  ],
-  'marriage_intentions': [1, 23, 25, 26, 27, 28, 31, 32],
+  'deen_practice': [33, 34, 35, 36, 37, 38, 39, 40, 43, 44, 46, 49, 50, 51],
+  'marriage_intentions': [1, 23, 25, 26, 28, 31],
   'children_parenting': [2, 3, 24, 29, 48],
-  'family_in_laws': [4, 5, 6, 7, 8, 9, 10],
-  'finances_provision': [12, 13, 14, 15, 19, 20, 21, 22, 47, 67, 68],
-  'education_career': [11, 16, 17, 18, 63],
-  'home_roles': [64, 65, 66, 69, 70, 71, 72, 73],
-  'communication_conflict': [74, 75, 76, 77, 78, 79, 80, 81, 82, 83],
-  'personality_connection': [61, 62, 84],
-  'lifestyle_wellbeing': [
-    30,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-  ],
-  'digital_boundaries': [85, 86, 87, 88, 89, 90, 91, 92, 93],
+  'family_in_laws': [4, 5, 6, 7, 8, 9],
+  'finances_provision': [12, 13, 14, 15, 19, 20, 22, 47, 67, 68],
+  'education_career': [11, 16, 18, 63],
+  'home_roles': [64, 65, 66, 70, 71, 72, 73],
+  'communication_conflict': [74, 75, 78, 81],
+  'personality_connection': [61, 84],
+  'lifestyle_wellbeing': [30, 52, 53, 54, 55, 56, 57, 60, 95, 97],
+  'digital_boundaries': [85, 86, 87, 90],
 };
 
 /// Eligible topic inventory, not a per-person denominator. The old optional
@@ -261,33 +221,24 @@ String? validateManifest(Manifest manifest) {
   if (!_sameList(manifest.categories, canonicalCategoryIds)) {
     return 'Missing, duplicate or reordered canonical category';
   }
-  final mappedNumbers = canonicalOwnAnswerQuestionNumbers.values
-      .expand((v) => v)
-      .toList();
-  if (mappedNumbers.length != 104 ||
-      mappedNumbers.toSet().length != 104 ||
-      !mappedNumbers.toSet().containsAll(
-        List.generate(104, (index) => index + 1),
-      )) {
-    return 'Ambiguous own-answer category inventory';
-  }
-  if (manifest.answers.length != 105) {
-    return 'Incomplete own-answer inventory';
-  }
   final sourceSnapshot = readStaticBankSnapshot();
   final sourceByKey = {
     for (final answer in sourceSnapshot.answers) answer.key: answer,
   };
-  final expectedKeys = <String>{
-    for (var number = 1; number <= 104; number++)
-      if (number == 26) ...{
-        'ch3_q26::male',
-        'ch3_q26::female',
-      } else if (number == 39)
-        'ch3_q39::male'
-      else
-        'ch3_q$number',
-  };
+  final sourceNumbers = sourceSnapshot.answers
+      .map((answer) => int.parse(answer.questionId.substring('ch3_q'.length)))
+      .toSet();
+  final mappedNumbers = canonicalOwnAnswerQuestionNumbers.values
+      .expand((v) => v)
+      .toList();
+  if (mappedNumbers.length != mappedNumbers.toSet().length ||
+      !_sameSet(mappedNumbers.toSet(), sourceNumbers)) {
+    return 'Ambiguous own-answer category inventory';
+  }
+  if (manifest.answers.length != sourceSnapshot.answers.length) {
+    return 'Incomplete own-answer inventory';
+  }
+  final expectedKeys = sourceByKey.keys.toSet();
   final answersByKey = <String, AnswerDefinition>{};
   for (final answer in manifest.answers) {
     if (answersByKey.containsKey(answer.key)) {
@@ -330,7 +281,7 @@ String? validateManifest(Manifest manifest) {
       return 'Bank metadata differs from declared source version';
     }
     final expectedSelection =
-        const {'ch3_q37', 'ch3_q62', 'ch3_q97'}.contains(answer.questionId)
+        const {'ch3_q37', 'ch3_q97'}.contains(answer.questionId)
         ? Selection.multi
         : Selection.single;
     if (answer.selection != expectedSelection) {

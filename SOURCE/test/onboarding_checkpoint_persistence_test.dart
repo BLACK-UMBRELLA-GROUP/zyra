@@ -401,6 +401,50 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('Values edits preserve retired saved answers in checkpoints', (
+    tester,
+  ) async {
+    final first = chapter3Categories.first.questions.first;
+    final second = chapter3Categories.first.questions[1];
+    final third = chapter3Categories.first.questions[2];
+    final retired = <String, dynamic>{
+      for (final id in retiredChapter3QuestionIds)
+        id: id == 'ch3_q62'
+            ? <String>['First saved value', 'Second saved value']
+            : 'Saved $id',
+    };
+    expect(retired, hasLength(32));
+    _savedRow = {
+      'ch3_answers': {
+        ...retired,
+        first.id: first.options.first,
+        'ch3_q999': 'Unrelated unknown answer',
+      },
+      'ch4_preferences': {},
+      'ch4_hard_requirements': {},
+    };
+    await _mountValues(tester);
+    expect(_writes, 0);
+    expect(find.text(second.prompt), findsWidgets);
+    expect(find.text(first.prompt), findsNothing);
+    await tester.tap(find.text(second.options.first));
+    await tester.pump();
+    await tester.tap(find.byKey(const ValueKey('onboarding_continue')));
+    await tester.pumpAndSettle();
+
+    expect(find.text(third.prompt), findsWidgets);
+    expect(_writes, 1);
+    final answers = _lastPayload!['ch3_answers'] as Map;
+    expect(answers[first.id], first.options.first);
+    expect(answers[second.id], second.options.first);
+    for (final entry in retired.entries) {
+      expect(answers[entry.key], entry.value, reason: entry.key);
+    }
+    expect(answers.containsKey('ch3_q999'), isFalse);
+    expect(_savedRow!['ch3_answers'], answers);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets(
     'finish later saves only the partial draft and cannot bypass IDV',
     (tester) async {
