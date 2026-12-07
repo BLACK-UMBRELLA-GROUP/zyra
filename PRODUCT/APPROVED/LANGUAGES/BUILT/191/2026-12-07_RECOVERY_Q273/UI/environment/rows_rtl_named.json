@@ -1,0 +1,306 @@
+[
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "my_zyra_ar_430_normal",
+    "state": "my_zyra_ar_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "my_zyra_ar_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "profiles_ar_430_normal",
+    "state": "profiles_ar_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "profiles_ar_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "journey_scene_ar_430_normal",
+    "state": "journey_scene_ar_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "journey_scene_ar_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "my_zyra_ar_430_large",
+    "state": "my_zyra_ar_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "my_zyra_ar_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "profiles_ar_430_large",
+    "state": "profiles_ar_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "profiles_ar_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "journey_scene_ar_430_large",
+    "state": "journey_scene_ar_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "journey_scene_ar_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "my_zyra_ar_375_normal",
+    "state": "my_zyra_ar_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "my_zyra_ar_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "profiles_ar_375_normal",
+    "state": "profiles_ar_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "profiles_ar_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "journey_scene_ar_375_normal",
+    "state": "journey_scene_ar_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "journey_scene_ar_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "my_zyra_ar_375_large",
+    "state": "my_zyra_ar_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "my_zyra_ar_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "profiles_ar_375_large",
+    "state": "profiles_ar_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "profiles_ar_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "journey_scene_ar_375_large",
+    "state": "journey_scene_ar_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "journey_scene_ar_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "my_zyra_ur_430_normal",
+    "state": "my_zyra_ur_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "my_zyra_ur_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "profiles_ur_430_normal",
+    "state": "profiles_ur_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "profiles_ur_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "journey_scene_ur_430_normal",
+    "state": "journey_scene_ur_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "journey_scene_ur_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "my_zyra_ur_430_large",
+    "state": "my_zyra_ur_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "my_zyra_ur_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "profiles_ur_430_large",
+    "state": "profiles_ur_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "profiles_ur_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "journey_scene_ur_430_large",
+    "state": "journey_scene_ur_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "journey_scene_ur_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "my_zyra_ur_375_normal",
+    "state": "my_zyra_ur_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "my_zyra_ur_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "profiles_ur_375_normal",
+    "state": "profiles_ur_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "profiles_ur_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "journey_scene_ur_375_normal",
+    "state": "journey_scene_ur_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "journey_scene_ur_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "my_zyra_ur_375_large",
+    "state": "my_zyra_ur_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "my_zyra_ur_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "profiles_ur_375_large",
+    "state": "profiles_ur_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "profiles_ur_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [],
+    "tab": 0
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "journey_scene_ur_375_large",
+    "state": "journey_scene_ur_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "journey_scene_ur_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "seal": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-06_Q272_IOS/HELD.json",
+  "sealed_candidates": 61,
+  "sealed_tools": 4,
+  "all_seals_ok": true,
+  "native": [
+    {
+      "path": "SOURCE/ios/Flutter/Debug.xcconfig",
+      "live_sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "held_sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "baseline_sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "state": "baseline"
+    },
+    {
+      "path": "SOURCE/ios/Flutter/Profile.xcconfig",
+      "live_sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "held_sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "baseline_sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "state": "baseline"
+    },
+    {
+      "path": "SOURCE/ios/Flutter/Release.xcconfig",
+      "live_sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "held_sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "baseline_sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "state": "baseline"
+    },
+    {
+      "path": "SOURCE/ios/Runner.xcodeproj/project.pbxproj",
+      "live_sha256": "de4769b5fe76c38a58b85fcb1071562bd84cd28f6a6475a36c49b4d2a66bb869",
+      "held_sha256": "9220df9db048fae40e120068c51b8ab17c5eeeee37c8b6a020d6313f2e75b528",
+      "baseline_sha256": "de4769b5fe76c38a58b85fcb1071562bd84cd28f6a6475a36c49b4d2a66bb869",
+      "state": "baseline"
+    },
+    {
+      "path": "SOURCE/ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "live_sha256": "b8aadefe2eb094ed5e17718db5eef01df028f014d4723b3127292d231778f081",
+      "held_sha256": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f",
+      "baseline_sha256": "b8aadefe2eb094ed5e17718db5eef01df028f014d4723b3127292d231778f081",
+      "state": "baseline"
+    },
+    {
+      "path": "SOURCE/ios/Runner/AppDelegate.swift",
+      "live_sha256": "8e43407483157a86cee4008d4252084aabb48bf87a058d748a4785a602eb9f4e",
+      "held_sha256": "4fd7f7d1d2278799a140a959ff809ab35acef97e60020538da119f8086cf8eec",
+      "baseline_sha256": "8e43407483157a86cee4008d4252084aabb48bf87a058d748a4785a602eb9f4e",
+      "state": "baseline"
+    },
+    {
+      "path": "SOURCE/ios/Runner/ZyraTranslationGuard.swift",
+      "live_sha256": null,
+      "held_sha256": "d184c8a62853c7da6e95812c48727c9fbd72764488d5a7872224ab67cc9911a0",
+      "baseline_sha256": null,
+      "state": "absent"
+    },
+    {
+      "path": "SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift",
+      "live_sha256": null,
+      "held_sha256": "d484dc63dc3deb2fba0c2d61798f60ba7d7956192c791ca3b3ec0ba5be4f06f8",
+      "baseline_sha256": null,
+      "state": "absent"
+    },
+    {
+      "path": "SOURCE/pubspec.lock",
+      "live_sha256": "85479c7ee094f38c0969f848cdb8d90e59912cd6a8e8645bad50e6c1ebf7b994",
+      "held_sha256": "85479c7ee094f38c0969f848cdb8d90e59912cd6a8e8645bad50e6c1ebf7b994",
+      "baseline_sha256": "1456bc466a68411eaadb94947e044c9643c385da608473e4c21a0036c3a860dc",
+      "state": "candidate"
+    },
+    {
+      "path": "SOURCE/pubspec.yaml",
+      "live_sha256": "8b86f0cb381e3df8fc8d57fba08d6172f44b80814922212afc0f25e48401552f",
+      "held_sha256": "8b86f0cb381e3df8fc8d57fba08d6172f44b80814922212afc0f25e48401552f",
+      "baseline_sha256": "0a642d6ceae9c2f1ec063a7bc6b9298d766431b94cb27b8f9d4d5ca98a5c0e28",
+      "state": "candidate"
+    },
+    {
+      "path": "SOURCE/tooling/language_ios_policy.json",
+      "live_sha256": null,
+      "held_sha256": "2a6de86e22154582c33b6d63acaf2de1a6dd6e29e7e32bc5ad60fa40ea2606f5",
+      "baseline_sha256": null,
+      "state": "absent"
+    },
+    {
+      "path": "SOURCE/tooling/language_ios_projection.test.mjs",
+      "live_sha256": null,
+      "held_sha256": "9dda8d9adef6ff738a3ba86966dca4174f779ab13e86ef41ccca4be02bae114a",
+      "baseline_sha256": null,
+      "state": "absent"
+    },
+    {
+      "path": "SOURCE/tooling/local_ios_overlay.mjs",
+      "live_sha256": "5b0887e1f1acff216e45b33f06c47b61a88f9ad1a88fa42f59da2653a1fe7686",
+      "held_sha256": "c045c22638c957b8d6edab5e6b6e126e4492a7579c3b35bf3d7a66fb7106b2e5",
+      "baseline_sha256": "5b0887e1f1acff216e45b33f06c47b61a88f9ad1a88fa42f59da2653a1fe7686",
+      "state": "baseline"
+    }
+  ],
+  "policy_sha256": "2a6de86e22154582c33b6d63acaf2de1a6dd6e29e7e32bc5ad60fa40ea2606f5",
+  "approved_resolved_sha256": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f",
+  "approved_pins": 11,
+  "assets": [
+    {
+      "filename": "GoogleToolboxForMac.xcframework.zip",
+      "bytes": 192905,
+      "sha256": "4e541c66b63f85ee3d7556cd505db041fe62784e680296de50cbaf92725965cd"
+    },
+    {
+      "filename": "MLImage.xcframework.zip",
+      "bytes": 17485,
+      "sha256": "9e206e2b1a7bd5e5c788fa3221616e61f8e9c1c1d0c12b9e81f20a24f3732103"
+    },
+    {
+      "filename": "MLKitBarcodeScanning.xcframework.zip",
+      "bytes": 22062078,
+      "sha256": "908da2e7448889be44d19b3476d02accca525d51a5d54d332c474cb23bce1cb4"
+    },
+    {
+      "filename": "MLKitCommon.xcframework.zip",
+      "bytes": 4220261,
+      "sha256": "87456955b5a61d2f8a68a12290d77a00ab1b679dfb0192785b94e53a0f8d0a3d"
+    },
+    {
+      "filename": "MLKitLanguageID.xcframework.zip",
+      "bytes": 10028136,
+      "sha256": "1bf2fed0e3513eedacd0edae8560c6abebfce8baa4d95c349170d213d2f4c25d"
+    },
+    {
+      "filename": "MLKitNaturalLanguage.xcframework.zip",
+      "bytes": 623908,
+      "sha256": "7c1e1b378281f814a053283b8d470b40eb0c95405fc1227dac3f279424fc3c0a"
+    },
+    {
+      "filename": "MLKitTranslate.xcframework.zip",
+      "bytes": 46930489,
+      "sha256": "8cb621486b01b5a55295b0236e3aece107e7624a7d15c1dd67e62e99d35eecdb"
+    },
+    {
+      "filename": "MLKitVision.xcframework.zip",
+      "bytes": 191584,
+      "sha256": "408a454ced451696ca2c98479c2db12d284b404a5d7daeeeffc6ac1dfb28942e"
+    },
+    {
+      "filename": "MLKitXenoCommon.xcframework.zip",
+      "bytes": 28389576,
+      "sha256": "46852be00814d9b6d66cccefaa7957e41c2bb29c3471adbf21e56ef44fe52e25"
+    },
+    {
+      "filename": "SSZipArchive.xcframework.zip",
+      "bytes": 712495,
+      "sha256": "1529d7e0dbd1e9ace91618f79698b58ba7a54ea98c49b1936c11fa946e8669a2"
+    },
+    {
+      "filename": "MLKitTranslate_resource.bundle.zip",
+      "bytes": 7171,
+      "sha256": "c64df63204a0cfa31c85efa8329ec1241b06849cfe47b03039e4868fecd25e47"
+    }
+  ],
+  "asset_bytes": 113376088,
+  "inspected_files_rehashed": 158,
+  "no_git.sb_sha256": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d",
+  "no_git_driver.mjs_sha256": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+  "zyra_xcode_backend.sh_sha256": "f2fcc29b36d61ea933103380c1abea4f0a1a9f6f700b92f21c8727a59abc4d98",
+  "zyra_xcode_backend.dart_sha256": "586ff12c72e0fde5733299016f6d8907967a637e82368ff8e0484520d408e988",
+  "sdk_pins.json_sha256": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d",
+  "source_trees": [
+    {
+      "identity": "app-check",
+      "revision": "3e33dd27dd4c69bd81c7c81fe61d8ccf58846902",
+      "gitTreeSha1": "5ef313599e5c447988a70d66ba94e76d707f7324",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/ios/SourcePackages/checkouts/app-check"
+    },
+    {
+      "identity": "appauth-ios",
+      "revision": "a7caeda164dc5108bf4649472b28a5af65dc6f33",
+      "gitTreeSha1": "16e427da2ff484b2eae04ea969fe3c515358f2ff",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/ios/SourcePackages/checkouts/AppAuth-iOS"
+    },
+    {
+      "identity": "google-mlkit-swiftpm",
+      "revision": "cb7b38136df5348b13056cd82a4f424fbd84ae6d",
+      "gitTreeSha1": "6646fd088fc2e5c0a2bd758feaae7c578448f962",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/sources/google-mlkit-swiftpm"
+    },
+    {
+      "identity": "googledatatransport",
+      "revision": "617af071af9aa1d6a091d59a202910ac482128f9",
+      "gitTreeSha1": "3f2f1380057d8256b2605859912544ce2fe6af08",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/sources/GoogleDataTransport"
+    },
+    {
+      "identity": "googlesignin-ios",
+      "revision": "08d8dcecafb575f98879ffdbb8302c1b9ad65d19",
+      "gitTreeSha1": "a82b5fbd76723da1a444b53d1985d4fa40b1b70d",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/ios/SourcePackages/checkouts/GoogleSignIn-iOS"
+    },
+    {
+      "identity": "googleutilities",
+      "revision": "92c8f6dc3ac375d6febdfcb3db68bc3d10633db3",
+      "gitTreeSha1": "eac5a0dc82f0f1f49123cb1ee42766fe4cfb623c",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/ios/SourcePackages/checkouts/GoogleUtilities"
+    },
+    {
+      "identity": "gtm-session-fetcher",
+      "revision": "a2ab612cb980066ee56d90d60d8462992c07f24b",
+      "gitTreeSha1": "4c5e0a5cd39e799d3cf8ccfabc5fdcbfc6bea93c",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/ios/SourcePackages/checkouts/gtm-session-fetcher"
+    },
+    {
+      "identity": "gtmappauth",
+      "revision": "56e0ccf09a6dd29dc7e68bdf729598240ca8aa16",
+      "gitTreeSha1": "d54651eef4c9d442db37a0c6d94e51611a71caec",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/ios/SourcePackages/checkouts/GTMAppAuth"
+    },
+    {
+      "identity": "interop-ios-for-google-sdks",
+      "revision": "040d087ac2267d2ddd4cca36c757d1c6a05fdbfe",
+      "gitTreeSha1": "55392e2226a40ea843cc3e22160df23d4cdc55dd",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/ios/SourcePackages/checkouts/interop-ios-for-google-sdks"
+    },
+    {
+      "identity": "nanopb",
+      "revision": "b7e1104502eca3a213b46303391ca4d3bc8ddec1",
+      "gitTreeSha1": "3812e0b4a170a1c20a44f8121aee1bfde061d5e2",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q272/sources/nanopb"
+    },
+    {
+      "identity": "promises",
+      "revision": "f4a19a3c313dc2616c70bb49d29a799fb16be837",
+      "gitTreeSha1": "95f344853faa861e68befbe7d1b4a493efddbd3f",
+      "cache": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/ios/SourcePackages/checkouts/promises"
+    }
+  ]
+}

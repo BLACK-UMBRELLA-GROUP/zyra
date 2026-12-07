@@ -1,0 +1,11 @@
+{
+  "scratch": "/Users/shakeelahmad/Documents/Codex/2026-12-07/zyra-line-191-recover-q273/work/catalog_recovery/regenerated_fixed_number_copy.dart",
+  "live": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart",
+  "formatted_expected_sha256": "fa101e9c5f74d3b2cb72a77040be3140be74bb5e6b6c81b593c496aa942dea9c",
+  "formatted_live_sha256": "fa101e9c5f74d3b2cb72a77040be3140be74bb5e6b6c81b593c496aa942dea9c",
+  "byte_identical_after_same_pinned_formatter": true,
+  "command": "node tooling/no_git_driver.mjs dart format <absolute work scratch file>",
+  "workdir": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE",
+  "source_writes": false,
+  "Flutter_or_native_invocations": false
+}

@@ -1,0 +1,143 @@
+{
+  "time": "2026-12-07T20:03:44.501510+00:00",
+  "source_root": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE",
+  "sha256": [
+    {
+      "path": "lib/dev/l10n/ar.json",
+      "content_digest": "5011774b6258f0e07c28f6040c3ad0e73f6001041de21b71bf403eb7f983868d"
+    },
+    {
+      "path": "lib/dev/l10n/az.json",
+      "content_digest": "9e8ff2a4b220e73526116ee5877cce974aa5ff089e8bfcc34f19c839cb200ed5"
+    },
+    {
+      "path": "lib/dev/l10n/bn.json",
+      "content_digest": "ae7ca97afdaf759c10ab06a23e06165e565ff3d3770a7d4a0cfe1b3c00dddbd6"
+    },
+    {
+      "path": "lib/dev/l10n/bs.json",
+      "content_digest": "e5dc3727281123588fed6320c85523343652a0272e8a9db4158485db952fa35a"
+    },
+    {
+      "path": "lib/dev/l10n/de.json",
+      "content_digest": "7beccb9bb2b990b56b05acf4d65fc54c0cf8dfb479ae2e2d716dee16ed413823"
+    },
+    {
+      "path": "lib/dev/l10n/en.json",
+      "content_digest": "93373b8f7aeb2bf22dfce8292b0b78de1634a9747f335f99944d56956bd4df44"
+    },
+    {
+      "path": "lib/dev/l10n/es.json",
+      "content_digest": "b657992e2311f55e07013e8dfbc1d100275737ffb438a8806a11f7a6ebb591ce"
+    },
+    {
+      "path": "lib/dev/l10n/fa.json",
+      "content_digest": "afafbb7893f9888e3eea76188964080fc10ac83463f939af7c452894195d9915"
+    },
+    {
+      "path": "lib/dev/l10n/fr.json",
+      "content_digest": "b4a1f2f360151da882c4089c67e502236d0b9f9adb8751a92db521f0b94d0a61"
+    },
+    {
+      "path": "lib/dev/l10n/ha.json",
+      "content_digest": "08bbbfb5961121a09d02a828f80831860e59ba1d7afee782bde094c4ae07165f"
+    },
+    {
+      "path": "lib/dev/l10n/hi.json",
+      "content_digest": "47a504331f18304feb519b1f74732298be4885b8a62c17f90659fc66cdbb6ae1"
+    },
+    {
+      "path": "lib/dev/l10n/id.json",
+      "content_digest": "23b0fd77c2ebb3085e98d1b108b35533c6add43b7b036733f48192a525c5b68e"
+    },
+    {
+      "path": "lib/dev/l10n/it.json",
+      "content_digest": "1ddbc440d9dd3700b7cddee032049773352b04c0121dcef0f53afe3cb6270d3e"
+    },
+    {
+      "path": "lib/dev/l10n/kk.json",
+      "content_digest": "e8fff9d832aa38d8edd6989c846c925ff74c358208c0aed1a315f596e36f32d5"
+    },
+    {
+      "path": "lib/dev/l10n/ms.json",
+      "content_digest": "71e7679c56cc0081d2afc3535d4631c095f8330b6e34cb2e6979e8e213da3796"
+    },
+    {
+      "path": "lib/dev/l10n/nl.json",
+      "content_digest": "ab20c6fc0e78288ac0f0a4e659f95464a5fa2eeeead3625318bb9adc9112c986"
+    },
+    {
+      "path": "lib/dev/l10n/ps.json",
+      "content_digest": "6a38190af4e421342898f0a53d8bb877b559a7ab4c05405ec62d6a759c83f927"
+    },
+    {
+      "path": "lib/dev/l10n/ru.json",
+      "content_digest": "49de37c7043f16dfd66bf24139829c5e8b18e902ebd20ff0f22d575456eb4e70"
+    },
+    {
+      "path": "lib/dev/l10n/so.json",
+      "content_digest": "31fa0eb71d943f882fec03474c82264393855b5846357c22b054ee2a967386e1"
+    },
+    {
+      "path": "lib/dev/l10n/sq.json",
+      "content_digest": "2192dfbfead19e66071a57dc1f61f0b1e5885b9d6ce36db8694f014d48638eee"
+    },
+    {
+      "path": "lib/dev/l10n/sw.json",
+      "content_digest": "66d1cc07a6f62a45eaf290def5358790604e666f0677cda7fd9fc8e725ae45ac"
+    },
+    {
+      "path": "lib/dev/l10n/tr.json",
+      "content_digest": "356f3178d77a543528a1458b00d7f0e51f8c6aa0263f886bdf8c6cfef7783299"
+    },
+    {
+      "path": "lib/dev/l10n/ur.json",
+      "content_digest": "c6bfc4577e73366a4e3fa6d73089cd50474eea3a641fd1ae84c015c97dd6fc63"
+    },
+    {
+      "path": "lib/dev/l10n/uz.json",
+      "content_digest": "ffcfcf1881fa3bb2ccdc345d362157ad998fd9110012d51e96bb776021417f1c"
+    },
+    {
+      "path": "lib/dev/zyra_circle_input_copy_keys.dart",
+      "content_digest": "75cdf181847782aaf670b070e4d4f48acf5e49700fd17c42e438edb2d56e268f"
+    },
+    {
+      "path": "lib/dev/zyra_focus_copy_keys.dart",
+      "content_digest": "3c151d93b6074fbe8bce41b97656b7b84747e2082f0546a506d7db5da9b6642f"
+    },
+    {
+      "path": "lib/dev/zyra_focus_extra_copy_keys.dart",
+      "content_digest": "0dfe14004cf720c3395451a35ac592f3a8aef508681b5ab2f6172a67d3b5ba20"
+    },
+    {
+      "path": "lib/dev/zyra_inside_case_copy_keys.dart",
+      "content_digest": "4b606fbf8917b621cd4bee1790baf9f0036718f57078c1037678b2a18222157f"
+    },
+    {
+      "path": "lib/dev/zyra_named_copy_keys.dart",
+      "content_digest": "e25a13de1fb0f11889dc66951653375eab1493531d44ad83f6fb6084b0c34ada"
+    },
+    {
+      "path": "lib/dev/zyra_named_journey_copy_keys.dart",
+      "content_digest": "f4b0c726964da922a275f1cfe7f63ded81c422d203c7a558b55c9b66dc286cc5"
+    },
+    {
+      "path": "lib/dev/zyra_nav_semantic_copy_keys.dart",
+      "content_digest": "895586a436c1180bda11d793757d1520725d09c865162935de30560c23f074ac"
+    },
+    {
+      "path": "lib/dev/zyra_planned_copy_keys.dart",
+      "content_digest": "6e9d26103c66d508bb70af0883cb36fa284524bf64ebeae4399da25c99e8841e"
+    },
+    {
+      "path": "lib/dev/zyra_fixed_number_copy.dart",
+      "content_digest": "fa101e9c5f74d3b2cb72a77040be3140be74bb5e6b6c81b593c496aa942dea9c"
+    },
+    {
+      "path": "lib/dev/zyra_compound_number_copy.dart",
+      "content_digest": "59e2d7aaec0573b7b44061730b5eeb8662caac91ad368b9b92e84df5bf1b30f2"
+    }
+  ],
+  "source_assets_unchanged_by_audit": true
+}

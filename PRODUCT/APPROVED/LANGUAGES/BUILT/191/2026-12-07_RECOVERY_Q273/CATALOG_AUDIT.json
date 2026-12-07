@@ -1,0 +1,47 @@
+{
+  "time": "2026-12-07T20:03:44.501510+00:00",
+  "phase": "Final full read-only audit after root source formatting and approved catalog additions",
+  "catalogs": 24,
+  "keys_each": 3562,
+  "same_keys_none_empty": "PASS",
+  "placeholder_multiplicity": "PASS",
+  "prior2843_key_selection_retained": true,
+  "prior1776_selected_uses_retained": 1776,
+  "key_classes": 8,
+  "source_references": 1058,
+  "all_class_references_resolve": true,
+  "stable_planned_key_constants": 3562,
+  "numeric_metadata": {
+    "zyra_fixed_number_copy.dart": {
+      "entries": 1104,
+      "locales": 24,
+      "spans": 1630,
+      "all_sha256_utf16_spans": "PASS"
+    },
+    "zyra_compound_number_copy.dart": {
+      "entries": 8,
+      "locales": 4,
+      "spans": 8,
+      "all_sha256_utf16_spans": "PASS"
+    }
+  },
+  "raw_unformatted_generator_bytes_equal_formatted_source": false,
+  "regenerated_full_token_field_identity": true,
+  "compound_metadata_regenerated_fields_identical": true,
+  "regenerated_bytes_identical_after_same_pinned_formatter": true,
+  "formatted_metadata_sha256": "fa101e9c5f74d3b2cb72a77040be3140be74bb5e6b6c81b593c496aa942dea9c",
+  "formatting_scope": "Only WORK regenerated scratch file formatted through pinned protected Dart command; live source/asset/metadata bytes untouched.",
+  "all_new_numeric_values_are_typed_arguments": true,
+  "continuous_asset_hash_phases": 29,
+  "all_final_live_hashes_match_chain": true,
+  "source_files_hashed_readonly": 34,
+  "source_hashes_unchanged_during_audit": true,
+  "audit_errors": [],
+  "state": "ASSET_WRITES_FROZEN",
+  "native_speaker_review": false,
+  "limits": [
+    "Protected pinned Dart formatter ran only on WORK scratch to compare regenerated metadata; no Flutter/native/Git mutations.",
+    "Parent owns fresh permanent source-gate, protected focused tests, captures, native consumption and Q273.",
+    "Arabic/Urdu native-speaker review remains required before launch; current assets are AI-reviewed static translations."
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "timestamp": "2026-12-07T20:25:39.472730+00:00",
+  "scope": "Read-only closeout review; no source mutation, Flutter/native command or git write.",
+  "basis_sha256": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "content_digest": "212a5b4ed3a817c93b9870b4fcd08cc4ffa192ffeac8b17e2d2b708c3b532aa8"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BRIEFS/BUILD_BRIEF_2026-12-04_LANGUAGES.md",
+      "content_digest": "659402c5b9f3f020b20430382ce796d4f606d76c25f56a491de32479bf05a156"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/RECORD/LANGUAGES_SPEC_CURRENT_VERSION_V2.md",
+      "content_digest": "5ec63e8e94baab7558dba6bfd849d6c1fa6c15ba0d8e300627191758e98f82c4"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/RECORD/LOCK_RECORD.md",
+      "content_digest": "4704197a42ec1b1f9073575c18c1f90d43e2027c94ed7f6d84a4b5964adb1229"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/QUESTIONS.md",
+      "content_digest": "6b527377af81e5d938b3cb5f67b0fc130e91370db2c86f12905f609c75706538"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/AGENTS.md",
+      "content_digest": "60db7bf216d0fb27a876597fb60b4da6430c8267401677e033053aa6979d0047"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/SERVER_CATCH_UP/SERVER_CATCH_UP.md",
+      "content_digest": "ee7537ff9d1d494b01559d006a544a59da61ea6cca48b699ae69238574c5c8df"
+    }
+  ],
+  "verified_now": {
+    "dependency": "Queue189 BUILT;190 and192–200 WAITING. Fresh7Dec source inventory therefore includes current predecessor work.",
+    "local_gates": "final_focused_2.log ends707pass; final_capture.log ends10pass; analyzer0 reported by root.",
+    "fresh_source_gate": {
+      "timestamp": "2026-12-07T20:11:56.477280Z",
+      "raw": 0,
+      "keys": 0,
+      "helper": 0,
+      "all_recorded_source_hashes_match_current": true
+    },
+    "controlled_banks": {
+      "missing": 0,
+      "all_source_hashes_and_english_hash_match_current": true
+    },
+    "catalogs": {
+      "locales": 24,
+      "key_counts": [
+        3562
+      ]
+    },
+    "media": "83 fresh screens and14 comparison PNGs in SOURCE/build/line191-translation-rtl/ui; master metadata1290x2796 (430x932@3x).",
+    "firm_rule": "SOURCE/README.md has exact all24 same-change/two-check instruction; .github/workflows/zyra-ci.yml enforces pair on non-full shard0, full mode runs all3shards.",
+    "native_recheck": "BUILT/NATIVE_RECHECK.md exists and correctly states native-speaker review has not occurred; no entries yet."
+  },
+  "required_closeout": [
+    {
+      "id": "V",
+      "action": "Complete dated independent VISUAL_REVIEW against all14 masters plus Arabic/Urdu named pages, compact/max text, numbers/long original names/keyboard captures. Record expected spec-over-master differences lg04 check mark,lg05 rows,lg06 fact alignment, fully translated words and browser scrollbar absence.",
+      "state": "Root/native visual review underway"
+    },
+    {
+      "id": "N",
+      "action": "Consume Q273 at most once through the reviewed current isolated route: unsigned Mac build only; record attempt/results, immediate exact Xcode-setting restoration and before/after11pins,5SDKpins,both no-Git guards. No signing,phone,install,model/new downloads. A failed attempt is QUESTION; no second attempt.",
+      "state": "Mandatory native proof pending at review; old Q273_ROUTE.md is explicitly superseded"
+    },
+    {
+      "id": "E",
+      "action": "Export fresh PNGs,environment/comparison JSON,source/control-bank/catalog provenance and checks into PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-07_RECOVERY_Q273 or its approved evidence pointer. Keep compiled apps/build trees and source trees under SOURCE/build, never in evidence. BUILD.json records actual source commit,Flutter3.44.2,profile mode,timestamp and native limits.",
+      "state": "Recovery folder currently contains only entry/freeze/status JSON; new media remains under build"
+    },
+    {
+      "id": "D",
+      "action": "Write current task note under4KB: built-from paths,start-pack bytes/named reads,new-chat start and actual count-only owner/helpers usage,exact Founder Q270–Q273 quotations/time attribution,packages/pins added,files-touched receipt,captures,code-size before/after table,full-run failures,commit and publicA–F. Fresh CHECKS/USAGE/INPUTS/STATUS/BUILD/RELEASE or clear pointers supersede6Dec partial claims.",
+      "state": "Current root191 task note/build/checks still6Dec prep-only; recoverySTATUS still699/8 and IN_PROGRESS"
+    },
+    {
+      "id": "P",
+      "action": "Before publishing run publicA exact outgoing gitleaks range origin/main..HEAD;B inspect private material;C roadmap row/issue only if this task finishes one;D GitHub prerelease only if app version changed (otherwise none);E neutral new documentation while retaining locked app copy;F README in same push. Record allA–F in task-note Commit line.",
+      "state": "Final current publication checks not yet recorded; prior catalog money/wording findings need retained-app-copy classification"
+    },
+    {
+      "id": "C",
+      "action": "Commit and push only validated owned line191 files on current branch, with OA-ZYRA-412/DR-ZYRA-448 (andDR-ZYRA-462 firm-rule trace). Preserve unrelated source/index entries and mixed register edits. No history rewrite,reset,restore,branch move or source-tree backup.",
+      "state": "Current recovery source publication not yet evidenced"
+    },
+    {
+      "id": "H",
+      "action": "Obtain green hosted checks for the exact published source SHA, including firm language pair; store run URL/SHA/result. A metadata-only/old-source hosted pass cannot prove current source. Do not mark191 BUILT before actual native+hosted proof.",
+      "state": "Required by Q273; no current hosted proof located in recovery packet"
+    },
+    {
+      "id": "R",
+      "action": "After all proof: set queue191 BUILT/date/current task-note pointer with Live:no; mark SERVER_CATCH_UP row2 App side BUILT while Server staysOPEN; close/update only owned approval/action trace as applicable; release SOURCE and owned index with unrelated entries proved unchanged. Return completed handover to coordinator.",
+      "state": "Queue191 and server row2 App side stillWAITING; ownership/status stillACTIVE"
+    }
+  ],
+  "not_blockers_for_191": [
+    "Real on-iPhone translating/model-download verification is later line190; do not claim fixtures or unsigned linking as real MLKit inference.",
+    "Native-speaker Arabic/Urdu review is later before launch; empty NATIVE_RECHECK is correct until that review happens.",
+    "Server account-choice sync/emails/push delivery and server-question words remain server catch-up row2; no live server work.",
+    "Android native integration remains held for195; no new AGP/Gradle upgrade in191."
+  ],
+  "blockers_to_marking_built": [
+    "Pending visual verdict and one-shot native/restoration proof.",
+    "Current source publication plus green exact-SHA hosted proof not yet recorded.",
+    "Final approved evidence export/current task note and metadata supersession incomplete.",
+    "Completion/status/server-catch-up/ownership release must follow those proofs."
+  ],
+  "pitfalls": [
+    "Do not replace current evidence with the6Dec partial TASK_NOTE/BUILD or stale699/8 STATUS.",
+    "Keep fixture/native-build/on-device/native-speaker claims distinct.",
+    "Metadata publication must not silently include foreign staged docs/queue rows; retain only owned trace.",
+    "Budget remains6h from17:54:31UTC (deadline23:54:31UTC) or3failedfullgates,whichever first; no extra whole-app local render or approval reuse."
+  ]
+}

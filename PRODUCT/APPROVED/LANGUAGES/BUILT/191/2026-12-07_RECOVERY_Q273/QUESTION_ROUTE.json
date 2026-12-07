@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T20:33:14.639213+00:00",
+  "question": 274,
+  "approval_log": "AP-029",
+  "action": "OA-ZYRA-412",
+  "decision": "OPEN; Q273 consumed once and no retry made",
+  "cause": "tooling/local_ios_overlay.mjs emits absolute Swift binaryTarget paths and existing regression accepts them; SwiftPM requires package-relative paths",
+  "proposed_scope": "Nest identical approved10 frameworks inside projected wrapper, emit relative binaryTarget paths, distinguish valid absolute package dependency paths, add fail-closed path tests. Keep all11pins, binaries, resources, manifests, SDK, driver and sandbox controls fixed.",
+  "reviewable_unapplied_patch": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/held/LINE191/2026-12-07_Q273_CONFIG_FAIL_202556/PROPOSED_REPAIR/HELD_RELATIVE_BINARY_PATHS.patch",
+  "patch_sha256": "14865103af2aded7749ec9d7d42d898d023e8067d1f81d1b7c79a1f6006af57a",
+  "patch_validation": "Node syntax only; not applied/imported/evaluated/tested and no native retry",
+  "authority_needed": "Fable supplies exact bounded repair brief and obtains Founder authority for one further unsigned cached Mac attempt; no new downloads, signing/device/install/model action",
+  "question274_record": "OWNED_REGISTER_ROWS.json",
+  "candidate": "HELD.json",
+  "source_publication": "NONE; source and CI returned to exact pre-task released commit",
+  "hosted_candidate_proof": "NONE; native prerequisite failed",
+  "later_lines": "Not dispatched by this owner;191 remains QUESTION,192/195/190 keep real dependencies, coordinator owns unrelated eligibility."
+}

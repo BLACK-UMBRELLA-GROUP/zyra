@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-07T20:22:56.148875+00:00",
+  "lib_assets_match_tested_freeze": true,
+  "original_index_entries_identical": true,
+  "Q273_consumed": false,
+  "full_gate_runs": 2,
+  "failed_full_gates": 1,
+  "analyzer": {
+    "exit": 0,
+    "log_sha256": "67d8cb1bd8d0c06d270db3d7c2706b7d7e2b8f1f625f20ff10398cbba9b0101c"
+  },
+  "focused": {
+    "passed": 707,
+    "files": 43,
+    "elapsed": "2m16s",
+    "log_sha256": "006801eaef57d4cb00aabb215ccadbef4ae3e3881c17eddc03e1b028b2e463ca"
+  },
+  "capture": {
+    "passed": 10,
+    "elapsed": "41s",
+    "screens": 83,
+    "comparisons": 14,
+    "log_sha256": "a38121ae43daaeae29b73ab77d4f5497d430f188a0c5d7bd6234424435ea8536"
+  },
+  "node_ios_projection_tests": {
+    "passed": 5,
+    "failed": 0
+  },
+  "status": "QUESTION; all Dart/capture gates pass, native config failed; no source publication",
+  "native": {
+    "config_calls": 1,
+    "config_exit": 1,
+    "outer_build_calls": 0,
+    "success": false,
+    "failure": "SwiftPM rejects absolute binary target paths",
+    "preference_restored_exactly": true,
+    "sdk5_guards_native_inputs_identical_after_attempt": true,
+    "retry": false
+  },
+  "unrun": [
+    "Actual native compile/link,9SwiftXCTest,real on-device MLKit/model lifecycle, native keyboard, native-speaker review, exact-source hosted tests"
+  ],
+  "hosted": "Not run for held candidate; no current source commit published"
+}

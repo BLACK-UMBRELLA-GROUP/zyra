@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-07T20:35:55.400424+00:00",
+  "state": "RELEASED",
+  "source_owner": "01a251a3-4137-7f50-ab1a-7ada021ac4ca",
+  "baseline_commit": "2a356c3d070fbdd47d5d5771f21b4e3d11610159",
+  "source_and_ci_status_clean": true,
+  "original_index_entries_identical": true,
+  "original_stage_entries": 11423,
+  "candidate_files_preserved_by_move": 209,
+  "candidate_held_files_rehashed_exact": true,
+  "six_generated_metadata_originals_preserved_and_live_baseline_verified": true,
+  "baseline_package_graph": 172,
+  "intl": "0.20.3",
+  "baseline_analyzer": 0,
+  "baseline_focused": {
+    "passed": 89,
+    "files": [
+      "test/journey_inside_host_test.dart",
+      "test/guardian_circle_topic_options_test.dart"
+    ],
+    "elapsed": "14s"
+  },
+  "native_preference_independently_absent_matching_before": true,
+  "native_config_calls": 1,
+  "outer_native_calls": 0,
+  "retry": false,
+  "live": false,
+  "line191": "QUESTION Q274",
+  "later_dispatch": "none; owner instructed191only",
+  "index_after_evidence_commit": "Compare original entry mapping excluding only explicitly owned evidence paths; unrelated entries must remain exact."
+}

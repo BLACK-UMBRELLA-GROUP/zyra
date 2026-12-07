@@ -1,0 +1,902 @@
+{
+  "schema": "line191-independent-media-review-final-v1",
+  "reviewer": "native_preflight child, independent of owner visual review",
+  "reviewed_at_utc": "2026-12-07T20:25:41.522749+00:00",
+  "status": "NO_NEW_TEXT_BOX_FIT_BLOCKER_FOUND_IN_REVIEWED_MEDIA",
+  "source_mutated": false,
+  "flutter_or_native_executed": false,
+  "fresh_capture_owner_report": {
+    "focused_tests_passed": 707,
+    "analyzer_issues": 0,
+    "capture_tests_passed": 10,
+    "capture_seconds": 41,
+    "screens": 83,
+    "comparisons": 14,
+    "qualification": "Owner-reported; this agent reviewed fresh PNG artifacts and source, did not execute these commands."
+  },
+  "scope": {
+    "original_png_inventory": 97,
+    "screen_count": 83,
+    "comparison_count": 14,
+    "visually_reviewed_total": 46,
+    "all_four_rtl_locales_375_max": [
+      "ar",
+      "ur",
+      "fa",
+      "ps"
+    ],
+    "selected_sets": [
+      "All fourteen locked-master comparisons",
+      "Language/MyZYRA/Profiles/Journey at 375pt maximum Larger Text for Arabic, Urdu, Farsi and Pashto",
+      "Arabic/Urdu Journey and Circle keyboard captures",
+      "Arabic/Urdu long original names and long profile headers",
+      "Arabic/Urdu/Turkish paired and single profile action captures",
+      "Urdu long original-name report/block option sheet and bottom-of-language-page pack controls"
+    ],
+    "inspection_method": "Plain PNG view_image; original full PNGs and sips -Z 1100 scratch derivatives. SHA256 applies to ORIGINAL artifacts, never to derivatives."
+  },
+  "findings": [
+    {
+      "id": "MEDIA-FINAL-01",
+      "classification": "no_new_text_box_fit_blocker",
+      "artifacts": [
+        "my_zyra_{ar,ur,fa,ps}_375_large.png",
+        "profiles_{ar,ur,fa,ps}_375_large.png",
+        "language_{ar,ur,fa,ps}_375_large.png",
+        "journey_scene_{ar,ur,fa,ps}_375_large.png"
+      ],
+      "finding": "Inspected headings, role/status copy, counts, language labels, age/location facts and RTL placements show no new text-box glyph clipping or control overlap in the visible regions. Larger-text content extends below the captured scroll viewport; bottom card portions behind fixed navigation are not evidence that the entire page is simultaneously visible. Proper names and original mixed-script member fields remain original."
+    },
+    {
+      "id": "MEDIA-FINAL-02",
+      "classification": "expected_scroll_viewport_crop_not_blanket_no_clipping",
+      "artifacts": [
+        "journey_keyboard_ar_375_large.png",
+        "journey_keyboard_ur_375_large.png",
+        "circle_keyboard_ar_375_large.png",
+        "circle_keyboard_ur_375_large.png"
+      ],
+      "finding": "Arabic Journey partially crops the stage/header near the upper compact scroll viewport (~94pt) while close/options remain outside the scroll area; Urdu earlier header has scrolled out. Circle decorative empty-state roundel also crops at the lower scroll viewport. Current conversation LayoutBuilder intentionally places header and body in reverse SingleChildScrollView when available height is below400pt, leaving composer below; this is viewport framing rather than an individual text box failure. Entered Arabic/Urdu composer glyphs and send control are wholly above the simulated keyboard. No assertion that all page content stays visible is made.",
+      "source_evidence": [
+        {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+          "sha256": "0b501c650f8a2399b01450f2bee99b7bcbee9966cf0d5d994c8015c72b1f8935"
+        },
+        {
+          "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line191_language_extra_capture_test.dart",
+          "sha256": "14d07226b5f734b0218c2643f28f409d3908ca5fc6c7afbd15f247f68b764ba1"
+        }
+      ],
+      "test_scope": "Capture uses 375x667 logical viewport, 23/17 text scale and simulated bottom300pt viewInsets. Test checks original editable value,14pt input size, no forced strut, Urdu line metrics, first-line fit and editable bounds above keyboard; does not prove physical keyboard behavior or scroll-back interaction."
+    },
+    {
+      "id": "MEDIA-FINAL-03",
+      "classification": "no_new_name_or_action_fit_blocker",
+      "artifacts": [
+        "long_name_ar_375_large.png",
+        "long_name_ur_375_large.png",
+        "long_profile_ar_375_large.png",
+        "long_profile_ur_375_large.png",
+        "profile_action_{ar,ur,tr}_{paired,single}_375_large.png",
+        "profile_options_ur_long_original_375_large.png"
+      ],
+      "finding": "Long original names wrap without shortening or translation, including deliberately adversarial English strings Language/Settings/Keep/Remove in original member fields. Six profile action captures retain readable single/paired labels; Turkish two-line paired labels and Urdu tall script remain inside their buttons. Urdu report/block sheet shows both long-name actions and the complete Cancel control. Scrollable profile-card content may be partially outside its viewport, especially Urdu paired compatibility content; controls remain separate and readable."
+    },
+    {
+      "id": "MEDIA-FINAL-04",
+      "classification": "documented_master_differences",
+      "artifacts": [
+        "lg01_left_master_right_fixture.png",
+        "lg02_left_master_right_fixture.png",
+        "lg03_left_master_right_fixture.png",
+        "lg04_left_master_right_fixture.png",
+        "lg05_left_master_right_fixture.png",
+        "lg06_left_master_right_fixture.png",
+        "lg07_left_master_right_fixture.png",
+        "lg08_left_master_right_fixture.png",
+        "lg09_left_master_right_fixture.png",
+        "lg10_left_master_right_fixture.png",
+        "lg11_left_master_right_fixture.png",
+        "lg12_left_master_right_fixture.png",
+        "lg13_left_master_right_fixture.png",
+        "lg14_left_master_right_fixture.png"
+      ],
+      "finding": "All fourteen comparisons inspected. Current component/font/shadow/spacing and real fixture data differ from prototype masters, so this is not pixel-identical certification. Written language contract governs expected unmirrored RTL tick, RTL Settings rows/tiles and app-owned localized copy; member messages/names remain source original. lg07-09 and12-14 show complete translate/download/offline/retry labels in visible bubbles; lg10-11 show pack remove controls and confirmation copy without new overlap. List/card edges can cross their scroll viewport boundaries."
+    }
+  ],
+  "spec_basis": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BRIEFS/BUILD_BRIEF_2026-12-04_LANGUAGES.md",
+      "requirement": "Named Arabic/Urdu MyZYRA, Profiles and Journey Larger Text checks for clipping/overlap; written specification overrides prototype tick/RTL errors; browser status bar not required."
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/RECORD/LANGUAGES_SPEC_CURRENT_VERSION_V2.md",
+      "requirement": "App-owned language and RTL presentation; original member values preserved."
+    }
+  ],
+  "limitations": [
+    "Reviewed46 of97 current PNGs:32 selected screens plusall14comparisons; other51screen PNGs hashed but not individually inspected by this reviewer.",
+    "Static screenshots do not prove scroll reachability, interactive actions, native physical keyboard rendering, VoiceOver, real device safe areas or native translation behavior.",
+    "No claim of zero clipping globally: compact scroll viewport crops are explicitly documented. No undocumented source changes or visual redesign authorized.",
+    "No new clipping/overlap blocker found within inspected scope; this receipt alone does not consume or certify Q273."
+  ],
+  "original_artifacts": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/circle_keyboard_ar_375_large.png",
+      "sha256": "6728af71f68b075a5298021fadacbd1dcce70209ae09496571bea91e93d347ef",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/circle_keyboard_ur_375_large.png",
+      "sha256": "9289aa4328112c3e05fa702bc35a4b892e88e379d370631596a61577e6ea28da",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_keyboard_ar_375_large.png",
+      "sha256": "aa77cec614a37d52caf7b87f32148eb07d2f702c95e139ac68bc010880cb3a29",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_keyboard_ur_375_large.png",
+      "sha256": "3ed1e49bd279b74251425eaf0f3449f3282f8a1813da257ff523a285798e306e",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ar_375_large.png",
+      "sha256": "5626561571915207471bb90a60cd170d317c6f4ba56a22242b7d7d10cfff8e97",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ar_375_normal.png",
+      "sha256": "4d22df3688ffe6c8dae9b7d70c997ab1739380be296da9b59991a9e787c6823b",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ar_430_large.png",
+      "sha256": "cb48bb5d9a7d1a8c5ac4c7d6f51325c68a44fb11c2dab6e2b6d720026ae16900",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ar_430_normal.png",
+      "sha256": "16082102305cf041e781d69b2aea1747a1bd11ef5614cd891cbd64c3cce5b523",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_fa_375_large.png",
+      "sha256": "b33992593a3a696932f09fa45bd976813b0ba94f0fc18502a3851680ff3d6a97",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ps_375_large.png",
+      "sha256": "068eda6a09c3d70ede981732cbe3eacce1d71c0bd9ccced49840872af1d81f74",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_tr_375_large.png",
+      "sha256": "5926a84e5a5efe92ef88a2018586f1cbbf01a5396368e359e45da70c6e4b84ba",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ur_375_large.png",
+      "sha256": "bbe3be5da0018c77d24db5b2930288cd073d722b8acfaf7f8528f6c7910e093a",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ur_375_normal.png",
+      "sha256": "c2c801822032c008a2bbdb74ef2ac3667c2e843d0fa9e6b0bb0852317d157153",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ur_430_large.png",
+      "sha256": "8d54f4326039c32a77f9209f68782d328f006f9b2f0988fecab25e6cf3b44bca",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ur_430_normal.png",
+      "sha256": "3b722b17fdd6738331bbcd2cd96f180fee8aa7810d3622a29c843a59bb605c0d",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ar_375_large.png",
+      "sha256": "074f7431d115e68303f7260aba5db3b68ed527ce361258db1816bf7a06ef8c28",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ar_375_normal.png",
+      "sha256": "6c49e8d111ea1b61951763309eb224e4a1538b8d60ea4b0e32b6c89b9c38bcaf",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ar_430_large.png",
+      "sha256": "c4feda635d90fd34917bae83a772b2ab70c54f6c6f3b802382a5398c66666670",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ar_430_normal.png",
+      "sha256": "911c1271889f39e3c96f00b8c4b7013d7c5c8eda745436d82d13ad452320627c",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_fa_375_large.png",
+      "sha256": "ee43169e901986efeaa974ebfcc59d7b174bb5b7800ab831f133f78a56f62a70",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_fa_375_normal.png",
+      "sha256": "31ab2abb2c4c9a2fad16866a7c1355ed7d16810b8090e6a941a65a2a3257ef03",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_fa_430_large.png",
+      "sha256": "62bc5a0c95cf879f39e5894d510aff26e0d3a46c648063f7913de6571a37e1d9",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_fa_430_normal.png",
+      "sha256": "ec2000223e6ce80eb52bacfe8e179027ceae20a98fbcd7c765cc91cb429726d2",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ps_375_large.png",
+      "sha256": "73a8895bdc1f11609692118a6a05483dd882e5a84b2a203ecfaffde39c63eef3",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ps_375_normal.png",
+      "sha256": "44ff6fe814df4bd182e47f93883ed989c44f83d25d682f09bb39384923dd3f3e",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ps_430_large.png",
+      "sha256": "7e8ca13300f632b747c636d4e480f4a9ddaabc4e531f512c013873d78d02ceb9",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ps_430_normal.png",
+      "sha256": "971727e427f04fe208593d6d6b938059ee355867f7ac72a501ce6f3669cc4c4c",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_tr_375_large.png",
+      "sha256": "ddc2242c0c2725b1705562c47aef9482fb02df1da806ec415fa38f25b3cd0e73",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_tr_375_normal.png",
+      "sha256": "bc4f767992685e84f5554445a1719ab14bf4d7ea05d61a428e37f356d7f7f0e7",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_tr_430_large.png",
+      "sha256": "e1bcb71c1321ec01a7927470a899f755f826affd7042c235a5b3b2f3d2bcb9ad",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_tr_430_normal.png",
+      "sha256": "807d59d7f78d07a9b386b4f53c76e369caece3975c6a5301ec0dd31670a6faa7",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ur_375_large.png",
+      "sha256": "3c9b4ce8e6779db590be03acee2db0dcec16f5f4ba621a9ee50d4931a63c500f",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ur_375_large_bottom.png",
+      "sha256": "16ab331c3b8f755621540909f3f0e93c0ee8cef9631aae4f6f5995bbd2822130",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ur_375_normal.png",
+      "sha256": "47c723d9136ef43dae86466c4eb589e54fa13a932ac962aaa952ad1eb4619769",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ur_430_large.png",
+      "sha256": "d4dc8f6566889b2f6deadde0c5a906b7aafa2c78789934267e22dcfb159ee358",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/language_ur_430_normal.png",
+      "sha256": "23b4f7e70f5a30c4c6c52806fd6f51c3170d1edc503b5453e58330a95eac6c06",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg01.png",
+      "sha256": "7cf0885e01360a3d84b28f1a00c69f6b82e1c6acb5f7051b0668bcbd85646d6f",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg02.png",
+      "sha256": "acff7ef3c2221abd38370422b1a701d9201233a22bfe744ed999ca59c9167aa4",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg03.png",
+      "sha256": "807d59d7f78d07a9b386b4f53c76e369caece3975c6a5301ec0dd31670a6faa7",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg04.png",
+      "sha256": "2f5f7f5cbe1eb5aac5b3747cf1d16a16270b9fbbdc81513e54cb7950731da37c",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg05.png",
+      "sha256": "9f9c03f46e6b9af0fe76e3266865cecba59b2c1981eb67d800ae6746155605ad",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg06.png",
+      "sha256": "32c43a8dd7f301c0cd39ded9fb33b2db1c7d48d582ccf62f764104f386447357",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg07_fixture.png",
+      "sha256": "86f80ad5c8803c1f9019ad1437915e97a6fb9b951bd26950f44e1c0d0e09973b",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg08_fixture.png",
+      "sha256": "afb3047bb2a8388bd3693817457c669cbe0d210f13a450f867ff7e0ec9f4fccc",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg09_fixture.png",
+      "sha256": "d872736269fe297e07f1ffa65501da286bfe3ce45e3482d4b7c14260f2cbc4a3",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg10.png",
+      "sha256": "eea4909339c21ce1426cb8d074c13182c3b60cb7cd75c472973a111541c934ea",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg11.png",
+      "sha256": "4c9b9a55ebfd85947f11819dcd715ff39ec4ddb8158557586c0a37905c420fb5",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg12_fixture.png",
+      "sha256": "abc02f53d7a337bdc375c3da31f77a889c05f114f27f2865b054dd7099260639",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg13_fixture.png",
+      "sha256": "229075e29b70b05c383dd77b0830475c074bb062f29e2d568d9c1c74fcf50f03",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/lg14_fixture.png",
+      "sha256": "5aa84e3b6c2065491817979995e144d124427411b38a3914465b79b7e36206fb",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/long_name_ar_375_large.png",
+      "sha256": "26729dbdff093dcfa239b5c394845654c72eae160ca2d896d6451bd9a5c7a69a",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/long_name_ur_375_large.png",
+      "sha256": "2c560751c679fed9af2b933cc21cc04cd1025db2560ffec1e9856857ecbaa031",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/long_profile_ar_375_large.png",
+      "sha256": "2d6feade5c3390724a15686c4cc82affaf4a4b74c44ab7ea55d5457171a58c37",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/long_profile_ur_375_large.png",
+      "sha256": "1aafb056b8883acadcf19cb6250dda82c6130a37878c7cf5e0ee0d3f498efa54",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ar_375_large.png",
+      "sha256": "584e5ab2452bff562c50a4f970d80f21c8ab55cc6212b5bd8c1abbc98b636cab",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ar_375_normal.png",
+      "sha256": "dcdc717f7d7b77fc440ff28702988b288d28944ae7be3aed2816c6cb7b317b76",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ar_430_large.png",
+      "sha256": "e4bc522422a0519f60712d9827dca06cfd1c7f723200e956ad9c39460b909ab3",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ar_430_normal.png",
+      "sha256": "0f89543459bf49248baaa9bf28604eccd9d80d726205f4de4359ff1123328516",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_fa_375_large.png",
+      "sha256": "bea254531f3cc63f966676569724ebffcf56dcfe46ffcc04ed656a803441ceff",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ps_375_large.png",
+      "sha256": "92711073df2db342c50287e06ff1eaba7af8f23a141edb08930f9d61cb40a8c2",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_tr_375_large.png",
+      "sha256": "3c387907a4e90efcc4bc7e264c07976c7065fe35d862e9d1f1d2126315e9814c",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ur_375_large.png",
+      "sha256": "bd7af6d857a42b08c9af0578254db40d1dbdee464f68651029989482db56498b",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ur_375_normal.png",
+      "sha256": "85a547e3bd0430c3840b54e805004c5fc50e0249af35c23842854e339e0cec59",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ur_430_large.png",
+      "sha256": "e56bcd902e95830997cfeeaf44a595085ce3ba73d50e04c059bb77789871a89e",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ur_430_normal.png",
+      "sha256": "6441b65892ae8dbb9f36c8556bf8aad01495753b636fb62495155babb6c1d314",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profile_action_ar_paired_375_large.png",
+      "sha256": "94bc4dc6d8c04dda777f039a7f194cb50d32958906cfa1046bd146cbb270aac2",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profile_action_ar_single_375_large.png",
+      "sha256": "1092a03142f89cec3ff036f6d026d84ec1554406da5053844582b4ca147f0cc7",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profile_action_tr_paired_375_large.png",
+      "sha256": "78276dd88b470fd7e0f4b035e387829b1a3464b467b0fe348da1f6b969266b31",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profile_action_tr_single_375_large.png",
+      "sha256": "08fa3de28c7fd909aa43689d2cff24d13d2e650ceaf2d778391ba1f703e78abe",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profile_action_ur_paired_375_large.png",
+      "sha256": "6ad3492ca8594425fc8451ce587ec232754f35161f94b82feb5c7a85c527471c",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profile_action_ur_single_375_large.png",
+      "sha256": "05df996a2798ba2545c61f79daf0104714b1fac3744476b2d71cb676d03cbe67",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profile_options_ur_long_original_375_large.png",
+      "sha256": "6272d378d734ab6c3906f2e5b16ca6e2571b9254a9466166b03aca01070ed3bb",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ar_375_large.png",
+      "sha256": "6adf8c86a83152d480216579c3a845eb1c0179b4bed2e9e879997f946aed56f0",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ar_375_normal.png",
+      "sha256": "e2115a790032ee9cc4a4ae3f3e57947ed0db325ef8eca2fa3e6e763bc9036eb1",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ar_430_large.png",
+      "sha256": "bee79a21f4aaf61a8c25ab44e18c84670540b2a665e16d2a58ba8d3b4ced78eb",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ar_430_normal.png",
+      "sha256": "0681d78ef4f499f13e61b933c6c42b3744f63b3e062fb7d187fdbbc83f11e282",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_fa_375_large.png",
+      "sha256": "21e28eb63e4651dc8287490acdd2b769730a92540c4bd8e650ba6f5472e73f20",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ps_375_large.png",
+      "sha256": "035d75b93c9520b3afc02f4ef5a6e27dca656811588ab1c848f5d10b3e6a9bec",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_tr_375_large.png",
+      "sha256": "e50e3c425b7cb5b62c9420696a38ce0c2e2a4e458ca3b98b1ce40939c66d55d0",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ur_375_large.png",
+      "sha256": "e5036e766a6f0c1f5cf16e5b655c980974f03bb730367f9214f88015bf738323",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ur_375_normal.png",
+      "sha256": "929f677e738fd7858c16ae8e5de669c148a69823bf4e0fe5b1ba97468db9da38",
+      "width": 1125,
+      "height": 2001,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ur_430_large.png",
+      "sha256": "f1a2d8b932fd375ce8403bbb50b2e1d58bdba7a8dacfbd3e881f4e2297e1e561",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ur_430_normal.png",
+      "sha256": "a8222ac5d87ae49135226ef72b54f22052fdcf2fc2f902478ddc0a4d3301d342",
+      "width": 1290,
+      "height": 2796,
+      "visually_reviewed": false,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg01_left_master_right_fixture.png",
+      "sha256": "ce12b83a929fb4ddd7bbcd05c9fcd36100e4635cfdabaea2ea3e2cbf5cab66b8",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg02_left_master_right_fixture.png",
+      "sha256": "34be439e2ba1656728096be1a5aaf6fef5530e44f1ac52bf17466f1c8832fcee",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg03_left_master_right_fixture.png",
+      "sha256": "6641545f0188fe474fd8f44864c641eea9b207059b54a21ff57c2fd8b1a9b5d3",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg04_left_master_right_fixture.png",
+      "sha256": "3021528a7df08b1b668904d8e85d3b723a0051b6e70e569f492e54ab43f3fc7e",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg05_left_master_right_fixture.png",
+      "sha256": "205204e996211b2564d539f68631305940572a7acf6b280b49f5afb22bd489cb",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg06_left_master_right_fixture.png",
+      "sha256": "0a49be8268e226e00a3712986049d5d4618b7d78abb81f8c66604d39ad094557",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg07_left_master_right_fixture.png",
+      "sha256": "1b6a71f4b74c306fc9f86c19142ee035c2df6e8a7d6ea1c3a537e25aa5a534d1",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg08_left_master_right_fixture.png",
+      "sha256": "e54c469eb377c9d229dddcc0455a2ce6682db7a78072d6c85ddfe7c8d87fcda9",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg09_left_master_right_fixture.png",
+      "sha256": "d5a8fc475c3fd37a87489f7af899b2e255695cd684284abfd9ed31d53eb3003f",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg10_left_master_right_fixture.png",
+      "sha256": "ec2deccd46c46bec877178e75cd4f04cbed38d2d220fcfba11350dd15db3e87b",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg11_left_master_right_fixture.png",
+      "sha256": "618203c5102df5cd30f1b79e9d0c3dafcd6a0312374fb1924535ff4d59dc2077",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg12_left_master_right_fixture.png",
+      "sha256": "55c1f125324e1a40053bca553d49865d57b005e6f1854a1c380f049d1a4f6abb",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg13_left_master_right_fixture.png",
+      "sha256": "55bb3fd17f426c1efccd140e33caf9a0040158e9cc63b4f294e9dcadf2a8e1b1",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg14_left_master_right_fixture.png",
+      "sha256": "e8221a248712edafa4250934bd2173c64e79d4b399df2d101423a5782f022d9f",
+      "width": 2580,
+      "height": 2796,
+      "visually_reviewed": true,
+      "original_still_matches": true
+    }
+  ],
+  "native_attempt_consumed_by_this_review": false
+}

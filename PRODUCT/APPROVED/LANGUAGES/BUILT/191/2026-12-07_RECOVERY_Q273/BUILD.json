@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-07T20:33:14.639213+00:00",
+  "status": "QUESTION; native configuration failed before outer build",
+  "line": 191,
+  "source_commit": null,
+  "released_baseline_commit": "2a356c3d070fbdd47d5d5771f21b4e3d11610159",
+  "flutter": "3.44.2",
+  "version": "1.0.0+5 unchanged",
+  "build_mode": "profile requested; config-only failed, no native compilation or signed product",
+  "started": "2026-12-07T20:25:56Z",
+  "finished": "2026-12-07T20:26:16Z",
+  "config_calls": 1,
+  "outer_build_calls": 0,
+  "native_log": "NATIVE_CONFIG_FAILURE.txt",
+  "identity_audit": "NATIVE_ATTEMPT.json",
+  "held_candidate": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/held/LINE191/2026-12-07_Q273_CONFIG_FAIL_202556",
+  "artifacts_in_evidence": "PNG/JSON/text only; no compiled apps or source trees",
+  "Live": false
+}

@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-12-07T20:33:28.524693+00:00",
+  "state": "Q273_FAILED_NO_RETRY_PARKING",
+  "source_baseline_head": "2a356c3d070fbdd47d5d5771f21b4e3d11610159",
+  "hold_root": "SOURCE/build/held/LINE191/2026-12-07_Q273_CONFIG_FAIL_202556",
+  "candidate": {
+    "count": 209,
+    "tracked_modified": 132,
+    "untracked": 77,
+    "original_entry_paths": 165,
+    "original_entry_tracked_modified": 99,
+    "original_entry_untracked": 66,
+    "additional_paths_since_owner_entry": 44,
+    "all_original_entry_paths_included": true,
+    "original_entry_files_still_matching_entry_bytes": 25,
+    "original_entry_files_changed_by_integrated_authorized_work": 140,
+    "meaning": "Preserve latest integrated bytes for all 209 paths, including every original165 path. Original entry hashes retain provenance; latest165 bytes are not falsely claimed identical to entry.",
+    "full_path_and_hash_receipt": "work/rtl_review/PARKING_LIVE_READONLY_MANIFEST.json"
+  },
+  "index": {
+    "entries": 11423,
+    "sha256": "a9d2dd90885a9cd8f6684c759fbe43ed84ea8ef05f42eceb62b92d760da882c8",
+    "requirement": "Preserve all original entries exactly; do not stage held SOURCE/CI candidate."
+  },
+  "source_parking": {
+    "status": "Parent reports completed:209 moves;132 exact HEAD tracked paths materialized;77 new paths held and absent live; SOURCE/CI clean; index exact.",
+    "method": "Move original bytes into held/FILES with repository-relative mapping; read HEAD tracked blobs using git show; exclusive live writes only. No checkout/restore/reset/clean/delete.",
+    "verification": "Held hashes equal frozen209 inventory; current HEAD exact; all tracked owned paths byte-equal HEAD; no owned untracked paths live; foreign working changes untouched."
+  },
+  "generated_cache_release": {
+    "script": "work/rtl_review/project_released_cache.py",
+    "dry_run_receipt": "work/rtl_review/CACHE_PROJECTION_DRY_RUN.json",
+    "status": "Dry-run pass; parent sole executor for --apply. No live cache changes by reviewer.",
+    "files": 6,
+    "method": "Move six ignored cache authority originals to held/GENERATED first, then write dependency projection derived from restored HEAD manifests.",
+    "required_graph": "Restored lock171 packages + zyra root =172 exact names; every package_config local pubspec version and every package_graph version matched; four added packages removed; intl0.20.3 cached baseline and languageVersion3.9; root dependency/devDependency sets match restored pubspec.",
+    "generated_native_assertions": "Swift/ObjC/Java projections exactly equal prior released baseline SHA256; no MLKit authority remains.",
+    "forbidden": "No pub command, Flutter command, native/config/build/resolve, downloads, SDK/package-cache edits, or retry. Unused cached packages/symlinks may remain."
+  },
+  "handover": {
+    "native": "Config call1 failed; outer build0; device/model/download0. Preference restored exact absent. SDK pins/guard/manifest/native input bytes unchanged. Q273 consumed.",
+    "candidate_evidence": "707 focused pass, analyzer0, capture10 pass/83 screens/14 masters are candidate evidence only; no hosted run or successful native build.",
+    "required_state": "Queue191 QUESTION; release SOURCE ownership. No BUILT status or source/CI publication. Record exact error and new question for Fable/Founder; preserve all held artifacts.",
+    "metadata_commit": "Parent may commit/push only approved closeout metadata after required A\u2013F checks, without held source or private/source/build artifacts."
+  },
+  "held_patch_review": {
+    "path": "work/native_preflight/Q273_PATH_REPAIR_HELD/HELD_RELATIVE_BINARY_PATHS.patch",
+    "result": "No concrete static issue found; not applied or executed. New approval required before any future attempt."
+  },
+  "hosted_future_risks": [
+    {
+      "test": "test/membership_wallet_visual_test.dart:549",
+      "key": "draft_compatibility_store_balance_count"
+    },
+    {
+      "test": "test/one_journey_timeline_test.dart:615",
+      "key": "draft_timeline_title"
+    },
+    {
+      "test": "test/retained_photo_editor_reuse_test.dart:262",
+      "key": "photos-title"
+    },
+    {
+      "test": "test/retained_profile_editor_reuse_test.dart:323",
+      "key": "edit_profile_preview_title"
+    },
+    {
+      "test": "test/guardianship_manager_phase1_old_app_test.dart:143",
+      "key": "guardian-manager-title"
+    }
+  ],
+  "hosted_future_action": "At next approved resume, update these concrete Text-widget casts to inspect rendered Text descendants under their keys while preserving original assertions. No changes or tests now."
+}

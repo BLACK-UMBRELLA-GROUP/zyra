@@ -1,0 +1,5 @@
+{
+  "reason": "Draft working-tree gitleaks found58 generic-api-key matches on generated64hex file-digest map rows, before any commit. All were digest lines from generated hash evidence; no key values.",
+  "change": "Ten object path\u2192digest maps presented as separate path/content_digest row fields. Digest values retained; original raw local receipts and held TEST_FREEZE.json retained. No source/scanner/rule/allowlist/baseline/history change.",
+  "draft_scan_after_projection": "exit0,0findings; required outgoing-history scan remains mandatory before every push."
+}

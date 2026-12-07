@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-07T20:23:31.271407+00:00",
+  "exit": 1,
+  "paths": 209,
+  "report": "PUBLIC_SOURCE_SCAN.txt",
+  "scope": "Current source/CI changed paths, no unrelated staged admin documents",
+  "hit_categories": {
+    "money": 1096,
+    "email": 4,
+    "wording": 175
+  },
+  "review": {
+    "money": "All74 flagged source/test files are app-display price/count copy and test fixtures, not supplier cost or finance documents. Includes unchanged existing constants and approved pricing text now catalogued. No private pricing documents added.",
+    "wording": "175 hits confined to24 language JSON files and generated source-key mapping; approved app text retained. Detailed file/line report supplied for main design chat; no prose governance text added with those words.",
+    "email": "4 hits are the published support@zyraconnect.app address in current Help presenter and exact source-scan exclusion. No private email address.",
+    "secret_key_hits": 0,
+    "legal_hits": 0,
+    "result": "REVIEWED APP COPY; scanner exit1 is expected review output, not hidden or reported as zero-hit."
+  }
+}

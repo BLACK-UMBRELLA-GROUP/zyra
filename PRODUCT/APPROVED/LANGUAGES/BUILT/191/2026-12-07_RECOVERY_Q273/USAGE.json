@@ -1,0 +1,91 @@
+{
+  "method": "Count-only streaming session metadata/token_count counters; no conversation text exported; snapshot not billing or final totals.",
+  "rows": [
+    {
+      "id": "01a251a3-4137-7f50-ab1a-7ada021ac4ca",
+      "model": "gpt-6.1-sol",
+      "token_count_events": 640,
+      "last_total_token_usage": {
+        "input_tokens": 152935268,
+        "cached_input_tokens": 152100480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 346080,
+        "reasoning_output_tokens": 224063,
+        "total_tokens": 153281348
+      },
+      "source": "root"
+    },
+    {
+      "id": "01a251a3-f40f-7b42-a6e6-b309c1621317",
+      "model": "gpt-6.1-sol",
+      "token_count_events": 471,
+      "last_total_token_usage": {
+        "input_tokens": 120364249,
+        "cached_input_tokens": 119702272,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 313120,
+        "reasoning_output_tokens": 148364,
+        "total_tokens": 120677369
+      },
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a251a3-4137-7f50-ab1a-7ada021ac4ca",
+            "depth": 1,
+            "agent_path": "/root/rtl_contract_review",
+            "agent_nickname": "Goodall",
+            "agent_role": null
+          }
+        }
+      }
+    },
+    {
+      "id": "01a251a3-db5b-72a0-addb-d831414cd382",
+      "model": "gpt-6.1-sol",
+      "token_count_events": 400,
+      "last_total_token_usage": {
+        "input_tokens": 94361339,
+        "cached_input_tokens": 93684992,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 301116,
+        "reasoning_output_tokens": 91115,
+        "total_tokens": 94662455
+      },
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a251a3-4137-7f50-ab1a-7ada021ac4ca",
+            "depth": 1,
+            "agent_path": "/root/native_preflight",
+            "agent_nickname": "Planck",
+            "agent_role": null
+          }
+        }
+      }
+    },
+    {
+      "id": "01a251a3-c7a1-75d0-b1b0-365aef33e680",
+      "model": "gpt-6.1-sol",
+      "token_count_events": 304,
+      "last_total_token_usage": {
+        "input_tokens": 71362191,
+        "cached_input_tokens": 70956032,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 288262,
+        "reasoning_output_tokens": 93077,
+        "total_tokens": 71650453
+      },
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a251a3-4137-7f50-ab1a-7ada021ac4ca",
+            "depth": 1,
+            "agent_path": "/root/catalog_recovery",
+            "agent_nickname": "Bohr",
+            "agent_role": null
+          }
+        }
+      }
+    }
+  ]
+}

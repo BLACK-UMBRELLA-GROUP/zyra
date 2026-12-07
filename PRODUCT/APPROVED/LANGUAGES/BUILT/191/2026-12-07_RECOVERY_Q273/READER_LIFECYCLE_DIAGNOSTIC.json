@@ -1,0 +1,21 @@
+{
+  "test": "test/journey_inside_host_test.dart",
+  "before_sha256": "6602f8a80647c30fc36dca0197172327aff8084d82426ac65b8c4366c61cfeb3",
+  "instrumented_sha256": "68a680efcc60e06e6e43b2b6b4b2e5cb65d0deb5ef250ed7534ff9cc03b205c6",
+  "instrumentation": "Temporary error handler forwards unchanged original FlutterErrorDetails to the prior handler and prints exception/stack; try/finally restores original handler on all test outcomes. No expectation/lease change.",
+  "flutter_executed": false,
+  "original_stack_log": "SOURCE/build/line191-recovery-q273/reader_replacement_diagnostic.log",
+  "proven_root_cause": "InsidePage State.text called zyraAppReadingStyle(State.context) from a still-active reader route while the originating State Element was deactivated. Original stack frames3..6 identify language_controller.maybeOf -> app_copy.readingStyle -> InsidePage.text263 -> readers builder2722.",
+  "fix": "Defer only reading-style inherited lookup to Builder leaf textContext. No route, lifecycle, lease, authorization, callback or content guard changes.",
+  "source_before_sha256": "c30f18d83171f8bb68f5be8f4bb8f81a6e1962e73d8eb0a42d70f5d17e2d3bc0",
+  "source_after_sha256": "0b501c650f8a2399b01450f2bee99b7bcbee9966cf0d5d994c8015c72b1f8935",
+  "instrumentation_removed": true,
+  "original_test_bytes_restored_sha256": "6602f8a80647c30fc36dca0197172327aff8084d82426ac65b8c4366c61cfeb3",
+  "post_fix_flutter_run_by_this_agent": false,
+  "independent_static_review": {
+    "agent": "rtl_contract_review",
+    "result": "CLEAR",
+    "basis": "Exact stack confirms origin State.context inherited lookup; leaf Builder uses active reader text context under carried scope. Original inputs/alignment and authority/dismissal unchanged. Original test SHA confirmed and diagnostic text absent.",
+    "flutter_or_native_executed": false
+  }
+}

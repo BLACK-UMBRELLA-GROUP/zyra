@@ -1,0 +1,286 @@
+{
+  "time": "2026-12-07T20:24:44.291773+00:00",
+  "repository": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA",
+  "baseline_HEAD": "2a356c3d070fbdd47d5d5771f21b4e3d11610159",
+  "method": {
+    "authority": [
+      "AGENTS.md: read MAP and exact code-size tracker route",
+      "MAP.md: Cleaning the code route -> DOC-ZYRA-0284",
+      "REPORTS/CURRENT/ZYRA_CODE_SIZE_TRACKER_CURRENT_VERSION_V1.md: numbers come from SYSTEM/tools/blueprint/code_size.py"
+    ],
+    "script": "SYSTEM/tools/blueprint/code_size.py",
+    "script_sha256": "1784f086c8e45715b9e8bcaf5741bdcdc2a7f90576dbb535f828bd5c9bf74452",
+    "same_counting_script_at_HEAD": true,
+    "lines": "Exact precedent: UTF-8 text with replacement on decoding errors; count physical text lines by file iteration, including blank/comment/generated code lines. A final unterminated line counts once.",
+    "live_scope": "Every matching physical Dart/PNG file in SOURCE/lib or SOURCE/test, including currently untracked files. No build/, outputs or external approved screenshots.",
+    "baseline_scope": "Exact blob contents and PNG byte sizes from HEAD tree in SOURCE/lib and SOURCE/test; same current/HEAD classifier.",
+    "developer_scope": "All lib Dart paths containing /dev/ (including screens/dev) plus the one FOUNDER_ONLY_SHARED file.",
+    "founder_patterns_immediate_lib_dev": [
+      "zyra_one_journey_*.dart",
+      "zyra_view_request_draft_model.dart",
+      "zyra_request_*.dart",
+      "zyra_draft_*.dart",
+      "zyra_founder_launch_*.dart",
+      "dev_discovery_directions.dart",
+      "zyra_my_zyra_focus.dart",
+      "zyra_conversation_unread_badge.dart",
+      "zyra_circle_topics_presentation.dart",
+      "zyra_guardian_family_preview.dart"
+    ],
+    "founder_only_shared": [
+      "SOURCE/lib/widgets/zyra_focus_dashboard.dart"
+    ],
+    "goldens": "Every SOURCE/test/**/*.png; exact byte total provided. Precedent labels binary MiB-floor as MB.",
+    "delta_caveat": "Working-tree versus current HEAD, including any pre-existing uncommitted work; this is not an attribution to only this child agent."
+  },
+  "current": {
+    "all_lib_dart": {
+      "files": 432,
+      "lines": 232451,
+      "bytes": 8436318,
+      "membership_sha256": "f5952270760970fff6746a6b6423eaa1bcf2c223c8e24889772afda30548535c"
+    },
+    "developer_and_preview_dart": {
+      "files": 150,
+      "lines": 113072,
+      "bytes": 4147728,
+      "membership_sha256": "e2c49d36d7670cbc54f8a5d494a504722cb5b4e6e11c7888798d5ef25799f668"
+    },
+    "founder_preview_dart": {
+      "files": 55,
+      "lines": 57863,
+      "bytes": 2030819,
+      "membership_sha256": "90105fd0faa0728f8d7335332f205d2a337a21d198d8d3d70a78a94b289172ff"
+    },
+    "test_dart": {
+      "files": 734,
+      "lines": 291423,
+      "bytes": 10274691,
+      "membership_sha256": "7467920d14e91afb7af96efc795f46aabe6b240b88715ddc5357955ce03a4138"
+    },
+    "test_golden_png": {
+      "files": 3061,
+      "bytes": 351555510,
+      "precedent_display_MB": 335,
+      "membership_sha256": "eeaaa4a56cdb351468f033ec81d65945c2c31c4805e97a26be5bfb8c5afe7c97"
+    },
+    "retired_feature_mentions_nondev": {
+      "Pause": 41,
+      "Restart": 1
+    }
+  },
+  "baseline": {
+    "all_lib_dart": {
+      "files": 400,
+      "lines": 205767,
+      "bytes": 7262564,
+      "membership_sha256": "b1c4eee264e49368f74415a02b71befaafc315171560eced22da0c5db9827363"
+    },
+    "developer_and_preview_dart": {
+      "files": 120,
+      "lines": 88032,
+      "bytes": 3036606,
+      "membership_sha256": "7c88d16aaef55aafe3949465084fc86d294e9f236afb994638c69911de3b1f2d"
+    },
+    "founder_preview_dart": {
+      "files": 55,
+      "lines": 52521,
+      "bytes": 1833757,
+      "membership_sha256": "90105fd0faa0728f8d7335332f205d2a337a21d198d8d3d70a78a94b289172ff"
+    },
+    "test_dart": {
+      "files": 718,
+      "lines": 285864,
+      "bytes": 10084268,
+      "membership_sha256": "0a685bf980d47c0de601260a3da08745ac518692b3cd204fc267a94eef238b87"
+    },
+    "test_golden_png": {
+      "files": 157,
+      "bytes": 9624077,
+      "precedent_display_MB": 9,
+      "membership_sha256": "7e1b14704db8ba6bfbf1f9b0e541dcffd7b3753119788dfac7e970d23bf24c73"
+    },
+    "retired_feature_mentions_nondev": {
+      "Pause": 41,
+      "Restart": 1
+    }
+  },
+  "delta_from_HEAD": {
+    "all_lib_dart": {
+      "files": 32,
+      "lines": 26684,
+      "bytes": 1173754
+    },
+    "developer_and_preview_dart": {
+      "files": 30,
+      "lines": 25040,
+      "bytes": 1111122
+    },
+    "founder_preview_dart": {
+      "files": 0,
+      "lines": 5342,
+      "bytes": 197062
+    },
+    "test_dart": {
+      "files": 16,
+      "lines": 5559,
+      "bytes": 190423
+    },
+    "test_golden_png": {
+      "files": 2904,
+      "bytes": 341931433,
+      "precedent_display_MB": 326
+    },
+    "retired_feature_mentions_nondev": {
+      "Pause": 0,
+      "Restart": 0
+    }
+  },
+  "current_precedent_stdout": "| What | Size |\n|---|---|\n| All app code | 232,451 lines in 432 files |\n| Developer and preview code inside it | 113,072 lines in 150 files |\n| The Founder preview (planned app) | 57,863 lines in 55 files |\n| Test code | 291,423 lines in 734 files |\n| Test screenshots (goldens) | 3,061 images, 335 MB |\n| Old-app files that still mention Pause | 41 |\n| Old-app files that still mention Restart | 1 |\n",
+  "current_founder_subset": [
+    "SOURCE/lib/dev/dev_discovery_directions.dart",
+    "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+    "SOURCE/lib/dev/zyra_conversation_unread_badge.dart",
+    "SOURCE/lib/dev/zyra_draft_browse_utility_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_code_entry.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_access_store.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_people.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_preview.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_score_designs.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_journey_bio_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_local_code_aliases.dart",
+    "SOURCE/lib/dev/zyra_draft_local_code_page.dart",
+    "SOURCE/lib/dev/zyra_draft_safety_advice_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_timeline_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_timeline_preview.dart",
+    "SOURCE/lib/dev/zyra_founder_launch_review.dart",
+    "SOURCE/lib/dev/zyra_founder_launch_screen.dart",
+    "SOURCE/lib/dev/zyra_guardian_family_preview.dart",
+    "SOURCE/lib/dev/zyra_my_zyra_focus.dart",
+    "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_browse_designs.dart",
+    "SOURCE/lib/dev/zyra_one_journey_card_content.dart",
+    "SOURCE/lib/dev/zyra_one_journey_circle_topics_state.dart",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+    "SOURCE/lib/dev/zyra_one_journey_discovery_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_filters_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_action.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_info_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_seeker.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_content.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_guardian.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_state.dart",
+    "SOURCE/lib/dev/zyra_one_journey_journey_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_location.dart",
+    "SOURCE/lib/dev/zyra_one_journey_location_sheet.dart",
+    "SOURCE/lib/dev/zyra_one_journey_monogram_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_options.dart",
+    "SOURCE/lib/dev/zyra_one_journey_options_page.dart",
+    "SOURCE/lib/dev/zyra_one_journey_phone_access.dart",
+    "SOURCE/lib/dev/zyra_one_journey_sample_photos.dart",
+    "SOURCE/lib/dev/zyra_one_journey_settings_details.dart",
+    "SOURCE/lib/dev/zyra_one_journey_switch_signup_preview.dart",
+    "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+    "SOURCE/lib/dev/zyra_request_account_session.dart",
+    "SOURCE/lib/dev/zyra_request_activity_presentation.dart",
+    "SOURCE/lib/dev/zyra_request_capacity_choice.dart",
+    "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+    "SOURCE/lib/widgets/zyra_focus_dashboard.dart"
+  ],
+  "baseline_founder_subset": [
+    "SOURCE/lib/dev/dev_discovery_directions.dart",
+    "SOURCE/lib/dev/zyra_circle_topics_presentation.dart",
+    "SOURCE/lib/dev/zyra_conversation_unread_badge.dart",
+    "SOURCE/lib/dev/zyra_draft_browse_utility_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_code_entry.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_access_store.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_people.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_preview.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_score_designs.dart",
+    "SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_journey_bio_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_local_code_aliases.dart",
+    "SOURCE/lib/dev/zyra_draft_local_code_page.dart",
+    "SOURCE/lib/dev/zyra_draft_safety_advice_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_timeline_presentation.dart",
+    "SOURCE/lib/dev/zyra_draft_timeline_preview.dart",
+    "SOURCE/lib/dev/zyra_founder_launch_review.dart",
+    "SOURCE/lib/dev/zyra_founder_launch_screen.dart",
+    "SOURCE/lib/dev/zyra_guardian_family_preview.dart",
+    "SOURCE/lib/dev/zyra_my_zyra_focus.dart",
+    "SOURCE/lib/dev/zyra_one_journey_account_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_browse_designs.dart",
+    "SOURCE/lib/dev/zyra_one_journey_card_content.dart",
+    "SOURCE/lib/dev/zyra_one_journey_circle_topics_state.dart",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+    "SOURCE/lib/dev/zyra_one_journey_discovery_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_filters_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_action.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_cards.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_info_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_seeker.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart",
+    "SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_content.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_guardian.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_page.dart",
+    "SOURCE/lib/dev/zyra_one_journey_inside_state.dart",
+    "SOURCE/lib/dev/zyra_one_journey_journey_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_location.dart",
+    "SOURCE/lib/dev/zyra_one_journey_location_sheet.dart",
+    "SOURCE/lib/dev/zyra_one_journey_monogram_presentation.dart",
+    "SOURCE/lib/dev/zyra_one_journey_options.dart",
+    "SOURCE/lib/dev/zyra_one_journey_options_page.dart",
+    "SOURCE/lib/dev/zyra_one_journey_phone_access.dart",
+    "SOURCE/lib/dev/zyra_one_journey_sample_photos.dart",
+    "SOURCE/lib/dev/zyra_one_journey_settings_details.dart",
+    "SOURCE/lib/dev/zyra_one_journey_switch_signup_preview.dart",
+    "SOURCE/lib/dev/zyra_one_journey_tab.dart",
+    "SOURCE/lib/dev/zyra_request_account_session.dart",
+    "SOURCE/lib/dev/zyra_request_activity_presentation.dart",
+    "SOURCE/lib/dev/zyra_request_capacity_choice.dart",
+    "SOURCE/lib/dev/zyra_view_request_draft_model.dart",
+    "SOURCE/lib/widgets/zyra_focus_dashboard.dart"
+  ],
+  "catalog_receipts_validity": {
+    "keys_each": 3562,
+    "locales": 24,
+    "same_keys_none_empty": "PASS",
+    "all34_final_catalog_keyclass_metadata_hashes_unchanged": true,
+    "numeric_metadata_receipt": "FINAL_POSTFORMAT_AUDIT.json remains valid because exact metadata bytes unchanged",
+    "source_key_missing": "Root reports final fresh source gate707 PASS/analyzer0/controlled banks0 missing; no source tests rerun for code-size task."
+  },
+  "read_only_proof": {
+    "live_dart_content_hashes_unchanged_during_measurement": true,
+    "golden_png_sizes_unchanged_during_measurement": true,
+    "HEAD_unchanged": true,
+    "index_sha256_before_and_after": "1d446f671d5d11bf0ce8583dcdd00fc3aeff36c5140774186e8118c46d1bdc09",
+    "index_unchanged": true,
+    "source_or_index_mutations": false,
+    "only_output": "work/catalog_recovery/CODE_SIZE_FINAL.json",
+    "scratch_script": "work/catalog_recovery/count_final_code_size.py"
+  },
+  "trace": [
+    "OA-ZYRA-412",
+    "DR-ZYRA-448",
+    "Code-size precedent OA-ZYRA-316 / DOC-ZYRA-0284"
+  ],
+  "golden_scope_caveat": {
+    "current_paths_also_at_HEAD": 157,
+    "current_paths_absent_from_HEAD": 2904,
+    "HEAD_paths_absent_on_disk": 0,
+    "preexisting_work_count_receipt": "work/CODE_SIZE.txt",
+    "preexisting_work_count_receipt_sha256": "6e14eac9694c4ac6109b2f5e0eebf55849117207cb25c9f24083022606b64c14",
+    "prior_recorded_goldens": "3,061 images, 335 MB",
+    "interpretation": "HEAD is a committed-tree baseline, while the precedent counts all physical test PNG files. The 2,904 disk PNG paths absent from HEAD are not an assertion of 2,904 new captures from this recovery. The earlier work/CODE_SIZE.txt already reported the same 3,061 images / 335 MB."
+  }
+}

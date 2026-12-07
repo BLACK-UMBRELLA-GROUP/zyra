@@ -1,0 +1,64 @@
+{
+  "schema": "line191-q273-runner-final-static-review-v1",
+  "reviewed_at_utc": "2026-12-07T20:26:26.134385+00:00",
+  "runner": {
+    "path": "/Users/shakeelahmad/Documents/Codex/2026-12-07/zyra-line-191-recover-q273/work/native_preflight/q273_once.py",
+    "sha256": "155e1be3f885255ad0d36fae7e31625b4068a8c098bff29a5b49c886ca478394",
+    "python_ast_parse": true
+  },
+  "status": "NO_ADDITIONAL_STATIC_BLOCKER_FOUND",
+  "executed": false,
+  "defaults_read_or_written": false,
+  "config_invocations_by_this_review": 0,
+  "outer_native_invocations_by_this_review": 0,
+  "reviewed_controls": [
+    "Exclusive create of Q273_CONSUMED_ONCE before config/defaults write; no retry logic.",
+    "Pinned guard/driver, authoritative live11pin and five SDK bytes checked before consumption.",
+    "Existing prepare/verify helper confirms all-local eleven pins,29packages,61edges before configs and fresh second overlay before outer.",
+    "Scaffold native/source inputs reside solely SOURCE/build; live pubspecs/.dart_tool/lib/assets symlinked with no source tree copies into evidence.",
+    "Config-only is pinned snapshot beneath unchanged sandbox policy with no version check/no analytics/no pub/no codesign, Profile production target and exact Founder defines.",
+    "Only explicit ignored Generated.xcconfig/environment outputs integrated; known scaffold application prefix projected to SOURCE; source Dart/assets and immutable approved files audited.",
+    "One outer unsigned generic iOS xcodebuild with disabled automatic package resolution, resolved-only versions, skip updates, local package/derived/build roots and explicit source Flutter application.",
+    "Preference absence or true BOOL captured; unsupported prior type fails before consumption. Exact absence/BOOL restoration with readback occurs immediately inside outer try/finally, preceding any postchecks. Earlier config failure/timeout/signals covered by overall finally and process-group termination.",
+    "Every outcome finally recomputes all five SDK hashes and original guard/manifest/live11pin bytes, records explicit identity booleans/residual paths and forces FAILED if any drift, without restoring changed pin bytes as proof."
+  ],
+  "read_only_sdk_pin_check": [
+    {
+      "path": "/opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dart",
+      "expected_sha256": "3760a76d390be872c4b4a44a5d045f06183bc21b191b98c8f1e26bc9b1d65d20",
+      "actual_sha256": "3760a76d390be872c4b4a44a5d045f06183bc21b191b98c8f1e26bc9b1d65d20",
+      "identical": true
+    },
+    {
+      "path": "/opt/homebrew/share/flutter/bin/cache/flutter_tools.snapshot",
+      "expected_sha256": "13abc665bbccfaf78f1357ada1818adf27ed05663a1d3c4519da5b89e3ea0f1a",
+      "actual_sha256": "13abc665bbccfaf78f1357ada1818adf27ed05663a1d3c4519da5b89e3ea0f1a",
+      "identical": true
+    },
+    {
+      "path": "/opt/homebrew/share/flutter/bin/cache/flutter.version.json",
+      "expected_sha256": "62b76a2190a0dc19abe64bc3f7feadcc8aaae6e8ba3e4199df519adcfcb9fbd0",
+      "actual_sha256": "62b76a2190a0dc19abe64bc3f7feadcc8aaae6e8ba3e4199df519adcfcb9fbd0",
+      "identical": true
+    },
+    {
+      "path": "/opt/homebrew/share/flutter/packages/flutter_tools/.dart_tool/package_config.json",
+      "expected_sha256": "2e1fd90c83dcdedf42dc536969dd3297040cbb2114971f7774824dc1e3f59b93",
+      "actual_sha256": "2e1fd90c83dcdedf42dc536969dd3297040cbb2114971f7774824dc1e3f59b93",
+      "identical": true
+    },
+    {
+      "path": "/opt/homebrew/share/flutter/packages/flutter_tools/bin/xcode_backend.dart",
+      "expected_sha256": "472073909ce8bde7f5844379c8949bc536a9889a7565a962608fd0da6bcda494",
+      "actual_sha256": "472073909ce8bde7f5844379c8949bc536a9889a7565a962608fd0da6bcda494",
+      "identical": true
+    }
+  ],
+  "all_five_sdk_pins_identical_now": true,
+  "limitations": [
+    "Static review and Python parse only; config/Swift/native compile behavior is unproven until owner-authorized one-shot.",
+    "The config delta allowlist fails closed if overlay Package.resolved disappears rather than retaining an empty pins object, or if any unexpected native path changes; such failure does not authorize another attempt.",
+    "No claim that uncatchable process kill/power loss can run Python finally; normal configured timeout and catchable SIGINT/SIGTERM/SIGHUP are covered.",
+    "Owner owns all final source/test/media prerequisites and Q273 consumption."
+  ]
+}

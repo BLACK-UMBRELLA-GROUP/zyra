@@ -1,0 +1,243 @@
+{
+  "checked_at": "2026-12-07T18:40:25.536069+00:00",
+  "method": "Read actual locked inputs again; compare prototype hashes to extraction provenance and original48controls to current actual assets. Evidence receipts are a reference chain, never a current-state test substitute.",
+  "prototypes": [
+    {
+      "file": "/Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/BUSINESS/ZYRA/PROTOTYPE/ARCHIVE/ZYRA_PROTOTYPE_2026-12-04_V521.html",
+      "bytes": 877214,
+      "sha256": "9ca5dc259d16d59e5c3925355bfab27348627778c2eaca43c9dda6361b9f5875",
+      "same_as_extraction": true
+    },
+    {
+      "file": "/Users/shakeelahmad/Developer/DEVELOPMENT/BLACK UMBRELLA GROUP/BUSINESS/ZYRA/PROTOTYPE/ARCHIVE/ZYRA_PROTOTYPE_2026-12-06_V557.html",
+      "bytes": 4459764,
+      "sha256": "9a79667767b2bb697e935cdb10837d4050bb9e3c70210f5a47d4520ca30e193a",
+      "same_as_extraction": true
+    }
+  ],
+  "masters": [
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg01_settings__language_row.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "e5059a26014e44a7eaa8b2fb3f4b11ddff69c0e4fdfe1590436d88b90adff0a0"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg02_language__follow_phone.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "da55ff6b345cadf711d3643906e75df66fddc8f9538590126a593e4d5409763f"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg03_language__chosen_turkish.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "923fd96f030372f934344615acbf904faf88e94cce10792bf0e40cf2e5117681"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg04_language__arabic_rtl.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "e01a6bcca8c6933a8acb840173e1b60829a3882e7c972ad3385d3983efee9706"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg05_settings__arabic_rtl.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "8d25625996c258126c0cb244eac2a8352779f2db11c0ea7d6970834fe85cff4f"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg06_journeys_card__arabic_rtl.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "c47d3df58857447c57af442a8dfae687fa042e14347f1e3a0a780bffcf5026b4"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg07_translate__button.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "6141215d39963bd2cc3a8a9361f3307bbd384982403a4f38c87c88398658d635"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg08_translate__first_download.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "8117b0c72d6d4579e585022c23b8b269e70b717e5949bdb33cfeffacf57682b3"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg09_translate__translated.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "56946228b73054d40724ef7f0981aba17223fa0791bf3d286f3d7352dc5665d4"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg10_language__downloaded.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "87d2eb6dfa9d94da11a7dc139aaf3207722792e1d4292ce617706a662ccbe514"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg11_language__remove_sheet.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "1db21bc5936019edaa535704704d0f17c9244b5ac4b66deb385be1014c1e1510"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg12_translate__offline.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "6af787abf9bb12fb00f6f94c3837e0e2d7e6a3c857573605f84a048192b3bf02"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg13_translate__download_stopped.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "8be9fbef4ceb2fd914f2116b65f3fffcf1c112af62b5a6e5ded5ac2ced9bcfb2"
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/MASTERS/lg14_translate__cannot.png",
+      "width": 1290,
+      "height": 2796,
+      "sha256": "f22bae926563ebe808ca0a062874ba8a1480c7cacf48c150bb4741fb419dbfc5"
+    }
+  ],
+  "controls": [
+    {
+      "locale": "ar",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "az",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "bn",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "bs",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "de",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "en",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "es",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "fa",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "fr",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "ha",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "hi",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "id",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "it",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "kk",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "ms",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "nl",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "ps",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "ru",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "so",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "sq",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "sw",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "tr",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "ur",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    },
+    {
+      "locale": "uz",
+      "controls": 48,
+      "actual_matches_fixture_and_sealed_Q272_controls": true
+    }
+  ],
+  "records": [
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/BRIEFS/BUILD_BRIEF_2026-12-04_LANGUAGES.md",
+      "bytes": 10339,
+      "sha256": "659402c5b9f3f020b20430382ce796d4f606d76c25f56a491de32479bf05a156"
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/RECORD/LANGUAGES_SPEC_CURRENT_VERSION_V2.md",
+      "bytes": 7907,
+      "sha256": "5ec63e8e94baab7558dba6bfd849d6c1fa6c15ba0d8e300627191758e98f82c4"
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/RECORD/LOCK_RECORD.md",
+      "bytes": 2378,
+      "sha256": "4704197a42ec1b1f9073575c18c1f90d43e2027c94ed7f6d84a4b5964adb1229"
+    }
+  ]
+}

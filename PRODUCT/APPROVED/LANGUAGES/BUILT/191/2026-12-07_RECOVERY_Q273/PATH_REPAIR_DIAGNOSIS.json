@@ -1,0 +1,157 @@
+{
+  "status": "HELD_QUESTION_ONLY_NO_RETRY",
+  "created_at_utc": "2026-12-07T20:28:49.952496+00:00",
+  "source_mutated": false,
+  "native_config_or_build_invoked": false,
+  "patch_applied": false,
+  "patch_executed": false,
+  "attempt": {
+    "status": "FAILED",
+    "config_calls": 1,
+    "outer_build_calls": 0,
+    "config_only_exit": 1,
+    "finished": "2026-12-07T20:26:16Z",
+    "preference_restored_exactly": true,
+    "all_five_sdk_pins_identical": true,
+    "all_original_guard_manifest_and_11pin_bytes_identical": true,
+    "residual_identity_mismatches": []
+  },
+  "root_cause": {
+    "emission": "tooling/local_ios_overlay.mjs:180 emits an absolute binaryTarget path via path.join(binaryRoot,...).",
+    "placement": "tooling/local_ios_overlay.mjs:206 places binaries beside, rather than inside, the projected wrapper package.",
+    "missed_gate": "verifyLocalPackageGraph:94-100 resolves both package and binaryTarget paths and proves existence, but does not enforce SwiftPM binary-target relative/in-package constraints. Existing test:60 affirmatively expects an absolute path.",
+    "actual_diagnostic": "All ten targets rejected: path expected to be relative to package root. Config exited before any outer unsigned build."
+  },
+  "baseline_files": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/local_ios_overlay.mjs",
+      "sha256": "c045c22638c957b8d6edab5e6b6e126e4492a7579c3b35bf3d7a66fb7106b2e5"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/language_ios_projection.test.mjs",
+      "sha256": "9dda8d9adef6ff738a3ba86966dca4174f779ab13e86ef41ccca4be02bae114a"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q273/config_only.log",
+      "sha256": "ec7616f3a17b6d2fb7f632e2f440a00d8f0f16442f83ba104e55421fed3e1ceb"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q273/ATTEMPT.json",
+      "sha256": "1911b02f880c597e10f9bc3491f9a7b604fe48177489b7a6d053bb3d68c96b7d"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+      "sha256": "dc04742b7d7efd12b0b91c9c15889283b4427aa52abf047bfa33baaa72fdaa8e"
+    }
+  ],
+  "held_patch": {
+    "path": "/Users/shakeelahmad/Documents/Codex/2026-12-07/zyra-line-191-recover-q273/work/native_preflight/Q273_PATH_REPAIR_HELD/HELD_RELATIVE_BINARY_PATHS.patch",
+    "sha256": "14865103af2aded7749ec9d7d42d898d023e8067d1f81d1b7c79a1f6006af57a",
+    "proposed_result_hashes_not_applied": [
+      {
+        "path": "tooling/local_ios_overlay.mjs",
+        "content_digest": "030c58569e5ff4c44a5b743972a5f64ed7e699888aaeddd7f5d50809cc5f5341"
+      },
+      {
+        "path": "tooling/language_ios_projection.test.mjs",
+        "content_digest": "3fe8657f3e69d786de14f7ba4150d58112da2d5c7638d7fb9dc9401054ccacd0"
+      }
+    ],
+    "patch_apply_check": "Exact baseline hunks applied IN MEMORY only; proposed result hashes match."
+  },
+  "binary_path_changes": [
+    {
+      "name": "GoogleToolboxForMac",
+      "rejected_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/GoogleToolboxForMac.xcframework",
+      "proposed_manifest_path": "ApprovedMLKitBinaries/GoogleToolboxForMac.xcframework",
+      "proposed_payload_location": "<fresh authorized build overlay>/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/GoogleToolboxForMac.xcframework"
+    },
+    {
+      "name": "MLImage",
+      "rejected_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLImage.xcframework",
+      "proposed_manifest_path": "ApprovedMLKitBinaries/MLImage.xcframework",
+      "proposed_payload_location": "<fresh authorized build overlay>/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLImage.xcframework"
+    },
+    {
+      "name": "MLKitBarcodeScanning",
+      "rejected_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitBarcodeScanning.xcframework",
+      "proposed_manifest_path": "ApprovedMLKitBinaries/MLKitBarcodeScanning.xcframework",
+      "proposed_payload_location": "<fresh authorized build overlay>/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitBarcodeScanning.xcframework"
+    },
+    {
+      "name": "MLKitCommon",
+      "rejected_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitCommon.xcframework",
+      "proposed_manifest_path": "ApprovedMLKitBinaries/MLKitCommon.xcframework",
+      "proposed_payload_location": "<fresh authorized build overlay>/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitCommon.xcframework"
+    },
+    {
+      "name": "MLKitLanguageID",
+      "rejected_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitLanguageID.xcframework",
+      "proposed_manifest_path": "ApprovedMLKitBinaries/MLKitLanguageID.xcframework",
+      "proposed_payload_location": "<fresh authorized build overlay>/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitLanguageID.xcframework"
+    },
+    {
+      "name": "MLKitNaturalLanguage",
+      "rejected_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitNaturalLanguage.xcframework",
+      "proposed_manifest_path": "ApprovedMLKitBinaries/MLKitNaturalLanguage.xcframework",
+      "proposed_payload_location": "<fresh authorized build overlay>/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitNaturalLanguage.xcframework"
+    },
+    {
+      "name": "MLKitTranslate",
+      "rejected_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitTranslate.xcframework",
+      "proposed_manifest_path": "ApprovedMLKitBinaries/MLKitTranslate.xcframework",
+      "proposed_payload_location": "<fresh authorized build overlay>/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitTranslate.xcframework"
+    },
+    {
+      "name": "MLKitVision",
+      "rejected_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitVision.xcframework",
+      "proposed_manifest_path": "ApprovedMLKitBinaries/MLKitVision.xcframework",
+      "proposed_payload_location": "<fresh authorized build overlay>/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitVision.xcframework"
+    },
+    {
+      "name": "MLKitXenoCommon",
+      "rejected_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitXenoCommon.xcframework",
+      "proposed_manifest_path": "ApprovedMLKitBinaries/MLKitXenoCommon.xcframework",
+      "proposed_payload_location": "<fresh authorized build overlay>/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitXenoCommon.xcframework"
+    },
+    {
+      "name": "SSZipArchive",
+      "rejected_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/SSZipArchive.xcframework",
+      "proposed_manifest_path": "ApprovedMLKitBinaries/SSZipArchive.xcframework",
+      "proposed_payload_location": "<fresh authorized build overlay>/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/SSZipArchive.xcframework"
+    }
+  ],
+  "unchanged_scope": [
+    "Exactly three approved MLKit wrapper products; same ten framework targets and Common source target.",
+    "All eleven Package.resolved pins, archive bytes/checksums, source seals, policy, no_git guard/driver, SDK pins, Dart/assets and domain models.",
+    "Local package(path:) edges retain existing absolute logical addresses; only binaryTarget paths become relative.",
+    "Same existing MLKitTranslate_resource.bundle, relocated with its inspected payload into the wrapper; existing PBX resource expression uses binaryRoot automatically. No new resource, framework, entity or package.",
+    "Q273 is consumed/failed permanently. No marker deletion, reset, config re-run or outer build under this attempt."
+  ],
+  "proposed_static_regression_plan": [
+    "Review held diff against captured exact baseline hashes; apply only after explicit follow-on repair authority.",
+    "Run protected existing Node projection suite with the added positive/negative path assertions only; no SwiftPM/xcode/Flutter invocation.",
+    "For every approved binary assert exact relative ApprovedMLKitBinaries/<name>.xcframework, exactly 10 targets, same selected 3 products/Common closure, no URLs, no absolute binary paths, no traversal.",
+    "Reject absolute binary paths even when filesystem target exists; reject ../ and normalized escapes; continue accepting authorized absolute .package(path:) edges.",
+    "On a fresh separately authorized build-only overlay verify copied wrapper original-source inventory before binary injection, then verify injected payload tree exactly equals INSPECTION.extractedFiles; graph remains 29 packages/61 edges, all 11 pins exact.",
+    "Recompute guard, policy, SDK and authoritative source hashes. Static checks cannot certify SwiftPM acceptance; any future config/native attempt needs distinct Founder authorization and a fresh recorded attempt budget."
+  ],
+  "held_patch_syntax_checks": [
+    {
+      "file": "tooling/local_ios_overlay.mjs",
+      "candidate_sha256": "030c58569e5ff4c44a5b743972a5f64ed7e699888aaeddd7f5d50809cc5f5341",
+      "syntax_check_exit": 0,
+      "imports_evaluated": false,
+      "source_written": false,
+      "command": "sandbox-exec -f SOURCE/tooling/no_git.sb /Applications/ChatGPT.app/Contents/Resources/node --check --input-type=module (candidate on stdin)"
+    },
+    {
+      "file": "tooling/language_ios_projection.test.mjs",
+      "candidate_sha256": "3fe8657f3e69d786de14f7ba4150d58112da2d5c7638d7fb9dc9401054ccacd0",
+      "syntax_check_exit": 0,
+      "imports_evaluated": false,
+      "source_written": false,
+      "command": "sandbox-exec -f SOURCE/tooling/no_git.sb /Applications/ChatGPT.app/Contents/Resources/node --check --input-type=module (candidate on stdin)"
+    }
+  ]
+}

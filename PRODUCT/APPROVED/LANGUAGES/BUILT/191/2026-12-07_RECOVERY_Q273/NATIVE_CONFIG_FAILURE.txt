@@ -1,0 +1,17 @@
+Warning: Building for device with codesigning disabled. You will have to manually codesign before deploying to device.
+Xcode failed to resolve Swift Package Manager dependencies:
+2026-12-07 20:26:16.564 xcodebuild[31055:8732476] Writing error result bundle to /var/folders/ds/vsf_325d1fx4m4_nwhpkwr040000gn/T/ResultBundle_2026-07-12_20-26-0016.xcresult
+xcodebuild: error: Could not resolve package dependencies:
+  invalid local path '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLImage.xcframework' for binary target 'MLImage', path expected to be relative to package root.
+  invalid local path '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitBarcodeScanning.xcframework' for binary target 'MLKitBarcodeScanning', path expected to be relative to package root.
+  invalid local path '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitCommon.xcframework' for binary target 'MLKitCommon', path expected to be relative to package root.
+  invalid local path '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitVision.xcframework' for binary target 'MLKitVision', path expected to be relative to package root.
+  invalid local path '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/GoogleToolboxForMac.xcframework' for binary target 'GoogleToolboxForMac', path expected to be relative to package root.
+  invalid local path '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitLanguageID.xcframework' for binary target 'MLKitLanguageID', path expected to be relative to package root.
+  invalid local path '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitTranslate.xcframework' for binary target 'MLKitTranslate', path expected to be relative to package root.
+  invalid local path '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitXenoCommon.xcframework' for binary target 'MLKitXenoCommon', path expected to be relative to package root.
+  invalid local path '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/MLKitNaturalLanguage.xcframework' for binary target 'MLKitNaturalLanguage', path expected to be relative to package root.
+  invalid local path '/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q273_2026-12-07/LOCAL_IOS_PROJECTION_1/packages/ApprovedMLKitBinaries/SSZipArchive.xcframework' for binary target 'SSZipArchive', path expected to be relative to package root.
+  fatalError
+
+

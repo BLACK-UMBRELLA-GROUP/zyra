@@ -1,0 +1,68 @@
+{
+  "state": "RELEASED",
+  "method": "Move six ignored generated authority files into held/GENERATED, then materialize in-memory baseline projection; no pub/Flutter/native/SDK/package-cache mutation. No retry.",
+  "head": "2a356c3d070fbdd47d5d5771f21b4e3d11610159",
+  "index_sha256": "a9d2dd90885a9cd8f6684c759fbe43ed84ea8ef05f42eceb62b92d760da882c8",
+  "baseline_lock_packages": 171,
+  "config_packages": 172,
+  "graph_packages": 172,
+  "removed_packages": [
+    "flutter_localizations",
+    "google_mlkit_commons",
+    "google_mlkit_language_id",
+    "google_mlkit_translation"
+  ],
+  "intl_version": "0.20.3",
+  "intl_language_version": "3.9",
+  "all_config_and_graph_versions_match_restored_lock": true,
+  "files": [
+    {
+      "source_path": "SOURCE/.dart_tool/package_config.json",
+      "held_path": "GENERATED/SOURCE/.dart_tool/package_config.json",
+      "before_sha256": "525ab3cfb9b32d497a0b9c8a123d030fab6cf52a2923d058caaa53a45dbc09da",
+      "after_sha256": "54098c85efacc6555b5535e56d5e0e86ea82b9527a5900d38d2d8bc6e74928ca",
+      "before_bytes": 35619,
+      "after_bytes": 34772
+    },
+    {
+      "source_path": "SOURCE/.dart_tool/package_graph.json",
+      "held_path": "GENERATED/SOURCE/.dart_tool/package_graph.json",
+      "before_sha256": "c88f139eed70b802dcc444412559764ff0bb8f73a7f375c72f097e402bf22320",
+      "after_sha256": "caa16605681e0ee2b98e4fd85297dfb22b2880d6ad080518e8a5d53c21ee69ba",
+      "before_bytes": 32596,
+      "after_bytes": 31895
+    },
+    {
+      "source_path": "SOURCE/.flutter-plugins-dependencies",
+      "held_path": "GENERATED/SOURCE/.flutter-plugins-dependencies",
+      "before_sha256": "96e233a513ac09f433324aa9f003fb934792f1d07d894d3f3d547d57c25634dc",
+      "after_sha256": "b41542316a202565a67ff6234a293178ab40b8ee041f809a427215461d2ecced",
+      "before_bytes": 19965,
+      "after_bytes": 18653
+    },
+    {
+      "source_path": "SOURCE/ios/Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+      "held_path": "GENERATED/SOURCE/ios/Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+      "before_sha256": "1cf487619f71a6423cce3f082290bab3df926749268c783c9e31f264e6191fb4",
+      "after_sha256": "d1e5d7b4f646723458cd8798452bd56a75cd52513e46d57bf85d456f7777ed84",
+      "before_bytes": 3695,
+      "after_bytes": 3105
+    },
+    {
+      "source_path": "SOURCE/ios/Runner/GeneratedPluginRegistrant.m",
+      "held_path": "GENERATED/SOURCE/ios/Runner/GeneratedPluginRegistrant.m",
+      "before_sha256": "c7b56f9e7b9990019e7ba1d825c283c1e65280bb4ae05968e9ebbb9f318840e6",
+      "after_sha256": "04498b700719c6878d1d9a0e7df2a84ce4b6db3167c6b9f04000f9b3764f610d",
+      "before_bytes": 4481,
+      "after_bytes": 3589
+    },
+    {
+      "source_path": "SOURCE/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java",
+      "held_path": "GENERATED/SOURCE/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java",
+      "before_sha256": "586f71f32e6fbe8621107ba34ca63ae23b04aeafd1576984ce7ff6c2445557cf",
+      "after_sha256": "79d8086f399bfa8e113d64e66e2d6dc0bd51606f4b8e17eecc158a6abc5fa3ed",
+      "before_bytes": 5511,
+      "after_bytes": 4693
+    }
+  ]
+}

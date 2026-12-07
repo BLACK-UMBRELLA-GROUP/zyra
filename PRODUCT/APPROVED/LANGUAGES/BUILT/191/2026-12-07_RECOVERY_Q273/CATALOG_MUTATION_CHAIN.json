@@ -1,0 +1,149 @@
+{
+  "time": "2026-12-07T20:03:43.026523+00:00",
+  "method": "Every phase inserts approved missing keys into exact current live data and asserts existing values preserved. Before/after SHA256s form continuous chain; one newly-added Hausa CODE caption correction recorded explicitly. Original recovered baseline values remain untouched.",
+  "phases": [
+    {
+      "receipt": "CATALOG_RECOVERY.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "DIRECT_BATCH_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "MEDIA_BATCH_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "SHELL_WALLET_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "ACCESSIBILITY_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "SHARED_SEMANTIC_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "MEMBERSHIP_GUARDIAN_ONBOARDING_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "DEV94_RICH8_HELP2_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "HAUSA_CODE_LABEL_CORRECTION.json",
+      "locale_rows": 1
+    },
+    {
+      "receipt": "DYNAMIC31_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "NEXT_STEP_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "JOURNEY_CARD_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "FINAL_SHARED_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "GUARDIAN12_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "HELPER49_STAGE1_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "MEMBERSHIP_DETAIL_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "THRESHOLD10_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "ROOT_REMAINING20_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "REQUEST12_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "BANK_SIX_SAMPLE_MISC_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "OWNED31_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "FINAL_RECONCILIATION_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "OFFERS27_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "PROTECTED_BANK13_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "CIRCLE_DATE_TEMPLATE_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "CIRCLE_FINAL3_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "JOURNEY_STARTED_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "FINAL_INVITE1_INTEGRATION.json",
+      "locale_rows": 24
+    },
+    {
+      "receipt": "TOWN1_INTEGRATION.json",
+      "locale_rows": 24
+    }
+  ],
+  "final_sha256": {
+    "en": "93373b8f7aeb2bf22dfce8292b0b78de1634a9747f335f99944d56956bd4df44",
+    "ar": "5011774b6258f0e07c28f6040c3ad0e73f6001041de21b71bf403eb7f983868d",
+    "ur": "c6bfc4577e73366a4e3fa6d73089cd50474eea3a641fd1ae84c015c97dd6fc63",
+    "fa": "afafbb7893f9888e3eea76188964080fc10ac83463f939af7c452894195d9915",
+    "ps": "6a38190af4e421342898f0a53d8bb877b559a7ab4c05405ec62d6a759c83f927",
+    "tr": "356f3178d77a543528a1458b00d7f0e51f8c6aa0263f886bdf8c6cfef7783299",
+    "id": "23b0fd77c2ebb3085e98d1b108b35533c6add43b7b036733f48192a525c5b68e",
+    "ms": "71e7679c56cc0081d2afc3535d4631c095f8330b6e34cb2e6979e8e213da3796",
+    "bn": "ae7ca97afdaf759c10ab06a23e06165e565ff3d3770a7d4a0cfe1b3c00dddbd6",
+    "hi": "47a504331f18304feb519b1f74732298be4885b8a62c17f90659fc66cdbb6ae1",
+    "fr": "b4a1f2f360151da882c4089c67e502236d0b9f9adb8751a92db521f0b94d0a61",
+    "de": "7beccb9bb2b990b56b05acf4d65fc54c0cf8dfb479ae2e2d716dee16ed413823",
+    "es": "b657992e2311f55e07013e8dfbc1d100275737ffb438a8806a11f7a6ebb591ce",
+    "nl": "ab20c6fc0e78288ac0f0a4e659f95464a5fa2eeeead3625318bb9adc9112c986",
+    "it": "1ddbc440d9dd3700b7cddee032049773352b04c0121dcef0f53afe3cb6270d3e",
+    "ru": "49de37c7043f16dfd66bf24139829c5e8b18e902ebd20ff0f22d575456eb4e70",
+    "so": "31fa0eb71d943f882fec03474c82264393855b5846357c22b054ee2a967386e1",
+    "sw": "66d1cc07a6f62a45eaf290def5358790604e666f0677cda7fd9fc8e725ae45ac",
+    "ha": "08bbbfb5961121a09d02a828f80831860e59ba1d7afee782bde094c4ae07165f",
+    "sq": "2192dfbfead19e66071a57dc1f61f0b1e5885b9d6ce36db8694f014d48638eee",
+    "bs": "e5dc3727281123588fed6320c85523343652a0272e8a9db4158485db952fa35a",
+    "az": "9e8ff2a4b220e73526116ee5877cce974aa5ff089e8bfcc34f19c839cb200ed5",
+    "uz": "ffcfcf1881fa3bb2ccdc345d362157ad998fd9110012d51e96bb776021417f1c",
+    "kk": "e8fff9d832aa38d8edd6989c846c925ff74c358208c0aed1a315f596e36f32d5"
+  },
+  "issues": []
+}

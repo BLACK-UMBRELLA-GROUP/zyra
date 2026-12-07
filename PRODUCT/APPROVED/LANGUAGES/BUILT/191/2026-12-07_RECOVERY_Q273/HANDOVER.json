@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-12-07T20:33:14.639213+00:00",
+  "state": "QUESTION / held / no live change",
+  "authority": [
+    "LOCK54",
+    "OA-ZYRA-412",
+    "DR-ZYRA-448",
+    "DR-ZYRA-462",
+    "Q270-Q273 answered; Q273 now consumed once; Q274 open"
+  ],
+  "latest_candidate": "HELD.json;209 moved paths plus baseline HEAD reconstruct exact current candidate, not older6Dec Dart source",
+  "implemented_in_held_candidate": [
+    "3562 nonempty same keys in all24 catalogues; all prior English2843 and other-language2815 values retained, exact28 recovered, new controlled/static copy added acrossall24. All8 key classes and source-key references resolve. Numeric/compound spans use exact template hashes and UTF16 bounds; formatted regeneration byte-identical.",
+    "Fresh planned-app lexical import closure259 files, zero raw literal/key/helper failures,58 exact exclusions,438 dynamic sinks separately checked by controlled-data/reader tests. Controlled bank keys1301 with0missing; original member data is never looked up as source copy.",
+    "Explicit typed source copy/whole templates and rich spans retain original names, free answers, codes, messages and city. Region dates/counts/currency arguments are typed from source values; UI locale never changes location. Preset source choices carry explicit keys and unknown/free values stay original.",
+    "Arabic/Urdu/Persian/Pashto direction, script-aware reading metrics, wrapped larger buttons/names, framework localization/phone-region formatting; scoped changes preserve old/unscoped defaults. Targeted reader lifecycle fix resolves active style context after parent route replacement without weakening admission/dismissal guards.",
+    "Language preference is device-local, follows supported phone language with defined fallback or explicit override. Settings presents downloaded models/removal states from the injected service. Native translation service uses actual language detection,17 supported languages, cached model readiness, Low Data Mode prefetch guard and serialized operations; static/unit/fixture checks only, real native inference unproved.",
+    "Candidate README has firm every-word/all24/same-change rule and two named focused checks. Candidate CI enforces the pair on nonfull shard0 and once in full shards. Both remain held because source was not published."
+  ],
+  "data_boundaries": {
+    "server_changes": false,
+    "lib_models_and_data_diffs": 0,
+    "auth_or_real_member_cutover": false,
+    "original_inputs": "Original names/free answers/messages and canonical recorded sender identity remain original; source-only labels are explicit templates. No blanket arbitrary-string translation."
+  },
+  "native": [
+    "Q271 exact approved Dart graph restored from existing cache; no new package download this run",
+    "Q272 existing11-pin sources,113376088bytes of cached10frameworkZIPs+resource,20slices/1482objects verified; iOS15.5 floor remains candidate-only",
+    "Q273 exact temporary preference absent\u2192BOOLYES\u2192absent; config-only1 failed, outer0; no retry; post-attempt all5SDK pins/guards/manifests/11native inputs exact",
+    "After parking live Source is the prior released8pin/native baseline; do not confuse that intentional rollback-by-materialization with post-attempt identity drift",
+    "Swift9XCTest and real MLKit/LowData/model/device behavior unrun; fake widget service is not production proof; Android native held for195"
+  ],
+  "verification": {
+    "analyzer": 0,
+    "focused": 707,
+    "focused_files": 43,
+    "capture_tests": 10,
+    "screens": 83,
+    "master_comparisons": 14,
+    "manual_review": "Root14comparisons+10screens; independent14comparisons+32screens; no new observed fit blocker. Expected compact scroll crops and fixture/font/current-LOCK/spec-over-master differences are explicit. No pixel equality/global clipping claim.",
+    "failed_full_feature_gates": 1,
+    "full_feature_runs": 2,
+    "hosted_held_source": "UNRUN/unpublished"
+  },
+  "known_unrun_hosted_test_risks": {
+    "action": "OA-ZYRA-412 next owner repairs fixture access to renderedText under these preserved keys before broader hosted proof; no source/test changes made after Q273 failure",
+    "reason": "Static read found5outside43focused tests cast keyed wrappers directly toText; deterministic type mismatch risk, not executed failure count",
+    "locations": [
+      {
+        "test": "membership_wallet_visual_test.dart:549",
+        "key": "draft_compatibility_store_balance_count"
+      },
+      {
+        "test": "one_journey_timeline_test.dart:615",
+        "key": "draft_timeline_title"
+      },
+      {
+        "test": "retained_photo_editor_reuse_test.dart:262",
+        "key": "photos-title"
+      },
+      {
+        "test": "retained_profile_editor_reuse_test.dart:323",
+        "key": "edit_profile_preview_title"
+      },
+      {
+        "test": "guardianship_manager_phase1_old_app_test.dart:143",
+        "key": "guardian-manager-title"
+      }
+    ]
+  },
+  "prelaunch": [
+    "Native-speaker Arabic/Urdu review remains excluded from191 and required before live. NATIVE_RECHECK.md empty until that review; later AR/UR edits must be listed.",
+    "Real translating/model lifecycle on Founder iPhone is later190; no device/install/signing/model download this run",
+    "Server chosen-language/email/push/question-list parity remains SERVER_CATCH_UP row2 AppWAITING/ServerOPEN because191QUESTION.",
+    "Fable/design verification remains active; AI review does not approve new design."
+  ],
+  "resume": [
+    "ReadQ274 and latest held manifest, never consumeQ273 again.",
+    "Confirm exact held bytes and compare later released source; apply approved changes without rewriting history.",
+    "Fix bounded projection plus5listed test-fixture casts; re-run meaningful targeted and complete focused gates and fresh static inventory all24.",
+    "Obtain newly authorized native success and exact-current-source hosted proof before191BUILT. Publish only reviewed owned paths, update server Appside only on real completion, releaseSource/index."
+  ],
+  "pointers": [
+    "INPUTS.json",
+    "CHECKS.json",
+    "CATALOG_AUDIT.json",
+    "SOURCE_SCAN/INVENTORY.json",
+    "VISUAL_REVIEW_INDEPENDENT_FINAL.json",
+    "CODE_SIZE.json",
+    "NATIVE_ATTEMPT.json",
+    "PUBLIC_SOURCE_SCAN_RESULT.json",
+    "QUESTION_ROUTE.json",
+    "RELEASE.json"
+  ]
+}

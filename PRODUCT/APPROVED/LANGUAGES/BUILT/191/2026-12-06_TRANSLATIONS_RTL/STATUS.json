@@ -1,0 +1,30 @@
+{
+  "state": "RECOVERED_AND_RELEASED; QUESTION Q274; Live:no",
+  "authority": [
+    "LOCK54",
+    "DOC-ZYRA-0593",
+    "DR-ZYRA-448",
+    "OA-ZYRA-412"
+  ],
+  "source_owner": "none",
+  "go_quote": "go finish the translations and right to left layouts on line 191 while Fable sorts Q273",
+  "source_restored_at": "2026-12-06T19:57:32.652596+00:00",
+  "updated_at": "2026-12-07T20:35:55.400424+00:00",
+  "source_index_ownership": "ACTIVE; recovered exact live bytes 7 Dec; see ../2026-12-07_RECOVERY_Q273/OWNER_ENTRY.json",
+  "scope": "planned-app app-owned catalogues24 and Arabic/Urdu/Persian/Pashto direction, display-only metadata and focused proof",
+  "native_hold": "Q273 unchanged; no native compile, signing/device/model/SDK/font/install work",
+  "current_catalogue_matrix_keys": 2475,
+  "catalogue_completion_claim": false,
+  "working_source_publication": "FORBIDDEN; candidate remains local until verified independent scope release",
+  "full_gate_runs": 0,
+  "full_gate_failures": 0,
+  "remaining": [
+    "complete reviewed display bindings and exact key coverage",
+    "targeted masters14 and named Arabic/Urdu fit/keyboard proof",
+    "protected focused tests and independent/public review",
+    "seal candidate and release SOURCE/index with handover"
+  ],
+  "ownership": "RELEASED",
+  "superseded_by": "../2026-12-07_RECOVERY_Q273/STATUS.json",
+  "latest_held": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/held/LINE191/2026-12-07_Q273_CONFIG_FAIL_202556"
+}

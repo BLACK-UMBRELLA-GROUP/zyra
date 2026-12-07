@@ -1,0 +1,116 @@
+{
+  "timestamp": "2026-12-07T20:22:56.148875+00:00",
+  "reviewer": "Codex root, manual image inspection",
+  "images": [
+    {
+      "path": "comparisons/lg01_left_master_right_fixture.png",
+      "sha256": "ce12b83a929fb4ddd7bbcd05c9fcd36100e4635cfdabaea2ea3e2cbf5cab66b8"
+    },
+    {
+      "path": "comparisons/lg02_left_master_right_fixture.png",
+      "sha256": "34be439e2ba1656728096be1a5aaf6fef5530e44f1ac52bf17466f1c8832fcee"
+    },
+    {
+      "path": "comparisons/lg03_left_master_right_fixture.png",
+      "sha256": "6641545f0188fe474fd8f44864c641eea9b207059b54a21ff57c2fd8b1a9b5d3"
+    },
+    {
+      "path": "comparisons/lg04_left_master_right_fixture.png",
+      "sha256": "3021528a7df08b1b668904d8e85d3b723a0051b6e70e569f492e54ab43f3fc7e"
+    },
+    {
+      "path": "comparisons/lg05_left_master_right_fixture.png",
+      "sha256": "205204e996211b2564d539f68631305940572a7acf6b280b49f5afb22bd489cb"
+    },
+    {
+      "path": "comparisons/lg06_left_master_right_fixture.png",
+      "sha256": "0a49be8268e226e00a3712986049d5d4618b7d78abb81f8c66604d39ad094557"
+    },
+    {
+      "path": "comparisons/lg07_left_master_right_fixture.png",
+      "sha256": "1b6a71f4b74c306fc9f86c19142ee035c2df6e8a7d6ea1c3a537e25aa5a534d1"
+    },
+    {
+      "path": "comparisons/lg08_left_master_right_fixture.png",
+      "sha256": "e54c469eb377c9d229dddcc0455a2ce6682db7a78072d6c85ddfe7c8d87fcda9"
+    },
+    {
+      "path": "comparisons/lg09_left_master_right_fixture.png",
+      "sha256": "d5a8fc475c3fd37a87489f7af899b2e255695cd684284abfd9ed31d53eb3003f"
+    },
+    {
+      "path": "comparisons/lg10_left_master_right_fixture.png",
+      "sha256": "ec2deccd46c46bec877178e75cd4f04cbed38d2d220fcfba11350dd15db3e87b"
+    },
+    {
+      "path": "comparisons/lg11_left_master_right_fixture.png",
+      "sha256": "618203c5102df5cd30f1b79e9d0c3dafcd6a0312374fb1924535ff4d59dc2077"
+    },
+    {
+      "path": "comparisons/lg12_left_master_right_fixture.png",
+      "sha256": "55c1f125324e1a40053bca553d49865d57b005e6f1854a1c380f049d1a4f6abb"
+    },
+    {
+      "path": "comparisons/lg13_left_master_right_fixture.png",
+      "sha256": "55bb3fd17f426c1efccd140e33caf9a0040158e9cc63b4f294e9dcadf2a8e1b1"
+    },
+    {
+      "path": "comparisons/lg14_left_master_right_fixture.png",
+      "sha256": "e8221a248712edafa4250934bd2173c64e79d4b399df2d101423a5782f022d9f"
+    },
+    {
+      "path": "screens/profile_action_ur_paired_375_large.png",
+      "sha256": "6ad3492ca8594425fc8451ce587ec232754f35161f94b82feb5c7a85c527471c"
+    },
+    {
+      "path": "screens/profile_options_ur_long_original_375_large.png",
+      "sha256": "6272d378d734ab6c3906f2e5b16ca6e2571b9254a9466166b03aca01070ed3bb"
+    },
+    {
+      "path": "screens/journey_keyboard_ar_375_large.png",
+      "sha256": "aa77cec614a37d52caf7b87f32148eb07d2f702c95e139ac68bc010880cb3a29"
+    },
+    {
+      "path": "screens/language_ur_375_large.png",
+      "sha256": "3c9b4ce8e6779db590be03acee2db0dcec16f5f4ba621a9ee50d4931a63c500f"
+    },
+    {
+      "path": "screens/language_ps_375_large.png",
+      "sha256": "73a8895bdc1f11609692118a6a05483dd882e5a84b2a203ecfaffde39c63eef3"
+    },
+    {
+      "path": "screens/my_zyra_ur_375_large.png",
+      "sha256": "bd7af6d857a42b08c9af0578254db40d1dbdee464f68651029989482db56498b"
+    },
+    {
+      "path": "screens/profiles_fa_375_large.png",
+      "sha256": "21e28eb63e4651dc8287490acdd2b769730a92540c4bd8e650ba6f5472e73f20"
+    },
+    {
+      "path": "screens/journey_scene_ur_375_large.png",
+      "sha256": "bbe3be5da0018c77d24db5b2930288cd073d722b8acfaf7f8528f6c7910e093a"
+    },
+    {
+      "path": "screens/long_profile_ur_375_large.png",
+      "sha256": "1aafb056b8883acadcf19cb6250dda82c6130a37878c7cf5e0ee0d3f498efa54"
+    },
+    {
+      "path": "screens/circle_keyboard_ur_375_large.png",
+      "sha256": "9289aa4328112c3e05fa702bc35a4b892e88e379d370631596a61577e6ea28da"
+    }
+  ],
+  "master_comparisons": 14,
+  "observed": "Words, RTL alignment and controls legible in inspected viewports. Original member names and city remain original. Full paired action labels wrap without shrinking. Long original member names preserved, menu scroll reaches all actions and Cancel.",
+  "expected_differences": [
+    "Spec wins: lg04 check mark does not mirror; lg05 Settings labels/right values/left; lg06 tiles right aligned",
+    "Complete translated copy replaces prototype starter English; Mac widget fonts/fixture data/current shared LOCK components differ from browser masters",
+    "No browser scrollbar. Scrollable larger-text pages show only a viewport.",
+    "Compact Journey keyboard capture has stage/header crossing upper scroll boundary; Circle decorative empty-state roundel also scroll crops. Composer and controls fit; scroll-back/native keyboard not exercised here."
+  ],
+  "limitations": [
+    "No pixel equality claim",
+    "Fake translation/model states for widget captures, no real model or native keyboard/device proof",
+    "Native speaker review excluded from line191; OA-ZYRA-412 before live"
+  ],
+  "finding_action": "Expected differences and limits carried in OA-ZYRA-412 / DR-ZYRA-448 / DR-ZYRA-462 handover; no new design change."
+}
