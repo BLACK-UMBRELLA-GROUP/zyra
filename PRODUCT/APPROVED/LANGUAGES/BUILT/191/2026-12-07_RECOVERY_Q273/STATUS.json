@@ -3,7 +3,7 @@
   "source_owner": "01a251a3-4137-7f50-ab1a-7ada021ac4ca",
   "ownership_started": "2026-12-07T17:54:31.008682+00:00",
   "budget_deadline": "2026-12-07T23:54:31.008682+00:00",
-  "updated_at": "2026-12-07T20:35:55.400424+00:00",
+  "updated_at": "2026-12-07T20:59:18.666072+00:00",
   "base_head": "2a356c3d070fbdd47d5d5771f21b4e3d11610159",
   "recovery": "Exact6Dec entry files recovered, then integrated authorized changes; latest209file tested candidate sealed, never replaced from older candidate",
   "catalog_keys_per_locale": 3562,
@@ -12,12 +12,15 @@
   "native_guards": "no_git.sb / no_git_driver.mjs unchanged",
   "source_index_ownership": "RELEASED;209candidate files moved;132baseline tracked files materialized; all11423original stage entries exact",
   "remaining": [
-    "Publish reviewed evidence-only scoped commit and hosted metadata proof",
-    "Report verified closeout to coordinator; no later line dispatch"
+    "Q274 Fable repair brief and Founder authority for one further native attempt",
+    "Fresh owner must verify latest held candidate against later source, fix listed test-fixture risks and pass newly authorized native + exact-held-source hosted gates before191BUILT"
   ],
   "full_feature_gate_runs": 2,
   "full_feature_gate_failures": 1,
   "partial_checks": "framework3 PASS; initial focused74 PASS; capture8 PASS before final late edits; shared91PASS/4headerdefaultsFAIL repaired, gallery10PASS. These are scoped partial checks, not final full-line completion.",
-  "phase": "HANDOVER_PUBLICATION",
-  "last_gate": "707focused PASS / analyzer0 / capture10PASS / Node5PASS; native configFAIL absolutebinarypaths"
+  "phase": "QUESTION_CLOSEOUT_COMPLETE",
+  "last_gate": "707focused PASS / analyzer0 / capture10PASS / Node5PASS; native configFAIL absolutebinarypaths",
+  "catalog_scope": "Latest held candidate only; active Source reverted to baseline without Languages",
+  "evidence_commit": "fa22d638f6b1c22f90f7c6e0d94ee1bd04188ac9",
+  "hosted_baseline": "Selector and3existingFlutter shards PASS on fa22d638; held candidate unpublished/unrun"
 }

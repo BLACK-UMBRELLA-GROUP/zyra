@@ -2,7 +2,13 @@
   "timestamp": "2026-12-07T20:37:11.647514+00:00",
   "A": {
     "draft_gitleaks": "0 findings after safe digest-map presentation change; mandatory exact outgoing scan before push pending",
-    "default_rules_unchanged": true
+    "default_rules_unchanged": true,
+    "first_evidence_commit": "fa22d638f6b1c22f90f7c6e0d94ee1bd04188ac9",
+    "exact_outgoing_command": "gitleaks detect --source . --log-opts=\"origin/main..HEAD\" --redact",
+    "exit": 0,
+    "raw_findings": 0,
+    "confirmed_credentials": 0,
+    "push": "origin/main advanced2a356c3d\u2192fa22d638"
   },
   "B": "Owned technical evidence/PNG/JSON/text only. No private business, finance, legal, supplier-cost or personal documents, keys-folder material, compiled products or source trees. Existing Founder identity define omitted from public native command evidence.",
   "C": "none; no ROADMAP row completed",

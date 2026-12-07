@@ -27,5 +27,19 @@
   "live": false,
   "line191": "QUESTION Q274",
   "later_dispatch": "none; owner instructed191only",
-  "index_after_evidence_commit": "Compare original entry mapping excluding only explicitly owned evidence paths; unrelated entries must remain exact."
+  "index_after_evidence_commit": "Compare original entry mapping excluding only explicitly owned evidence paths; unrelated entries must remain exact.",
+  "evidence_commit": "fa22d638f6b1c22f90f7c6e0d94ee1bd04188ac9",
+  "evidence_push": "PASS; origin/main fa22d638",
+  "unrelated_stage_entries_after_evidence_commit": "Exact excluding165owned evidence paths; source0/CI0incommit",
+  "hosted_baseline": {
+    "commit": "fa22d638f6b1c22f90f7c6e0d94ee1bd04188ac9",
+    "run_id": 47913822612,
+    "selector": "success",
+    "flutter_shards": [
+      "success",
+      "success",
+      "success"
+    ],
+    "scope": "Identical released baseline Source/CI; not held candidate proof. Non-gating full-text audits separate."
+  }
 }

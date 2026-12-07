@@ -1,0 +1,701 @@
+{
+  "repository": "BLACK-UMBRELLA-GROUP/zyra",
+  "commit": "fa22d638f6b1c22f90f7c6e0d94ee1bd04188ac9",
+  "run_id": 47913822612,
+  "run_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47913822612",
+  "run_attempt": 1,
+  "observed_at": "2026-12-07 20:58:31 UTC",
+  "required_gate_state": "success",
+  "required_jobs_raw": [
+    {
+      "id": 146958147538,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 47913822612,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Select affected tests or full suite shards",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": 146958815079,
+      "name": "Flutter checks (shard 2)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 47913822612,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": 146958815096,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 47913822612,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": 146958815145,
+      "name": "Flutter checks (shard 1)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 47913822612,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Flutter 3.44.2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Set up offline app configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Resolve dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Analyze",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the assigned Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observed_at": "2026-12-07 20:42:35 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "queued",
+          "conclusion": null,
+          "current_step": null
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "queued",
+          "conclusion": null,
+          "current_step": null
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:43:50 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "queued",
+          "conclusion": null,
+          "current_step": null
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "queued",
+          "conclusion": null,
+          "current_step": null
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:45:02 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "queued",
+          "conclusion": null,
+          "current_step": null
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:46:27 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803"
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Set up Flutter 3.44.2"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:47:45 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Set up Flutter 3.44.2"
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Analyze"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:49:15 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:50:28 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:51:49 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:53:05 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:54:32 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:55:52 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:57:13 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "in_progress",
+          "conclusion": null,
+          "current_step": "Run the assigned Flutter tests"
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-07 20:58:31 UTC",
+      "required_jobs": [
+        {
+          "id": 146958147538,
+          "name": "Select Flutter tests",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815079,
+          "name": "Flutter checks (shard 2)",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815096,
+          "name": "Flutter checks (shard 0)",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        },
+        {
+          "id": 146958815145,
+          "name": "Flutter checks (shard 1)",
+          "status": "completed",
+          "conclusion": "success",
+          "current_step": null
+        }
+      ]
+    }
+  ],
+  "non_gate_jobs": {
+    "existing_full_text_audit_jobs": 19,
+    "continue_on_error": true,
+    "counts_toward_line191_gate": false,
+    "authority": "Parent scope instruction"
+  },
+  "limits": [
+    "Evidence-only commit; Source and CI match baseline 2a356c3d070fbdd47d5d5771f21b4e3d11610159 as verified by parent.",
+    "Hosted checks do not prove held line191 source: held source remains unpublished.",
+    "Native attempt failed; Q274 remains open. No native delivery or held-source hosted-CI success claim.",
+    "Watcher performs GitHub read-only status requests only, no source/Git writes, tests, reruns, cancellations or later-line work."
+  ],
+  "watch_policy": {
+    "minimum_poll_interval_seconds": 60,
+    "stop_when": "All four required jobs reach terminal states",
+    "observations": 13,
+    "minimum_observed_interval_seconds": 72,
+    "maximum_observed_interval_seconds": 90
+  },
+  "all_required_jobs_terminal": true,
+  "required_jobs_successful": 4,
+  "required_jobs_failed": 0,
+  "raw_job_object_source": "Actual GitHub connector fetch_workflow_run_jobs response objects; statuses/conclusions are not inferred from logs.",
+  "overall_workflow_conclusion": "Not asserted here; this watch covers only Select plus the three required Flutter checks.",
+  "held_source_hosted_ci_proof": false,
+  "held_source_published": false,
+  "native_followup": "Q274: native attempt failed; no native delivery claim"
+}

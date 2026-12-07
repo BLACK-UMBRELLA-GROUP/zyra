@@ -1,47 +1,39 @@
 {
-  "method": "Count-only streaming session metadata/token_count counters; no conversation text exported; snapshot not billing or final totals.",
+  "timestamp": "2026-12-07T20:41:54.476007+00:00",
+  "method": "Count-only root+3helpers streaming token_count counters; no conversation/tool text exported. Snapshot before final metadata and hosted wait completion, not billing/final totals.",
   "rows": [
     {
       "id": "01a251a3-4137-7f50-ab1a-7ada021ac4ca",
       "model": "gpt-6.1-sol",
-      "token_count_events": 640,
+      "effort": "ultra",
+      "token_count_events": 675,
       "last_total_token_usage": {
-        "input_tokens": 152935268,
-        "cached_input_tokens": 152100480,
+        "input_tokens": 159538942,
+        "cached_input_tokens": 158679296,
         "cache_write_input_tokens": 0,
-        "output_tokens": 346080,
-        "reasoning_output_tokens": 224063,
-        "total_tokens": 153281348
-      },
-      "source": "root"
+        "output_tokens": 374436,
+        "reasoning_output_tokens": 238322,
+        "total_tokens": 159913378
+      }
     },
     {
       "id": "01a251a3-f40f-7b42-a6e6-b309c1621317",
       "model": "gpt-6.1-sol",
-      "token_count_events": 471,
+      "effort": "ultra",
+      "token_count_events": 487,
       "last_total_token_usage": {
-        "input_tokens": 120364249,
-        "cached_input_tokens": 119702272,
+        "input_tokens": 121301732,
+        "cached_input_tokens": 120631168,
         "cache_write_input_tokens": 0,
-        "output_tokens": 313120,
-        "reasoning_output_tokens": 148364,
-        "total_tokens": 120677369
-      },
-      "source": {
-        "subagent": {
-          "thread_spawn": {
-            "parent_thread_id": "01a251a3-4137-7f50-ab1a-7ada021ac4ca",
-            "depth": 1,
-            "agent_path": "/root/rtl_contract_review",
-            "agent_nickname": "Goodall",
-            "agent_role": null
-          }
-        }
+        "output_tokens": 320036,
+        "reasoning_output_tokens": 149320,
+        "total_tokens": 121621768
       }
     },
     {
       "id": "01a251a3-db5b-72a0-addb-d831414cd382",
       "model": "gpt-6.1-sol",
+      "effort": "ultra",
       "token_count_events": 400,
       "last_total_token_usage": {
         "input_tokens": 94361339,
@@ -50,42 +42,29 @@
         "output_tokens": 301116,
         "reasoning_output_tokens": 91115,
         "total_tokens": 94662455
-      },
-      "source": {
-        "subagent": {
-          "thread_spawn": {
-            "parent_thread_id": "01a251a3-4137-7f50-ab1a-7ada021ac4ca",
-            "depth": 1,
-            "agent_path": "/root/native_preflight",
-            "agent_nickname": "Planck",
-            "agent_role": null
-          }
-        }
       }
     },
     {
       "id": "01a251a3-c7a1-75d0-b1b0-365aef33e680",
       "model": "gpt-6.1-sol",
-      "token_count_events": 304,
+      "effort": "ultra",
+      "token_count_events": 306,
       "last_total_token_usage": {
-        "input_tokens": 71362191,
-        "cached_input_tokens": 70956032,
+        "input_tokens": 71856237,
+        "cached_input_tokens": 71447936,
         "cache_write_input_tokens": 0,
-        "output_tokens": 288262,
-        "reasoning_output_tokens": 93077,
-        "total_tokens": 71650453
-      },
-      "source": {
-        "subagent": {
-          "thread_spawn": {
-            "parent_thread_id": "01a251a3-4137-7f50-ab1a-7ada021ac4ca",
-            "depth": 1,
-            "agent_path": "/root/catalog_recovery",
-            "agent_nickname": "Bohr",
-            "agent_role": null
-          }
-        }
+        "output_tokens": 289022,
+        "reasoning_output_tokens": 93609,
+        "total_tokens": 72145259
       }
     }
-  ]
+  ],
+  "totals": {
+    "input_tokens": 447058250,
+    "cached_input_tokens": 444443392,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1284610,
+    "reasoning_output_tokens": 572366,
+    "total_tokens": 448342860
+  }
 }

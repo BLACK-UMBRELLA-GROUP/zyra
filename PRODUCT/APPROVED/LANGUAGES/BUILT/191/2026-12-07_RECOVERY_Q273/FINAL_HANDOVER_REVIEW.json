@@ -1,0 +1,162 @@
+{
+  "schema": "line191-final-handover-independent-audit-v1",
+  "reviewed_at_utc": "2026-12-07T20:45:48.402714+00:00",
+  "status": "CLEAR_AFTER_ONE_METADATA_CORRECTION",
+  "required_current_metadata_fixes": [],
+  "reviewed_records": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-07_RECOVERY_Q273/TASK_NOTE.md",
+      "bytes": 3890,
+      "sha256": "19c6c7595eaecfb3c284202a2268176bb64843764cf9ba6f8bcfb2dcb04cefa3"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-07_RECOVERY_Q273/HANDOVER.json",
+      "bytes": 6360,
+      "sha256": "e8d5deddf8c8a2ef603eb08c1bf1eecb3bd4a1fc04f9b0336f7bc62a796bcb6b"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-07_RECOVERY_Q273/RELEASE.json",
+      "bytes": 1374,
+      "sha256": "b393a040eece5f97531d2af10f2b446883f2f6b851f6d7c5cff4ede9012056b7"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-07_RECOVERY_Q273/NATIVE_ATTEMPT.json",
+      "bytes": 42711,
+      "sha256": "76a46fa2d2160a612956dc2bbb454877ad56090451192e540cb0978a09fe0d2d"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-07_RECOVERY_Q273/QUESTION_ROUTE.json",
+      "bytes": 1594,
+      "sha256": "c49e7c936723ae794353a6d9bf8ee20740f3f0d9a42d82012ed0a07398d1e6eb"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-07_RECOVERY_Q273/PUBLIC_CHECKS.json",
+      "bytes": 10947,
+      "sha256": "87915c14b5348d4dabe1f6c0c3d49d81782d7612e5813c9d26907c8c895bec9e"
+    }
+  ],
+  "resolved_finding": {
+    "id": "HANDOVER-REVIEW-01",
+    "action": "OA-ZYRA-412",
+    "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-07_RECOVERY_Q273/CHECKS.json",
+    "problem_found": "Q273_consumed was false despite the same current final record declaring config_calls1/config_exit1 and native failure.",
+    "owner_action": "Root changed Q273_consumed to true and added updated_at.",
+    "reverified": true,
+    "final_sha256": "74f1a2010cdf91208cee9453cef9f731f4c1a87ad602e1eeb89376ad09882fbd"
+  },
+  "provenance_checks": {
+    "held_candidate_files": {
+      "count": 209,
+      "all_sha_and_bytes_exact": true
+    },
+    "released_baseline_files": {
+      "count": 132,
+      "all_baseline_digests_exact": true,
+      "new_candidate_paths_absent_live": true,
+      "new_path_count": 77
+    },
+    "six_generated_authorities": {
+      "count": 6,
+      "all_held_original_and_live_baseline_digests_exact": true,
+      "live_package_config_count": 172,
+      "recorded_intl_version": "0.20.3",
+      "live_native_pin_count": 8
+    },
+    "digest_map_projection": {
+      "candidate_lib_exact": true,
+      "candidate_assets_exact": true,
+      "other_freeze_fields_exact": true,
+      "native_immutable_inputs_exact": true,
+      "qualification": "Checked these path/digest projections against retained raw receipts; no gitleaks rules or source changed."
+    },
+    "model_data_boundary": {
+      "candidate_freeze_model_data_files_compared_to_current_baseline": 43,
+      "mismatches": [],
+      "freeze_recorded_model_data_diff": ""
+    },
+    "native_outcome": {
+      "config_calls": 1,
+      "config_only_exit": 1,
+      "outer_build_calls": 0,
+      "status": "FAILED",
+      "preference_before_and_after_absent": true,
+      "preference_restored_exactly": true,
+      "all_sdk_and_native_identity_audit_true": true,
+      "residual_mismatches": [],
+      "public_vs_raw_only_differences": "immutable input map projected losslessly to path/content_digest rows; approved Founder UUID value omitted in argv; explanatory public_evidence_note appended. All other native outcome/audit values match."
+    },
+    "media_export": {
+      "manifest_rows": 120,
+      "all_rows_bytes_and_hash_exact": true,
+      "png_count": 97,
+      "all_pngs_equal_reviewed_original_inventory": true,
+      "independent_review_receipt_exact": true,
+      "reviewed_pngs": 46
+    },
+    "held_repair": {
+      "current_patch_path_exists": true,
+      "current_patch_sha256_exact": true,
+      "old_work_patch_absence": "Intentional MOVE into SOURCE/build/held/.../PROPOSED_REPAIR; not a provenance failure.",
+      "independent_RTL_patch_review": "No concrete patch defect found; read-only review only, no application or execution."
+    },
+    "task_note_bytes": 3890,
+    "task_note_under_4096_bytes": true,
+    "local_log_provenance": [
+      {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-recovery-q273/final_focused_2.log",
+        "sha256": "006801eaef57d4cb00aabb215ccadbef4ae3e3881c17eddc03e1b028b2e463ca",
+        "tail": [
+          "02:16 +707: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/lock8_v7_guardian_action_test.dart: (tearDownAll)",
+          "02:16 +707: All tests passed!"
+        ]
+      },
+      {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-recovery-q273/final_capture.log",
+        "sha256": "a38121ae43daaeae29b73ab77d4f5497d430f188a0c5d7bd6234424435ea8536",
+        "tail": [
+          "00:41 +10: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/visual/line191_language_extra_capture_test.dart: (tearDownAll)",
+          "00:41 +10: All tests passed!"
+        ]
+      },
+      {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-recovery-q273/analyze.log",
+        "sha256": "67d8cb1bd8d0c06d270db3d7c2706b7d7e2b8f1f625f20ff10398cbba9b0101c",
+        "tail": [
+          "Analyzing SOURCE...                                             ",
+          "No issues found! (ran in 11.3s)"
+        ]
+      },
+      {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-recovery-q273/released_baseline_analyze.log",
+        "sha256": "1fc5363fdff3547f3bf929811ad09402b148449f05a9585761bdcfb58eb72aa9",
+        "tail": [
+          "Analyzing SOURCE...                                             ",
+          "No issues found! (ran in 23.2s)"
+        ]
+      },
+      {
+        "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-recovery-q273/released_baseline_focused.log",
+        "sha256": "336468b2b26fa90c322aff9ef861d27d5165e94f362d6f16fb31528d9b757e94",
+        "tail": [
+          "00:14 +89: /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/test/guardian_circle_topic_options_test.dart: (tearDownAll)",
+          "00:14 +89: All tests passed!"
+        ]
+      }
+    ]
+  },
+  "claim_assessment": [
+    "Final requested records correctly label line191 QUESTION/Q274, candidate held, live false and SOURCE/index released. No native compilation, linking, hosted candidate or real-device/native-speaker proof is claimed.",
+    "707 focused/10 captures/analyzer0 and released-baseline89/analyzer0 match retained local log outcomes and recorded hashes. This audit did not run them.",
+    "Historical PRE_NATIVE_GATE and candidate TEST_FREEZE q273 false values are timestamped before consumption and retained correctly; current CHECKS has been corrected.",
+    "The six generated baseline authorities and live8pin/172package state are intentionally released baseline, distinct from the held11pin Languages candidate. No false post-attempt drift claim inferred.",
+    "Public scan money/wording/email categories are retained and classified rather than represented as zero-hit; raw outgoing gitleaks0 is an owner-recorded publication result. No separate git or scanner execution by this audit."
+  ],
+  "limitations": [
+    "No git read/write, Flutter, native/config, defaults action or SOURCE mutation by this audit.",
+    "Evidence commit/push identity and SOURCE/index ownership are owner-reported and documented; this audit did not independently invoke git or query hosted CI.",
+    "Review limited to concrete claim/provenance consistency, not an assertion of whole-app or native readiness."
+  ],
+  "source_mutated": false,
+  "git_commands_run": false,
+  "flutter_or_native_executed": false
+}
