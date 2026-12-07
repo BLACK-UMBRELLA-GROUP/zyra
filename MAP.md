@@ -79,7 +79,7 @@ re-run the tool.
 
 _Stop here unless you need to look up another ID._
 
-## Documents (486 live)
+## Documents (488 live)
 
 ### ACCOUNT RECOVERY
 
@@ -187,14 +187,14 @@ _Stop here unless you need to look up another ID._
 | ID | File | Type | Purpose | KB |
 |---|---|---|---|---|
 | DOC-ZYRA-0036 | `APP/Onboarding/PROFILE COMPLETION/Summary.md` | SPEC | Onboarding / Profile Completion — Summary: The Profile Completion Stage begins immediately after onboarding. | 6 |
-| DOC-ZYRA-0037 | `APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification — Ch4 Mapping.md` | SPEC | Onboarding / Seeker Onboarding Questions — Chapter 3 Classification — Ch4 Mapping | 10 |
+| DOC-ZYRA-0037 | `APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification — Ch4 Mapping.md` | SPEC | Onboarding / Seeker Onboarding Questions — Chapter 3 Classification — Ch4 Mapping | 11 |
 | DOC-ZYRA-0038 | `APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Flow Diagram.md` | SPEC | Onboarding / Seeker Onboarding Questions — Flow Diagram | 8 |
 | DOC-ZYRA-0039 | `APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Onboarding Rules & UX.md` | SPEC | Onboarding / Seeker Onboarding Questions — Onboarding Rules & UX | 19 |
 | DOC-ZYRA-0040 | `APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Questions Chapter 3 Your Values.md` | SPEC | Onboarding / Seeker Onboarding Questions — Questions Chapter 3 Your Values | 30 |
 | DOC-ZYRA-0041 | `APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Questions Section 2 Profile Information.md` | SPEC | Onboarding / Seeker Onboarding Questions — Questions Section 2 Profile Information | 6 |
 | DOC-ZYRA-0042 | `APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Questions Section 3 Core Compatibility.md` | SPEC | Onboarding / Seeker Onboarding Questions — Questions Section 3 Core Compatibility | 9 |
 | DOC-ZYRA-0043 | `APP/Onboarding/SEEKER ONBOARDING QUESTIONS/References.md` | GUIDE | Onboarding / Seeker Onboarding Questions — References | 6 |
-| DOC-ZYRA-0044 | `APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md` | SPEC | Onboarding / Seeker Onboarding Questions — Summary | 31 |
+| DOC-ZYRA-0044 | `APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md` | SPEC | Onboarding / Seeker Onboarding Questions — Summary | 32 |
 
 ### APP: PERFORMANCE
 
@@ -302,7 +302,7 @@ _Stop here unless you need to look up another ID._
 
 | ID | File | Type | Purpose | KB |
 |---|---|---|---|---|
-| DOC-ZYRA-0127 | `SOURCE/README.md` | GUIDE | ZYRA — Flutter Source | 27 |
+| DOC-ZYRA-0127 | `SOURCE/README.md` | GUIDE | ZYRA — Flutter Source | 28 |
 | DOC-ZYRA-0128 | `SOURCE/tools/compatibility_stage2/README.md` | GUIDE | Compatibility Stage 2 — isolated synthetic server candidate | 6 |
 | DOC-ZYRA-0129 | `SYSTEM/tools/zyra_marketing_web/README.md` | GUIDE | ZYRA Marketing Command Centre | 1 |
 
@@ -1127,3 +1127,10 @@ Documents without a header (100) — add one so they appear above:
 - `PRODUCT/APPROVED/TEST_CLEANUP/BUILT/LINE144/Q239_POST145_2026-11-27/TASK_NOTE_2026-11-27.md` (1 KB)
 - `REPORTS/CURRENT/PACKAGE_CHECK_2026-11.md` (6 KB)
 - `REPORTS/CURRENT/PACKAGE_CHECK_2026-12.md` (25 KB)
+
+### QUESTION_BANK
+
+| ID | File | Type | Purpose | Links | KB |
+|---|---|---|---|---|---|
+| DOC-ZYRA-0604 | `PRODUCT/APPROVED/QUESTION_BANK/BRIEFS/BUILD_BRIEF_2026-12-06_DROP_33.md` | PLAN | Codex brief - remove 32 of the 33 "descriptive only" Chapter 3 questions (no partner question, not scored,… | DR-ZYRA-459, DOC-ZYRA-0037 | 8 |
+| DOC-ZYRA-0605 | `PRODUCT/APPROVED/SERVER_CATCH_UP/SERVER_CATCH_UP.md` | REGISTER | Server catch-up list - server changes held back while server work waits for DESIGN COMPLETE; the first… | DOC-ZYRA-0302, DOC-ZYRA-0604 | 3 |

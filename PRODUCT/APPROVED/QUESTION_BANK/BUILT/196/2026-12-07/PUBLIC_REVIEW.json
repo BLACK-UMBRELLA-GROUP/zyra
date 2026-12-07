@@ -1,0 +1,249 @@
+{
+  "scan_files": 21,
+  "baseline_unchanged_hits": 39,
+  "new_record_word_flag": "CHECKS.json reference to inherited scan category reworded; no amount or private material",
+  "records": [
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification \u2014 Ch4 Mapping.md",
+      "line": 120,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification \u2014 Ch4 Mapping.md",
+      "line": 121,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification \u2014 Ch4 Mapping.md",
+      "line": 122,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification \u2014 Ch4 Mapping.md",
+      "line": 125,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification \u2014 Ch4 Mapping.md",
+      "line": 265,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification \u2014 Ch4 Mapping.md",
+      "line": 266,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification \u2014 Ch4 Mapping.md",
+      "line": 269,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "line": 42,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "line": 140,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "line": 242,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "line": 516,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "line": 520,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "line": 521,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "line": 522,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "line": 523,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "line": 524,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "line": 526,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 169,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 178,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 179,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 180,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 181,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 182,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 183,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 506,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 518,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 555,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 855,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "line": 976,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 33,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1776,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1781,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1786,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1788,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "line": 1795,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/values_preferences_flow.dart",
+      "line": 842,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/values_preferences_flow.dart",
+      "line": 882,
+      "kind": "money",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/test/compatibility_stage1_manifest_test.dart",
+      "line": 109,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "SOURCE/tools/compatibility_stage1/manifest.dart",
+      "line": 21,
+      "kind": "wording",
+      "baseline_line_unchanged": true
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTION_BANK/BUILT/196/2026-12-07/CHECKS.json",
+      "line": 38,
+      "kind": "money",
+      "baseline_line_unchanged": false
+    }
+  ],
+  "scope_refusal": "Retained app values and named historical bodies are explicitly preserved by DOC-ZYRA-0604; no unrelated wording rewrite authorized",
+  "secret_scan_outgoing": 0
+}

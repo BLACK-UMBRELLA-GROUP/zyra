@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "job": "Active bank minus exact32; retained IDs/values; separate opaque retired-ID set"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+      "job": "Retain existing retired values through draft restoration, copies, pruning and saves"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/values_preferences_flow.dart",
+      "job": "Retain existing retired values through ordinary restore, edits and checkpoints"
+    },
+    {
+      "path": "SOURCE/tools/compatibility_stage1/manifest.dart",
+      "job": "Reduced category registry and strict current-bank identity validation; scoring inventory unchanged"
+    },
+    {
+      "path": "SOURCE/supabase/tests/zyra_onboarding_bank_suite.sql",
+      "job": "Only marked Dart bank test mirror; exact32 row removals plus final separator"
+    },
+    {
+      "path": "SOURCE/test/onboarding_structure_test.dart",
+      "job": "Exact retained IDs/counts, sole q19 NONE, gender variants and exact SQL equality/drift"
+    },
+    {
+      "path": "SOURCE/test/compatibility_stage1_manifest_test.dart",
+      "job": "Current manifest inventory and unchanged preference eligibility"
+    },
+    {
+      "path": "SOURCE/test/compatibility_stage1_validation_test.dart",
+      "job": "Information-only rejection uses retained q19"
+    },
+    {
+      "path": "SOURCE/test/compatibility_stage1_applicability_test.dart",
+      "job": "None exclusivity retained; q19 single/unscored sample"
+    },
+    {
+      "path": "SOURCE/test/compatibility_editors_test.dart",
+      "job": "Opaque32 preservation through male/female drafts and actual editor callback"
+    },
+    {
+      "path": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "job": "Offline MockClient restore-edit-checkpoint POST preserves opaque32"
+    },
+    {
+      "path": "SOURCE/README.md",
+      "job": "As-built bank/preservation and focused-check guide"
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification \u2014 Ch4 Mapping.md",
+      "job": "Dated top note; historical body unchanged"
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "job": "Dated top note; historical body unchanged"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTION_BANK/BRIEFS/BUILD_BRIEF_2026-12-06_DROP_33.md",
+      "job": "Founder-provided source authority, published as supplied"
+    },
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "job": "Only line196 publication/status/date"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "job": "Only owner-withdrawn Q275 publication; no unresolved approval"
+    },
+    {
+      "path": "PRODUCT/APPROVED/SERVER_CATCH_UP/SERVER_CATCH_UP.md",
+      "job": "Only row1 AppBUILT, ServerOPEN; future server list work remains pending"
+    },
+    {
+      "path": "MAP.md",
+      "job": "Regenerated; only own document rows published"
+    }
+  ],
+  "evidence": "This BUILT folder contains only JSON and task note; no app/source copies, compiled products or screenshots required for unchanged layout",
+  "migrations": "none",
+  "live_connections": "none",
+  "supabase_guidance": "Offline fixture mirror only; no CLI, SQL execution or live database connection"
+}

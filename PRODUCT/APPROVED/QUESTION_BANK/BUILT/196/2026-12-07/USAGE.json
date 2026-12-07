@@ -1,0 +1,22 @@
+{
+  "snapshot": "2026-12-07T21:28:15.761030+00:00",
+  "method": "Own native token_count total usage only; no message text retained",
+  "root_thread": "01a2524f-f030-7002-a817-28f426a5b319",
+  "root_model": "gpt-6.1-sol",
+  "root_effort": "ultra",
+  "root_counts": {
+    "input_tokens": 15497422,
+    "cached_input_tokens": 15331968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 59098,
+    "reasoning_output_tokens": 25232,
+    "total_tokens": 15556520
+  },
+  "cached_input_included_not_added_again": true,
+  "helper": {
+    "task": "consumer_review",
+    "usage": "unavailable, not zero",
+    "model_effort": "inherited, exact fields unavailable"
+  },
+  "limits": "Pre-final-turn snapshot; excludes later publication/wait/report tokens, not billed or final totals"
+}

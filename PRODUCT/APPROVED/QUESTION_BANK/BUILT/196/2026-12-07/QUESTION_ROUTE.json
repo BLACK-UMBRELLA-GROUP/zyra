@@ -46,9 +46,9 @@
     }
   ],
   "required_invariant": "Exactly32removed saved values remain where they are; no source implementation until scope reconciled",
-  "candidate": "implementing authorized line196",
+  "candidate": "source8f980737published; no remaining scope question",
   "line191": "notmodified; Q274 remains external",
   "approval": "Main-chat implementation-scope question; not a new Founder-only protective approval",
-  "checks": "pending baseline named checks; no implementation proof claimed",
+  "checks": "resolved in implementation:127protectedfocusedPASS, analyzer0, independentreviewPASS; hostedpending",
   "resolution": "OWNER WITHDRAWN; explicit requirement authorizes exact32 unchanged opaque carry-through in app drafts/checkpoints; no new approval or server change"
 }

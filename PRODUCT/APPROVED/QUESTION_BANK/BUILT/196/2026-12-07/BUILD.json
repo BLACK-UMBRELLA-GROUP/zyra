@@ -1,0 +1,9 @@
+{
+  "commit": "8f9807375ec9cdabf1c8bb38f1d5524340469647",
+  "flutter": "3.44.2 pinned protected driver",
+  "mode": "App source and offline focused tests; native build not in brief",
+  "timestamp": "2026-12-07T21:14:27.883483+00:00",
+  "native_build": false,
+  "phone_delivery": false,
+  "live": false
+}

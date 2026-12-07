@@ -1,0 +1,17 @@
+{
+  "source_commit": "8f9807375ec9cdabf1c8bb38f1d5524340469647",
+  "source_ci_run": 47919881468,
+  "source_ci_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47919881468",
+  "selector": {
+    "mode": "full",
+    "tests": []
+  },
+  "secret_scan_findings": 0,
+  "foreign_stage_entries": "11576exact; sourcecommit only explicitly owned paths",
+  "publication_scope": "Code21files; followup metadata publishes only queue196,Q275,catchuprow1,ownedMAProws/evidence; shared other rows and stageddeletions remain uncommitted",
+  "map": "regenerated515documents,111withoutheader,42warnings; unrelated authority warnings retained/deferred under written scope refusal; owned publication rows only",
+  "live": false,
+  "language191": "held candidate unchanged; freshinventory requiredafter196",
+  "ci": "PASS: exact source selector and all three Flutter shards",
+  "metadata_publication": "Source-identical scoped handover; required hosted checks observed before final return"
+}

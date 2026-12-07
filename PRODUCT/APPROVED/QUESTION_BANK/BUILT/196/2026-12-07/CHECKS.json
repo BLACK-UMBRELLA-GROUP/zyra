@@ -1,6 +1,10 @@
 {
   "timestamp": "2026-12-07T21:09:52.732565+00:00",
-  "analyzer": "No issues; protected --no-pub;16s",
+  "analyzer": {
+    "result": "No issues",
+    "route": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "final_output": "Analyzing SOURCE...                                             \nNo issues found! (ran in 11.5s)"
+  },
   "focused": {
     "passed": 127,
     "failed": 0,
@@ -35,9 +39,53 @@
     "new_markdown_hits": 0,
     "inherited_markdown_hits": 17,
     "scope": "two named historical documents; original bodies retained byteidentically",
-    "refusal": "Do not rewrite named document history or unrelated existing wording/pricing in this line; brief expressly requires dated top notes only"
+    "refusal": "Do not rewrite named document history or unrelated existing wording/commercial references in this line; brief expressly requires dated top notes only",
+    "all_scoped_files_scanned": 21,
+    "inherited_all_file_hits": 39,
+    "new_scoped_record_word_flag": "category word reworded; no private amount/content"
   },
   "languages": "191notBUILT; no live catalogs/scanners installed; fresh-inventory/samekeys/untranslated-literal gates belong to191 when built; held191 untouched",
   "live": false,
-  "hosted": "pending source publication"
+  "hosted": {
+    "commit": "8f9807375ec9cdabf1c8bb38f1d5524340469647",
+    "run_id": 47919881468,
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47919881468",
+    "scope": "Exact published app source; selector and all three required Flutter shards",
+    "gates": [
+      {
+        "name": "Select Flutter tests",
+        "databaseId": 146981720870,
+        "conclusion": "success",
+        "startedAt": "2026-12-07T21:13:47Z",
+        "completedAt": "2026-12-07T21:14:44Z",
+        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47919881468/job/146981720870"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "databaseId": 146982425106,
+        "conclusion": "success",
+        "startedAt": "2026-12-07T21:19:06Z",
+        "completedAt": "2026-12-07T21:29:54Z",
+        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47919881468/job/146982425106"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "databaseId": 146982425255,
+        "conclusion": "success",
+        "startedAt": "2026-12-07T21:14:47Z",
+        "completedAt": "2026-12-07T21:27:19Z",
+        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47919881468/job/146982425255"
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "databaseId": 146982425436,
+        "conclusion": "success",
+        "startedAt": "2026-12-07T21:20:16Z",
+        "completedAt": "2026-12-07T21:31:38Z",
+        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47919881468/job/146982425436"
+      }
+    ],
+    "full_text_audit": "Separate nonblocking jobs; no whole-app audit pass is claimed",
+    "observed": "2026-12-07T21:32:17.816821+00:00"
+  }
 }

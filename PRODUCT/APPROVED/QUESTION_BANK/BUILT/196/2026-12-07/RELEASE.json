@@ -1,0 +1,17 @@
+{
+  "state": "RELEASED",
+  "line": 196,
+  "timestamp": "2026-12-07T21:32:17.816821+00:00",
+  "source_commit": "8f9807375ec9cdabf1c8bb38f1d5524340469647",
+  "source_ci": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47919881468",
+  "source_ci_gates": "selector and all three Flutter shards PASS",
+  "source_and_ci_worktree_clean": true,
+  "foreign_index_entries": 11573,
+  "foreign_index_exact": true,
+  "foreign_index_sha256": "d13aee58375680d7c12df15c33aa81644713b12587ffbade5444a55cde08c6da",
+  "held191": "untouched; QUESTION Q274; fresh source inventory required before resume",
+  "server_catchup": "row1 AppBUILT / ServerOPEN; no live change",
+  "later_dispatch": "none; line196 only",
+  "live": false,
+  "metadata_gate": "Source-identical final publication; required hosted results verified before final return"
+}
