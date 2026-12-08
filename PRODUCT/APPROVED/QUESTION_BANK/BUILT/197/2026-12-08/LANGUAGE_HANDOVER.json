@@ -1,6 +1,6 @@
 {
   "standing_rule": "DR-ZYRA-462 before191; no translations here; fresh191inventory required",
-  "source_commit": "31afe134626ee9752d14ac139fcf531ae2930967",
+  "source_commit": "f8c60eeb660feac2183aaa16dc6b0bd084a4efff",
   "frozen_data_sha256": "197311feba2c0e256754c9dce817ef30f09f1620db62572502859ef4cd62c35e",
   "question_ids": [
     "ch3_q16",
@@ -36,9 +36,10 @@
   ],
   "language_gates": "Released catalogs/keyhelpers/tests absent. No installed check skipped or failure suppressed. 191held untouched. Futurecatalog/samekeys/literal gates must use current source.",
   "reconcile_before_applying_held191": [
-    "Use current released source31afe134 as base; never overwrite197local snapshotrevision/factory/repository/opaque-retention changes with held191olderfiles.",
+    "Use current released sourcef8c60eeb as base; never overwrite197local snapshotrevision/factory/repository/opaque-retention changes with held191olderfiles.",
     "Fresh inventory must remove stale question meanings and include all26currentprompts/options, including brothers-onlyq26choice and q38removal.",
     "When restoring fixed-number-copy helper, q35span is2\u20135Juz. Do not change identicalwords belonging to differentquestions (JourneyBio children, q24, locationAnywhere, Essentialstagewords).",
     "No translations were createdorchangedby197; both24-catalogsame-key anduntranslated-literal gates runfromcurrentSource when191isavailable."
-  ]
+  ],
+  "canonical_saved_word_boundary": "The old English words in lib/dev/zyra_existing_question_answer_move.dart are historical storage identities required to recognize old snapshots, not current display copy. Keep that conversion table and its frozen-data tests. Fresh191inventory should translate current bank copy and remove obsolete catalog entries without translating/deleting historical migration keys or re-adding them as visible copy. Record any source-scan classification explicitly; skip no installed check."
 }

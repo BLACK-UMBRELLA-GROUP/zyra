@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-08T04:52:40.099500+00:00",
+  "at": "2026-12-08T05:35:20.267028+00:00",
   "analyzer": {
     "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
-    "result": "Analyzing SOURCE...                                             \nNo issues found! (ran in 21.7s)"
+    "result": "Analyzing SOURCE...                                             \nNo issues found! (ran in 16.3s)"
   },
   "focused": {
     "command_prefix": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json",
@@ -74,7 +74,7 @@
       },
       "binary_review": "All145PNG signatures/dimensions/hashesverified and selectedmanualvisualreview; binaryregexhits are randombytes, not documentcontent. Refuse changing PNGs or scanner in this task."
     },
-    "metadata_text_files_scanned": 72,
+    "metadata_text_files_scanned": 76,
     "metadata_text_hits": 0,
     "shared_document_hits": 17,
     "shared_document_review": "Historicalsourcebodyreferences; ownedqueue/status/appcellsaddnone. Refuse rewriting unrelatedsharedbody/historyorcommittingotherworkingedits. Mapregenerated,43unrelatedauthoritywarningsretained."
@@ -82,30 +82,49 @@
   "language": "191notBUILT; before191exception; no releasedcatalog/scannertests; freshinventory handback",
   "live": false,
   "hosted": {
-    "head": "31afe134626ee9752d14ac139fcf531ae2930967",
-    "run_id": 47987015356,
+    "head": "f8c60eeb660feac2183aaa16dc6b0bd084a4efff",
+    "run_id": 47992808554,
+    "mode": "full",
     "required": [
       {
         "name": "Select Flutter tests",
-        "databaseId": 147210713678,
+        "databaseId": 147228860937,
         "status": "completed",
         "conclusion": "success",
-        "startedAt": "2026-12-08T04:32:05Z",
-        "completedAt": "2026-12-08T04:32:48Z",
-        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47987015356/job/147210713678"
+        "startedAt": "2026-12-08T05:15:16Z",
+        "completedAt": "2026-12-08T05:16:02Z",
+        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47992808554/job/147228860937"
+      },
+      {
+        "name": "Flutter checks (shard 1)",
+        "databaseId": 147229211251,
+        "status": "completed",
+        "conclusion": "success",
+        "startedAt": "2026-12-08T05:21:42Z",
+        "completedAt": "2026-12-08T05:32:59Z",
+        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47992808554/job/147229211251"
+      },
+      {
+        "name": "Flutter checks (shard 2)",
+        "databaseId": 147229211298,
+        "status": "completed",
+        "conclusion": "success",
+        "startedAt": "2026-12-08T05:22:06Z",
+        "completedAt": "2026-12-08T05:33:38Z",
+        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47992808554/job/147229211298"
       },
       {
         "name": "Flutter checks (shard 0)",
-        "databaseId": 147211031662,
+        "databaseId": 147229211305,
         "status": "completed",
         "conclusion": "success",
-        "startedAt": "2026-12-08T04:32:50Z",
-        "completedAt": "2026-12-08T04:49:30Z",
-        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47987015356/job/147211031662"
+        "startedAt": "2026-12-08T05:16:04Z",
+        "completedAt": "2026-12-08T05:26:40Z",
+        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47992808554/job/147229211305"
       }
     ],
-    "scope": "137selectedtestfiles; runnerreports1143passed/249existing-skipped/0failed; no newskip or CIgatechange",
-    "separate_audits": "14pass/4fail/1running atrequiredcompletion; failuresinspected; no fullauditpassclaimed"
+    "result": "selectorandallthreeFluttershardsSUCCESS",
+    "separate_audits": "matrix15pass/4knownfixturefailures; strictunionfailsbecausematrixnormal-375-1failed; no wholeappauditpassclaim"
   },
   "refusals": [
     "Inherited built_brief_check warning: line73 TEST_CLEANUP_BRIEF_2026-11-02.md (built4Nov; file10Nov). Unchanged by197; refuse rewriting this historical BUILT brief or holding this scoped word fix for unrelated metadata.",
@@ -121,11 +140,25 @@
     "elapsed_ms": 11533,
     "change": "Two further fixed320testexpectations nowderivecurrentcounterpartbank; no appcodechange"
   },
-  "total_actual_focused_tests": 856,
+  "total_actual_focused_tests": 858,
   "source_commits": {
     "feature": "15a82f9b9329062bf9b7eb66e9f15c686407bf2f",
-    "test_followup": "31afe134626ee9752d14ac139fcf531ae2930967"
+    "test_followup": "31afe134626ee9752d14ac139fcf531ae2930967",
+    "developer_setup_test_repair": "f8c60eeb660feac2183aaa16dc6b0bd084a4efff"
   },
   "initial_local_evidence_at": "2026-12-08T04:24:36.098884+00:00",
-  "nonblocking_audit": "Foursettings failed on Guardian View/Reader CTA viewport bookmark/widget structural assertions; no rasterfailuresininspectedlogs. Fixturefilesunchanged; baseline runtime inheritanceunproven. HOSTED_AUDIT_FINDING.json; writtenrefusal to repairunrelatedfixture in197."
+  "nonblocking_audit": "Foursettings failed on Guardian View/Reader CTA viewport bookmark/widget structural assertions; no rasterfailuresininspectedlogs. Fixturefilesunchanged; baseline runtime inheritanceunproven. HOSTED_AUDIT_FINDING.json; writtenrefusal to repairunrelatedfixture in197.",
+  "final_gate_policy": "Fullrequiredgateverifiedonf8c60eeb. Finalrecord-onlycommitmustpreservebyte-identicalSOURCE/.github/frozenruntimeData; do notinferpassfromnonblockingwholeappaudits.",
+  "full_gate_0e": "FAILED two staleDeveloperEntrycountassertions; repairedwithbank-derivedexpectedcounts,2protectedcasesPASS; finalf8c60eebfullgateALLPASS",
+  "developer_setup_repair": {
+    "file": "test/zyra_developer_panel_entry_test.dart",
+    "actual_focused_passed": 2,
+    "failed": 0,
+    "analyzer": "No issues; protected analyze --no-pub",
+    "app_code_changed": false
+  },
+  "current_state": "BUILTPreview; fullrequiredexactsourcePASS; Live:no",
+  "full_gate_failed_runs": 1,
+  "test_lines_after": 287218,
+  "count_scan_disposition": "No actualold320/325count assertionsremain. StaticPreferences0/325inputinzyra_focus_dashboard_test is a standalone layoutstresslabel; unchanged underwrittenrefusal toedit unrelatedfixtures."
 }

@@ -1,0 +1,11 @@
+{
+  "head_sha": "f8c60eeb660feac2183aaa16dc6b0bd084a4efff",
+  "run_id": 47992808554,
+  "job_id": 147235770206,
+  "job_name": "Full text audit (strict union proof)",
+  "status": "fail",
+  "reason": "Hosted job did not succeed: normal-375-1",
+  "source": "Completed GitHub job log; proof JSON emitted05:33:08UTC",
+  "artifact_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47992808554/artifacts/16139140313",
+  "assessment": "Union refuses failed constituent audit; does not establish a new product failure. Known matrix labels retained from prior signature evidence."
+}

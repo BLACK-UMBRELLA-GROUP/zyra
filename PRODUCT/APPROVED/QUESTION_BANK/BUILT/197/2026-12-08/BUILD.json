@@ -1,10 +1,10 @@
 {
-  "commit": "31afe134626ee9752d14ac139fcf531ae2930967",
+  "commit": "f8c60eeb660feac2183aaa16dc6b0bd084a4efff",
   "flutter": "3.44.2",
   "mode": "offline Flutterwidgettests; localFounderpreview",
-  "timestamp": "2026-12-08T04:33:42.946413+00:00",
+  "timestamp": "2026-12-08T05:35:20.267028+00:00",
   "native_build": false,
   "live": false,
   "feature_capture_source": "15a82f9b9329062bf9b7eb66e9f15c686407bf2f",
-  "timestamp_scope": "Finalsourceverification record; followup31afe134 changesonlyexistingtestcounts, appcodeidenticaltocaptures"
+  "timestamp_scope": "Finalfullhostedverificationrecord; appcodebyte-identicaltofeature15a82captures, latercommitsrepairtestcounts only"
 }

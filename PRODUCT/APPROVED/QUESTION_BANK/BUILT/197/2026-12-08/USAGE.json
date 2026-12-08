@@ -30,5 +30,16 @@
   },
   "helpers": 3,
   "helper_usage": "unavailable, not zero",
-  "scope": "Count-only own rollout; cachedinput included ininput"
+  "scope": "Count-only own rollout; cachedinput included ininput",
+  "final_pre_publication": {
+    "at": "2026-12-08T05:36:12.952Z",
+    "counts": {
+      "input_tokens": 44713213,
+      "cached_input_tokens": 44447488,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 151237,
+      "reasoning_output_tokens": 104694,
+      "total_tokens": 44864450
+    }
+  }
 }

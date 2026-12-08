@@ -1,5 +1,5 @@
 {
-  "source_commit": "31afe134626ee9752d14ac139fcf531ae2930967",
+  "source_commit": "f8c60eeb660feac2183aaa16dc6b0bd084a4efff",
   "paths": [
     "SOURCE/README.md",
     "SOURCE/lib/data/chapter3_categories.dart",
@@ -20,7 +20,8 @@
     "SOURCE/test/line197_question_bank_test.dart",
     "SOURCE/test/visual/line197_question_wording_capture_test.dart",
     "PRODUCT/APPROVED/QUESTION_BANK/DATA/existing_question_fixes.json",
-    "SOURCE/test/visual/line126_remaining_routes_test.dart"
+    "SOURCE/test/visual/line126_remaining_routes_test.dart",
+    "SOURCE/test/zyra_developer_panel_entry_test.dart"
   ],
   "live": false,
   "migrations": []

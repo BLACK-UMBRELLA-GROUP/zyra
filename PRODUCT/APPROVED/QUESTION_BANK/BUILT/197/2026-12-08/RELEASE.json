@@ -1,12 +1,14 @@
 {
-  "at": "2026-12-08T04:52:40.099500+00:00",
-  "state": "SOURCE andownedindexRELEASED uponmetadata publication; appBUILTPreview; Live:no",
-  "source": "31afe134626ee9752d14ac139fcf531ae2930967",
+  "at": "2026-12-08T05:35:50.650457+00:00",
+  "state": "SOURCE/ownedindexRELEASEDuponfinalrecordpublication; appBUILTPreview; Live:no",
+  "source": "f8c60eeb660feac2183aaa16dc6b0bd084a4efff",
   "foreign_index_entries_preserved": true,
   "baseline_entries": 11767,
-  "owned_source_paths": 20,
-  "source_ci": "47987015356requiredPASS",
+  "owned_source_paths": 21,
+  "source_ci": "47992808554 fullselector+shards0/1/2PASS",
   "shared_working_records": "Only197status/date+catchup3appcell changedbyowner; unrelatedrows preserved; queue191/Q276 untouched",
   "languages": "191helduntouched; freshinventory handback",
-  "later_line_dispatched": false
+  "later_line_dispatched": false,
+  "full_gate_failed_runs": 1,
+  "repair": "Test-onlyDevelopersetupcounts; no appcodechange"
 }

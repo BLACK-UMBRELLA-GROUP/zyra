@@ -1,0 +1,307 @@
+{
+  "conclusion": "",
+  "headSha": "0e0113a15f1140a78d73e0cdc38eb0a33646eff2",
+  "jobs": [
+    {
+      "name": "Select Flutter tests",
+      "databaseId": 147220139924,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:49Z",
+      "completedAt": "2026-12-08T04:55:49Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220139924"
+    },
+    {
+      "name": "Full text audit (normal-430-3)",
+      "databaseId": 147220140366,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:03:27Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140366"
+    },
+    {
+      "name": "Full text audit (normal-430-1)",
+      "databaseId": 147220140555,
+      "status": "completed",
+      "conclusion": "failure",
+      "startedAt": "2026-12-08T04:54:49Z",
+      "completedAt": "2026-12-08T05:02:10Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140555"
+    },
+    {
+      "name": "Full text audit (large-430-1)",
+      "databaseId": 147220140578,
+      "status": "completed",
+      "conclusion": "failure",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:03:38Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140578"
+    },
+    {
+      "name": "Full text audit (large-375-1)",
+      "databaseId": 147220140616,
+      "status": "completed",
+      "conclusion": "failure",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:12:38Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140616"
+    },
+    {
+      "name": "Full text audit (normal-375-1)",
+      "databaseId": 147220140622,
+      "status": "completed",
+      "conclusion": "failure",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:03:52Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140622"
+    },
+    {
+      "name": "Full text audit (normal-430-4)",
+      "databaseId": 147220140645,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:49Z",
+      "completedAt": "2026-12-08T05:02:39Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140645"
+    },
+    {
+      "name": "Full text audit (normal-430-2)",
+      "databaseId": 147220140656,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:05:43Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140656"
+    },
+    {
+      "name": "Full text audit (normal-375-3)",
+      "databaseId": 147220140683,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:03:36Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140683"
+    },
+    {
+      "name": "Full text audit (large-375-4)",
+      "databaseId": 147220140692,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:11:10Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140692"
+    },
+    {
+      "name": "Full text audit (large-430-5)",
+      "databaseId": 147220140695,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:49Z",
+      "completedAt": "2026-12-08T05:01:35Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140695"
+    },
+    {
+      "name": "Full text audit (normal-375-4)",
+      "databaseId": 147220140704,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:49Z",
+      "completedAt": "2026-12-08T05:08:11Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140704"
+    },
+    {
+      "name": "Full text audit (normal-430-5)",
+      "databaseId": 147220140717,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:49Z",
+      "completedAt": "2026-12-08T05:00:59Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140717"
+    },
+    {
+      "name": "Full text audit (large-375-2)",
+      "databaseId": 147220140740,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:04:38Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140740"
+    },
+    {
+      "name": "Full text audit (large-430-3)",
+      "databaseId": 147220140750,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:03:42Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140750"
+    },
+    {
+      "name": "Full text audit (normal-375-2)",
+      "databaseId": 147220140757,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:03:24Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140757"
+    },
+    {
+      "name": "Full text audit (large-430-2)",
+      "databaseId": 147220140796,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:06:24Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140796"
+    },
+    {
+      "name": "Full text audit (large-430-4)",
+      "databaseId": 147220140834,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:04:35Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140834"
+    },
+    {
+      "name": "Full text audit (large-375-3)",
+      "databaseId": 147220140854,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:48Z",
+      "completedAt": "2026-12-08T05:03:03Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140854"
+    },
+    {
+      "name": "Full text audit (normal-375-5)",
+      "databaseId": 147220140867,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T04:54:49Z",
+      "completedAt": "2026-12-08T05:00:50Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220140867"
+    },
+    {
+      "name": "Flutter checks (shard 1)",
+      "databaseId": 147220575352,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T05:00:52Z",
+      "completedAt": "2026-12-08T05:12:50Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220575352"
+    },
+    {
+      "name": "Flutter checks (shard 2)",
+      "databaseId": 147220575372,
+      "status": "completed",
+      "conclusion": "failure",
+      "startedAt": "2026-12-08T04:55:52Z",
+      "completedAt": "2026-12-08T05:06:48Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220575372"
+    },
+    {
+      "name": "Flutter checks (shard 0)",
+      "databaseId": 147220575430,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-08T05:01:01Z",
+      "completedAt": "2026-12-08T05:13:17Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220575430"
+    },
+    {
+      "name": "Full text audit (strict union proof)",
+      "databaseId": 147227714983,
+      "status": "in_progress",
+      "conclusion": "",
+      "startedAt": "2026-12-08T05:12:40Z",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147227714983"
+    }
+  ],
+  "status": "in_progress",
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793",
+  "observed": "2026-12-08T05:13:25.349659+00:00",
+  "required_success": false,
+  "failed_test_evidence": {
+    "run_id": 47990137793,
+    "head_sha": "0e0113a15f1140a78d73e0cdc38eb0a33646eff2",
+    "job_id": 147220575372,
+    "name": "Flutter checks (shard 2)",
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220575372",
+    "conclusion": "failure",
+    "selector_mode": "full",
+    "reported_counts": {
+      "passed": 2742,
+      "skipped": 41,
+      "failed": 2,
+      "scope": "expanded reporter count, not normalized actual-test count"
+    },
+    "failures": [
+      {
+        "test": "LOCK 34 setup resumes the saved step and completion clears the gate",
+        "file": "SOURCE/test/zyra_developer_panel_entry_test.dart:2053",
+        "expected": "0/320 answered",
+        "actual": "no widget with expected text"
+      },
+      {
+        "test": "LOCK 34 female setup uses applicable 325 and preserves the choice on resume",
+        "file": "SOURCE/test/zyra_developer_panel_entry_test.dart:2111",
+        "expected": "0/325 answered",
+        "actual": "no widget with expected text"
+      }
+    ],
+    "assessment": "Two fixed answer-count expectations stale after line197 bank options changed; within brief bank-derived count-following requirement. No product fault established by these failures. Root owns remediation; helper made no source edit or retry.",
+    "observed": "2026-12-08T05:08:37.080841+00:00"
+  },
+  "nonblocking_fault_signatures": {
+    "source_reference": "work/source_ci_audit_failure.json",
+    "metadata_head": "0e0113a15f1140a78d73e0cdc38eb0a33646eff2",
+    "signature_checks": [
+      {
+        "job_id": 147220140555,
+        "job_name": "Full text audit (normal-430-1)",
+        "failed_tests": [
+          "Compatibility Additional Guardian View must be current and attempt scoped"
+        ],
+        "same_known_structural_fault": true
+      },
+      {
+        "job_id": 147220140578,
+        "job_name": "Full text audit (large-430-1)",
+        "failed_tests": [
+          "Compatibility Additional Guardian View must be current and attempt scoped",
+          "Compatibility Reader CTA expires on plan, role, account and linked Seeker changes"
+        ],
+        "same_known_structural_fault": true
+      },
+      {
+        "job_id": 147220140622,
+        "job_name": "Full text audit (normal-375-1)",
+        "failed_tests": [
+          "Compatibility Additional Guardian View must be current and attempt scoped",
+          "Compatibility Reader CTA expires on plan, role, account and linked Seeker changes"
+        ],
+        "same_known_structural_fault": true
+      },
+      {
+        "job_id": 147220140616,
+        "job_name": "Full text audit (large-375-1)",
+        "failed_tests": [
+          "Compatibility Additional Guardian View must be current and attempt scoped",
+          "Compatibility Reader CTA expires on plan, role, account and linked Seeker changes"
+        ],
+        "same_known_structural_fault": true
+      }
+    ]
+  },
+  "scanner_disposition": {
+    "known_scope": "Two fixed answer-count assertions and the numeric female-test title accepted by root as line197 bank-following test scope; root replaces only these with bank-derived values.",
+    "read_only_current_worktree_scan": "rg for 0/320, 0/325, applicable 325 in SOURCE/test/zyra_developer_panel_entry_test.dart returned no matches after root repair (exit1 means zero matches); helper made no edits.",
+    "other_shards": "0 and1 completed success; no further required failures to batch.",
+    "no_inference": "No claim that root repair is hosted-proven yet; next source push must verify its own required jobs."
+  },
+  "full_gate_failure_count": 1,
+  "owner_budget": "Original04:13UTC ownership window retained; not reset",
+  "completed_review_at": "2026-12-08T05:14:03.205696+00:00"
+}
