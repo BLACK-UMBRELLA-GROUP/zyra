@@ -58,12 +58,16 @@ class ZyraOnboardingAnswersSnapshot {
   final Set<ZyraPreferenceOption> canonicalAmberOptions;
   final JourneyBio journeyBio;
 
+  /// Detached preview checkpoint revision; never serialized to a member row.
+  final int localQuestionBankRevision;
+
   const ZyraOnboardingAnswersSnapshot({
     required this.ch3Answers,
     required this.ch4Preferences,
     required this.ch4HardRequirements,
     required this.journeyBio,
     this.canonicalAmberOptions = const {},
+    this.localQuestionBankRevision = 0,
   });
 }
 

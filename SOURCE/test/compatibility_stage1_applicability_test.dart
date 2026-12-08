@@ -7,7 +7,12 @@ import 'support/compatibility_stage1_fixtures.dart';
 
 void main() {
   final manifest = buildManifest();
-  const parentChoices = ['Yes', 'No', 'If Allah wills', 'Unsure'];
+  const parentChoices = [
+    'Yes',
+    'No',
+    "I'm open, whatever Allah wills",
+    'Unsure',
+  ];
   group('Unwired Stage 1 counterpart applicability', () {
     test(
       'keeps own-answer keys separate from mandatory prospective controls',
@@ -147,7 +152,7 @@ void main() {
               for (final option in control.options)
                 RawLight(option, option == 'No' ? 'green' : 'red'),
             ],
-            hards: ['Yes', 'If Allah wills', 'Unsure'],
+            hards: ['Yes', "I'm open, whatever Allah wills", 'Unsure'],
           ),
         );
         expect(

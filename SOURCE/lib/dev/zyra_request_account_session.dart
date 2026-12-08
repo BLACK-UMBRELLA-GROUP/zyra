@@ -7,6 +7,7 @@ import 'package:flutter/material.dart' show Offset, StringCharacters;
 import '../models/seeker_profile.dart';
 import '../models/onboarding_question.dart';
 import 'zyra_planned_compatibility_editors.dart';
+import 'zyra_existing_question_answer_move.dart';
 import 'zyra_planned_edit_profile_screen.dart';
 import '../services/zyra_onboarding_answers_service.dart'
     show
@@ -332,6 +333,7 @@ class ZyraRequestCompatibilityRepository
     required bool Function() canAct,
     String Function()? readGender,
     bool legacyAmberQuickCheck = false,
+    ZyraOnboardingAnswersSnapshot? initialSnapshot,
   })
     // Keep the caller's public guard parameter separate from private storage.
     // ignore: prefer_initializing_formals
@@ -361,6 +363,12 @@ class ZyraRequestCompatibilityRepository
       )) {
         _setupLights[option] = TrafficLight.yellow;
       }
+    }
+    if (initialSnapshot != null) {
+      _draft = ZyraCompatibilityDraft.fromPreviewSnapshot(
+        gender: _readGender(),
+        snapshot: initialSnapshot,
+      );
     }
   }
 
@@ -399,22 +407,54 @@ class ZyraRequestCompatibilityRepository
 
   @override
   Future<ZyraOnboardingAnswersSnapshot?> load(String userId) async {
-    if (!isCurrentOwner(userId, 0) || _draft?.gender != _readGender()) {
+    if (!isCurrentOwner(userId, 0) ||
+        _draft == null ||
+        _draft!.gender != _readGender()) {
       return null;
     }
-    return _draft?.toSnapshot();
+    final next = _currentDraft();
+    final legacy = _movedChecks(_legacy, _draft);
+    if (!isCurrentOwner(userId, 0) || next.gender != _readGender()) {
+      return null;
+    }
+    // All three answer sections, confirmation records and the revision become
+    // current together. No asynchronous step can expose a partial checkpoint.
+    _draft = next;
+    _legacy
+      ..clear()
+      ..addAll(legacy);
+    return next.toSnapshot();
   }
+
+  ZyraCompatibilityDraft _currentDraft([ZyraCompatibilityDraft? value]) =>
+      ZyraCompatibilityDraft.fromPreviewSnapshot(
+        gender: _readGender(),
+        snapshot: (value ?? _draft)?.toSnapshot(),
+      );
+
+  Set<ZyraPreferenceOption> _movedChecks(
+    Set<ZyraPreferenceOption> checks,
+    ZyraCompatibilityDraft? draft,
+  ) =>
+      draft != null &&
+          draft.localQuestionBankRevision < existingQuestionAnswerMoveRevision
+      ? moveExistingQuestionPreferenceChecks(checks, gender: _readGender())
+      : Set.of(checks);
 
   @override
   Future<bool> save(String userId, ZyraCompatibilityDraft draft) async {
     if (!isCurrentOwner(userId, 0) || draft.gender != _readGender()) {
       return false;
     }
-    final detached = draft.copy();
+    final detached = _currentDraft(draft);
+    final legacy = _movedChecks(_legacy, _draft);
     if (!isCurrentOwner(userId, 0) || detached.gender != _readGender()) {
       return false;
     }
     _draft = detached;
+    _legacy
+      ..clear()
+      ..addAll(legacy);
     return true;
   }
 
@@ -425,11 +465,14 @@ class ZyraRequestCompatibilityRepository
       legacy: Set.of(_legacy),
       setup: Map.of(_setupLights),
     );
-    final next =
-        _draft?.copy() ??
-        ZyraCompatibilityDraft.fromSnapshot(gender: _readGender());
+    final next = _currentDraft();
+    final legacy = _movedChecks(_legacy, _draft);
+    if (!_current) return false;
     next.answers['bio_about_me'] = value.characters.take(300).toString();
     _draft = next;
+    _legacy
+      ..clear()
+      ..addAll(legacy);
     return true;
   }
 
@@ -439,7 +482,10 @@ class ZyraRequestCompatibilityRepository
         draft.gender != gender) {
       return false;
     }
-    final detached = draft.copy();
+    final detached = ZyraCompatibilityDraft.fromPreviewSnapshot(
+      gender: gender,
+      snapshot: draft.toSnapshot(),
+    );
     if (!_current) return false;
     _signupBaseline ??= (
       draft: _draft?.copy(),

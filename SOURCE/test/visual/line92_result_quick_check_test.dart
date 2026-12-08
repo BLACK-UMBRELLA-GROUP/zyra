@@ -6,6 +6,7 @@ import 'package:zyra/dev/zyra_draft_compatibility_score_designs.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/onboarding_question.dart';
+import 'package:zyra/data/chapter3_categories.dart';
 import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import 'package:zyra/screens/profile/compatibility_result_quick_check.dart';
 import 'package:zyra/services/zyra_onboarding_answers_service.dart';
@@ -32,13 +33,21 @@ const _hidden = <ZyraPreferenceOption>{
   ),
 };
 
+final _maleViewerChoiceCount = chapter3Categories
+    .expand((category) => category.questions)
+    .where(
+      (question) =>
+          question.visibleFor('female') && question.ch4Status != Ch4Status.none,
+    )
+    .fold<int>(0, (total, question) => total + question.options.length);
+
 void main() {
   setUpAll(() => baselineSetUp(evidenceRoot: null));
   tearDownAll(baselineTearDown);
 
-  test('V201 male viewer has 320 Chapter 3 choices', () {
+  test('male viewer choice count follows the current counterpart bank', () {
     final draft = ZyraCompatibilityDraft.fromSnapshot(gender: 'male');
-    expect(draft.preferenceOptionCount, 320);
+    expect(draft.preferenceOptionCount, _maleViewerChoiceCount);
     expect(
       draft.preferenceQuestionBank
           .singleWhere((q) => q.id == 'ch3_q26')

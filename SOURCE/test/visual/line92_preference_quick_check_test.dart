@@ -7,6 +7,7 @@ import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_preview_navigation_checkpoint.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
 import 'package:zyra/models/onboarding_question.dart';
+import 'package:zyra/data/chapter3_categories.dart';
 import 'package:zyra/models/journey_bio.dart';
 import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import 'package:zyra/services/zyra_onboarding_answers_service.dart';
@@ -21,6 +22,14 @@ const _captures = String.fromEnvironment('ZYRA_LINE92_CAPTURE_DIR');
 const _myZyraAction = 'focus-open-preference-quick-check';
 const _cardAction = 'partner-preferences-check-now';
 const _legacyLine = 'Saved before as “No preference”. Tap a light to confirm.';
+
+final _maleViewerChoiceCount = chapter3Categories
+    .expand((category) => category.questions)
+    .where(
+      (question) =>
+          question.visibleFor('female') && question.ch4Status != Ch4Status.none,
+    )
+    .fold<int>(0, (total, question) => total + question.options.length);
 
 void main() {
   setUpAll(() => baselineSetUp(evidenceRoot: null));
@@ -109,7 +118,7 @@ void main() {
       final editor = tester.widget<CompatibilityEditorScreen>(
         find.byType(CompatibilityEditorScreen),
       );
-      expect(editor.initialDraft.preferenceOptionCount, 320);
+      expect(editor.initialDraft.preferenceOptionCount, _maleViewerChoiceCount);
       await capture('overview_without_legacy_check');
       await harness.tap('edit-preferences-deen_practice');
       expect(find.text('FROM YOUR PROFILE SET-UP'), findsOneWidget);
@@ -167,7 +176,10 @@ void main() {
       final profile = tester.widget<ZyraEditProfilePresentation>(
         find.byType(ZyraEditProfilePresentation),
       );
-      expect(profile.preferencesProgress, '${chapter3.options.length} of 320');
+      expect(
+        profile.preferencesProgress,
+        '${chapter3.options.length} of $_maleViewerChoiceCount',
+      );
       expect(find.byKey(const ValueKey(_cardAction)), findsNothing);
       expect(find.byKey(const ValueKey(_myZyraAction)), findsNothing);
       expect(tester.takeException(), isNull);

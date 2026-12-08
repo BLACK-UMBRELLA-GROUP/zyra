@@ -241,12 +241,12 @@ void main() {
     'Bio saves preserve compatibility and confirm the returned owner',
     () async {
       _savedRow = {
-        'ch3_answers': {'ch3_q1': 'Never Married', 'bio_about_me': 'Old draft'},
+        'ch3_answers': {'ch3_q1': 'Never married', 'bio_about_me': 'Old draft'},
         'ch4_preferences': {
-          'ch3_q1': {'Never Married': 'green'},
+          'ch3_q1': {'Never married': 'green'},
         },
         'ch4_hard_requirements': {
-          'ch3_q1': ['Currently Married'],
+          'ch3_q1': ['Currently married'],
         },
       };
       const bio = JourneyBio(aboutMe: 'Faith and kindness.', reviewed: true);
@@ -258,15 +258,15 @@ void main() {
         isTrue,
       );
       final answers = _lastPayload!['ch3_answers'] as Map;
-      expect(answers['ch3_q1'], 'Never Married');
+      expect(answers['ch3_q1'], 'Never married');
       expect(answers['bio_about_me'], 'Faith and kindness.');
       expect(answers['bio_reviewed'], isTrue);
       expect(_lastPayload!.keys, unorderedEquals(['user_id', 'ch3_answers']));
       expect(_savedRow!['ch4_preferences'], {
-        'ch3_q1': {'Never Married': 'green'},
+        'ch3_q1': {'Never married': 'green'},
       });
       expect(_savedRow!['ch4_hard_requirements'], {
-        'ch3_q1': ['Currently Married'],
+        'ch3_q1': ['Currently married'],
       });
       _writeReplyOwner = _userB;
       expect(
@@ -287,7 +287,7 @@ void main() {
       final saving = ZyraOnboardingAnswersService.syncAnswers(
         ch3Answers: {'ch3_q1': answer},
         ch4Preferences: {
-          'ch3_q1': {'Never Married': TrafficLight.green},
+          'ch3_q1': {'Never married': TrafficLight.green},
         },
         ch4HardRequirements: {},
         expectedUserId: _userA,

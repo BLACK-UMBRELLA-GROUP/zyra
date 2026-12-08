@@ -1093,7 +1093,7 @@ class _ZyraOneJourneyConceptShellState
         !identical(lease, _signupLease)) {
       return;
     }
-    _signupPreferences = ZyraCompatibilityDraft.fromSnapshot(
+    _signupPreferences = ZyraCompatibilityDraft.fromPreviewSnapshot(
       gender: controller.gender ?? 'male',
       snapshot: snapshot,
     );
@@ -1127,7 +1127,7 @@ class _ZyraOneJourneyConceptShellState
     final gender = controller.gender ?? 'male';
     final prefs =
         (_signupPreferences ??
-                ZyraCompatibilityDraft.fromSnapshot(
+                ZyraCompatibilityDraft.fromPreviewSnapshot(
                   gender: gender,
                   snapshot: null,
                 ))
@@ -1186,7 +1186,7 @@ class _ZyraOneJourneyConceptShellState
     bool retained() => _signupCurrent(controller, lease, retain: true);
     Widget preferences(BuildContext _) {
       if (_signupPreferenceSurface != null) return _signupPreferenceSurface!;
-      final draft = _signupPreferences ??= ZyraCompatibilityDraft.fromSnapshot(
+      final draft = _signupPreferences ??= ZyraCompatibilityDraft.fromPreviewSnapshot(
         gender: controller.gender ?? 'male',
         snapshot: null,
       );
@@ -8282,7 +8282,7 @@ class _ZyraOneJourneyConceptShellState
       builder: (notificationsAllowed) => FutureBuilder(
         future: _accountSession.compatibility.load('draft-self'),
         builder: (context, snapshot) {
-          final preferences = ZyraCompatibilityDraft.fromSnapshot(
+          final preferences = ZyraCompatibilityDraft.fromPreviewSnapshot(
             gender: _accountSession.ownProfile(false).gender,
             snapshot: snapshot.data,
           );
@@ -12958,7 +12958,7 @@ class _ZyraOneJourneyConceptShellState
       final snapshot = await compatibility.load('draft-self');
       final checks = await compatibility.visiblePreferenceChecks('draft-self');
       return (
-        ZyraCompatibilityDraft.fromSnapshot(
+        ZyraCompatibilityDraft.fromPreviewSnapshot(
           gender: _accountSession.ownProfile(false).gender,
           snapshot: snapshot,
         ),

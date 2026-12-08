@@ -58,7 +58,7 @@ void main() {
           expected,
         );
         expect(
-          validate(replaceAnswer(input, 'ch3_q1', ['Never Married'], own: own)),
+          validate(replaceAnswer(input, 'ch3_q1', ['Never married'], own: own)),
           expected,
         );
       },
@@ -381,8 +381,18 @@ void main() {
     },
   );
 
-  for (final viewerChoice in ['Yes', 'No', 'If Allah wills', 'Unsure']) {
-    for (final targetChoice in ['Yes', 'No', 'If Allah wills', 'Unsure']) {
+  for (final viewerChoice in [
+    'Yes',
+    'No',
+    "I'm open, whatever Allah wills",
+    'Unsure',
+  ]) {
+    for (final targetChoice in [
+      'Yes',
+      'No',
+      "I'm open, whatever Allah wills",
+      'Unsure',
+    ]) {
       test(
         'q24 viewer=$viewerChoice target=$targetChoice uses target applicability',
         () {
@@ -406,7 +416,7 @@ void main() {
     () {
       final input = syntheticInput(manifest, ownQ3: 'No', targetQ3: 'No');
       final q3 = input.preferences.singleWhere((p) => p.id == 'pref:ch3_q3');
-      final hards = ['Yes', 'If Allah wills', 'Unsure'];
+      final hards = ['Yes', "I'm open, whatever Allah wills", 'Unsure'];
       final adjusted = replacePreference(
         input,
         RawPreference(q3.id, [

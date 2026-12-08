@@ -520,3 +520,32 @@ Line 191 must take a fresh source inventory before adding translations.
 Focused checks use the protected driver with `--no-pub`: onboarding structure,
 Stage 1 manifest/validation/applicability, compatibility editors and onboarding
 checkpoint persistence. No live database or migration is involved.
+
+## Chapter 3 wording and local answers — line 197
+
+The 26 approved question fixes use the frozen
+`PRODUCT/APPROVED/QUESTION_BANK/DATA/existing_question_fixes.json` data.
+The local Founder preview moves earlier answer words, partner lights and
+hard exclusions together with a checkpoint revision. Seven changed meanings
+clear their local answer and settings; the removed q38 option clears only
+that choice. q37 expands the combined days into two picks. Merged partner
+settings retain the stricter choice. Newly offered options remain unset.
+The sisters' q26 vocabulary and settings about sisters remain unchanged.
+
+This conversion runs only at explicit local preview restores and saves,
+including signup continuation and rollback. It preserves unrelated and
+retired saved values outside visible counts. The revision travels in the
+detached preview checkpoint; it is never sent to a member row. Ordinary
+server-backed restore/save paths retain their existing behavior. Server
+catch-up row 3 remains separate. Line 191 is still held: no translations
+are added here, and its next inventory must include these changed words.
+
+Focused checks run through the protected driver with `--no-pub`:
+`test/line197_question_bank_test.dart`, `test/line197_answer_move_test.dart`,
+`test/line197_preview_checkpoint_test.dart` and
+`test/visual/line197_question_wording_capture_test.dart`, alongside the
+existing onboarding/editor regressions. The capture test writes the actual
+question pages to `build/line197/screens/` with
+`--dart-define=ZYRA_LINE197_CAPTURE=true`; it checks 430 × 932 and 375 × 667
+at normal and Larger Text sizes. No native build or phone delivery is part
+of this line.

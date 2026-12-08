@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart' show mapEquals, setEquals;
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'zyra_app_gold_preview.dart';
+import 'zyra_existing_question_answer_move.dart';
 
 import '../data/chapter3_categories.dart';
 import '../models/onboarding_question.dart';
@@ -112,7 +113,34 @@ class ZyraCompatibilityDraft {
     required this.preferences,
     required this.hardRequirements,
     Set<ZyraPreferenceOption> canonicalAmberOptions = const {},
+    this.localQuestionBankRevision = 0,
+    this.localOpaqueAnswers = const {},
   }) : canonicalAmberOptions = Set.of(canonicalAmberOptions);
+
+  /// Explicit local-only restore. A new draft already uses the current bank;
+  /// only an older saved preview checkpoint needs the versioned answer move.
+  factory ZyraCompatibilityDraft.fromPreviewSnapshot({
+    required String? gender,
+    ZyraOnboardingAnswersSnapshot? snapshot,
+  }) {
+    if (snapshot == null) {
+      return ZyraCompatibilityDraft.fromSnapshot(
+        gender: gender,
+        snapshot: const ZyraOnboardingAnswersSnapshot(
+          ch3Answers: {},
+          ch4Preferences: {},
+          ch4HardRequirements: {},
+          journeyBio: JourneyBio(),
+          localQuestionBankRevision: existingQuestionAnswerMoveRevision,
+        ),
+      );
+    }
+    if (gender == null) throw StateError('The preview gender is unavailable.');
+    return ZyraCompatibilityDraft.fromSnapshot(
+      gender: gender,
+      snapshot: moveExistingQuestionAnswers(snapshot, gender: gender),
+    );
+  }
 
   factory ZyraCompatibilityDraft.fromSnapshot({
     required String? gender,
@@ -125,10 +153,27 @@ class ZyraCompatibilityDraft {
       ...?snapshot?.journeyBio.toOnboardingAnswers(),
       ...?snapshot?.ch3Answers,
     };
+    final activeIds = {
+      for (final category in chapter3Categories)
+        for (final question in category.questions) question.id,
+    };
+    final ownIds = {
+      for (final category in chapter3Categories)
+        for (final question in category.questions)
+          if (question.visibleFor(gender)) question.id,
+    };
+    final localOpaqueAnswers = <String, dynamic>{
+      if ((snapshot?.localQuestionBankRevision ?? 0) > 0)
+        for (final entry in rawAnswers.entries)
+          if (activeIds.contains(entry.key) && !ownIds.contains(entry.key))
+            entry.key: _copyAnswerValue(entry.value),
+    };
 
     for (final entry in rawAnswers.entries) {
       if (entry.key.startsWith('bio_') ||
-          retiredChapter3QuestionIds.contains(entry.key)) {
+          retiredChapter3QuestionIds.contains(entry.key) ||
+          ((snapshot?.localQuestionBankRevision ?? 0) > 0 &&
+              !activeIds.contains(entry.key.split('::').first))) {
         answers[entry.key] = _copyAnswerValue(entry.value);
       }
     }
@@ -166,6 +211,8 @@ class ZyraCompatibilityDraft {
       preferences: preferences,
       hardRequirements: hard,
       canonicalAmberOptions: snapshot?.canonicalAmberOptions ?? const {},
+      localQuestionBankRevision: snapshot?.localQuestionBankRevision ?? 0,
+      localOpaqueAnswers: localOpaqueAnswers,
     );
     draft.pruneHiddenAnswers();
     return draft;
@@ -176,6 +223,11 @@ class ZyraCompatibilityDraft {
   final Map<String, Map<String, TrafficLight>> preferences;
   final Map<String, Set<String>> hardRequirements;
   final Set<ZyraPreferenceOption> canonicalAmberOptions;
+  final int localQuestionBankRevision;
+
+  /// Unrelated saved values outside this local profile's gendered bank.
+  /// Kept opaque: never used in visibility, progress or matching.
+  final Map<String, dynamic> localOpaqueAnswers;
 
   ZyraCompatibilityDraft copy() => ZyraCompatibilityDraft(
     gender: gender,
@@ -192,12 +244,19 @@ class ZyraCompatibilityDraft {
         entry.key: Set<String>.from(entry.value),
     },
     canonicalAmberOptions: canonicalAmberOptions,
+    localQuestionBankRevision: localQuestionBankRevision,
+    localOpaqueAnswers: {
+      for (final entry in localOpaqueAnswers.entries)
+        entry.key: _copyAnswerValue(entry.value),
+    },
   );
 
   /// A detached own-draft checkpoint. Uses the established canonical question
   /// IDs without consulting AppState, a member ledger or a network service.
   ZyraOnboardingAnswersSnapshot toSnapshot() {
     final normalized = <String, dynamic>{
+      for (final entry in localOpaqueAnswers.entries)
+        entry.key: _copyAnswerValue(entry.value),
       for (final entry in answers.entries)
         ZyraOnboardingAnswersService.persistedQuestionId(entry.key):
             _copyAnswerValue(entry.value),
@@ -216,6 +275,7 @@ class ZyraCompatibilityDraft {
       },
       journeyBio: JourneyBio.fromOnboardingAnswers(normalized),
       canonicalAmberOptions: Set.of(canonicalAmberOptions),
+      localQuestionBankRevision: localQuestionBankRevision,
     );
   }
 
@@ -321,6 +381,9 @@ class ZyraCompatibilityDraft {
   }
 
   void pruneHiddenAnswers() {
+    // Local checkpoints retain unrelated hidden answers without counting or
+    // displaying them. The ordinary server-backed draft keeps its old policy.
+    if (localQuestionBankRevision > 0) return;
     final visibleKeys = <String>{
       for (final category in chapter3Categories)
         for (final question in visibleQuestions(category)) question.responseKey,

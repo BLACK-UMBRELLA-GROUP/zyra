@@ -342,7 +342,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
     if (_localPreview) {
       // A sticky, unsaved local draft preserves the protected visual preview.
       // It never reads a member row or becomes a live editor after revocation.
-      _draft = ZyraCompatibilityDraft.fromSnapshot(
+      _draft = ZyraCompatibilityDraft.fromPreviewSnapshot(
         gender: AppState.instance.gender,
         snapshot: null,
       );
@@ -441,10 +441,15 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
         AppState.instance.saveJourneyBio(snapshot.journeyBio);
       }
       setState(() {
-        _draft = ZyraCompatibilityDraft.fromSnapshot(
-          gender: _gender,
-          snapshot: snapshot,
-        );
+        _draft = _explicitPreview
+            ? ZyraCompatibilityDraft.fromPreviewSnapshot(
+                gender: _gender,
+                snapshot: snapshot,
+              )
+            : ZyraCompatibilityDraft.fromSnapshot(
+                gender: _gender,
+                snapshot: snapshot,
+              );
         _loading = false;
       });
       if (_openQuickCheckOnLoad) {

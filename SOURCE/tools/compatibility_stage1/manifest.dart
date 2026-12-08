@@ -312,7 +312,7 @@ String? validateManifest(Manifest manifest) {
   if (!_sameSet(parent.options.toSet(), const {
     'Yes',
     'No',
-    'If Allah wills',
+    "I'm open, whatever Allah wills",
     'Unsure',
   })) {
     return 'Unresolved timing parent vocabulary';

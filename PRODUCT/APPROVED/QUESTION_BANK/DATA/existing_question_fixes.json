@@ -1,0 +1,708 @@
+{
+ "source": "Founder 7 Dec 2026, clickable \"Approve all (Recommended)\" on the wording fixes; prototype V602",
+ "rule": "saved_answer_move[i] = index of the new answer for a member whose saved answer was old option i. A list = both of those new answers (pick-all questions). 'clear' = the meaning changed, so the saved answer is cleared and the question shows as not answered (Your values is never forced). null at position i = that one old answer is cleared (the rest move as listed).",
+ "counts": {
+  "fixes": 26,
+  "cleared_questions": 7,
+  "answers_removed": 1
+ },
+ "fixes": [
+  {
+   "question_id": "ch3_q16",
+   "id": 16,
+   "title": "Career ambition",
+   "old_prompt": "How important is career progression to you?",
+   "new_prompt": "Where does your career sit in your plans for the next few years?",
+   "old_options": [
+    "Extremely important",
+    "Important",
+    "Moderately important",
+    "Not a major priority"
+   ],
+   "new_options": [
+    "A top priority",
+    "Important, alongside family",
+    "Steady work is enough for me",
+    "Not a focus right now"
+   ],
+   "saved_answer_move": "clear",
+   "note": "Was \"How important is career progression to you?\""
+  },
+  {
+   "question_id": "ch3_q30",
+   "id": 30,
+   "title": "Travelling",
+   "old_prompt": "How important is travelling together as a couple?",
+   "new_prompt": "How often would you like to travel together?",
+   "old_options": [
+    "Very important",
+    "Quite important",
+    "Nice occasionally",
+    "Not particularly important"
+   ],
+   "new_options": [
+    "Several trips a year",
+    "About once a year",
+    "Now and then",
+    "Rarely, I prefer home"
+   ],
+   "saved_answer_move": "clear",
+   "note": "Was \"How important is travelling together as a couple?\""
+  },
+  {
+   "question_id": "ch3_q43",
+   "id": 43,
+   "title": "Islamic knowledge",
+   "old_prompt": "How important is seeking Islamic knowledge to you?",
+   "new_prompt": "How do you seek Islamic knowledge?",
+   "old_options": [
+    "A major part of my life",
+    "Very important",
+    "Important",
+    "Somewhat important",
+    "I'm trying to improve"
+   ],
+   "new_options": [
+    "I study regularly with a teacher or course",
+    "I learn on my own most weeks",
+    "Now and then, through talks and reading",
+    "I'd like to start"
+   ],
+   "saved_answer_move": "clear",
+   "note": "Was \"How important is seeking Islamic knowledge to you?\""
+  },
+  {
+   "question_id": "ch3_q48",
+   "id": 48,
+   "title": "Islamic education for children",
+   "old_prompt": "How important is Islamic education for your future children?",
+   "new_prompt": "How would you like your children to learn their deen?",
+   "old_options": [
+    "Essential",
+    "Very important",
+    "Important",
+    "Somewhat important"
+   ],
+   "new_options": [
+    "Full-time Islamic school",
+    "Evening or weekend madrasa",
+    "Mainly taught at home",
+    "A mix of these"
+   ],
+   "saved_answer_move": "clear",
+   "note": "Was \"How important is Islamic education for your future children?\""
+  },
+  {
+   "question_id": "ch3_q73",
+   "id": 73,
+   "title": "Personal space",
+   "old_prompt": "How important is having personal time and space within marriage?",
+   "new_prompt": "How much time on your own do you need in a marriage?",
+   "old_options": [
+    "Very important",
+    "Important",
+    "Somewhat important",
+    "I prefer spending most of my time together"
+   ],
+   "new_options": [
+    "Some every day",
+    "A few hours a week",
+    "Now and then",
+    "Very little, I prefer being together"
+   ],
+   "saved_answer_move": "clear",
+   "note": "Was \"How important is having personal time and space within marriage?\""
+  },
+  {
+   "question_id": "ch3_q84",
+   "id": 84,
+   "title": "Quality time",
+   "old_prompt": "How important is spending regular quality time together?",
+   "new_prompt": "How often would you want time together, just the two of you?",
+   "old_options": [
+    "Essential",
+    "Very important",
+    "Important",
+    "Nice when possible"
+   ],
+   "new_options": [
+    "Every day",
+    "A few times a week",
+    "Once a week",
+    "Whenever life allows"
+   ],
+   "saved_answer_move": "clear",
+   "note": "Was \"How important is spending regular quality time together?\""
+  },
+  {
+   "question_id": "ch3_q90",
+   "id": 90,
+   "title": "Mobile phone boundaries",
+   "old_prompt": "How important are healthy phone boundaries during family time?",
+   "new_prompt": "How strict would you like phone rules to be at home?",
+   "old_options": [
+    "Extremely important",
+    "Very important",
+    "Important",
+    "I haven't really thought about it"
+   ],
+   "new_options": [
+    "Phones away at set times",
+    "A few simple rules",
+    "Only if it gets out of hand",
+    "No rules needed"
+   ],
+   "saved_answer_move": "clear",
+   "note": "Was \"How important are healthy phone boundaries during family time?\""
+  },
+  {
+   "question_id": "ch3_q47",
+   "id": 47,
+   "title": "Riba (interest)",
+   "old_prompt": "Which statement best reflects your approach to interest-based financial products?",
+   "new_prompt": "Which statement best reflects your approach to interest-based financial products?",
+   "old_options": [
+    "I completely avoid them",
+    "I avoid them whenever possible",
+    "I'm currently trying to move away from them",
+    "I'm still learning about this topic"
+   ],
+   "new_options": [
+    "I completely avoid them",
+    "I avoid them whenever possible",
+    "I'm currently trying to move away from them",
+    "I'm still learning about this topic",
+    "I use them when I need to"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "note": "Adds an honest answer for someone who uses a normal mortgage or loan."
+  },
+  {
+   "question_id": "ch3_q1",
+   "id": 1,
+   "title": "Marital status",
+   "old_prompt": "What's your current marriage status?",
+   "new_prompt": "What's your current marriage status?",
+   "old_options": [
+    "Never Married",
+    "Separated",
+    "Divorced",
+    "Annulled",
+    "Widowed",
+    "Currently Married"
+   ],
+   "new_options": [
+    "Never married",
+    "Separated",
+    "Divorced",
+    "Annulled",
+    "Widowed",
+    "Currently married"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "Normal case. \"Currently married\" is shown to brothers only. Asked in sign-up after Gender."
+  },
+  {
+   "question_id": "ch3_q26",
+   "id": 26,
+   "title": "Views on polygamy",
+   "old_prompt": "Which statement best reflects your view on polygamy?",
+   "new_prompt": "Which statement best reflects your view on polygamy?",
+   "old_options": [
+    "I only wish to have one wife",
+    "I'm open to more than one wife in the future",
+    "I already have more than one wife",
+    "I'm unsure"
+   ],
+   "new_options": [
+    "I only wish to have one wife",
+    "I'm open to more than one wife in the future",
+    "I already have more than one wife",
+    "I am married and looking for another wife",
+    "I'm unsure"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "note": "Brothers' version only. Warn when the answer clashes with marital status (for example \"I am married and looking for another wife\" with \"Never married\")."
+  },
+  {
+   "question_id": "ch3_q3",
+   "id": 3,
+   "title": "Would you like children?",
+   "old_prompt": "Would you like to have children in the future?",
+   "new_prompt": "Would you like to have children in the future?",
+   "old_options": [
+    "Yes",
+    "No",
+    "If Allah wills",
+    "Unsure"
+   ],
+   "new_options": [
+    "Yes",
+    "No",
+    "I'm open, whatever Allah wills",
+    "Unsure"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "note": "\"If Allah wills\" was not a different position from \"Yes\"."
+  },
+  {
+   "question_id": "ch3_q28",
+   "id": 28,
+   "title": "Relocation",
+   "old_prompt": "Would you be willing to relocate after marriage?",
+   "new_prompt": "Would you be willing to relocate after marriage?",
+   "old_options": [
+    "Anywhere",
+    "Within my country",
+    "Internationally",
+    "Only for the right person",
+    "I'd prefer not to relocate"
+   ],
+   "new_options": [
+    "Yes, anywhere in the world",
+    "Yes, within my country",
+    "Only nearby",
+    "No, I need to stay where I am",
+    "It depends"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    0,
+    4,
+    3
+   ],
+   "note": "Old answers overlapped. Anywhere and Internationally both become \"anywhere in the world\"; \"Only for the right person\" becomes \"It depends\"."
+  },
+  {
+   "question_id": "ch3_q52",
+   "id": 52,
+   "title": "Smoking and vaping",
+   "old_prompt": "Which best describes you?",
+   "new_prompt": "Do you smoke or vape?",
+   "old_options": [
+    "I don't smoke or vape",
+    "I vape only",
+    "I smoke only",
+    "I both smoke and vape",
+    "I'm trying to quit"
+   ],
+   "new_options": [
+    "No",
+    "I vape",
+    "I smoke",
+    "I smoke and vape",
+    "I smoke shisha now and then",
+    "I'm trying to quit"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "note": "The old question had no subject. Shisha added."
+  },
+  {
+   "question_id": "ch3_q53",
+   "id": 53,
+   "title": "Alcohol",
+   "old_prompt": "Which statement best describes you?",
+   "new_prompt": "Do you drink alcohol?",
+   "old_options": [
+    "I never drink alcohol",
+    "I previously drank but no longer do",
+    "I'm trying to stop drinking",
+    "I drink occasionally"
+   ],
+   "new_options": [
+    "Never",
+    "Not any more",
+    "I'm trying to stop",
+    "Occasionally"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "note": "The app page also gets the fourth answer, which only the dashboard had."
+  },
+  {
+   "question_id": "ch3_q54",
+   "id": 54,
+   "title": "Halal food",
+   "old_prompt": "Which best describes your diet?",
+   "new_prompt": "Which best describes your diet?",
+   "old_options": [
+    "I only eat Halal food",
+    "I always avoid pork and alcohol, but Halal is not always available",
+    "I'm improving in this area",
+    "I don't strictly follow Halal"
+   ],
+   "new_options": [
+    "I only eat halal food",
+    "I avoid pork and alcohol, and eat other meat when halal isn't available",
+    "I'm improving in this area",
+    "I don't strictly follow halal"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "note": "Second answer reworded. The app page also gets the fourth answer."
+  },
+  {
+   "question_id": "ch3_q46",
+   "id": 46,
+   "title": "Madhhab",
+   "old_prompt": "Do you follow a particular Madhhab?",
+   "new_prompt": "Do you follow a particular Madhhab?",
+   "old_options": [
+    "Hanafi",
+    "Maliki",
+    "Shafi'i",
+    "Hanbali",
+    "I benefit from all recognised Madhhabs",
+    "I'm still learning"
+   ],
+   "new_options": [
+    "Hanafi",
+    "Maliki",
+    "Shafi'i",
+    "Hanbali",
+    "Ja'fari",
+    "I don't follow one madhhab",
+    "I benefit from all recognised madhhabs",
+    "I'm still learning"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "note": "Adds answers for Shia members and for people who follow no single madhhab."
+  },
+  {
+   "question_id": "ch3_q55",
+   "id": 55,
+   "title": "Music",
+   "old_prompt": "Which statement best reflects your view on listening to music?",
+   "new_prompt": "Which statement best reflects your view on listening to music?",
+   "old_options": [
+    "I completely avoid music",
+    "I mostly avoid music",
+    "I listen occasionally",
+    "I'm still learning about this topic"
+   ],
+   "new_options": [
+    "I completely avoid music",
+    "I mostly avoid music",
+    "I listen occasionally",
+    "I listen regularly",
+    "I'm still learning about this topic"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "note": "Adds an honest answer for someone who listens regularly."
+  },
+  {
+   "question_id": "ch3_q35",
+   "id": 35,
+   "title": "Qur'an memorisation",
+   "old_prompt": "How much of the Qur'an have you memorised?",
+   "new_prompt": "How much of the Qur'an have you memorised?",
+   "old_options": [
+    "None yet",
+    "Juz 'Amma (30th Juz)",
+    "1–5 Juz",
+    "6–10 Juz",
+    "11–20 Juz",
+    "More than 20 Juz",
+    "Hafiz / Hafizah"
+   ],
+   "new_options": [
+    "None yet",
+    "Juz 'Amma (30th Juz)",
+    "2–5 Juz",
+    "6–10 Juz",
+    "11–20 Juz",
+    "More than 20 Juz",
+    "Hafiz / Hafizah"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "\"1–5 Juz\" overlapped \"Juz 'Amma\"."
+  },
+  {
+   "question_id": "ch3_q37",
+   "id": 37,
+   "title": "Sunnah fasting",
+   "old_prompt": "Which Sunnah fasts do you usually observe?",
+   "new_prompt": "Which Sunnah fasts do you usually observe?",
+   "old_options": [
+    "None",
+    "Mondays",
+    "Thursdays",
+    "Mondays & Thursdays",
+    "White Days (13th, 14th & 15th)",
+    "Day of Arafah",
+    "Ashura",
+    "Six Days of Shawwal",
+    "During Sha'ban",
+    "Other Sunnah Fasts"
+   ],
+   "new_options": [
+    "None",
+    "Mondays",
+    "Thursdays",
+    "White Days (13th, 14th & 15th)",
+    "Day of Arafah",
+    "Ashura",
+    "Six Days of Shawwal",
+    "During Sha'ban",
+    "Other Sunnah Fasts"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    [
+     1,
+     2
+    ],
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "Pick all that apply already covers both days; anyone who picked \"Mondays & Thursdays\" gets both."
+  },
+  {
+   "question_id": "ch3_q64",
+   "id": 64,
+   "title": "Household responsibilities",
+   "old_prompt": "How do you believe household responsibilities, such as cooking and cleaning, should be shared after marriage?",
+   "new_prompt": "How do you believe household responsibilities, such as cooking and cleaning, should be shared after marriage?",
+   "old_options": [
+    "Mostly traditional roles",
+    "Shared equally",
+    "Based on each person's circumstances",
+    "Flexible depending on our situation",
+    "We'll decide together as our marriage develops"
+   ],
+   "new_options": [
+    "Mostly traditional roles",
+    "Shared equally",
+    "Depends on our work and circumstances",
+    "We'll decide together"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    2,
+    3
+   ],
+   "note": "Three answers meant the same thing."
+  },
+  {
+   "question_id": "ch3_q70",
+   "id": 70,
+   "title": "Household decision making",
+   "old_prompt": "How should important household decisions be made?",
+   "new_prompt": "How should important household decisions be made?",
+   "old_options": [
+    "Joint discussion before every major decision",
+    "Husband leads after discussion",
+    "Depends on the situation",
+    "Every decision should be mutual"
+   ],
+   "new_options": [
+    "Husband leads after discussion",
+    "Joint decision every time",
+    "Depends on the decision"
+   ],
+   "saved_answer_move": [
+    1,
+    0,
+    2,
+    1
+   ],
+   "note": "Two answers meant the same thing."
+  },
+  {
+   "question_id": "ch3_q75",
+   "id": 75,
+   "title": "Conflict resolution",
+   "old_prompt": "When disagreements happen, what usually describes you best?",
+   "new_prompt": "When disagreements happen, what usually describes you best?",
+   "old_options": [
+    "I prefer to resolve things immediately",
+    "I like some time to think before talking",
+    "I stay calm and discuss it later",
+    "It depends on the situation"
+   ],
+   "new_options": [
+    "I like to sort it out straight away",
+    "I need time to think first",
+    "It depends on the situation"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    1,
+    2
+   ],
+   "note": "Two answers meant the same thing."
+  },
+  {
+   "question_id": "ch3_q63",
+   "id": 63,
+   "title": "Work-life balance",
+   "old_prompt": "Which statement best reflects your lifestyle?",
+   "new_prompt": "How do you balance work and family?",
+   "old_options": [
+    "Family always comes first",
+    "I try to balance family and career equally",
+    "Career is my current priority",
+    "It depends on my stage of life"
+   ],
+   "new_options": [
+    "Family always comes first",
+    "Family and career equally",
+    "Career is my priority for now",
+    "It depends on my stage of life"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "note": "The question never mentioned work or family."
+  },
+  {
+   "question_id": "ch3_q61",
+   "id": 61,
+   "title": "Personality",
+   "old_prompt": "Which best describes your personality?",
+   "new_prompt": "Which best describes your personality?",
+   "old_options": [
+    "Introvert",
+    "Ambivert",
+    "Extrovert"
+   ],
+   "new_options": [
+    "Introvert",
+    "A mix of both",
+    "Extrovert"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2
+   ],
+   "note": "\"Ambivert\" is jargon."
+  },
+  {
+   "question_id": "ch3_q6",
+   "id": 6,
+   "title": "Living near parents",
+   "old_prompt": "Where would you ideally like to live after marriage?",
+   "new_prompt": "Ideally, how close would you like to live to your parents after marriage?",
+   "old_options": [
+    "With my parents or in-laws",
+    "Same neighbourhood as family",
+    "Same city as family",
+    "Same country",
+    "No preference"
+   ],
+   "new_options": [
+    "Same home",
+    "Same neighbourhood",
+    "Same city",
+    "Same country",
+    "No preference"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "Founder 7 Dec D4 \"Undo the merge\": living near parents (q6) and living with in-laws (q9) are two questions again; q6 wording as V602. Same meaning, so every saved answer moves to the same place"
+  },
+  {
+   "question_id": "ch3_q38",
+   "id": 38,
+   "title": "Zakat",
+   "old_prompt": "If Zakat is due upon you, do you pay it?",
+   "new_prompt": "If Zakat is due upon you, do you pay it?",
+   "old_options": [
+    "Always",
+    "Usually",
+    "Sometimes",
+    "I'm still learning about Zakat",
+    "Zakat is not currently due upon me"
+   ],
+   "new_options": [
+    "Always",
+    "Usually",
+    "Sometimes",
+    "I'm still learning about Zakat"
+   ],
+   "saved_answer_move": [
+    0,
+    1,
+    2,
+    3,
+    null
+   ],
+   "note": "Founder 7 Dec 21:1x (parked D5 item): drop \"Zakat is not currently due upon me\", which tells others about a member's money. A member who saved that answer has it cleared (null) and the question shows as not answered; partner sliders on it are cleared"
+  }
+ ]
+}
