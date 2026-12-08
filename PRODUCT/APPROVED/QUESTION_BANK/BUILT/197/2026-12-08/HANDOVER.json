@@ -1,0 +1,34 @@
+{
+  "state": "BUILT Preview; exactsourcehostedrequiredPASS; Source/indexreleasedonmetadata publication; Live:no",
+  "line": 197,
+  "authority": [
+    "DOC-ZYRA-0607",
+    "DR-ZYRA-466",
+    "DR-ZYRA-468",
+    "DR-ZYRA-471",
+    "DR-ZYRA-462",
+    "Founder-present8DecGO via activeZYRA coordinator"
+  ],
+  "source": "31afe134626ee9752d14ac139fcf531ae2930967",
+  "entry_points": [
+    "Founderpreview signup continuation/newdraft uses fromPreviewSnapshot",
+    "Founderpreview Editprofile explicitpreview restore uses fromPreviewSnapshot",
+    "Founderpreview MyZYRA count and filter_preferences local load use fromPreviewSnapshot",
+    "ZyraRequestCompatibilityRepository load/save/setAbout/adoptSignup; clearSignup restores consistentbaseline"
+  ],
+  "transaction": "Pure conversion produces detached snapshot; synchronous owner/gender recheck before data+revision+legacy identities assignment. Retry oldsnapshot repeats deterministic conversion; revisedsnapshot neverclears fresh answers. No separate durable doneflag. Local session/checkpoint only; no new file persistence.",
+  "preservation": "Local opaque oppositegender and hidden/unknown/retired values excluded from active readers/counts; canonical and variant q26 isolated; new choices absent; strict merge rules",
+  "ordinary": "Shared fromSnapshot defaultrevision0; server servicefetch/sync notinvokingremap; local revision never serialized in serverpayload",
+  "checks": "CHECKS.json; CAPTURES.json; BANK_SCAN.json; BOUNDARIES.json",
+  "languages": "Before191 exception; no translations or held191edits; new freshinventory required after197",
+  "migrations": [],
+  "live": false,
+  "handoff": [
+    "Mainchat performs independent build/design comparison",
+    "191owner re-inventories currentSourceincluding197; preserve ordinaryserverboundary",
+    "198reads197revision/idempotence; no laterline dispatched here",
+    "Servercatchuprow3 afterDESIGNCOMPLETE on separate authority"
+  ],
+  "hosted_run": 47987015356,
+  "hosted_required": "selector+actualsoleFluttershard0SUCCESS;137selectedfiles; separatewholeappreportingnotclaimedPASS"
+}

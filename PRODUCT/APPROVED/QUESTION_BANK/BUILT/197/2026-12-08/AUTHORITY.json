@@ -1,0 +1,30 @@
+{
+  "scope": "Current namedauthority fingerprints; no source/design copies; frozenmoveJSON committedwithfeature",
+  "files": [
+    {
+      "path": "PRODUCT/APPROVED/QUESTION_BANK/BRIEFS/BUILD_BRIEF_2026-12-07_EXISTING_FIXES.md",
+      "bytes": 11347,
+      "sha256": "adef4f539e9a9e5c3eb997afd7a50e2d8083d3d7788d7166422fac808de21903"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTION_BANK/DATA/existing_question_fixes.json",
+      "bytes": 18280,
+      "sha256": "197311feba2c0e256754c9dce817ef30f09f1620db62572502859ef4cd62c35e"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTION_BANK/DATA/question_bank_V602.json",
+      "bytes": 55811,
+      "sha256": "8809e9053d9933d8a4d76f631eab29fa7b20a307c10a8806352faa793d09bcbb"
+    },
+    {
+      "path": "PRODUCT/APPROVED/PARTNER_PREFERENCES/RECORD/PARTNER_PREFERENCES_SPEC_CURRENT_VERSION_V7.md",
+      "bytes": 10483,
+      "sha256": "5c188f9230e58d17488a4bc6bc160a13b04e18938f0f499adc15417f23601ee8"
+    },
+    {
+      "path": "PRODUCT/APPROVED/LANGUAGES/RECORD/LANGUAGES_SPEC_CURRENT_VERSION_V2.md",
+      "bytes": 7907,
+      "sha256": "5ec63e8e94baab7558dba6bfd849d6c1fa6c15ba0d8e300627191758e98f82c4"
+    }
+  ]
+}

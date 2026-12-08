@@ -1,0 +1,13 @@
+{
+  "line": 197,
+  "state": "ACTIVE; exclusive SOURCE/index writer",
+  "started": "2026-12-08T04:13:55.387045+00:00",
+  "baseline": "5aa5d0d67ddc948fbffb023b102b37f1a904d428",
+  "origin_main": "5aa5d0d67ddc948fbffb023b102b37f1a904d428",
+  "index_sha256": "da3a1ff657c9045b3253b8e333975ba7fc48b7c2b0aec5880140819b46b5a382",
+  "start_pack_bytes": 28445,
+  "authority": "Founder8DecGO through activeZYRA coordinator; DOC-ZYRA-0607; DR-ZYRA-466/468/471/462",
+  "line191": "QUESTION Q276; released; held candidate untouched",
+  "live": false,
+  "language_gates": "Released catalogs/scanners absent; before191 rule; no translations; fresh inventory handback191"
+}

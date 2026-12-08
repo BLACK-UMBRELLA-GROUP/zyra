@@ -1,0 +1,64 @@
+{
+  "run_id": 47987015356,
+  "head_sha": "31afe134626ee9752d14ac139fcf531ae2930967",
+  "job_id": 147210713941,
+  "job_name": "Full text audit (normal-430-1)",
+  "conclusion": "failure",
+  "job_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47987015356/job/147210713941",
+  "failure_at": "2026-12-08T04:37:45Z",
+  "test": "Compatibility Additional Guardian View must be current and attempt scoped",
+  "suite": "test/zyra_clearer_text_contrast_430_test.dart",
+  "fixture": "test/visual/line88_guardian_compatibility_test.dart:500",
+  "reason": "Audit scroll structural path at Stack[0] must retain widget type; expected ZyraOneJourneyInsidePage, actual ZyraFloatingSurface",
+  "stack": [
+    "test/visual/baseline_capture_support.dart:176 _AuditScrollBookmark.resolve",
+    "test/visual/baseline_capture_support.dart:913 BaselineHarness.withAuditViewport",
+    "test/support/zyra_clearer_text_corpus.dart:748 _measure",
+    "test/visual/line88_guardian_compatibility_test.dart:500 harness.flush after revoking Additional Guardian View and invoking retained row callback"
+  ],
+  "result": "79 pass, 1 failure; raster counters before/after report zero visual failures; process exit1 is fixture structural-bookmark assertion",
+  "artifact_url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47987015356/artifacts/16135162969",
+  "scope_assessment": "Observed fault is in whole-app audit viewport restoration during Guardian access revocation, outside the 26 question wording/remap fixture. The four named audit/fixture files have no diff from released baseline5aa5d0d6 to final31afe134. This alone does not establish inheritance; no matching baseline runtime comparison performed. Do not claim inherited or passing.",
+  "action": "Recorded actual failure for root handover and written refusal to repair unrelated whole-app audit in line197; gate unchanged; no retry/cancel/dispatch/repair",
+  "log_source": "GitHub fetch_workflow_job_logs plugin; gh --log-failed unavailable until whole workflow completes",
+  "observed": "2026-12-08T04:40:14.919897+00:00",
+  "additional_failed_job": {
+    "job_id": 147210714010,
+    "job_name": "Full text audit (large-430-1)",
+    "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47987015356/job/147210714010",
+    "result": "78 pass, 2 failures; process exit1",
+    "failed_tests": [
+      "Compatibility Additional Guardian View must be current and attempt scoped",
+      "Compatibility Reader CTA expires on plan, role, account and linked Seeker changes"
+    ],
+    "reason": "Both fail same audit viewport structural-bookmark assertion at Stack[0]: expected ZyraOneJourneyInsidePage, actual ZyraFloatingSurface; baseline_capture_support.dart:176/913, clearer_text_corpus.dart:748",
+    "inheritance": "Not established by baseline runtime comparison; no inheritance claim",
+    "source": "GitHub fetch_workflow_job_logs plugin"
+  },
+  "further_failed_jobs": [
+    {
+      "job_id": 147210714037,
+      "job_name": "Full text audit (normal-375-1)",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47987015356/job/147210714037",
+      "result": "78 pass, 2 failures; process exit1",
+      "failed_tests": [
+        "Compatibility Additional Guardian View must be current and attempt scoped",
+        "Compatibility Reader CTA expires on plan, role, account and linked Seeker changes"
+      ],
+      "reason": "Both same Stack[0] structural-bookmark assertion: expected ZyraOneJourneyInsidePage, actual ZyraFloatingSurface; line88_guardian_compatibility_test.dart:500/545",
+      "source": "GitHub fetch_workflow_job_logs plugin; exact finalhead31afe134"
+    },
+    {
+      "job_id": 147210714023,
+      "job_name": "Full text audit (large-375-1)",
+      "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47987015356/job/147210714023",
+      "result": "128 pass, 2 failures; process exit1",
+      "failed_tests": [
+        "Compatibility Additional Guardian View must be current and attempt scoped",
+        "Compatibility Reader CTA expires on plan, role, account and linked Seeker changes"
+      ],
+      "reason": "Both same Stack[0] structural-bookmark assertion: expected ZyraOneJourneyInsidePage, actual ZyraFloatingSurface; line88_guardian_compatibility_test.dart:500/545",
+      "source": "GitHub fetch_workflow_job_logs plugin; exact finalhead31afe134"
+    }
+  ]
+}

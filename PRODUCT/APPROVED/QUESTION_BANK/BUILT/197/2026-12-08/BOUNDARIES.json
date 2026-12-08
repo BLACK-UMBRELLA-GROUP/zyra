@@ -1,0 +1,22 @@
+{
+  "SOURCE/tooling/no_git_driver.mjs": {
+    "unchanged": true,
+    "sha256": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2"
+  },
+  "SOURCE/tooling/no_git.sb": {
+    "unchanged": true,
+    "sha256": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d"
+  },
+  "SOURCE/tooling/sdk_pins.json": {
+    "unchanged": true,
+    "sha256": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d"
+  },
+  "SOURCE/supabase/tests/zyra_onboarding_bank_suite.sql": {
+    "unchanged": true,
+    "sha256": "85ee561e80bd4fc265ce8a87a45cda64d79bf9a9d300c27d42ac25985243c002"
+  },
+  ".github/workflows/zyra-ci.yml": {
+    "unchanged": true,
+    "sha256": "46951f2d0f2ba355b3d97115f406748cce55a86cd4d38136c9c4fcc3ce42bec2"
+  }
+}

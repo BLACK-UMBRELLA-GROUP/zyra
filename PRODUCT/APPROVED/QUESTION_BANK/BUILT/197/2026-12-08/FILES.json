@@ -1,0 +1,27 @@
+{
+  "source_commit": "31afe134626ee9752d14ac139fcf531ae2930967",
+  "paths": [
+    "SOURCE/README.md",
+    "SOURCE/lib/data/chapter3_categories.dart",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+    "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart",
+    "SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart",
+    "SOURCE/lib/dev/zyra_request_account_session.dart",
+    "SOURCE/lib/services/zyra_onboarding_answers_service.dart",
+    "SOURCE/test/compatibility_stage1_applicability_test.dart",
+    "SOURCE/test/compatibility_stage1_validation_test.dart",
+    "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+    "SOURCE/test/visual/line92_preference_quick_check_test.dart",
+    "SOURCE/test/visual/line92_result_quick_check_test.dart",
+    "SOURCE/tools/compatibility_stage1/manifest.dart",
+    "SOURCE/lib/dev/zyra_existing_question_answer_move.dart",
+    "SOURCE/test/line197_answer_move_test.dart",
+    "SOURCE/test/line197_preview_checkpoint_test.dart",
+    "SOURCE/test/line197_question_bank_test.dart",
+    "SOURCE/test/visual/line197_question_wording_capture_test.dart",
+    "PRODUCT/APPROVED/QUESTION_BANK/DATA/existing_question_fixes.json",
+    "SOURCE/test/visual/line126_remaining_routes_test.dart"
+  ],
+  "live": false,
+  "migrations": []
+}

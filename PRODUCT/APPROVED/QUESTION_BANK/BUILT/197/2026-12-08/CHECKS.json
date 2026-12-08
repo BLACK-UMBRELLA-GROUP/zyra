@@ -1,0 +1,131 @@
+{
+  "at": "2026-12-08T04:52:40.099500+00:00",
+  "analyzer": {
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+    "result": "Analyzing SOURCE...                                             \nNo issues found! (ran in 21.7s)"
+  },
+  "focused": {
+    "command_prefix": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter json",
+    "files": [
+      "test/line197_answer_move_test.dart",
+      "test/line197_question_bank_test.dart",
+      "test/line197_preview_checkpoint_test.dart",
+      "test/onboarding_structure_test.dart",
+      "test/compatibility_stage1_manifest_test.dart",
+      "test/compatibility_stage1_validation_test.dart",
+      "test/compatibility_stage1_applicability_test.dart",
+      "test/compatibility_editors_test.dart",
+      "test/onboarding_checkpoint_persistence_test.dart",
+      "test/onboarding_compatibility_flow_test.dart",
+      "test/onboarding_progress_consistency_test.dart",
+      "test/line121_signup_account_session_test.dart",
+      "test/line139_profile_edit_session_test.dart",
+      "test/visual/line92_result_quick_check_test.dart",
+      "test/visual/line92_preference_quick_check_test.dart",
+      "test/zyra_rendered_text_audit_controls_test.dart"
+    ],
+    "passed": 854,
+    "failed": 0,
+    "skipped": 0,
+    "elapsed_ms": 56289,
+    "harness_events": 26,
+    "total_success_events": 880,
+    "files_count": 16
+  },
+  "captures": {
+    "tests": 9,
+    "passed": 9,
+    "screens": 145,
+    "strict_text_audits": 53,
+    "text_failures": 0,
+    "elapsed_ms": 51485,
+    "sizes": [
+      "430x932@3x",
+      "375x667@3x"
+    ],
+    "text_scales": [
+      1.0,
+      2.0
+    ],
+    "masters": "None perbrief; actual app captures only",
+    "visual_review": "Independent10PNG +root3PNG +captureowner3PNG; expectedscrollcrops paired with endshots; no persistentoverlapobserved"
+  },
+  "initial_corrections": [
+    "First analyzer5teststyleinfos; fixed imports/interpolation thenfinalclean",
+    "Initial focused3stale320expectations; replaced with bank-derivedcounterpartcounts; final854actualtests+26harnesseventsPASS",
+    "Capturefixture fixes only; final9PASS; no skip"
+  ],
+  "independent_review": "PASS beforecommit; hidden unrelatedlocalanswerloss fixed and tested; no final actionable finding",
+  "protected_driver": "SDK3.44.2 fivepins/nestedexecdenialPASS; driver/policy unchanged",
+  "public": {
+    "A": "pre/post source secret scans0",
+    "B": "No private material;76scannerhits reviewed: unchanged source code/syntheticdata and exact Founder-approved frozenproductwording. Refuse rewriting locked copy or unrelated source underthisline.",
+    "C": "none",
+    "D": "none;versionunchanged",
+    "E": "newprose neutral;exactlockedproductcopy retained",
+    "F": "SOURCE/README updated",
+    "evidence_scan": {
+      "text_files": 64,
+      "text_scan_exit": 0,
+      "binary_scanner_false_positives": {
+        "money": 3805,
+        "legal/company": 2,
+        "email": 2
+      },
+      "binary_review": "All145PNG signatures/dimensions/hashesverified and selectedmanualvisualreview; binaryregexhits are randombytes, not documentcontent. Refuse changing PNGs or scanner in this task."
+    },
+    "metadata_text_files_scanned": 72,
+    "metadata_text_hits": 0,
+    "shared_document_hits": 17,
+    "shared_document_review": "Historicalsourcebodyreferences; ownedqueue/status/appcellsaddnone. Refuse rewriting unrelatedsharedbody/historyorcommittingotherworkingedits. Mapregenerated,43unrelatedauthoritywarningsretained."
+  },
+  "language": "191notBUILT; before191exception; no releasedcatalog/scannertests; freshinventory handback",
+  "live": false,
+  "hosted": {
+    "head": "31afe134626ee9752d14ac139fcf531ae2930967",
+    "run_id": 47987015356,
+    "required": [
+      {
+        "name": "Select Flutter tests",
+        "databaseId": 147210713678,
+        "status": "completed",
+        "conclusion": "success",
+        "startedAt": "2026-12-08T04:32:05Z",
+        "completedAt": "2026-12-08T04:32:48Z",
+        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47987015356/job/147210713678"
+      },
+      {
+        "name": "Flutter checks (shard 0)",
+        "databaseId": 147211031662,
+        "status": "completed",
+        "conclusion": "success",
+        "startedAt": "2026-12-08T04:32:50Z",
+        "completedAt": "2026-12-08T04:49:30Z",
+        "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47987015356/job/147211031662"
+      }
+    ],
+    "scope": "137selectedtestfiles; runnerreports1143passed/249existing-skipped/0failed; no newskip or CIgatechange",
+    "separate_audits": "14pass/4fail/1running atrequiredcompletion; failuresinspected; no fullauditpassclaimed"
+  },
+  "refusals": [
+    "Inherited built_brief_check warning: line73 TEST_CLEANUP_BRIEF_2026-11-02.md (built4Nov; file10Nov). Unchanged by197; refuse rewriting this historical BUILT brief or holding this scoped word fix for unrelated metadata.",
+    "No ordinary server saved-answer conversion, live connection, migration, SQL fixture edit, native build or phone action; servercatchuprow3 staysOPEN.",
+    "Do not repair unrelated Guardian View audit bookmark/retainedcallback fixture in197 or reinterpretnonblockingreport as a passing full-app gate. Currentlinefocusedtextproof is53audits; separateauditfixtureowner receivesrecordedfinding."
+  ],
+  "followup": {
+    "file": "test/visual/line126_remaining_routes_test.dart",
+    "filter": "retired quick check uses Partner preferences",
+    "passed": 2,
+    "harness_events": 3,
+    "failed": 0,
+    "elapsed_ms": 11533,
+    "change": "Two further fixed320testexpectations nowderivecurrentcounterpartbank; no appcodechange"
+  },
+  "total_actual_focused_tests": 856,
+  "source_commits": {
+    "feature": "15a82f9b9329062bf9b7eb66e9f15c686407bf2f",
+    "test_followup": "31afe134626ee9752d14ac139fcf531ae2930967"
+  },
+  "initial_local_evidence_at": "2026-12-08T04:24:36.098884+00:00",
+  "nonblocking_audit": "Foursettings failed on Guardian View/Reader CTA viewport bookmark/widget structural assertions; no rasterfailuresininspectedlogs. Fixturefilesunchanged; baseline runtime inheritanceunproven. HOSTED_AUDIT_FINDING.json; writtenrefusal to repairunrelatedfixture in197."
+}

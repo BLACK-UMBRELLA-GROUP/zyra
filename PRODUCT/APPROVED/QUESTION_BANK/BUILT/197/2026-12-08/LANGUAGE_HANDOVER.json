@@ -1,0 +1,44 @@
+{
+  "standing_rule": "DR-ZYRA-462 before191; no translations here; fresh191inventory required",
+  "source_commit": "31afe134626ee9752d14ac139fcf531ae2930967",
+  "frozen_data_sha256": "197311feba2c0e256754c9dce817ef30f09f1620db62572502859ef4cd62c35e",
+  "question_ids": [
+    "ch3_q16",
+    "ch3_q30",
+    "ch3_q43",
+    "ch3_q48",
+    "ch3_q73",
+    "ch3_q84",
+    "ch3_q90",
+    "ch3_q47",
+    "ch3_q1",
+    "ch3_q26",
+    "ch3_q3",
+    "ch3_q28",
+    "ch3_q52",
+    "ch3_q53",
+    "ch3_q54",
+    "ch3_q46",
+    "ch3_q55",
+    "ch3_q35",
+    "ch3_q37",
+    "ch3_q64",
+    "ch3_q70",
+    "ch3_q75",
+    "ch3_q63",
+    "ch3_q61",
+    "ch3_q6",
+    "ch3_q38"
+  ],
+  "word_sources": [
+    "SOURCE/lib/data/chapter3_categories.dart",
+    "SOURCE/tools/compatibility_stage1/manifest.dart"
+  ],
+  "language_gates": "Released catalogs/keyhelpers/tests absent. No installed check skipped or failure suppressed. 191held untouched. Futurecatalog/samekeys/literal gates must use current source.",
+  "reconcile_before_applying_held191": [
+    "Use current released source31afe134 as base; never overwrite197local snapshotrevision/factory/repository/opaque-retention changes with held191olderfiles.",
+    "Fresh inventory must remove stale question meanings and include all26currentprompts/options, including brothers-onlyq26choice and q38removal.",
+    "When restoring fixed-number-copy helper, q35span is2\u20135Juz. Do not change identicalwords belonging to differentquestions (JourneyBio children, q24, locationAnywhere, Essentialstagewords).",
+    "No translations were createdorchangedby197; both24-catalogsame-key anduntranslated-literal gates runfromcurrentSource when191isavailable."
+  ]
+}

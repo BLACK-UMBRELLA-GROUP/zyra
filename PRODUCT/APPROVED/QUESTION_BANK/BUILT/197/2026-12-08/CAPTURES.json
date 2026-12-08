@@ -1,0 +1,1474 @@
+{
+  "test_file": "test/visual/line197_question_wording_capture_test.dart",
+  "command": "node tooling/no_git_driver.mjs flutter test --no-pub --dart-define=ZYRA_LINE197_CAPTURE=true test/visual/line197_question_wording_capture_test.dart --reporter json",
+  "tests": [
+    {
+      "name": "line197 normal preview entry saves new partner wording",
+      "result": "success"
+    },
+    {
+      "name": "line197 all 26 answer editors at 430x932_1.0",
+      "result": "success"
+    },
+    {
+      "name": "line197 partner editors at 430x932_1.0",
+      "result": "success"
+    },
+    {
+      "name": "line197 all 26 answer editors at 430x932_2.0",
+      "result": "success"
+    },
+    {
+      "name": "line197 partner editors at 430x932_2.0",
+      "result": "success"
+    },
+    {
+      "name": "line197 all 26 answer editors at 375x667_1.0",
+      "result": "success"
+    },
+    {
+      "name": "line197 partner editors at 375x667_1.0",
+      "result": "success"
+    },
+    {
+      "name": "line197 all 26 answer editors at 375x667_2.0",
+      "result": "success"
+    },
+    {
+      "name": "line197 partner editors at 375x667_2.0",
+      "result": "success"
+    }
+  ],
+  "elapsed_ms": 51485,
+  "screens": [
+    {
+      "path": "build/line197/screens/ch3_q16_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "0d56cb7b934fea927449308d0c996d936c539f540ca056fcb509c511c88edb6e"
+    },
+    {
+      "path": "build/line197/screens/ch3_q16_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "1a9a583bc496ee9560781e0b9bc5911bf42f4f20e47ed1bd9be514a4dcb2d92d"
+    },
+    {
+      "path": "build/line197/screens/ch3_q16_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "e185cf0aa1fd3f2f5b8fd38de10a4d92c43a84887d55ea79e8fea8810dab906e"
+    },
+    {
+      "path": "build/line197/screens/ch3_q16_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "2f43409bd9cc63fc386b60d11202daa291f371ca724473e9a9b21e0d24d09557"
+    },
+    {
+      "path": "build/line197/screens/ch3_q1_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "1f811fbc0b32ece3794ec4b1aad515ba3471b826dffa3dddcaf9050a7d23e9f6"
+    },
+    {
+      "path": "build/line197/screens/ch3_q1_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "b0f2db7252a9dd5f65fa82dc01ec704a2de60a5e7678eaffee73c79ec4154a83"
+    },
+    {
+      "path": "build/line197/screens/ch3_q1_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "2a28d88b156b81736ce1d2081b6ef5799cc6499f4f55fb3844b5774056b0e287"
+    },
+    {
+      "path": "build/line197/screens/ch3_q1_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "99c654f03772ecba939a60ea330529301571e3a4352bd8181878a063c7da46be"
+    },
+    {
+      "path": "build/line197/screens/ch3_q26_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "d2515c38a502ef7cff273fe4cf7bf4780f3bd38588cf5e9fc9561b5215f5e931"
+    },
+    {
+      "path": "build/line197/screens/ch3_q26_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "d1da7f5ff4eebfd5eedbc50d3a68dc5e7b62ea958dcf60f582f280170bca6629"
+    },
+    {
+      "path": "build/line197/screens/ch3_q26_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "61e08d1f6ce6c4a5e5f28f189c4d59963c67f2c3871a1b0c877df3cc4ec8af46"
+    },
+    {
+      "path": "build/line197/screens/ch3_q26_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "73f36ae0c5e43d5cc2d3da5be24c7dfa50c73b1523f2ddb41a04b9727d4293b8"
+    },
+    {
+      "path": "build/line197/screens/ch3_q28_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "c461ea91ee476299f3704fb177594213ef83a7e63f9a08dfe19a9e8d8311d18f"
+    },
+    {
+      "path": "build/line197/screens/ch3_q28_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "d9f37193a55f84c4a1042816ee83015d8e832d148b3881ba04b5a517d7a605a4"
+    },
+    {
+      "path": "build/line197/screens/ch3_q28_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "76369448365fe3f53f602cab0f31f8fa93480e7487d249b3650040db4b8b1b76"
+    },
+    {
+      "path": "build/line197/screens/ch3_q28_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "174b4e4481b3737676b396cc9e9b0dff1174f738f29624a33710172652775deb"
+    },
+    {
+      "path": "build/line197/screens/ch3_q30_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "e0d111c7fd19b32efc10a26723ebbf09b00e7ac23323ec121693edc2479a5eb0"
+    },
+    {
+      "path": "build/line197/screens/ch3_q30_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "6333b696855798b1482d77229199dfc498afc425a4ec02201c0e9f4dcf4f8a0d"
+    },
+    {
+      "path": "build/line197/screens/ch3_q30_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "585db85b90dd6285d8730ee91dba36e5c83f11db576e6ac4d7c4a36f2f34b364"
+    },
+    {
+      "path": "build/line197/screens/ch3_q30_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "d7dfcb2befdf6f3ead55999eb2af0a278dd3d3dc7b303b4f18043fd2f81c6a9c"
+    },
+    {
+      "path": "build/line197/screens/ch3_q35_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "5290a3c80b66ec71f3f76bae726275c276b2083c74648e84bf2ac7f495f820d4"
+    },
+    {
+      "path": "build/line197/screens/ch3_q35_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "afbb921a3f29eef20e9e90fa224cc82248dc5969e3b9179b68f2f0cee1bf8b8a"
+    },
+    {
+      "path": "build/line197/screens/ch3_q35_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "c69ecd8e23083c4498296dc87325a7d20d6e4a5f735923bef20bdf8d5443b135"
+    },
+    {
+      "path": "build/line197/screens/ch3_q35_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "e73d59bf382f23a5f109bfff4517a7f1bbc3002a7e9cda990043b733762d885b"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "84e7ab032b85d8bf8fc37e259b58f4af1bab2477f8d3b1c1b259e6967825981b"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "b8364a56af93b773a41f00fb66d7b754e35276fd97cc2747a260d5eb08409efd"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "808e7854b03cffd8935825257d0985bcc20d38475cc01949ceb79c719eccb8c6"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "3e448e91c15ae3b6fd2654a8e884d8d39d226763e0e041fc8949787cc7146d58"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_end_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "73a890993e428dbb0a90fa3b5d476bb551f4db6e2d47dced7df0aa97add8e369"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_end_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "f04ff07bf7f2e536d35217fdae87c2c46f88762475e8d95ebdb5b7b2fab0a971"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_end_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "808e7854b03cffd8935825257d0985bcc20d38475cc01949ceb79c719eccb8c6"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_end_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "a3d0e87db8dc9157404a14e1073a85f9135931d13b81c2ed0de927f69bf9a8c2"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_selected_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "39761a549adba3128d4e1f291fb07ef3c146b46305d521c8a45bfe684084d1f7"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_selected_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "d4f95eb626514dc48b23bf5d67966a25ad23d912246456958d2703df9d466610"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_selected_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "d649f9428b8be7ad122bc4216c4112ee0859602ceebaac7c79cf56aac88edeff"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_answer_selected_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "cca519c36eda3b3cdcd02f301c5de7480914dd7b3e260347f169e697bd0cdcc4"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_partner_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "c25fffa6e64165e22ccbbda5d4619f084a89760ea5073f395708403bb778bc78"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_partner_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "3d12bb0f710dc1b1df1ce5f41a479b4a76ec68f7be2c6320e2667b4ee7337227"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_partner_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "cdeba903aa6e4e78643027e79fd1b156e018782e8a928faa853271ef5eb5d076"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_partner_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "75e652bf5b2611858e371443ebd6b4e14e355638bdd8982259f1ba8ca5d13b45"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_partner_end_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "12ef3fa05955cdf1c2be9be0e06be34662913bc8988d29e1beaba65908e7e96b"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_partner_end_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "86d376426386ce398b1286bc24b27d8996181fedab531c975a479b7b3afded7f"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_partner_end_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "3ddfb7aed63f5eaef65b5f6120ca21d3bbd9eb2edb3aeb1aa20f3965334fcd3f"
+    },
+    {
+      "path": "build/line197/screens/ch3_q37_partner_end_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "471df2bb94ee5fd99fcbad96a913062a3b62d5cfcd1e266713f5965e15882b7f"
+    },
+    {
+      "path": "build/line197/screens/ch3_q38_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "5068e78a43a87ca514e2396df2bdc43812c772a0d217bc6518b7e016eb184551"
+    },
+    {
+      "path": "build/line197/screens/ch3_q38_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "4201ba436016d12654b32c24848b99655c801b514291db8175380ba4da5a82a0"
+    },
+    {
+      "path": "build/line197/screens/ch3_q38_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "fa631e5aa818faedbc4d9d65c69941f4f02c19a1c1b2029d515b64e68a36d063"
+    },
+    {
+      "path": "build/line197/screens/ch3_q38_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "602bfbe4dc4884d67e4521cdfa24dcfc7008d09fe8b09127845b876deef4134d"
+    },
+    {
+      "path": "build/line197/screens/ch3_q3_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "7916de830981caabc1a3e2b1b1d4302c680e6cc62f493ca81e427b21b4d242d9"
+    },
+    {
+      "path": "build/line197/screens/ch3_q3_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "0b7190ddc109f7dc449bab6ec83902b457aadd12202b90c4ad57d07fbd0ac8e6"
+    },
+    {
+      "path": "build/line197/screens/ch3_q3_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "33aac4c3c962bbd693c4af70ede450b89f9e5be24b53194ba78ba9d1f2a81f69"
+    },
+    {
+      "path": "build/line197/screens/ch3_q3_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "3c66f85b895e37ab583c08022689916aecd024085a0b79f2d96733fbfb9c72f9"
+    },
+    {
+      "path": "build/line197/screens/ch3_q43_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "52b178c74a4008b15b3671b4540eb928394a7744c93a90fdbe1b7e12a6ef2956"
+    },
+    {
+      "path": "build/line197/screens/ch3_q43_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "a058d2f5ceac1a61288ce493333fb77531dfc2d13cfe3a07722998544501506b"
+    },
+    {
+      "path": "build/line197/screens/ch3_q43_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "3af652c067de309d2b107e4a9b04b30b563bf7210a5b82685ac546df1fe87276"
+    },
+    {
+      "path": "build/line197/screens/ch3_q43_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "53788ff86cae00f3e6e4feaa07659d116976750cb49c6d9170a1986022682ef7"
+    },
+    {
+      "path": "build/line197/screens/ch3_q46_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "6edff5649204023ee65bf44d2dd3aaff97b7264c834cdd930ca2635ae95edb15"
+    },
+    {
+      "path": "build/line197/screens/ch3_q46_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "6c9a2706ca21e73c4fd57c412491609d871e0dea5834f2756eec1e5b1acf0789"
+    },
+    {
+      "path": "build/line197/screens/ch3_q46_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "b4e19d4a1e4a6e504a673dc18e808236d069ecb4960e00320a2a525bc0b2c068"
+    },
+    {
+      "path": "build/line197/screens/ch3_q46_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "e3a09e25a8895541d57fba07276c002776c661dad73485df27f0a911264207ee"
+    },
+    {
+      "path": "build/line197/screens/ch3_q47_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "a198fdad59ee052599e8f0daa2141e8f5116945646a9b8b63b618ddccca60fcf"
+    },
+    {
+      "path": "build/line197/screens/ch3_q47_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "968162e117e2355629ef0697cfaf7a24c0dfd1c7729ea3790795fa0950860020"
+    },
+    {
+      "path": "build/line197/screens/ch3_q47_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "b2df699b2e3c8eeef73e902e0450b0de9ccce986066e4ef9597a912e89570d6d"
+    },
+    {
+      "path": "build/line197/screens/ch3_q47_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "8a0d59646efe9cf286679974180c1b3402081683c91c92517c62de3f272cbed2"
+    },
+    {
+      "path": "build/line197/screens/ch3_q48_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "d4bae181dc462fd60bfec70af265bdb8c644c11c97cf68be16139717bd8283af"
+    },
+    {
+      "path": "build/line197/screens/ch3_q48_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "4cb9a6f9fecd55557e2c18e04baf897893f1c07b815c3ecdfb2def055f5f148d"
+    },
+    {
+      "path": "build/line197/screens/ch3_q48_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "1f4b185bf1413dba405fece32ceb69709a673e5d044a4142ecf73fd84c5e06bc"
+    },
+    {
+      "path": "build/line197/screens/ch3_q48_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "b55d13154a3d488be22d545004a594c8a25e3040742ffb3bf81c21c97981ca8c"
+    },
+    {
+      "path": "build/line197/screens/ch3_q52_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "aaedc04590dc1ca062622898beec1ebee4d5ed3ee0047616275d8da79323c4d9"
+    },
+    {
+      "path": "build/line197/screens/ch3_q52_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "4e8c65831f71deca87c980c405e8e3c3d8928b129f7ad58653ee94ca8367a1ce"
+    },
+    {
+      "path": "build/line197/screens/ch3_q52_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "1d20d542aa364d21f7248bbd8d045352dc5c2e8343f927e5af5493321d768fa3"
+    },
+    {
+      "path": "build/line197/screens/ch3_q52_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "0575be169cc967ea15d0420f5ac635740a042ac473ff4a09ddbb9d547b754bbb"
+    },
+    {
+      "path": "build/line197/screens/ch3_q53_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "acefa77b0d0ec0b257ad57132c17f78e5a723f3f73f6f28dbad48a7cf7694927"
+    },
+    {
+      "path": "build/line197/screens/ch3_q53_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "0fc9986502f92804cb4441709c9b0d80d4606d0950aca16cd9aacfc3d74f3f56"
+    },
+    {
+      "path": "build/line197/screens/ch3_q53_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "014193b3bd9cec827e9be12e1b39ffb05011a586633b3e4a485ff22cad02c0cc"
+    },
+    {
+      "path": "build/line197/screens/ch3_q53_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "9a7e963e06939afff0eb6a4839c4d4ecd6f3c219de8befe5f1d42734e9b83fb5"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "5d0eb10641b111fbef3d14f771a4676c22f64761c714e0154df303ef5be768b3"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "1ad5e6de3ea74ae1225e77e7e72385303f4cd7b2c81ff4090dc55db8017e634e"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "54766bce24de553ca88eeae91ecf5e262a3a1d99565dfce1c5a87d38197e8c1f"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "f81fce0fe3649d202f427813e4f3d557f1a3ee45fb06ac516e463b7c4c1d701f"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_answer_end_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "5d0eb10641b111fbef3d14f771a4676c22f64761c714e0154df303ef5be768b3"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_answer_end_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "1ad5e6de3ea74ae1225e77e7e72385303f4cd7b2c81ff4090dc55db8017e634e"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_answer_end_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "54766bce24de553ca88eeae91ecf5e262a3a1d99565dfce1c5a87d38197e8c1f"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_answer_end_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "f81fce0fe3649d202f427813e4f3d557f1a3ee45fb06ac516e463b7c4c1d701f"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_partner_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "97271863970b5b9623eab1330b70f91f8b281db8faa71a091582402120b52714"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_partner_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "a8c1965a9e60c2973c0700beb7ffd6a32fc2662635efc866ce1c769d76ee4218"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_partner_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "5bb29d3cde58379d328ad1d42ea4eab74f1873341f1b6b3e14311f89d3aa1ab9"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_partner_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "92cd5d459bb2b3df76dccbc1ee397b94514d1287eb21451d40bdea7f0a41f405"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_partner_end_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "9a2d786dd77916a7d8f7cf87608784cca529a7729af05d9c468c7a99159d2735"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_partner_end_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "b3492e78ad488845096eac29d9b4961cdc059b76bb04d2516403dd1cc7dfda48"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_partner_end_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "5bb29d3cde58379d328ad1d42ea4eab74f1873341f1b6b3e14311f89d3aa1ab9"
+    },
+    {
+      "path": "build/line197/screens/ch3_q54_partner_end_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "92cd5d459bb2b3df76dccbc1ee397b94514d1287eb21451d40bdea7f0a41f405"
+    },
+    {
+      "path": "build/line197/screens/ch3_q55_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "262268cc0d02956bd5af8f387bd61a357450580d6fe402bdc7e9554e8c2f2018"
+    },
+    {
+      "path": "build/line197/screens/ch3_q55_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "fe24e3a0e5a20c2b1531682e4a91f1a6d81603faa93d34d235d8c22cfe31a71b"
+    },
+    {
+      "path": "build/line197/screens/ch3_q55_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "2394f7204f7ebcec85b79839a63b08d5cdd2655f04b3fa03f81ad80974e6215a"
+    },
+    {
+      "path": "build/line197/screens/ch3_q55_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "5a62710e7567a8d759317a3515714f41f4c2d9e74c9e7f55b74a6c51978b8e13"
+    },
+    {
+      "path": "build/line197/screens/ch3_q61_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "9c5a6a12e7a6b9dde7c082b3d552557baccfb373cd7c0ce4058e6fb2985798e7"
+    },
+    {
+      "path": "build/line197/screens/ch3_q61_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "bdb4cd148e087e5bf91ed21754879bea714a00ce3adf6dc86c8180f4f93b4671"
+    },
+    {
+      "path": "build/line197/screens/ch3_q61_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "13e03a042a1b6dd3818eb10e73e4ad25dfd86ddbe05ed2c24af3ac59b228adfd"
+    },
+    {
+      "path": "build/line197/screens/ch3_q61_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "44ea29d3a526c76629ccd8e6c203b8664111906db03bac4d730dcdfcd0699224"
+    },
+    {
+      "path": "build/line197/screens/ch3_q63_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "86b577fc363582ad11e68d9d03f435e3a78f464d5c1f2c4780584cbd863cce6e"
+    },
+    {
+      "path": "build/line197/screens/ch3_q63_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "242c79cdfd9f3d386889b79819b4450c1ba0708b3f666c3b469a42a544f15ae9"
+    },
+    {
+      "path": "build/line197/screens/ch3_q63_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "23e441ba50cd2b5e439c5e5eed55eceda442a382fbf61455471398f813ec746d"
+    },
+    {
+      "path": "build/line197/screens/ch3_q63_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "8289500f5b6bdc1d276ada855c5c98bb6a19a1979fb29c5ae94cbaf8b51c4102"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "3e70ecae5eab00abe9b213d11a99e461ddc9b27173ece54e3f32cddcd3ad5241"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "c8d21b85c7624a4d7e8ff2242e19789c314ff5b05b89ad23cd5d3d62e5e7a8df"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "84ae3d57184f8975d9ba27f1e65962d52bc2e5619b0e187e3bb708b1aea01ba4"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "fb166e9ae8806b59de1e082cc04beca2c6dfeb5ae8212368ab9d3f2344592752"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_answer_end_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "3e70ecae5eab00abe9b213d11a99e461ddc9b27173ece54e3f32cddcd3ad5241"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_answer_end_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "c3c4177cb8cb0d9a95bf0c3d35bad9f303bb8d557e1c49ae901077325b468f40"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_answer_end_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "84ae3d57184f8975d9ba27f1e65962d52bc2e5619b0e187e3bb708b1aea01ba4"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_answer_end_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "fb166e9ae8806b59de1e082cc04beca2c6dfeb5ae8212368ab9d3f2344592752"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_partner_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "dda0fc5ac4f6e3194e8d0a4897031424563b964f56c7cdd23b8e152eaaf2931e"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_partner_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "31ab575ed2ff963e5ed0f1ec935692b14f44eeadf299298bbd796439042ce768"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_partner_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "82790aa761975fa4c4854049259882a581fc6df67cc3691636d4715fa2bb8274"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_partner_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "1208d93bbbb1921d36dff4fcdcf715d37d1021e59968e7e7ce96dd9071a70802"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_partner_end_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "89396a89dc85157f1417c355cf4c2639a3940fcea7b71a79a9090e422d71871e"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_partner_end_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "93c45c83c32831d64f43d3c7ec8c70de340681a503cb3ac94805de28c5e51a04"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_partner_end_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "82790aa761975fa4c4854049259882a581fc6df67cc3691636d4715fa2bb8274"
+    },
+    {
+      "path": "build/line197/screens/ch3_q64_partner_end_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "de9d1ee2c4e2cdb420fbcc3122bcd217d98c8b07d7abe03336c5a017f7291c9c"
+    },
+    {
+      "path": "build/line197/screens/ch3_q6_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "87e68a1220d49189d61bff9e4ecdb040b82ff1f4d613e25faa16ce093464fe3b"
+    },
+    {
+      "path": "build/line197/screens/ch3_q6_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "2504042489b4f6969e854c583a4874609be1df01f8e8fca5f00e9854bbf50d2e"
+    },
+    {
+      "path": "build/line197/screens/ch3_q6_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "5c061e1909f8b2fbd7866e3b9fd7e63795bb0fc6a7b5a0e6d2e38fdf87d516fc"
+    },
+    {
+      "path": "build/line197/screens/ch3_q6_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "8cda3bada6d44b266f193ae2595daae7ea0d796872c0a038447511b8863c5c6b"
+    },
+    {
+      "path": "build/line197/screens/ch3_q70_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "2525b25a1a02753e080dac81a9460018be8a291939d6498cb87ed4b43fe81cf7"
+    },
+    {
+      "path": "build/line197/screens/ch3_q70_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "151f358bed13cc5b3a25fee446bfb3e83d7d8afca6322e1e928d83db912b1d3c"
+    },
+    {
+      "path": "build/line197/screens/ch3_q70_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "bb6fd39c6f6a2a5906100b34fed7a3f29c3419a281f849651a66f4f60c51e0ef"
+    },
+    {
+      "path": "build/line197/screens/ch3_q70_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "d8599dba03538a89d894ac4faa81995a39a7962822b283c06a4df7a2603b1fe8"
+    },
+    {
+      "path": "build/line197/screens/ch3_q73_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "e6302f82b6e5b8aa257b17c05a8f95bde7a9181ddeb2328f065bf9e5ab3a7ffd"
+    },
+    {
+      "path": "build/line197/screens/ch3_q73_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "763a2bd2c772f318f798abf9ae78e77e33727d756020b4ed7cc8efd6072ce9a2"
+    },
+    {
+      "path": "build/line197/screens/ch3_q73_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "a7fee1521ea025c53cf332039df0aae2c86b45ce5b94ba504454fa9542fa8ccd"
+    },
+    {
+      "path": "build/line197/screens/ch3_q73_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "c4da9af3452f7fe4f27ef01ce8f18da053734c693a6fbe86064a0471ab2ea990"
+    },
+    {
+      "path": "build/line197/screens/ch3_q75_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "83905db22bb58c3fd07f73321c36931e082f511c4f16c56935286c21996f7fb0"
+    },
+    {
+      "path": "build/line197/screens/ch3_q75_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "c429dc8167599a7397122b940060764e687bda685b16edb8225fb55de7c39e24"
+    },
+    {
+      "path": "build/line197/screens/ch3_q75_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "3094c411cadf33c32b4070588821676ae86c9003180c28b5712334e13421cdff"
+    },
+    {
+      "path": "build/line197/screens/ch3_q75_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "ea08bbeddbe06bf2780f545c22d2793e0dcc7846835f1580025fcf788d9e0101"
+    },
+    {
+      "path": "build/line197/screens/ch3_q84_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "fbc6737c9dde9ef47f24c35b14101cb79377e0a2623b89d78ffa75812ad330d6"
+    },
+    {
+      "path": "build/line197/screens/ch3_q84_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "ad652a0275593cec63369a9a904a28278d84959019f81ee2524878f573823a67"
+    },
+    {
+      "path": "build/line197/screens/ch3_q84_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "07ca58e992d14c47bef53dc50b155e98225535cc46631cc5e3239a6f9d48291a"
+    },
+    {
+      "path": "build/line197/screens/ch3_q84_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "51930415009a4fd201285df79f22addb5872d35b79a80dafb5a97d4bf2e75b67"
+    },
+    {
+      "path": "build/line197/screens/ch3_q90_answer_375x667_1.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "33974ca0ba26b64769ed295a35e2f80eb1db731200611015af7783bf3a2d85af"
+    },
+    {
+      "path": "build/line197/screens/ch3_q90_answer_375x667_2.0.png",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "sha256": "6cb52c5fafdafe303d529489ff80e5de48912ec9050316c01bde6506a0ad5258"
+    },
+    {
+      "path": "build/line197/screens/ch3_q90_answer_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "26e604dc3562b335d7090c7c54555c1dc42be1cf2dd725793ef3b4f57ee22fab"
+    },
+    {
+      "path": "build/line197/screens/ch3_q90_answer_430x932_2.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "8f4f678f238e76ee91429c82d030e7461305511c9ce216d36015436350df2ed0"
+    },
+    {
+      "path": "build/line197/screens/normal_entry_q54_partner_430x932_1.0.png",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "sha256": "792f1db54d579af6e95b03395eccb96807479f98b92eb775331cba8de5702e7e"
+    }
+  ],
+  "audits": [
+    {
+      "path": "build/line197/audit/ch3_q37_answer_375x667_1.0.json",
+      "runs": 10,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_375x667_2.0.json",
+      "runs": 9,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_430x932_1.0.json",
+      "runs": 12,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_430x932_2.0.json",
+      "runs": 12,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_end_375x667_1.0.json",
+      "runs": 10,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_end_375x667_2.0.json",
+      "runs": 9,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_end_430x932_1.0.json",
+      "runs": 12,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_end_430x932_2.0.json",
+      "runs": 12,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_selected_375x667_1.0.json",
+      "runs": 10,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_selected_375x667_2.0.json",
+      "runs": 9,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_selected_430x932_1.0.json",
+      "runs": 12,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_answer_selected_430x932_2.0.json",
+      "runs": 12,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_partner_375x667_1.0.json",
+      "runs": 16,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_partner_375x667_2.0.json",
+      "runs": 12,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_partner_430x932_1.0.json",
+      "runs": 23,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_partner_430x932_2.0.json",
+      "runs": 20,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_partner_end_375x667_1.0.json",
+      "runs": 17,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_partner_end_375x667_2.0.json",
+      "runs": 14,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_partner_end_430x932_1.0.json",
+      "runs": 25,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q37_partner_end_430x932_2.0.json",
+      "runs": 22,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_answer_375x667_1.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_answer_375x667_2.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_answer_430x932_1.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_answer_430x932_2.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_answer_end_375x667_1.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_answer_end_375x667_2.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_answer_end_430x932_1.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_answer_end_430x932_2.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_partner_375x667_1.0.json",
+      "runs": 16,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_partner_375x667_2.0.json",
+      "runs": 11,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_partner_430x932_1.0.json",
+      "runs": 19,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_partner_430x932_2.0.json",
+      "runs": 19,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_partner_end_375x667_1.0.json",
+      "runs": 17,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_partner_end_375x667_2.0.json",
+      "runs": 14,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_partner_end_430x932_1.0.json",
+      "runs": 19,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q54_partner_end_430x932_2.0.json",
+      "runs": 19,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_answer_375x667_1.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_answer_375x667_2.0.json",
+      "runs": 6,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_answer_430x932_1.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_answer_430x932_2.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_answer_end_375x667_1.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_answer_end_375x667_2.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_answer_end_430x932_1.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_answer_end_430x932_2.0.json",
+      "runs": 7,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_partner_375x667_1.0.json",
+      "runs": 15,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_partner_375x667_2.0.json",
+      "runs": 8,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_partner_430x932_1.0.json",
+      "runs": 19,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_partner_430x932_2.0.json",
+      "runs": 16,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_partner_end_375x667_1.0.json",
+      "runs": 18,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_partner_end_375x667_2.0.json",
+      "runs": 14,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_partner_end_430x932_1.0.json",
+      "runs": 19,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/ch3_q64_partner_end_430x932_2.0.json",
+      "runs": 19,
+      "failures": 0
+    },
+    {
+      "path": "build/line197/audit/normal_entry_q54_partner_430x932_1.0.json",
+      "runs": 19,
+      "failures": 0
+    }
+  ],
+  "scope": "26 actual retained own-answer editors across430x932and375x667at1.0and2.0; selectedq37Mondays+Thursdays; q37/q54/q64partnerpages; normalFounderpreviewProfile->Editprofile->Partnerpreferencesexplicitalloptionssaveandreopen",
+  "limitations": "No mastersforthisFounder-namedwordingtask; no nativeorphoneproof. Actualscrollableviewportcapturesincludingendcrops, notfull-scroll composites. Strict rasteraudits selectedlongest/pickallpages; everyownoption separatelyrevealed, hit-testable and untruncated. Existingfooterfadeisretained."
+}
