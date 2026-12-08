@@ -77,7 +77,7 @@
   "hosted": {
     "held_source": "UNRUN/unpublished; never infer from releasedbaseline",
     "released_baseline": "2a17b4f7 run47924075986 selector+3required Fluttershards PASS; five separate whole-app audit jobs red/nonblocking recorded with refusal inCI_EVIDENCE.json",
-    "new_evidence_commit": "pending; required hosted check recorded afterpublication if triggered"
+    "new_evidence_commit": "Evidence only; releasedSource andCI unchanged from verified2a17b4f7. Newmetadata workflow status separate from heldsource proof."
   },
   "release": "SOURCE/.github clean; original indexentrymapping exact; baseline analyzer0 and{'success': 216} focused. Two externally changed shared registers retained; only191status/date +oneQ276append owned and excluded from evidencecommit.",
   "resume": [
@@ -88,5 +88,5 @@
     "Native-speaker AR/UR review beforelive and actualdevice/model lifecycle later190; Android195/servercatchup not implemented bythisowner."
   ],
   "findings": "OA-ZYRA-412/Q276; refusal to repair inherited unrelated whole-app audits in191; no laterline dispatched",
-  "commit": "pending evidence-only commit and A-F checks"
+  "commit": "0a17c0aa018916e6a715d8f436720b37c4f296d3; evidence only; final metadata record follows"
 }

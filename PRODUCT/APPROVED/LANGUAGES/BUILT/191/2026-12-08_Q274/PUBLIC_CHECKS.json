@@ -1,5 +1,11 @@
 {
-  "A": "Finalscopedgitleaks0; exactoutgoing scan pending; default rules unchanged",
+  "A": {
+    "outgoing_command": "gitleaks detect --source . --log-opts=\"origin/main..HEAD\" --redact",
+    "exit": 0,
+    "findings": 0,
+    "default_rules_unchanged": true,
+    "scope": "Owned evidence only; repeat exact outgoing before push"
+  },
   "B": "EvidenceJSON/PNG/text only; no compiled products/source copies/private business documents; existing public Founderdefine redacted from nativeargv",
   "C": "none; no ROADMAP row completed",
   "D": "none; version1.0.0+5 unchanged",

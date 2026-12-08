@@ -32,5 +32,5 @@
   "hosted_released_baseline": "CI_EVIDENCE.json; selector+3requiredshardsPASS; separateaudits raw failures retained",
   "source_publication": "NONE",
   "later_dispatch": "NONE;191only",
-  "commit": "pending evidenceonly"
+  "commit": "0a17c0aa018916e6a715d8f436720b37c4f296d3; evidence only; final metadata record follows"
 }
