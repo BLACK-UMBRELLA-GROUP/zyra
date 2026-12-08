@@ -31,6 +31,7 @@ import 'package:zyra/dev/zyra_planned_compatibility_editors.dart';
 import 'package:zyra/dev/zyra_planned_edit_photos_screen.dart';
 import 'package:zyra/dev/zyra_planned_my_profile_preview_screen.dart';
 import 'package:zyra/models/onboarding_question.dart';
+import 'package:zyra/data/chapter3_categories.dart';
 import 'package:zyra/screens/onboarding/traffic_light_question_screen.dart';
 import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/widgets/zyra_guardian_dashboard_profile_card.dart';
@@ -794,7 +795,17 @@ void _registerAdditionalCases(_Frame frame, {required bool basic}) {
     expect(owner.kind, CompatibilityEditorKind.trafficLights);
     expect(owner.openQuickCheck, isFalse);
     expect(owner.quickCheck, isNotNull);
-    expect(owner.initialDraft.preferenceOptionCount, 320);
+    expect(
+      owner.initialDraft.preferenceOptionCount,
+      chapter3Categories
+          .expand((category) => category.questions)
+          .where(
+            (question) =>
+                question.visibleFor('female') &&
+                question.ch4Status != Ch4Status.none,
+          )
+          .fold<int>(0, (total, question) => total + question.options.length),
+    );
     expect(_key('partner_preferences_areas_card'), findsOneWidget);
     expect(_key('partner-preferences-check-now'), findsNothing);
     expect(find.text('QUICK CHECK'), findsNothing);
@@ -884,7 +895,10 @@ void _registerAdditionalCases(_Frame frame, {required bool basic}) {
       saved.initialDraft.canonicalAmberOptions,
       initialDraft.canonicalAmberOptions,
     );
-    expect(saved.initialDraft.preferenceOptionCount, 320);
+    expect(
+      saved.initialDraft.preferenceOptionCount,
+      owner.initialDraft.preferenceOptionCount,
+    );
     expect(saved.quickCheck!.setup!.valuesFor(outside), {
       'Outside my preferred sect': TrafficLight.green,
     });
