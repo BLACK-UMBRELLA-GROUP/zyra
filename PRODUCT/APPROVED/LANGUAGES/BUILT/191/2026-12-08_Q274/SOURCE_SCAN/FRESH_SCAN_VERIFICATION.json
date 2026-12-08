@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-08T03:48:11.536283+00:00",
+  "status": "PASS",
+  "inventory_timestamp": "2026-12-08T03:47:13.797458Z",
+  "controlled_banks_timestamp": "2026-12-08T03:47:13.838539Z",
+  "inventory_file_count": 259,
+  "union_current_source_hashes_checked": 260,
+  "hash_mismatches": [],
+  "raw_literal_failures": 0,
+  "copy_key_failures": 0,
+  "source_helper_failures": 0,
+  "reviewed_exclusion_count": 58,
+  "dynamic_sinks": 438,
+  "controlled_keys": 1301,
+  "missing_controlled_keys": 0,
+  "line196_bank": {
+    "path": "SOURCE/lib/data/chapter3_categories.dart",
+    "released_source_commit": "8f980737",
+    "released_sha256": "2eee436a71665653c192911458501307a12af78372845d8fd5d6791c21963344",
+    "inventory_sha256": "2eee436a71665653c192911458501307a12af78372845d8fd5d6791c21963344",
+    "controlled_banks_sha256": "2eee436a71665653c192911458501307a12af78372845d8fd5d6791c21963344",
+    "current_identical": true
+  },
+  "catalog_matrix_current": true,
+  "retired_audit_current": true,
+  "copied_receipts_sha256": {
+    "CONTROLLED_BANKS.json": "d6bd25e85742933093a013cec5e0b4eb673e52711e765db501510c2bdc735767",
+    "DYNAMIC_SINKS.json": "14a8a57e79f5f44a5e5424ab9e6e0a621af5d4b0c75d0a0ac639e0006d774b25",
+    "INVENTORY.json": "8ddf498cfc798324088e873a35826532de2b44df146f1567e8a79301d1ccea80",
+    "SOURCE_HELPER_CALLS.json": "5fbe3e81c6551e5f7192ecf0c06f883a03bdc3dcf74f156404442b3e56216b5e",
+    "SOURCE_HELPER_FAILURES.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "SOURCE_HELPER_LITERALS.json": "ec20594b34c99782fbbf9dddeba22a44ed496f4718b9bd5d2def8fb3b8306b84"
+  },
+  "limits": "Fresh static source/bank receipts and byte validation only; root focused/native/hosted outcomes are recorded separately."
+}

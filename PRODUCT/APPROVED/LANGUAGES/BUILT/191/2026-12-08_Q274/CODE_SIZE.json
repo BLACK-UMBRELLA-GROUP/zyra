@@ -1,0 +1,10 @@
+{
+  "released_head": "2a17b4f7a51eb35862bf8ec0475d9444b851e711",
+  "baseline_app_lines": 205465,
+  "baseline_tests_lines": 286093,
+  "candidate_app_lines": 232149,
+  "candidate_tests_lines": 291677,
+  "candidate_dev_lines": 113076,
+  "candidate_founder_subset_lines": 57863,
+  "method": "Released HEAD tracked Dart blobs vs existing code_size.py current measurement"
+}

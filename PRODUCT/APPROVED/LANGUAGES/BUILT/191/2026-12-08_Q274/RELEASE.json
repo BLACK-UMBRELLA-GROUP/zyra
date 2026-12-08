@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-08T04:00:03.140005+00:00",
+  "state": "RELEASED;191QUESTION Q276",
+  "released_source": "2a17b4f7a51eb35862bf8ec0475d9444b851e711",
+  "SOURCE_and_CI_clean": true,
+  "original_index_entry_mapping_exact": true,
+  "held_paths": 215,
+  "generated_authorities_and_native_config": 8,
+  "baseline_analyzer": 0,
+  "baseline_focused": {
+    "success": 216
+  },
+  "preference_restored": "ABSENT; independentlyreadback",
+  "Q274_consumed_once": true,
+  "config_exit": 0,
+  "outer_exit": 65,
+  "native_retries": 0,
+  "unrelated_working_changes": [
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "entry": "5152c4562cdc3780c6a8726aad82acda2f04b72b75641a881ddda5fc154e59a0",
+      "now": "14efd5efc4638abf7cd067e7133ad2aee243b9a55ca3e9c65f160386030b912f"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "entry": "8dddb60af72188e3e6b826005e3c15308cd6349bf8951f2d2538a155a8e08973",
+      "now": "199c0fe25f7b6a1d100df3d2f16db345b157a50c337a009d8c8601522cca7758"
+    }
+  ],
+  "foreign_records_preservation": "Other currentrows preserved; only191status/date and oneQ276append owned. Sharedworkingrecords not included in evidencecommit.",
+  "hosted_held_source": "UNRUN/unpublished",
+  "hosted_released_baseline": "CI_EVIDENCE.json; selector+3requiredshardsPASS; separateaudits raw failures retained",
+  "source_publication": "NONE",
+  "later_dispatch": "NONE;191only",
+  "commit": "pending evidenceonly"
+}

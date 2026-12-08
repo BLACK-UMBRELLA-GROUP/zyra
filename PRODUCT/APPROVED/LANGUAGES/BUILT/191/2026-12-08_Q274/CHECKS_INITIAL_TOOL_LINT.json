@@ -1,0 +1,28 @@
+{
+  "results": {
+    "driver": {
+      "command": [
+        "node",
+        "tooling/no_git_driver.mjs",
+        "check"
+      ],
+      "exit": 0,
+      "seconds": 0.17,
+      "log_sha256": "2f6531b564ccf2e8acbdfd1c0de442711621838a37885ca3a2fd8f8957b3acd9"
+    },
+    "analyzer": {
+      "command": [
+        "node",
+        "tooling/no_git_driver.mjs",
+        "flutter",
+        "analyze",
+        "--no-pub"
+      ],
+      "exit": 1,
+      "seconds": 34.91,
+      "log_sha256": "fc2e9136355ea324a198a33d0f454db689b63e6e1fe822c0aec46cc88a2e6fcd"
+    }
+  },
+  "cause": "Temporary inventory script in SOURCE/build was included by analyzer; moved to chatwork; app source unchanged; no native calls",
+  "full_gate_failure": 1
+}

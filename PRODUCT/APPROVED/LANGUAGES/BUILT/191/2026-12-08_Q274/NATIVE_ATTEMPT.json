@@ -1,0 +1,1013 @@
+{
+  "authority": "Q274/AP-030 / DOC-ZYRA-0448 iii-e (one unsigned Mac build)",
+  "started": "2026-12-08T03:53:28Z",
+  "config_calls": 1,
+  "outer_build_calls": 1,
+  "status": "FAILED",
+  "commands": [
+    {
+      "name": "config_only",
+      "argv": [
+        "/usr/bin/sandbox-exec",
+        "-f",
+        "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/no_git.sb",
+        "/opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dart",
+        "--packages=/opt/homebrew/share/flutter/packages/flutter_tools/.dart_tool/package_config.json",
+        "/opt/homebrew/share/flutter/bin/cache/flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "build",
+        "ios",
+        "--config-only",
+        "--no-pub",
+        "--no-codesign",
+        "--profile",
+        "--flavor",
+        "production",
+        "--target",
+        "lib/main.dart",
+        "--dart-define=ZYRA_INTERNAL_FOUNDER_ACCESS=true",
+        "--dart-define=ZYRA_INTERNAL_FOUNDER_UUID=<existing-public-define>"
+      ],
+      "cwd": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1"
+    },
+    {
+      "name": "unsigned_outer_build",
+      "argv": [
+        "/usr/bin/xcrun",
+        "xcodebuild",
+        "-workspace",
+        "Runner.xcworkspace",
+        "-scheme",
+        "production",
+        "-configuration",
+        "Profile-production",
+        "-sdk",
+        "iphoneos",
+        "-destination",
+        "generic/platform=iOS",
+        "-clonedSourcePackagesDirPath",
+        "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/SourcePackages",
+        "-derivedDataPath",
+        "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/DerivedData",
+        "-disableAutomaticPackageResolution",
+        "-onlyUsePackageVersionsFromResolvedFile",
+        "-skipPackageUpdates",
+        "BUILD_DIR=/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/Build",
+        "CONFIGURATION_BUILD_DIR=/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/Build/iphoneos",
+        "FLUTTER_BUILD_MODE=profile",
+        "FLUTTER_ROOT=/opt/homebrew/share/flutter",
+        "FLUTTER_TARGET=lib/main.dart",
+        "FLAVOR=production",
+        "FLUTTER_BUILD_NAME=1.0.0",
+        "FLUTTER_BUILD_NUMBER=5",
+        "FLUTTER_APPLICATION_PATH=/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE",
+        "DART_DEFINES=<existing-Founder-defines>",
+        "ZYRA_NO_GIT_ACTIVE=pinned-v1",
+        "CODE_SIGNING_ALLOWED=NO",
+        "CODE_SIGNING_REQUIRED=NO",
+        "CODE_SIGN_IDENTITY=",
+        "build"
+      ],
+      "cwd": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/ios"
+    }
+  ],
+  "downloads": "No requested/approved download this run; nested SwiftPM tried and failed to clone the wrapper during guarded Flutter phase. No successful fetch observed in attempt log; do not infer absence of all network I/O.",
+  "device_actions": 0,
+  "model_actions": 0,
+  "static_gate": {
+    "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/NATIVE_STATIC_GATE.json",
+    "sha256": "b990e03a1f8a33efa2e04913f6f4343190872064b15d3643308f378462ca7f6d"
+  },
+  "current_source_gate": {
+    "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/held/LINE191/2026-12-08_Q274/EVIDENCE_RAW/CURRENT_SOURCE_GATE.json",
+    "sha256": "6a3786610bb67f6c86503439eed93a17fbe059a0d02e0b545908103c1d2a0c7b",
+    "files": 4335,
+    "invoked_path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/CURRENT_SOURCE_GATE.json"
+  },
+  "preference_before": {
+    "present": false,
+    "type": null,
+    "value": null,
+    "raw": {
+      "read-type": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Could not find key 'IDEPackageSupportDisableManifestSandbox' in domain 'com.apple.dt.Xcode'.\n"
+      },
+      "read": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Could not find key 'IDEPackageSupportDisableManifestSandbox' in domain 'com.apple.dt.Xcode'.\n"
+      }
+    }
+  },
+  "immutable_inputs": {
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/no_git.sb": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/no_git_driver.mjs": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/zyra_xcode_backend.sh": "f2fcc29b36d61ea933103380c1abea4f0a1a9f6f700b92f21c8727a59abc4d98",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/zyra_xcode_backend.dart": "586ff12c72e0fde5733299016f6d8907967a637e82368ff8e0484520d408e988",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/sdk_pins.json": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/pubspec.yaml": "8b86f0cb381e3df8fc8d57fba08d6172f44b80814922212afc0f25e48401552f",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/pubspec.lock": "85479c7ee094f38c0969f848cdb8d90e59912cd6a8e8645bad50e6c1ebf7b994",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/Debug.xcconfig": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/Profile.xcconfig": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/Release.xcconfig": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Runner.xcodeproj/project.pbxproj": "9220df9db048fae40e120068c51b8ab17c5eeeee37c8b6a020d6313f2e75b528",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Runner/AppDelegate.swift": "4fd7f7d1d2278799a140a959ff809ab35acef97e60020538da119f8086cf8eec",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Runner/ZyraTranslationGuard.swift": "d184c8a62853c7da6e95812c48727c9fbd72764488d5a7872224ab67cc9911a0",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift": "d484dc63dc3deb2fba0c2d61798f60ba7d7956192c791ca3b3ec0ba5be4f06f8",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/language_ios_policy.json": "2a6de86e22154582c33b6d63acaf2de1a6dd6e29e7e32bc5ad60fa40ea2606f5",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/language_ios_projection.test.mjs": "3fe8657f3e69d786de14f7ba4150d58112da2d5c7638d7fb9dc9401054ccacd0",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/local_ios_overlay.mjs": "030c58569e5ff4c44a5b743972a5f64ed7e699888aaeddd7f5d50809cc5f5341"
+  },
+  "source_input_sha256": "bf977c8cf13ae6a8f288977d470a14a286cd4204c729ff9b17b74bf39af9ec1b",
+  "source_assets_sha256": "1029825c9696387ae008c106c69428f5876e344ed36ab96b68a78f9466c9c529",
+  "local_graph_before": {
+    "root": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1",
+    "ios": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/ios",
+    "pins": 11,
+    "graph": {
+      "packages": 29,
+      "edges": [
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/app_links-7.2.1"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/app_links-7.2.1/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/flutter_secure_storage_darwin-0.4.2"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_mlkit_commons"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_mlkit_commons/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_mlkit_commons/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/promises"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleDataTransport"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleDataTransport/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/nanopb"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleDataTransport/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/promises"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleUtilities"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/gtm-session-fetcher"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/nanopb"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLImage.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitBarcodeScanning.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitCommon.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitVision.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/GoogleToolboxForMac.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitLanguageID.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitTranslate.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitXenoCommon.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitNaturalLanguage.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/SSZipArchive.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_mlkit_language_id"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_mlkit_language_id/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_mlkit_language_id/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_mlkit_translation"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_mlkit_translation/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_mlkit_translation/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google-mlkit-swiftpm"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_sign_in_ios"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/google_sign_in_ios/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/AppAuth-iOS"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/app-check"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/app-check/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/promises"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/app-check/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleUtilities"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/app-check/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/interop-ios-for-google-sdks"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GTMAppAuth"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GTMAppAuth/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/gtm-session-fetcher"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GTMAppAuth/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/AppAuth-iOS"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/gtm-session-fetcher"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleUtilities"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS/Package@swift-5.5.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/AppAuth-iOS"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS/Package@swift-5.5.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/app-check"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS/Package@swift-5.5.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GTMAppAuth"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS/Package@swift-5.5.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/gtm-session-fetcher"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleSignIn-iOS/Package@swift-5.5.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/GoogleUtilities"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/image_picker_ios-0.8.13+6"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/local_auth_darwin-2.0.3"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/mobile_scanner-7.4.2"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/package_info_plus-10.2.1"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/package_info_plus-10.2.1/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/share_plus-13.3.0"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/share_plus-13.3.0/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/shared_preferences_foundation-2.5.6"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/sign_in_with_apple-8.1.0"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/sign_in_with_apple-8.1.0/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/sqflite_darwin-2.4.3+1"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/sqflite_darwin-2.4.3+1/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/url_launcher_ios-6.4.1"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/video_player_avfoundation-2.9.4"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        }
+      ]
+    },
+    "resolvedSha256": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f"
+  },
+  "preference_during": {
+    "present": true,
+    "type": "boolean",
+    "value": true,
+    "raw": {
+      "read-type": {
+        "exit": 0,
+        "stdout": "Type is boolean\n",
+        "stderr": ""
+      },
+      "read": {
+        "exit": 0,
+        "stdout": "1\n",
+        "stderr": ""
+      }
+    }
+  },
+  "config_only_exit": 0,
+  "config_native_delta": [
+    {
+      "path": "Flutter/Generated.xcconfig",
+      "before": "fbcaf790940f4020679f71fe2069a00007fa059e336903798f477a16d84a4544",
+      "after": "36cc97e036cbc1dc62066e55725f1f9df35425c9a2921a010b60a44ba2d2d789"
+    },
+    {
+      "path": "Flutter/ephemeral/flutter_native_integration.env",
+      "before": "6abe62bebd0e77eb8b492645b4b59210936a1270e418cee14e0b1205a371e8d7",
+      "after": "8f1693f449ac50869db35e4a4bc72434f38315d23beff431fab999409d49ee20"
+    },
+    {
+      "path": "Flutter/flutter_export_environment.sh",
+      "before": "66aa1b14777b0187686583d245bafc359d78273384ffd6585ef4a87f4ed32a06",
+      "after": "94ad7df91ac5442e14b89fd8bbda58ecd3caf25de0349b4597b2e14cc89d61ef"
+    }
+  ],
+  "config_outputs_integrated": [
+    {
+      "path": "ios/Flutter/Generated.xcconfig",
+      "before": "fbcaf790940f4020679f71fe2069a00007fa059e336903798f477a16d84a4544",
+      "after": "fbcaf790940f4020679f71fe2069a00007fa059e336903798f477a16d84a4544",
+      "conversion": "exact known scaffold prefix to actual source app prefix"
+    },
+    {
+      "path": "ios/Flutter/flutter_export_environment.sh",
+      "before": "66aa1b14777b0187686583d245bafc359d78273384ffd6585ef4a87f4ed32a06",
+      "after": "66aa1b14777b0187686583d245bafc359d78273384ffd6585ef4a87f4ed32a06",
+      "conversion": "exact known scaffold prefix to actual source app prefix"
+    }
+  ],
+  "local_graph_build": {
+    "root": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2",
+    "ios": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/ios",
+    "pins": 11,
+    "graph": {
+      "packages": 29,
+      "edges": [
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/app_links-7.2.1"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/app_links-7.2.1/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/flutter_secure_storage_darwin-0.4.2"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_mlkit_commons"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_mlkit_commons/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_mlkit_commons/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/promises"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleDataTransport"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleDataTransport/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/nanopb"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleDataTransport/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/promises"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleUtilities"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/gtm-session-fetcher"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/nanopb"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLImage.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitBarcodeScanning.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitCommon.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitVision.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/GoogleToolboxForMac.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitLanguageID.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitTranslate.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitXenoCommon.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/MLKitNaturalLanguage.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/Package.swift",
+          "kind": "binaryTarget",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm/ApprovedMLKitBinaries/SSZipArchive.xcframework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_mlkit_language_id"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_mlkit_language_id/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_mlkit_language_id/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_mlkit_translation"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_mlkit_translation/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_mlkit_translation/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google-mlkit-swiftpm"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_sign_in_ios"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/google_sign_in_ios/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/AppAuth-iOS"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/app-check"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/app-check/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/promises"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/app-check/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleUtilities"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/app-check/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/interop-ios-for-google-sdks"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GTMAppAuth"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GTMAppAuth/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/gtm-session-fetcher"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GTMAppAuth/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/AppAuth-iOS"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/gtm-session-fetcher"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleUtilities"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS/Package@swift-5.5.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/AppAuth-iOS"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS/Package@swift-5.5.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/app-check"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS/Package@swift-5.5.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GTMAppAuth"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS/Package@swift-5.5.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/gtm-session-fetcher"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleSignIn-iOS/Package@swift-5.5.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/GoogleUtilities"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/image_picker_ios-0.8.13+6"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/local_auth_darwin-2.0.3"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/mobile_scanner-7.4.2"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/package_info_plus-10.2.1"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/package_info_plus-10.2.1/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/share_plus-13.3.0"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/share_plus-13.3.0/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/shared_preferences_foundation-2.5.6"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/sign_in_with_apple-8.1.0"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/sign_in_with_apple-8.1.0/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/sqflite_darwin-2.4.3+1"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/sqflite_darwin-2.4.3+1/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/url_launcher_ios-6.4.1"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/video_player_avfoundation-2.9.4"
+        },
+        {
+          "from": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_2/packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+          "kind": "package",
+          "to": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+        }
+      ]
+    },
+    "resolvedSha256": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f"
+  },
+  "unsigned_outer_build_exit": 65,
+  "preference_after": {
+    "present": false,
+    "type": null,
+    "value": null,
+    "raw": {
+      "read-type": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Could not find key 'IDEPackageSupportDisableManifestSandbox' in domain 'com.apple.dt.Xcode'.\n"
+      },
+      "read": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Could not find key 'IDEPackageSupportDisableManifestSandbox' in domain 'com.apple.dt.Xcode'.\n"
+      }
+    }
+  },
+  "preference_restored_exactly": true,
+  "success": false,
+  "error": "RuntimeError: unsigned_outer_build failed: 65",
+  "finished": "2026-12-08T03:54:43Z",
+  "post_identity_audit": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/no_git.sb",
+      "expected_sha256": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d",
+      "actual_sha256": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/no_git_driver.mjs",
+      "expected_sha256": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+      "actual_sha256": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/zyra_xcode_backend.sh",
+      "expected_sha256": "f2fcc29b36d61ea933103380c1abea4f0a1a9f6f700b92f21c8727a59abc4d98",
+      "actual_sha256": "f2fcc29b36d61ea933103380c1abea4f0a1a9f6f700b92f21c8727a59abc4d98",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/zyra_xcode_backend.dart",
+      "expected_sha256": "586ff12c72e0fde5733299016f6d8907967a637e82368ff8e0484520d408e988",
+      "actual_sha256": "586ff12c72e0fde5733299016f6d8907967a637e82368ff8e0484520d408e988",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/sdk_pins.json",
+      "expected_sha256": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d",
+      "actual_sha256": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/pubspec.yaml",
+      "expected_sha256": "8b86f0cb381e3df8fc8d57fba08d6172f44b80814922212afc0f25e48401552f",
+      "actual_sha256": "8b86f0cb381e3df8fc8d57fba08d6172f44b80814922212afc0f25e48401552f",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/pubspec.lock",
+      "expected_sha256": "85479c7ee094f38c0969f848cdb8d90e59912cd6a8e8645bad50e6c1ebf7b994",
+      "actual_sha256": "85479c7ee094f38c0969f848cdb8d90e59912cd6a8e8645bad50e6c1ebf7b994",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "expected_sha256": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f",
+      "actual_sha256": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/Debug.xcconfig",
+      "expected_sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "actual_sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/Profile.xcconfig",
+      "expected_sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "actual_sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Flutter/Release.xcconfig",
+      "expected_sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "actual_sha256": "e00a56ed5d7d32c45360d6513da3e7358b7570da7601ba17486718d06ed8d3fe",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Runner.xcodeproj/project.pbxproj",
+      "expected_sha256": "9220df9db048fae40e120068c51b8ab17c5eeeee37c8b6a020d6313f2e75b528",
+      "actual_sha256": "9220df9db048fae40e120068c51b8ab17c5eeeee37c8b6a020d6313f2e75b528",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Runner/AppDelegate.swift",
+      "expected_sha256": "4fd7f7d1d2278799a140a959ff809ab35acef97e60020538da119f8086cf8eec",
+      "actual_sha256": "4fd7f7d1d2278799a140a959ff809ab35acef97e60020538da119f8086cf8eec",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Runner/ZyraTranslationGuard.swift",
+      "expected_sha256": "d184c8a62853c7da6e95812c48727c9fbd72764488d5a7872224ab67cc9911a0",
+      "actual_sha256": "d184c8a62853c7da6e95812c48727c9fbd72764488d5a7872224ab67cc9911a0",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift",
+      "expected_sha256": "d484dc63dc3deb2fba0c2d61798f60ba7d7956192c791ca3b3ec0ba5be4f06f8",
+      "actual_sha256": "d484dc63dc3deb2fba0c2d61798f60ba7d7956192c791ca3b3ec0ba5be4f06f8",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/language_ios_policy.json",
+      "expected_sha256": "2a6de86e22154582c33b6d63acaf2de1a6dd6e29e7e32bc5ad60fa40ea2606f5",
+      "actual_sha256": "2a6de86e22154582c33b6d63acaf2de1a6dd6e29e7e32bc5ad60fa40ea2606f5",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/language_ios_projection.test.mjs",
+      "expected_sha256": "3fe8657f3e69d786de14f7ba4150d58112da2d5c7638d7fb9dc9401054ccacd0",
+      "actual_sha256": "3fe8657f3e69d786de14f7ba4150d58112da2d5c7638d7fb9dc9401054ccacd0",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/local_ios_overlay.mjs",
+      "expected_sha256": "030c58569e5ff4c44a5b743972a5f64ed7e699888aaeddd7f5d50809cc5f5341",
+      "actual_sha256": "030c58569e5ff4c44a5b743972a5f64ed7e699888aaeddd7f5d50809cc5f5341",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dart",
+      "expected_sha256": "3760a76d390be872c4b4a44a5d045f06183bc21b191b98c8f1e26bc9b1d65d20",
+      "actual_sha256": "3760a76d390be872c4b4a44a5d045f06183bc21b191b98c8f1e26bc9b1d65d20",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/opt/homebrew/share/flutter/bin/cache/flutter_tools.snapshot",
+      "expected_sha256": "13abc665bbccfaf78f1357ada1818adf27ed05663a1d3c4519da5b89e3ea0f1a",
+      "actual_sha256": "13abc665bbccfaf78f1357ada1818adf27ed05663a1d3c4519da5b89e3ea0f1a",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/opt/homebrew/share/flutter/bin/cache/flutter.version.json",
+      "expected_sha256": "62b76a2190a0dc19abe64bc3f7feadcc8aaae6e8ba3e4199df519adcfcb9fbd0",
+      "actual_sha256": "62b76a2190a0dc19abe64bc3f7feadcc8aaae6e8ba3e4199df519adcfcb9fbd0",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/opt/homebrew/share/flutter/packages/flutter_tools/.dart_tool/package_config.json",
+      "expected_sha256": "2e1fd90c83dcdedf42dc536969dd3297040cbb2114971f7774824dc1e3f59b93",
+      "actual_sha256": "2e1fd90c83dcdedf42dc536969dd3297040cbb2114971f7774824dc1e3f59b93",
+      "identical": true,
+      "read_error": null
+    },
+    {
+      "path": "/opt/homebrew/share/flutter/packages/flutter_tools/bin/xcode_backend.dart",
+      "expected_sha256": "472073909ce8bde7f5844379c8949bc536a9889a7565a962608fd0da6bcda494",
+      "actual_sha256": "472073909ce8bde7f5844379c8949bc536a9889a7565a962608fd0da6bcda494",
+      "identical": true,
+      "read_error": null
+    }
+  ],
+  "all_five_sdk_pins_identical": true,
+  "all_original_guard_manifest_and_11pin_bytes_identical": true,
+  "residual_identity_mismatches": [],
+  "resolved_after_sha256": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f",
+  "no_git_policy_after_sha256": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d",
+  "no_git_driver_after_sha256": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+  "independent_preference_readback": {
+    "read-type": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Could not find key 'IDEPackageSupportDisableManifestSandbox' in domain 'com.apple.dt.Xcode'.\n"
+    },
+    "read": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Could not find key 'IDEPackageSupportDisableManifestSandbox' in domain 'com.apple.dt.Xcode'.\n"
+    }
+  },
+  "original_current_source_gate_preserved": "SOURCE/build/held/LINE191/2026-12-08_Q274/EVIDENCE_RAW/CURRENT_SOURCE_GATE.json",
+  "public_gate_presentation": "EVIDENCE_PRESENTATION.json; original serialized gate hash remains the actual invoked proof"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "line191-q274-runner-static-review-v1",
+  "at": "2026-12-08T03:45:32.814016+00:00",
+  "runner": "/Users/shakeelahmad/Documents/Codex/2026-12-08/zyra-line-191-q274-repair/work/native_preflight/q274_once.py",
+  "runner_sha256": "0ac78e0c93a0b15a95f54c0f9106b4464958436f746749bc86c7c4653404bdb4",
+  "python_ast_parse": true,
+  "executed": false,
+  "native_calls_by_helper": 0,
+  "defaults_reads_by_helper": 0,
+  "defaults_writes_by_helper": 0,
+  "reviewed_controls": [
+    "Exact Q273 native recipe retained: protected pinned Flutter snapshot config-only with --no-pub/--no-codesign, then one outer generic iOS xcodebuild with disabled automatic package resolution, resolved-only versions, skip updates, guarded Flutter phases, explicit unsigned settings and all output below SOURCE/build.",
+    "Q274/AP-030 authority/new packet and run folder/exclusive once marker; no retries.",
+    "Static prerequisite record verifies exact tools/guards/SDK/resolved hash and immutable overlay receipt before consumption. Current-source success gate checks complete lib/assets/test/tooling/pubspec inventories before consumption and after each stage.",
+    "Known generated config/environment exports remain the only live generated output integration; native input delta allowlist fails closed.",
+    "Current preference value/type or absence recorded, only named preference temporarily set BOOL YES, exact absence/BOOL restored and read back immediately on outer completion or earlier error, before post-audits.",
+    "All five SDK and original guard/manifest/11pin inputs audited after every consumed outcome. No restore of changed pin bytes as proof.",
+    "No sandbox policy, driver, SDK, dependency, download, signing, phone, install, model or other preference changes."
+  ],
+  "limitations": [
+    "Supports existing preference absence or true BOOL type only, like Q273 route; any other type fails before touching the preference.",
+    "Uncatchable process kill or power loss cannot run finally; catchable signals and configured timeouts terminate the child process group then restore.",
+    "Owner must independently read the preference after script completion and record comparison.",
+    "Current-source gate required before actual invocation; helper has not invoked native runner."
+  ]
+}

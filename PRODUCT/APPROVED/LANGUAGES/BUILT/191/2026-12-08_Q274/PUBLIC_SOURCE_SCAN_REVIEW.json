@@ -1,0 +1,5139 @@
+{
+  "files": 215,
+  "hits": [
+    {
+      "location": "ZYRA/SOURCE/ios/Runner/AppDelegate.swift:49",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_circle_topics_presentation.dart:475",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_circle_topics_presentation.dart:476",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_circle_topics_presentation.dart:480",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_circle_topics_presentation.dart:481",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_circle_topics_presentation.dart:484",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_circle_topics_presentation.dart:491",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_circle_topics_presentation.dart:495",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_draft_browse_utility_presentation.dart:651",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_draft_browse_utility_presentation.dart:654",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_draft_browse_utility_presentation.dart:656",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart:298",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_presentation.dart:306",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart:798",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_draft_compatibility_store_presentation.dart:804",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_draft_timeline_presentation.dart:358",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_guardian_circle_topic_options.dart:212",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_preview.dart:67",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_preview.dart:70",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_preview.dart:79",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_preview.dart:277",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_preview.dart:281",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_preview.dart:285",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_offers_preview.dart:122",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_offers_preview.dart:188",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_offers_preview.dart:191",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_offers_preview.dart:200",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_offers_preview.dart:203",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_account_presentation.dart:1070",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:352",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:430",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:437",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:443",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:589",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:629",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:699",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:700",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:3054",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:3059",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:3060",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:3061",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:3062",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:3228",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:3229",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:3230",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:3855",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:9038",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:9054",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:9061",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:10593",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:10595",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:10596",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:10613",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:10616",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:10643",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:10730",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:10731",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:10732",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:11071",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:11093",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:11094",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:12381",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:12386",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:12387",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:12415",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:12433",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:14044",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_concept_shell.dart:14045",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_discovery_presentation.dart:210",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_action.dart:259",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:16",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:141",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:155",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:231",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:236",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:256",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:271",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:381",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:388",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:449",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:464",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:467",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:468",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:525",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:528",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:550",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart:554",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_seekers.dart:260",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart:1846",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart:1857",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart:1858",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart:1873",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart:1874",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart:1879",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart:1880",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart:1884",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_guardian_tabs.dart:2811",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_inside_page.dart:709",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_inside_page.dart:2506",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:78",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:83",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:182",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:183",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:184",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:185",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:191",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:192",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:193",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:194",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_options.dart:221",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_settings_details.dart:801",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_switch_signup_preview.dart:267",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_switch_signup_preview.dart:272",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart:951",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart:957",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart:966",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart:972",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart:1092",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart:1093",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart:1104",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart:1105",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart:1114",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_one_journey_tab.dart:1115",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_pause_private_preview.dart:259",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_pause_private_preview.dart:265",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_pause_private_preview.dart:268",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_bio_onboarding_flow.dart:849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_compatibility_editors.dart:36",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_compatibility_editors.dart:1829",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_compatibility_editors.dart:1834",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_compatibility_editors.dart:1839",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_compatibility_editors.dart:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_compatibility_editors.dart:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart:213",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart:241",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart:242",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart:246",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart:253",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart:480",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_edit_photos_screen.dart:565",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart:321",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart:329",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_edit_profile_screen.dart:617",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart:1967",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart:2247",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart:2734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart:2769",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart:2773",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_family_messaging_screens.dart:2780",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_help_support_screen.dart:16",
+      "kind": "email"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_help_support_screen.dart:88",
+      "kind": "email"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_help_support_screen.dart:661",
+      "kind": "email"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_my_profile_preview_screen.dart:129",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_my_profile_preview_screen.dart:218",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_my_profile_preview_screen.dart:554",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_zyra_code_screen.dart:588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_zyra_code_screen.dart:589",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_zyra_code_screen.dart:590",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_zyra_one_upgrade_page.dart:170",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_zyra_one_upgrade_page.dart:520",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_zyra_one_upgrade_page.dart:522",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_zyra_one_upgrade_page.dart:523",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_profile_small_pages_preview.dart:74",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_signup_preview.dart:789",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_signup_preview.dart:828",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_signup_preview.dart:830",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_signup_preview.dart:857",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_signup_preview.dart:921",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_subscription_wallet_preview.dart:277",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_subscription_wallet_preview.dart:281",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/screens/onboarding/traffic_light_question_screen.dart:208",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_edit_profile_presentation.dart:168",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_edit_profile_presentation.dart:210",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_edit_profile_presentation.dart:211",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_edit_profile_presentation.dart:212",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_edit_profile_presentation.dart:213",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_membership_choices.dart:787",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_membership_choices.dart:930",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_membership_choices.dart:1204",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_membership_choices.dart:1343",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_membership_choices.dart:1351",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_message_receipt.dart:178",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_photo_rules_card.dart:35",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_photo_rules_card.dart:37",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_photo_rules_card.dart:44",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:547",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:553",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:558",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:602",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:603",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:711",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:722",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_profile_details_page.dart:724",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_purchase_fine_print.dart:13",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/widgets/zyra_swipe_track.dart:50",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/Runner/ZyraTranslationGuard.swift:55",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/Runner/ZyraTranslationGuard.swift:166",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:36",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:38",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:44",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:45",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:46",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:54",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:65",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:76",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:98",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:116",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:131",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/ios/RunnerTests/ZyraTranslationGuardTests.swift:138",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ar.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/az.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bn.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/bs.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/de.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/en.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/es.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fa.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/fr.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ha.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/hi.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/id.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/it.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/kk.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ms.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/nl.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ps.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ru.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/so.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sq.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/sw.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/tr.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/ur.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:32",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:207",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:360",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:449",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:734",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:787",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:791",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:997",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:998",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:999",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1022",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1431",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1588",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1630",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1841",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1848",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1853",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:1994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:2079",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:2199",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:2701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:2767",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:3539",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:3540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:3541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:3542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/l10n/uz.json:3543",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:78",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:134",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:152",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:176",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:208",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:336",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:349",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:363",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:377",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:391",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:469",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:525",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:544",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:568",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:601",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:729",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:742",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:756",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:770",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:784",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:862",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:918",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:937",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:961",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:994",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1122",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1135",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1149",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1163",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1177",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1255",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1311",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1330",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1354",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1387",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1515",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1528",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1542",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1556",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1570",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1648",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1704",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1729",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1753",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1786",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1916",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1929",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1943",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1957",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:1971",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2049",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2107",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2126",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2150",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2183",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2311",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2324",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2338",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2352",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2366",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2444",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2500",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2525",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2549",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2582",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2716",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2729",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2743",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2757",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2771",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2849",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2905",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2924",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2948",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:2981",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3107",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3120",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3134",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3148",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3162",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3240",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3296",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3315",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3339",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3372",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3508",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3521",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3535",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3549",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3563",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3641",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3699",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3718",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3742",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3775",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3907",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3920",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3934",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3948",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:3962",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4040",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4096",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4115",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4139",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4172",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4300",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4313",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4327",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4341",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4355",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4433",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4491",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4516",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4573",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4709",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4722",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4736",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4750",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4764",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4842",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4898",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4923",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4947",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:4980",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5108",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5121",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5135",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5149",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5163",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5241",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5297",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5316",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5340",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5373",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5499",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5512",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5526",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5540",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5554",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5632",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5690",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5715",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5739",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5772",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5900",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5913",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5927",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5941",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:5955",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6033",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6089",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6114",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6138",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6171",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6297",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6310",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6324",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6338",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6352",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6430",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6484",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6503",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6527",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6560",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6688",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6701",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6715",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6729",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6743",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6821",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6877",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6896",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6920",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:6953",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7081",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7094",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7108",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7122",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7136",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7214",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7272",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7291",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7315",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7348",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7478",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7491",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7505",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7519",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7533",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7611",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7669",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7688",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7712",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7745",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7873",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7886",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7900",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7914",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:7928",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8006",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8064",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8083",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8107",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8140",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8276",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8289",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8303",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8317",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8331",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8409",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8465",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8484",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8508",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8541",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8669",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8682",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8696",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8710",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8724",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8802",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8856",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8875",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8899",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:8932",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9058",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9071",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9085",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9099",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9113",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9191",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9247",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9266",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9290",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9323",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9451",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9464",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9478",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9492",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_fixed_number_copy.dart:9506",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:6",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:7",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:26",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:33",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:36",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:65",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:73",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:75",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:77",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:108",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:110",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_membership_copy.dart:128",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:265",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:333",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:610",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:614",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:623",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:800",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:801",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:802",
+      "kind": "wording"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:1435",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:1442",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:1445",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:1447",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:1704",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2831",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2832",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2833",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2834",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2835",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2940",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2944",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2954",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2960",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2963",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2965",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2971",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2977",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:2985",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:3351",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:3400",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:3527",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:3528",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_planned_copy_keys.dart:3531",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_reference_copy.dart:35",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_reference_copy.dart:37",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/lib/dev/zyra_reference_copy.dart:46",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/support/line191_copy_exclusions.json:289",
+      "kind": "email"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/visual/line191_language_capture_test.dart:449",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/visual/line191_language_capture_test.dart:454",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/visual/line191_language_capture_test.dart:455",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/visual/line191_language_capture_test.dart:456",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/visual/line191_language_capture_test.dart:460",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/zyra_language_region_copy_test.dart:66",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/zyra_language_region_copy_test.dart:69",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/zyra_language_source_scan_test.dart:672",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/membership_wallet_visual_test.dart:569",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/membership_wallet_visual_test.dart:570",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/membership_wallet_visual_test.dart:587",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/membership_wallet_visual_test.dart:600",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/membership_wallet_visual_test.dart:622",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/membership_wallet_visual_test.dart:687",
+      "kind": "money"
+    },
+    {
+      "location": "ZYRA/SOURCE/test/membership_wallet_visual_test.dart:721",
+      "kind": "money"
+    }
+  ],
+  "counts": {
+    "money": 1103,
+    "email": 4,
+    "wording": 175
+  },
+  "review": "Exact held LOCK54 source/catalog words, app display amounts, synthetic test fixtures and inherited strings. Two overlaps only combine held source with196guards/docs; fivecast fixes introduce no display wording. No new private business documents. Preserve locked text; no arbitrary rewording. Secret scan remains separately required."
+}

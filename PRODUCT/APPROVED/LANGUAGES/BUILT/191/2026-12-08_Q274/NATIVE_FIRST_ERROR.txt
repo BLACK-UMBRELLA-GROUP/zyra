@@ -1,0 +1,6 @@
+Target kernel_snapshot_program failed: Error: Xcode failed to resolve Swift Package Manager dependencies:
+2026-12-08 03:54:42.391 xcodebuild[43327:8992704] Writing error result bundle to /var/folders/ds/vsf_325d1fx4m4_nwhpkwr040000gn/T/ResultBundle_2026-08-12_03-54-0042.xcresult
+xcodebuild: error: Could not resolve package dependencies:
+  Failed to clone repository https://github.com/d-date/google-mlkit-swiftpm:
+Failed to package /Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE.
+

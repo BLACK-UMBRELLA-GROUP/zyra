@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-08T03:52:51.328590+00:00",
+  "reviewed": [
+    {
+      "path": "comparisons/lg04_left_master_right_fixture.png",
+      "sha256": "3021528a7df08b1b668904d8e85d3b723a0051b6e70e569f492e54ab43f3fc7e"
+    },
+    {
+      "path": "comparisons/lg11_left_master_right_fixture.png",
+      "sha256": "618203c5102df5cd30f1b79e9d0c3dafcd6a0312374fb1924535ff4d59dc2077"
+    },
+    {
+      "path": "screens/my_zyra_ar_375_large.png",
+      "sha256": "584e5ab2452bff562c50a4f970d80f21c8ab55cc6212b5bd8c1abbc98b636cab"
+    },
+    {
+      "path": "screens/profiles_ur_375_large.png",
+      "sha256": "e5036e766a6f0c1f5cf16e5b655c980974f03bb730367f9214f88015bf738323"
+    },
+    {
+      "path": "screens/journey_scene_ar_375_large.png",
+      "sha256": "5626561571915207471bb90a60cd170d317c6f4ba56a22242b7d7d10cfff8e97"
+    },
+    {
+      "path": "screens/circle_keyboard_ur_375_large.png",
+      "sha256": "9289aa4328112c3e05fa702bc35a4b892e88e379d370631596a61577e6ea28da"
+    }
+  ],
+  "observed": [
+    "Final lg11 Remove is centered; final small view confirmed exported image hash after capture completion. Shared sheet typography differs from browser master. No edit from in-progress image reading.",
+    "lg04 check remains unmirrored and labels align RTL; browser scrollbar absent as brief expects.",
+    "375maximum ArabicMyZYRA/UrduProfiles show original Adam/Sara/Birmingham values and wrapped names; bottom cards are scroll viewports, not complete-page visibility proof.",
+    "ArabicJourney stage1 Salams reading pane scroll-crops its lower text at viewport boundary; action visible. UrduCircle simulated keyboard frame composer visible; decorative empty icon crops at scroll boundary."
+  ],
+  "limitations": [
+    "Only these6images reviewed by root; independent review covers full14comparison set and more screens.",
+    "No pixel equality, native keyboard, native inference or global no-clipping claim. Max text viewport crops do not prove scroll-back on a device.",
+    "No new design approval; existing LOCK/spec/current shared components govern."
+  ],
+  "action": "OA-ZYRA-412; required later realphone/native-speaker checks remain outside191"
+}

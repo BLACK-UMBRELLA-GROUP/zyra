@@ -1,0 +1,64 @@
+{
+  "commit": "2a17b4f7a51eb35862bf8ec0475d9444b851e711",
+  "run_id": 47924075986,
+  "scope": "Released baseline only; held191 source unpublished and UNRUN hosted",
+  "required": [
+    {
+      "id": 146995496016,
+      "name": "Select Flutter tests",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 146995968269,
+      "name": "Flutter checks (shard 2)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 146995968301,
+      "name": "Flutter checks (shard 0)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 146995968508,
+      "name": "Flutter checks (shard 1)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "nonblocking_failures": [
+    {
+      "id": 146995496562,
+      "name": "Full text audit (normal-375-1)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 146995496723,
+      "name": "Full text audit (normal-430-1)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 146995496797,
+      "name": "Full text audit (large-375-1)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 146995496914,
+      "name": "Full text audit (large-430-1)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 147006348315,
+      "name": "Full text audit (strict union proof)",
+      "status": "completed",
+      "conclusion": "failure"
+    }
+  ],
+  "refusal": "No remediation of inherited separate whole-app audit jobs in line191; no global audit/colour/held-source hosted pass claimed."
+}

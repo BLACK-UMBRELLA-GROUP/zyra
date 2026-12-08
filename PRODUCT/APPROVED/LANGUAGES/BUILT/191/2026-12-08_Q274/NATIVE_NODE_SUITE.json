@@ -1,0 +1,23 @@
+{
+  "schema": "line191-q274-protected-node-suite-v1",
+  "at": "2026-12-08T03:44:42.100142+00:00",
+  "command": [
+    "/usr/bin/sandbox-exec",
+    "-f",
+    "tooling/no_git.sb",
+    "/Applications/ChatGPT.app/Contents/Resources/node",
+    "--test",
+    "tooling/language_ios_projection.test.mjs"
+  ],
+  "cwd": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE",
+  "success": true,
+  "exit": 0,
+  "passed": 6,
+  "failed": 0,
+  "skipped": 0,
+  "tool_hashes": {
+    "tooling/local_ios_overlay.mjs": "030c58569e5ff4c44a5b743972a5f64ed7e699888aaeddd7f5d50809cc5f5341",
+    "tooling/language_ios_projection.test.mjs": "3fe8657f3e69d786de14f7ba4150d58112da2d5c7638d7fb9dc9401054ccacd0"
+  },
+  "evidence": "Observed tool execution: exit0, six passed, zero failed/skipped,80ms. Initial wrong Node executable path was a corrected command error, not a test failure; no native/preference calls."
+}

@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-08T03:59:47.120566+00:00",
+  "state": "QUESTION Q276 / candidate HELD / SOURCE and owned index RELEASED / Live:no",
+  "authority": [
+    "8DecGO via coordinator; line191only",
+    "DOC-ZYRA-0593 / LOCK54 specV2 / DR-ZYRA-448 / DR-ZYRA-462 / OA-ZYRA-412",
+    "Q274/AP-030 exact patch + one further unsigned cached attempt; now consumed"
+  ],
+  "recovery": {
+    "latest_prior_held": "SOURCE/build/held/LINE191/2026-12-07_Q273_CONFIG_FAIL_202556",
+    "prior_manifest_paths": 209,
+    "ancestor": "2a356c3d070fbdd47d5d5771f21b4e3d11610159",
+    "released_current": "2a17b4f7a51eb35862bf8ec0475d9444b851e711",
+    "overlap": [
+      "SOURCE/README.md language note appended after exact released196 content",
+      "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart presentation fromheld plus196 retired-answer guards"
+    ],
+    "line196": "All15nonshared other paths byte-identical (10source/tests/SQL and5docs). Two shared registers retain other currentrows, apart from owned191status/date +Q276append. Opaque retired saved values and IDs preserved; no historicalSQL/serverlist changes.",
+    "other_fixes": "Five named strict keyedText casts repaired; original assertions retained; support/zyra_rendered_text.dart unique descendant access"
+  },
+  "held_now": {
+    "root": "SOURCE/build/held/LINE191/2026-12-08_Q274",
+    "files": 215,
+    "generated": 8,
+    "contents": "Exact reconciled tested app/CI/tools/README and6generated metadata plus2native config exports; HELD.json",
+    "source_publication": "NONE; binaries remain ignoredSOURCE/build only; no compiled app/source tree in evidence"
+  },
+  "local_proof": {
+    "analyzer": 0,
+    "focused": 933,
+    "focused_files": 58,
+    "capture_checks": 10,
+    "screens": 83,
+    "master_comparisons": 14,
+    "independent_visual_PNGs": 38,
+    "root_visual_PNGs": 6,
+    "node_tests": 6,
+    "initial_tool_failure": "Temporary inventory script inbuild was linted; moved towork; finalanalyzer clean. CHECKS_INITIAL_TOOL_LINT.json. One failed pre-native gate,2runs; not counted as passing test",
+    "limits": "Viewport samples only; scroll crops explicit; no native keyboard/inference/language quality or global no-clipping proof"
+  },
+  "languages": {
+    "catalogs": 24,
+    "keys_each": 3562,
+    "same_nonempty_keys": true,
+    "fresh_inventory_files": 259,
+    "controlled_keys": 1301,
+    "raw_key_helper_failures": 0,
+    "missing_controlled_keys": 0,
+    "dynamic_sinks": 438,
+    "reviewed_exclusions": 58,
+    "retired_questions": 32,
+    "retired_unique_strings": 146,
+    "retired_only_already_absent": 129,
+    "shared_active_retained": 17,
+    "unreachable_retired_catalog_removals_needed": 0,
+    "data_boundary": "Original member names/free answers/messages/location and recorded sender identity remain original; typed source templates/reader fixtures tested. lib/data andlib/models preserve196releasedbytes. No app route/authcutover/backend work.",
+    "q19": "Retained unscored Mahr stays outside planned trafficLights reader; legacy reader unchanged.",
+    "standing_rule": "HeldREADME andCI enforce two focused language gates; NATIVE_RECHECK remains empty pending actualnative-speaker review"
+  },
+  "native": {
+    "interval": "2026-12-08T03:53:28Z / 2026-12-08T03:54:43Z",
+    "config_calls": 1,
+    "config_exit": 0,
+    "outer_calls": 1,
+    "outer_exit": 65,
+    "retry": false,
+    "first_error": "Target kernel_snapshot_program failed: Error: Xcode failed to resolve Swift Package Manager dependencies: / xcodebuild: error: Could not resolve package dependencies: / Failed to clone repository https://github.com/d-date/google-mlkit-swiftpm:",
+    "setting": "IDEPackageSupportDisableManifestSandbox ABSENT \u2192 BOOL YES \u2192 ABSENT; independently read back",
+    "static_graph": "29packages61edges;10relative in-root binaries;158extracted files/252wrapper source files exact; all11pins/Package.resolved/SDK/guards unchanged",
+    "post_identity": {
+      "SDK5": true,
+      "guards_manifests_11pins": true
+    },
+    "download_observation": "No requested/approved download this run; nested SwiftPM tried and failed to clone the wrapper during guarded Flutter phase. No successful fetch observed in attempt log; do not infer absence of all network I/O.",
+    "status": "Failed tool-route proof; unsigned native compile/link not complete. No signing/device/install/models/fonts/backend action; no additional native attempt authorized or made."
+  },
+  "hosted": {
+    "held_source": "UNRUN/unpublished; never infer from releasedbaseline",
+    "released_baseline": "2a17b4f7 run47924075986 selector+3required Fluttershards PASS; five separate whole-app audit jobs red/nonblocking recorded with refusal inCI_EVIDENCE.json",
+    "new_evidence_commit": "pending; required hosted check recorded afterpublication if triggered"
+  },
+  "release": "SOURCE/.github clean; original indexentrymapping exact; baseline analyzer0 and{'success': 216} focused. Two externally changed shared registers retained; only191status/date +oneQ276append owned and excluded from evidencecommit.",
+  "resume": [
+    "ReadQ276 and its recordedanswer in a fresh owner chat; reverify currentsource andHELD.json, not oldQ272candidate.",
+    "Provide bounded cached-only nestedFlutter/SwiftPM local route before another nativeattempt. Q273andQ274are consumed. PreserveSDK/driver/guard/pins unless new exact authority.",
+    "Rerun currentinventory/catalog/data/RTL/capture gates after later releasedsource changes; allfuturewordchanges inall24.",
+    "Native and exactheldsource hosted proof required before191BUILT; no duplicate Q274 permission.",
+    "Native-speaker AR/UR review beforelive and actualdevice/model lifecycle later190; Android195/servercatchup not implemented bythisowner."
+  ],
+  "findings": "OA-ZYRA-412/Q276; refusal to repair inherited unrelated whole-app audits in191; no laterline dispatched",
+  "commit": "pending evidence-only commit and A-F checks"
+}

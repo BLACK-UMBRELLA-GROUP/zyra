@@ -1,0 +1,35 @@
+{
+  "maps": [
+    {
+      "public_path": "CURRENT_SOURCE_GATE.json",
+      "original_path": "SOURCE/build/held/LINE191/2026-12-08_Q274/EVIDENCE_RAW/CURRENT_SOURCE_GATE.json",
+      "original_sha256": "6a3786610bb67f6c86503439eed93a17fbe059a0d02e0b545908103c1d2a0c7b",
+      "public_sha256": "79571852c1529969da38301ca33deb8d35b4b0a78b3e53c79550407d21a17f88",
+      "reason": "Source path digest map emitted as path/content_digest rows, matching prior reviewed presentation; no secret and no source-content change"
+    },
+    {
+      "public_path": "SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "original_path": "SOURCE/build/held/LINE191/2026-12-08_Q274/EVIDENCE_RAW/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "original_sha256": "d6bd25e85742933093a013cec5e0b4eb673e52711e765db501510c2bdc735767",
+      "public_sha256": "cdfabe33843e74cc6f93159975c0cbf7117e0ae40062401c06f25248af50c3df",
+      "reason": "Source path digest map emitted as path/content_digest rows, matching prior reviewed presentation; no secret and no source-content change"
+    },
+    {
+      "public_path": "SOURCE_SCAN/INVENTORY.json",
+      "original_path": "SOURCE/build/held/LINE191/2026-12-08_Q274/EVIDENCE_RAW/SOURCE_SCAN/INVENTORY.json",
+      "original_sha256": "8ddf498cfc798324088e873a35826532de2b44df146f1567e8a79301d1ccea80",
+      "public_sha256": "7150263b05d928c3aa470dceff5013ebd6783234271efdf5e9e9884cd19e0953",
+      "reason": "Source path digest map emitted as path/content_digest rows, matching prior reviewed presentation; no secret and no source-content change"
+    },
+    {
+      "public_path": "SOURCE_SCAN/PRE_FLUTTER_INVENTORY.json",
+      "original_path": "SOURCE/build/held/LINE191/2026-12-08_Q274/EVIDENCE_RAW/SOURCE_SCAN/PRE_FLUTTER_INVENTORY.json",
+      "original_sha256": "3a06cf1dbaf90def7527dd2c5b796085b090cc51bdb70748eb47bc0f7e08b5be",
+      "public_sha256": "172777e89d369015e227c4385f62f64d7995f4c3d73bf9e76b62d5e119dadd37",
+      "reason": "Source path digest map emitted as path/content_digest rows, matching prior reviewed presentation; no secret and no source-content change"
+    }
+  ],
+  "generic_scanner_false_positives": 65,
+  "default_rules_unchanged": true,
+  "original_actual_gate_and_receipts_preserved": true
+}

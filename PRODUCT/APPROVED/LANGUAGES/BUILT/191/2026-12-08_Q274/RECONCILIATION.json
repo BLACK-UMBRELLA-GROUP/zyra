@@ -1,0 +1,98 @@
+{
+  "baseline": "2a356c3d070fbdd47d5d5771f21b4e3d11610159",
+  "released": "2a17b4f7a51eb35862bf8ec0475d9444b851e711",
+  "held_count": 209,
+  "all_held_files_match_manifest": true,
+  "overlap": [
+    "SOURCE/README.md",
+    "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart"
+  ],
+  "required_reconciliation": {
+    "SOURCE/README.md": "Preserve entire line196 bank section and append held Languages section. Both are isolated additions at ancestor EOF.",
+    "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart": [
+      "Preserve fromSerialized loop: entry.key.startsWith('bio_') || retiredChapter3QuestionIds.contains(entry.key)",
+      "Preserve _pruneInvisibleAnswers: !bio && !retiredChapter3QuestionIds.contains(key) && !visibleKeys.contains(key)",
+      "Held language hunks start in presentation after line827 and do not overlap model sections at127/325."
+    ]
+  },
+  "protected_line196_paths": [
+    {
+      "path": "SOURCE/lib/data/chapter3_categories.dart",
+      "sha256": "2eee436a71665653c192911458501307a12af78372845d8fd5d6791c21963344"
+    },
+    {
+      "path": "SOURCE/lib/screens/onboarding/values_preferences_flow.dart",
+      "sha256": "59e7c23868f87feca7168db44c827470a31edc1d90b72058bb2a7f5f94c72394"
+    },
+    {
+      "path": "SOURCE/tools/compatibility_stage1/manifest.dart",
+      "sha256": "8b0d9851cc162b3abd5e164b3faf102509b29a6d12128c5b8579c15484edddd5"
+    },
+    {
+      "path": "SOURCE/supabase/tests/zyra_onboarding_bank_suite.sql",
+      "sha256": "85ee561e80bd4fc265ce8a87a45cda64d79bf9a9d300c27d42ac25985243c002"
+    },
+    {
+      "path": "SOURCE/test/onboarding_structure_test.dart",
+      "sha256": "e4fb555ac365124a60b21580d0cb119d0fd163f7212a6303e3dc6c3835652c2f"
+    },
+    {
+      "path": "SOURCE/test/compatibility_stage1_manifest_test.dart",
+      "sha256": "9a4785bcb65f94895f6a73a2d8584a79903ad3c03984280a73655caf3c85a870"
+    },
+    {
+      "path": "SOURCE/test/compatibility_stage1_validation_test.dart",
+      "sha256": "b1c1f3c1409a79481d31d1a76681e0c781a0101ee7a18de30421d97c45d680ab"
+    },
+    {
+      "path": "SOURCE/test/compatibility_stage1_applicability_test.dart",
+      "sha256": "95af946f5b37a538f1390368d9b90ff48d8168cde5f9f91e097496edb441a92a"
+    },
+    {
+      "path": "SOURCE/test/compatibility_editors_test.dart",
+      "sha256": "9e0eb3760e75f068b0d45aa94cc9759555f93abb24d1bb80b96194046dc9d2b3"
+    },
+    {
+      "path": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+      "sha256": "4d69d919ba4848d5bb62bae0c198fc65bd189c43b751e26564f2748951de8c1b"
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Chapter 3 Classification \u2014 Ch4 Mapping.md",
+      "sha256": "273572f2b322bc8fab917b2cfc1b94200ef0d9d9c54ca9e28b59311d4af6efee"
+    },
+    {
+      "path": "APP/Onboarding/SEEKER ONBOARDING QUESTIONS/Summary.md",
+      "sha256": "75d98673aea13332e9e0bd0d6ed09df7af1307831f2579d45f107a280c2dd636"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTION_BANK/BRIEFS/BUILD_BRIEF_2026-12-06_DROP_33.md",
+      "sha256": "659b97dbfa7feff50f6f1c6bc956a92337780b6b96107362a0c0941280e3e282"
+    },
+    {
+      "path": "PRODUCT/APPROVED/BUILD_QUEUE.md",
+      "sha256": "5152c4562cdc3780c6a8726aad82acda2f04b72b75641a881ddda5fc154e59a0"
+    },
+    {
+      "path": "PRODUCT/APPROVED/QUESTIONS.md",
+      "sha256": "8dddb60af72188e3e6b826005e3c15308cd6349bf8951f2d2538a155a8e08973"
+    },
+    {
+      "path": "PRODUCT/APPROVED/SERVER_CATCH_UP/SERVER_CATCH_UP.md",
+      "sha256": "07d47ad2dccb8318fdaf6eae0f68a4f15730f567b1c7284a4de192af6c684f7e"
+    },
+    {
+      "path": "MAP.md",
+      "sha256": "92f6c77230ce57d39ea90c83e2118d88e9709aa9dada3a8543761e1da34cdc1a"
+    }
+  ],
+  "recommendation": "Recover only explicit209 manifest paths plus exactly6generated metadata; reconcile2paths with ancestor. Do not materialize entire ancestor tree. Keep all existing196retired bank changes, tests, SQL, manifest and docs. Fresh gates must prove opaque saved answer preservation and active counts after localization.",
+  "postmerge": {
+    "protected_17_path_differences": [],
+    "editor_exact_held_plus_196_guards": true,
+    "readme_released_prefix_exact": true,
+    "cast_risks_repaired": 5,
+    "assertions_removed": 0,
+    "new_test_helper": "SOURCE/test/support/zyra_rendered_text.dart",
+    "native_or_flutter_invocations": 0
+  }
+}

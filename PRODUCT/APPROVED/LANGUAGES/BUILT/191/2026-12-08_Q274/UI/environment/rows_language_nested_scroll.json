@@ -1,0 +1,16 @@
+[
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ur_375_large_bottom",
+    "state": "language_ur_375_large_bottom",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ur_375_large_bottom.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  }
+]

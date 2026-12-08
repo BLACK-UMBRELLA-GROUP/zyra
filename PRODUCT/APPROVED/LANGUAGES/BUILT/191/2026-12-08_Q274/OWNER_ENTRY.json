@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-08T03:42:33.394193+00:00",
+  "owner": "01a253bd-9bf3-7261-9260-25cf445e7ff6",
+  "state": "ACTIVE sole SOURCE/index owner line191; helpers scoped",
+  "head": "2a17b4f7a51eb35862bf8ec0475d9444b851e711",
+  "start_pack_bytes": 27437,
+  "held_paths_verified": 209,
+  "materialized": 207,
+  "overlap_pending": [
+    "SOURCE/README.md",
+    "SOURCE/lib/dev/zyra_planned_compatibility_editors.dart"
+  ],
+  "generated": 6,
+  "entry_index_sha256": "430f7fb49c36b8f6744fbfdd0cfe7b7cc8857e8d770e30c032fb5971523306ba",
+  "scope": "Line191 only; new8Dec GO; Q274 AP030; no Q273 retry",
+  "deadline_hours": 6
+}

@@ -1,0 +1,510 @@
+{
+  "timestamp": "2026-12-08T03:43:49.697685+00:00",
+  "authority": [
+    "DOC-ZYRA-0593 fresh inventory",
+    "LANGUAGES_SPEC_CURRENT_VERSION_V2.md §4a",
+    "line196 DR-ZYRA-459"
+  ],
+  "scope": "Read-only retirement audit of the exact held catalog matrix against released line196; no native, Flutter, package, model or network action.",
+  "baseline": "2a356c3d070fbdd47d5d5771f21b4e3d11610159",
+  "current_head": "2a17b4f7a51eb35862bf8ec0475d9444b851e711",
+  "source_sha256": {
+    "SOURCE/lib/data/chapter3_categories.dart": "2eee436a71665653c192911458501307a12af78372845d8fd5d6791c21963344",
+    "SOURCE/lib/models/zyra_compatibility_area.dart": "53c212b2885d4bc328b2d9fbba2af932fe76dfabe3dd4ac166dfa0b13c58a00c",
+    "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart": "c97ac09a34480c6f929f3dedd41d8ad36a9ea08a1db38dfbbbf4947ac68ae0b5"
+  },
+  "old_rows": 105,
+  "current_rows": 73,
+  "retired_ids": [
+    "ch3_q10",
+    "ch3_q17",
+    "ch3_q21",
+    "ch3_q27",
+    "ch3_q32",
+    "ch3_q41",
+    "ch3_q42",
+    "ch3_q45",
+    "ch3_q58",
+    "ch3_q59",
+    "ch3_q62",
+    "ch3_q69",
+    "ch3_q76",
+    "ch3_q77",
+    "ch3_q79",
+    "ch3_q80",
+    "ch3_q82",
+    "ch3_q83",
+    "ch3_q88",
+    "ch3_q89",
+    "ch3_q91",
+    "ch3_q92",
+    "ch3_q93",
+    "ch3_q94",
+    "ch3_q96",
+    "ch3_q98",
+    "ch3_q99",
+    "ch3_q100",
+    "ch3_q101",
+    "ch3_q102",
+    "ch3_q103",
+    "ch3_q104"
+  ],
+  "unique_retired_prompts_and_options": 146,
+  "retired_strings_already_absent_all24": 129,
+  "retired_strings_still_cataloged": 17,
+  "shared_with_current_question_bank": 15,
+  "retained_runtime_consumers": {
+    "Daily": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q5",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q34",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q50",
+        "field": "option"
+      }
+    ],
+    "Extremely important": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q16",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q90",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q95",
+        "field": "option"
+      }
+    ],
+    "Fairly relaxed": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q15",
+        "field": "option"
+      }
+    ],
+    "Good": [
+      {
+        "file": "SOURCE/lib/models/zyra_compatibility_area.dart",
+        "line": 24,
+        "reader": "ZyraCompatibilityBand.good label; source-scan controlled-bank enumeration"
+      }
+    ],
+    "I'm trying to improve": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q43",
+        "field": "option"
+      }
+    ],
+    "It depends on the situation": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q31",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q74",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q75",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q78",
+        "field": "option"
+      }
+    ],
+    "Most days": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q33",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q50",
+        "field": "option"
+      }
+    ],
+    "No": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q2",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q3",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q9",
+        "field": "option"
+      }
+    ],
+    "Occasionally": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q5",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q7",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q33",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q34",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q39",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q40",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q44",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q49",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q50",
+        "field": "option"
+      }
+    ],
+    "One": [
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 13056,
+        "reader": "membership plan label (One/Basic)"
+      },
+      {
+        "file": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+        "line": 13082,
+        "reader": "membership plan label (One/Basic)"
+      }
+    ],
+    "Rarely": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q5",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q40",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q44",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q49",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q50",
+        "field": "option"
+      }
+    ],
+    "Several times a week": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q34",
+        "field": "option"
+      }
+    ],
+    "Somewhat important": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q43",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q48",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q73",
+        "field": "option"
+      }
+    ],
+    "Very important": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q30",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q43",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q48",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q73",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q84",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q90",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q95",
+        "field": "option"
+      }
+    ],
+    "Weekly": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q5",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q34",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q44",
+        "field": "option"
+      }
+    ],
+    "Which best describes you?": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q52",
+        "field": "prompt"
+      }
+    ],
+    "Yes": [
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q3",
+        "field": "option"
+      },
+      {
+        "file": "SOURCE/lib/data/chapter3_categories.dart",
+        "id": "ch3_q9",
+        "field": "option"
+      }
+    ]
+  },
+  "unreachable_retired_catalog_keys": [],
+  "removed_keys": [],
+  "decision": "No retirement-only catalog entry remains: all 17 intersections are shared active copy, so all 24 files are preserved byte-for-byte. The 129 exclusive strings are absent in every file. Removing Good or One would break active compatibility or membership copy.",
+  "current_matrix": {
+    "locales": [
+      "ar",
+      "az",
+      "bn",
+      "bs",
+      "de",
+      "en",
+      "es",
+      "fa",
+      "fr",
+      "ha",
+      "hi",
+      "id",
+      "it",
+      "kk",
+      "ms",
+      "nl",
+      "ps",
+      "ru",
+      "so",
+      "sq",
+      "sw",
+      "tr",
+      "ur",
+      "uz"
+    ],
+    "keys_per_locale": 3562,
+    "same_keys": true,
+    "nonempty": true,
+    "held_identical": true,
+    "sha256": {
+      "ar": "5011774b6258f0e07c28f6040c3ad0e73f6001041de21b71bf403eb7f983868d",
+      "az": "9e8ff2a4b220e73526116ee5877cce974aa5ff089e8bfcc34f19c839cb200ed5",
+      "bn": "ae7ca97afdaf759c10ab06a23e06165e565ff3d3770a7d4a0cfe1b3c00dddbd6",
+      "bs": "e5dc3727281123588fed6320c85523343652a0272e8a9db4158485db952fa35a",
+      "de": "7beccb9bb2b990b56b05acf4d65fc54c0cf8dfb479ae2e2d716dee16ed413823",
+      "en": "93373b8f7aeb2bf22dfce8292b0b78de1634a9747f335f99944d56956bd4df44",
+      "es": "b657992e2311f55e07013e8dfbc1d100275737ffb438a8806a11f7a6ebb591ce",
+      "fa": "afafbb7893f9888e3eea76188964080fc10ac83463f939af7c452894195d9915",
+      "fr": "b4a1f2f360151da882c4089c67e502236d0b9f9adb8751a92db521f0b94d0a61",
+      "ha": "08bbbfb5961121a09d02a828f80831860e59ba1d7afee782bde094c4ae07165f",
+      "hi": "47a504331f18304feb519b1f74732298be4885b8a62c17f90659fc66cdbb6ae1",
+      "id": "23b0fd77c2ebb3085e98d1b108b35533c6add43b7b036733f48192a525c5b68e",
+      "it": "1ddbc440d9dd3700b7cddee032049773352b04c0121dcef0f53afe3cb6270d3e",
+      "kk": "e8fff9d832aa38d8edd6989c846c925ff74c358208c0aed1a315f596e36f32d5",
+      "ms": "71e7679c56cc0081d2afc3535d4631c095f8330b6e34cb2e6979e8e213da3796",
+      "nl": "ab20c6fc0e78288ac0f0a4e659f95464a5fa2eeeead3625318bb9adc9112c986",
+      "ps": "6a38190af4e421342898f0a53d8bb877b559a7ab4c05405ec62d6a759c83f927",
+      "ru": "49de37c7043f16dfd66bf24139829c5e8b18e902ebd20ff0f22d575456eb4e70",
+      "so": "31fa0eb71d943f882fec03474c82264393855b5846357c22b054ee2a967386e1",
+      "sq": "2192dfbfead19e66071a57dc1f61f0b1e5885b9d6ce36db8694f014d48638eee",
+      "sw": "66d1cc07a6f62a45eaf290def5358790604e666f0677cda7fd9fc8e725ae45ac",
+      "tr": "356f3178d77a543528a1458b00d7f0e51f8c6aa0263f886bdf8c6cfef7783299",
+      "ur": "c6bfc4577e73366a4e3fa6d73089cd50474eea3a641fd1ae84c015c97dd6fc63",
+      "uz": "ffcfcf1881fa3bb2ccdc345d362157ad998fd9110012d51e96bb776021417f1c"
+    }
+  },
+  "retired_question_catalog_intersections": {
+    "ch3_q10": [
+      "No",
+      "One"
+    ],
+    "ch3_q17": [
+      "No"
+    ],
+    "ch3_q21": [
+      "No",
+      "Yes"
+    ],
+    "ch3_q27": [],
+    "ch3_q32": [],
+    "ch3_q41": [
+      "No",
+      "Yes"
+    ],
+    "ch3_q42": [
+      "No",
+      "Yes"
+    ],
+    "ch3_q45": [
+      "Daily",
+      "Occasionally",
+      "Rarely",
+      "Several times a week",
+      "Weekly"
+    ],
+    "ch3_q58": [
+      "Fairly relaxed"
+    ],
+    "ch3_q59": [
+      "Which best describes you?"
+    ],
+    "ch3_q62": [],
+    "ch3_q69": [],
+    "ch3_q76": [
+      "It depends on the situation"
+    ],
+    "ch3_q77": [],
+    "ch3_q79": [],
+    "ch3_q80": [
+      "I'm trying to improve",
+      "Occasionally"
+    ],
+    "ch3_q82": [
+      "Extremely important",
+      "Somewhat important",
+      "Very important"
+    ],
+    "ch3_q83": [
+      "It depends on the situation"
+    ],
+    "ch3_q88": [],
+    "ch3_q89": [],
+    "ch3_q91": [
+      "Most days",
+      "Occasionally",
+      "Weekly"
+    ],
+    "ch3_q92": [
+      "Most days",
+      "Occasionally",
+      "Rarely",
+      "Weekly"
+    ],
+    "ch3_q93": [
+      "Daily",
+      "Occasionally",
+      "Rarely",
+      "Several times a week",
+      "Weekly"
+    ],
+    "ch3_q94": [
+      "Good"
+    ],
+    "ch3_q96": [],
+    "ch3_q98": [],
+    "ch3_q99": [],
+    "ch3_q100": [
+      "Occasionally",
+      "Rarely",
+      "Several times a week",
+      "Weekly"
+    ],
+    "ch3_q101": [
+      "No",
+      "Yes"
+    ],
+    "ch3_q102": [
+      "No",
+      "Yes"
+    ],
+    "ch3_q103": [],
+    "ch3_q104": []
+  },
+  "q19_boundary": {
+    "retained": true,
+    "reason": "The only Founder-shell CompatibilityEditorScreen.preview route is trafficLights; preferenceQuestions excludes Ch4Status.none. q19 remains in data, saved-answer handling and old/legacy value editors untouched. It has no current planned-app preference reader."
+  },
+  "fresh_dart_inventory": "Root runs protected test/zyra_language_source_scan_test.dart after Q274 static prerequisite; old259-file inventory is not accepted as current proof."
+}

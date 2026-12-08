@@ -1,0 +1,2430 @@
+[
+  {
+    "name": "_body",
+    "offset": 161277,
+    "end": 161447,
+    "line": 4327,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "build",
+    "source": "_body(\n                                    _noticeCopy?.display(context) ?? _notice!,\n                                    small: true,\n                                  )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "_noticeCopy?.display(context) ?? _notice!",
+        "offset": 161320,
+        "end": 161361
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 161406,
+        "end": 161410
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 184557,
+    "end": 184894,
+    "line": 4984,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_discover",
+    "source": "_title(\n                _model.capacity == 1\n                    ? const ZyraSourceCopy(\"Your Journey has your focus.\")\n                    : const ZyraSourceCopy(\"Your Journey places are full.\"),\n                style: _model.capacity == 1\n                    ? ZyraText.bigLine()\n                    : ZyraText.title(),\n              )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "_model.capacity == 1\n                    ? const ZyraSourceCopy(\"Your Journey has your focus.\")\n                    : const ZyraSourceCopy(\"Your Journey places are full.\")",
+        "offset": 184581,
+        "end": 184752
+      },
+      {
+        "name": "style",
+        "expression": "_model.capacity == 1\n                    ? ZyraText.bigLine()\n                    : ZyraText.title()",
+        "offset": 184777,
+        "end": 184877
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 184952,
+    "end": 185437,
+    "line": 4993,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_discover",
+    "source": "_body(\n                _model.capacity == 1\n                    ? const ZyraSourceCopy(\n                        \"You are out of search while your Journey place is reserved or active.\",\n                      )\n                    : ZyraSourceCopy.capture(\n                        \"You are out of search while all {0} Journey places are reserved or active.\",\n                        arguments: {\"0\": _model.capacity},\n                      ),\n                small: true,\n              )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "_model.capacity == 1\n                    ? const ZyraSourceCopy(\n                        \"You are out of search while your Journey place is reserved or active.\",\n                      )\n                    : ZyraSourceCopy.capture(\n                        \"You are out of search while all {0} Journey places are reserved or active.\",\n                        arguments: {\"0\": _model.capacity},\n                      )",
+        "offset": 184975,
+        "end": 185391
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 185416,
+        "end": 185420
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 185538,
+    "end": 185948,
+    "line": 5006,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_discover",
+    "source": "_button(\n                  'draft_focus_journey',\n                  _model.capacity == 1\n                      ? const ZyraSourceCopy(\"Continue your Journey\")\n                      : const ZyraSourceCopy(\"View your Journeys\"),\n                  () => _currentJourneys.length == 1\n                      ? _journey(_focus!.id)\n                      : _tabTo(1),\n                  primary: true,\n                )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_focus_journey'",
+        "offset": 185565,
+        "end": 185586
+      },
+      {
+        "name": null,
+        "expression": "_model.capacity == 1\n                      ? const ZyraSourceCopy(\"Continue your Journey\")\n                      : const ZyraSourceCopy(\"View your Journeys\")",
+        "offset": 185606,
+        "end": 185763
+      },
+      {
+        "name": null,
+        "expression": "() => _currentJourneys.length == 1\n                      ? _journey(_focus!.id)\n                      : _tabTo(1)",
+        "offset": 185783,
+        "end": 185896
+      },
+      {
+        "name": "primary",
+        "expression": "true",
+        "offset": 185925,
+        "end": 185929
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 189394,
+    "end": 190023,
+    "line": 5106,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_discover",
+    "source": "_button(\n                            'concept_clear_filters',\n                            const ZyraSourceCopy(\"Clear filters\"),\n                            () => _act(() {\n                              _browseFilter = _keepingSavedOneFilters(\n                                const ZyraBrowseFilter(),\n                                _browseFilter,\n                              );\n                              _editingBrowseFilter = _browseFilter;\n                              _browseIndex = 0;\n                              if (!seekerBasic) _browseHistory.reset();\n                            }),\n                          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'concept_clear_filters'",
+        "offset": 189431,
+        "end": 189454
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Clear filters\")",
+        "offset": 189484,
+        "end": 189521
+      },
+      {
+        "name": null,
+        "expression": "() => _act(() {\n                              _browseFilter = _keepingSavedOneFilters(\n                                const ZyraBrowseFilter(),\n                                _browseFilter,\n                              );\n                              _editingBrowseFilter = _browseFilter;\n                              _browseIndex = 0;\n                              if (!seekerBasic) _browseHistory.reset();\n                            })",
+        "offset": 189551,
+        "end": 189994
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 190105,
+    "end": 190313,
+    "line": 5120,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_discover",
+    "source": "_button(\n                            'concept_edit_filters',\n                            const ZyraSourceCopy(\"Adjust filters\"),\n                            () => _open('filters'),\n                          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'concept_edit_filters'",
+        "offset": 190142,
+        "end": 190164
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Adjust filters\")",
+        "offset": 190194,
+        "end": 190232
+      },
+      {
+        "name": null,
+        "expression": "() => _open('filters')",
+        "offset": 190262,
+        "end": 190284
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 200455,
+    "end": 200790,
+    "line": 5397,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_hiddenProfileInspection",
+    "source": "_button(\n      'concept_hidden_inspection_unhide',\n      const ZyraSourceCopy(\"Unhide profile\"),\n      () {\n        if (!current()) return;\n        _move(() {\n          if (_model.unhide(person.id)) {\n            _clearPrivacyDate(person.id);\n            _pages.removeLast();\n          }\n        });\n      },\n      primary: true,\n    )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'concept_hidden_inspection_unhide'",
+        "offset": 200470,
+        "end": 200504
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Unhide profile\")",
+        "offset": 200512,
+        "end": 200550
+      },
+      {
+        "name": null,
+        "expression": "() {\n        if (!current()) return;\n        _move(() {\n          if (_model.unhide(person.id)) {\n            _clearPrivacyDate(person.id);\n            _pages.removeLast();\n          }\n        });\n      }",
+        "offset": 200558,
+        "end": 200762
+      },
+      {
+        "name": "primary",
+        "expression": "true",
+        "offset": 200779,
+        "end": 200783
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 200811,
+    "end": 202382,
+    "line": 5411,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_hiddenProfileInspection",
+    "source": "_button(\n      'concept_hidden_inspection_block',\n      const ZyraSourceCopy(\"Block profile\"),\n      () async {\n        if (!current() ||\n            _warnBeforePersonSafety(person, hide: false, canAct: current)) {\n          return;\n        }\n        final safetyRevision = _model.personSafetyRevision;\n        final attempt = _model.attemptRevisionFor(person.id);\n        if (await _confirmConceptAction(\n          sourceCopy: true,\n          titleArguments: {'0': person.firstName},\n\n          title: ZyraPlannedCopy.k18687b51fe41,\n          body: ZyraPlannedCopy.kb0ba3da74184,\n          personName: person.firstName,\n          primaryLabel: ZyraPlannedCopy.kfe810d74e7db,\n          secondaryLabel: ZyraPlannedCopy.k8e76f0627b3b,\n          peerIds: [person.id],\n          sheetKey: const ValueKey('concept_hidden_inspection_block_prompt'),\n          primaryKey: const ValueKey('concept_hidden_inspection_confirm_block'),\n          secondaryKey: const ValueKey('concept_hidden_inspection_cancel'),\n          canCommit: () =>\n              _isCurrentHiddenInspection(person.id, ownedModal: true) &&\n              _model.canApplyPersonSafety(\n                person.id,\n                hide: false,\n                expectedAttemptRevision: attempt,\n                expectedSafetyRevision: safetyRevision,\n                endCurrentJourney: false,\n              ),\n        )) {\n          _move(() {\n            if (_model.block(person.id)) {\n              _markPrivacyDate(person.id);\n              _pages.removeLast();\n            }\n          });\n        }\n      },\n    )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'concept_hidden_inspection_block'",
+        "offset": 200826,
+        "end": 200859
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Block profile\")",
+        "offset": 200867,
+        "end": 200904
+      },
+      {
+        "name": null,
+        "expression": "() async {\n        if (!current() ||\n            _warnBeforePersonSafety(person, hide: false, canAct: current)) {\n          return;\n        }\n        final safetyRevision = _model.personSafetyRevision;\n        final attempt = _model.attemptRevisionFor(person.id);\n        if (await _confirmConceptAction(\n          sourceCopy: true,\n          titleArguments: {'0': person.firstName},\n\n          title: ZyraPlannedCopy.k18687b51fe41,\n          body: ZyraPlannedCopy.kb0ba3da74184,\n          personName: person.firstName,\n          primaryLabel: ZyraPlannedCopy.kfe810d74e7db,\n          secondaryLabel: ZyraPlannedCopy.k8e76f0627b3b,\n          peerIds: [person.id],\n          sheetKey: const ValueKey('concept_hidden_inspection_block_prompt'),\n          primaryKey: const ValueKey('concept_hidden_inspection_confirm_block'),\n          secondaryKey: const ValueKey('concept_hidden_inspection_cancel'),\n          canCommit: () =>\n              _isCurrentHiddenInspection(person.id, ownedModal: true) &&\n              _model.canApplyPersonSafety(\n                person.id,\n                hide: false,\n                expectedAttemptRevision: attempt,\n                expectedSafetyRevision: safetyRevision,\n                endCurrentJourney: false,\n              ),\n        )) {\n          _move(() {\n            if (_model.block(person.id)) {\n              _markPrivacyDate(person.id);\n              _pages.removeLast();\n            }\n          });\n        }\n      }",
+        "offset": 200912,
+        "end": 202375
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 221213,
+    "end": 221375,
+    "line": 5970,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_connectionAction",
+    "source": "_connectionAction(\n    String key,\n    Object label,\n    IconData? icon,\n    VoidCallback? action, {\n    bool fitLabel = false,\n    bool dangerLabel = false,\n  })",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "String key",
+        "offset": 221236,
+        "end": 221246
+      },
+      {
+        "name": null,
+        "expression": "Object label",
+        "offset": 221252,
+        "end": 221264
+      },
+      {
+        "name": null,
+        "expression": "IconData? icon",
+        "offset": 221270,
+        "end": 221284
+      },
+      {
+        "name": null,
+        "expression": "VoidCallback? action",
+        "offset": 221290,
+        "end": 221310
+      },
+      {
+        "name": null,
+        "expression": "{\n    bool fitLabel = false,\n    bool dangerLabel = false,\n  }",
+        "offset": 221312,
+        "end": 221374
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 227053,
+    "end": 227394,
+    "line": 6144,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_draftPendingRestartCards",
+    "source": "_connectionAction(\n            'lock48_restart_profile_${p.id}',\n            const ZyraSourceCopy(\"View profile\"),\n            Icons.visibility_outlined,\n            _bound(() {\n              if (current() && _model.restartExpiresAt(p.id) != null) {\n                _open('profile', person: p.id);\n              }\n            }),\n          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'lock48_restart_profile_${p.id}'",
+        "offset": 227084,
+        "end": 227116
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"View profile\")",
+        "offset": 227130,
+        "end": 227166
+      },
+      {
+        "name": null,
+        "expression": "Icons.visibility_outlined",
+        "offset": 227180,
+        "end": 227205
+      },
+      {
+        "name": null,
+        "expression": "_bound(() {\n              if (current() && _model.restartExpiresAt(p.id) != null) {\n                _open('profile', person: p.id);\n              }\n            })",
+        "offset": 227219,
+        "end": 227381
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 231349,
+    "end": 231583,
+    "line": 6265,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_requests",
+    "source": "_connectionAction(\n            'concept_request_profile_${p.id}',\n            const ZyraSourceCopy(\"View profile\"),\n            Icons.visibility_outlined,\n            requestAction(p, () => _open('profile', person: p.id)),\n          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'concept_request_profile_${p.id}'",
+        "offset": 231380,
+        "end": 231413
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"View profile\")",
+        "offset": 231427,
+        "end": 231463
+      },
+      {
+        "name": null,
+        "expression": "Icons.visibility_outlined",
+        "offset": 231477,
+        "end": 231502
+      },
+      {
+        "name": null,
+        "expression": "requestAction(p, () => _open('profile', person: p.id))",
+        "offset": 231516,
+        "end": 231570
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 231690,
+    "end": 232014,
+    "line": 6273,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_requests",
+    "source": "_connectionAction(\n                    'draft_decline_${p.id}',\n                    const ZyraSourceCopy(\"Decline\"),\n                    null,\n                    requestAction(\n                      p,\n                      () => _act(() => _result(_model.declineReceived(p.id))),\n                    ),\n                  )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_decline_${p.id}'",
+        "offset": 231729,
+        "end": 231752
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Decline\")",
+        "offset": 231774,
+        "end": 231805
+      },
+      {
+        "name": null,
+        "expression": "null",
+        "offset": 231827,
+        "end": 231831
+      },
+      {
+        "name": null,
+        "expression": "requestAction(\n                      p,\n                      () => _act(() => _result(_model.declineReceived(p.id))),\n                    )",
+        "offset": 231853,
+        "end": 231993
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 232034,
+    "end": 232351,
+    "line": 6282,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_requests",
+    "source": "_connectionAction(\n                    'draft_accept_${p.id}',\n                    const ZyraSourceCopy(\"Accept request\"),\n                    null,\n                    _model.canAttemptAccept(p.id)\n                        ? requestAction(p, () => _accept(p, true))\n                        : null,\n                  )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_accept_${p.id}'",
+        "offset": 232073,
+        "end": 232095
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Accept request\")",
+        "offset": 232117,
+        "end": 232155
+      },
+      {
+        "name": null,
+        "expression": "null",
+        "offset": 232177,
+        "end": 232181
+      },
+      {
+        "name": null,
+        "expression": "_model.canAttemptAccept(p.id)\n                        ? requestAction(p, () => _accept(p, true))\n                        : null",
+        "offset": 232203,
+        "end": 232330
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 232516,
+    "end": 232795,
+    "line": 6295,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_requests",
+    "source": "_connectionAction(\n                          'draft_waiting_confirm_${p.id}',\n                          'Demo: ${p.firstName} confirms',\n                          Icons.check,\n                          requestAction(p, () => _completeWaitingRequest(p)),\n                        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_waiting_confirm_${p.id}'",
+        "offset": 232561,
+        "end": 232592
+      },
+      {
+        "name": null,
+        "expression": "'Demo: ${p.firstName} confirms'",
+        "offset": 232620,
+        "end": 232651
+      },
+      {
+        "name": null,
+        "expression": "Icons.check",
+        "offset": 232679,
+        "end": 232690
+      },
+      {
+        "name": null,
+        "expression": "requestAction(p, () => _completeWaitingRequest(p))",
+        "offset": 232718,
+        "end": 232768
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 232821,
+    "end": 233212,
+    "line": 6301,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_requests",
+    "source": "_connectionAction(\n                          'draft_waiting_decline_${p.id}',\n                          \"Demo: ${p.firstName} doesn't go ahead\",\n                          Icons.close,\n                          requestAction(\n                            p,\n                            () => _act(() => _model.letAcceptedRequestGo(p.id)),\n                          ),\n                        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_waiting_decline_${p.id}'",
+        "offset": 232866,
+        "end": 232897
+      },
+      {
+        "name": null,
+        "expression": "\"Demo: ${p.firstName} doesn't go ahead\"",
+        "offset": 232925,
+        "end": 232964
+      },
+      {
+        "name": null,
+        "expression": "Icons.close",
+        "offset": 232992,
+        "end": 233003
+      },
+      {
+        "name": null,
+        "expression": "requestAction(\n                            p,\n                            () => _act(() => _model.letAcceptedRequestGo(p.id)),\n                          )",
+        "offset": 233031,
+        "end": 233185
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 233286,
+    "end": 233570,
+    "line": 6312,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_requests",
+    "source": "_connectionAction(\n                          'draft_choose_place_${p.id}',\n                          const ZyraSourceCopy(\"Choose a place\"),\n                          Icons.check,\n                          requestAction(p, () => _openAcceptedCapacity(p.id)),\n                        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_choose_place_${p.id}'",
+        "offset": 233331,
+        "end": 233359
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Choose a place\")",
+        "offset": 233387,
+        "end": 233425
+      },
+      {
+        "name": null,
+        "expression": "Icons.check",
+        "offset": 233453,
+        "end": 233464
+      },
+      {
+        "name": null,
+        "expression": "requestAction(p, () => _openAcceptedCapacity(p.id))",
+        "offset": 233492,
+        "end": 233543
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 233596,
+    "end": 233972,
+    "line": 6318,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_requests",
+    "source": "_connectionAction(\n                          'draft_let_go_${p.id}',\n                          const ZyraSourceCopy(\"Let it go\"),\n                          Icons.close,\n                          requestAction(\n                            p,\n                            () => _act(() => _model.letAcceptedRequestGo(p.id)),\n                          ),\n                        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_let_go_${p.id}'",
+        "offset": 233641,
+        "end": 233663
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Let it go\")",
+        "offset": 233691,
+        "end": 233724
+      },
+      {
+        "name": null,
+        "expression": "Icons.close",
+        "offset": 233752,
+        "end": 233763
+      },
+      {
+        "name": null,
+        "expression": "requestAction(\n                            p,\n                            () => _act(() => _model.letAcceptedRequestGo(p.id)),\n                          )",
+        "offset": 233791,
+        "end": 233945
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 234084,
+    "end": 234404,
+    "line": 6331,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_requests",
+    "source": "_connectionAction(\n                    'draft_recipient_${p.id}',\n                    'Demo: ${p.firstName} accepts',\n                    Icons.check,\n                    _model.canAttemptAccept(p.id)\n                        ? requestAction(p, () => _accept(p, false))\n                        : null,\n                  )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_recipient_${p.id}'",
+        "offset": 234123,
+        "end": 234148
+      },
+      {
+        "name": null,
+        "expression": "'Demo: ${p.firstName} accepts'",
+        "offset": 234170,
+        "end": 234200
+      },
+      {
+        "name": null,
+        "expression": "Icons.check",
+        "offset": 234222,
+        "end": 234233
+      },
+      {
+        "name": null,
+        "expression": "_model.canAttemptAccept(p.id)\n                        ? requestAction(p, () => _accept(p, false))\n                        : null",
+        "offset": 234255,
+        "end": 234383
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 234424,
+    "end": 234752,
+    "line": 6339,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_requests",
+    "source": "_connectionAction(\n                    'draft_cancel_${p.id}',\n                    const ZyraSourceCopy(\"Cancel request\"),\n                    Icons.close,\n                    requestAction(\n                      p,\n                      () => _act(() => _result(_model.cancel(p.id))),\n                    ),\n                  )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_cancel_${p.id}'",
+        "offset": 234463,
+        "end": 234485
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Cancel request\")",
+        "offset": 234507,
+        "end": 234545
+      },
+      {
+        "name": null,
+        "expression": "Icons.close",
+        "offset": 234567,
+        "end": 234578
+      },
+      {
+        "name": null,
+        "expression": "requestAction(\n                      p,\n                      () => _act(() => _result(_model.cancel(p.id))),\n                    )",
+        "offset": 234600,
+        "end": 234731
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 251527,
+    "end": 251584,
+    "line": 6832,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyCompatibility",
+    "source": "_heading(const ZyraSourceCopy(\"Compatibility score\"), '')",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Compatibility score\")",
+        "offset": 251536,
+        "end": 251579
+      },
+      {
+        "name": null,
+        "expression": "''",
+        "offset": 251581,
+        "end": 251583
+      }
+    ]
+  },
+  {
+    "name": "_eyebrow",
+    "offset": 251612,
+    "end": 251675,
+    "line": 6834,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyCompatibility",
+    "source": "_eyebrow(const ZyraSourceCopy(\"COMPATIBILITY REVEAL COMPLETE\"))",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"COMPATIBILITY REVEAL COMPLETE\")",
+        "offset": 251621,
+        "end": 251674
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 251687,
+    "end": 251730,
+    "line": 6835,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyCompatibility",
+    "source": "_title(const ZyraSourceCopy(\"Your result\"))",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Your result\")",
+        "offset": 251694,
+        "end": 251729
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 251742,
+    "end": 251911,
+    "line": 6836,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyCompatibility",
+    "source": "_body(\n            const ZyraSourceCopy(\n              \"You both chose to reveal. Your result is not available yet.\",\n            ),\n            small: true,\n          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\n              \"You both chose to reveal. Your result is not available yet.\",\n            )",
+        "offset": 251761,
+        "end": 251873
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 251894,
+        "end": 251898
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 255621,
+    "end": 256046,
+    "line": 6948,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyDisclosureLocked",
+    "source": "_heading(\n                    bio\n                        ? const ZyraSourceCopy(\"Journey Bio\")\n                        : const ZyraSourceCopy(\"Compatibility score\"),\n                    bio\n                        ? ZyraSourceCopy.capture(\n                            \"You and {0}\",\n                            arguments: {\"0\": person.firstName},\n                          )\n                        : '',\n                  )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "bio\n                        ? const ZyraSourceCopy(\"Journey Bio\")\n                        : const ZyraSourceCopy(\"Compatibility score\")",
+        "offset": 255651,
+        "end": 255786
+      },
+      {
+        "name": null,
+        "expression": "bio\n                        ? ZyraSourceCopy.capture(\n                            \"You and {0}\",\n                            arguments: {\"0\": person.firstName},\n                          )\n                        : ''",
+        "offset": 255808,
+        "end": 256025
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 257534,
+    "end": 258128,
+    "line": 6992,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyDisclosureLocked",
+    "source": "_button(\n                    'draft_disclosure_continue_${person.id}',\n                    const ZyraSourceCopy(\"Continue Journey\"),\n                    () {\n                      if (fresh() &&\n                          revision == _uiRevision &&\n                          page == _page &&\n                          _personId == person.id &&\n                          _canAddressJourneyDisclosure(person.id)) {\n                        _journey(person.id);\n                      }\n                    },\n                    primary: true,\n                    fitLabel: true,\n                  )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_disclosure_continue_${person.id}'",
+        "offset": 257563,
+        "end": 257603
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Continue Journey\")",
+        "offset": 257625,
+        "end": 257665
+      },
+      {
+        "name": null,
+        "expression": "() {\n                      if (fresh() &&\n                          revision == _uiRevision &&\n                          page == _page &&\n                          _personId == person.id &&\n                          _canAddressJourneyDisclosure(person.id)) {\n                        _journey(person.id);\n                      }\n                    }",
+        "offset": 257687,
+        "end": 258036
+      },
+      {
+        "name": "primary",
+        "expression": "true",
+        "offset": 258067,
+        "end": 258071
+      },
+      {
+        "name": "fitLabel",
+        "expression": "true",
+        "offset": 258103,
+        "end": 258107
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 261697,
+    "end": 261994,
+    "line": 7116,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_endedJourneyCard",
+    "source": "_connectionAction(\n        'draft_ended_view_$id',\n        const ZyraSourceCopy(\"View Timeline\"),\n        Icons.history_outlined,\n        () {\n          if (current()) {\n            _sampleEndedArchiveAttemptId = null;\n            _open('ended_archive', person: id);\n          }\n        },\n      )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_ended_view_$id'",
+        "offset": 261724,
+        "end": 261746
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"View Timeline\")",
+        "offset": 261756,
+        "end": 261793
+      },
+      {
+        "name": null,
+        "expression": "Icons.history_outlined",
+        "offset": 261803,
+        "end": 261825
+      },
+      {
+        "name": null,
+        "expression": "() {\n          if (current()) {\n            _sampleEndedArchiveAttemptId = null;\n            _open('ended_archive', person: id);\n          }\n        }",
+        "offset": 261835,
+        "end": 261985
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 262021,
+    "end": 262343,
+    "line": 7128,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_endedJourneyCard",
+    "source": "_connectionAction(\n          'draft_ended_restart_$id',\n          const ZyraSourceCopy(\"Request a new Journey\"),\n          Icons.people_outline,\n          _canRequestEndedRestart(id)\n              ? () {\n                  if (current()) _open('ended_restart', person: id);\n                }\n              : null,\n        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_ended_restart_$id'",
+        "offset": 262050,
+        "end": 262075
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Request a new Journey\")",
+        "offset": 262087,
+        "end": 262132
+      },
+      {
+        "name": null,
+        "expression": "Icons.people_outline",
+        "offset": 262144,
+        "end": 262164
+      },
+      {
+        "name": null,
+        "expression": "_canRequestEndedRestart(id)\n              ? () {\n                  if (current()) _open('ended_restart', person: id);\n                }\n              : null",
+        "offset": 262176,
+        "end": 262332
+      }
+    ]
+  },
+  {
+    "name": "_connectionAction",
+    "offset": 262353,
+    "end": 262612,
+    "line": 7138,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_endedJourneyCard",
+    "source": "_connectionAction(\n          'draft_ended_remove_$id',\n          const ZyraSourceCopy(\"Remove from my Journeys\"),\n          Icons.close,\n          () {\n            if (current()) _removeEndedJourney(person);\n          },\n          dangerLabel: true,\n        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_ended_remove_$id'",
+        "offset": 262382,
+        "end": 262406
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Remove from my Journeys\")",
+        "offset": 262418,
+        "end": 262465
+      },
+      {
+        "name": null,
+        "expression": "Icons.close",
+        "offset": 262477,
+        "end": 262488
+      },
+      {
+        "name": null,
+        "expression": "() {\n            if (current()) _removeEndedJourney(person);\n          }",
+        "offset": 262500,
+        "end": 262572
+      },
+      {
+        "name": "dangerLabel",
+        "expression": "true",
+        "offset": 262597,
+        "end": 262601
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 266642,
+    "end": 266782,
+    "line": 7265,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_endedJourneyDetail",
+    "source": "_heading(\n        bio\n            ? const ZyraSourceCopy(\"Journey Bio\")\n            : const ZyraSourceCopy(\"Guardians\"),\n        '',\n      )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "bio\n            ? const ZyraSourceCopy(\"Journey Bio\")\n            : const ZyraSourceCopy(\"Guardians\")",
+        "offset": 266660,
+        "end": 266761
+      },
+      {
+        "name": null,
+        "expression": "''",
+        "offset": 266771,
+        "end": 266773
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 266806,
+    "end": 266971,
+    "line": 7272,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_endedJourneyDetail",
+    "source": "_title(\n          bio\n              ? const ZyraSourceCopy(\"Not shared in this Journey\")\n              : const ZyraSourceCopy(\"No saved Guardian details\"),\n        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "bio\n              ? const ZyraSourceCopy(\"Not shared in this Journey\")\n              : const ZyraSourceCopy(\"No saved Guardian details\")",
+        "offset": 266824,
+        "end": 266960
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 266981,
+    "end": 267404,
+    "line": 7277,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_endedJourneyDetail",
+    "source": "_body(\n          bio\n              ? const ZyraSourceCopy(\n                  \"Journey Bio was not shared before this Journey ended. Opening its archive does not unlock private details.\",\n                )\n              : const ZyraSourceCopy(\n                  \"No Guardian details were saved in this archive. Today’s Guardian list is not a record of this past Journey.\",\n                ),\n          small: true,\n        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "bio\n              ? const ZyraSourceCopy(\n                  \"Journey Bio was not shared before this Journey ended. Opening its archive does not unlock private details.\",\n                )\n              : const ZyraSourceCopy(\n                  \"No Guardian details were saved in this archive. Today’s Guardian list is not a record of this past Journey.\",\n                )",
+        "offset": 266998,
+        "end": 267370
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 267389,
+        "end": 267393
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 270023,
+    "end": 270067,
+    "line": 7362,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyView",
+    "source": "_title(const ZyraSourceCopy(\"Not taken up\"))",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Not taken up\")",
+        "offset": 270030,
+        "end": 270066
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 270113,
+    "end": 270345,
+    "line": 7364,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyView",
+    "source": "_body(\n              ZyraSourceCopy.capture(\n                \"You can ask again after {0} days.\",\n                arguments: {\"0\": askAgain.difference(close.movedAt).inDays},\n              ),\n              small: true,\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "ZyraSourceCopy.capture(\n                \"You can ask again after {0} days.\",\n                arguments: {\"0\": askAgain.difference(close.movedAt).inDays},\n              )",
+        "offset": 270134,
+        "end": 270303
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 270326,
+        "end": 270330
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 273815,
+    "end": 273958,
+    "line": 7470,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_archiveView",
+    "source": "_title(\n                  const ZyraSourceCopy(\"A chapter kept, not reopened.\"),\n                  style: ZyraText.bigLine(),\n                )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"A chapter kept, not reopened.\")",
+        "offset": 273841,
+        "end": 273894
+      },
+      {
+        "name": "style",
+        "expression": "ZyraText.bigLine()",
+        "offset": 273921,
+        "end": 273939
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 273976,
+    "end": 274200,
+    "line": 7474,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_archiveView",
+    "source": "_body(\n                  const ZyraSourceCopy(\n                    \"This ended Journey is read-only. No messages or new request can reopen this attempt.\",\n                  ),\n                  small: true,\n                )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\n                    \"This ended Journey is read-only. No messages or new request can reopen this attempt.\",\n                  )",
+        "offset": 274001,
+        "end": 274150
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 274177,
+        "end": 274181
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 274344,
+    "end": 274384,
+    "line": 7483,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_archiveView",
+    "source": "_title(const ZyraSourceCopy(\"Messages\"))",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Messages\")",
+        "offset": 274351,
+        "end": 274383
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 274402,
+    "end": 274532,
+    "line": 7484,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_archiveView",
+    "source": "_body(\n                  const ZyraSourceCopy(\"No real conversation is loaded.\"),\n                  small: true,\n                )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"No real conversation is loaded.\")",
+        "offset": 274427,
+        "end": 274482
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 274509,
+        "end": 274513
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 274741,
+    "end": 275140,
+    "line": 7491,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_archiveView",
+    "source": "_body(\n                      ZyraSourceCopy.capture(\n                        \"{0} · {1}\",\n                        arguments: {\n                          \"0\": message.mine\n                              ? const ZyraSourceCopy('You')\n                              : person.firstName,\n                          \"1\": message.text,\n                        },\n                      ),\n                    )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "ZyraSourceCopy.capture(\n                        \"{0} · {1}\",\n                        arguments: {\n                          \"0\": message.mine\n                              ? const ZyraSourceCopy('You')\n                              : person.firstName,\n                          \"1\": message.text,\n                        },\n                      )",
+        "offset": 274770,
+        "end": 275117
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 275263,
+    "end": 275450,
+    "line": 7504,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_archiveView",
+    "source": "_body(\n                      ZyraSourceCopy.capture(\n                        \"You · {0}\",\n                        arguments: {\"0\": message},\n                      ),\n                    )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "ZyraSourceCopy.capture(\n                        \"You · {0}\",\n                        arguments: {\"0\": message},\n                      )",
+        "offset": 275292,
+        "end": 275427
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 275540,
+    "end": 275679,
+    "line": 7511,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_archiveView",
+    "source": "_body(\n                      const ZyraSourceCopy(\"No messages in this archive.\"),\n                      small: true,\n                    )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"No messages in this archive.\")",
+        "offset": 275569,
+        "end": 275621
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 275652,
+        "end": 275656
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 276950,
+    "end": 277078,
+    "line": 7563,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyLocalActions",
+    "source": "_title(\n              const ZyraSourceCopy(\"Choose to begin, together.\"),\n              style: ZyraText.bigLine(),\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Choose to begin, together.\")",
+        "offset": 276972,
+        "end": 277022
+      },
+      {
+        "name": "style",
+        "expression": "ZyraText.bigLine()",
+        "offset": 277045,
+        "end": 277063
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 277092,
+    "end": 277348,
+    "line": 7567,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyLocalActions",
+    "source": "_body(\n              const ZyraSourceCopy(\n                \"You both accepted the invitation. Each person still chooses to begin. Until then, no conversation or private compatibility result opens.\",\n              ),\n              small: true,\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\n                \"You both accepted the invitation. Each person still chooses to begin. Until then, no conversation or private compatibility result opens.\",\n              )",
+        "offset": 277113,
+        "end": 277306
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 277329,
+        "end": 277333
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 277362,
+    "end": 277564,
+    "line": 7573,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyLocalActions",
+    "source": "_body(\n              _model.isReady(id)\n                  ? const ZyraSourceCopy(\"You: ready\")\n                  : const ZyraSourceCopy(\"You: not yet confirmed\"),\n              gold: true,\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "_model.isReady(id)\n                  ? const ZyraSourceCopy(\"You: ready\")\n                  : const ZyraSourceCopy(\"You: not yet confirmed\")",
+        "offset": 277383,
+        "end": 277523
+      },
+      {
+        "name": "gold",
+        "expression": "true",
+        "offset": 277545,
+        "end": 277549
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 277578,
+    "end": 278222,
+    "line": 7579,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyLocalActions",
+    "source": "_body(\n              _model.isReady(id) &&\n                      _model.readyReminderAt(id, forPeer: true) != null\n                  ? ZyraSourceCopy.capture(\n                      \"Waiting for {0}\",\n                      arguments: {\"0\": p.firstName},\n                    )\n                  : _model.peerIsReady(id)\n                  ? ZyraSourceCopy.capture(\n                      \"{0}: ready\",\n                      arguments: {\"0\": p.firstName},\n                    )\n                  : ZyraSourceCopy.capture(\n                      \"{0}: waiting\",\n                      arguments: {\"0\": p.firstName},\n                    ),\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "_model.isReady(id) &&\n                      _model.readyReminderAt(id, forPeer: true) != null\n                  ? ZyraSourceCopy.capture(\n                      \"Waiting for {0}\",\n                      arguments: {\"0\": p.firstName},\n                    )\n                  : _model.peerIsReady(id)\n                  ? ZyraSourceCopy.capture(\n                      \"{0}: ready\",\n                      arguments: {\"0\": p.firstName},\n                    )\n                  : ZyraSourceCopy.capture(\n                      \"{0}: waiting\",\n                      arguments: {\"0\": p.firstName},\n                    )",
+        "offset": 277599,
+        "end": 278207
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 278236,
+    "end": 278621,
+    "line": 7596,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyLocalActions",
+    "source": "_button(\n              'draft_ready_$id',\n              _model.isReady(id)\n                  ? const ZyraSourceCopy(\"You are ready\")\n                  : const ZyraSourceCopy(\"I’m ready to begin\"),\n              _model.isReady(id)\n                  ? null\n                  : () => _act(() => _model.markReady(id)),\n              primary: true,\n              inCard: true,\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_ready_$id'",
+        "offset": 278259,
+        "end": 278276
+      },
+      {
+        "name": null,
+        "expression": "_model.isReady(id)\n                  ? const ZyraSourceCopy(\"You are ready\")\n                  : const ZyraSourceCopy(\"I’m ready to begin\")",
+        "offset": 278292,
+        "end": 278431
+      },
+      {
+        "name": null,
+        "expression": "_model.isReady(id)\n                  ? null\n                  : () => _act(() => _model.markReady(id))",
+        "offset": 278447,
+        "end": 278549
+      },
+      {
+        "name": "primary",
+        "expression": "true",
+        "offset": 278574,
+        "end": 278578
+      },
+      {
+        "name": "inCard",
+        "expression": "true",
+        "offset": 278602,
+        "end": 278606
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 278635,
+    "end": 278910,
+    "line": 7607,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyLocalActions",
+    "source": "_button(\n              'draft_peer_ready_$id',\n              'Demo: ${p.firstName} confirms readiness',\n              _model.peerIsReady(id)\n                  ? null\n                  : () => _act(() => _model.simulatePeerReady(id)),\n              inCard: true,\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_peer_ready_$id'",
+        "offset": 278658,
+        "end": 278680
+      },
+      {
+        "name": null,
+        "expression": "'Demo: ${p.firstName} confirms readiness'",
+        "offset": 278696,
+        "end": 278737
+      },
+      {
+        "name": null,
+        "expression": "_model.peerIsReady(id)\n                  ? null\n                  : () => _act(() => _model.simulatePeerReady(id))",
+        "offset": 278753,
+        "end": 278867
+      },
+      {
+        "name": "inCard",
+        "expression": "true",
+        "offset": 278891,
+        "end": 278895
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 278924,
+    "end": 279169,
+    "line": 7615,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyLocalActions",
+    "source": "_button(\n              'draft_begin_$id',\n              const ZyraSourceCopy(\"Begin your Journey\"),\n              _model.isReady(id) && _model.peerIsReady(id) ? begin : null,\n              primary: true,\n              inCard: true,\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_begin_$id'",
+        "offset": 278947,
+        "end": 278964
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Begin your Journey\")",
+        "offset": 278980,
+        "end": 279022
+      },
+      {
+        "name": null,
+        "expression": "_model.isReady(id) && _model.peerIsReady(id) ? begin : null",
+        "offset": 279038,
+        "end": 279097
+      },
+      {
+        "name": "primary",
+        "expression": "true",
+        "offset": 279122,
+        "end": 279126
+      },
+      {
+        "name": "inCard",
+        "expression": "true",
+        "offset": 279150,
+        "end": 279154
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 279265,
+    "end": 279396,
+    "line": 7625,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyLocalActions",
+    "source": "_title(\n              const ZyraSourceCopy(\"A chapter kept, not reopened.\"),\n              style: ZyraText.bigLine(),\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"A chapter kept, not reopened.\")",
+        "offset": 279287,
+        "end": 279340
+      },
+      {
+        "name": "style",
+        "expression": "ZyraText.bigLine()",
+        "offset": 279363,
+        "end": 279381
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 279410,
+    "end": 279637,
+    "line": 7629,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyLocalActions",
+    "source": "_body(\n              const ZyraSourceCopy(\n                \"This attempt has ended. Its Timeline remains read-only. No messages or new request can reopen this attempt.\",\n              ),\n              small: true,\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\n                \"This attempt has ended. Its Timeline remains read-only. No messages or new request can reopen this attempt.\",\n              )",
+        "offset": 279431,
+        "end": 279595
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 279618,
+        "end": 279622
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 279923,
+    "end": 280062,
+    "line": 7643,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyLocalActions",
+    "source": "_button(\n            'draft_end_$id',\n            const ZyraSourceCopy(\"End Journey\"),\n            () => _confirmJourneyEnd(p),\n          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_end_$id'",
+        "offset": 279944,
+        "end": 279959
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"End Journey\")",
+        "offset": 279973,
+        "end": 280008
+      },
+      {
+        "name": null,
+        "expression": "() => _confirmJourneyEnd(p)",
+        "offset": 280022,
+        "end": 280049
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 281707,
+    "end": 281860,
+    "line": 7691,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_stageContent",
+    "source": "_button(\n                'concept_missing_main',\n                const ZyraSourceCopy(\"Go to Guardian\"),\n                () => _tabTo(3),\n              )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'concept_missing_main'",
+        "offset": 281732,
+        "end": 281754
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Go to Guardian\")",
+        "offset": 281772,
+        "end": 281810
+      },
+      {
+        "name": null,
+        "expression": "() => _tabTo(3)",
+        "offset": 281828,
+        "end": 281843
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 287505,
+    "end": 287653,
+    "line": 7841,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_stageContent",
+    "source": "_button(\n              'concept_stage_guardians',\n              const ZyraSourceCopy(\"Go to Guardian\"),\n              () => _tabTo(3),\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'concept_stage_guardians'",
+        "offset": 287528,
+        "end": 287553
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Go to Guardian\")",
+        "offset": 287569,
+        "end": 287607
+      },
+      {
+        "name": null,
+        "expression": "() => _tabTo(3)",
+        "offset": 287623,
+        "end": 287638
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 291069,
+    "end": 291167,
+    "line": 7939,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_stageContent",
+    "source": "_body(\n              ZyraSourceCopy.capture(\"You · {0}\", arguments: {\"0\": message}),\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "ZyraSourceCopy.capture(\"You · {0}\", arguments: {\"0\": message})",
+        "offset": 291090,
+        "end": 291152
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 291538,
+    "end": 292081,
+    "line": 7952,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_stageContent",
+    "source": "_button(\n            'concept_send_message',\n            'Add sample message',\n            _model.conversationOpen(id)\n                ? () => _act(() {\n                    if (!_model.conversationOpen(id)) return;\n                    final text = _message.text.trim();\n                    if (text.isEmpty) return;\n                    (_messages[id] ??= []).add(text);\n                    _model.markJourneyActivity(id);\n                    _message.clear();\n                  })\n                : null,\n            primary: true,\n          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'concept_send_message'",
+        "offset": 291559,
+        "end": 291581
+      },
+      {
+        "name": null,
+        "expression": "'Add sample message'",
+        "offset": 291595,
+        "end": 291615
+      },
+      {
+        "name": null,
+        "expression": "_model.conversationOpen(id)\n                ? () => _act(() {\n                    if (!_model.conversationOpen(id)) return;\n                    final text = _message.text.trim();\n                    if (text.isEmpty) return;\n                    (_messages[id] ??= []).add(text);\n                    _model.markJourneyActivity(id);\n                    _message.clear();\n                  })\n                : null",
+        "offset": 291629,
+        "end": 292041
+      },
+      {
+        "name": "primary",
+        "expression": "true",
+        "offset": 292064,
+        "end": 292068
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 292113,
+    "end": 292497,
+    "line": 7968,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_stageContent",
+    "source": "_button(\n            'draft_stage_ready_$id',\n            _model.hasChosenStageContinue(id)\n                ? const ZyraSourceCopy(\"You chose to continue\")\n                : const ZyraSourceCopy(\"I’m ready for the next step\"),\n            _model.canChooseStageContinue(id)\n                ? () => _act(() => _result(_model.chooseStageContinue(id)))\n                : null,\n          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_stage_ready_$id'",
+        "offset": 292134,
+        "end": 292157
+      },
+      {
+        "name": null,
+        "expression": "_model.hasChosenStageContinue(id)\n                ? const ZyraSourceCopy(\"You chose to continue\")\n                : const ZyraSourceCopy(\"I’m ready for the next step\")",
+        "offset": 292171,
+        "end": 292338
+      },
+      {
+        "name": null,
+        "expression": "_model.canChooseStageContinue(id)\n                ? () => _act(() => _result(_model.chooseStageContinue(id)))\n                : null",
+        "offset": 292352,
+        "end": 292484
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 292509,
+    "end": 292983,
+    "line": 7977,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_stageContent",
+    "source": "_button(\n            'draft_stage_next_$id',\n            const ZyraSourceCopy(\"Continue together\"),\n            _model.canAdvanceStage(id)\n                ? () => _act(\n                    () => _result(\n                      stage.value == 'compatibility_reveal'\n                          ? _model.beginBioStep(id)\n                          : _model.advanceStage(id),\n                    ),\n                  )\n                : null,\n            primary: true,\n          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_stage_next_$id'",
+        "offset": 292530,
+        "end": 292552
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Continue together\")",
+        "offset": 292566,
+        "end": 292607
+      },
+      {
+        "name": null,
+        "expression": "_model.canAdvanceStage(id)\n                ? () => _act(\n                    () => _result(\n                      stage.value == 'compatibility_reveal'\n                          ? _model.beginBioStep(id)\n                          : _model.advanceStage(id),\n                    ),\n                  )\n                : null",
+        "offset": 292621,
+        "end": 292943
+      },
+      {
+        "name": "primary",
+        "expression": "true",
+        "offset": 292966,
+        "end": 292970
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 299471,
+    "end": 299524,
+    "line": 8177,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_guardianAccessAgreement",
+    "source": "_heading(const ZyraSourceCopy(\"Guardian access\"), '')",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Guardian access\")",
+        "offset": 299480,
+        "end": 299519
+      },
+      {
+        "name": null,
+        "expression": "''",
+        "offset": 299521,
+        "end": 299523
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 299548,
+    "end": 299600,
+    "line": 8179,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_guardianAccessAgreement",
+    "source": "_title(const ZyraSourceCopy(\"For this new Journey\"))",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"For this new Journey\")",
+        "offset": 299555,
+        "end": 299599
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 299610,
+    "end": 299830,
+    "line": 8180,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_guardianAccessAgreement",
+    "source": "_body(\n          const ZyraSourceCopy(\n            \"These paid Additional Guardians will be able to view this Journey and join its conversation when Chat becomes available:\",\n          ),\n          small: true,\n        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\n            \"These paid Additional Guardians will be able to view this Journey and join its conversation when Chat becomes available:\",\n          )",
+        "offset": 299627,
+        "end": 299796
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 299815,
+        "end": 299819
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 299951,
+    "end": 299988,
+    "line": 8188,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_guardianAccessAgreement",
+    "source": "_body(guardian.firstName, gold: true)",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "guardian.firstName",
+        "offset": 299957,
+        "end": 299975
+      },
+      {
+        "name": "gold",
+        "expression": "true",
+        "offset": 299983,
+        "end": 299987
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 299998,
+    "end": 300194,
+    "line": 8189,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_guardianAccessAgreement",
+    "source": "_body(\n          const ZyraSourceCopy(\n            \"View and Chat will stay on while they are linked and eligible. Existing Journeys and old conversations are not changed.\",\n          ),\n        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\n            \"View and Chat will stay on while they are linked and eligible. Existing Journeys and old conversations are not changed.\",\n          )",
+        "offset": 300015,
+        "end": 300183
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 300204,
+    "end": 300340,
+    "line": 8194,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_guardianAccessAgreement",
+    "source": "_body(\n          const ZyraSourceCopy(\n            \"Begin only if you agree to this access for the new Journey.\",\n          ),\n        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\n            \"Begin only if you agree to this access for the new Journey.\",\n          )",
+        "offset": 300221,
+        "end": 300329
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 300350,
+    "end": 301215,
+    "line": 8199,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_guardianAccessAgreement",
+    "source": "_button(\n          'draft_agree_guardian_access_${agreed.personId}',\n          const ZyraSourceCopy(\"Agree and begin\"),\n          () {\n            if (!current()) return;\n            _act(() {\n              final begun = _model.beginPreparedJourney(\n                agreed.personId,\n                linkedGuardianIds: agreed.linkedIds,\n                mainGuardianId: agreed.mainId,\n                agreedPaidAdditionalGuardianIds: agreed.paidIds,\n              );\n              if (!begun) {\n                _setAppNotice(ZyraPlannedCopy.k84c94b41afcb);\n                return;\n              }\n              _paidGuardianAgreement = null;\n              _pages.removeLast();\n              if (_pages.lastOrNull != 'journey') _pages.add('journey');\n              _notice = null;\n            });\n          },\n          primary: true,\n          inCard: true,\n        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_agree_guardian_access_${agreed.personId}'",
+        "offset": 300369,
+        "end": 300417
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Agree and begin\")",
+        "offset": 300429,
+        "end": 300468
+      },
+      {
+        "name": null,
+        "expression": "() {\n            if (!current()) return;\n            _act(() {\n              final begun = _model.beginPreparedJourney(\n                agreed.personId,\n                linkedGuardianIds: agreed.linkedIds,\n                mainGuardianId: agreed.mainId,\n                agreedPaidAdditionalGuardianIds: agreed.paidIds,\n              );\n              if (!begun) {\n                _setAppNotice(ZyraPlannedCopy.k84c94b41afcb);\n                return;\n              }\n              _paidGuardianAgreement = null;\n              _pages.removeLast();\n              if (_pages.lastOrNull != 'journey') _pages.add('journey');\n              _notice = null;\n            });\n          }",
+        "offset": 300480,
+        "end": 301155
+      },
+      {
+        "name": "primary",
+        "expression": "true",
+        "offset": 301176,
+        "end": 301180
+      },
+      {
+        "name": "inCard",
+        "expression": "true",
+        "offset": 301200,
+        "end": 301204
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 396128,
+    "end": 396178,
+    "line": 10786,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_guardianNetworkProfile",
+    "source": "_body(const ZyraSourceCopy(\"Profile unavailable\"))",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Profile unavailable\")",
+        "offset": 396134,
+        "end": 396177
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 458413,
+    "end": 458465,
+    "line": 12543,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_guardianEndedHistory",
+    "source": "_heading(const ZyraSourceCopy(\"Ended Journeys\"), '')",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Ended Journeys\")",
+        "offset": 458422,
+        "end": 458460
+      },
+      {
+        "name": null,
+        "expression": "''",
+        "offset": 458462,
+        "end": 458464
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 459038,
+    "end": 459090,
+    "line": 12561,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_guardianEndedHistory",
+    "source": "_heading(const ZyraSourceCopy(\"Ended Journeys\"), '')",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Ended Journeys\")",
+        "offset": 459047,
+        "end": 459085
+      },
+      {
+        "name": null,
+        "expression": "''",
+        "offset": 459087,
+        "end": 459089
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 459596,
+    "end": 459620,
+    "line": 12581,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_heldPreviewAction",
+    "source": "_heading(_heldTitle, '')",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "_heldTitle",
+        "offset": 459605,
+        "end": 459615
+      },
+      {
+        "name": null,
+        "expression": "''",
+        "offset": 459617,
+        "end": 459619
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 459637,
+    "end": 459655,
+    "line": 12582,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_heldPreviewAction",
+    "source": "_body(_heldDetail)",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "_heldDetail",
+        "offset": 459643,
+        "end": 459654
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 530025,
+    "end": 530213,
+    "line": 14534,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_bio",
+    "source": "_heading(\n          const ZyraSourceCopy(\"Journey Bio\"),\n          ZyraSourceCopy.capture(\n            \"You and {0}\",\n            arguments: {\"0\": person.firstName},\n          ),\n        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Journey Bio\")",
+        "offset": 530045,
+        "end": 530080
+      },
+      {
+        "name": null,
+        "expression": "ZyraSourceCopy.capture(\n            \"You and {0}\",\n            arguments: {\"0\": person.firstName},\n          )",
+        "offset": 530092,
+        "end": 530202
+      }
+    ]
+  },
+  {
+    "name": "_eyebrow",
+    "offset": 530241,
+    "end": 530298,
+    "line": 14542,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_bio",
+    "source": "_eyebrow(const ZyraSourceCopy(\"ACCESS ALREADY UNLOCKED\"))",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"ACCESS ALREADY UNLOCKED\")",
+        "offset": 530250,
+        "end": 530297
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 530310,
+    "end": 530429,
+    "line": 14543,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_bio",
+    "source": "_title(\n            const ZyraSourceCopy(\"Ready when you both are\"),\n            style: ZyraText.bigLine(),\n          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Ready when you both are\")",
+        "offset": 530330,
+        "end": 530377
+      },
+      {
+        "name": "style",
+        "expression": "ZyraText.bigLine()",
+        "offset": 530398,
+        "end": 530416
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 530441,
+    "end": 530662,
+    "line": 14547,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_bio",
+    "source": "_body(\n            const ZyraSourceCopy(\n              \"Your earlier Compatibility Unlock is still active. Biography details will appear when you both choose to share.\",\n            ),\n            small: true,\n          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\n              \"Your earlier Compatibility Unlock is still active. Biography details will appear when you both choose to share.\",\n            )",
+        "offset": 530460,
+        "end": 530624
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 530645,
+        "end": 530649
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 532568,
+    "end": 532780,
+    "line": 14607,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyBioStep",
+    "source": "_heading(\n              const ZyraSourceCopy(\"Journey Bio\"),\n              ZyraSourceCopy.capture(\n                \"You and {0}\",\n                arguments: {\"0\": person.firstName},\n              ),\n            )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Journey Bio\")",
+        "offset": 532592,
+        "end": 532627
+      },
+      {
+        "name": null,
+        "expression": "ZyraSourceCopy.capture(\n                \"You and {0}\",\n                arguments: {\"0\": person.firstName},\n              )",
+        "offset": 532643,
+        "end": 532765
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 533611,
+    "end": 533911,
+    "line": 14636,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyBioStep",
+    "source": "_title(\n                  mine\n                      ? const ZyraSourceCopy(\"Your choice is shared\")\n                      : const ZyraSourceCopy(\n                          \"Meet the person behind the profile\",\n                        ),\n                  style: ZyraText.bigLine(),\n                )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "mine\n                      ? const ZyraSourceCopy(\"Your choice is shared\")\n                      : const ZyraSourceCopy(\n                          \"Meet the person behind the profile\",\n                        )",
+        "offset": 533637,
+        "end": 533847
+      },
+      {
+        "name": "style",
+        "expression": "ZyraText.bigLine()",
+        "offset": 533874,
+        "end": 533892
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 533929,
+    "end": 534422,
+    "line": 14644,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyBioStep",
+    "source": "_body(\n                  mine\n                      ? ZyraSourceCopy.capture(\n                          \"Waiting for {0} to share. Your stories open together.\",\n                          arguments: {\"0\": person.firstName},\n                        )\n                      : const ZyraSourceCopy(\n                          \"Your biographies open only when you both choose to share. Only selected details are included.\",\n                        ),\n                  small: true,\n                )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "mine\n                      ? ZyraSourceCopy.capture(\n                          \"Waiting for {0} to share. Your stories open together.\",\n                          arguments: {\"0\": person.firstName},\n                        )\n                      : const ZyraSourceCopy(\n                          \"Your biographies open only when you both choose to share. Only selected details are included.\",\n                        )",
+        "offset": 533954,
+        "end": 534372
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 534399,
+        "end": 534403
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 534469,
+    "end": 534751,
+    "line": 14656,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyBioStep",
+    "source": "_button(\n                    'draft_bio_reveal_$id',\n                    const ZyraSourceCopy(\"Share Journey Bio\"),\n                    _bioStepAction(person, () => _model.chooseBioReveal(id)),\n                    primary: true,\n                    inCard: true,\n                  )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_bio_reveal_$id'",
+        "offset": 534498,
+        "end": 534520
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Share Journey Bio\")",
+        "offset": 534542,
+        "end": 534583
+      },
+      {
+        "name": null,
+        "expression": "_bioStepAction(person, () => _model.chooseBioReveal(id))",
+        "offset": 534605,
+        "end": 534661
+      },
+      {
+        "name": "primary",
+        "expression": "true",
+        "offset": 534692,
+        "end": 534696
+      },
+      {
+        "name": "inCard",
+        "expression": "true",
+        "offset": 534726,
+        "end": 534730
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 535265,
+    "end": 536062,
+    "line": 14676,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_journeyBioStep",
+    "source": "_button(\n                'draft_bio_continue_$id',\n                ready && !peerReady\n                    ? ZyraSourceCopy.capture(\n                        \"Waiting for {0}\",\n                        arguments: {\"0\": person.firstName},\n                      )\n                    : const ZyraSourceCopy(\"Continue Journey\"),\n                !ready || _model.canCompleteBioStep(id)\n                    ? _bioStepAction(person, () {\n                        final changed = !ready && _model.chooseBioContinue(id);\n                        if (_model.canCompleteBioStep(id)) {\n                          return _model.completeBioStep(id);\n                        }\n                        return changed;\n                      })\n                    : null,\n                primary: true,\n              )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'draft_bio_continue_$id'",
+        "offset": 535290,
+        "end": 535314
+      },
+      {
+        "name": null,
+        "expression": "ready && !peerReady\n                    ? ZyraSourceCopy.capture(\n                        \"Waiting for {0}\",\n                        arguments: {\"0\": person.firstName},\n                      )\n                    : const ZyraSourceCopy(\"Continue Journey\")",
+        "offset": 535332,
+        "end": 535587
+      },
+      {
+        "name": null,
+        "expression": "!ready || _model.canCompleteBioStep(id)\n                    ? _bioStepAction(person, () {\n                        final changed = !ready && _model.chooseBioContinue(id);\n                        if (_model.canCompleteBioStep(id)) {\n                          return _model.completeBioStep(id);\n                        }\n                        return changed;\n                      })\n                    : null",
+        "offset": 535605,
+        "end": 536014
+      },
+      {
+        "name": "primary",
+        "expression": "true",
+        "offset": 536041,
+        "end": 536045
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 536545,
+    "end": 536602,
+    "line": 14714,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_endedCompatibility",
+    "source": "_heading(const ZyraSourceCopy(\"Compatibility score\"), '')",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Compatibility score\")",
+        "offset": 536554,
+        "end": 536597
+      },
+      {
+        "name": null,
+        "expression": "''",
+        "offset": 536599,
+        "end": 536601
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 536630,
+    "end": 536692,
+    "line": 14716,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_endedCompatibility",
+    "source": "_title(const ZyraSourceCopy(\"Compatibility score is private\"))",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Compatibility score is private\")",
+        "offset": 536637,
+        "end": 536691
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 536704,
+    "end": 536893,
+    "line": 14717,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_endedCompatibility",
+    "source": "_body(\n            const ZyraSourceCopy(\n              \"You can view the result you revealed together or used a profile Unlock to open.\",\n            ),\n            small: true,\n          )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\n              \"You can view the result you revealed together or used a profile Unlock to open.\",\n            )",
+        "offset": 536723,
+        "end": 536855
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 536876,
+        "end": 536880
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 541972,
+    "end": 542087,
+    "line": 14868,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_notificationsView",
+    "source": "_title(\n          const ZyraSourceCopy(\"Only what matters to you.\"),\n          style: ZyraText.bigLine(),\n        )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Only what matters to you.\")",
+        "offset": 541990,
+        "end": 542039
+      },
+      {
+        "name": "style",
+        "expression": "ZyraText.bigLine()",
+        "offset": 542058,
+        "end": 542076
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 542104,
+    "end": 543237,
+    "line": 14873,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_notificationsView",
+    "source": "_body(\n        _currentJourneys.length > 1\n            ? ZyraSourceCopy.capture(\n                \"{0} Journeys are in progress. Open Journey to choose one.\",\n                arguments: {\"0\": _currentJourneys.length},\n              )\n            : _focus == null\n            ? _visibleRequests(DraftJourneyState.received).isNotEmpty\n                  ? const ZyraSourceCopy(\n                      \"A Journey invitation is waiting in My ZYRA.\",\n                    )\n                  : const ZyraSourceCopy(\n                      \"No Journey requests need your attention right now.\",\n                    )\n            : _model.isBlocked(_focus!.id)\n            ? const ZyraSourceCopy(\n                \"This Journey is unavailable. Its place is retained until you end it.\",\n              )\n            : ZyraSourceCopy.capture(\n                \"Your Journey with {0} is {1}.\",\n                arguments: {\n                  \"0\": _focus!.firstName,\n                  \"1\": ZyraSourceCopy(\n                    _stateLabel(_model.stateFor(_focus!.id)!),\n                  ),\n                },\n              ),\n        small: true,\n      )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "_currentJourneys.length > 1\n            ? ZyraSourceCopy.capture(\n                \"{0} Journeys are in progress. Open Journey to choose one.\",\n                arguments: {\"0\": _currentJourneys.length},\n              )\n            : _focus == null\n            ? _visibleRequests(DraftJourneyState.received).isNotEmpty\n                  ? const ZyraSourceCopy(\n                      \"A Journey invitation is waiting in My ZYRA.\",\n                    )\n                  : const ZyraSourceCopy(\n                      \"No Journey requests need your attention right now.\",\n                    )\n            : _model.isBlocked(_focus!.id)\n            ? const ZyraSourceCopy(\n                \"This Journey is unavailable. Its place is retained until you end it.\",\n              )\n            : ZyraSourceCopy.capture(\n                \"Your Journey with {0} is {1}.\",\n                arguments: {\n                  \"0\": _focus!.firstName,\n                  \"1\": ZyraSourceCopy(\n                    _stateLabel(_model.stateFor(_focus!.id)!),\n                  ),\n                },\n              )",
+        "offset": 542119,
+        "end": 543207
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 543224,
+        "end": 543228
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 543245,
+    "end": 543901,
+    "line": 14902,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_notificationsView",
+    "source": "_button(\n        'concept_updates_connections',\n        _focus == null\n            ? const ZyraSourceCopy(\"View requests\")\n            : _currentJourneys.length > 1\n            ? const ZyraSourceCopy(\"View your Journeys\")\n            : const ZyraSourceCopy(\"Open your Journey\"),\n        () {\n          if (_focus == null) {\n            if (_guardianRole) {\n              _guardianTabsAction('requests');\n            } else {\n              _activity('requests');\n            }\n          } else if (_currentJourneys.length > 1) {\n            _tabTo(1);\n          } else {\n            _journey(_focus!.id);\n          }\n        },\n        inCard: true,\n      )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'concept_updates_connections'",
+        "offset": 543262,
+        "end": 543291
+      },
+      {
+        "name": null,
+        "expression": "_focus == null\n            ? const ZyraSourceCopy(\"View requests\")\n            : _currentJourneys.length > 1\n            ? const ZyraSourceCopy(\"View your Journeys\")\n            : const ZyraSourceCopy(\"Open your Journey\")",
+        "offset": 543301,
+        "end": 543522
+      },
+      {
+        "name": null,
+        "expression": "() {\n          if (_focus == null) {\n            if (_guardianRole) {\n              _guardianTabsAction('requests');\n            } else {\n              _activity('requests');\n            }\n          } else if (_currentJourneys.length > 1) {\n            _tabTo(1);\n          } else {\n            _journey(_focus!.id);\n          }\n        }",
+        "offset": 543532,
+        "end": 543870
+      },
+      {
+        "name": "inCard",
+        "expression": "true",
+        "offset": 543888,
+        "end": 543892
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 543909,
+    "end": 544054,
+    "line": 14924,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_notificationsView",
+    "source": "_body(\n        const ZyraSourceCopy(\n          \"No real notifications are fetched, marked read or sent.\",\n        ),\n        small: true,\n      )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\n          \"No real notifications are fetched, marked read or sent.\",\n        )",
+        "offset": 543924,
+        "end": 544024
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 544041,
+        "end": 544045
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 559646,
+    "end": 559699,
+    "line": 15428,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_unavailable",
+    "source": "_title(const ZyraSourceCopy(\"Nothing to open here.\"))",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Nothing to open here.\")",
+        "offset": 559653,
+        "end": 559698
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 559705,
+    "end": 559843,
+    "line": 15429,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_unavailable",
+    "source": "_button(\n      'concept_return_connections',\n      const ZyraSourceCopy(\"Go to Journey\"),\n      () => _tabTo(1),\n      inCard: true,\n    )",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "'concept_return_connections'",
+        "offset": 559720,
+        "end": 559748
+      },
+      {
+        "name": null,
+        "expression": "const ZyraSourceCopy(\"Go to Journey\")",
+        "offset": 559756,
+        "end": 559793
+      },
+      {
+        "name": null,
+        "expression": "() => _tabTo(1)",
+        "offset": 559801,
+        "end": 559816
+      },
+      {
+        "name": "inCard",
+        "expression": "true",
+        "offset": 559832,
+        "end": 559836
+      }
+    ]
+  },
+  {
+    "name": "_heading",
+    "offset": 560460,
+    "end": 560502,
+    "line": 15455,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_heading",
+    "source": "_heading(Object title, Object description)",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "Object title",
+        "offset": 560469,
+        "end": 560481
+      },
+      {
+        "name": null,
+        "expression": "Object description",
+        "offset": 560483,
+        "end": 560501
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 560829,
+    "end": 560860,
+    "line": 15463,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_heading",
+    "source": "_body(description, small: true)",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "description",
+        "offset": 560835,
+        "end": 560846
+      },
+      {
+        "name": "small",
+        "expression": "true",
+        "offset": 560855,
+        "end": 560859
+      }
+    ]
+  },
+  {
+    "name": "_eyebrow",
+    "offset": 560903,
+    "end": 560925,
+    "line": 15468,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_eyebrow",
+    "source": "_eyebrow(Object label)",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "Object label",
+        "offset": 560912,
+        "end": 560924
+      }
+    ]
+  },
+  {
+    "name": "_title",
+    "offset": 561062,
+    "end": 561101,
+    "line": 15474,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_title",
+    "source": "_title(Object text, {TextStyle? style})",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "Object text",
+        "offset": 561069,
+        "end": 561080
+      },
+      {
+        "name": null,
+        "expression": "{TextStyle? style}",
+        "offset": 561082,
+        "end": 561100
+      }
+    ]
+  },
+  {
+    "name": "_body",
+    "offset": 561169,
+    "end": 561228,
+    "line": 15476,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_body",
+    "source": "_body(Object text, {bool small = false, bool gold = false})",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "Object text",
+        "offset": 561175,
+        "end": 561186
+      },
+      {
+        "name": null,
+        "expression": "{bool small = false, bool gold = false}",
+        "offset": 561188,
+        "end": 561227
+      }
+    ]
+  },
+  {
+    "name": "_button",
+    "offset": 562679,
+    "end": 562880,
+    "line": 15526,
+    "class": "_ZyraOneJourneyConceptShellState",
+    "enclosing": "_button",
+    "source": "_button(\n    String id,\n    Object label,\n    VoidCallback? action, {\n    bool primary = false,\n    bool inCard = false,\n    IconData? icon,\n    bool alignStart = false,\n    bool fitLabel = false,\n  })",
+    "arguments": [
+      {
+        "name": null,
+        "expression": "String id",
+        "offset": 562692,
+        "end": 562701
+      },
+      {
+        "name": null,
+        "expression": "Object label",
+        "offset": 562707,
+        "end": 562719
+      },
+      {
+        "name": null,
+        "expression": "VoidCallback? action",
+        "offset": 562725,
+        "end": 562745
+      },
+      {
+        "name": null,
+        "expression": "{\n    bool primary = false,\n    bool inCard = false,\n    IconData? icon,\n    bool alignStart = false,\n    bool fitLabel = false,\n  }",
+        "offset": 562747,
+        "end": 562879
+      }
+    ]
+  }
+]

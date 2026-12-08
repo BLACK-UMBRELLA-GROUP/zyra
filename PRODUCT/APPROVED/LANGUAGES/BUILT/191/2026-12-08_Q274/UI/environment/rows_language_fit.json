@@ -1,0 +1,282 @@
+[
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ar_430_normal",
+    "state": "language_ar_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ar_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ur_430_normal",
+    "state": "language_ur_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ur_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_fa_430_normal",
+    "state": "language_fa_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_fa_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ps_430_normal",
+    "state": "language_ps_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ps_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_tr_430_normal",
+    "state": "language_tr_430_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_tr_430_normal.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ar_430_large",
+    "state": "language_ar_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ar_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ur_430_large",
+    "state": "language_ur_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ur_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_fa_430_large",
+    "state": "language_fa_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_fa_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ps_430_large",
+    "state": "language_ps_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ps_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_tr_430_large",
+    "state": "language_tr_430_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_tr_430_large.png",
+    "width": 1290,
+    "height": 2796,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ar_375_normal",
+    "state": "language_ar_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ar_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ur_375_normal",
+    "state": "language_ur_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ur_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_fa_375_normal",
+    "state": "language_fa_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_fa_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ps_375_normal",
+    "state": "language_ps_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ps_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_tr_375_normal",
+    "state": "language_tr_375_normal",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_tr_375_normal.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ar_375_large",
+    "state": "language_ar_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ar_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ur_375_large",
+    "state": "language_ur_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ur_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_fa_375_large",
+    "state": "language_fa_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_fa_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_ps_375_large",
+    "state": "language_ps_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_ps_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  },
+  {
+    "role": "Seeker",
+    "area": "line191",
+    "page": "language_tr_375_large",
+    "state": "language_tr_375_large",
+    "reached": "LOCK54 focused fixture; no MLKit model/native execution",
+    "file": "language_tr_375_large.png",
+    "width": 1125,
+    "height": 2001,
+    "route": [
+      "settings"
+    ],
+    "tab": 2
+  }
+]

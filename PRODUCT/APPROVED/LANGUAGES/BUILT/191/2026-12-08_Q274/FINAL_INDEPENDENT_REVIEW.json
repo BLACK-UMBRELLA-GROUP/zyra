@@ -1,0 +1,82 @@
+{
+  "schema": "line191-final-independent-review-v1",
+  "reviewed_at": "2026-12-08T04:02:01.101012+00:00",
+  "result": "PASS for parked closeout and evidence-only publication;191 remainsQUESTION Q276, notBUILT",
+  "reviewer": "reconcile_review helper",
+  "release": {
+    "released_HEAD": "2a17b4f7a51eb35862bf8ec0475d9444b851e711",
+    "SOURCE_and_CI_tracked_and_untracked_clean": true,
+    "original_index_entry_mapping_exact": true,
+    "index_entry_sha256": "430f7fb49c36b8f6744fbfdd0cfe7b7cc8857e8d770e30c032fb5971523306ba",
+    "foreign_park_snapshot_paths": 73,
+    "foreign_paths_outside_two_owned_shared_registers_unchanged": true,
+    "shared_register_scope": "Only191status/date andoneQ276append owned; currentotherrows preserved by owner receipt. Whole shared files excluded from evidence commit.",
+    "preserved_line196_nonshared_paths": 15,
+    "line196_breakdown": "10source/test/SQL +5docs exact; parked README retains releasedprefix and drafteditor retains two exact opaque retired-answer guards."
+  },
+  "held": {
+    "files": 215,
+    "generated": 8,
+    "all_sizes_and_sha256_exact": true,
+    "all_live_generated_baseline_hashes_exact": true,
+    "evidence_and_ignored_held_manifest_identical": true,
+    "source_or_compiled_product_publication": "NONE; app candidate, native sources and build products remain ignored SOURCE/build only."
+  },
+  "native": {
+    "started": "2026-12-08T03:53:28Z",
+    "finished": "2026-12-08T03:54:43Z",
+    "config_calls": 1,
+    "config_exit": 0,
+    "outer_calls": 1,
+    "outer_exit": 65,
+    "retry": false,
+    "first_error": "Target kernel_snapshot_program failed: Error: Xcode failed to resolve Swift Package Manager dependencies: / Failed to clone repository https://github.com/d-date/google-mlkit-swiftpm:",
+    "preference": "ABSENT\u2192BOOLYES\u2192ABSENT; exact restore and independent readback in NATIVE_ATTEMPT",
+    "identity": "PostattemptSDK5/guards/manifests/11pins exact by receipt; no laternative invocation by reviewer.",
+    "observation_limit": "Nested cloneattempt occurred andfailed; no successfulfetch observed, no assertion of zero networkI/O."
+  },
+  "evidence": {
+    "files_before_this_review": 161,
+    "extensions": {
+      ".json": 62,
+      ".txt": 1,
+      ".md": 1,
+      ".png": 97
+    },
+    "json_valid": true,
+    "no_source_tree_or_compiled_products_or_symlinks": true,
+    "four_presentations": [
+      {
+        "path": "CURRENT_SOURCE_GATE.json",
+        "raw_and_public_hashes_exact": true,
+        "data_equivalent": true
+      },
+      {
+        "path": "SOURCE_SCAN/CONTROLLED_BANKS.json",
+        "raw_and_public_hashes_exact": true,
+        "data_equivalent": true
+      },
+      {
+        "path": "SOURCE_SCAN/INVENTORY.json",
+        "raw_and_public_hashes_exact": true,
+        "data_equivalent": true
+      },
+      {
+        "path": "SOURCE_SCAN/PRE_FLUTTER_INVENTORY.json",
+        "raw_and_public_hashes_exact": true,
+        "data_equivalent": true
+      }
+    ],
+    "invoked_raw_gate_reference_sha256_exact": true,
+    "invoked_raw_gate_sha256": "6a3786610bb67f6c86503439eed93a17fbe059a0d02e0b545908103c1d2a0c7b",
+    "task_note_bytes_before_commit_update": 3914,
+    "closeout": "TASK_NOTE,HANDOVER,RELEASE,QUESTION_ROUTE,BUILD present; times/state/oneQ276 consistent. Commit/publicscan/hosted evidencefinalization belongs to root after thisreview."
+  },
+  "verification_scope": {
+    "candidate": "Root recorded analyzer0/933focused/10capture PASS; independentvisual report reviewed38freshPNGs and14masters.",
+    "released_baseline": "RELEASE_BASELINE_CHECKS analyzer0/216focused PASS. CI_EVIDENCE baseline selector+3requiredshards PASS; separate wholeappauditfailures retained/refused.",
+    "held_hosted": "UNRUN/unpublished; baseline checks never prove candidate native or hosted success."
+  },
+  "qualification": "No design approval/native-speaker/nativeinference/nativekeyboard/globalclipping certification. No laterqueue dispatch, source publish, signing/device/backend/model action. Q273/Q274 consumed; freshboundedroute/authority required viaQ276.",
+  "reviewer_source_or_native_mutation": false
+}

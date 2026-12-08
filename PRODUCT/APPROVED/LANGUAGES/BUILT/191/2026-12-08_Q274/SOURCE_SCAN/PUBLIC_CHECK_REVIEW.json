@@ -1,0 +1,418 @@
+{
+  "timestamp": "2026-12-08T03:48:48.636608+00:00",
+  "scanner_exit": 1,
+  "files": 10,
+  "hit_categories": {
+    "money": 44,
+    "wording": 15,
+    "email": 8
+  },
+  "hit_count": 67,
+  "review": "All 67 flagged lines are exact copies of lines in the prior reviewed Q273 source-scan receipts. They contain source-owned member-facing labels, existing locked question wording, and the published support address. No private document, private contact, credential or new app wording introduced. Scanner exit1 retained as review output; it is not a zero-hit pass.",
+  "prior_review": "../2026-12-07_RECOVERY_Q273/PUBLIC_SOURCE_SCAN_RESULT.json",
+  "new_flagged_lines": [],
+  "rows": [
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 548,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 574,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 693,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 697,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 704,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 837,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 838,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 839,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1039,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1041,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1042,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1121,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1760,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1761,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1762,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1763,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1764,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1769,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 1989,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 2013,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 2377,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 2537,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 2541,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 2545,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 2549,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 2553,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 2557,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 2765,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 3057,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 4481,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 4661,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 4741,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 4757,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 4765,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 4961,
+      "category": "wording",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 5097,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 5101,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 5105,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 5109,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 5113,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "line": 5117,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 2706,
+      "category": "email",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 2710,
+      "category": "email",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 2716,
+      "category": "email",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 4288,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 4292,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 4298,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 4310,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 6974,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 6978,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 6990,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 6996,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 9254,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 9258,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 9264,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 9270,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 9800,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 9804,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 9816,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 11538,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 11542,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/DYNAMIC_SINKS.json",
+      "line": 11560,
+      "category": "money",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/INVENTORY.json",
+      "line": 429,
+      "category": "email",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/INVENTORY.json",
+      "line": 430,
+      "category": "email",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/INVENTORY.json",
+      "line": 431,
+      "category": "email",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/INVENTORY.json",
+      "line": 437,
+      "category": "email",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/SOURCE_SCAN/INVENTORY.json",
+      "line": 438,
+      "category": "email",
+      "exact_line_present_in_prior_reviewed_receipt": true
+    }
+  ]
+}

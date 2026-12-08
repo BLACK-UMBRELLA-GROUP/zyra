@@ -1,0 +1,84 @@
+{
+  "schema": "line191-q274-native-static-v1",
+  "authority": "Q274/AP-030",
+  "at": "2026-12-08T03:44:54.053Z",
+  "success": true,
+  "node_suite_record": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/NATIVE_NODE_SUITE.json",
+  "node_suite_record_sha256": "36c7376986990eb6e51bbdc8a3076e255d7d061a164aa935d1b5f874fb6621dc",
+  "projection_pointer": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/REPORTS/EVIDENCE/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1.json",
+  "projection_receipt": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1/PROJECTION.json",
+  "projection_receipt_sha256": "5951b45c06f06e05a258e4a7f5688a0e71c956db8ff3a45166e0b84a39352fbd",
+  "projection_root": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/review-work/OA305_NO_GIT_OPTION2_DELIVERY_LINE191_Q274_2026-12-08/LOCAL_IOS_PROJECTION_1",
+  "immutable_files": {
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/local_ios_overlay.mjs": "030c58569e5ff4c44a5b743972a5f64ed7e699888aaeddd7f5d50809cc5f5341",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/language_ios_projection.test.mjs": "3fe8657f3e69d786de14f7ba4150d58112da2d5c7638d7fb9dc9401054ccacd0",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/language_ios_policy.json": "2a6de86e22154582c33b6d63acaf2de1a6dd6e29e7e32bc5ad60fa40ea2606f5",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/no_git.sb": "61f952bd96d853e4abd3304ff7d404c4a048e5af362d06053bb0c8c63ffe2f5d",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/no_git_driver.mjs": "518527ff1025f3611952c97a059de752de32b11ff68fc1d658fa6406ab76dfc2",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/zyra_xcode_backend.sh": "f2fcc29b36d61ea933103380c1abea4f0a1a9f6f700b92f21c8727a59abc4d98",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/zyra_xcode_backend.dart": "586ff12c72e0fde5733299016f6d8907967a637e82368ff8e0484520d408e988",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/tooling/sdk_pins.json": "6a12ab7d1db5f91d8c69eb425342c2f2ab090ae9fbef10559c873cf2f78fcd1d",
+    "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f"
+  },
+  "sdk_files": {
+    "/opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dart": "3760a76d390be872c4b4a44a5d045f06183bc21b191b98c8f1e26bc9b1d65d20",
+    "/opt/homebrew/share/flutter/bin/cache/flutter_tools.snapshot": "13abc665bbccfaf78f1357ada1818adf27ed05663a1d3c4519da5b89e3ea0f1a",
+    "/opt/homebrew/share/flutter/bin/cache/flutter.version.json": "62b76a2190a0dc19abe64bc3f7feadcc8aaae6e8ba3e4199df519adcfcb9fbd0",
+    "/opt/homebrew/share/flutter/packages/flutter_tools/.dart_tool/package_config.json": "2e1fd90c83dcdedf42dc536969dd3297040cbb2114971f7774824dc1e3f59b93",
+    "/opt/homebrew/share/flutter/packages/flutter_tools/bin/xcode_backend.dart": "472073909ce8bde7f5844379c8949bc536a9889a7565a962608fd0da6bcda494"
+  },
+  "pins": 11,
+  "package_resolved_sha256": "45bedc456a158d99f97e7e2019815799bcaf65dc2c9e251b7b993bbc86f1f94f",
+  "packages": 29,
+  "edges": 61,
+  "binary_targets": [
+    {
+      "name": "MLImage",
+      "path": "ApprovedMLKitBinaries/MLImage.xcframework"
+    },
+    {
+      "name": "MLKitBarcodeScanning",
+      "path": "ApprovedMLKitBinaries/MLKitBarcodeScanning.xcframework"
+    },
+    {
+      "name": "MLKitCommon",
+      "path": "ApprovedMLKitBinaries/MLKitCommon.xcframework"
+    },
+    {
+      "name": "MLKitVision",
+      "path": "ApprovedMLKitBinaries/MLKitVision.xcframework"
+    },
+    {
+      "name": "GoogleToolboxForMac",
+      "path": "ApprovedMLKitBinaries/GoogleToolboxForMac.xcframework"
+    },
+    {
+      "name": "MLKitLanguageID",
+      "path": "ApprovedMLKitBinaries/MLKitLanguageID.xcframework"
+    },
+    {
+      "name": "MLKitTranslate",
+      "path": "ApprovedMLKitBinaries/MLKitTranslate.xcframework"
+    },
+    {
+      "name": "MLKitXenoCommon",
+      "path": "ApprovedMLKitBinaries/MLKitXenoCommon.xcframework"
+    },
+    {
+      "name": "MLKitNaturalLanguage",
+      "path": "ApprovedMLKitBinaries/MLKitNaturalLanguage.xcframework"
+    },
+    {
+      "name": "SSZipArchive",
+      "path": "ApprovedMLKitBinaries/SSZipArchive.xcframework"
+    }
+  ],
+  "extracted_files": 158,
+  "wrapper_source_files": 252,
+  "copied_frameworks": 10,
+  "copied_resource_bundles": 1,
+  "native_calls": 0,
+  "preference_reads": 0,
+  "preference_writes": 0,
+  "current_app_inventory": "Required separately in CURRENT_SOURCE_GATE.json before native consumption"
+}

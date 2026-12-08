@@ -1,0 +1,55 @@
+{
+  "released_head": "2a17b4f7a51eb35862bf8ec0475d9444b851e711",
+  "source_ci_clean": true,
+  "analyzer": {
+    "exit": 0,
+    "result": "No issues found",
+    "seconds": 37.8,
+    "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub"
+  },
+  "focused": {
+    "exit": 0,
+    "counts": {
+      "success": 216
+    },
+    "files": [
+      "test/onboarding_structure_test.dart",
+      "test/compatibility_stage1_manifest_test.dart",
+      "test/compatibility_stage1_validation_test.dart",
+      "test/compatibility_stage1_applicability_test.dart",
+      "test/compatibility_editors_test.dart",
+      "test/onboarding_checkpoint_persistence_test.dart",
+      "test/onboarding_compatibility_flow_test.dart",
+      "test/onboarding_progress_consistency_test.dart",
+      "test/visual/line92_result_quick_check_test.dart",
+      "test/visual/line92_preference_quick_check_test.dart",
+      "test/journey_inside_host_test.dart",
+      "test/guardian_circle_topic_options_test.dart"
+    ],
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/onboarding_structure_test.dart",
+      "test/compatibility_stage1_manifest_test.dart",
+      "test/compatibility_stage1_validation_test.dart",
+      "test/compatibility_stage1_applicability_test.dart",
+      "test/compatibility_editors_test.dart",
+      "test/onboarding_checkpoint_persistence_test.dart",
+      "test/onboarding_compatibility_flow_test.dart",
+      "test/onboarding_progress_consistency_test.dart",
+      "test/visual/line92_result_quick_check_test.dart",
+      "test/visual/line92_preference_quick_check_test.dart",
+      "test/journey_inside_host_test.dart",
+      "test/guardian_circle_topic_options_test.dart"
+    ],
+    "seconds": 73.39,
+    "log_sha256": "49e17c880a8116ca6048a5693f71aacb4f710d1b8ffaf84fdec9e78dc3127016"
+  },
+  "scope": "Released baseline verification only; does not prove held191"
+}

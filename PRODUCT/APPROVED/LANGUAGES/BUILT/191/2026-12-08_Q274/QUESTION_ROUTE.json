@@ -1,0 +1,12 @@
+{
+  "question": 276,
+  "authority_consumed": "Q274/AP-030 once; Q273never retried",
+  "state": "OPEN; exact firsterror NATIVE_FIRST_ERROR.txt",
+  "next_owner": "Fable/mainchat supplies bounded cached nestedSwiftPM route and recordedattempt authority; freshqueueowner afteranswer",
+  "held": "SOURCE/build/held/LINE191/2026-12-08_Q274/HELD.json",
+  "source_release": "RELEASED; baseline2a17b4f7 preserved",
+  "local_proof": "CHECKS.json/SOURCE_SCAN/UI; hostedheldproof absent",
+  "later_line_dispatch": "NONE; instructed191only",
+  "approval_requests_this_owner": 0,
+  "approval_timeouts": 0
+}
