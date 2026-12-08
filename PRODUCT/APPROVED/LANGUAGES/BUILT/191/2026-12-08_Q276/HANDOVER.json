@@ -100,5 +100,11 @@
     "No native keyboard/inference/languagequality/globalfit claim; observed20independent+6rootPNGviews only, scrollcrops explicit.",
     "Android195, phone190, servercatchup and unrelated whole-app Guardian audit fixes remain outside191."
   ],
-  "publication": "Evidence only; source notpublished; commit filled after public checks"
+  "publication": {
+    "scope": "Evidence only; noSOURCEcodepublication",
+    "evidence_commit": "5321bfc60626cf52d3d858ae7b26d0ff91d35802",
+    "final_metadata_commit": "Commit containing finalpublicationreceipt; see final root report",
+    "A_secret_scan": "Outgoing origin/main..5321bfc6 zero findings; finaldelta scanned beforepush",
+    "SOURCE_and_CI_trees": "Byte-identical9a1722b4; alloriginalforeignindexentriesunchanged"
+  }
 }

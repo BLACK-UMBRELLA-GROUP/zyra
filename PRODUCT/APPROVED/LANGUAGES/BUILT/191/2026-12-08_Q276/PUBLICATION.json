@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-08T06:27:21.631501+00:00",
+  "state": "QUESTION277 / Live:no",
+  "evidence_commit": "5321bfc60626cf52d3d858ae7b26d0ff91d35802",
+  "publication_scope": "Q276evidencefolderonly; finalmetadata commitcontains this receipt",
+  "released_source_commit": "9a1722b46b4c3657d73cc2a4d1a30796994cc7ee",
+  "released_SOURCE_tree": "ff4c714050e1d6addc279446dd262ad39cedef04",
+  "released_CI_tree": "593cc8ae0e28426530bd8838bb45343f1a3f7403",
+  "held_manifest_sha256": "df9766a60fffce5ba9b7f3e55ec79be3395f3e1f1fcfaf071fd8c278315804d3",
+  "index_preservation": "Originalentriesbyte-identical afterexcludingnewQ276evidencepaths",
+  "source_status": "clean",
+  "baseline_checks": "analyzer0;585line197testsPASS",
+  "native": "isolatedphasePASS;outerprocess0 but11Fetching linesfailcachedonlyapproval; two settingsrestored;no retry",
+  "next_owner": "Shakeel answers Q277/AP047 Mac/iPhone choice; no nextattemptauthority",
+  "shared_trace": "Queue191status/date, Q277, AP046outcome/AP047newrow anddailyTask3leftforsweep, unrelatedrowsretained",
+  "secret_scans": "Evidence directory0; outgoing firstcommit0; finaldelta scanrequired beforepush"
+}

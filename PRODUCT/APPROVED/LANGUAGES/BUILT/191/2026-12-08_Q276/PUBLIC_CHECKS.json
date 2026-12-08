@@ -4,7 +4,8 @@
     "evidence_directory_final_findings": 0,
     "initial_source_digest_false_positives": 20,
     "presentation_proof": "EVIDENCE_PRESENTATION.json",
-    "outgoing_commit_delta": "pending; run origin/main..HEAD before push"
+    "outgoing_commit_delta": "origin/main..5321bfc6:0findings; finalmetadata delta checkedagain beforepush",
+    "pre_push_scanner": "gitleaks detect --source . --log-opts=\"origin/main..HEAD\" --redact"
   },
   "B": "Technical JSON/text and97validatedscreenshots only; no projectedsource/binaries/compiledapp or privatebusinessdocuments. Existing publicdefine bundle redacted inpublicnativeargv; actualcommand/environment loggedignoredSOURCE/build. Publicscan hits reviewed inPUBLIC_SCAN_REVIEW.",
   "C": "none; no ROADMAP row completed",
