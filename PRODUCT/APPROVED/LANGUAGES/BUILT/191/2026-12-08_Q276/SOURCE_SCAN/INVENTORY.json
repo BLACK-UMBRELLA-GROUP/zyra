@@ -1,0 +1,2205 @@
+{
+  "timestamp": "2026-12-08T06:00:52.191922Z",
+  "method": "Fresh Dart lexical import closure; no render. Exact shared roots; source hashes; raw text/semantics/input literals and explicit key references.",
+  "roots": [
+    "lib/dev/zyra_one_journey_concept_shell.dart",
+    "lib/dev/zyra_email_templates.dart",
+    "lib/state/zyra_developer_samples.dart",
+    "lib/screens/onboarding/traffic_light_question_screen.dart",
+    "lib/screens/profile/avatar_adjust_screen.dart",
+    "lib/screens/profile/photo_crop_review_screen.dart",
+    "lib/screens/profile/zyra_photo_batch_flow.dart",
+    "lib/screens/profile/zyra_manage_profile_video.dart",
+    "lib/screens/profile/zyra_profile_video_trim_screen.dart",
+    "lib/screens/profile/seeker_profile_screen.dart",
+    "lib/services/zyra_photo_service.dart",
+    "lib/services/zyra_profile_video_service.dart"
+  ],
+  "files": [
+    {
+      "path": "lib/services/zyra_profile_video_service.dart",
+      "sha256": "ec145346b8a2631ce6b6f64e0e41e0064a12c872b177a029f9df0c80bbb8b983"
+    },
+    {
+      "path": "lib/services/zyra_photo_service.dart",
+      "sha256": "250ee2eb89747b9b9776e9bc8e357673720495d509f4a081c73dc1c053ca51ec"
+    },
+    {
+      "path": "lib/models/zyra_initial_signup_draft.dart",
+      "sha256": "b6933a7db69b9ff79cd37bc9c5973d15ce05f11f84fc04aa4fc76e01db1c5228"
+    },
+    {
+      "path": "lib/models/zyra_signup_membership_choice.dart",
+      "sha256": "fb53aedf1e71d52ca8cc9debd27d92770fe1c8c22b152b3509e10bb10aa0e2f0"
+    },
+    {
+      "path": "lib/screens/profile/seeker_profile_screen.dart",
+      "sha256": "e218592cba4bfc892a2060cb2d8e8c66ea55859745fbedbad1dbdb7613df3a49"
+    },
+    {
+      "path": "lib/widgets/zyra_pull_down_back_scope.dart",
+      "sha256": "08eeaa3ad3123d36148adc09863a10a142cafc8ca367c5316c2be0396ad7dd17"
+    },
+    {
+      "path": "lib/theme/zyra_colors.dart",
+      "sha256": "7f09e45e1c3ad5254e3d3f121942ef3f1b988bd0e044ad0fc2f769d022c58fd6"
+    },
+    {
+      "path": "lib/widgets/zyra_profile_image.dart",
+      "sha256": "1d4deca42b6b6259993a09e6f6343a33f4558f4e05705bc52ad0523d8b27ea64"
+    },
+    {
+      "path": "lib/widgets/zyra_loading.dart",
+      "sha256": "eac7f5079b25129fe71f5c40c7bd3693325acf451e0963da70c64b4f9a528ab7"
+    },
+    {
+      "path": "lib/widgets/zyra_meet_and_pass_rule.dart",
+      "sha256": "a86471f8eb54b293525181f7ecfcf9ba230ced17a3347141203e85dcf2f376e5"
+    },
+    {
+      "path": "lib/dev/zyra_app_copy.dart",
+      "sha256": "708f096463b518c3f0efdca3eb957db6d75938afa9541c27ff24715c54cf84bd"
+    },
+    {
+      "path": "lib/dev/zyra_language_controller.dart",
+      "sha256": "251b43a391d9765126fce216ed39c7b4a6905ac4eb03db0d6b851097330d71d5"
+    },
+    {
+      "path": "lib/dev/zyra_translation_service.dart",
+      "sha256": "7b44e86f131e8d0055034f9d187fd9dfb729b27c08821f6725901597ed08ad89"
+    },
+    {
+      "path": "lib/dev/zyra_app_language.dart",
+      "sha256": "a6d3b493499aa5be1af08bba9441ede23b2a9c335cff6ac679ddaa637dbc0e3d"
+    },
+    {
+      "path": "lib/dev/zyra_language_catalog.dart",
+      "sha256": "aade259b48f205cbb9e190a9cdfab110cca8d64996ea630e258a0d74cfd3be91"
+    },
+    {
+      "path": "lib/dev/zyra_compound_number_copy.dart",
+      "sha256": "59e2d7aaec0573b7b44061730b5eeb8662caac91ad368b9b92e84df5bf1b30f2"
+    },
+    {
+      "path": "lib/dev/zyra_fixed_number_copy.dart",
+      "sha256": "47a62da6d317b4225a59108e93c7e757c3a01d41ff269ccb9164cb32f0527546"
+    },
+    {
+      "path": "lib/dev/zyra_framework_delegates.dart",
+      "sha256": "eef89173aa5f65871e5e1629ac5542ee8261f825e4b1f6250fbf16e23d4876b6"
+    },
+    {
+      "path": "lib/dev/zyra_preview_framework_localizations.dart",
+      "sha256": "d6b5490d530dd399f5383c9642b2aa728ade160fbdf5cdaffd0a8c3200bb3aa5"
+    },
+    {
+      "path": "lib/dev/zyra_framework_bases.dart",
+      "sha256": "87fa7d547c704fe6607d3b41ecd4d46f0d961acf166c4a9005e358acaf391d4b"
+    },
+    {
+      "path": "lib/dev/zyra_additional_intl_data.dart",
+      "sha256": "1e200fc2ec3c4d003f0f328023d08f1ba019620afff8234cdb758309a28e3507"
+    },
+    {
+      "path": "lib/widgets/zyra_comet_rule.dart",
+      "sha256": "04d2506583accf1688927ac1146142b35b98fca52fb728bf7874f34f0a221177"
+    },
+    {
+      "path": "lib/theme/zyra_text.dart",
+      "sha256": "588eb20532a1fbbf1bd3bb37b3f52d64d8fb5f3d62dfce4080707707a2038b78"
+    },
+    {
+      "path": "lib/widgets/zyra_profile_name_block.dart",
+      "sha256": "45272cfd025473d9997f6b50395f872ff4b01057be167c56888c533c10ccdba7"
+    },
+    {
+      "path": "lib/models/seeker_profile.dart",
+      "sha256": "d9121beb69c7eec5c8f15f4aca6f33ba4e67c1199169dbaf33b39d9e3c08d43d"
+    },
+    {
+      "path": "lib/dev/zyra_original_text_direction.dart",
+      "sha256": "e3434fe84e5e9da06c509627e917d31733e9f7266a076861456db79e8a802b26"
+    },
+    {
+      "path": "lib/widgets/zyra_photo_card_header.dart",
+      "sha256": "0d7028891e2dd707c81c1db285351920ce0aa3b8401b0f79872a38bd938c7143"
+    },
+    {
+      "path": "lib/screens/profile/zyra_profile_video_trim_screen.dart",
+      "sha256": "e176801e96468171298211e4a7e9ef0b20fdbee73346d6732e03e5754bc5482a"
+    },
+    {
+      "path": "lib/widgets/zyra_tap_feedback.dart",
+      "sha256": "4448d7539e855ee45380bb84a75c8c24003db464de9311e534f23f0334703599"
+    },
+    {
+      "path": "lib/theme/zyra_interaction_style.dart",
+      "sha256": "328ebc6b6c252fdb58550892ee089379be0f8922f482200b15f0e7403afef6a0"
+    },
+    {
+      "path": "lib/theme/zyra_button_style.dart",
+      "sha256": "8f4add57834fdcd744c36e3c0416f0dd760ca8e239f6ea6836d8f14563e013e6"
+    },
+    {
+      "path": "lib/screens/profile/zyra_manage_profile_video.dart",
+      "sha256": "3babfaabce9ef495cbd760d0fc9b698e133658681e8762c3313447e895a252b9"
+    },
+    {
+      "path": "lib/widgets/zyra_profile_video_player.dart",
+      "sha256": "dda3d056ed8a60a71cb6ec428e6989fe9289eafb189f0a2e708d787971314efc"
+    },
+    {
+      "path": "lib/widgets/zyra_guardian_add_card.dart",
+      "sha256": "77460a40eba7d7f6583affa88d91879b4e435c9033187c755df92e87c9ed95ae"
+    },
+    {
+      "path": "lib/widgets/zyra_press_feedback.dart",
+      "sha256": "11e3c5aa789b7374d8498f8a93c485254a57037f365c1dc0437616f2b2d501f5"
+    },
+    {
+      "path": "lib/widgets/zyra_floating_surface.dart",
+      "sha256": "a407a71ed91e2cc7b6888ae18b7bef295b065a69131a84bf4376f8df6d492b96"
+    },
+    {
+      "path": "lib/theme/zyra_card_metrics.dart",
+      "sha256": "61c62f5d461db60e071d1d50c714577975c2d14b87d4e8fb3aa4b465165d13b1"
+    },
+    {
+      "path": "lib/theme/zyra_motion.dart",
+      "sha256": "1001c8afc156e7db2dcce656179e3a44c9bd1895d0acbbff736639ef0e8feb25"
+    },
+    {
+      "path": "lib/data/zyra_seeker_plan_limits.dart",
+      "sha256": "381487acdd9449b38d13a44550466816c1d1c1f581cfe7d0dfadd0a4d82e05c1"
+    },
+    {
+      "path": "lib/data/zyra_seeker_basic_policy.dart",
+      "sha256": "67a6ed930448aa00c6ab1b2596312fb43a25d3f42be998c31dbc9d5a26f570e1"
+    },
+    {
+      "path": "lib/data/zyra_guardian_capacity.dart",
+      "sha256": "33fae90d7df42043d8bbb547e01eaabb88f35ba821051e26c9556a8b60c74cb8"
+    },
+    {
+      "path": "lib/dev/zyra_planned_copy_keys.dart",
+      "sha256": "cee58141a35b9fbb9f886db88ae4e298df5633eaaabe7583dfc3fda58fbabfa6"
+    },
+    {
+      "path": "lib/widgets/zyra_confirm_sheet.dart",
+      "sha256": "bb03baf520dc4ef283f6d89d6e304ae35a1addd18b155439f712bf0191fb27be"
+    },
+    {
+      "path": "lib/dev/zyra_language_routes.dart",
+      "sha256": "2457e3745df4a2931eddb14501f405c4d2d5475aa55b1a954bb37dfe37a12de3"
+    },
+    {
+      "path": "lib/screens/profile/zyra_photo_batch_flow.dart",
+      "sha256": "55e2ad46c7f7e84868a127c20b9227c7a74191031446beae19995ef5cb0769e4"
+    },
+    {
+      "path": "lib/screens/profile/photo_crop_review_screen.dart",
+      "sha256": "d17df783f6e49d45b6201dffa9fbeb5b124e8d80f87ac92c9eb8a20d8308708d"
+    },
+    {
+      "path": "lib/models/zyra_profile_photo_geometry.dart",
+      "sha256": "cc331eca6db8bf5421d233b0097a5418eacde16f3f9bdef4e7403f9ae0e4094d"
+    },
+    {
+      "path": "lib/dev/zyra_app_gold_preview.dart",
+      "sha256": "11b82b5004961de4973ee3ca277c945de450792ed837fff3299f2eb98e324112"
+    },
+    {
+      "path": "lib/dev/dev_onboarding_gold_design.dart",
+      "sha256": "026f657696133d5474ee8855a8e39fbc0972b4c688bbf097f9ceb0c30ca28c93"
+    },
+    {
+      "path": "lib/theme/zyra_app_gold_style.dart",
+      "sha256": "c22658bb743074fcc49b8d11902169e38647cafede274394ed992379e0a2e83e"
+    },
+    {
+      "path": "lib/screens/profile/avatar_adjust_screen.dart",
+      "sha256": "4c15b6bbade3410fd899c38724140b3112d65308b81a2dc0bcf1d2f161bc3196"
+    },
+    {
+      "path": "lib/screens/onboarding/traffic_light_question_screen.dart",
+      "sha256": "dc6a79025c4e8949ccdc0ca402de693f9cc59356516c72e63897f307b590d43a"
+    },
+    {
+      "path": "lib/models/onboarding_question.dart",
+      "sha256": "7d02d0efbe34a2f6c637a1f017f982f89e862fbaa1bcc83ed7971a7e7ab04aa7"
+    },
+    {
+      "path": "lib/state/zyra_developer_samples.dart",
+      "sha256": "7caafdcae58713189a815e720dde7e3e3bd99d9682c2d3639a722f6461fab4a7"
+    },
+    {
+      "path": "lib/models/zyra_offers_preview.dart",
+      "sha256": "3366ff7a01fab1beed2ed3ddbf3b14cc0082db5b39c0adfd474b6120763aea7f"
+    },
+    {
+      "path": "lib/data/zyra_membership_catalog.dart",
+      "sha256": "3c750ebe892e803ef1bf18f2a7e4db5fce0ef25bdf9ae9f6470dd12fb475d00a"
+    },
+    {
+      "path": "lib/models/zyra_developer_preview.dart",
+      "sha256": "17d42134511e1eba9967ecc284c9f32683591ef461f0b8b7473c6b7e32a64e3e"
+    },
+    {
+      "path": "lib/models/zyra_error_state.dart",
+      "sha256": "90c76d922bdc2a59d96e40a3879f94d977152c6313bd095c80a0f4fecaed52ec"
+    },
+    {
+      "path": "lib/dev/zyra_view_request_draft_model.dart",
+      "sha256": "fcd7596ad6c053a4feb76eda3debe31d368aad3fa0c8eb87866fd731e1786f92"
+    },
+    {
+      "path": "lib/data/zyra_reference_data.dart",
+      "sha256": "61b2f845a6861cfd1de8b06a54a414575718184f26a1df4eb2f1bcd549036ff9"
+    },
+    {
+      "path": "lib/data/zyra_journey_stages.dart",
+      "sha256": "19019fac15039179ce5a449f76a9e1ed750adffdbaac6cb81dfec105200f6daf"
+    },
+    {
+      "path": "lib/data/zyra_journey_life_snapshot.dart",
+      "sha256": "08e3016ed604111b96089b294d56b414050c5191f5e403dac86f40292465723e"
+    },
+    {
+      "path": "lib/dev/zyra_pause_private_preview_state.dart",
+      "sha256": "306f8fd349d205f2976a14a9fb84bc208452d5ee98245d5775ecb57542f2321c"
+    },
+    {
+      "path": "lib/dev/zyra_family_introduction_preview.dart",
+      "sha256": "12fd903698f99343db2e3f07a15f1fdb705845ed7b8fe2d346d178387ee70532"
+    },
+    {
+      "path": "lib/dev/zyra_browse_filter.dart",
+      "sha256": "07f9d756f6d1794afd3f7bbbaecab62d59c4b46a4fecbf58c436d800327af63a"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_sample_photos.dart",
+      "sha256": "2510d3d234788457336b3fe6e4970f158f370fd76ed6f61d0501f57986e0ece1"
+    },
+    {
+      "path": "lib/dev/zyra_email_templates.dart",
+      "sha256": "51820563d0ccdb47d0d84f49274b87e7ae299e0370ece9fec83b9f287dfe839f"
+    },
+    {
+      "path": "lib/dev/zyra_email_templates_data.dart",
+      "sha256": "611c28e8626825011170ada2f086716d31b246057a765a3514d42169b360ed1d"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "177effef0017fac4d85b0052e19f0e39c7d978f8029d0c87772122ae8547529b"
+    },
+    {
+      "path": "lib/dev/zyra_planned_zyra_one_upgrade_page.dart",
+      "sha256": "6fbc85a16a2a2b616d7aede1d4b20760d0f19cc33c7a888aeefda9a9e3468ee7"
+    },
+    {
+      "path": "lib/dev/zyra_guardian_before_pay_preview.dart",
+      "sha256": "eacd781dcc5dc64fa47cac9ca39fd23a50eac04803bc2905de581f96012db94c"
+    },
+    {
+      "path": "lib/widgets/zyra_purchase_fine_print.dart",
+      "sha256": "cbb326040c6c50669e42fb93d2f096f56fb5bdfd68797c5bd44bfb6f1475e617"
+    },
+    {
+      "path": "lib/dev/zyra_legal_reader_preview.dart",
+      "sha256": "7c4940242ccd02645cb4f13088c91c7ad57372af6b2491830aaa6576be341581"
+    },
+    {
+      "path": "lib/dev/zyra_preview_navigation_checkpoint.dart",
+      "sha256": "319093bb676017344f36202c0dc1951d4b3fe9996dc3d5c9ccff4e950adb323f"
+    },
+    {
+      "path": "lib/dev/zyra_guardian_circle_preview.dart",
+      "sha256": "8d2276e820979df08c0e3c5c64a1e664de18a01433886f143db0190dc6073fdf"
+    },
+    {
+      "path": "lib/dev/zyra_circle_topics_presentation.dart",
+      "sha256": "cc4404f2b0623c7f29e495cad854394bfe52f1da717a843305d292857a6267e9"
+    },
+    {
+      "path": "lib/dev/zyra_conversation_unread_badge.dart",
+      "sha256": "194c74729acfd75ba69293ca43e3b6760b85b38b33ba9aed7f42233e9be07b1f"
+    },
+    {
+      "path": "lib/widgets/zyra_request_tab_pill.dart",
+      "sha256": "e050287d01a79b62da2503f2faf929b3be782bafdb4d9b2a673ae3ea618fb4db"
+    },
+    {
+      "path": "lib/widgets/zyra_state_widgets.dart",
+      "sha256": "1aa013101b3ef98d2b1a9339a58d75f4725d128f46d2829b90e5356ec9158590"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_monogram_presentation.dart",
+      "sha256": "8688299afc024dfe9d938ca0c3523d98c2871dd66960b49c4ea8ba5089e1f9ec"
+    },
+    {
+      "path": "lib/widgets/zyra_developer_title.dart",
+      "sha256": "601a5237db37cb833a0ac2743a02b8753056ab8c52f400be7fa0576d72cc11b4"
+    },
+    {
+      "path": "lib/widgets/zyra_full_screen_error.dart",
+      "sha256": "71a0a1aa728a2d5b6357ae447c45890ef1920b02ec5ae295983685b4c4685a3c"
+    },
+    {
+      "path": "lib/widgets/zyra_reference_label.dart",
+      "sha256": "0c0553f5b77acfcbce9223a95190eba2129e042a8f79728cd7c0b5e688e6ad99"
+    },
+    {
+      "path": "lib/widgets/zyra_info_row.dart",
+      "sha256": "28f5392229f551c582b1305837d9a5b68de203ea6f7a166de25cf150ce3e1ef7"
+    },
+    {
+      "path": "lib/dev/zyra_planned_help_support_screen.dart",
+      "sha256": "16aef9f293674d930cdfecbc0869bd2636da13433fa02a56901797a244dac90f"
+    },
+    {
+      "path": "lib/data/help_content.dart",
+      "sha256": "4833457498bd53972b496da5ce2c51330d83f74b3cc8e1ed56c44144a4790776"
+    },
+    {
+      "path": "lib/widgets/zyra_help_support_page.dart",
+      "sha256": "5e454a0f8fcd7e0c2821442829b1df59784fba9c1c74a62e50805a46e128b6f6"
+    },
+    {
+      "path": "lib/dev/zyra_preview_context_menu.dart",
+      "sha256": "65ee3ac55aeba7ff57310f6e019b56b13132eccd4c38d67aa5692d7b6b29eed3"
+    },
+    {
+      "path": "lib/dev/zyra_input_reading_metrics.dart",
+      "sha256": "6d359696bbf4d3a6241a7e4c99a9b5777526e18692010a5ab035af259ca31248"
+    },
+    {
+      "path": "lib/widgets/zyra_wordmark.dart",
+      "sha256": "0a7453263ea8d576a73e6374cbecf65be4abfa12ac21a571fdb2a99041997288"
+    },
+    {
+      "path": "lib/widgets/zyra_developer_panel.dart",
+      "sha256": "f933209eb81e91116e09b9f2d300c60361e4fb52e50f87709597b656238a003f"
+    },
+    {
+      "path": "lib/dev/zyra_concept_preview_boundary.dart",
+      "sha256": "af171da9e20ff8ee2fbc06552c0ed23281d0056f9f357fd9705e8b333dac09d8"
+    },
+    {
+      "path": "lib/data/zyra_entitlements.dart",
+      "sha256": "ec74ba133d65a7460d9792834bd97be92a3730c2f70b3fedcc1aced511060545"
+    },
+    {
+      "path": "lib/dev/zyra_circle_input_copy_keys.dart",
+      "sha256": "75cdf181847782aaf670b070e4d4f48acf5e49700fd17c42e438edb2d56e268f"
+    },
+    {
+      "path": "lib/dev/zyra_reference_copy.dart",
+      "sha256": "81ce4518e9b55b1420a337c99c7b6de48b5057429a680563c45469a06425cd37"
+    },
+    {
+      "path": "lib/dev/zyra_guardian_circle_topic_options.dart",
+      "sha256": "e62cd39527e3dd212fae37086682ae403cd650abb3b737be90d75ea4f98c2b1f"
+    },
+    {
+      "path": "lib/widgets/zyra_segmented_toggle.dart",
+      "sha256": "86f8d142423848ad6127b6690157719e1dc142adc469b686bea77931b26d4cc9"
+    },
+    {
+      "path": "lib/dev/zyra_guardian_family_preview.dart",
+      "sha256": "e92b6f1e5d0305ce8c725cc5b6130a2b298692e68c9a8e6ec4ff7b30793802a3"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_inside_state.dart",
+      "sha256": "356ce890338050b130d9409a4e836c3e49e3ccb2f2cd0f8a12be51c20e380978"
+    },
+    {
+      "path": "lib/data/journey_questions.dart",
+      "sha256": "1b7b3fc4e579eb77695ebe7d1add43a7ea5f2739c4fd22fd1ead3c3ef045ff03"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "sha256": "a0fbeac78e09065cbc10fbd34930216f1f6821ad8f9039abf6037f84f491dd82"
+    },
+    {
+      "path": "lib/dev/zyra_planned_family_messaging_screens.dart",
+      "sha256": "54a23e8dd471f6cc3db267e52ef60bc451fdc6264032f32a456ceb97b3f19b0b"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_circle_topics_state.dart",
+      "sha256": "02bde076315ffb21c097c8734c23cf712c76bffd6357fa93c738a0714e8a5e9b"
+    },
+    {
+      "path": "lib/widgets/zyra_seeker_avatar.dart",
+      "sha256": "10f17468101808fe77a87d5776931014d7eb1615ab8cdd5bd16bf3fbb3f7a4d6"
+    },
+    {
+      "path": "lib/widgets/zyra_message_receipt.dart",
+      "sha256": "b6d21597f9dece6dbf3c0514144ba76f9c7fedfb689b12cb37dbcd5565097faf"
+    },
+    {
+      "path": "lib/widgets/zyra_guardian_preview_lifetime.dart",
+      "sha256": "6778b3fa489c2585a0df53ea97a5d909ea6bc4aef402630f8b70f5c18ad3fd34"
+    },
+    {
+      "path": "lib/dev/zyra_dev_scenario.dart",
+      "sha256": "7e602500a0ddd2fa1b0723833fde264866a0cd5b4d23ccc57639b2eb0a70c04e"
+    },
+    {
+      "path": "lib/models/zyra_gender.dart",
+      "sha256": "2d8bfc84762d8392f35932c5a1b1896f9d8553615d0464155d7e4586e466a6e0"
+    },
+    {
+      "path": "lib/models/zyra_dashboard_lab.dart",
+      "sha256": "0115f6261517719a27444aa5165b5f46e09d8433d474b71f8921f27a86d706dd"
+    },
+    {
+      "path": "lib/models/journey_match.dart",
+      "sha256": "cd8c5dc8698a989248c6bbd43ce9d96d1894835a2923a95a6f4b936ba1555a20"
+    },
+    {
+      "path": "lib/data/zyra_journey_pause_state.dart",
+      "sha256": "b292b5042b8d393c5a6f1de0a6d62b4c92a15ac22895e124038cf3c46c79d205"
+    },
+    {
+      "path": "lib/data/zyra_release_gates.dart",
+      "sha256": "4be206b75c43fab929bdcbe43034435f803f1353ff6ae7496738bcd6ceea3ee4"
+    },
+    {
+      "path": "lib/dev/zyra_circle_send_button_presentation.dart",
+      "sha256": "d094b667bca4b77724dfe3be286ed707fda4188224661e69160bb52b24184e42"
+    },
+    {
+      "path": "lib/dev/zyra_circle_discussion_picker_presentation.dart",
+      "sha256": "da0721048e1cc5481e5316f96ef106bf08a4266350233cd20463d5fa6c1df304"
+    },
+    {
+      "path": "lib/dev/zyra_circle_discussion_archive.dart",
+      "sha256": "c146f081968ea173ca6f01f19315bf1950c5597a60cd3fce47f43895596daf04"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "sha256": "aed7429d5272392d4a717985c8dcb073fc2f22fb51609b7f05fefddd3a287c3f"
+    },
+    {
+      "path": "lib/dev/zyra_translatable_text.dart",
+      "sha256": "abd6c8bbaa609f5eb6c61a6ab70ba1f8013f95461ef6258185c256478e8ee58c"
+    },
+    {
+      "path": "lib/dev/zyra_circle_sender_copy.dart",
+      "sha256": "d5de2dba06b3c47c8bec93019be9bfe8929fdb557b03e25310db84f1820ae22e"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_guardian_action.dart",
+      "sha256": "6dd4a86fee48e45a88d2e411d0cac1b6f2b1d485d2fd617fb2262c0c0622898d"
+    },
+    {
+      "path": "lib/widgets/zyra_browse_designs.dart",
+      "sha256": "910572afdeead7b6a5dccce989f219a70955fb087e2615cc9ccc7e9bf606dd59"
+    },
+    {
+      "path": "lib/widgets/zyra_swipe_track.dart",
+      "sha256": "30cc7933af341f6d670676370c5c217281927920ef75f975f08c7a66129b3ab6"
+    },
+    {
+      "path": "lib/theme/zyra_preview_spacing.dart",
+      "sha256": "2ed27fb7bc5a9a7c599fea4b3953b04e0d14bde52634cca6cf88bd0539c40912"
+    },
+    {
+      "path": "lib/widgets/zyra_profiles_components.dart",
+      "sha256": "076a7d8220b294d275b009266a942dda8454ca8ee2ceac21b461da5806d0fd06"
+    },
+    {
+      "path": "lib/widgets/zyra_invitation_label.dart",
+      "sha256": "28c5136ea22e4fca3977a88687c6b584c370f2894ecadb87e7bcabd4ca45fff6"
+    },
+    {
+      "path": "lib/widgets/zyra_profile_details_page.dart",
+      "sha256": "bec3b0ba146a70aeb980ef6b9bfb8820ad3b5d87d11b59b85edc335454ef11c6"
+    },
+    {
+      "path": "lib/widgets/zyra_one_pill.dart",
+      "sha256": "5f7272f7119560f0ac25a48488a25a8718217fc2fd0d3c2f4b3281f93372ec52"
+    },
+    {
+      "path": "lib/dev/zyra_named_journey_copy_keys.dart",
+      "sha256": "f4b0c726964da922a275f1cfe7f63ded81c422d203c7a558b55c9b66dc286cc5"
+    },
+    {
+      "path": "lib/widgets/zyra_invitation_outline.dart",
+      "sha256": "ea7d7bbbd8e3a8b030f8c6a0c9047f31bc1704e0a605ca9cc836690aa6846e40"
+    },
+    {
+      "path": "lib/widgets/zyra_browse_next_photo_motion.dart",
+      "sha256": "ef5e2f5f57e963de9bea172686a464c443050855c21a3c173ef48dab5f25dcde"
+    },
+    {
+      "path": "lib/widgets/zyra_browse_options_button.dart",
+      "sha256": "0ae8ca0f79946a4d352477fb674a49f4bf28be5ec7cfc79dcbed05190c21da82"
+    },
+    {
+      "path": "lib/widgets/floating_nav_bar.dart",
+      "sha256": "ca921a990d23ddcaac33810839f2b7c4c3eeb838ad71b6fc621add5a9d21ba87"
+    },
+    {
+      "path": "lib/widgets/zyra_keyboard_dismiss_scope.dart",
+      "sha256": "c59f2b8443ef175a3229c0d5b10414d26b0c329cfb3aab91671af5032cbe680b"
+    },
+    {
+      "path": "lib/widgets/zyra_journey_icon.dart",
+      "sha256": "1e252e13e9561a9c9722015100f01a709c9616a12ed7ca6dd92cbdac746e550a"
+    },
+    {
+      "path": "lib/dev/zyra_journey_icon_selection.dart",
+      "sha256": "4f262316c71ca5013b344c1e1a4fa106f1dcfd40210e7d169bc5b8d80d95aa29"
+    },
+    {
+      "path": "lib/widgets/zyra_tab_title.dart",
+      "sha256": "62aa0f746c445bb9212ee7c4dab8b42818e9971a5b978eca09de5ae972b16f6f"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_guardian_cards.dart",
+      "sha256": "a9ca223dce20de77276a49bdc897b05cef5998925bd61f209cab8d1f0f87dc2e"
+    },
+    {
+      "path": "lib/widgets/zyra_menu_sheet.dart",
+      "sha256": "fb5dc6f2a6ef672ff16734c0b956bee890df25d9085a9de8244681000b7481fd"
+    },
+    {
+      "path": "lib/dev/zyra_planned_seeker_guardian_designs.dart",
+      "sha256": "2db590234f4dd60e9c2afc4f4fac2aac6eb1af57a37449fb6f2a892a09cc6304"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_guardian_seekers.dart",
+      "sha256": "2b9fceb8475e99d98eddbe9abb3fe7a1429c561d17bbc46c234fdd87e35999fe"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_guardian_seeker.dart",
+      "sha256": "48bf576beefe4a57dad792cfb2afd5a296ec4011b5525c3a3e414773e6503475"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_tab.dart",
+      "sha256": "33067172500ad9307823fdec804aea70146ff0c45ca5981e22e04941db983b30"
+    },
+    {
+      "path": "lib/widgets/zyra_photo_text_fade.dart",
+      "sha256": "a327ab0755a0dd163b27c8f73ad1c674a9bd79f0b9d7b16b16214ada5924cd04"
+    },
+    {
+      "path": "lib/dev/zyra_request_activity_presentation.dart",
+      "sha256": "bee2e5d5629348d2a6f05e5c5f091cb3480091e4791d5b564a4fbd81bb708376"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_discovery_presentation.dart",
+      "sha256": "5261f4c0ed2fa6dba01af553c538c2290af0c4b000a282fa7fa4d658a887bb73"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_card_content.dart",
+      "sha256": "42a42eb1cb99ab17fb83c123336892c90186ce6d051369816e634f119f8345f9"
+    },
+    {
+      "path": "lib/dev/zyra_planned_connections_section_controller.dart",
+      "sha256": "c6e4ee35e2e7aa518ce50a34f690cd3a7dcfef3d67de77a08d4fb011b1b5ff7e"
+    },
+    {
+      "path": "lib/widgets/zyra_focus_dashboard.dart",
+      "sha256": "81b4f30ecbfd4289676a06995f1ee14246a80ce245b812056da786f77d807654"
+    },
+    {
+      "path": "lib/dev/zyra_named_copy_keys.dart",
+      "sha256": "e25a13de1fb0f11889dc66951653375eab1493531d44ad83f6fb6084b0c34ada"
+    },
+    {
+      "path": "lib/dev/zyra_subscription_wallet_draft.dart",
+      "sha256": "1e8d23ee35f11e884e11acbcde1e4a30e36dd70904d32086413de2a39e8a149b"
+    },
+    {
+      "path": "lib/dev/zyra_limits_preview.dart",
+      "sha256": "9efa6c7e08e93f3e792599b76e09d31077f9197b605af95a4b52eaa5d3d2aeb9"
+    },
+    {
+      "path": "lib/dev/zyra_legal_preview_content.dart",
+      "sha256": "b5ba1ca7c77b3c23e47ed866e635de46b814b6c7ac08f81560038fed6c719da2"
+    },
+    {
+      "path": "lib/dev/zyra_help_safety_preview.dart",
+      "sha256": "740b185c5eddc22b0637ffdc46d9541dbdc38d65ddec34f2a00788a6f076d7a3"
+    },
+    {
+      "path": "lib/dev/zyra_offers_preview.dart",
+      "sha256": "a0c664f0a4a7cbbe98519291a89759a0bd7ab8a3d1deb6df95490c781a7dc33c"
+    },
+    {
+      "path": "lib/widgets/zyra_profile_content_sheet.dart",
+      "sha256": "2fc82a49226aa736f81dd3bc7c0dfec509e6dc34cdaad225a9084e9a70205cf6"
+    },
+    {
+      "path": "lib/widgets/zyra_glass_dialog.dart",
+      "sha256": "2f8890e805cf29f25a17e7073a6c9d40db21d7cfc234e2350f61b5c7fd8bd340"
+    },
+    {
+      "path": "lib/dev/zyra_dev_personal_code_fixtures.dart",
+      "sha256": "c95ff6395796630b2de38e819e6a1d5bc68a7abd494215758359b058878fc69d"
+    },
+    {
+      "path": "lib/models/zyra_known_person_code.dart",
+      "sha256": "0a3da6eb0258fb92a35c2f6a7216773f022826652f068e2cfe867812be5176b2"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_journey_presentation.dart",
+      "sha256": "8a32aff05d71d4122816000359e04234fae10682f1d86310b354fbc57145c110"
+    },
+    {
+      "path": "lib/data/zyra_journey_scroll.dart",
+      "sha256": "fef70772d923a1e4e2023c3b31c4830e5edb64c0bc55e5de17debdf425989112"
+    },
+    {
+      "path": "lib/dev/zyra_founder_launch_review.dart",
+      "sha256": "e93f714314656161d2af6c1e0d3d9557e5c9b8214e4984f9d38cb8ed6946495f"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_phone_access.dart",
+      "sha256": "b7d14d497975a8d14fe2f2afef819202325a661fc6f519fdee34aee556d9b961"
+    },
+    {
+      "path": "lib/dev/zyra_language_page.dart",
+      "sha256": "2a1a370649077aefcb5974e9fd8f23a5e16e9f18e4267b08e7e5579210735c85"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_settings_details.dart",
+      "sha256": "10554fac0fc42746d25e0f83463e0367a87bd99c280229467ae8a9e0e03971a6"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_account_presentation.dart",
+      "sha256": "c917e6bd4e9d3071f6b96f9141e7e63c5ca98f5ddbe2b5149ea46a08206a88c9"
+    },
+    {
+      "path": "lib/widgets/zyra_membership_choices.dart",
+      "sha256": "012c8b6f269e8515728a4ce6fef1410abb633a3ec3e353421820193b9ae4ea68"
+    },
+    {
+      "path": "lib/models/zyra_membership_draft.dart",
+      "sha256": "6264fbc1a8f82141b84793246a0b372b8ef8298dbd7227835d74745bd1247c08"
+    },
+    {
+      "path": "lib/dev/zyra_membership_copy.dart",
+      "sha256": "c4642fac8ac1eb500ec5de9b58f634a265c7ffb1aaa5fed274839933fc2cb6cc"
+    },
+    {
+      "path": "lib/widgets/zyra_haptics_setting.dart",
+      "sha256": "2dd15da05ba68c7b6a37bdb5ce713a2ad5dc61f78d5d8680f87c62d9df63d098"
+    },
+    {
+      "path": "lib/dev/zyra_subscription_wallet_preview.dart",
+      "sha256": "c89191cd8006a4be859c4e93ef719750e906939436dcb25ad21beeee3accfc09"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+      "sha256": "183f1c24250dbbd5bebc36b04ca4dc3886240876e707009f98d4317d51952e6e"
+    },
+    {
+      "path": "lib/widgets/zyra_account_switch_sheet.dart",
+      "sha256": "8b8fc5ce5448600fd1d5d09258791681905bc8e313236085009e86040fc4eefa"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_guardian_info_presentation.dart",
+      "sha256": "623b9eece45daddb3ca856fcfbf2c55f2f186641b44c6ab98674871171bbb9c3"
+    },
+    {
+      "path": "lib/dev/zyra_membership_preview.dart",
+      "sha256": "fc64a4254e6e1cb9e47de2ea2127371b6e49339f4a29df3618bac973b8403bab"
+    },
+    {
+      "path": "lib/dev/zyra_journey_peer_guardians_presentation.dart",
+      "sha256": "331882b9a633275095aa765437e97ed633cc0dd953b99c49c624539367962477"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_options_page.dart",
+      "sha256": "95f433433944cb204ecc07f0e473f3f0ccfdc3c585a85702aee662d371590857"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_options.dart",
+      "sha256": "321d9dc8e68b110f104663007c76202c0d86a2ff13de02fa0536f88f5630efbd"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_browse_designs.dart",
+      "sha256": "83e1da05d471cf3aa31193c09f5ea3ac488857deda25c5ae19f42639029726a7"
+    },
+    {
+      "path": "lib/dev/zyra_my_zyra_activity_preview.dart",
+      "sha256": "2ccc27eba6fc407e5bda0f9e3e94540580b56f25a3a7814e3d982f23230627e3"
+    },
+    {
+      "path": "lib/models/zyra_supportive_dashboard.dart",
+      "sha256": "cde3865ffb9186cff3532b5f96c3fbd8874a4c93335b5c6660bf7b0c791b4871"
+    },
+    {
+      "path": "lib/models/zyra_dashboard_resolution.dart",
+      "sha256": "4fb13c36b501cd820779d52a481bb09646558fb4f05835553a2e30999a9a4f31"
+    },
+    {
+      "path": "lib/dev/zyra_request_capacity_choice.dart",
+      "sha256": "001de4159678998a2a20daccd4e828c2e1cedd1d62de80a92140c6fbd1bbcc75"
+    },
+    {
+      "path": "lib/dev/zyra_request_account_session.dart",
+      "sha256": "26f25a967666bf59fa755595a742a3d9bd57918976d0fe1e4c2751b02a312673"
+    },
+    {
+      "path": "lib/dev/zyra_planned_edit_profile_screen.dart",
+      "sha256": "dc0c161eba8f871504cf35a3007a1fb092ef11aaad39dfaf9245c91abe220374"
+    },
+    {
+      "path": "lib/dev/zyra_planned_compatibility_editors.dart",
+      "sha256": "355420a7853c4feb27646de8b0e152dfc023a84cd2979269e08a2203b08d9608"
+    },
+    {
+      "path": "lib/models/journey_bio.dart",
+      "sha256": "bbca078bb5d812c4d6b8fec5be40e6df98d26883a7bb8de3797938d53248e781"
+    },
+    {
+      "path": "lib/data/chapter3_categories.dart",
+      "sha256": "1fd2335aa7b1a28dfb46ae7e47d43d2642f5d675f87a6c84c03ca14623e4113e"
+    },
+    {
+      "path": "lib/dev/zyra_existing_question_answer_move.dart",
+      "sha256": "f793fded9822e29b7f2fb56ef2f7939483a18e2423e21c974e07cc1f82f12f41"
+    },
+    {
+      "path": "lib/widgets/zyra_edit_profile_presentation.dart",
+      "sha256": "89a784e4e613df0a8076b53ab1442a2cfc68985ba9f7ee0362d690392df3b524"
+    },
+    {
+      "path": "lib/widgets/zyra_photo_rules_card.dart",
+      "sha256": "a9e77357d06bae9c484ca1fff9d6c17258d62eaff2b8f8f641b2de5b07c25e40"
+    },
+    {
+      "path": "lib/dev/zyra_draft_code_entry.dart",
+      "sha256": "ba1ef63a7198b04ecefb36f88788d489357fc8b70ceb82ea68ec704a8afe64b8"
+    },
+    {
+      "path": "lib/dev/zyra_draft_local_code_page.dart",
+      "sha256": "98b3c439beb346cfb2e9a3bc032af45cd524c72d5900946448ccaeb63f0da365"
+    },
+    {
+      "path": "lib/dev/zyra_draft_local_code_aliases.dart",
+      "sha256": "8114120625526d9b90f433ce2057cd553a0ec42c4cdd07306b563fbf55813fdc"
+    },
+    {
+      "path": "lib/widgets/zyra_known_person_code_content.dart",
+      "sha256": "c0b762e9adfbbd838867f525ddcdfddf46c05697c847dc17c1dee33964041d8e"
+    },
+    {
+      "path": "lib/models/zyra_code_link.dart",
+      "sha256": "3fe46169089b6c4b07d54400d6bd0e9114ae8ce22c75dee1569d6bc64e5bf968"
+    },
+    {
+      "path": "lib/models/zyra_code_format.dart",
+      "sha256": "b429845dd7907a845fc00a0bca3368a2c6ff0c5fc3aba17b7d8dccf3ab3354f5"
+    },
+    {
+      "path": "lib/dev/zyra_draft_safety_advice_presentation.dart",
+      "sha256": "d98aac1c367057d475e3419870b032844ac2c9cdabcd80ecca8fa1bd7a60d3c1"
+    },
+    {
+      "path": "lib/dev/zyra_email_settings_preview.dart",
+      "sha256": "70242be6a37fff41870fd39c9db1d9d44328e7295dd81c471391b0a32e22c150"
+    },
+    {
+      "path": "lib/dev/zyra_privacy_security_preview.dart",
+      "sha256": "0443d2b9d4d02cf61646fd0d53055f161e76171862325c9c836997d538565407"
+    },
+    {
+      "path": "lib/dev/zyra_profile_small_pages_preview.dart",
+      "sha256": "7a7bedd716ae4c891b82ad07b0827c8fc8dff4af5a381aa50eafa62d3fda8134"
+    },
+    {
+      "path": "lib/dev/zyra_draft_browse_utility_presentation.dart",
+      "sha256": "4cdb0d88bd6bc100324b462f7acad3ea525d8f9b39b568000ba9cb9451f6082f"
+    },
+    {
+      "path": "lib/dev/zyra_draft_compatibility_store_presentation.dart",
+      "sha256": "5712b05122e7fa75502cbb10d57c84a23ae16d3f1bfa8127934b776b28729b2f"
+    },
+    {
+      "path": "lib/models/zyra_compatibility_area.dart",
+      "sha256": "53c212b2885d4bc328b2d9fbba2af932fe76dfabe3dd4ac166dfa0b13c58a00c"
+    },
+    {
+      "path": "lib/dev/zyra_draft_compatibility_score_designs.dart",
+      "sha256": "bbe86fb20c237c93b2c2262a4c1905a6f157662ec3f3ff57ceb986801d798be6"
+    },
+    {
+      "path": "lib/dev/zyra_compatibility_artwork.dart",
+      "sha256": "f0e71c6ff00d4b45353eb2d361a4e43fbdd65fd8a944d86cc3014cb99ed77987"
+    },
+    {
+      "path": "lib/widgets/zyra_compatibility_area_row.dart",
+      "sha256": "750984dd46552d63354f751d21330ab5c61128994caa06c6866a3f334f0d8afd"
+    },
+    {
+      "path": "lib/dev/zyra_compatibility_demo.dart",
+      "sha256": "67bed0c6179a82f8540ad81a74ec20ff977c0153999b2d9f1e6d0debbc8c576d"
+    },
+    {
+      "path": "lib/dev/zyra_draft_compatibility_people.dart",
+      "sha256": "4ab818b05830afff43a1204352fd0609ef06aa6d8b4b63da89247f8d5e323f87"
+    },
+    {
+      "path": "lib/dev/zyra_draft_compatibility_presentation.dart",
+      "sha256": "469006ed8eeca69825de4b27d38a4cd2a681fb1805edfa6e7ba33abc8910810e"
+    },
+    {
+      "path": "lib/dev/zyra_draft_journey_bio_presentation.dart",
+      "sha256": "815085a50a13209c7d227914f15275c21b6a21ac42c86ad3cb766c0840f8d0fb"
+    },
+    {
+      "path": "lib/dev/zyra_draft_timeline_presentation.dart",
+      "sha256": "2283cbc869d95d2eb22d43b6e0813a8fbc3f7fa295ab0c625e1ac99ff774e686"
+    },
+    {
+      "path": "lib/dev/zyra_draft_timeline_preview.dart",
+      "sha256": "34a23f6a6fcad4ed568c6aca18c733a3566837deaecf87ab5fa3a8d9f949a9a6"
+    },
+    {
+      "path": "lib/data/zyra_timeline_milestones.dart",
+      "sha256": "7fe8a5c6c97ef2a84b637057bf2c5bebb37a664b85b354e476a2ce8dbb6647a1"
+    },
+    {
+      "path": "lib/dev/zyra_draft_compatibility_access_store.dart",
+      "sha256": "220e4fb31cea510e362dcadeda36a2c22ff5ac3b643e0a7090faf0a148d5c6b1"
+    },
+    {
+      "path": "lib/dev/zyra_draft_compatibility_preview.dart",
+      "sha256": "81451a668ed5c5a945a326a4c1dcb8fa3698a3f6ddd34a1c34d710535fa159dd"
+    },
+    {
+      "path": "lib/dev/zyra_browse_photo_renderer.dart",
+      "sha256": "2a926934769375f41619cde0d932946189d14a3cb17b78a5f2f049e7c8934324"
+    },
+    {
+      "path": "lib/dev/zyra_browse_history.dart",
+      "sha256": "537ba48612c6ad7293c7060ca01750d65649d9af37c99464becce791bf56e192"
+    },
+    {
+      "path": "lib/dev/zyra_local_photo_import.dart",
+      "sha256": "f4f885284bcadf1d2635bff60d8c4ada7bd27d7d69855820ff1037df74ba1721"
+    },
+    {
+      "path": "lib/widgets/searchable_list_picker.dart",
+      "sha256": "4fbb35c33d1d18487bd0bfc1e1de69e56fcd6b741ff280672721e985d931de8a"
+    },
+    {
+      "path": "lib/dev/zyra_my_zyra_focus.dart",
+      "sha256": "891a4e4dd7d9410c28d46f313697c704656631190209d774eeed7db04cb307bf"
+    },
+    {
+      "path": "lib/widgets/zyra_shell_navigation.dart",
+      "sha256": "35640681c50cfa5c1a5073be985d4cb360daca0fa8fc002708eb058b9d9e902b"
+    },
+    {
+      "path": "lib/dev/zyra_first_tour_store.dart",
+      "sha256": "bfb48d1869d2f3db12e3c267d95e1c658490a96bb85d512a07b04939f1bb768b"
+    },
+    {
+      "path": "lib/dev/zyra_first_tour_steps.dart",
+      "sha256": "5b8ba753ef91e27b60a9ee31cd4f6ef37bb1b463dbe9903a1769294d86cd6b65"
+    },
+    {
+      "path": "lib/dev/zyra_first_tour_overlay.dart",
+      "sha256": "b04c27f986c6e5dab813175561fc68955b2822327b1a3221ef6f4306dba6c4cd"
+    },
+    {
+      "path": "lib/dev/zyra_signup_preferences_preview.dart",
+      "sha256": "7e1cfceb1c135f5373c63b31ea4e03a21c7c3d4a1f5121d61a8ed84925b31c62"
+    },
+    {
+      "path": "lib/dev/zyra_signup_preview_controller.dart",
+      "sha256": "0957b9f15e562cc1c23b9a50099e420f4c502368643360a93fdec8d7a70bc6b5"
+    },
+    {
+      "path": "lib/dev/zyra_signup_preview.dart",
+      "sha256": "05eeff9c58a68ffbaa11cdffe9e9e937bb0a61188c5866f11931a94d6722d102"
+    },
+    {
+      "path": "lib/dev/zyra_developer_inactivity_email.dart",
+      "sha256": "4d08cef1181ce85db45a4e47592a6ea53681d93b7727746213889bf02617c7c0"
+    },
+    {
+      "path": "lib/dev/zyra_planned_zyra_sample_activity.dart",
+      "sha256": "7714be61118e8219b534ad1f814f64a1eb43bc455d5153ca8faf12626182a558"
+    },
+    {
+      "path": "lib/dev/zyra_full_profile_preview.dart",
+      "sha256": "9e9e521206cc38bbbbcd16fd6e2dec744a251c52c424ed48d7794c5aa189f0be"
+    },
+    {
+      "path": "lib/widgets/zyra_full_screen_profile_gallery.dart",
+      "sha256": "54ec3d8651daccc758f03e1ba541452a86eb3d4fc9303c959c122d1f0286fba3"
+    },
+    {
+      "path": "lib/dev/zyra_planned_my_profile_preview_screen.dart",
+      "sha256": "7691a04fcb0f00e4aebb51e36abcda2d1e4d22b67abc1ac26e875ee8de7b630f"
+    },
+    {
+      "path": "lib/dev/zyra_nav_semantic_copy.dart",
+      "sha256": "555ce94660640218260105bc106de3eed5561035a3f3219c74ffbf522fef310e"
+    },
+    {
+      "path": "lib/dev/zyra_nav_semantic_copy_keys.dart",
+      "sha256": "895586a436c1180bda11d793757d1520725d09c865162935de30560c23f074ac"
+    },
+    {
+      "path": "lib/dev/zyra_planned_edit_photos_screen.dart",
+      "sha256": "50490ac77139222921d6cb221d88447f9a64f0efdc8d70f2419c73997dc0ba9e"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_location_sheet.dart",
+      "sha256": "b13c1e4a15a52cbc34b805a12c5804222d03b0fa16d56416f3179c124b49ffa3"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_location.dart",
+      "sha256": "882c3465f3d3939a87e20eeb05e5e487dd120d3eba4300f779f5f4c2475d5982"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_inside_content.dart",
+      "sha256": "26e633f722cac7f09e77e04bc5e81de0967a056b9ae13d0b59029904c9f96eb4"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_inside_page.dart",
+      "sha256": "0b501c650f8a2399b01450f2bee99b7bcbee9966cf0d5d994c8015c72b1f8935"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_inside_guardian.dart",
+      "sha256": "47538143c7a193dbfe948a1ad8aad5ee54fbd90675428751b4e8204f584c4a06"
+    },
+    {
+      "path": "lib/dev/zyra_inside_case_copy_keys.dart",
+      "sha256": "4b606fbf8917b621cd4bee1790baf9f0036718f57078c1037678b2a18222157f"
+    },
+    {
+      "path": "lib/dev/zyra_one_journey_filters_presentation.dart",
+      "sha256": "eaa438caa9f8d342b1ecb2b487fe2ae0ab9a45af5c83fe5a4c877ac3532761b2"
+    },
+    {
+      "path": "lib/dev/zyra_planned_bio_onboarding_flow.dart",
+      "sha256": "d4e4c4e0fac96608b2a80179ebc0df88761f803edc4679bd6d0a67e1ee184e44"
+    },
+    {
+      "path": "lib/widgets/privacy_indicator.dart",
+      "sha256": "ddb6f43f25e456c3cce673a26d84edd4ef510eef1e5b718e08a462b6364a491b"
+    },
+    {
+      "path": "lib/widgets/onboarding_scaffold.dart",
+      "sha256": "f2def207e62506163e625fee0f035a71343964a0d6291bee0940d028aa12159e"
+    },
+    {
+      "path": "lib/widgets/zyra_onboarding_direction_style.dart",
+      "sha256": "324cd5eb2448ea5c9657c8f9393b744a8747267c8fea6a296ec72775e7b8107a"
+    },
+    {
+      "path": "lib/widgets/zyra_onboarding_continue_action.dart",
+      "sha256": "be856177a975cb582d57f663c28d54ec0b078ffff1ec92ce954ac7e68112e133"
+    },
+    {
+      "path": "lib/widgets/zyra_onboarding_account_exit.dart",
+      "sha256": "f7bac7355a1f49618d74c21434e4082ac2323c0f2f5e70ce760a3f0318a1805b"
+    },
+    {
+      "path": "lib/widgets/onboarding_top_bar.dart",
+      "sha256": "519877bfbe4db946e35b103c904430cca1df388252d3077be78afc2843e207fd"
+    },
+    {
+      "path": "lib/dev/zyra_planned_identity_verification_screen.dart",
+      "sha256": "6494e6b56e7f7e570242bb50e75cf7b4d53b667c8849807f94f2523ea3a2c73d"
+    },
+    {
+      "path": "lib/models/zyra_identity_verification.dart",
+      "sha256": "958754408356bb7d6d3a138b4e5c22fdb9f29cebbf289892c7bba6656a5848ea"
+    },
+    {
+      "path": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "sha256": "2c05d247fb98d065c4c9ca60454173fe4a2d1ef5e325271ded7b3063a7ab3847"
+    },
+    {
+      "path": "lib/widgets/zyra_guardian_capacity_notice.dart",
+      "sha256": "cc509013623d9509876dcb824b8a2f81a6fe436f5ea50d016aa05493c8c0efa1"
+    },
+    {
+      "path": "lib/dev/zyra_planned_link_guardian_panel.dart",
+      "sha256": "a7b8de235ea48c267d6fb8537a6fe293d7167208bd0fbacc8934b70517026fa9"
+    },
+    {
+      "path": "lib/data/zyra_journey_guardian_selection.dart",
+      "sha256": "1550c6041f1607066e6651886178ada25cf2b0852e107a935159a054bc117f18"
+    },
+    {
+      "path": "lib/dev/zyra_pause_private_preview.dart",
+      "sha256": "8d28dd0465c4e3a999aa4f6fd68af2d85ad9a73c698ea730bdf8f3ec9d06e4bd"
+    },
+    {
+      "path": "lib/dev/zyra_developer_focus_presets.dart",
+      "sha256": "e652af5da6de3030b28eb374816d4c1d693865cfba03e4a9472da7391089a407"
+    },
+    {
+      "path": "lib/dev/zyra_guardian_history_presentation.dart",
+      "sha256": "b86167b24774f2a6ef9e9930accec6f273019df26e4d216924e123c23aeae4b1"
+    },
+    {
+      "path": "lib/dev/zyra_focus_extra_copy_keys.dart",
+      "sha256": "0dfe14004cf720c3395451a35ac592f3a8aef508681b5ab2f6172a67d3b5ba20"
+    },
+    {
+      "path": "lib/dev/zyra_focus_copy_projection.dart",
+      "sha256": "99965cde1982c027b2bec33fe6716139d4982e27d09b0f4add4744556b1c5fb4"
+    },
+    {
+      "path": "lib/dev/zyra_focus_copy_keys.dart",
+      "sha256": "3c151d93b6074fbe8bce41b97656b7b84747e2082f0546a506d7db5da9b6642f"
+    }
+  ],
+  "raw_literal_failures": [],
+  "copy_key_failures": [],
+  "source_helper_failures": [],
+  "reviewed_exclusions": [
+    {
+      "file": "lib/screens/profile/seeker_profile_screen.dart",
+      "offset": 15944,
+      "end": 15988,
+      "line": 369,
+      "source": "'Suggested by ${widget.suggestedBy!.trim()}'",
+      "template": "Suggested by {0}",
+      "value": null,
+      "interpolation": true,
+      "class": "_SeekerProfileScreenState",
+      "placeholders": [
+        "widget.suggestedBy!.trim()"
+      ],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Suggested by ${widget.suggestedBy!.trim()}'",
+      "owner_call_source": "Text(\n                                  'Suggested by ${widget.suggestedBy!.trim()}',\n                                  style: ZyraText.subtext(\n                                    size: 12.5,\n                                    color: Colors.white.withValues(alpha: 0.85),\n                                  ),\n                                  overflow: TextOverflow.ellipsis,\n                                )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/screens/profile/seeker_profile_screen.dart",
+      "offset": 17032,
+      "end": 17039,
+      "line": 397,
+      "source": "'Close'",
+      "template": "Close",
+      "value": "Close",
+      "interpolation": false,
+      "class": "_SeekerProfileScreenState",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "IconButton",
+      "argument_expression": "'Close'",
+      "owner_call_source": "IconButton(\n                        key: const ValueKey('seeker-profile-close'),\n                        icon: const Icon(\n                          Icons.close,\n                          color: Colors.white,\n                          size: 26,\n                        ),\n                        tooltip: 'Close',\n                        onPressed: () {\n                          if (_callerOwned) {\n                            _return();\n                          } else if (mounted &&\n                              (ModalRoute.of(context)?.isCurrent ?? false)) {\n                            Navigator.of(context).pop();\n                          }\n                        },\n                      )",
+      "argument_index": 2,
+      "namedFields": [
+        "tooltip"
+      ],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/screens/profile/photo_crop_review_screen.dart",
+      "offset": 11938,
+      "end": 11960,
+      "line": 399,
+      "source": "'Cancel photo editing'",
+      "template": "Cancel photo editing",
+      "value": "Cancel photo editing",
+      "interpolation": false,
+      "class": "_Header",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "IconButton",
+      "argument_expression": "'Cancel photo editing'",
+      "owner_call_source": "IconButton(\n            tooltip: 'Cancel photo editing',\n            onPressed: ZyraTapFeedback.onTap(\n              context,\n              enabled ? onCancel : null,\n            ),\n            icon: const Icon(Icons.close, color: Colors.white),\n          )",
+      "argument_index": 0,
+      "namedFields": [
+        "tooltip"
+      ],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/screens/profile/avatar_adjust_screen.dart",
+      "offset": 10725,
+      "end": 10731,
+      "line": 326,
+      "source": "'Back'",
+      "template": "Back",
+      "value": "Back",
+      "interpolation": false,
+      "class": "_AvatarAdjustScreenState",
+      "placeholders": [],
+      "enclosing": "_header",
+      "call": "IconButton",
+      "argument_expression": "'Back'",
+      "owner_call_source": "IconButton(\n            tooltip: 'Back',\n            onPressed: _tap(context, _return),\n            icon: const Icon(Icons.arrow_back_ios_new, size: 20),\n          )",
+      "argument_index": 0,
+      "namedFields": [
+        "tooltip"
+      ],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "offset": 9426,
+      "end": 9442,
+      "line": 272,
+      "source": "'Help & Support'",
+      "template": "Help & Support",
+      "value": "Help & Support",
+      "interpolation": false,
+      "class": "_HelpSupportScreenState",
+      "placeholders": [],
+      "enclosing": "_previewPage",
+      "call": "Text",
+      "argument_expression": "'Help & Support'",
+      "owner_call_source": "Text(\n                  'Help & Support',\n                  key: const ValueKey('help-support-preview-title'),\n                  style: ZyraText.heading(size: 28),\n                )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "offset": 11746,
+      "end": 11762,
+      "line": 339,
+      "source": "'Help & Support'",
+      "template": "Help & Support",
+      "value": "Help & Support",
+      "interpolation": false,
+      "class": "_HelpSupportScreenState",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Help & Support'",
+      "owner_call_source": "Text('Help & Support', style: ZyraText.pageTitle())",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "offset": 13321,
+      "end": 13342,
+      "line": 380,
+      "source": "'Your safety reports'",
+      "template": "Your safety reports",
+      "value": "Your safety reports",
+      "interpolation": false,
+      "class": "_HelpSupportScreenState",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Your safety reports'",
+      "owner_call_source": "Text(\n                  'Your safety reports',\n                  style: ZyraText.button(size: 14),\n                )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "offset": 22447,
+      "end": 22509,
+      "line": 661,
+      "source": "'No email app opened. Email support@zyraconnect.app directly.'",
+      "template": "No email app opened. Email support@zyraconnect.app directly.",
+      "value": "No email app opened. Email support@zyraconnect.app directly.",
+      "interpolation": false,
+      "class": "_ContactCard",
+      "placeholders": [],
+      "enclosing": "_emailSupport",
+      "call": "Text",
+      "argument_expression": "'No email app opened. Email support@zyraconnect.app directly.'",
+      "owner_call_source": "Text(\n                'No email app opened. Email support@zyraconnect.app directly.',\n              )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "offset": 23291,
+      "end": 23307,
+      "line": 687,
+      "source": "'Still need us?'",
+      "template": "Still need us?",
+      "value": "Still need us?",
+      "interpolation": false,
+      "class": "_ContactCard",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Still need us?'",
+      "owner_call_source": "Text(\n                  'Still need us?',\n                  style: ZyraText.mainText(color: ZyraColors.foreground),\n                )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "offset": 23643,
+      "end": 23799,
+      "line": 697,
+      "source": "'Contact support by email. This opens your email app; no message '\n                  'is sent until you send it there. Support is not an emergency service.'",
+      "template": "Contact support by email. This opens your email app; no message is sent until you send it there. Support is not an emergency service.",
+      "value": "Contact support by email. This opens your email app; no message is sent until you send it there. Support is not an emergency service.",
+      "interpolation": false,
+      "class": "_ContactCard",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Contact support by email. This opens your email app; no message '\n                  'is sent until you send it there. Support is not an emergency service.'",
+      "owner_call_source": "Text(\n                  'Contact support by email. This opens your email app; no message '\n                  'is sent until you send it there. Support is not an emergency service.',\n                  style: ZyraText.subtext(size: 13),\n                )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "offset": 25272,
+      "end": 25288,
+      "line": 739,
+      "source": "'Signed in as  '",
+      "template": "Signed in as  ",
+      "value": "Signed in as  ",
+      "interpolation": false,
+      "class": "_ContactCard",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "TextSpan",
+      "argument_expression": "'Signed in as  '",
+      "owner_call_source": "TextSpan(text: 'Signed in as  ', style: ZyraText.helper())",
+      "argument_index": 0,
+      "namedFields": [
+        "text"
+      ],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/zyra_wordmark.dart",
+      "offset": 1591,
+      "end": 1597,
+      "line": 50,
+      "source": "'ZYRA'",
+      "template": "ZYRA",
+      "value": "ZYRA",
+      "interpolation": false,
+      "class": "ZyraWordmarkGroup",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Semantics",
+      "argument_expression": "'ZYRA'",
+      "owner_call_source": "Semantics(\n    label: 'ZYRA',\n    excludeSemantics: true,\n    child: _WordmarkWidthCap(\n      scaler: MediaQuery.textScalerOf(context),\n      group: true,\n      child: child,\n    ),\n  )",
+      "argument_index": 0,
+      "namedFields": [
+        "label"
+      ],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "offset": 96721,
+      "end": 96724,
+      "line": 2697,
+      "source": "'N'",
+      "template": "N",
+      "value": "N",
+      "interpolation": false,
+      "class": "_ZyraGuardianPrivateChatState",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'N'",
+      "owner_call_source": "Text(\n                                      'N',\n                                      style: ZyraText.body(\n                                        size: 20,\n                                        color: ZyraColors.goldText,\n                                      ).copyWith(fontWeight: FontWeight.w200),\n                                    )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_family_messaging_screens.dart",
+      "offset": 87503,
+      "end": 87506,
+      "line": 2452,
+      "source": "'M'",
+      "template": "M",
+      "value": "M",
+      "interpolation": false,
+      "class": "ZyraFamilyMessageComposer",
+      "placeholders": [],
+      "enclosing": "_maximumEditorHeight",
+      "call": "TextSpan",
+      "argument_expression": "scoped && shown.isNotEmpty\n            ? shown.replaceAll(RegExp(r'[\\r\\n]'), ' ')\n            : 'M'",
+      "owner_call_source": "TextSpan(\n        text: scoped && shown.isNotEmpty\n            ? shown.replaceAll(RegExp(r'[\\r\\n]'), ' ')\n            : 'M',\n        style: scoped\n            ? Theme.of(context).textTheme.titleMedium?.merge(\n                zyraAppReadingStyle(context, ZyraText.mainText(), text: shown),\n              )\n            : Theme.of(context).textTheme.titleMedium,\n      )",
+      "argument_index": 0,
+      "namedFields": [
+        "text"
+      ],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/zyra_message_receipt.dart",
+      "offset": 6756,
+      "end": 6765,
+      "line": 203,
+      "source": "'Read by'",
+      "template": "Read by",
+      "value": "Read by",
+      "interpolation": false,
+      "class": "ZyraMessageReceipt",
+      "placeholders": [],
+      "enclosing": "_showReaders",
+      "call": "Text",
+      "argument_expression": "sourceCopy ? zyraAppCopy(context, 'Read by') : 'Read by'",
+      "owner_call_source": "Text(\n                  sourceCopy ? zyraAppCopy(context, 'Read by') : 'Read by',\n                  style: zyraAppReadingStyle(\n                    context,\n                    (ZyraText.smallTitle()),\n                    text: (sourceCopy\n                        ? zyraAppCopy(context, 'Read by')\n                        : 'Read by'),\n                  ),\n                )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact source-copy false fallback; same translated true branch"
+    },
+    {
+      "file": "lib/widgets/zyra_browse_designs.dart",
+      "offset": 32616,
+      "end": 32627,
+      "line": 928,
+      "source": "'28 \u00b7 City'",
+      "template": "28 \u00b7 City",
+      "value": "28 \u00b7 City",
+      "interpolation": false,
+      "class": "_ZyraBrowseDesignsState",
+      "placeholders": [],
+      "enclosing": "_identityMinimumHeight",
+      "call": "_textHeight",
+      "argument_expression": "'28 \u00b7 City'",
+      "owner_call_source": "_textHeight('28 \u00b7 City', ZyraText.helper(), width)",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/zyra_browse_designs.dart",
+      "offset": 36605,
+      "end": 36615,
+      "line": 1025,
+      "source": "'Profiles'",
+      "template": "Profiles",
+      "value": "Profiles",
+      "interpolation": false,
+      "class": "_ZyraBrowseDesignsState",
+      "placeholders": [],
+      "enclosing": "_portraitPage",
+      "call": "_textHeight",
+      "argument_expression": "widget.localizeCopy\n                    ? zyraAppCopy(context, ZyraPlannedCopy.k535e52e4a261)\n                    : 'Profiles'",
+      "owner_call_source": "_textHeight(\n                widget.localizeCopy\n                    ? zyraAppCopy(context, ZyraPlannedCopy.k535e52e4a261)\n                    : 'Profiles',\n                headerHasDots\n                    ? DefaultTextStyle.of(\n                        context,\n                      ).style.merge(ZyraText.pageTitle())\n                    : ZyraText.pageTitle(),\n                contentWidth - (headerHasDots ? actionWidth : 48),\n              )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact source-copy false fallback; same translated true branch"
+    },
+    {
+      "file": "lib/widgets/zyra_focus_dashboard.dart",
+      "offset": 8420,
+      "end": 8431,
+      "line": 289,
+      "source": "'NEEDS YOU'",
+      "template": "NEEDS YOU",
+      "value": "NEEDS YOU",
+      "interpolation": false,
+      "class": "_ZyraFocusDashboardState",
+      "placeholders": [],
+      "enclosing": "_focusItem",
+      "call": "Text",
+      "argument_expression": "widget.localizeCopy\n              ? widget.items.length == 1\n                    ? zyraAppCopy(context, ZyraPlannedCopy.ka380f9e15918)\n                    : zyraAppCopy(\n                        context,\n                        ZyraPlannedCopy.k81353d978457,\n                        arguments: {\n                          '0': zyraAppArgument(context, (page + 1)),\n                          '1': zyraAppArgument(context, widget.items.length),\n                        },\n                      )\n              : widget.items.length == 1\n              ? 'NEEDS YOU'\n              : 'NEEDS YOU \u00b7 ${page + 1} OF ${widget.items.length}'",
+      "owner_call_source": "Text(\n          widget.localizeCopy\n              ? widget.items.length == 1\n                    ? zyraAppCopy(context, ZyraPlannedCopy.ka380f9e15918)\n                    : zyraAppCopy(\n                        context,\n                        ZyraPlannedCopy.k81353d978457,\n                        arguments: {\n                          '0': zyraAppArgument(context, (page + 1)),\n                          '1': zyraAppArgument(context, widget.items.length),\n                        },\n                      )\n              : widget.items.length == 1\n              ? 'NEEDS YOU'\n              : 'NEEDS YOU \u00b7 ${page + 1} OF ${widget.items.length}',\n          style: ZyraText.label(),\n        )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact source-copy false fallback; same translated true branch"
+    },
+    {
+      "file": "lib/widgets/zyra_focus_dashboard.dart",
+      "offset": 8448,
+      "end": 8499,
+      "line": 290,
+      "source": "'NEEDS YOU \u00b7 ${page + 1} OF ${widget.items.length}'",
+      "template": "NEEDS YOU \u00b7 {0} OF {1}",
+      "value": null,
+      "interpolation": true,
+      "class": "_ZyraFocusDashboardState",
+      "placeholders": [
+        "page + 1",
+        "widget.items.length"
+      ],
+      "enclosing": "_focusItem",
+      "call": "Text",
+      "argument_expression": "widget.localizeCopy\n              ? widget.items.length == 1\n                    ? zyraAppCopy(context, ZyraPlannedCopy.ka380f9e15918)\n                    : zyraAppCopy(\n                        context,\n                        ZyraPlannedCopy.k81353d978457,\n                        arguments: {\n                          '0': zyraAppArgument(context, (page + 1)),\n                          '1': zyraAppArgument(context, widget.items.length),\n                        },\n                      )\n              : widget.items.length == 1\n              ? 'NEEDS YOU'\n              : 'NEEDS YOU \u00b7 ${page + 1} OF ${widget.items.length}'",
+      "owner_call_source": "Text(\n          widget.localizeCopy\n              ? widget.items.length == 1\n                    ? zyraAppCopy(context, ZyraPlannedCopy.ka380f9e15918)\n                    : zyraAppCopy(\n                        context,\n                        ZyraPlannedCopy.k81353d978457,\n                        arguments: {\n                          '0': zyraAppArgument(context, (page + 1)),\n                          '1': zyraAppArgument(context, widget.items.length),\n                        },\n                      )\n              : widget.items.length == 1\n              ? 'NEEDS YOU'\n              : 'NEEDS YOU \u00b7 ${page + 1} OF ${widget.items.length}',\n          style: ZyraText.label(),\n        )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact source-copy false fallback; same translated true branch"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_settings_details.dart",
+      "offset": 12375,
+      "end": 12391,
+      "line": 331,
+      "source": "'Unhide profile'",
+      "template": "Unhide profile",
+      "value": "Unhide profile",
+      "interpolation": false,
+      "class": "_HiddenProfileCard",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Unhide profile'",
+      "owner_call_source": "Text(\n                        'Unhide profile',\n                        textAlign: TextAlign.center,\n                        style: ZyraText.button(\n                          size: 14,\n                          color: ZyraColors.goldText,\n                        ),\n                      )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_settings_details.dart",
+      "offset": 35960,
+      "end": 35996,
+      "line": 931,
+      "source": "'Founder input needed before launch'",
+      "template": "Founder input needed before launch",
+      "value": "Founder input needed before launch",
+      "interpolation": false,
+      "class": "_FounderLaunchNote",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Founder input needed before launch'",
+      "owner_call_source": "Text(\n            'Founder input needed before launch',\n            style: ZyraText.smallTitle(color: ZyraColors.goldText),\n          )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_settings_details.dart",
+      "offset": 41011,
+      "end": 41032,
+      "line": 1088,
+      "source": "'Open Help & support'",
+      "template": "Open Help & support",
+      "value": "Open Help & support",
+      "interpolation": false,
+      "class": "_HelpAction",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "sourceCopy\n            ? zyraAppCopy(context, 'Open Help & support')\n            : 'Open Help & support'",
+      "owner_call_source": "Text(\n        sourceCopy\n            ? zyraAppCopy(context, 'Open Help & support')\n            : 'Open Help & support',\n        style: ZyraText.button(\n          size: 14,\n          color: ZyraFounderLaunchPageStyle.inkOf(context),\n        ),\n      )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact source-copy false fallback; same translated true branch"
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "offset": 2939,
+      "end": 2945,
+      "line": 91,
+      "source": "'Back'",
+      "template": "Back",
+      "value": "Back",
+      "interpolation": false,
+      "class": "ZyraAccountSwitchScreen",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "IconButton",
+      "argument_expression": "'Back'",
+      "owner_call_source": "IconButton(\n                    key: const ValueKey('switch-account-back'),\n                    tooltip: 'Back',\n                    onPressed: ZyraTapFeedback.onTap(\n                      context,\n                      () => Navigator.of(context).pop(),\n                    ),\n                    icon: Icon(Icons.chevron_left, color: ZyraColors.ink(0.70)),\n                  )",
+      "argument_index": 1,
+      "namedFields": [
+        "tooltip"
+      ],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "offset": 3297,
+      "end": 3313,
+      "line": 100,
+      "source": "'Switch Account'",
+      "template": "Switch Account",
+      "value": "Switch Account",
+      "interpolation": false,
+      "class": "ZyraAccountSwitchScreen",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Switch Account'",
+      "owner_call_source": "Text(\n                      'Switch Account',\n                      textAlign: TextAlign.center,\n                      style: ZyraText.pageTitle(),\n                    )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "offset": 3614,
+      "end": 3635,
+      "line": 110,
+      "source": "'CHOOSE YOUR ACCOUNT'",
+      "template": "CHOOSE YOUR ACCOUNT",
+      "value": "CHOOSE YOUR ACCOUNT",
+      "interpolation": false,
+      "class": "ZyraAccountSwitchScreen",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'CHOOSE YOUR ACCOUNT'",
+      "owner_call_source": "Text(\n                'CHOOSE YOUR ACCOUNT',\n                style: ZyraText.chapterLabel(color: ZyraColors.ink(0.54)),\n              )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "offset": 3801,
+      "end": 3873,
+      "line": 115,
+      "source": "'Move between your Seeker and Guardian experiences without signing out.'",
+      "template": "Move between your Seeker and Guardian experiences without signing out.",
+      "value": "Move between your Seeker and Guardian experiences without signing out.",
+      "interpolation": false,
+      "class": "ZyraAccountSwitchScreen",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Move between your Seeker and Guardian experiences without signing out.'",
+      "owner_call_source": "Text(\n                'Move between your Seeker and Guardian experiences without signing out.',\n                style: ZyraText.subtext(size: 13),\n              )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "offset": 5246,
+      "end": 5268,
+      "line": 149,
+      "source": "'ONE TRUSTED IDENTITY'",
+      "template": "ONE TRUSTED IDENTITY",
+      "value": "ONE TRUSTED IDENTITY",
+      "interpolation": false,
+      "class": "ZyraAccountSwitchScreen",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'ONE TRUSTED IDENTITY'",
+      "owner_call_source": "Text('ONE TRUSTED IDENTITY', style: ZyraText.label())",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "offset": 6255,
+      "end": 6271,
+      "line": 183,
+      "source": "'Switch Account'",
+      "template": "Switch Account",
+      "value": "Switch Account",
+      "interpolation": false,
+      "class": "ZyraAccountSwitchButton",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Semantics",
+      "argument_expression": "'Switch Account'",
+      "owner_call_source": "Semantics(\n      button: true,\n      label: 'Switch Account',\n      child: ZyraFloatingSurface(\n        radius: 999,\n        child: OutlinedButton.icon(\n          key: const ValueKey('switch-account-button'),\n          onPressed: ZyraTapFeedback.onTap(context, onPressed),\n          icon: const Icon(Icons.swap_horiz_rounded, size: 16),\n          label: ZyraAppText(\n            ZyraPlannedCopy.k39921a740bf2,\n            style: ZyraText.button(size: 13),\n          ),\n          style: OutlinedButton.styleFrom(\n            foregroundColor: ZyraColors.foreground,\n            backgroundColor: ZyraColors.surfaceFill,\n            padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 8),\n            minimumSize: Size.zero,\n            tapTargetSize: MaterialTapTargetSize.shrinkWrap,\n            side: BorderSide(color: ZyraColors.ink(0.22), width: 0.7),\n            shape: const StadiumBorder(),\n          ),\n        ),\n      ),\n    )",
+      "argument_index": 1,
+      "namedFields": [
+        "label"
+      ],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_compatibility_editors.dart",
+      "offset": 62733,
+      "end": 62755,
+      "line": 1876,
+      "source": "'No hard requirements'",
+      "template": "No hard requirements",
+      "value": "No hard requirements",
+      "interpolation": false,
+      "class": "_HardRequirementsEditor",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'No hard requirements'",
+      "owner_call_source": "Text('No hard requirements', style: ZyraText.smallTitle())",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_compatibility_editors.dart",
+      "offset": 62865,
+      "end": 62986,
+      "line": 1879,
+      "source": "'First mark an answer Not for me in Partner preferences. You can then decide here whether it must block an introduction.'",
+      "template": "First mark an answer Not for me in Partner preferences. You can then decide here whether it must block an introduction.",
+      "value": "First mark an answer Not for me in Partner preferences. You can then decide here whether it must block an introduction.",
+      "interpolation": false,
+      "class": "_HardRequirementsEditor",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'First mark an answer Not for me in Partner preferences. You can then decide here whether it must block an introduction.'",
+      "owner_call_source": "Text(\n                'First mark an answer Not for me in Partner preferences. You can then decide here whether it must block an introduction.',\n                textAlign: TextAlign.center,\n                style: ZyraText.subtext(size: 13),\n              )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_compatibility_editors.dart",
+      "offset": 71290,
+      "end": 71344,
+      "line": 2134,
+      "source": "'$count ${count == 1 ? 'answer' : 'answers'} to check'",
+      "template": "{0} {1} to check",
+      "value": null,
+      "interpolation": true,
+      "class": "_QuickCheckCard",
+      "placeholders": [
+        "count",
+        "count == 1 ? 'answer' : 'answers'"
+      ],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'$count ${count == 1 ? 'answer' : 'answers'} to check'",
+      "owner_call_source": "Text(\n          '$count ${count == 1 ? 'answer' : 'answers'} to check',\n          style: ZyraText.smallTitle(),\n        )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_compatibility_editors.dart",
+      "offset": 75695,
+      "end": 75714,
+      "line": 2279,
+      "source": "'$toCheck to check'",
+      "template": "{0} to check",
+      "value": null,
+      "interpolation": true,
+      "class": "_CategoryDoor",
+      "placeholders": [
+        "toCheck"
+      ],
+      "enclosing": "build",
+      "call": "TextSpan",
+      "argument_expression": "'$toCheck to check'",
+      "owner_call_source": "TextSpan(\n                                  text: '$toCheck to check',\n                                  style: ZyraText.subtext(\n                                    size: 12,\n                                    color: _quickCheckInk,\n                                  ),\n                                )",
+      "argument_index": 0,
+      "namedFields": [
+        "text"
+      ],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_draft_local_code_page.dart",
+      "offset": 25988,
+      "end": 26016,
+      "line": 860,
+      "source": "'Check an older invite code'",
+      "template": "Check an older invite code",
+      "value": "Check an older invite code",
+      "interpolation": false,
+      "class": "_ZyraLocalCodePageState",
+      "placeholders": [],
+      "enclosing": "_theirEntry",
+      "call": "Text",
+      "argument_expression": "'Check an older invite code'",
+      "owner_call_source": "Text('Check an older invite code', style: ZyraText.helper())",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_draft_local_code_page.dart",
+      "offset": 40717,
+      "end": 40723,
+      "line": 1244,
+      "source": "'ZYRA'",
+      "template": "ZYRA",
+      "value": "ZYRA",
+      "interpolation": false,
+      "class": "_CodeBoxesState",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'ZYRA'",
+      "owner_call_source": "Text('ZYRA', style: prefixStyle)",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Original brand artwork"
+    },
+    {
+      "file": "lib/dev/zyra_privacy_security_preview.dart",
+      "offset": 15574,
+      "end": 15585,
+      "line": 475,
+      "source": "'iPhone 15'",
+      "template": "iPhone 15",
+      "value": "iPhone 15",
+      "interpolation": false,
+      "class": "_ZyraPrivacySecurityPreviewState",
+      "placeholders": [],
+      "enclosing": "_signIn",
+      "call": "_device",
+      "argument_expression": "'iPhone 15'",
+      "owner_call_source": "_device('iPhone 15', 'This phone \u00b7 active now', current: true)",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_privacy_security_preview.dart",
+      "offset": 15700,
+      "end": 15706,
+      "line": 478,
+      "source": "'iPad'",
+      "template": "iPad",
+      "value": "iPad",
+      "interpolation": false,
+      "class": "_ZyraPrivacySecurityPreviewState",
+      "placeholders": [],
+      "enclosing": "_signIn",
+      "call": "_device",
+      "argument_expression": "'iPad'",
+      "owner_call_source": "_device(\n          'iPad',\n          'Last active 18 Nov',\n          lastActive: (month: 11, day: 18),\n          originalDate: '18 Nov',\n        )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_privacy_security_preview.dart",
+      "offset": 15856,
+      "end": 15867,
+      "line": 484,
+      "source": "'iPhone 12'",
+      "template": "iPhone 12",
+      "value": "iPhone 12",
+      "interpolation": false,
+      "class": "_ZyraPrivacySecurityPreviewState",
+      "placeholders": [],
+      "enclosing": "_signIn",
+      "call": "_device",
+      "argument_expression": "'iPhone 12'",
+      "owner_call_source": "_device(\n          'iPhone 12',\n          'Last active 2 Nov',\n          lastActive: (month: 11, day: 2),\n          originalDate: '2 Nov',\n        )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/searchable_list_picker.dart",
+      "offset": 8075,
+      "end": 8103,
+      "line": 210,
+      "source": "'Done (${_selected.length})'",
+      "template": "Done ({0})",
+      "value": null,
+      "interpolation": true,
+      "class": "_PickerSheetState",
+      "placeholders": [
+        "_selected.length"
+      ],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Done (${_selected.length})'",
+      "owner_call_source": "Text('Done (${_selected.length})')",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_signup_preview.dart",
+      "offset": 9798,
+      "end": 9801,
+      "line": 316,
+      "source": "'G'",
+      "template": "G",
+      "value": "G",
+      "interpolation": false,
+      "class": "_ZyraSignupPreviewState",
+      "placeholders": [],
+      "enclosing": "signIn",
+      "call": "Text",
+      "argument_expression": "'G'",
+      "owner_call_source": "Text('G', style: ZyraText.button(color: ZyraColors.ivoryTop))",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Original brand artwork"
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_sample_activity.dart",
+      "offset": 47881,
+      "end": 47927,
+      "line": 1298,
+      "source": "'Demo: ${person.firstName} confirms readiness'",
+      "template": "Demo: {0} confirms readiness",
+      "value": null,
+      "interpolation": true,
+      "class": "_SampleJourneyScreen",
+      "placeholders": [
+        "person.firstName"
+      ],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Demo: ${person.firstName} confirms readiness'",
+      "owner_call_source": "Text(\n                            'Demo: ${person.firstName} confirms readiness',\n                          )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_edit_photos_screen.dart",
+      "offset": 33253,
+      "end": 33259,
+      "line": 1027,
+      "source": "'Back'",
+      "template": "Back",
+      "value": "Back",
+      "interpolation": false,
+      "class": "_EditPhotosScreenState",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "IconButton",
+      "argument_expression": "'Back'",
+      "owner_call_source": "IconButton(\n                        icon: const Icon(Icons.arrow_back_ios_new, size: 20),\n                        color: ZyraColors.foreground,\n                        tooltip: 'Back',\n                        onPressed: ZyraTapFeedback.onTap(\n                          context,\n                          _working\n                              ? null\n                              : () {\n                                  if (_canUse) Navigator.of(context).pop();\n                                },\n                        ),\n                      )",
+      "argument_index": 2,
+      "namedFields": [
+        "tooltip"
+      ],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_inside_page.dart",
+      "offset": 42867,
+      "end": 42901,
+      "line": 1304,
+      "source": "'\u0648\u0639\u0644\u064a\u0643\u0645 \u0627\u0644\u0633\u0644\u0627\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647'",
+      "template": "\u0648\u0639\u0644\u064a\u0643\u0645 \u0627\u0644\u0633\u0644\u0627\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647",
+      "value": "\u0648\u0639\u0644\u064a\u0643\u0645 \u0627\u0644\u0633\u0644\u0627\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647",
+      "interpolation": false,
+      "class": "_InsidePageState",
+      "placeholders": [],
+      "enclosing": "greeting",
+      "call": "Text",
+      "argument_expression": "reply\n                      ? '\u0648\u0639\u0644\u064a\u0643\u0645 \u0627\u0644\u0633\u0644\u0627\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647'\n                      : '\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647'",
+      "owner_call_source": "Text(\n                  reply\n                      ? '\u0648\u0639\u0644\u064a\u0643\u0645 \u0627\u0644\u0633\u0644\u0627\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647'\n                      : '\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647',\n                  textDirection: TextDirection.rtl,\n                  textAlign: TextAlign.center,\n                  style: const TextStyle(\n                    fontFamily: 'Geeza Pro',\n                    fontSize: 22,\n                    height: 1.7,\n                    color: Color(0xFF2B2420),\n                  ),\n                )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_inside_page.dart",
+      "offset": 42926,
+      "end": 42959,
+      "line": 1305,
+      "source": "'\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647'",
+      "template": "\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647",
+      "value": "\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647",
+      "interpolation": false,
+      "class": "_InsidePageState",
+      "placeholders": [],
+      "enclosing": "greeting",
+      "call": "Text",
+      "argument_expression": "reply\n                      ? '\u0648\u0639\u0644\u064a\u0643\u0645 \u0627\u0644\u0633\u0644\u0627\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647'\n                      : '\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647'",
+      "owner_call_source": "Text(\n                  reply\n                      ? '\u0648\u0639\u0644\u064a\u0643\u0645 \u0627\u0644\u0633\u0644\u0627\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647'\n                      : '\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647',\n                  textDirection: TextDirection.rtl,\n                  textAlign: TextAlign.center,\n                  style: const TextStyle(\n                    fontFamily: 'Geeza Pro',\n                    fontSize: 22,\n                    height: 1.7,\n                    color: Color(0xFF2B2420),\n                  ),\n                )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/zyra_onboarding_account_exit.dart",
+      "offset": 7382,
+      "end": 7396,
+      "line": 233,
+      "source": "'Signing out\u2026'",
+      "template": "Signing out\u2026",
+      "value": "Signing out\u2026",
+      "interpolation": false,
+      "class": "_ZyraOnboardingAccountExitState",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Signing out\u2026'",
+      "owner_call_source": "Text(\n                  'Signing out\u2026',\n                  style: ZyraText.helper(color: ZyraColors.ink(0.54)),\n                )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/zyra_onboarding_account_exit.dart",
+      "offset": 7527,
+      "end": 7552,
+      "line": 237,
+      "source": "'Use a different account'",
+      "template": "Use a different account",
+      "value": "Use a different account",
+      "interpolation": false,
+      "class": "_ZyraOnboardingAccountExitState",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Use a different account'",
+      "owner_call_source": "Text(\n                  'Use a different account',\n                  style: ZyraText.helper(color: ZyraColors.ink(0.70)),\n                )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/widgets/onboarding_top_bar.dart",
+      "offset": 4079,
+      "end": 4097,
+      "line": 110,
+      "source": "'Question details'",
+      "template": "Question details",
+      "value": "Question details",
+      "interpolation": false,
+      "class": "OnboardingTopBar",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Semantics",
+      "argument_expression": "sourceCopy\n                      ? zyraAppCopy(context, ZyraPlannedCopy.k86d7826cccd1)\n                      : 'Question details'",
+      "owner_call_source": "Semantics(\n                  button: true,\n                  label: sourceCopy\n                      ? zyraAppCopy(context, ZyraPlannedCopy.k86d7826cccd1)\n                      : 'Question details',\n                  onTap: onHelpTap,\n                  child: GestureDetector(\n                    excludeFromSemantics: true,\n                    onTap: onHelpTap,\n                    child: Padding(\n                      padding: const EdgeInsets.all(8.0),\n                      child: Text('\u00b7\u00b7\u00b7', style: ZyraText.body(size: 18)),\n                    ),\n                  ),\n                )",
+      "argument_index": 1,
+      "namedFields": [
+        "label"
+      ],
+      "boundary": "Exact source-copy false fallback; same translated true branch"
+    },
+    {
+      "file": "lib/dev/zyra_planned_identity_verification_screen.dart",
+      "offset": 18246,
+      "end": 18273,
+      "line": 543,
+      "source": "'Your sign-in has changed.'",
+      "template": "Your sign-in has changed.",
+      "value": "Your sign-in has changed.",
+      "interpolation": false,
+      "class": "_InitialIdentityCheckScreenState",
+      "placeholders": [],
+      "enclosing": "_buildSessionChanged",
+      "call": "Text",
+      "argument_expression": "'Your sign-in has changed.'",
+      "owner_call_source": "Text(\n            'Your sign-in has changed.',\n            style: ZyraText.heading(size: 28),\n          )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_identity_verification_screen.dart",
+      "offset": 18406,
+      "end": 18537,
+      "line": 549,
+      "source": "'Close and reopen ZYRA to continue with your current account. '\n          'No verification access has been granted from this page.'",
+      "template": "Close and reopen ZYRA to continue with your current account. No verification access has been granted from this page.",
+      "value": "Close and reopen ZYRA to continue with your current account. No verification access has been granted from this page.",
+      "interpolation": false,
+      "class": "_InitialIdentityCheckScreenState",
+      "placeholders": [],
+      "enclosing": "_buildSessionChanged",
+      "call": "Text",
+      "argument_expression": "'Close and reopen ZYRA to continue with your current account. '\n          'No verification access has been granted from this page.'",
+      "owner_call_source": "Text(\n          'Close and reopen ZYRA to continue with your current account. '\n          'No verification access has been granted from this page.',\n          style: ZyraText.mainText().copyWith(height: 1.5),\n        )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_identity_verification_screen.dart",
+      "offset": 28431,
+      "end": 28456,
+      "line": 839,
+      "source": "'Use a different account'",
+      "template": "Use a different account",
+      "value": "Use a different account",
+      "interpolation": false,
+      "class": "_InitialIdentityCheckScreenState",
+      "placeholders": [],
+      "enclosing": "_signupAccountExitButton",
+      "call": "Text",
+      "argument_expression": "'Use a different account'",
+      "owner_call_source": "Text(\n          'Use a different account',\n          style: ZyraText.button(size: 13, color: ZyraColors.ink(0.62)),\n        )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "offset": 28381,
+      "end": 28403,
+      "line": 861,
+      "source": "'How are you related?'",
+      "template": "How are you related?",
+      "value": "How are you related?",
+      "interpolation": false,
+      "class": "_ZyraCodeScreenState",
+      "placeholders": [],
+      "enclosing": "_chooseRelationship",
+      "call": "Text",
+      "argument_expression": "'How are you related?'",
+      "owner_call_source": "Text('How are you related?', style: ZyraText.smallTitle())",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "offset": 34079,
+      "end": 34101,
+      "line": 1038,
+      "source": "'How are you related?'",
+      "template": "How are you related?",
+      "value": "How are you related?",
+      "interpolation": false,
+      "class": "_ZyraCodeScreenState",
+      "placeholders": [],
+      "enclosing": "_relationshipPicker",
+      "call": "Text",
+      "argument_expression": "'How are you related?'",
+      "owner_call_source": "Text('How are you related?', style: ZyraText.body(size: 13))",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "offset": 35614,
+      "end": 35624,
+      "line": 1083,
+      "source": "'REQUESTS'",
+      "template": "REQUESTS",
+      "value": "REQUESTS",
+      "interpolation": false,
+      "class": "_ZyraCodeScreenState",
+      "placeholders": [],
+      "enclosing": "_requestRows",
+      "call": "Text",
+      "argument_expression": "'REQUESTS'",
+      "owner_call_source": "Text(\n            'REQUESTS',\n            style: ZyraText.chapterLabel(color: ZyraColors.ink(.54)),\n          )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "offset": 42689,
+      "end": 42713,
+      "line": 1296,
+      "source": "'Wants to link with you'",
+      "template": "Wants to link with you",
+      "value": "Wants to link with you",
+      "interpolation": false,
+      "class": "_RequestCard",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "request.isIncoming\n                ? 'Wants to link with you'\n                : 'Waiting for their answer'",
+      "owner_call_source": "Text(\n            request.isIncoming\n                ? 'Wants to link with you'\n                : 'Waiting for their answer',\n            style: ZyraText.helper(),\n          )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "offset": 42732,
+      "end": 42758,
+      "line": 1297,
+      "source": "'Waiting for their answer'",
+      "template": "Waiting for their answer",
+      "value": "Waiting for their answer",
+      "interpolation": false,
+      "class": "_RequestCard",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "request.isIncoming\n                ? 'Wants to link with you'\n                : 'Waiting for their answer'",
+      "owner_call_source": "Text(\n            request.isIncoming\n                ? 'Wants to link with you'\n                : 'Waiting for their answer',\n            style: ZyraText.helper(),\n          )",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "offset": 43813,
+      "end": 43821,
+      "line": 1328,
+      "source": "'Accept'",
+      "template": "Accept",
+      "value": "Accept",
+      "interpolation": false,
+      "class": "_RequestCard",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "Text",
+      "argument_expression": "'Accept'",
+      "owner_call_source": "Text('Accept')",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "offset": 20033,
+      "end": 20082,
+      "line": 617,
+      "source": "\"Your code couldn't be copied. Please try again.\"",
+      "template": "Your code couldn't be copied. Please try again.",
+      "value": "Your code couldn't be copied. Please try again.",
+      "interpolation": false,
+      "class": "_ZyraCodeScreenState",
+      "placeholders": [],
+      "enclosing": "_copy",
+      "call": "_toast",
+      "argument_expression": "\"Your code couldn't be copied. Please try again.\"",
+      "owner_call_source": "_toast(\"Your code couldn't be copied. Please try again.\")",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "offset": 21471,
+      "end": 21520,
+      "line": 661,
+      "source": "\"Your code couldn't be shared. Please try again.\"",
+      "template": "Your code couldn't be shared. Please try again.",
+      "value": "Your code couldn't be shared. Please try again.",
+      "interpolation": false,
+      "class": "_ZyraCodeScreenState",
+      "placeholders": [],
+      "enclosing": "_share",
+      "call": "_toast",
+      "argument_expression": "\"Your code couldn't be shared. Please try again.\"",
+      "owner_call_source": "_toast(\"Your code couldn't be shared. Please try again.\")",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "offset": 39590,
+      "end": 39625,
+      "line": 1202,
+      "source": "'Choose how you are related first.'",
+      "template": "Choose how you are related first.",
+      "value": "Choose how you are related first.",
+      "interpolation": false,
+      "class": "_ZyraCodeScreenState",
+      "placeholders": [],
+      "enclosing": "build",
+      "call": "_toast",
+      "argument_expression": "'Choose how you are related first.'",
+      "owner_call_source": "_toast('Choose how you are related first.')",
+      "argument_index": 0,
+      "namedFields": [],
+      "boundary": "Exact reviewed reader exclusion"
+    }
+  ],
+  "dynamic_sink_count": 438,
+  "dynamic_sink_limit": "References require the controlled-data/reader tests; an arbitrary expression is never automatically translated."
+}

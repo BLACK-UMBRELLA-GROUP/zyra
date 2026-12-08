@@ -1,0 +1,17 @@
+{
+  "question": 277,
+  "approval_log": "AP-047",
+  "queue_status": "QUESTION",
+  "first_prohibited_line": "Fetching from https://github.com/google/GoogleDataTransport.git",
+  "outer_exit": 0,
+  "compiled": true,
+  "cached_only_gate": "FAIL",
+  "log_monitor_limit": "Detection happened after process completion, not at first fetch; disclosed",
+  "choices": [
+    "Keep trying on the Mac",
+    "Build Translate first with iPhone update when back"
+  ],
+  "next_attempt_authority": "NONE",
+  "candidate_held": "SOURCE/build/held/LINE191/2026-12-08_Q276",
+  "source_publication": "NONE"
+}

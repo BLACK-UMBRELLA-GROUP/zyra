@@ -1,0 +1,493 @@
+{
+  "files": [
+    {
+      "path": "UI/comparisons/lg07_left_master_right_fixture.png",
+      "sha256": "1b6a71f4b74c306fc9f86c19142ee035c2df6e8a7d6ea1c3a537e25aa5a534d1",
+      "bytes": 1465495
+    },
+    {
+      "path": "UI/comparisons/lg08_left_master_right_fixture.png",
+      "sha256": "e54c469eb377c9d229dddcc0455a2ce6682db7a78072d6c85ddfe7c8d87fcda9",
+      "bytes": 1524684
+    },
+    {
+      "path": "UI/comparisons/lg11_left_master_right_fixture.png",
+      "sha256": "618203c5102df5cd30f1b79e9d0c3dafcd6a0312374fb1924535ff4d59dc2077",
+      "bytes": 558912
+    },
+    {
+      "path": "UI/comparisons/lg09_left_master_right_fixture.png",
+      "sha256": "d5a8fc475c3fd37a87489f7af899b2e255695cd684284abfd9ed31d53eb3003f",
+      "bytes": 1531626
+    },
+    {
+      "path": "UI/comparisons/lg06_left_master_right_fixture.png",
+      "sha256": "0a49be8268e226e00a3712986049d5d4618b7d78abb81f8c66604d39ad094557",
+      "bytes": 973394
+    },
+    {
+      "path": "UI/comparisons/lg10_left_master_right_fixture.png",
+      "sha256": "ec2deccd46c46bec877178e75cd4f04cbed38d2d220fcfba11350dd15db3e87b",
+      "bytes": 902317
+    },
+    {
+      "path": "UI/comparisons/lg01_left_master_right_fixture.png",
+      "sha256": "ce12b83a929fb4ddd7bbcd05c9fcd36100e4635cfdabaea2ea3e2cbf5cab66b8",
+      "bytes": 1050599
+    },
+    {
+      "path": "UI/comparisons/lg13_left_master_right_fixture.png",
+      "sha256": "55bb3fd17f426c1efccd140e33caf9a0040158e9cc63b4f294e9dcadf2a8e1b1",
+      "bytes": 1178149
+    },
+    {
+      "path": "UI/comparisons/lg02_left_master_right_fixture.png",
+      "sha256": "34be439e2ba1656728096be1a5aaf6fef5530e44f1ac52bf17466f1c8832fcee",
+      "bytes": 1076761
+    },
+    {
+      "path": "UI/comparisons/lg14_left_master_right_fixture.png",
+      "sha256": "e8221a248712edafa4250934bd2173c64e79d4b399df2d101423a5782f022d9f",
+      "bytes": 1176017
+    },
+    {
+      "path": "UI/comparisons/lg05_left_master_right_fixture.png",
+      "sha256": "205204e996211b2564d539f68631305940572a7acf6b280b49f5afb22bd489cb",
+      "bytes": 946210
+    },
+    {
+      "path": "UI/comparisons/lg03_left_master_right_fixture.png",
+      "sha256": "6641545f0188fe474fd8f44864c641eea9b207059b54a21ff57c2fd8b1a9b5d3",
+      "bytes": 1023809
+    },
+    {
+      "path": "UI/comparisons/lg12_left_master_right_fixture.png",
+      "sha256": "55c1f125324e1a40053bca553d49865d57b005e6f1854a1c380f049d1a4f6abb",
+      "bytes": 1181707
+    },
+    {
+      "path": "UI/comparisons/lg04_left_master_right_fixture.png",
+      "sha256": "3021528a7df08b1b668904d8e85d3b723a0051b6e70e569f492e54ab43f3fc7e",
+      "bytes": 906565
+    },
+    {
+      "path": "UI/screens/journey_scene_ar_375_normal.png",
+      "sha256": "4d22df3688ffe6c8dae9b7d70c997ab1739380be296da9b59991a9e787c6823b",
+      "bytes": 473160
+    },
+    {
+      "path": "UI/screens/language_fa_430_normal.png",
+      "sha256": "ec2000223e6ce80eb52bacfe8e179027ceae20a98fbcd7c765cc91cb429726d2",
+      "bytes": 323926
+    },
+    {
+      "path": "UI/screens/my_zyra_ur_375_normal.png",
+      "sha256": "e505b8a45a4f783b632d5a1cc389b480ba99167b4130078b2843db6e213483dd",
+      "bytes": 368278
+    },
+    {
+      "path": "UI/screens/language_ur_375_normal.png",
+      "sha256": "47c723d9136ef43dae86466c4eb589e54fa13a932ac962aaa952ad1eb4619769",
+      "bytes": 314127
+    },
+    {
+      "path": "UI/screens/profile_action_ur_paired_375_large.png",
+      "sha256": "6ad3492ca8594425fc8451ce587ec232754f35161f94b82feb5c7a85c527471c",
+      "bytes": 309583
+    },
+    {
+      "path": "UI/screens/profile_action_ar_single_375_large.png",
+      "sha256": "1092a03142f89cec3ff036f6d026d84ec1554406da5053844582b4ca147f0cc7",
+      "bytes": 262806
+    },
+    {
+      "path": "UI/screens/long_profile_ar_375_large.png",
+      "sha256": "2d6feade5c3390724a15686c4cc82affaf4a4b74c44ab7ea55d5457171a58c37",
+      "bytes": 245745
+    },
+    {
+      "path": "UI/screens/my_zyra_ar_430_large.png",
+      "sha256": "4cede6cf54dbce368c553430ec8850a759643af99b9a220558aba993adddd0fb",
+      "bytes": 424729
+    },
+    {
+      "path": "UI/screens/journey_keyboard_ar_375_large.png",
+      "sha256": "aa77cec614a37d52caf7b87f32148eb07d2f702c95e139ac68bc010880cb3a29",
+      "bytes": 447066
+    },
+    {
+      "path": "UI/screens/journey_scene_ar_430_large.png",
+      "sha256": "cb48bb5d9a7d1a8c5ac4c7d6f51325c68a44fb11c2dab6e2b6d720026ae16900",
+      "bytes": 590335
+    },
+    {
+      "path": "UI/screens/circle_keyboard_ur_375_large.png",
+      "sha256": "9289aa4328112c3e05fa702bc35a4b892e88e379d370631596a61577e6ea28da",
+      "bytes": 266043
+    },
+    {
+      "path": "UI/screens/profiles_ar_375_large.png",
+      "sha256": "6adf8c86a83152d480216579c3a845eb1c0179b4bed2e9e879997f946aed56f0",
+      "bytes": 310274
+    },
+    {
+      "path": "UI/screens/lg07_fixture.png",
+      "sha256": "86f80ad5c8803c1f9019ad1437915e97a6fb9b951bd26950f44e1c0d0e09973b",
+      "bytes": 624629
+    },
+    {
+      "path": "UI/screens/lg12_fixture.png",
+      "sha256": "abc02f53d7a337bdc375c3da31f77a889c05f114f27f2865b054dd7099260639",
+      "bytes": 616554
+    },
+    {
+      "path": "UI/screens/profiles_ar_430_normal.png",
+      "sha256": "0681d78ef4f499f13e61b933c6c42b3744f63b3e062fb7d187fdbbc83f11e282",
+      "bytes": 359560
+    },
+    {
+      "path": "UI/screens/language_ar_375_large.png",
+      "sha256": "074f7431d115e68303f7260aba5db3b68ed527ce361258db1816bf7a06ef8c28",
+      "bytes": 203195
+    },
+    {
+      "path": "UI/screens/language_ps_375_large.png",
+      "sha256": "73a8895bdc1f11609692118a6a05483dd882e5a84b2a203ecfaffde39c63eef3",
+      "bytes": 216190
+    },
+    {
+      "path": "UI/screens/my_zyra_fa_375_large.png",
+      "sha256": "0b038f1ac1af24077519aa827993b9076b69699695b7eefb19ea90abae5ddc21",
+      "bytes": 374377
+    },
+    {
+      "path": "UI/screens/profile_options_ur_long_original_375_large.png",
+      "sha256": "6272d378d734ab6c3906f2e5b16ca6e2571b9254a9466166b03aca01070ed3bb",
+      "bytes": 163505
+    },
+    {
+      "path": "UI/screens/profile_action_tr_single_375_large.png",
+      "sha256": "08fa3de28c7fd909aa43689d2cff24d13d2e650ceaf2d778391ba1f703e78abe",
+      "bytes": 279291
+    },
+    {
+      "path": "UI/screens/language_ur_430_large.png",
+      "sha256": "d4dc8f6566889b2f6deadde0c5a906b7aafa2c78789934267e22dcfb159ee358",
+      "bytes": 396280
+    },
+    {
+      "path": "UI/screens/my_zyra_tr_375_large.png",
+      "sha256": "beabb30057758fc730c2117efb83f5920170c3608cf8f57b4fc18f0041b96620",
+      "bytes": 404700
+    },
+    {
+      "path": "UI/screens/profiles_ps_375_large.png",
+      "sha256": "035d75b93c9520b3afc02f4ef5a6e27dca656811588ab1c848f5d10b3e6a9bec",
+      "bytes": 314550
+    },
+    {
+      "path": "UI/screens/profiles_ur_430_large.png",
+      "sha256": "f1a2d8b932fd375ce8403bbb50b2e1d58bdba7a8dacfbd3e881f4e2297e1e561",
+      "bytes": 387646
+    },
+    {
+      "path": "UI/screens/profiles_ur_430_normal.png",
+      "sha256": "a8222ac5d87ae49135226ef72b54f22052fdcf2fc2f902478ddc0a4d3301d342",
+      "bytes": 368313
+    },
+    {
+      "path": "UI/screens/journey_scene_ur_375_large.png",
+      "sha256": "bbe3be5da0018c77d24db5b2930288cd073d722b8acfaf7f8528f6c7910e093a",
+      "bytes": 470722
+    },
+    {
+      "path": "UI/screens/language_ar_375_normal.png",
+      "sha256": "6c49e8d111ea1b61951763309eb224e4a1538b8d60ea4b0e32b6c89b9c38bcaf",
+      "bytes": 256961
+    },
+    {
+      "path": "UI/screens/my_zyra_ar_375_normal.png",
+      "sha256": "a32e413b2b589b717eba22a1f46fd802411c3fd536f20ced8b29b955d9f52d1d",
+      "bytes": 357024
+    },
+    {
+      "path": "UI/screens/language_fa_430_large.png",
+      "sha256": "62bc5a0c95cf879f39e5894d510aff26e0d3a46c648063f7913de6571a37e1d9",
+      "bytes": 357509
+    },
+    {
+      "path": "UI/screens/journey_scene_tr_375_large.png",
+      "sha256": "5926a84e5a5efe92ef88a2018586f1cbbf01a5396368e359e45da70c6e4b84ba",
+      "bytes": 538829
+    },
+    {
+      "path": "UI/screens/my_zyra_ur_375_large.png",
+      "sha256": "c37dd895fcd569605fbec7a59186bb2c1a04df9c4d7082998cb5b0a3f7ed8e4d",
+      "bytes": 344414
+    },
+    {
+      "path": "UI/screens/journey_scene_ur_375_normal.png",
+      "sha256": "c2c801822032c008a2bbdb74ef2ac3667c2e843d0fa9e6b0bb0852317d157153",
+      "bytes": 488686
+    },
+    {
+      "path": "UI/screens/language_tr_375_normal.png",
+      "sha256": "bc4f767992685e84f5554445a1719ab14bf4d7ea05d61a428e37f356d7f7f0e7",
+      "bytes": 292534
+    },
+    {
+      "path": "UI/screens/journey_scene_fa_375_large.png",
+      "sha256": "b33992593a3a696932f09fa45bd976813b0ba94f0fc18502a3851680ff3d6a97",
+      "bytes": 507023
+    },
+    {
+      "path": "UI/screens/language_tr_430_large.png",
+      "sha256": "e1bcb71c1321ec01a7927470a899f755f826affd7042c235a5b3b2f3d2bcb9ad",
+      "bytes": 381445
+    },
+    {
+      "path": "UI/screens/lg08_fixture.png",
+      "sha256": "afb3047bb2a8388bd3693817457c669cbe0d210f13a450f867ff7e0ec9f4fccc",
+      "bytes": 639226
+    },
+    {
+      "path": "UI/screens/long_name_ur_375_large.png",
+      "sha256": "2c560751c679fed9af2b933cc21cc04cd1025db2560ffec1e9856857ecbaa031",
+      "bytes": 281025
+    },
+    {
+      "path": "UI/screens/lg14_fixture.png",
+      "sha256": "5aa84e3b6c2065491817979995e144d124427411b38a3914465b79b7e36206fb",
+      "bytes": 612087
+    },
+    {
+      "path": "UI/screens/language_ps_430_normal.png",
+      "sha256": "971727e427f04fe208593d6d6b938059ee355867f7ac72a501ce6f3669cc4c4c",
+      "bytes": 329925
+    },
+    {
+      "path": "UI/screens/lg01.png",
+      "sha256": "7cf0885e01360a3d84b28f1a00c69f6b82e1c6acb5f7051b0668bcbd85646d6f",
+      "bytes": 367280
+    },
+    {
+      "path": "UI/screens/language_ur_375_large_bottom.png",
+      "sha256": "16ab331c3b8f755621540909f3f0e93c0ee8cef9631aae4f6f5995bbd2822130",
+      "bytes": 350186
+    },
+    {
+      "path": "UI/screens/lg13_fixture.png",
+      "sha256": "229075e29b70b05c383dd77b0830475c074bb062f29e2d568d9c1c74fcf50f03",
+      "bytes": 612933
+    },
+    {
+      "path": "UI/screens/profiles_ar_375_normal.png",
+      "sha256": "e2115a790032ee9cc4a4ae3f3e57947ed0db325ef8eca2fa3e6e763bc9036eb1",
+      "bytes": 302141
+    },
+    {
+      "path": "UI/screens/long_name_ar_375_large.png",
+      "sha256": "26729dbdff093dcfa239b5c394845654c72eae160ca2d896d6451bd9a5c7a69a",
+      "bytes": 344668
+    },
+    {
+      "path": "UI/screens/lg02.png",
+      "sha256": "acff7ef3c2221abd38370422b1a701d9201233a22bfe744ed999ca59c9167aa4",
+      "bytes": 359466
+    },
+    {
+      "path": "UI/screens/my_zyra_ar_375_large.png",
+      "sha256": "b791b19e3190fcded677e0100863a5aa942d8aa15a7bd6e1a0a398314c87f9f8",
+      "bytes": 374312
+    },
+    {
+      "path": "UI/screens/lg03.png",
+      "sha256": "807d59d7f78d07a9b386b4f53c76e369caece3975c6a5301ec0dd31670a6faa7",
+      "bytes": 341417
+    },
+    {
+      "path": "UI/screens/profile_action_tr_paired_375_large.png",
+      "sha256": "78276dd88b470fd7e0f4b035e387829b1a3464b467b0fe348da1f6b969266b31",
+      "bytes": 323993
+    },
+    {
+      "path": "UI/screens/lg06.png",
+      "sha256": "32c43a8dd7f301c0cd39ded9fb33b2db1c7d48d582ccf62f764104f386447357",
+      "bytes": 384985
+    },
+    {
+      "path": "UI/screens/profiles_ar_430_large.png",
+      "sha256": "bee79a21f4aaf61a8c25ab44e18c84670540b2a665e16d2a58ba8d3b4ced78eb",
+      "bytes": 381708
+    },
+    {
+      "path": "UI/screens/journey_scene_ar_375_large.png",
+      "sha256": "5626561571915207471bb90a60cd170d317c6f4ba56a22242b7d7d10cfff8e97",
+      "bytes": 497558
+    },
+    {
+      "path": "UI/screens/language_ur_430_normal.png",
+      "sha256": "23b4f7e70f5a30c4c6c52806fd6f51c3170d1edc503b5453e58330a95eac6c06",
+      "bytes": 356029
+    },
+    {
+      "path": "UI/screens/my_zyra_ur_430_normal.png",
+      "sha256": "9ad17c62040f85caa1cde8b61f715c041982ba7f1530a15855c65ba1ea269f6d",
+      "bytes": 427444
+    },
+    {
+      "path": "UI/screens/lg04.png",
+      "sha256": "2f5f7f5cbe1eb5aac5b3747cf1d16a16270b9fbbdc81513e54cb7950731da37c",
+      "bytes": 305634
+    },
+    {
+      "path": "UI/screens/lg10.png",
+      "sha256": "eea4909339c21ce1426cb8d074c13182c3b60cb7cd75c472973a111541c934ea",
+      "bytes": 402528
+    },
+    {
+      "path": "UI/screens/lg11.png",
+      "sha256": "4c9b9a55ebfd85947f11819dcd715ff39ec4ddb8158557586c0a37905c420fb5",
+      "bytes": 268552
+    },
+    {
+      "path": "UI/screens/lg05.png",
+      "sha256": "9f9c03f46e6b9af0fe76e3266865cecba59b2c1981eb67d800ae6746155605ad",
+      "bytes": 328331
+    },
+    {
+      "path": "UI/screens/language_fa_375_normal.png",
+      "sha256": "31ab2abb2c4c9a2fad16866a7c1355ed7d16810b8090e6a941a65a2a3257ef03",
+      "bytes": 279549
+    },
+    {
+      "path": "UI/screens/journey_scene_ar_430_normal.png",
+      "sha256": "16082102305cf041e781d69b2aea1747a1bd11ef5614cd891cbd64c3cce5b523",
+      "bytes": 564621
+    },
+    {
+      "path": "UI/screens/language_ar_430_large.png",
+      "sha256": "c4feda635d90fd34917bae83a772b2ab70c54f6c6f3b802382a5398c66666670",
+      "bytes": 334411
+    },
+    {
+      "path": "UI/screens/language_ps_430_large.png",
+      "sha256": "7e8ca13300f632b747c636d4e480f4a9ddaabc4e531f512c013873d78d02ceb9",
+      "bytes": 371745
+    },
+    {
+      "path": "UI/screens/profile_action_ar_paired_375_large.png",
+      "sha256": "94bc4dc6d8c04dda777f039a7f194cb50d32958906cfa1046bd146cbb270aac2",
+      "bytes": 285716
+    },
+    {
+      "path": "UI/screens/language_ps_375_normal.png",
+      "sha256": "44ff6fe814df4bd182e47f93883ed989c44f83d25d682f09bb39384923dd3f3e",
+      "bytes": 283702
+    },
+    {
+      "path": "UI/screens/language_ur_375_large.png",
+      "sha256": "3c9b4ce8e6779db590be03acee2db0dcec16f5f4ba621a9ee50d4931a63c500f",
+      "bytes": 285195
+    },
+    {
+      "path": "UI/screens/lg09_fixture.png",
+      "sha256": "d872736269fe297e07f1ffa65501da286bfe3ce45e3482d4b7c14260f2cbc4a3",
+      "bytes": 640361
+    },
+    {
+      "path": "UI/screens/journey_keyboard_ur_375_large.png",
+      "sha256": "3ed1e49bd279b74251425eaf0f3449f3282f8a1813da257ff523a285798e306e",
+      "bytes": 469212
+    },
+    {
+      "path": "UI/screens/journey_scene_ur_430_normal.png",
+      "sha256": "3b722b17fdd6738331bbcd2cd96f180fee8aa7810d3622a29c843a59bb605c0d",
+      "bytes": 612788
+    },
+    {
+      "path": "UI/screens/journey_scene_ps_375_large.png",
+      "sha256": "068eda6a09c3d70ede981732cbe3eacce1d71c0bd9ccced49840872af1d81f74",
+      "bytes": 509558
+    },
+    {
+      "path": "UI/screens/language_tr_430_normal.png",
+      "sha256": "807d59d7f78d07a9b386b4f53c76e369caece3975c6a5301ec0dd31670a6faa7",
+      "bytes": 341417
+    },
+    {
+      "path": "UI/screens/journey_scene_ur_430_large.png",
+      "sha256": "8d54f4326039c32a77f9209f68782d328f006f9b2f0988fecab25e6cf3b44bca",
+      "bytes": 646700
+    },
+    {
+      "path": "UI/screens/profile_action_ur_single_375_large.png",
+      "sha256": "05df996a2798ba2545c61f79daf0104714b1fac3744476b2d71cb676d03cbe67",
+      "bytes": 286218
+    },
+    {
+      "path": "UI/screens/my_zyra_ar_430_normal.png",
+      "sha256": "d2db328b8137d0fc2228b193ffeb4abb022a0734d2b817e82b60a9f65b387fec",
+      "bytes": 397362
+    },
+    {
+      "path": "UI/screens/circle_keyboard_ar_375_large.png",
+      "sha256": "6728af71f68b075a5298021fadacbd1dcce70209ae09496571bea91e93d347ef",
+      "bytes": 271778
+    },
+    {
+      "path": "UI/screens/language_ar_430_normal.png",
+      "sha256": "911c1271889f39e3c96f00b8c4b7013d7c5c8eda745436d82d13ad452320627c",
+      "bytes": 303002
+    },
+    {
+      "path": "UI/screens/profiles_ur_375_large.png",
+      "sha256": "e5036e766a6f0c1f5cf16e5b655c980974f03bb730367f9214f88015bf738323",
+      "bytes": 285577
+    },
+    {
+      "path": "UI/screens/profiles_ur_375_normal.png",
+      "sha256": "929f677e738fd7858c16ae8e5de669c148a69823bf4e0fe5b1ba97468db9da38",
+      "bytes": 299993
+    },
+    {
+      "path": "UI/screens/my_zyra_ps_375_large.png",
+      "sha256": "c3043be9240f2dc4a95b48e073c33560651c81d998fb809cc5ada87aac1a85ec",
+      "bytes": 380007
+    },
+    {
+      "path": "UI/screens/language_fa_375_large.png",
+      "sha256": "ee43169e901986efeaa974ebfcc59d7b174bb5b7800ab831f133f78a56f62a70",
+      "bytes": 221986
+    },
+    {
+      "path": "UI/screens/profiles_tr_375_large.png",
+      "sha256": "e50e3c425b7cb5b62c9420696a38ce0c2e2a4e458ca3b98b1ce40939c66d55d0",
+      "bytes": 315009
+    },
+    {
+      "path": "UI/screens/long_profile_ur_375_large.png",
+      "sha256": "1aafb056b8883acadcf19cb6250dda82c6130a37878c7cf5e0ee0d3f498efa54",
+      "bytes": 163840
+    },
+    {
+      "path": "UI/screens/my_zyra_ur_430_large.png",
+      "sha256": "c5c032fa954a5101fa7cd2e39f48174fd95f23e6699b35395e90be892f2fda62",
+      "bytes": 455313
+    },
+    {
+      "path": "UI/screens/language_tr_375_large.png",
+      "sha256": "ddc2242c0c2725b1705562c47aef9482fb02df1da806ec415fa38f25b3cd0e73",
+      "bytes": 253385
+    },
+    {
+      "path": "UI/screens/profiles_fa_375_large.png",
+      "sha256": "21e28eb63e4651dc8287490acdd2b769730a92540c4bd8e650ba6f5472e73f20",
+      "bytes": 312021
+    }
+  ],
+  "screens": 83,
+  "master_pairs": 14,
+  "capture_checks": 10,
+  "all_copied_bytes_match": true
+}

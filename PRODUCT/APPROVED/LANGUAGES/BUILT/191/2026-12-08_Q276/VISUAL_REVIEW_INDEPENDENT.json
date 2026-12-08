@@ -1,0 +1,283 @@
+{
+  "at": "2026-12-08T06:10:14.986681+00:00",
+  "method": "Read all 14 fresh left-master/right-fixture PNGs and six named fresh Arabic/Urdu representative PNGs directly with view_image. Plain PNG inspection only; no SDK, rendering, native calls or source edits.",
+  "viewed_count": 20,
+  "viewed": [
+    {
+      "name": "lg01",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg01_left_master_right_fixture.png",
+      "sha256": "ce12b83a929fb4ddd7bbcd05c9fcd36100e4635cfdabaea2ea3e2cbf5cab66b8",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Language remains after Privacy; complete Language/English row and chevron. Existing shared Settings fonts, card outline and row spacing differ visibly from the browser master; no new language-row overlap in this viewport."
+    },
+    {
+      "name": "lg02",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg02_left_master_right_fixture.png",
+      "sha256": "34be439e2ba1656728096be1a5aaf6fef5530e44f1ac52bf17466f1c8832fcee",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Follow my phone selected; native names and English labels occupy separate lines. Full explanatory note fits. The browser scrollbar is absent as the brief requires."
+    },
+    {
+      "name": "lg03",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg03_left_master_right_fixture.png",
+      "sha256": "6641545f0188fe474fd8f44864c641eea9b207059b54a21ff57c2fd8b1a9b5d3",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Turkish selected, Follow my phone unselected, complete Turkish source copy displayed. Native language names remain their own forms. Note wraps without truncation."
+    },
+    {
+      "name": "lg04",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg04_left_master_right_fixture.png",
+      "sha256": "3021528a7df08b1b668904d8e85d3b723a0051b6e70e569f492e54ab43f3fc7e",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Right-start Arabic title, text and list; selected tick is not mirrored, following the explicit spec override. Native-script/English name pair is visually isolated. Browser scrollbar absent; bottom note fits."
+    },
+    {
+      "name": "lg05",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg05_left_master_right_fixture.png",
+      "sha256": "205204e996211b2564d539f68631305940572a7acf6b280b49f5afb22bd489cb",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Arabic Settings labels begin at the right; values and left-pointing chevrons sit to the left. The master retained LTR row positions; the brief explicitly requires this correction. Complete Language row visible."
+    },
+    {
+      "name": "lg06",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg06_left_master_right_fixture.png",
+      "sha256": "0a49be8268e226e00a3712986049d5d4618b7d78abb81f8c66604d39ad094557",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Journey tiles begin at the right, stage fill starts at the right, stage/role/next-step text is translated. Adam, Sara and Birmingham remain original. Existing shared navigation, card edges and font metrics differ from the older browser master."
+    },
+    {
+      "name": "lg07",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg07_left_master_right_fixture.png",
+      "sha256": "1b6a71f4b74c306fc9f86c19142ee035c2df6e8a7d6ea1c3a537e25aa5a534d1",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Original Arabic message retained with complete gold Translate below. Fixture outgoing author is You/right-aligned, and reader/icon/timestamp details differ from the prototype; no translation-action collision."
+    },
+    {
+      "name": "lg08",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg08_left_master_right_fixture.png",
+      "sha256": "e54c469eb377c9d229dddcc0455a2ce6682db7a78072d6c85ddfe7c8d87fcda9",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Original Arabic remains while the full first-download language/about-30-MB sentence wraps beneath it. Translate/loading text occupies separate lines with no observed truncation."
+    },
+    {
+      "name": "lg09",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg09_left_master_right_fixture.png",
+      "sha256": "d5a8fc475c3fd37a87489f7af899b2e255695cd684284abfd9ed31d53eb3003f",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Translated text retains Jumu’ah; full gold Google attribution and Show original are visible, fitting one line here where the master wrapped. These are fixture translations, not engine inference evidence."
+    },
+    {
+      "name": "lg10",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg10_left_master_right_fixture.png",
+      "sha256": "ec2deccd46c46bec877178e75cd4f04cbed38d2d220fcfba11350dd15db3e87b",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Downloaded-for-Translate section shows Arabic and Urdu, About 30 MB and separate outlined Remove buttons. The list viewport is shorter with packs present; lower rows scroll. Downloaded summary follows the note as the written spec requires."
+    },
+    {
+      "name": "lg11",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg11_left_master_right_fixture.png",
+      "sha256": "618203c5102df5cd30f1b79e9d0c3dafcd6a0312374fb1924535ff4d59dc2077",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Dimmed page and shared confirm sheet contain handle, circled A, centered title/body, centered red outlined Remove and Keep. Shared font metrics produce a higher sheet top and different wrapping; controls are complete."
+    },
+    {
+      "name": "lg12",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg12_left_master_right_fixture.png",
+      "sha256": "55c1f125324e1a40053bca553d49865d57b005e6f1854a1c380f049d1a4f6abb",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Original Arabic retained, complete red offline-before-pack sentence and gold Try again visible. Different fixture avatar/readers/own-message positions are explicit and not a language layout match claim."
+    },
+    {
+      "name": "lg13",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg13_left_master_right_fixture.png",
+      "sha256": "55bb3fd17f426c1efccd140e33caf9a0040158e9cc63b4f294e9dcadf2a8e1b1",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Original Arabic retained, complete red download-stopped sentence and gold Try again visible; no control/text collision in this capture."
+    },
+    {
+      "name": "lg14",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/comparisons/lg14_left_master_right_fixture.png",
+      "sha256": "e8221a248712edafa4250934bd2173c64e79d4b399df2d101423a5782f022d9f",
+      "pixels": [
+        2580,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Original Arabic retained, complete red cannot-translate sentence and gold Try again visible; no control/text collision in this capture."
+    },
+    {
+      "name": "my_zyra_ar_375_large",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ar_375_large.png",
+      "sha256": "b791b19e3190fcded677e0100863a5aa942d8aa15a7bd6e1a0a398314c87f9f8",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Right-aligned title/greeting with original Adam and intact 0/321 fraction. Status chips wrap into two rows. Lower dashboard cards extend below this scroll viewport behind fixed navigation; their tails are not proved by this one frame.",
+      "logical_viewport": "375 × 667",
+      "text_scale": 2.0
+    },
+    {
+      "name": "profiles_ar_430_normal",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ar_430_normal.png",
+      "sha256": "0681d78ef4f499f13e61b933c6c42b3744f63b3e062fb7d187fdbbc83f11e282",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Arabic labels and directional chevron are RTL; Sara Ahmed and Birmingham remain original. Age, facts, Guardian line, match row and Journey request action all fit within the shown card.",
+      "logical_viewport": "430 × 932",
+      "text_scale": 1.0
+    },
+    {
+      "name": "journey_scene_ar_375_large",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ar_375_large.png",
+      "sha256": "5626561571915207471bb90a60cd170d317c6f4ba56a22242b7d7d10cfff8e97",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Arabic stage, right-first fill, heading and description fit. Original Sara/Hassan remain distinct from translated labels. Arabic Salam card continues below the scroll viewport; pinned Send Salam and Guardian footer remain visible.",
+      "logical_viewport": "375 × 667",
+      "text_scale": 2.0
+    },
+    {
+      "name": "my_zyra_ur_430_normal",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ur_430_normal.png",
+      "sha256": "9ad17c62040f85caa1cde8b61f715c041982ba7f1530a15855c65ba1ea269f6d",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Nastaliq title/greeting/status and four dashboard cards fit; original Adam and 0/321 fraction retained. Full visible card labels are separated with sufficient vertical line space.",
+      "logical_viewport": "430 × 932",
+      "text_scale": 1.0
+    },
+    {
+      "name": "profiles_ur_375_large",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ur_375_large.png",
+      "sha256": "e5036e766a6f0c1f5cf16e5b655c980974f03bb730367f9214f88015bf738323",
+      "pixels": [
+        1125,
+        2001
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Nastaliq title and fact labels fit; original Sara Ahmed wraps at the word boundary into two lines beside the avatar. The inner profile card continues below its clipped scroll viewport; lower actions/tail are outside this frame.",
+      "logical_viewport": "375 × 667",
+      "text_scale": 2.0
+    },
+    {
+      "name": "journey_scene_ur_430_large",
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ur_430_large.png",
+      "sha256": "8d54f4326039c32a77f9209f68782d328f006f9b2f0988fecab25e6cf3b44bca",
+      "pixels": [
+        1290,
+        2796
+      ],
+      "viewed_actual_png_with_view_image": true,
+      "observation": "Nastaliq stage/heading/description wrap into separated lines. Original Sara/Hassan remain Latin and isolated. Arabic Salam stays above the member-language portion; greeting card continues below the scroll viewport. Send Salam and Guardian footer are complete.",
+      "logical_viewport": "430 × 932",
+      "text_scale": 2.0
+    }
+  ],
+  "result": "No new visible layout blocker in the selected captured viewports. This is a bounded visual fit review, not a pixel MATCH approval.",
+  "expected_differences": [
+    {
+      "authority": "DOC-ZYRA-0593 Pre-flight 4 Dec; LOCK54 spec §3",
+      "difference": "lg04 tick does not mirror; lg05 row labels start right with value/arrow left; lg06 tile content starts right."
+    },
+    {
+      "authority": "DOC-ZYRA-0593 Pre-flight 4 Dec",
+      "difference": "lg03/lg06 translate words left English by the starter prototype; dark browser scrollbar is omitted."
+    },
+    {
+      "authority": "DESIGN_RULES V4 shared components; prior explicit visual record PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q274/VISUAL_REVIEW_INDEPENDENT.json sharedspecbasis",
+      "difference": "Shared Settings/card/navigation/confirm-sheet geometry and font metrics differ visibly from browser masters. lg11 retains centered title/body/Remove/Keep and shared 52 pt action geometry; no fresh design approval inferred."
+    },
+    {
+      "authority": "Focused fixture captures; original sender/member values preserved",
+      "difference": "lg07–09 outgoing messages use the fixture current author You/right alignment; lg12–14 fixture avatar/readers/messages differ from prototype. Translation controls and failure copy are compared independently of those sample differences."
+    }
+  ],
+  "scroll_crops": [
+    "lg01/lg05 Settings and lg02–04/lg10 language rows are scrollable; screenshots capture viewport content, not complete page length.",
+    "Arabic 375 Larger Text My ZYRA lower cards, Urdu 375 Larger Text profile lower card, and both selected Larger Text Journey Salam cards continue beyond the captured scroll viewport. No claim that their unseen tails were visually reviewed."
+  ],
+  "fonts": {
+    "capture_setup": "Existing bundled app fonts plus local Geeza Pro, Noto Nastaliq Urdu, Arial, Kohinoor Bangla and Kohinoor Devanagari loaded by focused capture setup. No new font download or install.",
+    "source_files": [
+      "SOURCE/test/visual/line191_language_capture_test.dart:304",
+      "SOURCE/test/visual/line191_language_extra_capture_test.dart:136",
+      "SOURCE/lib/dev/zyra_language_controller.dart:116"
+    ],
+    "observed": "Arabic glyph shaping and Urdu Nastaliq are visible rather than missing-glyph boxes. Urdu script uses the existing 2.5-em line metric; Latin names retain their own form.",
+    "limit": "These macOS Flutter-test fonts and text scales do not prove actual iPhone font fallback, native keyboard behavior, translation-engine output or native-speaker language quality."
+  },
+  "faith_terms_observed": [
+    "Original Arabic message text is retained across Translate, download and error states.",
+    "Assalaamu alaikum, Wa alaikum assalaam and Jumu’ah remain visible in the English message/translation fixtures.",
+    "Arabic Salam greeting remains Arabic on the Urdu Journey scene."
+  ],
+  "actionable_findings": [],
+  "limits": [
+    "Only the 20 listed PNGs were visually reviewed. Other generated PNGs are not silently counted as viewed.",
+    "No global no-clipping claim, pixel-equivalence claim or native runtime/inference result.",
+    "Arabic/Urdu native-speaker review remains pending before live use."
+  ]
+}

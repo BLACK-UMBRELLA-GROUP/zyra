@@ -1,0 +1,587 @@
+{
+  "timestamp": "2026-12-08T05:52:16.271245+00:00",
+  "source_base": "9a1722b46b4c3657d73cc2a4d1a30796994cc7ee",
+  "line197_source": "f8c60eeb660feac2183aaa16dc6b0bd084a4efff",
+  "authority": "DOC-ZYRA-0593 / LOCK54specV2§4a / DR-ZYRA-462 / line197LANGUAGE_HANDOVER",
+  "catalogs": 24,
+  "keys_before": 3562,
+  "new_unique_keys": 70,
+  "removed_old_only_keys": 52,
+  "keys_after": 3580,
+  "same_nonempty_keys": true,
+  "added_keys": [
+    "Where does your career sit in your plans for the next few years?",
+    "A top priority",
+    "Important, alongside family",
+    "Steady work is enough for me",
+    "Not a focus right now",
+    "How often would you like to travel together?",
+    "Several trips a year",
+    "About once a year",
+    "Now and then",
+    "Rarely, I prefer home",
+    "How do you seek Islamic knowledge?",
+    "I study regularly with a teacher or course",
+    "I learn on my own most weeks",
+    "Now and then, through talks and reading",
+    "I'd like to start",
+    "How would you like your children to learn their deen?",
+    "Full-time Islamic school",
+    "Evening or weekend madrasa",
+    "Mainly taught at home",
+    "A mix of these",
+    "How much time on your own do you need in a marriage?",
+    "Some every day",
+    "A few hours a week",
+    "Very little, I prefer being together",
+    "How often would you want time together, just the two of you?",
+    "Every day",
+    "A few times a week",
+    "Once a week",
+    "Whenever life allows",
+    "How strict would you like phone rules to be at home?",
+    "Phones away at set times",
+    "A few simple rules",
+    "Only if it gets out of hand",
+    "No rules needed",
+    "I use them when I need to",
+    "I am married and looking for another wife",
+    "I'm open, whatever Allah wills",
+    "Yes, anywhere in the world",
+    "Yes, within my country",
+    "Only nearby",
+    "No, I need to stay where I am",
+    "It depends",
+    "Do you smoke or vape?",
+    "I vape",
+    "I smoke",
+    "I smoke and vape",
+    "I smoke shisha now and then",
+    "Do you drink alcohol?",
+    "Never",
+    "Not any more",
+    "I'm trying to stop",
+    "I only eat halal food",
+    "I avoid pork and alcohol, and eat other meat when halal isn't available",
+    "I don't strictly follow halal",
+    "Ja'fari",
+    "I don't follow one madhhab",
+    "I benefit from all recognised madhhabs",
+    "I listen regularly",
+    "2–5 Juz",
+    "How do you believe household responsibilities, such as cooking and cleaning, should be shared after marriage?",
+    "Depends on our work and circumstances",
+    "We'll decide together",
+    "Joint decision every time",
+    "Depends on the decision",
+    "I like to sort it out straight away",
+    "I need time to think first",
+    "How do you balance work and family?",
+    "Family and career equally",
+    "Career is my priority for now",
+    "A mix of both"
+  ],
+  "removed_keys": [
+    "1–5 Juz",
+    "A major part of my life",
+    "Ambivert",
+    "Based on each person's circumstances",
+    "Career is my current priority",
+    "Currently Married",
+    "Depends on the situation",
+    "Every decision should be mutual",
+    "Flexible depending on our situation",
+    "How important are healthy phone boundaries during family time?",
+    "How important is Islamic education for your future children?",
+    "How important is career progression to you?",
+    "How important is having personal time and space within marriage?",
+    "How important is seeking Islamic knowledge to you?",
+    "How important is spending regular quality time together?",
+    "How important is travelling together as a couple?",
+    "I always avoid pork and alcohol, but Halal is not always available",
+    "I benefit from all recognised Madhhabs",
+    "I both smoke and vape",
+    "I don't smoke or vape",
+    "I haven't really thought about it",
+    "I like some time to think before talking",
+    "I never drink alcohol",
+    "I only eat Halal food",
+    "I prefer spending most of my time together",
+    "I prefer to resolve things immediately",
+    "I previously drank but no longer do",
+    "I smoke only",
+    "I stay calm and discuss it later",
+    "I try to balance family and career equally",
+    "I vape only",
+    "I'd prefer not to relocate",
+    "I'm trying to improve",
+    "I'm trying to stop drinking",
+    "Important",
+    "Internationally",
+    "Joint discussion before every major decision",
+    "Mondays & Thursdays",
+    "Never Married",
+    "Nice occasionally",
+    "Nice when possible",
+    "Not a major priority",
+    "Not particularly important",
+    "Only for the right person",
+    "Quite important",
+    "Somewhat important",
+    "We'll decide together as our marriage develops",
+    "Which best describes you?",
+    "Which statement best describes you?",
+    "Which statement best reflects your lifestyle?",
+    "Within my country",
+    "Zakat is not currently due upon me"
+  ],
+  "retained_shared_prior_keys": [
+    "Extremely important",
+    "If Allah wills",
+    "Moderately important",
+    "Very important"
+  ],
+  "explicitly_preserved": {
+    "Anywhere": "Location/reference display key; line197handoverspec explicitly preserves",
+    "Essential": "Existing stage-related shared copy; line197handoverspec explicitly preserves"
+  },
+  "unused_key_constants_pruned": [
+    {
+      "key": "1–5 Juz",
+      "unused_constant": "k87edbfca4a86"
+    },
+    {
+      "key": "A major part of my life",
+      "unused_constant": "k8350ea4e5c28"
+    },
+    {
+      "key": "Ambivert",
+      "unused_constant": "k6efb8149d23e"
+    },
+    {
+      "key": "Based on each person's circumstances",
+      "unused_constant": "kbf1fdef7eda0"
+    },
+    {
+      "key": "Career is my current priority",
+      "unused_constant": "k810ef8f40f0e"
+    },
+    {
+      "key": "Currently Married",
+      "unused_constant": "kf6af3eb0be4b"
+    },
+    {
+      "key": "Depends on the situation",
+      "unused_constant": "k42c8c238dc63"
+    },
+    {
+      "key": "Every decision should be mutual",
+      "unused_constant": "kc09b321a8697"
+    },
+    {
+      "key": "Flexible depending on our situation",
+      "unused_constant": "k3b71a13dc80b"
+    },
+    {
+      "key": "How important are healthy phone boundaries during family time?",
+      "unused_constant": "k67bc79d9aa0a"
+    },
+    {
+      "key": "How important is Islamic education for your future children?",
+      "unused_constant": "kd3b7a6911352"
+    },
+    {
+      "key": "How important is career progression to you?",
+      "unused_constant": "k5bad1a0de2ed"
+    },
+    {
+      "key": "How important is having personal time and space within marriage?",
+      "unused_constant": "k242e62e0286a"
+    },
+    {
+      "key": "How important is seeking Islamic knowledge to you?",
+      "unused_constant": "kecc91df832ae"
+    },
+    {
+      "key": "How important is spending regular quality time together?",
+      "unused_constant": "k350c55973957"
+    },
+    {
+      "key": "How important is travelling together as a couple?",
+      "unused_constant": "kce5fcfee2194"
+    },
+    {
+      "key": "I always avoid pork and alcohol, but Halal is not always available",
+      "unused_constant": "kb1157f445284"
+    },
+    {
+      "key": "I benefit from all recognised Madhhabs",
+      "unused_constant": "k872d480aa1b3"
+    },
+    {
+      "key": "I both smoke and vape",
+      "unused_constant": "k192e7568d86a"
+    },
+    {
+      "key": "I don't smoke or vape",
+      "unused_constant": "k09863467a2ab"
+    },
+    {
+      "key": "I haven't really thought about it",
+      "unused_constant": "k58c369a07fd3"
+    },
+    {
+      "key": "I like some time to think before talking",
+      "unused_constant": "ke410287952f5"
+    },
+    {
+      "key": "I never drink alcohol",
+      "unused_constant": "k19be2afab4d3"
+    },
+    {
+      "key": "I only eat Halal food",
+      "unused_constant": "k749f1edac64b"
+    },
+    {
+      "key": "I prefer spending most of my time together",
+      "unused_constant": "ka1228cb5eb9a"
+    },
+    {
+      "key": "I prefer to resolve things immediately",
+      "unused_constant": "kb0df99e36e80"
+    },
+    {
+      "key": "I previously drank but no longer do",
+      "unused_constant": "kd30ad6e3a150"
+    },
+    {
+      "key": "I smoke only",
+      "unused_constant": "kddec7633eb8d"
+    },
+    {
+      "key": "I stay calm and discuss it later",
+      "unused_constant": "k62000a107b92"
+    },
+    {
+      "key": "I try to balance family and career equally",
+      "unused_constant": "k51a01cf6b86c"
+    },
+    {
+      "key": "I vape only",
+      "unused_constant": "k6afa660eab1b"
+    },
+    {
+      "key": "I'd prefer not to relocate",
+      "unused_constant": "kffc5f67494de"
+    },
+    {
+      "key": "I'm trying to improve",
+      "unused_constant": "k78a77269db45"
+    },
+    {
+      "key": "I'm trying to stop drinking",
+      "unused_constant": "k0417678a206e"
+    },
+    {
+      "key": "Important",
+      "unused_constant": "kddca9a57e676"
+    },
+    {
+      "key": "Internationally",
+      "unused_constant": "kd4a338125b28"
+    },
+    {
+      "key": "Joint discussion before every major decision",
+      "unused_constant": "k83ccbd2adc9f"
+    },
+    {
+      "key": "Mondays & Thursdays",
+      "unused_constant": "kebf40485a98f"
+    },
+    {
+      "key": "Never Married",
+      "unused_constant": "k2b5943836d71"
+    },
+    {
+      "key": "Nice occasionally",
+      "unused_constant": "kba9305c9505e"
+    },
+    {
+      "key": "Nice when possible",
+      "unused_constant": "k2c1bf91d8166"
+    },
+    {
+      "key": "Not a major priority",
+      "unused_constant": "k5fd1d954a3a9"
+    },
+    {
+      "key": "Not particularly important",
+      "unused_constant": "ka12f575a2b70"
+    },
+    {
+      "key": "Only for the right person",
+      "unused_constant": "k3c0bc0068bef"
+    },
+    {
+      "key": "Quite important",
+      "unused_constant": "k62b448b42389"
+    },
+    {
+      "key": "Somewhat important",
+      "unused_constant": "k7aa1b843f72c"
+    },
+    {
+      "key": "We'll decide together as our marriage develops",
+      "unused_constant": "k05016d47f84b"
+    },
+    {
+      "key": "Which best describes you?",
+      "unused_constant": "k3cf222af90fa"
+    },
+    {
+      "key": "Which statement best describes you?",
+      "unused_constant": "kaa0fd62a4c15"
+    },
+    {
+      "key": "Which statement best reflects your lifestyle?",
+      "unused_constant": "kfadecc733aad"
+    },
+    {
+      "key": "Within my country",
+      "unused_constant": "k1ac618c35c9e"
+    },
+    {
+      "key": "Zakat is not currently due upon me",
+      "unused_constant": "kcd13df250cbd"
+    }
+  ],
+  "fixed_number_changes": [
+    {
+      "code": "ar",
+      "key": "2–5 Juz",
+      "value": "2–5 أجزاء",
+      "sha256": "dcc574cd595531cb5423825fe7bc4513165c671abc6a3c886dd732e6819707c3"
+    },
+    {
+      "code": "az",
+      "key": "2–5 Juz",
+      "value": "2–5 cüz",
+      "sha256": "b07937f9251d7f8c955efae246f3968c1e82873fc00d8d76678995127992afab"
+    },
+    {
+      "code": "bn",
+      "key": "2–5 Juz",
+      "value": "2–5 পারা",
+      "sha256": "00b4ea0f20970ae9119f12736bc140727587d10b5f3c832a9b1bb7dc1cb07a35"
+    },
+    {
+      "code": "bs",
+      "key": "2–5 Juz",
+      "value": "2–5 džuzeva",
+      "sha256": "a4d8456f666e50a7b6fe8d3f13e02e23fe51d4ab43df4e89ba651dfd4261de09"
+    },
+    {
+      "code": "de",
+      "key": "2–5 Juz",
+      "value": "2–5 Juz",
+      "sha256": "e918cb1abdec687b9dd906a5872c0596c760fe12ab49c7ad78f5c5176c54f858"
+    },
+    {
+      "code": "en",
+      "key": "2–5 Juz",
+      "value": "2–5 Juz",
+      "sha256": "e918cb1abdec687b9dd906a5872c0596c760fe12ab49c7ad78f5c5176c54f858"
+    },
+    {
+      "code": "es",
+      "key": "2–5 Juz",
+      "value": "2–5 Juz",
+      "sha256": "e918cb1abdec687b9dd906a5872c0596c760fe12ab49c7ad78f5c5176c54f858"
+    },
+    {
+      "code": "fa",
+      "key": "2–5 Juz",
+      "value": "2–5 جزء",
+      "sha256": "fb60f9da7795fd633bfb18b8ba3d44fab18870f868667919b457e9855e780523"
+    },
+    {
+      "code": "fr",
+      "key": "2–5 Juz",
+      "value": "2–5 Juz",
+      "sha256": "e918cb1abdec687b9dd906a5872c0596c760fe12ab49c7ad78f5c5176c54f858"
+    },
+    {
+      "code": "ha",
+      "key": "2–5 Juz",
+      "value": "Juzu'i 2–5",
+      "sha256": "b2c984976ccc79fe3bf96313c318b51b60ae602d1b3b867af972fc30b9baca09"
+    },
+    {
+      "code": "hi",
+      "key": "2–5 Juz",
+      "value": "2–5 पारे",
+      "sha256": "fa49fcd9349f8025ec9856f1a7a05a676783f374fccd79d636c6f469635c06e4"
+    },
+    {
+      "code": "id",
+      "key": "2–5 Juz",
+      "value": "2–5 juz",
+      "sha256": "3f2f487d4da88700b028ba8402b07221bec4a565de03c53855979c258b8560d9"
+    },
+    {
+      "code": "it",
+      "key": "2–5 Juz",
+      "value": "2–5 Juz",
+      "sha256": "e918cb1abdec687b9dd906a5872c0596c760fe12ab49c7ad78f5c5176c54f858"
+    },
+    {
+      "code": "kk",
+      "key": "2–5 Juz",
+      "value": "2–5 жүз",
+      "sha256": "4aa6a01b6e479f2776be873a76e4900927057743fe1483cbe86392864566320e"
+    },
+    {
+      "code": "ms",
+      "key": "2–5 Juz",
+      "value": "2–5 juzuk",
+      "sha256": "8c28f7a06826da4fb522be529eff8856e92199ddcd0e132eaee52c2d866de6ac"
+    },
+    {
+      "code": "nl",
+      "key": "2–5 Juz",
+      "value": "2–5 Juz",
+      "sha256": "e918cb1abdec687b9dd906a5872c0596c760fe12ab49c7ad78f5c5176c54f858"
+    },
+    {
+      "code": "ps",
+      "key": "2–5 Juz",
+      "value": "2–5 سپارې",
+      "sha256": "96a8b2a0173a852c4417ac58c403228d92e05ec06aed8ed01309b2299c832dd3"
+    },
+    {
+      "code": "ru",
+      "key": "2–5 Juz",
+      "value": "2–5 джузов",
+      "sha256": "7a5ca126629cddb205efbe75b7c6392a22b84312093094073689da122ed67e6b"
+    },
+    {
+      "code": "so",
+      "key": "2–5 Juz",
+      "value": "2–5 Juz",
+      "sha256": "e918cb1abdec687b9dd906a5872c0596c760fe12ab49c7ad78f5c5176c54f858"
+    },
+    {
+      "code": "sq",
+      "key": "2–5 Juz",
+      "value": "2–5 xhuze",
+      "sha256": "07a4b0f564b9eb3f4bb5b6b7e743768f9c026ead4dfa46412b67195f352a225f"
+    },
+    {
+      "code": "sw",
+      "key": "2–5 Juz",
+      "value": "Juz 2–5",
+      "sha256": "97c52606ce1f93089c11a1b8fc766c805307fd6d21c81eac8411044c535a307e"
+    },
+    {
+      "code": "tr",
+      "key": "2–5 Juz",
+      "value": "2–5 cüz",
+      "sha256": "b07937f9251d7f8c955efae246f3968c1e82873fc00d8d76678995127992afab"
+    },
+    {
+      "code": "ur",
+      "key": "2–5 Juz",
+      "value": "2–5 پارے",
+      "sha256": "af7ec929d02bc1da3907690a3821b549ca652e5bc64f68742bcc97fba124b330"
+    },
+    {
+      "code": "uz",
+      "key": "2–5 Juz",
+      "value": "2–5 juz",
+      "sha256": "3f2f487d4da88700b028ba8402b07221bec4a565de03c53855979c258b8560d9"
+    }
+  ],
+  "historical_boundary": {
+    "file": "SOURCE/lib/dev/zyra_existing_question_answer_move.dart",
+    "classification": "Historical immutable snapshot lookup identities. Not current display keys. Never translate member values or rewrite migration strings. Kept file byte-identical to197releasedsource.",
+    "current_sha256": "f793fded9822e29b7f2fb56ef2f7939483a18e2423e21c974e07cc1f82f12f41"
+  },
+  "catalog_sha256": {
+    "ar": "56f9005870d2c4ca2d83f18f35362f6b0771db014f9db8d7fe1c0f72863d1f89",
+    "az": "33a5f683a1f291916e0dcce116d2bd625b97dcd79628b5d7bd33e878337fb773",
+    "bn": "217e124ebce8b510501a841d222ee7678caaf0ddd82d0e1ef60bcab95f6b5daf",
+    "bs": "fcf42e647aa98c37d59fb1bdadf5839f829679f0f4d1f4c4ed6786e513e10f25",
+    "de": "3a5945d6cf16a15179473d9ce13a6d6aba399253a9c38c2d88f6e2d8b3525cd2",
+    "en": "675117521e049aa266c3ce7381b201ec41be97021d37667cdb0bc5b55420cb20",
+    "es": "4b2f3b0b46047a53aa2352cf415b39096887e1db7fc5ee636f41e98786b70a5c",
+    "fa": "e57c924996d23c1b50bf32e892948de6912f891bed8b7c30945e636e70a9876b",
+    "fr": "85008777cbcb9666648c54ec83022737d9178cbbcf209340d89b2c9967967bc5",
+    "ha": "55c96b92dd732280fb5da881d1bea4d6e3fe090a5ae95b06db3bd70ea46b13bd",
+    "hi": "c1fc770e78cd3f7888e3ef107cad13b92bd4d66106e35a1a662719173d1b1563",
+    "id": "169d892027abc6e2055f060ae027e48d952d01c82c3b4ed7b770475934866910",
+    "it": "be02fa439ca412435ac5f81d682799d43e686ec7e620af2d569a020d1ba70f13",
+    "kk": "8110b3fa372fef8acc16ff2b8b94db2ae4de3f9e58202252f604063d91bf8d1d",
+    "ms": "98ba610e0b2aebd9543aa45cb0946eed231a84966e5a6a1bd2c4a94bd49a27db",
+    "nl": "3d365826e6dd3b438e8083bdebec890176dbd75614abf2d5787c692cf6ee6731",
+    "ps": "fb40090b4125da415383649ebcd43dd027dfb97aa85177ed13e50e2442d416ac",
+    "ru": "8269b852a9d566d463045a44068c70b5c7d866aab153ef56576f63ce59aea092",
+    "so": "4f99791a7bf66b18fc222053641f64d113cd150a86f99d12acca05a81bd251bf",
+    "sq": "0361bfaac0cf4167976345a7a9fd7f84192df0ae993febc3efd1b69727d2a7ae",
+    "sw": "9f8cfea9f9c3b5e3950707b32e74a2493d66401142286614c516b2c8e58b44dd",
+    "tr": "ad828727ecba898f986dc24f149bad260e96ccc60110b0913ea7da88cbff958b",
+    "ur": "8d0eddad68c3257964e4cf56b1fa73fae878732d90093cd8ee601421d41c5499",
+    "uz": "acb6d3b05d5385094ece5e04917b3cfd8daa00dfb6378e9cf2e22072efa86278"
+  },
+  "verification_limit": "AI translated once; native-speaker Arabic/Urdu review remains pending beforelive. Fresh lexical source+controlled-bank inventory is generated by existing focusedtests, to be run centrally byroot; no stale prior inventory presented as current.",
+  "required_focused_tests": [
+    "test/zyra_language_source_scan_test.dart",
+    "test/zyra_language_catalog_test.dart",
+    "test/zyra_language_region_copy_test.dart"
+  ],
+  "files_changed": [
+    "SOURCE/lib/dev/l10n/ar.json",
+    "SOURCE/lib/dev/l10n/az.json",
+    "SOURCE/lib/dev/l10n/bn.json",
+    "SOURCE/lib/dev/l10n/bs.json",
+    "SOURCE/lib/dev/l10n/de.json",
+    "SOURCE/lib/dev/l10n/en.json",
+    "SOURCE/lib/dev/l10n/es.json",
+    "SOURCE/lib/dev/l10n/fa.json",
+    "SOURCE/lib/dev/l10n/fr.json",
+    "SOURCE/lib/dev/l10n/ha.json",
+    "SOURCE/lib/dev/l10n/hi.json",
+    "SOURCE/lib/dev/l10n/id.json",
+    "SOURCE/lib/dev/l10n/it.json",
+    "SOURCE/lib/dev/l10n/kk.json",
+    "SOURCE/lib/dev/l10n/ms.json",
+    "SOURCE/lib/dev/l10n/nl.json",
+    "SOURCE/lib/dev/l10n/ps.json",
+    "SOURCE/lib/dev/l10n/ru.json",
+    "SOURCE/lib/dev/l10n/so.json",
+    "SOURCE/lib/dev/l10n/sq.json",
+    "SOURCE/lib/dev/l10n/sw.json",
+    "SOURCE/lib/dev/l10n/tr.json",
+    "SOURCE/lib/dev/l10n/ur.json",
+    "SOURCE/lib/dev/l10n/uz.json",
+    "SOURCE/lib/dev/zyra_fixed_number_copy.dart",
+    "SOURCE/lib/dev/zyra_planned_copy_keys.dart"
+  ],
+  "removed_old_only_candidates": 58,
+  "old_only_already_absent": [
+    "I don't strictly follow Halal",
+    "I drink occasionally",
+    "Same city as family",
+    "Same neighbourhood as family",
+    "Where would you ideally like to live after marriage?",
+    "With my parents or in-laws"
+  ],
+  "static_payload_validation": {
+    "same_keys": true,
+    "nonempty": true,
+    "placeholder_multiplicity": true,
+    "all26_frozen_current_prompts_options_covered": true,
+    "unique_current_frozen_strings": 145,
+    "all24": 24,
+    "runtime_source_scan": "pendingrootcentralrun"
+  }
+}

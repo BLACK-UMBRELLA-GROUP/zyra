@@ -1,0 +1,20 @@
+{
+  "A": {
+    "scanner": "gitleaks8.30.1 trusted default; noignore/allowlist/configchange",
+    "evidence_directory_final_findings": 0,
+    "initial_source_digest_false_positives": 20,
+    "presentation_proof": "EVIDENCE_PRESENTATION.json",
+    "outgoing_commit_delta": "pending; run origin/main..HEAD before push"
+  },
+  "B": "Technical JSON/text and97validatedscreenshots only; no projectedsource/binaries/compiledapp or privatebusinessdocuments. Existing publicdefine bundle redacted inpublicnativeargv; actualcommand/environment loggedignoredSOURCE/build. Publicscan hits reviewed inPUBLIC_SCAN_REVIEW.",
+  "C": "none; no ROADMAP row completed",
+  "D": "none; version remains1.0.0+5",
+  "E": "New prose neutral; exactlockedproductcopy/faithterms and inheritedsharedrows preserved",
+  "F": "Languages README stayswithheldcandidate; releasedREADME byte-identical9a",
+  "published_scope": "ThisQ276evidencefolderonly; ownedqueue/Q277/AP047/dailytrace leftasworkingrecordswithallunrelatedbytes/indexpreserved. No SOURCEpublication.",
+  "independent_review": "FINAL_INDEPENDENT_REVIEW.json: no actionable findings beforecommit",
+  "released_baseline_checks": {
+    "analyzer": 0,
+    "line197_focused": 585
+  }
+}

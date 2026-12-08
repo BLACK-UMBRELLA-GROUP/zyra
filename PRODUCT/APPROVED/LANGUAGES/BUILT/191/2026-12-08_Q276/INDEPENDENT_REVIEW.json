@@ -1,0 +1,325 @@
+{
+  "at": "2026-12-08T05:54:26.328463+00:00",
+  "review": "Independent static review only; no native/preferences/test runner/git writes",
+  "reconciliation": {
+    "manifest": "7992217954254d585d5d18a4bdf30c4d397a2174699f8cfd182cfb489d390e55",
+    "restored": 185,
+    "merged": 4,
+    "delegated": 26,
+    "197_nonoverlap_still_preserved": [
+      {
+        "path": "SOURCE/lib/data/chapter3_categories.dart",
+        "sha256": "1fd2335aa7b1a28dfb46ae7e47d43d2642f5d675f87a6c84c03ca14623e4113e"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_existing_question_answer_move.dart",
+        "sha256": "f793fded9822e29b7f2fb56ef2f7939483a18e2423e21c974e07cc1f82f12f41"
+      },
+      {
+        "path": "SOURCE/lib/dev/zyra_request_account_session.dart",
+        "sha256": "26f25a967666bf59fa755595a742a3d9bd57918976d0fe1e4c2751b02a312673"
+      },
+      {
+        "path": "SOURCE/lib/services/zyra_onboarding_answers_service.dart",
+        "sha256": "fcf3d52f30155c7b6239761f6876947ca00c8d0c4d1cc62500e212c5a3cfa896"
+      },
+      {
+        "path": "SOURCE/test/compatibility_stage1_applicability_test.dart",
+        "sha256": "910b74496bf339544eb3afad38904e8193d532980e1753ee7ada022bf7f20488"
+      },
+      {
+        "path": "SOURCE/test/compatibility_stage1_validation_test.dart",
+        "sha256": "e3598403c116fcfd515fbd45e266f62007a0978c355b63d1c2d7347fb867b073"
+      },
+      {
+        "path": "SOURCE/test/line197_answer_move_test.dart",
+        "sha256": "824d94af01a40720cb4ed05314d0b8225b863a9f26873b8d4b93de42b0a13562"
+      },
+      {
+        "path": "SOURCE/test/line197_preview_checkpoint_test.dart",
+        "sha256": "e885c06567c41f67d22b82d1dfbf8200aa1bdd72e21ff832cedd227770fdc5a0"
+      },
+      {
+        "path": "SOURCE/test/line197_question_bank_test.dart",
+        "sha256": "85c76c8bd11a6397c0b8ce241d5662bcc3ad10aaf41cbf06d393f5de20e973b5"
+      },
+      {
+        "path": "SOURCE/test/onboarding_checkpoint_persistence_test.dart",
+        "sha256": "e84003d1ba2efc9b40ab361244005c32c302d21491404520c935c713abf41175"
+      },
+      {
+        "path": "SOURCE/test/visual/line126_remaining_routes_test.dart",
+        "sha256": "491802132ce95ea73daac2eea2fabee9e0759b66248b1a34eee6259eb9163f3b"
+      },
+      {
+        "path": "SOURCE/test/visual/line197_question_wording_capture_test.dart",
+        "sha256": "569ce7c092d21c89705d020c6be20fb4325f7d69a426925817c43d94b7efdd2b"
+      },
+      {
+        "path": "SOURCE/test/visual/line92_preference_quick_check_test.dart",
+        "sha256": "6bc79070c579e163741b0a792ebc9c5ea5c2c3dfd39c164b4714eb78191093ca"
+      },
+      {
+        "path": "SOURCE/test/visual/line92_result_quick_check_test.dart",
+        "sha256": "3e61962923458fda6216961bd6a5e6f59edb871be4807905a5aa0984eeefb792"
+      },
+      {
+        "path": "SOURCE/test/zyra_developer_panel_entry_test.dart",
+        "sha256": "71f50deecbbfcf6579c82a50a58e1539df80d48f23a0382d8fb6d78f8ff92fd0"
+      },
+      {
+        "path": "SOURCE/tools/compatibility_stage1/manifest.dart",
+        "sha256": "1af3bd168f40a74bfc22580b2ab1d50f391eb86fd2e9b2419082480b4d289198"
+      }
+    ],
+    "merged_semantic_checks": [
+      "README independent suffixes retained",
+      "Five Founder shell factories remain fromPreviewSnapshot",
+      "Editor explicitpreview branch fromPreviewSnapshot, ordinary branch fromSnapshot",
+      "Draft localQuestionBankRevision/localOpaqueAnswers retained in copy/toSnapshot and pruneHiddenAnswers localguard",
+      "Bank/remap/localrepo/checkpointservice/16nonoverlapfiles byte-identical to9a1722b4"
+    ]
+  },
+  "catalogs": [
+    {
+      "locale": "ar",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "56f9005870d2c4ca2d83f18f35362f6b0771db014f9db8d7fe1c0f72863d1f89"
+    },
+    {
+      "locale": "az",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "33a5f683a1f291916e0dcce116d2bd625b97dcd79628b5d7bd33e878337fb773"
+    },
+    {
+      "locale": "bn",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "217e124ebce8b510501a841d222ee7678caaf0ddd82d0e1ef60bcab95f6b5daf"
+    },
+    {
+      "locale": "bs",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "fcf42e647aa98c37d59fb1bdadf5839f829679f0f4d1f4c4ed6786e513e10f25"
+    },
+    {
+      "locale": "de",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "3a5945d6cf16a15179473d9ce13a6d6aba399253a9c38c2d88f6e2d8b3525cd2"
+    },
+    {
+      "locale": "en",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "675117521e049aa266c3ce7381b201ec41be97021d37667cdb0bc5b55420cb20"
+    },
+    {
+      "locale": "es",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "4b2f3b0b46047a53aa2352cf415b39096887e1db7fc5ee636f41e98786b70a5c"
+    },
+    {
+      "locale": "fa",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "e57c924996d23c1b50bf32e892948de6912f891bed8b7c30945e636e70a9876b"
+    },
+    {
+      "locale": "fr",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "85008777cbcb9666648c54ec83022737d9178cbbcf209340d89b2c9967967bc5"
+    },
+    {
+      "locale": "ha",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "55c96b92dd732280fb5da881d1bea4d6e3fe090a5ae95b06db3bd70ea46b13bd"
+    },
+    {
+      "locale": "hi",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "c1fc770e78cd3f7888e3ef107cad13b92bd4d66106e35a1a662719173d1b1563"
+    },
+    {
+      "locale": "id",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "169d892027abc6e2055f060ae027e48d952d01c82c3b4ed7b770475934866910"
+    },
+    {
+      "locale": "it",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "be02fa439ca412435ac5f81d682799d43e686ec7e620af2d569a020d1ba70f13"
+    },
+    {
+      "locale": "kk",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "8110b3fa372fef8acc16ff2b8b94db2ae4de3f9e58202252f604063d91bf8d1d"
+    },
+    {
+      "locale": "ms",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "98ba610e0b2aebd9543aa45cb0946eed231a84966e5a6a1bd2c4a94bd49a27db"
+    },
+    {
+      "locale": "nl",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "3d365826e6dd3b438e8083bdebec890176dbd75614abf2d5787c692cf6ee6731"
+    },
+    {
+      "locale": "ps",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "fb40090b4125da415383649ebcd43dd027dfb97aa85177ed13e50e2442d416ac"
+    },
+    {
+      "locale": "ru",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "8269b852a9d566d463045a44068c70b5c7d866aab153ef56576f63ce59aea092"
+    },
+    {
+      "locale": "so",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "4f99791a7bf66b18fc222053641f64d113cd150a86f99d12acca05a81bd251bf"
+    },
+    {
+      "locale": "sq",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "0361bfaac0cf4167976345a7a9fd7f84192df0ae993febc3efd1b69727d2a7ae"
+    },
+    {
+      "locale": "sw",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "9f8cfea9f9c3b5e3950707b32e74a2493d66401142286614c516b2c8e58b44dd"
+    },
+    {
+      "locale": "tr",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "ad828727ecba898f986dc24f149bad260e96ccc60110b0913ea7da88cbff958b"
+    },
+    {
+      "locale": "ur",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "8d0eddad68c3257964e4cf56b1fa73fae878732d90093cd8ee601421d41c5499"
+    },
+    {
+      "locale": "uz",
+      "keys": 3580,
+      "added": 70,
+      "removed": 52,
+      "preexisting_values_unchanged": true,
+      "sha256": "acb6d3b05d5385094ece5e04917b3cfd8daa00dfb6378e9cf2e22072efa86278"
+    }
+  ],
+  "catalog_review": {
+    "same_nonempty_3580keys": true,
+    "all70currentkeys_present": true,
+    "obsolete52keys_absent": true,
+    "allpreexisting_values_unchanged": true,
+    "placeholder_matrix_same_as_English": true,
+    "fixed_q35_24locales": "2\u20135range;old1\u20135keyabsent"
+  },
+  "member_data_review": [
+    "Historical storage identities file byte-identical to197; notcatalogued/displaytranslated",
+    "Raw option identities stay in editor question.options/callback maps; copyText only changespresentation",
+    "ZyraSourceCopy rawStringarguments stayoriginal; onlytyped nested sourcecopy arguments recursivelytranslate",
+    "Previewrepo conversion/checkpointrevision atomic andowner/gender fenced; ordinaryserverrestore doesnotcallfromPreviewSnapshot"
+  ],
+  "native_route_review": {
+    "script_sha256": "afd9edbdd7a6b0641cb7afb758b8b5cd63cecacd5fa6af2a287e3d2703d20726",
+    "static_helper_sha256": "30bd723095373498edc894508676fb0efa8503b44bdd5de2ee50f9d5b84d34f2",
+    "prior_phase_command_matches_guarded_shell": true,
+    "observed_controls": [
+      "One-shotreceipt beforepreference mutation",
+      "Original preferencepresent/type/value read and restored in finally; independentreadback",
+      "Configandphase protected by unchangedno_gitpolicy/SDKbackendentry",
+      "Prior loggedenvironment rebased toprojection; priorbuildscriptbytescopied",
+      "Outer retainsprioroffline/unsignedflags;requires successfulkernelphase receipt first",
+      "RealSOURCEsnapshot comparescontentandmtime/ctime/inodeoutsidebuild",
+      "Clone/fetchlogline causes immediateexception/noouterattempt"
+    ],
+    "execution_claim": "UNRUN by reviewer; root must use actual fresh static/phase/outerreceipts. No native/runtime/inference result inferred."
+  },
+  "actionable_findings": [],
+  "limits": [
+    "No native/UI execution or tests performed by reviewer",
+    "Arabic/Urdu native-speaker review pending; translations areAI translations",
+    "Visualfitreview not included yet"
+  ],
+  "final_signup_and_counter_review": {
+    "at": "2026-12-08T06:05:30.250218+00:00",
+    "signup_sha256": "05eeff9c58a68ffbaa11cdffe9e9e937bb0a61188c5866f11931a94d6722d102",
+    "signup_fix_report": "work/layout-fix.json",
+    "test_path": "SOURCE/test/zyra_developer_panel_entry_test.dart",
+    "test_sha256": "b2ccf96e2644e8ac693ee5357789e5d840b43ba21b6705f137365dda271d545d",
+    "test_diff": "Exactlythreeassertions addLRI\u2066/PDI\u2069aroundexisting0/Nfraction;noassertioncount/denominatorlogic weakened",
+    "denominators": "Existing_setupPartnerChoiceCount(gender) remainsbankderived,counterpartfiltered,ch4active,optionssummed",
+    "Dart_escape": "Each\\u2066containsonebackslashplusfourhexunicodecodepointdigits;following0isordinaryASCIIzero. EquivalentruntimeprefixU+2066followedby0. Noescapedliteralbackslash.",
+    "new_owned_path": "216thcandidatepath;197nonoverlapbyteidentityclaimforthistestisnowintentionallysupersededbythreepresentationexpectationchanges",
+    "validation": "Rootcentralrunnerongoing;reviewerhasnotruntestsorclaimedresults",
+    "findings": []
+  }
+}

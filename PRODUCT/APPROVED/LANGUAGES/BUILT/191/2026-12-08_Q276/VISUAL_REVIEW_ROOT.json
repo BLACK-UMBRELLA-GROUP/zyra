@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-08T06:08:06.127697+00:00",
+  "viewed": [
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ar_375_large.png",
+      "sha256": "b791b19e3190fcded677e0100863a5aa942d8aa15a7bd6e1a0a398314c87f9f8"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ar_375_large.png",
+      "sha256": "6adf8c86a83152d480216579c3a845eb1c0179b4bed2e9e879997f946aed56f0"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ar_375_large.png",
+      "sha256": "5626561571915207471bb90a60cd170d317c6f4ba56a22242b7d7d10cfff8e97"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/my_zyra_ur_375_large.png",
+      "sha256": "c37dd895fcd569605fbec7a59186bb2c1a04df9c4d7082998cb5b0a3f7ed8e4d"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/profiles_ur_375_large.png",
+      "sha256": "e5036e766a6f0c1f5cf16e5b655c980974f03bb730367f9214f88015bf738323"
+    },
+    {
+      "path": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-translation-rtl/ui/screens/journey_scene_ur_375_large.png",
+      "sha256": "bbe3be5da0018c77d24db5b2930288cd073d722b8acfaf7f8528f6c7910e093a"
+    }
+  ],
+  "observations": [
+    "RTL nav order and stagebar fill are mirrored; original Latin names retain their direction.",
+    "Visible titles, field labels, values and primary actions show connected Arabic/Urdu glyphs without observed text collision in these six viewports.",
+    "MyZYRA lower tiles, Profile lower card content and Arabic Journey greeting extend below the initial scroll crop; these screenshots do not prove unseen tails or global fit.",
+    "Numbers remain phone-region GB digits in this fixture, with preference fractions isolated left-to-right."
+  ],
+  "limits": "Six375x667LargerText viewport observations; no native keyboard/inference, language-quality or whole-app fit claim."
+}

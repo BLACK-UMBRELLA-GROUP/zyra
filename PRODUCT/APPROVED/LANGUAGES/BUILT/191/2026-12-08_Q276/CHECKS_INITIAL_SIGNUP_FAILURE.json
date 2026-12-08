@@ -1,0 +1,168 @@
+{
+  "driver": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "check"
+    ],
+    "started": "2026-12-08T05:52:50.838515+00:00",
+    "seconds": 0.12809,
+    "exit": 0,
+    "log": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q276/driver.log",
+    "log_sha256": "2f6531b564ccf2e8acbdfd1c0de442711621838a37885ca3a2fd8f8957b3acd9"
+  },
+  "analyzer": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "started": "2026-12-08T05:52:50.967029+00:00",
+    "seconds": 29.389233,
+    "exit": 0,
+    "log": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q276/analyzer.log",
+    "log_sha256": "235c4b0b9b663c6bdf9011047cb297fe6ba594d4f724f2ae382f93aa2c8f9cf6"
+  },
+  "focused": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_app_language_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_language_presenters_test.dart",
+      "test/zyra_language_rtl_controls_test.dart",
+      "test/zyra_language_routes_test.dart",
+      "test/zyra_language_profile_identity_test.dart",
+      "test/zyra_language_region_copy_test.dart",
+      "test/zyra_controlled_profile_reference_test.dart",
+      "test/zyra_app_copy_rtl_test.dart",
+      "test/zyra_compound_number_bidi_test.dart",
+      "test/zyra_framework_region_test.dart",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_draft_journey_bio_presentation_test.dart",
+      "test/journey_inside_host_test.dart",
+      "test/guardian_journey_inside_host_test.dart",
+      "test/guardian_circle_topics_test.dart",
+      "test/guardian_circle_topics_source_test.dart",
+      "test/preview_navigation_checkpoint_test.dart",
+      "test/menu_sheet_sizing_test.dart",
+      "test/popup_style_consistency_test.dart",
+      "test/floating_nav_bar_haptics_test.dart",
+      "test/floating_nav_confirmation_layout_test.dart",
+      "test/floating_nav_dot_clearance_test.dart",
+      "test/lock15_quick_access_and_swipe_test.dart",
+      "test/zyra_membership_choices_test.dart",
+      "test/zyra_profile_video_trim_screen_test.dart",
+      "test/zyra_profile_details_photo_test.dart",
+      "test/zyra_profile_details_first_test.dart",
+      "test/zyra_browse_gallery_design_test.dart",
+      "test/loading_meet_and_pass_test.dart",
+      "test/lock21_settings_haptics_test.dart",
+      "test/zyra_phone_access_lock12_test.dart",
+      "test/help_support_preview_reuse_test.dart",
+      "test/help_truth_test.dart",
+      "test/zyra_help_safety_preview_test.dart",
+      "test/zyra_request_activity_presentation_test.dart",
+      "test/zyra_full_profile_preview_test.dart",
+      "test/zyra_membership_preview_test.dart",
+      "test/guardian_circle_shared_summary_presentation_test.dart",
+      "test/guardian_circle_discussion_bubble_test.dart",
+      "test/guardian_circle_picker_styles_test.dart",
+      "test/guardian_circle_topic_options_test.dart",
+      "test/visual/lock8_v7_guardian_action_test.dart",
+      "test/onboarding_structure_test.dart",
+      "test/compatibility_stage1_manifest_test.dart",
+      "test/compatibility_stage1_validation_test.dart",
+      "test/compatibility_stage1_applicability_test.dart",
+      "test/compatibility_editors_test.dart",
+      "test/onboarding_checkpoint_persistence_test.dart",
+      "test/onboarding_compatibility_flow_test.dart",
+      "test/onboarding_progress_consistency_test.dart",
+      "test/visual/line92_result_quick_check_test.dart",
+      "test/visual/line92_preference_quick_check_test.dart",
+      "test/membership_wallet_visual_test.dart",
+      "test/one_journey_timeline_test.dart",
+      "test/retained_photo_editor_reuse_test.dart",
+      "test/retained_profile_editor_reuse_test.dart",
+      "test/guardianship_manager_phase1_old_app_test.dart",
+      "test/line197_answer_move_test.dart",
+      "test/line197_question_bank_test.dart",
+      "test/line197_preview_checkpoint_test.dart",
+      "test/line121_signup_account_session_test.dart",
+      "test/line139_profile_edit_session_test.dart",
+      "test/zyra_rendered_text_audit_controls_test.dart"
+    ],
+    "started": "2026-12-08T05:53:20.357626+00:00",
+    "seconds": 224.710318,
+    "exit": 0,
+    "log": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q276/focused.log",
+    "log_sha256": "c8bd85e41c23661d9f5863a6836608a8c0780e578aa958fa1d398675edffbb66",
+    "counts": {
+      "success": 1660
+    },
+    "hidden_setup": 110,
+    "errors": []
+  },
+  "partner_route": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--reporter",
+      "json",
+      "test/visual/line126_remaining_routes_test.dart",
+      "--plain-name",
+      "retired quick check uses Partner preferences"
+    ],
+    "started": "2026-12-08T05:57:05.084358+00:00",
+    "seconds": 7.115937,
+    "exit": 0,
+    "log": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q276/partner_route.log",
+    "log_sha256": "7b739776f44e93b9da52342e3bb143f3beda1d5e09e71410644be960f2a119dc",
+    "counts": {
+      "success": 2
+    },
+    "hidden_setup": 3,
+    "errors": []
+  },
+  "developer_setup": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--reporter",
+      "json",
+      "test/zyra_developer_panel_entry_test.dart",
+      "--name",
+      "LOCK 34 (Developer setup|resumed setup|unfinished setup)"
+    ],
+    "started": "2026-12-08T05:57:12.201604+00:00",
+    "seconds": 6.497085,
+    "exit": 1,
+    "log": "SOURCE/build/line191-q276/initial_developer_setup.log",
+    "log_sha256": "567d6ca8fbf2326dd67f7feee950fdadfa18ba408adea2a1709cc84755b2e757",
+    "counts": {
+      "success": 2,
+      "error": 1
+    },
+    "hidden_setup": 3,
+    "errors": [
+      {
+        "test": "LOCK 34 resumed setup preserves the selected identity and biography",
+        "error": "Test failed. See exception logs above.\nThe test description was: LOCK 34 resumed setup preserves the selected identity and biography"
+      }
+    ]
+  }
+}

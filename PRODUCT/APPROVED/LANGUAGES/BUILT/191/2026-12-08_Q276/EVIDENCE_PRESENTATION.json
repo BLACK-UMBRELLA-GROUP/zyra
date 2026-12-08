@@ -1,0 +1,24 @@
+{
+  "reason": "20generic-api-key findings were filename-keyed SHA256 fields, not credentials. Proved against exact candidate hashes; no scanner ignore/config/allowlist change.",
+  "raw_retained_ignored": true,
+  "format_changes": [
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q276/SOURCE_SCAN/INVENTORY.json",
+      "field": "files",
+      "original_path": "SOURCE/build/held/LINE191/2026-12-08_Q276/EVIDENCE_RAW/SOURCE_SCAN/INVENTORY.json",
+      "original_sha256": "8b264cd68dec7aca9efd37167f59e0b12756fa6d3e1d8d6f29df734661b39ebf",
+      "presented_sha256": "9d95b77350c0cfc4baa300e13f8576480404093f12f264fb3eac5453e17ff1d1",
+      "entries": 260,
+      "proof": "Every original value equals the reconciled candidate input digest; array records retain every path and value exactly."
+    },
+    {
+      "file": "PRODUCT/APPROVED/LANGUAGES/BUILT/191/2026-12-08_Q276/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "field": "source_sha256",
+      "original_path": "SOURCE/build/held/LINE191/2026-12-08_Q276/EVIDENCE_RAW/SOURCE_SCAN/CONTROLLED_BANKS.json",
+      "original_sha256": "30fb3ef30ff38e32e07f4f51d4cd7605ebec833d21ff5c47a4addd6939c195bc",
+      "presented_sha256": "404109b1482af470d8842bf656d33ab4fb067e3eb914fe3d00b0ccb8eb13937a",
+      "entries": 261,
+      "proof": "Every original value equals the reconciled candidate input digest; array records retain every path and value exactly."
+    }
+  ]
+}

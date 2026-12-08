@@ -1,0 +1,16 @@
+{
+  "baseline": "9a1722b46b4c3657d73cc2a4d1a30796994cc7ee",
+  "before": {
+    "app": 206013,
+    "developer_preview": 88497,
+    "founder_preview": 52567,
+    "tests": 287218
+  },
+  "after": {
+    "app": 232574,
+    "developer_preview": 113496,
+    "founder_preview": 57909,
+    "tests": 292802
+  },
+  "baseline_configuration_lines": 82
+}

@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-08T05:58:36.243450+00:00",
+  "finding": "Line191 localized signupbutton LayoutBuilder nested inexistingwelcomeIntrinsicHeight throws onresumedsetup flow",
+  "first_error": "LayoutBuilder does not support returning intrinsic dimensions.",
+  "failed_existing_case": "LOCK 34 resumed setup preserves the selected identity and biography",
+  "log": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191-q276/developer_setup.log",
+  "log_sha256": "567d6ca8fbf2326dd67f7feee950fdadfa18ba408adea2a1709cc84755b2e757",
+  "cause": "_button now measures translatedwrapped labels usingLayoutBuilder; _welcome IntrinsicHeight queriesauthbuttonintrinsicheight. LayoutBuilder cannotprovideintrinsics.",
+  "change": "Pass alreadyknownwelcomeviewportmaxWidth toits twoauthbuttons; measuredlabelbuilder uses thatfinitewidthdirectly, bypassingnestedLayoutBuilder. AllotherbuttonhostsretainexistingLayoutBuilder.",
+  "files": [
+    {
+      "path": "SOURCE/lib/dev/zyra_signup_preview.dart",
+      "sha256": "05eeff9c58a68ffbaa11cdffe9e9e937bb0a61188c5866f11931a94d6722d102",
+      "before_sha256": "c072dd64b78daebb46eda6a081a3bccd79890648b7674216ae0c918876f6600b"
+    }
+  ],
+  "retained": [
+    "ExistingwelcomeIntrinsicHeight+Expandedbrand+bottomauthstack",
+    "Samebuttonminimum/scaled/contentheightformula,leadingwidthreserve,styles,paddingsandwordwrap",
+    "Sameauthcallbacks,memberidentitiesandrawvalues",
+    "No catalog orcopychange;nogit/native/preferences/testinvocation"
+  ],
+  "other_hosts": "SignupfilehasoneIntrinsicHeight only; private_buttonnotreachablefromotherfiles. Nootherintrinsichostchanged.",
+  "validation": "Existingfailingresumedsetupcase plus focused signup/languagecaptures toberunbyrootcentralrunner; noresultclaimedhere",
+  "action_trace": "OA-ZYRA-412 / line191 scopedruntimefix",
+  "before_provenance": "Signup was disjoint and restored exactly fromheld; no197overlap"
+}

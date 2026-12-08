@@ -1,0 +1,22 @@
+{
+  "files_scanned": 131,
+  "original_hits": 5882,
+  "PNG_binary_hits": 5348,
+  "PNG_review": "97 PNGs: exact signature/chunk CRC/IEND and no trailing bytes or text chunks. Binary compressed bytes create scanner word matches.",
+  "text_hits": 534,
+  "classification": "Metadata filename words and @swift/@2x/@3x paths; exact frozen approved question copy/controlled app strings; no new private business/legal/finance document. Shared queue/question hits are inherited outside owned191status/date/Q277 row.",
+  "secret_scanner": "20 generic-api-key source-digest false positives proved against candidate inputs and reformatted as path+sha256 records; final trusted-default scan0. EVIDENCE_PRESENTATION.json.",
+  "no_suppression": "No config, ignore or allowlist change; no product wording or private-source relocation invented.",
+  "final_scan": {
+    "files": 135,
+    "hits": 5862,
+    "kinds": {
+      "email": 455,
+      "wording": 21,
+      "money": 5382,
+      "legal/company": 4
+    },
+    "PNG_binary_hits": 5348,
+    "exit": 1
+  }
+}

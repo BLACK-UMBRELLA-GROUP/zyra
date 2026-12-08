@@ -1,0 +1,8 @@
+{
+  "held_candidate": "UNRUN; source was not published because cached-only native gate failed",
+  "released_baseline": "9a1722b4; source/CI byte-identical to tested f8c60eeb",
+  "source_verified": "f8c60eeb660feac2183aaa16dc6b0bd084a4efff",
+  "run": 47992808554,
+  "required": "Select Flutter tests and all three full Flutter shards PASS; see QUESTION_BANK/BUILT/197/2026-12-08/CI_SOURCE.json",
+  "nonblocking_audit": "Line197 recorded four Guardian View/Reader CTA bookmark fixture failures and dependent strict union failure; fixture files unchanged by191, runtime inheritance not claimed. Refuse unrelated audit repair under191. No whole-audit pass claim."
+}

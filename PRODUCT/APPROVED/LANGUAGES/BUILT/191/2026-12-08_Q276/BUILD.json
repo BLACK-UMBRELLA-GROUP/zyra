@@ -1,0 +1,20 @@
+{
+  "commitSha": "9a1722b46b4c3657d73cc2a4d1a30796994cc7ee",
+  "commitRole": "Released ancestor only; compiled candidate was an uncommitted held delta, not this ancestor alone",
+  "candidateHeldManifestSha256": "df9766a60fffce5ba9b7f3e55ec79be3395f3e1f1fcfaf071fd8c278315804d3",
+  "candidateInputManifestSha256": "c8a95f36e5a4f867823d2f615ed953d390d94b9d5398e661cd0aeaba2a7cc22b",
+  "flutterVersion": "3.44.2",
+  "buildMode": "profile",
+  "target": "iOS unsigned native build, complete copied app root",
+  "buildTimestamp": "2026-12-08T06:06:50.291155+00:00",
+  "completedAt": "2026-12-08T06:10:52.744615+00:00",
+  "success": false,
+  "compilerExit": 0,
+  "compiled": true,
+  "approvedCachedOnlyGate": "FAILED:11Fetchinglines",
+  "phaseKernelSnapshotProgram": "PASS",
+  "sourcePublication": false,
+  "phoneDelivery": false,
+  "rawReceiptBuildOnly": "SOURCE/build/line191-q276/OUTER_ATTEMPT.json",
+  "rawReceiptSha256": "a97256b0ae906b50d136d8cc6e21146bf963c52d03c2f5a1757b20df6351b288"
+}

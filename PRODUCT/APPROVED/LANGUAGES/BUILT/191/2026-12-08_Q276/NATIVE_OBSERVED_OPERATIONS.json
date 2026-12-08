@@ -1,0 +1,139 @@
+{
+  "outer_log_sha256": "2724793545b0984187af738266263eb61d1cd6ff96b4545a97fac55e26b20c87",
+  "operations": [
+    {
+      "line": 23,
+      "text": "Fetching from https://github.com/google/GoogleDataTransport.git"
+    },
+    {
+      "line": 25,
+      "text": "Fetching from https://github.com/google/GoogleUtilities.git (cached)"
+    },
+    {
+      "line": 27,
+      "text": "Fetching from https://github.com/d-date/google-mlkit-swiftpm.git"
+    },
+    {
+      "line": 29,
+      "text": "Fetching from https://github.com/google/interop-ios-for-google-sdks.git (cached)"
+    },
+    {
+      "line": 31,
+      "text": "Fetching from https://github.com/google/GoogleSignIn-iOS.git (cached)"
+    },
+    {
+      "line": 33,
+      "text": "Fetching from https://github.com/google/gtm-session-fetcher.git (cached)"
+    },
+    {
+      "line": 35,
+      "text": "Fetching from https://github.com/google/promises.git (cached)"
+    },
+    {
+      "line": 37,
+      "text": "Fetching from https://github.com/openid/AppAuth-iOS.git (cached)"
+    },
+    {
+      "line": 39,
+      "text": "Fetching from https://github.com/firebase/nanopb.git"
+    },
+    {
+      "line": 41,
+      "text": "Fetching from https://github.com/google/app-check.git (cached)"
+    },
+    {
+      "line": 43,
+      "text": "Fetching from https://github.com/google/GTMAppAuth.git (cached)"
+    },
+    {
+      "line": 45,
+      "text": "Creating working copy of package \u2018GoogleDataTransport\u2019"
+    },
+    {
+      "line": 47,
+      "text": "Creating working copy of package \u2018interop-ios-for-google-sdks\u2019"
+    },
+    {
+      "line": 49,
+      "text": "Creating working copy of package \u2018GoogleUtilities\u2019"
+    },
+    {
+      "line": 51,
+      "text": "Creating working copy of package \u2018google-mlkit-swiftpm\u2019"
+    },
+    {
+      "line": 53,
+      "text": "Creating working copy of package \u2018gtm-session-fetcher\u2019"
+    },
+    {
+      "line": 55,
+      "text": "Creating working copy of package \u2018AppAuth-iOS\u2019"
+    },
+    {
+      "line": 57,
+      "text": "Creating working copy of package \u2018promises\u2019"
+    },
+    {
+      "line": 59,
+      "text": "Checking out 101.0.0 of package \u2018interop-ios-for-google-sdks\u2019"
+    },
+    {
+      "line": 61,
+      "text": "Checking out 9.0.3 of package \u2018google-mlkit-swiftpm\u2019"
+    },
+    {
+      "line": 63,
+      "text": "Checking out 10.1.0 of package \u2018GoogleDataTransport\u2019"
+    },
+    {
+      "line": 65,
+      "text": "Checking out 8.1.3 of package \u2018GoogleUtilities\u2019"
+    },
+    {
+      "line": 67,
+      "text": "Checking out 3.5.0 of package \u2018gtm-session-fetcher\u2019"
+    },
+    {
+      "line": 69,
+      "text": "Creating working copy of package \u2018GoogleSignIn-iOS\u2019"
+    },
+    {
+      "line": 71,
+      "text": "Checking out 2.1.0 of package \u2018AppAuth-iOS\u2019"
+    },
+    {
+      "line": 73,
+      "text": "Checking out 2.4.1 of package \u2018promises\u2019"
+    },
+    {
+      "line": 75,
+      "text": "Checking out 9.2.0 of package \u2018GoogleSignIn-iOS\u2019"
+    },
+    {
+      "line": 77,
+      "text": "Creating working copy of package \u2018GTMAppAuth\u2019"
+    },
+    {
+      "line": 79,
+      "text": "Checking out 5.0.0 of package \u2018GTMAppAuth\u2019"
+    },
+    {
+      "line": 81,
+      "text": "Creating working copy of package \u2018app-check\u2019"
+    },
+    {
+      "line": 83,
+      "text": "Creating working copy of package \u2018nanopb\u2019"
+    },
+    {
+      "line": 85,
+      "text": "Checking out 2.30910.0 of package \u2018nanopb\u2019"
+    },
+    {
+      "line": 87,
+      "text": "Checking out 11.3.1 of package \u2018app-check\u2019"
+    }
+  ],
+  "network_bytes_measured": false,
+  "stop_detector_timing": "After subprocess completion; no early interruption"
+}

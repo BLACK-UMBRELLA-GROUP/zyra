@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-08T06:00:23.659371+00:00",
+  "authority": "Exact baseline generatedpayloadpaths namedby priorownerwork/park_candidate.py",
+  "preserved_our_original_bytes": false,
+  "our_restore_proof": "Pre-restorehashesrecordedinwork/reconciliation.json generated[]; noextraoriginalbytescopiedbyourrestore",
+  "baseline_rows": [
+    {
+      "source_path": "SOURCE/.dart_tool/package_config.json",
+      "baseline_file": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191_q274_2026-12-08/BASELINE_GENERATED/SOURCE/.dart_tool/package_config.json",
+      "sha256": "54098c85efacc6555b5535e56d5e0e86ea82b9527a5900d38d2d8bc6e74928ca",
+      "bytes": 34772,
+      "matches_held_baseline_sha256": true,
+      "tracked_in_9a1722b4": false
+    },
+    {
+      "source_path": "SOURCE/.dart_tool/package_graph.json",
+      "baseline_file": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191_q274_2026-12-08/BASELINE_GENERATED/SOURCE/.dart_tool/package_graph.json",
+      "sha256": "caa16605681e0ee2b98e4fd85297dfb22b2880d6ad080518e8a5d53c21ee69ba",
+      "bytes": 31895,
+      "matches_held_baseline_sha256": true,
+      "tracked_in_9a1722b4": false
+    },
+    {
+      "source_path": "SOURCE/.flutter-plugins-dependencies",
+      "baseline_file": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191_q274_2026-12-08/BASELINE_GENERATED/SOURCE/.flutter-plugins-dependencies",
+      "sha256": "b41542316a202565a67ff6234a293178ab40b8ee041f809a427215461d2ecced",
+      "bytes": 18653,
+      "matches_held_baseline_sha256": true,
+      "tracked_in_9a1722b4": false
+    },
+    {
+      "source_path": "SOURCE/ios/Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+      "baseline_file": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191_q274_2026-12-08/BASELINE_GENERATED/SOURCE/ios/Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage/Package.swift",
+      "sha256": "d1e5d7b4f646723458cd8798452bd56a75cd52513e46d57bf85d456f7777ed84",
+      "bytes": 3105,
+      "matches_held_baseline_sha256": true,
+      "tracked_in_9a1722b4": false
+    },
+    {
+      "source_path": "SOURCE/ios/Runner/GeneratedPluginRegistrant.m",
+      "baseline_file": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191_q274_2026-12-08/BASELINE_GENERATED/SOURCE/ios/Runner/GeneratedPluginRegistrant.m",
+      "sha256": "04498b700719c6878d1d9a0e7df2a84ce4b6db3167c6b9f04000f9b3764f610d",
+      "bytes": 3589,
+      "matches_held_baseline_sha256": true,
+      "tracked_in_9a1722b4": false
+    },
+    {
+      "source_path": "SOURCE/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java",
+      "baseline_file": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191_q274_2026-12-08/BASELINE_GENERATED/SOURCE/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java",
+      "sha256": "79d8086f399bfa8e113d64e66e2d6dc0bd51606f4b8e17eecc158a6abc5fa3ed",
+      "bytes": 4693,
+      "matches_held_baseline_sha256": true,
+      "tracked_in_9a1722b4": false
+    },
+    {
+      "source_path": "SOURCE/ios/Flutter/Generated.xcconfig",
+      "baseline_file": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191_q274_2026-12-08/BASELINE_GENERATED/SOURCE/ios/Flutter/Generated.xcconfig",
+      "sha256": "fbcaf790940f4020679f71fe2069a00007fa059e336903798f477a16d84a4544",
+      "bytes": 1207,
+      "matches_held_baseline_sha256": true,
+      "tracked_in_9a1722b4": false
+    },
+    {
+      "source_path": "SOURCE/ios/Flutter/flutter_export_environment.sh",
+      "baseline_file": "/Users/shakeelahmad/Developer/DEVELOPMENT/ZYRA/SOURCE/build/line191_q274_2026-12-08/BASELINE_GENERATED/SOURCE/ios/Flutter/flutter_export_environment.sh",
+      "sha256": "66aa1b14777b0187686583d245bafc359d78273384ffd6585ef4a87f4ed32a06",
+      "bytes": 1264,
+      "matches_held_baseline_sha256": true,
+      "tracked_in_9a1722b4": false
+    }
+  ],
+  "all8exact": true,
+  "safe_release_instruction": "Aftercandidateissealed,restoretheseexactbytesforthe8generatedpaths;hashverifyagainstheldbaseline_sha256. No pub/configcommandneeded.",
+  "read_only": true,
+  "files_written": "OnlythisJSONreportinprojectlesswork;noSOURCEwrite/native/test/preference/gitwrite"
+}

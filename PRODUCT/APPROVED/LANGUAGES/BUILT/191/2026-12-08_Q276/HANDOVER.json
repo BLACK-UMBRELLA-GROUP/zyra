@@ -1,0 +1,104 @@
+{
+  "at": "2026-12-08T06:18:26.339294+00:00",
+  "state": "QUESTION277 / HELD / SOURCE and ownedindex RELEASED / Live:no",
+  "authority": {
+    "brief": "DOC-ZYRA-0593",
+    "lock": "LOCK54 specV2; V521/V557; 14masters",
+    "trace": [
+      "OA-ZYRA-412",
+      "DR-ZYRA-448",
+      "DR-ZYRA-462"
+    ],
+    "Founder_GO": {
+      "words": "go",
+      "UK_time": "2026-12-08 03:40:06",
+      "source": "Pinned ZYRA chat 01a1a5f1-8a7f-76e0-97b7-58af983e5dff, user message in turn01a253bc-b4b9-7062-868d-3e1dca73d970"
+    },
+    "native": "Q276/AP046 consumed once; Q273/Q274 remain consumed; Q277/AP047 Founder choice only"
+  },
+  "ownership": {
+    "started": "2026-12-08T05:45:44Z",
+    "released": "2026-12-08T06:16:00.436958+00:00",
+    "single_owner": "Other191/197owner chats idle; pinned coordinator active only; scoped source clean9a1722b4 at startup"
+  },
+  "reconciliation": {
+    "old_held_files": 215,
+    "generated": 8,
+    "base": "9a1722b46b4c3657d73cc2a4d1a30796994cc7ee",
+    "overlaps": 4,
+    "line197": "Exact own/counterpart choices, strict merge/remap, idempotent checkpointrevision, previewonlyfactory/repository fences, hidden/unknown/retired preservation and frozen fixtures retained. Historical migration source exactreleasedbytes."
+  },
+  "languages": {
+    "catalogs": 24,
+    "keys_each": 3580,
+    "added_current_197_keys": 70,
+    "obsolete_only_removed": 52,
+    "literal_scan_files": 260,
+    "controlled_keys": 1316,
+    "dynamic_sinks": 438,
+    "reviewed_exclusions": 58,
+    "raw_key_helper_missing_failures": 0,
+    "native_speaker_recheck": "Arabic/Urdu native review still pending beforelive; NATIVE_RECHECK empty before that review, no native-quality claim",
+    "data_boundary": "Member text/names/IDs/rawcallbacks and historical remap identities stay original. q35display2\u20135Juz only; numeric metadata offsets/valuehashes refreshed."
+  },
+  "app_fix": "Signup welcome authbuttons reuse knownviewport width under existingIntrinsicHeight. Three test counterassertions require LRI/PDI and retain bank-derived totals. No visual design change.",
+  "checks": {
+    "analyzer": 0,
+    "focused": 1667,
+    "main": 1660,
+    "partner_route": 2,
+    "developer_setup": 5,
+    "captures": 10,
+    "media_PNGs": 97,
+    "screens": 83,
+    "master_pairs": 14,
+    "initial_failures": "First extra signupresume test foundIntrinsicHeight/LayoutBuilder error; then two setup countfinders missed expected bidiisolation. Fixes and actual failed logs retained. No skip/gate suppression.",
+    "node_tests": 6,
+    "initial_command_error": "First Node test launch used nonexistent /opt/homebrew/bin/node; no tests ran. Correct installedNode path ran sixPASS before native."
+  },
+  "native": {
+    "static": "514copiedappinputs; reachableproject+conventionalFlutter graph29/61;30manifesthashes;10relativebinaries;158payloadfiles;252wrappersourcefiles;11pins;SDK5/18nativeguardinputs identical",
+    "phase": "config0; isolated buildphase0; kernel_snapshot_program PASS; no fetch/clone line; no realSOURCE file content/metadata changes outsidebuild",
+    "outer": "Oneouter only; process0 BUILD SUCCEEDED but11Fetching lines fail cached-only gate; first atline23 GoogleDataTransport.git; three lackcachedmarkers, networkbytes notmeasured. No no-download claim.",
+    "preference": "Bothcycles actualABSENT\u2192boolean1\u2192ABSENT; restored immediately after each process/phase result and independently read back",
+    "sdk_guards": "All5SDKpins and18immutablecandidate native/guard bytes identical after each native step",
+    "monitor": "Afterprocess scan allowed buildto finish before detectingFetching; acknowledged defect, not corrected/retried under consumedauthority",
+    "live": "No signing/phone/install/model/font/backend/live action"
+  },
+  "held": {
+    "root": "SOURCE/build/held/LINE191/2026-12-08_Q276",
+    "files": 216,
+    "generated": 8,
+    "manifest_sha256": "df9766a60fffce5ba9b7f3e55ec79be3395f3e1f1fcfaf071fd8c278315804d3",
+    "raw_native_receipts": "EVIDENCE_RAW under held; full command/environment receipts/logs remainignored SOURCE/build only; no projectedsource/binaries/app published"
+  },
+  "hosted": "Heldsource UNRUN. Released197requiredgate green; knownseparateGuardian audit red, recordedwithrefusal.",
+  "release": {
+    "SOURCE_and_CI": "clean9a1722b4",
+    "original_index_mapping": "byte-identical before docscommit",
+    "generated": "All8 exact prior baseline payloads restored; nativeintegration/pins candidate remainheld",
+    "other_queue_work": "No laterline dispatched"
+  },
+  "code_size": {
+    "baseline": "9a1722b46b4c3657d73cc2a4d1a30796994cc7ee",
+    "before": {
+      "app": 206013,
+      "developer_preview": 88497,
+      "founder_preview": 52567,
+      "tests": 287218
+    },
+    "after": {
+      "app": 232574,
+      "developer_preview": 113496,
+      "founder_preview": 57909,
+      "tests": 292802
+    },
+    "baseline_configuration_lines": 82
+  },
+  "limitations_and_next_owner": [
+    "Q277/AP047: Shakeel alone chooses keeptryingMac orTranslatewithiPhoneupdatewhenback; no furtherroute/attempt authority.",
+    "No native keyboard/inference/languagequality/globalfit claim; observed20independent+6rootPNGviews only, scrollcrops explicit.",
+    "Android195, phone190, servercatchup and unrelated whole-app Guardian audit fixes remain outside191."
+  ],
+  "publication": "Evidence only; source notpublished; commit filled after public checks"
+}
