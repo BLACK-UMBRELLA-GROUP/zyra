@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-08T05:09:09.002111+00:00",
+  "state": "197OWNER ACTIVE again; no otherSourceedits; Source/indexexclusive for focusedtest-countrepair",
+  "reason": "Finalmetadata fullgate shard2 reports2 Developerpanel setup/resumestale countassertions",
+  "failed_head": "0e0113a1",
+  "failed_job": 147220575372,
+  "scope": "Test-only counts followcurrentbank; no appcode/designchange; no newGO",
+  "budget_start_original": "2026-12-08T04:13:55Z",
+  "full_gate_failed_runs": 1,
+  "queue_appcatchup_status": "WAITING while corrected; serverOPEN"
+}

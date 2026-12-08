@@ -17,6 +17,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/config/zyra_internal_founder_policy.dart';
 import 'package:zyra/data/zyra_journey_stages.dart';
+import 'package:zyra/data/chapter3_categories.dart';
+import 'package:zyra/models/onboarding_question.dart';
 import 'package:zyra/dev/zyra_dev_scenario.dart';
 import 'package:zyra/dev/zyra_compatibility_artwork.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_presentation.dart';
@@ -111,6 +113,15 @@ Map<String, Object?> _session({
     },
   };
 }
+
+int _setupPartnerChoiceCount(String gender) => chapter3Categories
+    .expand((category) => category.questions)
+    .where(
+      (question) =>
+          question.visibleFor(gender == 'male' ? 'female' : 'male') &&
+          question.ch4Status != Ch4Status.none,
+    )
+    .fold<int>(0, (total, question) => total + question.options.length);
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -2050,7 +2061,10 @@ void main() {
       await tap(tester, _key('dev_setup_unfinished'));
       await tap(tester, _key('dev_done'));
       await tap(tester, _key('signup_continue_setup'));
-      expect(find.textContaining('0/320 answered'), findsOneWidget);
+      expect(
+        find.textContaining('0/${_setupPartnerChoiceCount('male')} answered'),
+        findsOneWidget,
+      );
       await tap(tester, _key('signup_preferences_next'));
       final c = tester
           .widget<ZyraSignupPreview>(find.byType(ZyraSignupPreview))
@@ -2091,7 +2105,7 @@ void main() {
   );
 
   testWidgets(
-    'LOCK 34 female setup uses applicable 325 and preserves the choice on resume',
+    'LOCK 34 female setup follows the counterpart bank and preserves the choice on resume',
     (tester) async {
       plan = 'seeker_premium';
       await mount(tester, homeOverride: previewHome());
@@ -2108,11 +2122,17 @@ void main() {
       await tap(tester, _key('signup_verify_later'));
       await tap(tester, _key('signup_verify_now'));
       await tap(tester, _key('signup_finish_setup'));
-      expect(find.textContaining('0/325 answered'), findsOneWidget);
+      expect(
+        find.textContaining('0/${_setupPartnerChoiceCount('female')} answered'),
+        findsOneWidget,
+      );
       await tap(tester, _key('signup_preferences_later'));
       await finishFirstTour(tester);
       await tap(tester, _key('signup_continue_setup'));
-      expect(find.textContaining('0/325 answered'), findsOneWidget);
+      expect(
+        find.textContaining('0/${_setupPartnerChoiceCount('female')} answered'),
+        findsOneWidget,
+      );
       await dispose(tester);
     },
   );

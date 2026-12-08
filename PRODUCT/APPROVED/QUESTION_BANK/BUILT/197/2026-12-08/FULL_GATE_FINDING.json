@@ -1,0 +1,31 @@
+{
+  "run_id": 47990137793,
+  "head_sha": "0e0113a15f1140a78d73e0cdc38eb0a33646eff2",
+  "job_id": 147220575372,
+  "name": "Flutter checks (shard 2)",
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/47990137793/job/147220575372",
+  "conclusion": "failure",
+  "selector_mode": "full",
+  "reported_counts": {
+    "passed": 2742,
+    "skipped": 41,
+    "failed": 2,
+    "scope": "expanded reporter count, not normalized actual-test count"
+  },
+  "failures": [
+    {
+      "test": "LOCK 34 setup resumes the saved step and completion clears the gate",
+      "file": "SOURCE/test/zyra_developer_panel_entry_test.dart:2053",
+      "expected": "0/320 answered",
+      "actual": "no widget with expected text"
+    },
+    {
+      "test": "LOCK 34 female setup uses applicable 325 and preserves the choice on resume",
+      "file": "SOURCE/test/zyra_developer_panel_entry_test.dart:2111",
+      "expected": "0/325 answered",
+      "actual": "no widget with expected text"
+    }
+  ],
+  "assessment": "Two fixed answer-count expectations stale after line197 bank options changed; within brief bank-derived count-following requirement. No product fault established by these failures. Root owns remediation; helper made no source edit or retry.",
+  "observed": "2026-12-08T05:08:37.080841+00:00"
+}
