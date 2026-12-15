@@ -1,0 +1,23 @@
+{
+  "A": "Outgoing history and redacted exact range checks before and after the app push. Redacted staged scope and local site range also checked. No secret findings. Evidence checked on its own range and reported in the daily record.",
+  "B": {
+    "SOURCE": "All 54 files reviewed. The 1,346 matches cover 1,172 amounts, display labels or numbers, 173 existing wording references and one synthetic email fixture. No private documents.",
+    "SITE": "All eight files reviewed. The 46 matches cover 42 amounts or numbers, two existing wording references and two public support links. No private documents.",
+    "verification": "Before and after the source push, all public file hits were classified. No disallowed material. See the daily record for the evidence and shared records."
+  },
+  "C": "No roadmap row completed.",
+  "D": "App version unchanged at 1.0.0+5. No pre-release.",
+  "E": "Neutral handover wording. Approved member copy preserved.",
+  "F": "SOURCE/README.md and SITE/README.md updated in their respective commits.",
+  "scope": {
+    "source": "61305348a4fe5e39fc65f47f893bbc271c97ecdf",
+    "source_paths": 54,
+    "site": "834ca6454fa077aa7f20c30bb183bd0e9889d766",
+    "site_paths": 8,
+    "site_base_ahead": 3,
+    "site_after_ahead": 4,
+    "site_pushed": false,
+    "source_remote_verified": true,
+    "foreign_staged_deletions_preserved": 38
+  }
+}

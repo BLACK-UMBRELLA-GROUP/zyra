@@ -1,0 +1,381 @@
+{
+  "app_base": "bc1da575add2d009d17a9707ce1ff130255c66f8",
+  "app": "61305348a4fe5e39fc65f47f893bbc271c97ecdf",
+  "local_site_base": "b383469cd8c0d80fdc12114bde319ec1886dc5a2",
+  "local_site": "834ca6454fa077aa7f20c30bb183bd0e9889d766",
+  "verification": "Every listed SHA-256 matches the tested files and the named commit in its own repository. File sets equal both commit diffs.",
+  "files": [
+    {
+      "path": "SOURCE/README.md",
+      "sha256": "4786ac9a75bca64cc94f79c2e8f7609fd5c3548c7c360fa9a1b4d171e0fb382a",
+      "bytes": 31991,
+      "purpose": "Entry points, calculation and local test instructions."
+    },
+    {
+      "path": "SOURCE/lib/data/help_content.dart",
+      "sha256": "da940cf6c6fea0bab5c7ddd10372b087cb61e1c753e8700562db0e489dcdd53c",
+      "bytes": 12323,
+      "purpose": "Compose the Help answer from the current plan amounts."
+    },
+    {
+      "path": "SOURCE/lib/data/zyra_membership_catalog.dart",
+      "sha256": "4d93a0de25f5fdd80498e482514fcfeb30b750d55d25d56c177e6b65657f2b61",
+      "bytes": 10390,
+      "purpose": "Single source for GBP pence, totals, discount and range checks."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/ar.json",
+      "sha256": "479f9b8fc6475570049123cccffffde6cff23e33be7d920bca0bdcfe3c106b02",
+      "bytes": 325750,
+      "purpose": "Language ar. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/az.json",
+      "sha256": "add1e56d6adb6257a671f85303a833bddb29c002db49a5464f60aa1209a2da5c",
+      "bytes": 298041,
+      "purpose": "Language az. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/bn.json",
+      "sha256": "358b99948277fdad2f7fa1be55b1a570f5e668d4b5150fdcd4990e647ea49dbf",
+      "bytes": 465735,
+      "purpose": "Language bn. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/bs.json",
+      "sha256": "60805becca3daf64a8f63fb9d48618cd0d279a9d7f9cd505e3367ef4e923421d",
+      "bytes": 286803,
+      "purpose": "Language bs. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/de.json",
+      "sha256": "b6c51038cff313bbf715f185c84feb7b2e57471fefce8beef9a88c68bb508117",
+      "bytes": 293923,
+      "purpose": "Language de. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/en.json",
+      "sha256": "b772bb01812302a4dde3394aac05b11a31a3dfcfbfa96719e032cbad17f85298",
+      "bytes": 270727,
+      "purpose": "Language en. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/es.json",
+      "sha256": "4444d1357863016e2a5ab5876dff3a7073529b07802e5f7333bc128b78854f0a",
+      "bytes": 286444,
+      "purpose": "Language es. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/fa.json",
+      "sha256": "91eda8ebdcd5617eb6397d6961626ebcb9785e3aaa1bc6f9c0076f0afbf01384",
+      "bytes": 359739,
+      "purpose": "Language fa. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/fr.json",
+      "sha256": "c667743c984466fd8531180b9f8ddd1012859a9c465ff06bbfbc5146a70bbf21",
+      "bytes": 300728,
+      "purpose": "Language fr. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/ha.json",
+      "sha256": "f2283cf24f83598d6b66fbe74762912a612d7e5c2e00df1328ae3bfb400b96bf",
+      "bytes": 283812,
+      "purpose": "Language ha. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/hi.json",
+      "sha256": "04203e8b5b4a70e1ad359663721fe69df9423043ec0d7092780480fbf5caa021",
+      "bytes": 462838,
+      "purpose": "Language hi. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/id.json",
+      "sha256": "ff5e890a1dde442213869ff509fe794ad192fa380ed00fa30477170f610b8710",
+      "bytes": 286828,
+      "purpose": "Language id. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/it.json",
+      "sha256": "5d2c4dac1a740a7c7e8e86e8b0abb5ca46e6356e389d5ac6af51b26ab8ab0a48",
+      "bytes": 288923,
+      "purpose": "Language it. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/kk.json",
+      "sha256": "7ee0bfd3400733e23494744b5632dc4808a0788187391d18eaa8566d9189c3c2",
+      "bytes": 380512,
+      "purpose": "Language kk. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/ms.json",
+      "sha256": "595083ac337aa52f5564ad4b7f45e59cc36683cd772345a02923e18a924b62e2",
+      "bytes": 290530,
+      "purpose": "Language ms. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/nl.json",
+      "sha256": "74d7ea0b41d4e25268bcb4fe34dcd325b3965412f8dafefe06db6d2a19451dea",
+      "bytes": 284062,
+      "purpose": "Language nl. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/ps.json",
+      "sha256": "90efbbd51bcd4ef13daee21b300b8bf7b85598ef5857c751fd85818d38bb9b09",
+      "bytes": 349186,
+      "purpose": "Language ps. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/ru.json",
+      "sha256": "e0ac9b1513bb7760c8b710611358a1152f1f419a533ac4534ce5327101abfaf9",
+      "bytes": 382645,
+      "purpose": "Language ru. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/so.json",
+      "sha256": "66672148ec83a51f090aa22b9d809562f69c5806efbaed0f973aa8fa0bbb8f56",
+      "bytes": 297450,
+      "purpose": "Language so. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/sq.json",
+      "sha256": "bb76a8877ace332092637320cb9a7bb538b08d3d466043787a06bc0c1b1a13cc",
+      "bytes": 293677,
+      "purpose": "Language sq. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/sw.json",
+      "sha256": "aed92aa8f1c2bc509949709ce52aaf84d682a82547b47b8d032a4340434f0beb",
+      "bytes": 279840,
+      "purpose": "Language sw. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/tr.json",
+      "sha256": "3de22ede20182d0bd0b20b97ccc060beb048b73eae579388aafad21db84da76e",
+      "bytes": 287736,
+      "purpose": "Language tr. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/ur.json",
+      "sha256": "30739dff80fa6a6b00ca07cc18488762b358d6f578805fbafed9dcaf6ccaa6a9",
+      "bytes": 367699,
+      "purpose": "Language ur. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/l10n/uz.json",
+      "sha256": "b5e91b933cf4dcc17e14b890f76faa6a13ee948dea007fdaa2d916f759a3afa6",
+      "bytes": 293239,
+      "purpose": "Language uz. Family, Help, sample emails and Haptics, including obsolete copy removal."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_email_templates.dart",
+      "sha256": "b59577e5c95f023a665acab242f8de5aa0d83c4eb57657b0dfabf05aa02aab04",
+      "bytes": 7335,
+      "purpose": "Provide the read-only preview email list and catalogue access."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_email_templates_data.dart",
+      "sha256": "cc3548bd1e48b76f94563b62dacb08fdc742f1c0d18a9d0a18b5123cb2cd8f19",
+      "bytes": 10338,
+      "purpose": "Three sample Seeker subscription, trial and renewal amounts."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_fixed_number_copy.dart",
+      "sha256": "1138723d50d470c01c52827f49bcf9344f12408d4a8fd07f1aec962b432b3841",
+      "bytes": 425814,
+      "purpose": "Maintain translated number spans and digests, including the changed Help answer."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_membership_preview.dart",
+      "sha256": "f296ce7e5e88a8697482412c87c68bcb0a764f39defe7a047a86c9258ebcddbf",
+      "bytes": 15241,
+      "purpose": "Share existing Membership card styling and include Family page."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_concept_shell.dart",
+      "sha256": "df131f92ba86e8ca4cbbb57a0b352b1494400b5a3bec583b8f91223cc12927c0",
+      "bytes": 571625,
+      "purpose": "Membership entry and guarded Family route and notice."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_one_journey_guardian_family_sheet.dart",
+      "sha256": "6dea81daf78ff2b29a647147275845ed8c6bb57172aac288ec9c2a8cc961021a",
+      "bytes": 20301,
+      "purpose": "Stop a full invitation flow before quoting an eleventh place."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_planned_copy_keys.dart",
+      "sha256": "c25ad29c8cdf04688b441e172f43098d2b4b5fe17ce9bbe9de3d618affdae8fd",
+      "bytes": 239670,
+      "purpose": "Keep controlled lookup names in sync with all language files."
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_profile_small_pages_preview.dart",
+      "sha256": "06f538a2676d97feacd8288b1e0085f5ad59cb683cfe7c66ff460203483ced17",
+      "bytes": 22624,
+      "purpose": "Read the current Guardian One amount in both plain and translated lines."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_haptics_setting.dart",
+      "sha256": "9da3eb29b075dcf857fdd07a48c0fb8e0121f19e200b5d51b655bfe9855a13c4",
+      "bytes": 11407,
+      "purpose": "Share the directional track, thumb and tick style. Label the Haptics slider."
+    },
+    {
+      "path": "SOURCE/lib/widgets/zyra_membership_choices.dart",
+      "sha256": "799ff94c8e2e78a72d0fdb9e068bee24aedb2a37c07caa1d13201080411ab5a2",
+      "bytes": 52874,
+      "purpose": "Disable both add controls at ten combined places."
+    },
+    {
+      "path": "SOURCE/test/basic_joining_payment_history_test.dart",
+      "sha256": "e731e3512ed64eb81158e302efc91d94e11ef77f07d907dae43570c3fbe7a49c",
+      "bytes": 5657,
+      "purpose": "Basic history and role prices"
+    },
+    {
+      "path": "SOURCE/test/family_membership_pricing_test.dart",
+      "sha256": "d572089ab7e34868a4f516b5dd6435b9e450ada99d01fdf063f8f017bfea4a61",
+      "bytes": 3640,
+      "purpose": "All splits, limits, rounding, introductory values, Help and sample emails"
+    },
+    {
+      "path": "SOURCE/test/guardian_card_family_sheet_test.dart",
+      "sha256": "6f27c39e66b4015510a0758f385db941bafdf0bcd063f8b48a01016bf2513f36",
+      "bytes": 13808,
+      "purpose": "Guardian Family transitions, figures and upper limit"
+    },
+    {
+      "path": "SOURCE/test/line146_q241_disclosure_test.dart",
+      "sha256": "c8bf795f9f8ce718577cfcd937e42092e14327a24039b9a9df71b92cb2d0fa22",
+      "bytes": 9093,
+      "purpose": "Disclosure amounts"
+    },
+    {
+      "path": "SOURCE/test/membership_management_screen_test.dart",
+      "sha256": "005c0b8381e726e3ad62ac1bca427cfcf2306f20b1836ae0fa00db200bc4bd36",
+      "bytes": 31624,
+      "purpose": "Management amount"
+    },
+    {
+      "path": "SOURCE/test/membership_wallet_visual_test.dart",
+      "sha256": "0297d813c9fec2c410ef28f17c7720e57327240072571975345cef4397be4546",
+      "bytes": 39179,
+      "purpose": "Wallet details"
+    },
+    {
+      "path": "SOURCE/test/paid_only_membership_catalog_test.dart",
+      "sha256": "082c77fd55a7ee49c1c3ce84e6a180fff59e3963c95652494aa287481c50d1e9",
+      "bytes": 13238,
+      "purpose": "Catalogue values and access guard"
+    },
+    {
+      "path": "SOURCE/test/purchase_wording_preview_test.dart",
+      "sha256": "2058b67a4dd27c6b8e5024f57a9b4f9e2d7a36becf90ed61ceeb31da6af226a9",
+      "bytes": 10925,
+      "purpose": "Exact purchases and disclosures"
+    },
+    {
+      "path": "SOURCE/test/signup_membership_choice_test.dart",
+      "sha256": "a8dfcab55ecc2c3234feedeaf6886249cb010e9145589d6a9b8ad27f9b7db6e6",
+      "bytes": 32215,
+      "purpose": "Choice and onboarding amounts"
+    },
+    {
+      "path": "SOURCE/test/visual/line131_before_pay_capture_test.dart",
+      "sha256": "462abb861c57b9d1aa84494a21538c414351f5a09baf1e98fbc18b27e88c09b0",
+      "bytes": 7571,
+      "purpose": "Before-payment figure and small print"
+    },
+    {
+      "path": "SOURCE/test/visual/line136_membership_capture_test.dart",
+      "sha256": "e76982077273feec3a355dec67d52799b64152aa74a63bca0a3e1ba27f4dbf43",
+      "bytes": 9457,
+      "purpose": "Family navigation, back navigation and stale callbacks"
+    },
+    {
+      "path": "SOURCE/test/visual/line142_offers_preview_test.dart",
+      "sha256": "e7104789ee40bb0dd27481b7b166eb1377442d5fdaf2d554b00855e4480db4d4",
+      "bytes": 15262,
+      "purpose": "Both retention and holiday amounts in the existing flows"
+    },
+    {
+      "path": "SOURCE/test/visual/lock19_guardian_card_capture_test.dart",
+      "sha256": "24e6be4ae3e3bcb08f8681c6d708a54a31b3d81f52839ad101c449ad2367dca2",
+      "bytes": 17988,
+      "purpose": "Guardian quote price differences"
+    },
+    {
+      "path": "SOURCE/test/visual/signup_family_intro_visual_test.dart",
+      "sha256": "17782ccec679553cdbc3dc50a9ab4dff608b5edca09eebafa6c892ec82416ac7",
+      "bytes": 5795,
+      "purpose": "Preserved introduction against the new monthly price"
+    },
+    {
+      "path": "SOURCE/test/zyra_membership_choices_test.dart",
+      "sha256": "ba3c06cdfd34ae69647d4cfd13abe5198f1d5d68575ce24f9fb0174f3c987b2c",
+      "bytes": 31822,
+      "purpose": "Shared stepper and automatic prices"
+    },
+    {
+      "path": "SOURCE/lib/dev/zyra_family_pricing_preview.dart",
+      "sha256": "71c0d15aa1be6bb79c55e199e8dc716b59b0563998c28636cb181c99ac48018b",
+      "bytes": 11901,
+      "purpose": "Page state, two sliders, itemised amounts, examples and disabled or preview action."
+    },
+    {
+      "path": "SOURCE/test/visual/line192_pricing_test.dart",
+      "sha256": "16aef7452de99ea5ffea5d73be21bdbb087f5c81abefd01eea291c7e5f2b715e",
+      "bytes": 14259,
+      "purpose": "Actual Profile route, estimates, drag, semantics, right-to-left paint, word wrapping and evidence"
+    },
+    {
+      "path": "SITE/README.md",
+      "sha256": "001ea21efb359a18ef01d44f82836f94dd698927ccef0367b865b12017258d5a",
+      "bytes": 5027,
+      "purpose": "Entry points, calculation and local test instructions."
+    },
+    {
+      "path": "SITE/scripts/verify-audience.mjs",
+      "sha256": "bb1e8cf5146f4ed2eafcf636b2951eadd5f6ac21d66e2c53c8048491fab8cff8",
+      "bytes": 14017,
+      "purpose": "Maintain browser assertions for the comparison, trials, no-script and cap. No browser run claimed."
+    },
+    {
+      "path": "SITE/scripts/verify-memberships.mjs",
+      "sha256": "f84de13e575a7880721e2cf5fe7353e34d14c61e6bf51a8186aeebc6cb57817e",
+      "bytes": 7502,
+      "purpose": "Independently calculate permitted estimates and assert invalid counts and app parity."
+    },
+    {
+      "path": "SITE/scripts/verify-routes.mjs",
+      "sha256": "19cfc7b1a12074219dbb62ca2975d8c936973aa0efd9744319cb82b2131ebb6b",
+      "bytes": 4949,
+      "purpose": "Check built membership cards, FAQ, static calculator, routes and closed handler."
+    },
+    {
+      "path": "SITE/src/components/Memberships.astro",
+      "sha256": "5666ae999a51e5ab68c0f5ee0ad3455baa719d7ba59c43c2908fa06cee379cb5",
+      "bytes": 10697,
+      "purpose": "Render the current plan rows, trials and family calculator."
+    },
+    {
+      "path": "SITE/src/data/memberships.mjs",
+      "sha256": "39faa5d3d8aef5368b11883457ab55b8f5975cee8191ec196094aebf8e1ad6e2",
+      "bytes": 2792,
+      "purpose": "Local display catalogue, plan allowances, ten-place limit and half-up rounding."
+    },
+    {
+      "path": "SITE/src/pages/index.astro",
+      "sha256": "3d63a1fb85913b1f9ceaf30d75996d05798155128e828a51f759b30de646201b",
+      "bytes": 22039,
+      "purpose": "Keep FAQ in sync with plan and trial amounts."
+    },
+    {
+      "path": "SITE/src/scripts/memberships.ts",
+      "sha256": "f2ce4ee0dccf438742149b2cbf7a23dae1589e0ae036467eb06ccaa38b0b43ce",
+      "bytes": 4139,
+      "purpose": "Enforce the combined count and update both add buttons, discount and totals."
+    }
+  ]
+}

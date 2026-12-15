@@ -1,0 +1,316 @@
+{
+  "conclusion": "success",
+  "createdAt": "2026-12-15T17:44:41Z",
+  "databaseId": 49606196394,
+  "headSha": "61305348a4fe5e39fc65f47f893bbc271c97ecdf",
+  "status": "completed",
+  "updatedAt": "2026-12-15T18:03:44Z",
+  "url": "https://github.com/BLACK-UMBRELLA-GROUP/zyra/actions/runs/49606196394",
+  "required": [
+    {
+      "name": "Select Flutter tests",
+      "job_id": 152762694122,
+      "result": "success",
+      "required": true,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:45:28Z",
+      "language_suites": [],
+      "scope": [
+        "Changes include a non-Dart input that tests may read."
+      ]
+    },
+    {
+      "name": "Flutter checks (shard 0)",
+      "job_id": 152763268189,
+      "result": "success",
+      "required": true,
+      "start": "2026-12-15T17:50:47Z",
+      "end": "2026-12-15T18:02:53Z",
+      "reporter": "08:39 +2764 ~70: All tests passed!",
+      "language_suites": [],
+      "clean_analysis": true,
+      "passed": 2764,
+      "skipped": 70,
+      "failed": 0,
+      "assigned_file_count": 233,
+      "selected_examples": [
+        "test/visual/line131_before_pay_capture_test.dart",
+        "test/visual/line192_pricing_test.dart"
+      ]
+    },
+    {
+      "name": "Flutter checks (shard 2)",
+      "job_id": 152763268212,
+      "result": "success",
+      "required": true,
+      "start": "2026-12-15T17:45:30Z",
+      "end": "2026-12-15T18:00:10Z",
+      "reporter": "11:23 +2607 ~41: All tests passed!",
+      "language_suites": [],
+      "clean_analysis": true,
+      "passed": 2607,
+      "skipped": 41,
+      "failed": 0,
+      "assigned_file_count": 232,
+      "selected_examples": [
+        "test/family_membership_pricing_test.dart",
+        "test/guardian_card_family_sheet_test.dart",
+        "test/visual/line136_membership_capture_test.dart",
+        "test/visual/line142_offers_preview_test.dart"
+      ]
+    },
+    {
+      "name": "Flutter checks (shard 1)",
+      "job_id": 152763268290,
+      "result": "success",
+      "required": true,
+      "start": "2026-12-15T17:51:24Z",
+      "end": "2026-12-15T18:03:43Z",
+      "reporter": "08:54 +3828 ~140: All tests passed!",
+      "language_suites": [
+        "zyra_language_catalog_test.dart",
+        "zyra_language_source_scan_test.dart"
+      ],
+      "clean_analysis": true,
+      "passed": 3828,
+      "skipped": 140,
+      "failed": 0,
+      "assigned_file_count": 232,
+      "selected_examples": [
+        "test/zyra_language_catalog_test.dart",
+        "test/zyra_language_source_scan_test.dart"
+      ]
+    }
+  ],
+  "ordinary_flutter_tests": {
+    "passed": 9199,
+    "skipped": 251,
+    "failed": 0
+  },
+  "advisory": [
+    {
+      "name": "Full text audit (normal-430-5)",
+      "job_id": 152762694799,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:51:51Z"
+    },
+    {
+      "name": "Full text audit (normal-430-2)",
+      "job_id": 152762695262,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:53:34Z"
+    },
+    {
+      "name": "Full text audit (large-430-4)",
+      "job_id": 152762695345,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:45Z",
+      "end": "2026-12-15T17:58:55Z"
+    },
+    {
+      "name": "Full text audit (normal-375-4)",
+      "job_id": 152762695370,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:45Z",
+      "end": "2026-12-15T17:54:54Z"
+    },
+    {
+      "name": "Full text audit (large-430-2)",
+      "job_id": 152762695383,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:55:49Z"
+    },
+    {
+      "name": "Full text audit (normal-430-3)",
+      "job_id": 152762695395,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:52:03Z"
+    },
+    {
+      "name": "Full text audit (large-430-1)",
+      "job_id": 152762695420,
+      "result": "failure",
+      "required": false,
+      "start": "2026-12-15T17:44:45Z",
+      "end": "2026-12-15T17:54:20Z",
+      "failed_steps": [
+        "Run this audit setting and shard"
+      ],
+      "reporter": "06:00 +78 -2: Some tests failed.",
+      "language_suites": [],
+      "exceptions": [
+        "04:30 +57 -1: Compatibility Additional Guardian View must be current and attempt scoped [E]",
+        "04:36 +57 -2: Compatibility Reader CTA expires on plan, role, account and linked Seeker changes [E]"
+      ],
+      "matches_guardian_bookmark": true,
+      "bookmark_occurrences": 2,
+      "contrast_exception_count": 0,
+      "reason": "Guardian compatibility fixtures in _AuditScrollBookmark.resolve, SOURCE/test/visual/baseline_capture_support.dart:176. Expected ZyraOneJourneyInsidePage and found ZyraFloatingSurface."
+    },
+    {
+      "name": "Full text audit (large-375-4)",
+      "job_id": 152762695442,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T18:01:30Z"
+    },
+    {
+      "name": "Full text audit (large-375-2)",
+      "job_id": 152762695451,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:58:24Z"
+    },
+    {
+      "name": "Full text audit (large-375-3)",
+      "job_id": 152762695458,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:53:28Z"
+    },
+    {
+      "name": "Full text audit (normal-375-1)",
+      "job_id": 152762695465,
+      "result": "failure",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:52:02Z",
+      "failed_steps": [
+        "Run this audit setting and shard"
+      ],
+      "reporter": "04:27 +78 -2: Some tests failed.",
+      "language_suites": [],
+      "exceptions": [
+        "03:16 +57 -1: Compatibility Additional Guardian View must be current and attempt scoped [E]",
+        "03:23 +57 -2: Compatibility Reader CTA expires on plan, role, account and linked Seeker changes [E]"
+      ],
+      "matches_guardian_bookmark": true,
+      "bookmark_occurrences": 2,
+      "contrast_exception_count": 0,
+      "reason": "Guardian compatibility fixtures in _AuditScrollBookmark.resolve, SOURCE/test/visual/baseline_capture_support.dart:176. Expected ZyraOneJourneyInsidePage and found ZyraFloatingSurface."
+    },
+    {
+      "name": "Full text audit (normal-430-1)",
+      "job_id": 152762695476,
+      "result": "failure",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:51:21Z",
+      "failed_steps": [
+        "Run this audit setting and shard"
+      ],
+      "reporter": "03:38 +79 -1: Some tests failed.",
+      "language_suites": [],
+      "exceptions": [
+        "02:39 +57 -1: Compatibility Additional Guardian View must be current and attempt scoped [E]"
+      ],
+      "matches_guardian_bookmark": true,
+      "bookmark_occurrences": 1,
+      "contrast_exception_count": 0,
+      "reason": "Guardian compatibility fixtures in _AuditScrollBookmark.resolve, SOURCE/test/visual/baseline_capture_support.dart:176. Expected ZyraOneJourneyInsidePage and found ZyraFloatingSurface."
+    },
+    {
+      "name": "Full text audit (normal-375-2)",
+      "job_id": 152762695480,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:54:10Z"
+    },
+    {
+      "name": "Full text audit (normal-375-5)",
+      "job_id": 152762695513,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:50:45Z"
+    },
+    {
+      "name": "Full text audit (large-430-3)",
+      "job_id": 152762695542,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:53:51Z"
+    },
+    {
+      "name": "Full text audit (large-375-1)",
+      "job_id": 152762695554,
+      "result": "failure",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:59:09Z",
+      "failed_steps": [
+        "Run this audit setting and shard"
+      ],
+      "reporter": "11:12 +128 -2: Some tests failed.",
+      "language_suites": [],
+      "exceptions": [
+        "05:37 +57 -1: Compatibility Additional Guardian View must be current and attempt scoped [E]",
+        "05:47 +57 -2: Compatibility Reader CTA expires on plan, role, account and linked Seeker changes [E]"
+      ],
+      "matches_guardian_bookmark": true,
+      "bookmark_occurrences": 2,
+      "contrast_exception_count": 0,
+      "reason": "Guardian compatibility fixtures in _AuditScrollBookmark.resolve, SOURCE/test/visual/baseline_capture_support.dart:176. Expected ZyraOneJourneyInsidePage and found ZyraFloatingSurface."
+    },
+    {
+      "name": "Full text audit (normal-375-3)",
+      "job_id": 152762695557,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:44Z",
+      "end": "2026-12-15T17:56:26Z"
+    },
+    {
+      "name": "Full text audit (large-430-5)",
+      "job_id": 152762695707,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:46:30Z",
+      "end": "2026-12-15T17:53:39Z"
+    },
+    {
+      "name": "Full text audit (normal-430-4)",
+      "job_id": 152762695889,
+      "result": "success",
+      "required": false,
+      "start": "2026-12-15T17:44:45Z",
+      "end": "2026-12-15T17:55:19Z"
+    }
+  ],
+  "strict_union": [
+    {
+      "name": "Full text audit (strict union proof)",
+      "job_id": 152775312641,
+      "result": "failure",
+      "required": false,
+      "start": "2026-12-15T18:01:32Z",
+      "end": "2026-12-15T18:03:17Z",
+      "failed_steps": [
+        "Prove all four complete corpus unions"
+      ],
+      "language_suites": [],
+      "union_errors": [
+        "##[error]Process completed with exit code 1."
+      ],
+      "reason": "Hosted job did not succeed: normal-375-1"
+    }
+  ],
+  "conclusion_rule": "Required selection and Flutter jobs determine the gate. Inspect individual advisory step outcomes under DOC-ZYRA-0516. A successful workflow alone does not prove complete text coverage.",
+  "shard_method": "Full mode selected. Reconstructed assignments with .github/scripts/zyra_test_shard.py for the same tree. Parallel reporter lines need not print every filename. Named suites below are assignments.",
+  "advisory_finding": "15 of 19 passed. Four stopped at the existing Guardian compatibility fixture. The union did not prove complete coverage. The exceptions identify a tool failure, with no measured low-contrast text in these exceptions. No whole-app style sign-off."
+}

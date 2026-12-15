@@ -1,0 +1,566 @@
+{
+  "source": "61305348a4fe5e39fc65f47f893bbc271c97ecdf",
+  "display": "Logical 430 × 932 or 375 × 667. Three output pixels per logical point. Region en_GB, sample Seeker One, Profile tab, reduced motion.",
+  "comparison": "Left side is the supplied master. Right side is the actual preview. Full frames are at original size.",
+  "screens": [
+    {
+      "path": "UI/screens/fit_375_large_ar.png",
+      "sha256": "f0a1853a2a9669aa1f13b3d6d1e031484918a254d765c6e75caceb662422a5df",
+      "bytes": 313637,
+      "pixels": [
+        1125,
+        2001
+      ],
+      "written": "2026-12-15T17:43:58.061266+00:00",
+      "locale": "ar",
+      "text_scale": "23/17",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_375_large_ar_end.png",
+      "sha256": "6496416092fd0c5aa5a6f28e3614954efb37a7d1fae92c734e3dc4ca2a46e779",
+      "bytes": 326220,
+      "pixels": [
+        1125,
+        2001
+      ],
+      "written": "2026-12-15T17:43:58.207428+00:00",
+      "locale": "ar",
+      "text_scale": "23/17",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_375_large_en.png",
+      "sha256": "4b117f798e164f6d310bca7e423d8cd0469a7046be9f3a5cb9631ffbc2482340",
+      "bytes": 329574,
+      "pixels": [
+        1125,
+        2001
+      ],
+      "written": "2026-12-15T17:43:57.572672+00:00",
+      "locale": "en",
+      "text_scale": "23/17",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_375_large_en_end.png",
+      "sha256": "12b229d67b8944623ae200e8f7aba7e9879ceba752c593064dc531fa7ac26e23",
+      "bytes": 368370,
+      "pixels": [
+        1125,
+        2001
+      ],
+      "written": "2026-12-15T17:43:57.879223+00:00",
+      "locale": "en",
+      "text_scale": "23/17",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_375_large_ur.png",
+      "sha256": "613ef0cc468b40f87d9ea5859698a9203e02e9c0fdcd7efa75c84502bac99095",
+      "bytes": 310945,
+      "pixels": [
+        1125,
+        2001
+      ],
+      "written": "2026-12-15T17:43:58.387833+00:00",
+      "locale": "ur",
+      "text_scale": "23/17",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_375_large_ur_end.png",
+      "sha256": "4782613622b0c9d6ad2ed57c6e80c8931f05fe0fccfa9048e715ac5fc07235eb",
+      "bytes": 327652,
+      "pixels": [
+        1125,
+        2001
+      ],
+      "written": "2026-12-15T17:43:58.538577+00:00",
+      "locale": "ur",
+      "text_scale": "23/17",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_375_normal_ar.png",
+      "sha256": "3ea221ea82262ba2367f7d642987ae693ddba564f8331c0c00074e26d00742ee",
+      "bytes": 292286,
+      "pixels": [
+        1125,
+        2001
+      ],
+      "written": "2026-12-15T17:43:56.359829+00:00",
+      "locale": "ar",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_375_normal_ar_end.png",
+      "sha256": "4b580d2ec76f6a56930d36b1a87bc6882176cec7397827e18d083408c2cdbcb6",
+      "bytes": 296369,
+      "pixels": [
+        1125,
+        2001
+      ],
+      "written": "2026-12-15T17:43:56.504667+00:00",
+      "locale": "ar",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_375_normal_en.png",
+      "sha256": "8aff67671d8f35c83b9c832ca0995a80e210970e806a14dc2adaa5877f8a1b6b",
+      "bytes": 314875,
+      "pixels": [
+        1125,
+        2001
+      ],
+      "written": "2026-12-15T17:43:56.034348+00:00",
+      "locale": "en",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_375_normal_en_end.png",
+      "sha256": "fa62d461029e93d8079a333e2a05ba50236ea142d13a9a0578186fa09e795700",
+      "bytes": 329320,
+      "pixels": [
+        1125,
+        2001
+      ],
+      "written": "2026-12-15T17:43:56.172068+00:00",
+      "locale": "en",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_430_large_ar.png",
+      "sha256": "c9be9892b710b97bd7fe56db13699d4e5d03e865862f3f6438efe1b97085b3f8",
+      "bytes": 407198,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:44:00.841953+00:00",
+      "locale": "ar",
+      "text_scale": "23/17",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_430_large_ar_end.png",
+      "sha256": "6790b9c76262d69935733bb5799abd1187709b46f4ba5d929ad42a9fd3c3c2f9",
+      "bytes": 404838,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:44:01.039275+00:00",
+      "locale": "ar",
+      "text_scale": "23/17",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_430_large_en.png",
+      "sha256": "617836e1040c1326bf33f2c094e8b5da2f97daa16a39dd4acc1ea6e277ceab9a",
+      "bytes": 417886,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:44:00.405333+00:00",
+      "locale": "en",
+      "text_scale": "23/17",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_430_large_en_end.png",
+      "sha256": "57896b52d709cdd3cd0c3b715bf7476752ff8916954ef3b0b63d22c0f303e807",
+      "bytes": 435541,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:44:00.620139+00:00",
+      "locale": "en",
+      "text_scale": "23/17",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_430_normal_ar.png",
+      "sha256": "39c747ccac26f94d978a6b3c0af983abdbd6d12f245b7eff02698054a056a8ae",
+      "bytes": 380480,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:59.563187+00:00",
+      "locale": "ar",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/fit_430_normal_en.png",
+      "sha256": "e2ebb385c23d3c8e455e467d0f07f5811de33950419fbb8f8c2938bef60c99e1",
+      "bytes": 418246,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:59.348545+00:00",
+      "locale": "en",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/haptics_ar.png",
+      "sha256": "7c7f2351038e7439a707d8baf1b77fbd5599494e2bb96b532d9c1a46952b2493",
+      "bytes": 321441,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:53.670383+00:00",
+      "locale": "ar",
+      "text_scale": "1",
+      "route": [
+        "settings"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/one_guardian.png",
+      "sha256": "b6038ae3cee53a715f5ed65afea4519e6760a0d800b1fdf7a964fb1023b099e7",
+      "bytes": 411563,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:51.105946+00:00",
+      "locale": "en",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/pr01.png",
+      "sha256": "5bf753c245682b9d28d6193a7c5ac83732d5edadaec8ed2d6f0d02c26d5d1275",
+      "bytes": 407768,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:42.449719+00:00",
+      "locale": "en",
+      "text_scale": "1",
+      "route": [
+        "membership"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/pr02.png",
+      "sha256": "1c1517447c382e9bcc73b2b320d5622edec68a19447e1378c6e19aaba6ebe5eb",
+      "bytes": 411996,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:44.214685+00:00",
+      "locale": "en",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/pr03.png",
+      "sha256": "38c47514ed6f506192ff967e92b21427955fc2bd90a68b45e1bd1a1613ddae39",
+      "bytes": 421367,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:46.046721+00:00",
+      "locale": "en",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/pr04.png",
+      "sha256": "a9562a5cfeed97ca044d7011b04d6822b58953d8f3989190d17aa54176997b8b",
+      "bytes": 420053,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:47.733031+00:00",
+      "locale": "en",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/pr05.png",
+      "sha256": "55a577af18f6dd6fe44ce61a000fc40b9b8442c028277e5c080922a987948c77",
+      "bytes": 419829,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:49.437907+00:00",
+      "locale": "en",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/pr06.png",
+      "sha256": "df53abaa13c7eb5f952ae25cc412a6ba73482d3cfe2c41136ae9690893f762b2",
+      "bytes": 376531,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:51.787245+00:00",
+      "locale": "ar",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/rtl_fa.png",
+      "sha256": "b7992cc4eeb01630c995f5da1f4a7cb1fbe49ac123f6e325a933920f9c6ea562",
+      "bytes": 380869,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:54.898374+00:00",
+      "locale": "fa",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/rtl_ps.png",
+      "sha256": "5a7d8d02a7b1f9110fe341d729435382a127a1dc399ace38ea920c042b320148",
+      "bytes": 390816,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:55.512300+00:00",
+      "locale": "ps",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    },
+    {
+      "path": "UI/screens/rtl_ur.png",
+      "sha256": "d9fb2420a01567dcb758eb5e1f0b64b75d7540b0580a109517fa678f431ee0b3",
+      "bytes": 377419,
+      "pixels": [
+        1290,
+        2796
+      ],
+      "written": "2026-12-15T17:43:54.192783+00:00",
+      "locale": "ur",
+      "text_scale": "1",
+      "route": [
+        "membership",
+        "family_pricing"
+      ],
+      "tab": 4,
+      "sample_role": "Seeker"
+    }
+  ],
+  "comparisons": [
+    {
+      "path": "UI/comparisons/pr01_master_left_preview_right.png",
+      "sha256": "9e174c657e5a8e132c6e7496ed13754585f60683360df8d6fb04632bfb98db00",
+      "bytes": 846768,
+      "pixels": [
+        2580,
+        2796
+      ],
+      "written": "2026-12-15T17:43:43.949900+00:00",
+      "left": "pr01_membership__seeker_one.png",
+      "right": "UI/screens/pr01.png"
+    },
+    {
+      "path": "UI/comparisons/pr02_master_left_preview_right.png",
+      "sha256": "d5e0165063827b3013bf0cba3dabd0f0f02ac96cb1e4b5a38514fb460e621dbf",
+      "bytes": 860360,
+      "pixels": [
+        2580,
+        2796
+      ],
+      "written": "2026-12-15T17:43:45.764116+00:00",
+      "left": "pr02_family__one_seeker_one_guardian.png",
+      "right": "UI/screens/pr02.png"
+    },
+    {
+      "path": "UI/comparisons/pr03_master_left_preview_right.png",
+      "sha256": "64964d47c9b126f3f2488519a3ece58e6274602ba881ad9ceb14b6924627feab",
+      "bytes": 877055,
+      "pixels": [
+        2580,
+        2796
+      ],
+      "written": "2026-12-15T17:43:47.487028+00:00",
+      "left": "pr03_family__two_seekers_three_guardians.png",
+      "right": "UI/screens/pr03.png"
+    },
+    {
+      "path": "UI/comparisons/pr04_master_left_preview_right.png",
+      "sha256": "6f80f82af441b88364b6da0a630e42a988ca21b6c2c5f18f58a2257e95200111",
+      "bytes": 872395,
+      "pixels": [
+        2580,
+        2796
+      ],
+      "written": "2026-12-15T17:43:49.204274+00:00",
+      "left": "pr04_family__ten_places.png",
+      "right": "UI/screens/pr04.png"
+    },
+    {
+      "path": "UI/comparisons/pr05_master_left_preview_right.png",
+      "sha256": "b1266ff43f5b5378349d4da165dbfffe94a2493dc4c4801ebd28c28c6829a965",
+      "bytes": 877376,
+      "pixels": [
+        2580,
+        2796
+      ],
+      "written": "2026-12-15T17:43:50.883462+00:00",
+      "left": "pr05_family__no_places.png",
+      "right": "UI/screens/pr05.png"
+    },
+    {
+      "path": "UI/comparisons/pr06_master_left_preview_right.png",
+      "sha256": "73258ef4c3c5c33f85704cf632d86ecef8ed46e5b4ce43990703916314dc8d94",
+      "bytes": 788866,
+      "pixels": [
+        2580,
+        2796
+      ],
+      "written": "2026-12-15T17:43:53.222894+00:00",
+      "left": "pr06_family__arabic_rtl.png",
+      "right": "UI/screens/pr06.png"
+    }
+  ],
+  "exclusion": "An obsolete 430 normal English end frame from an earlier iteration was excluded. The final capture had no additional scroll position."
+}

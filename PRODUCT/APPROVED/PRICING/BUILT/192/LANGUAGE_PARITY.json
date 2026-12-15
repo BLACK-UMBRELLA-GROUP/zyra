@@ -1,0 +1,138 @@
+{
+  "line": 192,
+  "time_utc": "2026-12-15T17:37:15.177Z",
+  "reference": "ZYRA_PROTOTYPE_2026-12-06_V540.html",
+  "reference_sha256": "c43ecb321030ca6f5d232f46a44d1dafd4fe265a96d0b8d07d24b352776a5cf4",
+  "from": "English TRK and 23 matching TRL arrays. Chinese awaits line 201.",
+  "method": "Fresh read of source and JSON, parsed independently of generation. Compared with release bc1da575 and rechecked each UTF-16 Help number span and translation digest.",
+  "checked": {
+    "keys_per_file": 3618,
+    "exact_family_matches": 432,
+    "exact_family_trk_zero_based": [
+      2828,
+      2845
+    ],
+    "exact_email_matches": 72,
+    "email_trk_zero_based": [
+      12,
+      382,
+      1145
+    ],
+    "exact_help_matches": 24,
+    "help_trk_zero_based": 2760,
+    "help_spans": 120,
+    "controlled_additions_per_language": 23,
+    "controlled_removals_per_language": 2,
+    "retained_single_product_names": [
+      "ZYRA Family",
+      "Guardian One",
+      "Seeker One"
+    ],
+    "haptic_strength": "V540 accessibility label in English. Localized using existing Haptics terminology. Arabic and Urdu await native review before launch.",
+    "retired_toast_absent": true,
+    "stale_plan_values_absent": true,
+    "nonempty_same_keys_and_slots": true,
+    "sorted_string_ids_sha256": "834388309e5ab0e398ff51931c3848e7866776b0fc5bfc7b62991337f20db4f2"
+  },
+  "fixed_numbers_sha256": "1138723d50d470c01c52827f49bcf9344f12408d4a8fd07f1aec962b432b3841",
+  "assets": {
+    "ar": {
+      "sha256": "479f9b8fc6475570049123cccffffde6cff23e33be7d920bca0bdcfe3c106b02",
+      "family_18_sha256": "c6e751acd545079f86582fc55306f24e0719c6843aacbf1b252f08c928175df1"
+    },
+    "az": {
+      "sha256": "add1e56d6adb6257a671f85303a833bddb29c002db49a5464f60aa1209a2da5c",
+      "family_18_sha256": "b49fcf3e437b47c8bc32a62ce03bc3a7be45e71b06010ba2849555ab7daa4411"
+    },
+    "bn": {
+      "sha256": "358b99948277fdad2f7fa1be55b1a570f5e668d4b5150fdcd4990e647ea49dbf",
+      "family_18_sha256": "1d4d819f9e19a2b30d2fbb02efe664a58a6c13fa4edbbd6c3371f1138707b13d"
+    },
+    "bs": {
+      "sha256": "60805becca3daf64a8f63fb9d48618cd0d279a9d7f9cd505e3367ef4e923421d",
+      "family_18_sha256": "ddf8235a84a0310007ee8a01e7cba1f10d6123628f8d6c5394841ef79aac73dc"
+    },
+    "de": {
+      "sha256": "b6c51038cff313bbf715f185c84feb7b2e57471fefce8beef9a88c68bb508117",
+      "family_18_sha256": "07f8c5b2b537c779966a4b4f28791d64b5ee9a3d4812ddd7302201d368aaeb25"
+    },
+    "en": {
+      "sha256": "b772bb01812302a4dde3394aac05b11a31a3dfcfbfa96719e032cbad17f85298",
+      "family_18_sha256": "aa9d612bc1cb0c5f123273a0e673e28d7c555e10bb9a6fdef639d7f824d4e736"
+    },
+    "es": {
+      "sha256": "4444d1357863016e2a5ab5876dff3a7073529b07802e5f7333bc128b78854f0a",
+      "family_18_sha256": "a393d72bd7c45e6d9ec3a3a91630dbe4b50993f72fc138f509e1451cd37262da"
+    },
+    "fa": {
+      "sha256": "91eda8ebdcd5617eb6397d6961626ebcb9785e3aaa1bc6f9c0076f0afbf01384",
+      "family_18_sha256": "92feeec9d8e41c8ea5cfe9d8a1b402fcc994629eb457121c16850ab4e8d7e65f"
+    },
+    "fr": {
+      "sha256": "c667743c984466fd8531180b9f8ddd1012859a9c465ff06bbfbc5146a70bbf21",
+      "family_18_sha256": "9f4dd940c292d53f075e05d4603902c08863afa6a60efbf4c9f80ed63afcdd7a"
+    },
+    "ha": {
+      "sha256": "f2283cf24f83598d6b66fbe74762912a612d7e5c2e00df1328ae3bfb400b96bf",
+      "family_18_sha256": "e48dad0196ddb564e2716d2ead5cb263343be0ce33aacc546c0489c805441984"
+    },
+    "hi": {
+      "sha256": "04203e8b5b4a70e1ad359663721fe69df9423043ec0d7092780480fbf5caa021",
+      "family_18_sha256": "a9a644274fb09bba02a1d4d14a612792b64bc20d01533a650aeb2ab5c7f42864"
+    },
+    "id": {
+      "sha256": "ff5e890a1dde442213869ff509fe794ad192fa380ed00fa30477170f610b8710",
+      "family_18_sha256": "0e80612a13abc95366c0b3676dc9a966529a483e4c472323f98db18252b9e828"
+    },
+    "it": {
+      "sha256": "5d2c4dac1a740a7c7e8e86e8b0abb5ca46e6356e389d5ac6af51b26ab8ab0a48",
+      "family_18_sha256": "6b3fa20392cd304b98d3861d32b537cc6dbf7309f572d66caf8a5ceb0c369c31"
+    },
+    "kk": {
+      "sha256": "7ee0bfd3400733e23494744b5632dc4808a0788187391d18eaa8566d9189c3c2",
+      "family_18_sha256": "74559554ea44301ff334248f163d14577a85f1096b0c8993f2f620b9899cbbc6"
+    },
+    "ms": {
+      "sha256": "595083ac337aa52f5564ad4b7f45e59cc36683cd772345a02923e18a924b62e2",
+      "family_18_sha256": "9f3bb00d8b9c67270563b9d85c9229cc74fec656cb27423e3f72d26b064fb97f"
+    },
+    "nl": {
+      "sha256": "74d7ea0b41d4e25268bcb4fe34dcd325b3965412f8dafefe06db6d2a19451dea",
+      "family_18_sha256": "474ffee188f31efdd3ece12c3760b9486517d82090249c5a149b00845aefa100"
+    },
+    "ps": {
+      "sha256": "90efbbd51bcd4ef13daee21b300b8bf7b85598ef5857c751fd85818d38bb9b09",
+      "family_18_sha256": "4c3f365cf8fc24e8a41194a360ea3d990a2579b1ef4f5caacdddbe10fe93e726"
+    },
+    "ru": {
+      "sha256": "e0ac9b1513bb7760c8b710611358a1152f1f419a533ac4534ce5327101abfaf9",
+      "family_18_sha256": "f22886f37005a0fd161b17854293530f68891f46f8222385d185c541365bd8d8"
+    },
+    "so": {
+      "sha256": "66672148ec83a51f090aa22b9d809562f69c5806efbaed0f973aa8fa0bbb8f56",
+      "family_18_sha256": "1e659416bac2314dc33d50274e6f21c04bc98617a6cca6e04e2a2909756dcf4b"
+    },
+    "sq": {
+      "sha256": "bb76a8877ace332092637320cb9a7bb538b08d3d466043787a06bc0c1b1a13cc",
+      "family_18_sha256": "0c5eb407f76d844c9e03daf8efa67b928dc7a5a078136b39813ec54b113826a4"
+    },
+    "sw": {
+      "sha256": "aed92aa8f1c2bc509949709ce52aaf84d682a82547b47b8d032a4340434f0beb",
+      "family_18_sha256": "e4d65fe76d089bb84e50f1a43d5030429d08af744fcb437506f66ff2da144168"
+    },
+    "tr": {
+      "sha256": "3de22ede20182d0bd0b20b97ccc060beb048b73eae579388aafad21db84da76e",
+      "family_18_sha256": "17df46d0bc37338f98ee0e751df70843c6e996111ab8ff17131f657a080a31c0"
+    },
+    "ur": {
+      "sha256": "30739dff80fa6a6b00ca07cc18488762b358d6f578805fbafed9dcaf6ccaa6a9",
+      "family_18_sha256": "afba7d7c7ca0351c4c36776603efc5a5af73f978a59c47274f35fdb654bbacbb"
+    },
+    "uz": {
+      "sha256": "b5e91b933cf4dcc17e14b890f76faa6a13ee948dea007fdaa2d916f759a3afa6",
+      "family_18_sha256": "ae52d7117b49110e053cc330cb59b33b1be1b539e43583008416d220a4a43671"
+    }
+  },
+  "result": "PASS",
+  "dart_lookup_table_sha256": "c25ad29c8cdf04688b441e172f43098d2b4b5fe17ce9bbe9de3d618affdae8fd"
+}

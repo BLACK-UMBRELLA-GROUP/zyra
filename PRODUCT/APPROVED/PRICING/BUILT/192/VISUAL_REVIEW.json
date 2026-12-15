@@ -1,0 +1,42 @@
+{
+  "review": "All six comparisons reviewed at the specified phone size. The pricing states match LOCK 55. This is a structural and content comparison, without a pixel identity claim. An independent second review checked the saved evidence, current button edge and RTL samples.",
+  "reference": "MASTERS/pr01–06 beside the Founder preview at 430 × 932, scale 1, pixel ratio 3. MEDIA.json provides paths and hashes.",
+  "results": [
+    {
+      "id": "pr01",
+      "check": "Billing line only. Seeker One renews at £19.99. Existing region format adds the year 2026. Existing thin rule and 1 free remain per the brief. The stretched grey bar and missing value are outside this comparison."
+    },
+    {
+      "id": "pr02",
+      "check": "Starts at one of each. £28.48 a month after 5% and £1.50 off. Both sliders, tick labels, summary, examples, note and preview action present. Full border and shadow visible, with 34 points to the screen edge."
+    },
+    {
+      "id": "pr03",
+      "check": "Two Seekers and three Guardians. 20% off. £55.96 total."
+    },
+    {
+      "id": "pr04",
+      "check": "Six Seekers and four Guardians. Moving the first slider reduces the other to four. 40% off. £95.94 total."
+    },
+    {
+      "id": "pr05",
+      "check": "Zero places. Both counts and all amounts at zero including −£0.00. 0% saving retained. Dimmed choice button disabled."
+    },
+    {
+      "id": "pr06",
+      "check": "One Seeker and three Guardians. 15% off. £42.47 total. Right-to-left ticks and fills, intact Latin plan and currency order and a mirrored saving sign."
+    }
+  ],
+  "additional": [
+    "One Guardian alone costs £9.99, no saving, singular total. The action raises a preview notice and leaves the route in place.",
+    "All four right-to-left languages have mirrored slider paint and localized labels for Family and Haptics. Arabic Haptics and the Persian, Pashto and Urdu Family states are pictured.",
+    "24 languages × two viewports × two text settings. No clipped paragraphs or ellipses in the Family fixture. Its total stays at £119.94 for ten Seekers. The button remains reachable after scrolling. The stored screenshots show selected languages."
+  ],
+  "expected_differences": [
+    "Native type, spacing, shadow edges and word wrapping vary with the renderer. In Arabic the explanatory note can occupy one line instead of two.",
+    "Use green percentages for the examples as specified by §3 and V540 even where they look muted in a master. Q85 gives the written rule priority.",
+    "At 375 with large text and no simulated bottom inset, the lower button outline sits flush at the scroll end. The label and outline remain visible. Only the outer shadow extends beyond the frame.",
+    "Adjacent older views keep their layout and use the current amounts. Haptics uses the existing style with a mirrored fill. No matching new master is required for those pages or the website."
+  ],
+  "limits": "No physical device, native VoiceOver, store, browser or language-speaker sign-off. These images are local widget renders."
+}

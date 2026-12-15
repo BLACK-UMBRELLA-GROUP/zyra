@@ -1,0 +1,13 @@
+{
+  "commitSha": "61305348a4fe5e39fc65f47f893bbc271c97ecdf",
+  "flutterVersion": "3.44.2",
+  "buildMode": "Protected Flutter widget tests using the Founder preview shell",
+  "buildTimestamp": "2026-12-15T17:44:01.039275+00:00",
+  "siteCommitSha": "834ca6454fa077aa7f20c30bb183bd0e9889d766",
+  "siteMode": "Local Astro static build only",
+  "sitePushed": false,
+  "nativeBuild": false,
+  "phoneInstalled": false,
+  "nativeSpeakerReview": false,
+  "live": false
+}

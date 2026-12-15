@@ -1,0 +1,90 @@
+{
+  "authorities": [
+    "DR-ZYRA-449",
+    "DR-ZYRA-462",
+    "AD-AIOS-115",
+    "AD-AIOS-157",
+    "DOC-ZYRA-0594",
+    "DOC-ZYRA-0595",
+    "DOC-ZYRA-0596"
+  ],
+  "line": 192,
+  "approval": "AP-067, L53. See TASK_NOTE.md.",
+  "pack_bytes": 22307,
+  "locked": [
+    {
+      "path": "PRODUCT/APPROVED/PRICING/BRIEFS/BUILD_BRIEF_2026-12-06_PRICING.md",
+      "sha256": "d72cd004e8ec26e64db87111e5eb5d580e7e576ef13f17fcaad6c5bdf97daca5",
+      "bytes": 7222
+    },
+    {
+      "path": "PRODUCT/APPROVED/PRICING/RECORD/PRICING_SPEC_CURRENT_VERSION_V1.md",
+      "sha256": "b1669350f988698d03749ad59075121a4c7b53dd282138d33e8ba2e9e5f73555",
+      "bytes": 6415
+    },
+    {
+      "path": "PRODUCT/APPROVED/PRICING/RECORD/LOCK_RECORD.md",
+      "sha256": "ae5eb13bcb39a08882efddbbf388653432cc2e528db895fdd56c20dad09d26bb",
+      "bytes": 1731
+    },
+    {
+      "path": "PRODUCT/APPROVED/PRICING/MASTERS/pr01_membership__seeker_one.png",
+      "sha256": "9fbf98c42b42f453fef7d3f8f91cb9d04c08539f033678f1ad32b38b4d1a2f9e",
+      "bytes": 580785
+    },
+    {
+      "path": "PRODUCT/APPROVED/PRICING/MASTERS/pr02_family__one_seeker_one_guardian.png",
+      "sha256": "61940a219875e4f6bc548874134d89148ec3b1730bc721c31109afa9a7e14ea3",
+      "bytes": 590377
+    },
+    {
+      "path": "PRODUCT/APPROVED/PRICING/MASTERS/pr03_family__two_seekers_three_guardians.png",
+      "sha256": "7aa7b421fe88be2124aa0448b3920a6be5f3b20aef34d937cec3bdb6d98d62bf",
+      "bytes": 599110
+    },
+    {
+      "path": "PRODUCT/APPROVED/PRICING/MASTERS/pr04_family__ten_places.png",
+      "sha256": "716469348d62704a463a7508cf5e35cc808172044afb7ae7a94421860cd60c41",
+      "bytes": 596136
+    },
+    {
+      "path": "PRODUCT/APPROVED/PRICING/MASTERS/pr05_family__no_places.png",
+      "sha256": "c9e24c9d39899388f1f7fecdd7bc951128edf8d92dbf46552824dbe43739f59c",
+      "bytes": 607587
+    },
+    {
+      "path": "PRODUCT/APPROVED/PRICING/MASTERS/pr06_family__arabic_rtl.png",
+      "sha256": "615aa961cb4d1c90dc08f95efc43307c74ce62db124b5685613101e07800b73e",
+      "bytes": 554259
+    }
+  ],
+  "reference": {
+    "path": "BLACK UMBRELLA GROUP/BUSINESS/ZYRA/PROTOTYPE/ARCHIVE/ZYRA_PROTOTYPE_2026-12-06_V540.html",
+    "sha256": "c43ecb321030ca6f5d232f46a44d1dafd4fe265a96d0b8d07d24b352776a5cf4",
+    "bytes": 4376653,
+    "used": "V540 markup, styles, price logic and TRK/TRL. No private prototype file in this handover."
+  },
+  "adjacent_rules_and_cross_references": [
+    "PRODUCT/APPROVED/OFFERS/RECORD/OFFERS_SPEC_CURRENT_VERSION_V1.md",
+    "PRODUCT/APPROVED/GUARDIAN_CARD/RECORD/GUARDIAN_CARD_SPEC_CURRENT_VERSION_V16.md",
+    "PRODUCT/APPROVED/HELP_SUPPORT_PAGE/RECORD/HELP_SUPPORT_PAGE_SPEC_CURRENT_VERSION_V3.md",
+    "PRODUCT/APPROVED/PURCHASE_WORDING/RECORD/PURCHASE_WORDING_SPEC_CURRENT_VERSION_V2.md",
+    "PRODUCT/APPROVED/UPGRADE_PAGES/RECORD/UPGRADE_PAGES_SPEC_CURRENT_VERSION_V5.md",
+    "PRODUCT/APPROVED/MEMBERSHIP_PAGE/RECORD/MEMBERSHIP_PAGE_SPEC_CURRENT_VERSION_V2.md",
+    "PRODUCT/APPROVED/PROFILE_SMALL_PAGES/RECORD/PROFILE_SMALL_PAGES_SPEC_CURRENT_VERSION_V2.md",
+    "PRODUCT/APPROVED/SIGN_UP/RECORD/SIGN_UP_SPEC_CURRENT_VERSION_V5.md",
+    "PRODUCT/APPROVED/LANGUAGES/RECORD/LANGUAGES_SPEC_CURRENT_VERSION_V3.md",
+    "PRODUCT/APPROVED/PROFILE_TAB/RECORD/PROFILE_TAB_SPEC_CURRENT_VERSION_V5.md",
+    "PRODUCT/APPROVED/APP_COLOURS/RECORD/APP_COLOURS_SPEC_CURRENT_VERSION_V11.md",
+    "PRODUCT/APPROVED/DESIGN_RULES/RECORD/DESIGN_RULES_SPEC_CURRENT_VERSION_V4.md",
+    "PRODUCT/APPROVED/SIGN_UP/ARCHIVE/SIGN_UP_SPEC_2026-12-07_V4.md",
+    "PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/GREEN_SUITE_AND_CI_BRIEF_2026-11-13.md",
+    "PRODUCT/APPROVED/TEST_CLEANUP/BRIEFS/SCREEN_AUDIT_HOSTED_CI_BRIEF_2026-11-24.md"
+  ],
+  "scope": [
+    "Line 191 released. Line 195 still waiting at entry. Line 201 owns Chinese.",
+    "Q85 gives precedence to written specifications. Q267 covers the regular comparison size.",
+    "Older prices in adjacent LOCKs are superseded by LOCK 55. Latest applicable answers checked through Q277.",
+    "ZYRA/AGENTS.md, SITE/AGENTS.md, both READMEs, MAP routes, DOC-ZYRA-0277 and the implementation handover standard V4."
+  ]
+}

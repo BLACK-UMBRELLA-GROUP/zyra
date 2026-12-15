@@ -1,0 +1,32 @@
+{
+  "command": "python3 SYSTEM/tools/blueprint/code_size.py",
+  "before_commit": "bc1da575add2d009d17a9707ce1ff130255c66f8",
+  "after_commit": "61305348a4fe5e39fc65f47f893bbc271c97ecdf",
+  "note": "Before from the line 191 release. The Founder subset is the existing path filter and excludes the new Family part file, which is in the developer and app totals.",
+  "rows": [
+    {
+      "scope": "App",
+      "before": 232727,
+      "after": 233203,
+      "delta": 476
+    },
+    {
+      "scope": "Developer and preview",
+      "before": 113640,
+      "after": 114053,
+      "delta": 413
+    },
+    {
+      "scope": "Founder subset",
+      "before": 58029,
+      "after": 58053,
+      "delta": 24
+    },
+    {
+      "scope": "Tests",
+      "before": 293110,
+      "after": 293648,
+      "delta": 538
+    }
+  ]
+}

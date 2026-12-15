@@ -1,0 +1,83 @@
+{
+  "measured_at": "2026-12-15T18:04:56.028886+00:00",
+  "unit": "Reported counts at this checkpoint, including cached context. No message content.",
+  "threads": [
+    {
+      "owner": true,
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "started_utc": "2026-12-15T17:33:47.871000+00:00",
+      "db_tokens": 17434755,
+      "reported": {
+        "input_tokens": 20574830,
+        "cached_input_tokens": 20221638,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 57365,
+        "reasoning_output_tokens": 4850,
+        "total_tokens": 20632195
+      }
+    },
+    {
+      "owner": false,
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "started_utc": "2026-12-15T17:34:39.040000+00:00",
+      "db_tokens": 3169666,
+      "reported": {
+        "input_tokens": 3158459,
+        "cached_input_tokens": 3083278,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11207,
+        "reasoning_output_tokens": 985,
+        "total_tokens": 3169666
+      }
+    },
+    {
+      "owner": false,
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "started_utc": "2026-12-15T17:34:43.966000+00:00",
+      "db_tokens": 2821587,
+      "reported": {
+        "input_tokens": 2812512,
+        "cached_input_tokens": 2757355,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9075,
+        "reasoning_output_tokens": 304,
+        "total_tokens": 2821587
+      }
+    },
+    {
+      "owner": false,
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "started_utc": "2026-12-15T17:35:22.823000+00:00",
+      "db_tokens": 2661343,
+      "reported": {
+        "input_tokens": 2655875,
+        "cached_input_tokens": 2599221,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5468,
+        "reasoning_output_tokens": 521,
+        "total_tokens": 2661343
+      }
+    },
+    {
+      "owner": false,
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "started_utc": "2026-12-15T17:39:12.042000+00:00",
+      "db_tokens": 7261495,
+      "reported": {
+        "input_tokens": 7631535,
+        "cached_input_tokens": 7490924,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8217,
+        "reasoning_output_tokens": 1030,
+        "total_tokens": 7639752
+      }
+    }
+  ],
+  "db_tokens_total": 33348846,
+  "reported_total": 36924543
+}

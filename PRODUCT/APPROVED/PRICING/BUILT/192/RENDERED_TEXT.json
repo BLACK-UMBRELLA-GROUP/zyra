@@ -1,0 +1,419 @@
+{
+  "method": "Direct auditZyraRenderedText with real shadows and collectItems enabled. Strict thresholds. Profiles use the same harness, region, sample membership and safe insets as the visual tests. Additional measurements used a local test fixture under ignored build output. Only these measurements are retained here.",
+  "settings": "pr01–06 and one_guardian at 430 normal. Arabic Haptics at strength 1. 10 Seekers at top and end of 375 normal, 375 large and 430 large. Large is 23/17.",
+  "item_count": 518,
+  "failures": 0,
+  "line192": [
+    {
+      "fixture": "compact",
+      "item_count": 41,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 13.678734961626652,
+        "4.5": 4.871093245030082
+      },
+      "runs": 41,
+      "painted_pixels": 11724,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 7,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "compact_end",
+      "item_count": 30,
+      "minimum_observed_by_required_ratio": {
+        "4.5": 4.769737907283128,
+        "3.0": 13.713518626529952
+      },
+      "runs": 30,
+      "painted_pixels": 12890,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 7,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "compact_large",
+      "item_count": 37,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 13.592441410457523,
+        "4.5": 4.776544114790702
+      },
+      "runs": 37,
+      "painted_pixels": 17355,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 19,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "compact_large_end",
+      "item_count": 17,
+      "minimum_observed_by_required_ratio": {
+        "4.5": 4.823665754975552,
+        "3.0": 13.80861731784813
+      },
+      "runs": 17,
+      "painted_pixels": 19599,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 19,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "haptics_ar",
+      "item_count": 21,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 13.947777887566408,
+        "4.5": 4.8582749810344605
+      },
+      "runs": 21,
+      "painted_pixels": 5943,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 19,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "large",
+      "item_count": 44,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 13.687019849661414,
+        "4.5": 4.688942035736306
+      },
+      "runs": 44,
+      "painted_pixels": 20771,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 19,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "large_end",
+      "item_count": 41,
+      "minimum_observed_by_required_ratio": {
+        "4.5": 4.823665754975552,
+        "3.0": 13.687019849661414
+      },
+      "runs": 41,
+      "painted_pixels": 22069,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 19,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "one_guardian",
+      "item_count": 45,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 13.687019849661414,
+        "4.5": 4.769737907283128
+      },
+      "runs": 45,
+      "painted_pixels": 15658,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 7,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "pr01",
+      "item_count": 17,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 14.035493146092218,
+        "4.5": 4.554917470284457
+      },
+      "runs": 17,
+      "painted_pixels": 15275,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 43,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "pr02",
+      "item_count": 45,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 13.687019849661414,
+        "4.5": 4.769737907283128
+      },
+      "runs": 45,
+      "painted_pixels": 15809,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 7,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "pr03",
+      "item_count": 45,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 13.687019849661414,
+        "4.5": 4.769737907283128
+      },
+      "runs": 45,
+      "painted_pixels": 16188,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 7,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "pr04",
+      "item_count": 45,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 13.687019849661414,
+        "4.5": 4.769737907283128
+      },
+      "runs": 45,
+      "painted_pixels": 16271,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 7,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "pr05",
+      "item_count": 45,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 13.687019849661414,
+        "4.5": 4.769737907283128
+      },
+      "runs": 45,
+      "painted_pixels": 15992,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 7,
+      "real_shadows": true,
+      "failures": []
+    },
+    {
+      "fixture": "pr06",
+      "item_count": 45,
+      "minimum_observed_by_required_ratio": {
+        "3.0": 13.687019849661414,
+        "4.5": 4.766812845141005
+      },
+      "runs": 45,
+      "painted_pixels": 12533,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 7,
+      "real_shadows": true,
+      "failures": []
+    }
+  ],
+  "line136": {
+    "larger_false_bottom": {
+      "runs": 11,
+      "painted_pixels": 14649,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 43,
+      "real_shadows": true,
+      "failures": []
+    },
+    "larger_false_top": {
+      "runs": 12,
+      "painted_pixels": 15271,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 43,
+      "real_shadows": true,
+      "failures": []
+    },
+    "larger_true_bottom": {
+      "runs": 9,
+      "painted_pixels": 16638,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 31,
+      "real_shadows": true,
+      "failures": []
+    },
+    "larger_true_top": {
+      "runs": 10,
+      "painted_pixels": 17620,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 31,
+      "real_shadows": true,
+      "failures": []
+    },
+    "mb01_seeker_one": {
+      "runs": 17,
+      "painted_pixels": 14850,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 43,
+      "real_shadows": true,
+      "failures": []
+    },
+    "mb02_seeker_one__free_trial": {
+      "runs": 17,
+      "painted_pixels": 15280,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 43,
+      "real_shadows": true,
+      "failures": []
+    },
+    "mb03_guardian_one": {
+      "runs": 14,
+      "painted_pixels": 15591,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 31,
+      "real_shadows": true,
+      "failures": []
+    },
+    "mb04_guardian_one__free_trial": {
+      "runs": 14,
+      "painted_pixels": 15988,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 31,
+      "real_shadows": true,
+      "failures": []
+    },
+    "mb05_guardian_one__family_paid": {
+      "runs": 15,
+      "painted_pixels": 15305,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 31,
+      "real_shadows": true,
+      "failures": []
+    },
+    "no_record_false": {
+      "runs": 16,
+      "painted_pixels": 13004,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 43,
+      "real_shadows": true,
+      "failures": []
+    },
+    "no_record_true": {
+      "runs": 14,
+      "painted_pixels": 13863,
+      "exempt_pixels": 0,
+      "modal_backdrop_exempt_pixels": 0,
+      "initials": 0,
+      "geometric_occlusion_aa_pixels": 0,
+      "raster_pixel_ratio": 1,
+      "cache_hit": false,
+      "raster_images": 31,
+      "real_shadows": true,
+      "failures": []
+    }
+  }
+}

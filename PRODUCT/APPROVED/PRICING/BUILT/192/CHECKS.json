@@ -1,0 +1,143 @@
+{
+  "source": "61305348a4fe5e39fc65f47f893bbc271c97ecdf",
+  "site": "834ca6454fa077aa7f20c30bb183bd0e9889d766",
+  "device_observation": false,
+  "database_probes": false,
+  "protected_local_in_SOURCE": [
+    {
+      "command": "node tooling/no_git_driver.mjs check",
+      "result": "Pinned SDK and direct and nested execution denial passed."
+    },
+    {
+      "command": "node tooling/no_git_driver.mjs flutter analyze --no-pub",
+      "result": "Clean in 14.4 seconds."
+    },
+    {
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter expanded --dart-define=ZYRA_LINE192_CAPTURE=true --dart-define=ZYRA_LINE136_CAPTURE=true test/visual/line192_pricing_test.dart test/zyra_language_source_scan_test.dart test/zyra_language_catalog_test.dart test/lock21_settings_haptics_test.dart test/visual/line136_membership_capture_test.dart test/zyra_language_region_copy_test.dart test/zyra_one_upgrade_fit_test.dart test/zyra_one_upgrade_page_test.dart test/line121_signup_preview_widget_test.dart test/zyra_language_rtl_controls_test.dart test/family_membership_pricing_test.dart test/guardian_card_family_sheet_test.dart test/basic_joining_payment_history_test.dart test/line146_q241_disclosure_test.dart test/membership_management_screen_test.dart test/membership_wallet_visual_test.dart test/paid_only_membership_catalog_test.dart test/purchase_wording_preview_test.dart test/signup_membership_choice_test.dart test/zyra_membership_choices_test.dart test/visual/line131_before_pay_capture_test.dart test/visual/line142_offers_preview_test.dart test/visual/lock19_guardian_card_capture_test.dart test/visual/signup_family_intro_visual_test.dart test/zyra_email_preview_test.dart test/zyra_membership_preview_test.dart test/help_truth_test.dart test/zyra_help_safety_preview_test.dart test/help_support_preview_reuse_test.dart",
+      "files": 29,
+      "passed": 325,
+      "skipped": 0,
+      "seconds": 30,
+      "scope": "Focused tests and captures. No additional full-app local gate."
+    },
+    {
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter expanded --dart-define=ZYRA_LINE142_CAPTURE=true test/zyra_rendered_text_audit_controls_test.dart test/visual/line142_offers_preview_test.dart",
+      "passed": 147,
+      "seconds": 23,
+      "scope": "Strict offer captures and audit controls. Offers overlap with the first command. Counts are separate."
+    },
+    {
+      "command": "node tooling/no_git_driver.mjs flutter test --no-pub --reporter expanded build/line192/focused_replay_test.dart",
+      "passed": 6,
+      "seconds": 7,
+      "scope": "Supplementary measurement harness only, outside the committed suite. See RENDERED_TEXT.json."
+    }
+  ],
+  "language_gates": {
+    "scan_time": "2026-12-15T17:43:53.530819Z",
+    "live_files": 261,
+    "hashes_verified": true,
+    "raw_literal_failures": 0,
+    "copy_key_failures": 0,
+    "source_helper_failures": 0,
+    "reviewed_exclusions": 58,
+    "dynamic_sinks": 441,
+    "dynamic_limit": "References require the controlled-data/reader tests; an arbitrary expression is never automatically translated.",
+    "controlled_keys": 1360,
+    "bank_rows": 1592,
+    "bank_sources": 262,
+    "missing_keys": 0,
+    "same_sets": true,
+    "nonempty": true,
+    "slot_parity": true,
+    "details": "LANGUAGE_PARITY.json"
+  },
+  "calculation": {
+    "domain": "Each role from 0 to 10. At most 10 in total. Both app and website covered the full square.",
+    "valid_pairs": 66,
+    "over_limit_pairs_rejected": 55,
+    "steps_by_count_percent": [
+      0,
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      40
+    ],
+    "monthly_pence": {
+      "1+0": 1999,
+      "0+1": 999,
+      "1+1": 2848,
+      "1+2": 3597,
+      "2+2": 5097,
+      "2+3": 5596,
+      "1+9": 6594,
+      "6+4": 9594,
+      "1+3": 4247,
+      "0+0": 0
+    },
+    "negative_and_11_rejected": true,
+    "intro_pence_per_place_unchanged": 499,
+    "offer_pence_seeker_guardian": {
+      "retention": [
+        999,
+        499
+      ],
+      "eid": [
+        1499,
+        749
+      ]
+    }
+  },
+  "regression_search": {
+    "scope": "Planned app import closure, all 24 language assets and SITE README, src and scripts. Negative test literals and non-price substrings of digests excluded. Context checked around 1999 and the new Seeker amount.",
+    "retired_values": [
+      "2999",
+      "29.99",
+      "49.98",
+      "66.47",
+      "22.49",
+      "Guardian One at 1999 pence or 19.99 monthly"
+    ],
+    "stale_active_prices": 0,
+    "old_preview_notice_absent": true
+  },
+  "website_in_SITE": {
+    "commands": [
+      "pnpm build",
+      "pnpm run test:unit"
+    ],
+    "runtime": "Existing Node 24.24.0 with pnpm 11.25, no install.",
+    "built_pages": 7,
+    "valid": 66,
+    "rejected": 55,
+    "scroll_tests": 24,
+    "route_and_closed_handler_tests": 71,
+    "stepper": {
+      "status": "PASS",
+      "proof": "Node EventTarget fixtures with generated HTML controls and compiled JavaScript, no browser",
+      "bundle": "Memberships.astro_astro_type_script_index_0_lang.BP9ZuWdy.js",
+      "sha256": "81866d4005711e1ffa0ca654db3f904d95fc1cb648be7a3ba2b075af455b3fe5",
+      "valid": 66,
+      "totals": 11,
+      "transitions": 264,
+      "disabled": 44
+    },
+    "browser_run": false,
+    "deployed": false
+  },
+  "earlier_iterations": [
+    "The initial 19-file subset ran while the old lookup was being removed. Sixteen loaders failed before the shell gained its new route. The subset then passed 260 with seven existing opt-in skips.",
+    "The new visual test initially missed the year in the existing en_GB date. Its semantics handle also needed an earlier release. Fixed both test issues and passed all 13 visual cases.",
+    "Independent review prompted improvements to Arabic product and amount order, the trailing examples, Haptics sizing, read-only data and the button edge before the final run.",
+    "Fixed two analyzer suggestions in tests. An unset shell variable limited one passing invocation to 85 cases. The expanded 29-file run above includes all 325 and no skips.",
+    "The first local website build hit a native Rollup loading restriction in the embedded host runtime. The existing standalone Node runtime loaded it and passed both prescribed checks. No package, signing or system change.",
+    "An extra local measurement probe tried to read assets inside simulated time and stalled. Stopped the probe, moved loading to real asynchronous time and completed the six replay cases. No product change."
+  ],
+  "review": "Independent engineering review of both scoped implementations before publication. No new skip or weakened comparison. The website remains local."
+}

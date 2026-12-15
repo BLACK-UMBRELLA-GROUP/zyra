@@ -1,0 +1,39 @@
+{
+  "state": "Line 192. LOCK 55 in the Founder preview and a local website commit. Live: no. No member data, backend or store changes.",
+  "authority": {
+    "spec": "DOC-ZYRA-0594, PRICING V1, DR-ZYRA-449",
+    "lock": "DOC-ZYRA-0595",
+    "contract": "DOC-ZYRA-0596 and DR-ZYRA-462",
+    "implementation": "PRODUCT/APPROVED/PRICING/BUILT/192/TASK_NOTE.md and this folder",
+    "governance": [
+      "AD-AIOS-115",
+      "AD-AIOS-157",
+      "DOC-ZYRA-0508",
+      "DOC-ZYRA-0516",
+      "DOC-ZYRA-0605 row 2"
+    ],
+    "supersession": "§6 updates figures on the older surfaces. V540 is fixed. Later membership-row and platform wording are excluded."
+  },
+  "entry": "Existing guarded Founder preview → Seeker One sample → Profile → Membership → ZYRA Family places. Return with system back. Basic uses its existing comparison. The Guardian coverage entry keeps its existing notice. Direct access from a Basic or Guardian state is rejected.",
+  "lifecycle": [
+    "The shell owns navigation and guards callbacks with current account state. ZyraFamilyPricingPreview holds two counts until the route closes. The newly adjusted count wins. The other count falls if the sum would exceed ten. Reopening starts at 1 + 1.",
+    "Membership catalogue amounts in pence feed the quote. Validate both counts and their total, then apply five percentage points per extra member up to 40%. Round the discounted total once to the nearest penny, half up. The difference from the gross amount is the saving. An invalid count raises RangeError.",
+    "One place has no saving. At zero the action is disabled. Positive counts only show the approved notice. The calculation is synchronous. There is no asynchronous loading or page-specific service error. No persistence, wallet update, invitation, checkout or entitlement follows.",
+    "The existing Guardian sheet reads the same rule. Its price step is unavailable for a full ten-place family with no spare place. Existing free-place handling is unchanged. Both shared stepper add controls stop at ten.",
+    "Existing retention and Eid offers in SOURCE/lib/models/zyra_offers_preview.dart read the catalogue. Help, Guardian profile and three read-only sample email paragraphs take their values from the same source. Email delivery and trial activation remain off.",
+    "SITE renders its own local display amounts and uses the same integer rule for its steppers. Either plus button stays disabled at a combined ten. Guardian Basic is free and One has a fourteen-day trial. Its linked-Guardian comparison now agrees with V540 and UPGRADE_PAGES V5, including up to ten linked Guardians and one Guardian Basic place on Seeker Basic. This allowance is separate from Family billing. No checkout."
+  ],
+  "control_boundary": "No new app control or production access. ZYRA_LINE192_CAPTURE in test/visual/line192_pricing_test.dart enables only PNG output and master comparisons. The regular route and layout assertions still run without it. Existing ZYRA_LINE136_CAPTURE and ZYRA_LINE142_CAPTURE enable focused fixture evidence. All three are test flags. The harness uses sample records and an in-memory language store.",
+  "files": "See FILES.json for every changed implementation and test path, its role and tested hash. INPUTS.json records the authority paths.",
+  "verification": "CHECKS.json and RENDERED_TEXT.json cover local checks. MEDIA.json and VISUAL_REVIEW.json cover the pictures. LANGUAGE_PARITY.json covers 24 files. HOSTED.json records the source workflow. The daily report records the handover publication check.",
+  "migrations": "None. No SQL, rollback, probes, installs, device builds, signing or live work.",
+  "limits_and_ownership": [
+    "The designer and Fable retain comparison and handover review. OA-ZYRA-430 covers the later membership count, temporary page, older amounts in design records and language review. Declined any V541 row change under the explicit line 192 exclusion.",
+    "OA-ZYRA-412 and OA-ZYRA-430. Before launch, speakers must review the 18 Family strings, the Help price answer, three sample email paragraphs and the Haptics strength label, including Arabic and Urdu. No native approval inferred. Chinese belongs to 201.",
+    "Keep the retired app excluded. Declined a rewrite of retired signup drafts and the old payment-history API, including its legacy never-paid Basic fee. Those are outside the preview brief. No archive or retirement performed. Never expose those paths to members.",
+    "Separate work owns Unlocks and the platform-aware notice and button. Declined moving lines 193, 195 or 201 into this change.",
+    "Server catch-up row 2 stays OPEN for delivery from the same language assets after design completion. OA-ZYRA-317 item 7 covers real purchases, store tiers and local pricing. No launch or payment readiness is implied.",
+    "OA-AIOS-407 holds website publication pending the Founder check. Line 190 and its own approvals govern future device work. Declined device delivery, deployment and new dependencies in this line.",
+    "DOC-ZYRA-0516 keeps whole-corpus audit tooling separate. Declined a repair to that harness in this line. No claim of whole-app colour approval."
+  ]
+}
