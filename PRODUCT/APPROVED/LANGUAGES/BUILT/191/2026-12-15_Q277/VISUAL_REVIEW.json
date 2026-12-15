@@ -1,0 +1,13 @@
+{
+  "actual": "14 left master / right current fixtures at 430 × 932 @3x. Tested the Language page in all 24 languages at both viewport sizes and text scales (1.0 and 23/17). Verified hashes and dimensions for 95 screens and 14 comparisons. Manual review covered the samples below.",
+  "views": "Owner and independent reviewer viewed 14 master pairs, Arabic/Urdu My ZYRA, Profiles, Journey at 430 × 932 and 375 × 667, regular and larger, plus eight representative Persian/Pashto surfaces. Owner viewed 12 additional Arabic/Urdu scroll endpoints. No new blocking layout defect observed in these views.",
+  "differences": [
+    "lg01–03: shared Settings geometry, padding and line height affect how many rows fit. Turkish is translated beyond prototype coverage. No browser scrollbar. The choices remain scrollable.",
+    "lg04–06: spec §3 governs the normal checkmark, Settings labels on right with values and arrows to the left, and right-aligned Journey tiles. Stage fill begins on right. Latin names and app marks keep their own direction.",
+    "lg07–09: current conversation fixture uses different bubble sides, You labels, times, controls and reader furniture. Original Arabic, one-time pack message, attribution and Show original visible. Translation service simulated.",
+    "lg10–11: the inner language list scrolls independently. Shared controls and fonts change wrapping and sheet height. Both pack rows, removal and Keep are present.",
+    "lg12–14: conversation avatar, names and readers follow the fixture. Each approved failure line and Try again appears. No live model was invoked.",
+    "Navigation or fixed footer crops some content in the first frame. Reached the bottom for all 12 overflowing Arabic/Urdu named views and inspected exposed final controls and lines. A viewport shorter than the full Salam card shows portions as it scrolls."
+  ],
+  "limitations": "Fixture proof only. Designer MATCH, all-page fit, native keyboard, phone inference and native-speaker sign-off are unverified."
+}

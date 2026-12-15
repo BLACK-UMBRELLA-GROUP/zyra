@@ -1,0 +1,61 @@
+{
+  "state": "Founder preview only. See TASK_NOTE.md and HOSTED.json for gate results. Live: no. No account or server rollout.",
+  "instruction": {
+    "words": "GO",
+    "UK": "15 Dec 2026 15:20:15",
+    "location": "Pinned ZYRA Codex chat 01a1a5f1-8a7f-76e0-97b7-58af983e5dff, user message in turn 01a27a4a-3c70-7113-9cd4-a2e5c36e9b13",
+    "receipt": "AP-066, approved at entry, no wait"
+  },
+  "authority": [
+    "OA-ZYRA-412, DR-ZYRA-448, DR-ZYRA-462, DR-ZYRA-473. DOC-ZYRA-0591 V2 §4a governed the 24-language scope. On 15 Dec, V3 added Simplified Chinese under DR-ZYRA-474. The amended DOC-ZYRA-0593 assigns that change exclusively to dependent line 201. The archived V2 digest matches the initial read. See AUTHORITY.json. LOCK 54 in DOC-ZYRA-0592. Contract DOC-ZYRA-0593. Fixed V521 lg01–09 and V557 lg10–14, Q85 written rules win. INPUTS.json records exact paths and hashes.",
+    "Line 189 already built. The 191 Q276 hold is superseded only for this release. See ../2026-12-08_Q276/HANDOVER.json, NATIVE_ATTEMPT.json and BUILD.json for the earlier build. The fetch log remains part of the record.",
+    "Q270 failure and pack removal words. Q271 and Q272 approved dependencies restored exactly. Q277 on 8 Dec at 13:00 UK, “Count it (Recommended)”, counts the single successful unsigned profile compile. Q273, Q274 and Q276 do not authorize a retry. No new Mac native build, preference, SDK, package resolution, pin, guard or signing change.",
+    "DOC-ZYRA-0508 requires the selector and assigned Flutter checks. DOC-ZYRA-0516 keeps full text reporting separate. AD-AIOS-114, AD-AIOS-120 and AD-AIOS-146 govern publication. This handover and its linked reports document the as-built state. Independent engineering review is separate from designer and Fable review."
+  ],
+  "files": "FILES.json records source paths, roles and hashes. INPUTS.json, RECONCILIATION.json and CONTROLLED_BANKS.json identify the release, evidence inputs and original-data boundaries. The source correction also brings the historical line 196 and 197 references in SOURCE/README.md up to date.",
+  "flow": [
+    "The existing Founder guard admits ViewRequestDraftScreen in SOURCE/lib/dev/dev_discovery_directions.dart. The preview loads ZyraLanguageController before rendering the shell. A stale owner or load cannot replace the active controller. Disposal closes its scope. The regular app remains outside the host. No new access switch.",
+    "SOURCE/lib/dev/zyra_app_language.dart chooses a saved language or the first supported phone language, then English. Settings > Language serves Seeker and Guardian. The phone region still controls date and number formatting. zyra_language_controller.dart serializes choice writes through the store and recovers the saved selection on failure. The shared device preference zyra.app_language_v1 stores a language code or phone. No location or account sync.",
+    "zyra_language_page.dart owns the list and removal sheet. zyra_language_routes.dart carries direction through preview routes and transitions. Arabic, Urdu, Persian and Pashto use RTL. Preserve native scripts, number isolation and stable selection identities. No blanket text reversal.",
+    "zyra_language_catalog.dart resolves display copy from SOURCE/lib/dev/l10n/*.json. Preserve identifiers, names, free text, route and callback arguments, original reports and historical values. No stored answer translation. Released 196 opaque retired values and 197 remap, checkpoint and exclusions remain intact. Static labels and dynamic data are checked separately. Only copy the app displays is in scope. The future email templates are not a delivery implementation.",
+    "zyra_translatable_text.dart keeps a temporary display separate from original member text in Open Conversation, bio, opened answers and Guardian Circle. It checks scope and current reads, discards stale results, and supports Show original. zyra_translation_service.dart detects locally. Only distinct supported pairs from 17 languages are eligible on iOS. No background model preparation. Only Translate or Try again requests a missing pack.",
+    "SOURCE/ios/Runner/ZyraTranslationGuard.swift serializes native tasks, checks foreground and path before starting a download, and rejects unknown, offline or constrained paths. Direct translation requires availability. The page can list models and confirm removal or keep them. Failures retain original text and the approved retry treatment where applicable.",
+    "SOURCE/lib/dev/dev_discovery_directions.dart uses ZyraQuietLoading while loading catalogs. SOURCE/lib/dev/zyra_app_copy.dart localizes typed fragments passed as arguments. Strings entered by members remain literal. Test photo interceptors now forward non-photo assets to the bundle. Existing authority, failure, deadline and photo assertions remain."
+  ],
+  "controls": [
+    "Founder access retains the existing compile-time, account, environment and role checks. The language host is preview scoped. No live gate or release credentials changed.",
+    "Test-only injected stores, example people, model states, errors, translations and viewport overrides drive widget checks. ZYRA_LINE191_CAPTURE=true is read in the line 191 visual tests to record fixtures. It cannot enable app access. See CHECKS.json for commands and actual failures and reruns.",
+    "The hosted offline-ci configuration uses checked-in example configurations. No live backend calls, hosted production flags or device connections were used by this line.",
+    "SOURCE/lib/widgets/zyra_swipe_track.dart uses sizeToVisibleCards only in the signup membership track. Both the current and allowed incoming card can affect height when unbounded. The normal mode and movement admission are unchanged. Motion remains enabled in the new drag test only, with existing test defaults preserved."
+  ],
+  "checks": "CHECKS.json lists protected commands and measured results. HOSTED.json lists hosted runs. INVENTORY.json includes 438 dynamic sinks and 58 reviewed exclusions. Tests and controlled source banks supplement the literal scan. MEDIA.json points to 109 hash-verified pictures. VISUAL_REVIEW.json lists observed differences. BUILD.json identifies the local capture inputs.",
+  "migrations": "None. No SQL, backend, member data change, migration probe or rollback operation.",
+  "limitations_and_owners": [
+    "OA-ZYRA-412 · Every later line must update every catalog together (24 at this release, 25 with line 201) and run both language checks. The business designer owns the master comparison. Fable’s formal document review remains separate.",
+    "OA-ZYRA-412 · Arabic and Urdu native speakers must review before launch. NATIVE_RECHECK.md stays empty until that review. Native phone layout, keyboards, custom numbering preferences and translation quality are unmeasured.",
+    "OA-ZYRA-412 · The approved iPhone work is separate. Real detection, pack download, path restrictions, translation, cancellation and model removal need a device. No install or inference here. Line 190 owns phone delivery. Android native work remains outside this line under line 195.",
+    "OA-ZYRA-412 · SERVER_CATCH_UP row 2 remains OPEN for future server work under DR-ZYRA-462. Account sync, server questions, emails and pushes await that authorization. No change to rows 1 or 3 or to SITE.",
+    "Declined here: replacing locked wording, changing CI scope to hide failures, further native experiments and unrelated repairs to legacy map warnings. These are outside the instruction for this preview."
+  ],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "start_uk": "15:21:58",
+      "source_uk": "15:22:57",
+      "base": "3469db48d17faa8a06a09a0fc7aa89d03ae43e71",
+      "initial_source": "5980b5554f1908edf381889cee1f0d29351d3a77",
+      "initial_scope": "SOURCE and .github clean. HEAD, origin/main and the remote agreed. The original 38 staged deletions were excluded and checked byte for byte.",
+      "action": "Recovered the hashed 216-file candidate and eight generated files. Rechecked Chapter 3 and Journey. Added the missed q19 row, Guardian copy and two accessibility labels, removed one stale key and checked title, scope and startup regressions. Reviewed code and actual screen samples before publication."
+    },
+    {
+      "date": "2026-12-15",
+      "source": "0b65888ede76e04a09286ecdd90c8c196de8f6a0",
+      "action": "Repaired the initial hosted failures and re-ran affected cases. Added the exact Ended Journey sentence in all 24 catalogs and checked activity titles and messages at source. Preserved the blank comparison header height without an empty lookup. Restored the original Guardian possessive. Compact membership grows vertically and during swipes. Fixed language store fixtures and inspected rendered text with original layout and deadline requirements. See CHECKS.json and HOSTED.json."
+    },
+    {
+      "date": "2026-12-15",
+      "source": "78987df9507fd46e52b35605ef10b6be0ba1ce69",
+      "action": "Run 49587260799 left a single failed post-release photo assertion at founder_launch_style_test.dart:3284. Waiting for fresh paint at the same simulated instant closes the gap between the fake frame clock and asynchronous decoding. The test still proves the exact 10 s recovery threshold and duplicate resume at 32 ms, stale owner rejection, no forwarding, new shell authority, My ZYRA and subsequent short restoration. Three isolated reruns passed before the complete file and language gates."
+    }
+  ]
+}

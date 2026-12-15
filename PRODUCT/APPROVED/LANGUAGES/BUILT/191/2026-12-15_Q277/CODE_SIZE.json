@@ -1,0 +1,31 @@
+{
+  "method": "python3 SYSTEM/tools/blueprint/code_size.py",
+  "release": "3469db48d17faa8a06a09a0fc7aa89d03ae43e71",
+  "candidate": "78987df9507fd46e52b35605ef10b6be0ba1ce69",
+  "rows": [
+    {
+      "scope": "App",
+      "before": 206013,
+      "after": 232727,
+      "change": 26714
+    },
+    {
+      "scope": "Developer/preview",
+      "before": 88497,
+      "after": 113640,
+      "change": 25143
+    },
+    {
+      "scope": "Founder preview",
+      "before": 52567,
+      "after": 58029,
+      "change": 5462
+    },
+    {
+      "scope": "Tests",
+      "before": 287218,
+      "after": 293110,
+      "change": 5892
+    }
+  ]
+}

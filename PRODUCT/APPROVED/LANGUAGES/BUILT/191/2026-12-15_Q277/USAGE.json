@@ -1,0 +1,67 @@
+{
+  "measured_at": "2026-12-15T17:04:55.531643+00:00",
+  "unit": "Reported token counts at checkpoint. Includes cached input and repeated context. Counts only.",
+  "threads": [
+    {
+      "owner": true,
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "started_utc": "2026-12-15T15:21:58+00:00",
+      "db_tokens": 58876751,
+      "reported": {
+        "input_tokens": 58781474,
+        "cached_input_tokens": 58324752,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 95277,
+        "reasoning_output_tokens": 11100,
+        "total_tokens": 58876751
+      }
+    },
+    {
+      "owner": false,
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "started_utc": "2026-12-15T15:22:27+00:00",
+      "db_tokens": 15978816,
+      "reported": {
+        "input_tokens": 15958659,
+        "cached_input_tokens": 15775909,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20157,
+        "reasoning_output_tokens": 1177,
+        "total_tokens": 15978816
+      }
+    },
+    {
+      "owner": false,
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "started_utc": "2026-12-15T15:22:31+00:00",
+      "db_tokens": 14307964,
+      "reported": {
+        "input_tokens": 14283239,
+        "cached_input_tokens": 14012065,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 24725,
+        "reasoning_output_tokens": 4076,
+        "total_tokens": 14307964
+      }
+    },
+    {
+      "owner": false,
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "started_utc": "2026-12-15T15:29:38+00:00",
+      "db_tokens": 3796441,
+      "reported": {
+        "input_tokens": 3790607,
+        "cached_input_tokens": 3745449,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5834,
+        "reasoning_output_tokens": 47,
+        "total_tokens": 3796441
+      }
+    }
+  ],
+  "db_tokens_total": 92959972
+}

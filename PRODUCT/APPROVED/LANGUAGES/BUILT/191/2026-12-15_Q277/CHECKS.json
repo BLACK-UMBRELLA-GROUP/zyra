@@ -1,0 +1,1314 @@
+{
+  "driver2": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "check"
+    ],
+    "start": "2026-12-15T15:25:09.404549+00:00",
+    "seconds": 0.1,
+    "exit": 0,
+    "log_sha256": "2f6531b564ccf2e8acbdfd1c0de442711621838a37885ca3a2fd8f8957b3acd9"
+  },
+  "analyzer": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "start": "2026-12-15T15:25:09.488140+00:00",
+    "seconds": 11.5,
+    "exit": 0,
+    "log_sha256": "bd251cb3307750e2455c70d4073d99ef34023c2a892efd587da969c356b36994"
+  },
+  "additional": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_ios_testflight_release_preflight_test.dart",
+      "test/photo_gallery_add_page_test.dart",
+      "test/zyra_draft_browse_utility_presentation_test.dart"
+    ],
+    "start": "2026-12-15T15:25:21.030619+00:00",
+    "seconds": 11.2,
+    "exit": 0,
+    "log_sha256": "5d8e9fdf94d325132138abc8ea8fa7fb440fb944973f77ab6c920c89c9511808",
+    "counts": {
+      "success": 43
+    },
+    "errors": [],
+    "hidden": 7
+  },
+  "focused": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_app_language_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_language_presenters_test.dart",
+      "test/zyra_language_rtl_controls_test.dart",
+      "test/zyra_language_routes_test.dart",
+      "test/zyra_language_profile_identity_test.dart",
+      "test/zyra_language_region_copy_test.dart",
+      "test/zyra_controlled_profile_reference_test.dart",
+      "test/zyra_app_copy_rtl_test.dart",
+      "test/zyra_compound_number_bidi_test.dart",
+      "test/zyra_framework_region_test.dart",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_draft_journey_bio_presentation_test.dart",
+      "test/journey_inside_host_test.dart",
+      "test/guardian_journey_inside_host_test.dart",
+      "test/guardian_circle_topics_test.dart",
+      "test/guardian_circle_topics_source_test.dart",
+      "test/preview_navigation_checkpoint_test.dart",
+      "test/menu_sheet_sizing_test.dart",
+      "test/popup_style_consistency_test.dart",
+      "test/floating_nav_bar_haptics_test.dart",
+      "test/floating_nav_confirmation_layout_test.dart",
+      "test/floating_nav_dot_clearance_test.dart",
+      "test/lock15_quick_access_and_swipe_test.dart",
+      "test/zyra_membership_choices_test.dart",
+      "test/zyra_profile_video_trim_screen_test.dart",
+      "test/zyra_profile_details_photo_test.dart",
+      "test/zyra_profile_details_first_test.dart",
+      "test/zyra_browse_gallery_design_test.dart",
+      "test/loading_meet_and_pass_test.dart",
+      "test/lock21_settings_haptics_test.dart",
+      "test/zyra_phone_access_lock12_test.dart",
+      "test/help_support_preview_reuse_test.dart",
+      "test/help_truth_test.dart",
+      "test/zyra_help_safety_preview_test.dart",
+      "test/zyra_request_activity_presentation_test.dart",
+      "test/zyra_full_profile_preview_test.dart",
+      "test/zyra_membership_preview_test.dart",
+      "test/guardian_circle_shared_summary_presentation_test.dart",
+      "test/guardian_circle_discussion_bubble_test.dart",
+      "test/guardian_circle_picker_styles_test.dart",
+      "test/guardian_circle_topic_options_test.dart",
+      "test/visual/lock8_v7_guardian_action_test.dart",
+      "test/onboarding_structure_test.dart",
+      "test/compatibility_stage1_manifest_test.dart",
+      "test/compatibility_stage1_validation_test.dart",
+      "test/compatibility_stage1_applicability_test.dart",
+      "test/compatibility_editors_test.dart",
+      "test/onboarding_checkpoint_persistence_test.dart",
+      "test/onboarding_compatibility_flow_test.dart",
+      "test/onboarding_progress_consistency_test.dart",
+      "test/visual/line92_result_quick_check_test.dart",
+      "test/visual/line92_preference_quick_check_test.dart",
+      "test/membership_wallet_visual_test.dart",
+      "test/one_journey_timeline_test.dart",
+      "test/retained_photo_editor_reuse_test.dart",
+      "test/retained_profile_editor_reuse_test.dart",
+      "test/guardianship_manager_phase1_old_app_test.dart",
+      "test/line197_answer_move_test.dart",
+      "test/line197_question_bank_test.dart",
+      "test/line197_preview_checkpoint_test.dart",
+      "test/line121_signup_account_session_test.dart",
+      "test/line139_profile_edit_session_test.dart",
+      "test/zyra_rendered_text_audit_controls_test.dart"
+    ],
+    "start": "2026-12-15T15:25:32.250291+00:00",
+    "seconds": 172.8,
+    "exit": 0,
+    "log_sha256": "31933395f8907d66e91c8a7ed654b401a4fbd0fa23a85dc20bc6ec58b77af8fc",
+    "counts": {
+      "success": 1660
+    },
+    "errors": [],
+    "hidden": 110
+  },
+  "partner_route": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--reporter",
+      "json",
+      "test/visual/line126_remaining_routes_test.dart",
+      "--plain-name",
+      "retired quick check uses Partner preferences"
+    ],
+    "start": "2026-12-15T15:28:25.094581+00:00",
+    "seconds": 6.9,
+    "exit": 0,
+    "log_sha256": "a9aabbc6909696a28647021b49e70325a2baa5fa395bf5c84fdc6c00bb5aeb5b",
+    "counts": {
+      "success": 2
+    },
+    "errors": [],
+    "hidden": 3
+  },
+  "developer_setup": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--reporter",
+      "json",
+      "test/zyra_developer_panel_entry_test.dart",
+      "--name",
+      "LOCK 34 (setup resumes|female setup|resumed setup|unfinished setup)"
+    ],
+    "start": "2026-12-15T15:28:31.959228+00:00",
+    "seconds": 7.5,
+    "exit": 0,
+    "log_sha256": "0db12e27f899b980d345f6f0ef496ea8634738c279d849011314f1cd39dc3471",
+    "counts": {
+      "success": 5
+    },
+    "errors": [],
+    "hidden": 3
+  },
+  "captures": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "--dart-define=ZYRA_LINE191_CAPTURE=true",
+      "test/visual/line191_language_capture_test.dart",
+      "test/visual/line191_language_extra_capture_test.dart"
+    ],
+    "start": "2026-12-15T15:28:39.421820+00:00",
+    "seconds": 50.8,
+    "exit": 0,
+    "log_sha256": "e0b643f372f6b6f90bae05d948d07a4e26151cdd709099cf2f28ad0d3fc893cf",
+    "counts": {
+      "success": 10
+    },
+    "errors": [],
+    "hidden": 6
+  },
+  "custom-titles": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/journey_peer_guardians_presentation_test.dart",
+      "test/zyra_draft_compatibility_route_test.dart",
+      "test/one_journey_current_presentation_test.dart",
+      "test/request_shell_titles_circle_test.dart",
+      "test/zyra_request_page_titles_test.dart",
+      "test/compatibility_route_toggle_test.dart",
+      "test/zyra_code_capture_lifetime_test.dart",
+      "test/zyra_draft_compatibility_score_designs_test.dart",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_ios_testflight_release_preflight_test.dart",
+      "test/photo_gallery_add_page_test.dart"
+    ],
+    "start": "2026-12-15T15:29:32.128681+00:00",
+    "seconds": 52.7,
+    "exit": 1,
+    "log_sha256": "25fc7ef4041e60e97be9f2746475e43def0ea30f45b6da53467b98df7d36822f",
+    "counts": {
+      "success": 210,
+      "error": 3
+    },
+    "errors": [
+      "Test failed. See exception logs above.\nThe test description was: all five actual tabs in each role share title style and position at both phone sizes",
+      "Test failed. See exception logs above.\nThe test description was: main 1 Journey title",
+      "Test failed. See exception logs above.\nThe test description was: main 1 Journey title narrow"
+    ],
+    "hidden": 24
+  },
+  "startup": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/one_journey_guardian_details_polish_test.dart",
+      "test/one_journey_monthly_capacity_widget_test.dart",
+      "test/one_journey_theme_actions_test.dart",
+      "test/one_journey_card_expansion_test.dart",
+      "test/one_journey_full_capacity_flow_test.dart",
+      "test/one_journey_back_button_preview_test.dart",
+      "test/one_journey_compact_controls_test.dart",
+      "test/guardian_circle_close_integration_test.dart",
+      "test/request_page_options_context_test.dart",
+      "test/view_request_draft_widget_test.dart",
+      "--name",
+      "current history toggle|monthly starts with three|selected place keeps|Journey cards push|actual shell capacity|Compact 2x Circle|compact Browse page options preserve|compact exit returns|starts with locked Topics|never inherits Seeker-only|owns only its current|Browse filters Apply|protected launcher opens|onBeforeOpen account drift|ordinary launcher is absent"
+    ],
+    "start": "2026-12-15T15:30:28.434596+00:00",
+    "seconds": 30.6,
+    "exit": 0,
+    "log_sha256": "af555a2646c9e6c5d0fa7796de1fd8f027dc917b76b6cafc2c960085d85948d0",
+    "counts": {
+      "success": 25
+    },
+    "errors": [],
+    "hidden": 30
+  },
+  "analyzer-final": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "start": "2026-12-15T15:30:59.058941+00:00",
+    "seconds": 13.1,
+    "exit": 0,
+    "log_sha256": "22d4fc4cbe4a62b4124243514027a57e76e7f3ed7d84acfb9735705dbc574ec5"
+  },
+  "analyzer-guardian": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "start": "2026-12-15T15:32:21.556951+00:00",
+    "seconds": 13.7,
+    "exit": 0,
+    "log_sha256": "5d0ed1eea96aa0d50b084b1a6c8bb00104800e5cf2f496410fc6e5e0dd048ee8"
+  },
+  "custom-guardian": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_language_presenters_test.dart",
+      "test/guardian_focus_dashboard_test.dart",
+      "test/request_shell_titles_circle_test.dart",
+      "test/zyra_request_page_titles_test.dart",
+      "test/line147_family_introduction_test.dart",
+      "test/line147_q227_test.dart"
+    ],
+    "start": "2026-12-15T15:32:35.293994+00:00",
+    "seconds": 35.9,
+    "exit": 0,
+    "log_sha256": "0ff292b82f0b04af5e921c6d3c694926fb7b730c3063121448b2ff78dbb93010",
+    "counts": {
+      "success": 95
+    },
+    "errors": [],
+    "hidden": 14
+  },
+  "analyzer-release": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "start": "2026-12-15T15:33:47.692378+00:00",
+    "seconds": 12.2,
+    "exit": 0,
+    "log_sha256": "fd786f5422ec9671059dab1414d9655f9aae3dd3a0f34076c37c4f91de1ca7d7"
+  },
+  "custom-release": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_language_presenters_test.dart",
+      "test/guardian_focus_dashboard_test.dart",
+      "test/request_shell_titles_circle_test.dart",
+      "test/zyra_request_page_titles_test.dart",
+      "test/line147_family_introduction_test.dart",
+      "test/line147_q227_test.dart",
+      "test/filters_lock10_accessibility_test.dart",
+      "test/filters_lock10_v7_test.dart",
+      "test/photo_gallery_add_page_test.dart",
+      "test/guardian_card_shell_test.dart",
+      "test/guardian_card_interaction_test.dart",
+      "test/line121_signup_account_session_test.dart"
+    ],
+    "start": "2026-12-15T15:33:59.901436+00:00",
+    "seconds": 52.9,
+    "exit": 0,
+    "log_sha256": "35f70b032fd215a433d1425987ce1ac2e246ad7e7a8484267e627c7618172f35",
+    "counts": {
+      "success": 203
+    },
+    "errors": [],
+    "hidden": 30
+  },
+  "captures-release": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "--dart-define=ZYRA_LINE191_CAPTURE=true",
+      "test/visual/line191_language_capture_test.dart",
+      "test/visual/line191_language_extra_capture_test.dart"
+    ],
+    "start": "2026-12-15T15:34:52.843052+00:00",
+    "seconds": 45.4,
+    "exit": 0,
+    "log_sha256": "530681b8e9dff624da02a364bd9c06672964ebb1bfbfd1b5e0d810dd3189d413",
+    "counts": {
+      "success": 10
+    },
+    "errors": [],
+    "hidden": 6
+  },
+  "pre_q19": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "test/zyra_language_source_scan_test.dart",
+      "--plain-name",
+      "current controlled source data"
+    ],
+    "observed": "Five missing entries for retained q19. Fixed in all 24 files and included in subsequent passing checks.",
+    "log_sha256": "aca383aa8c1e9a3dc603383716c875efe1ba2db8981349986be40f199d3089c3"
+  },
+  "node": {
+    "command": [
+      "node",
+      "--test",
+      "tooling/language_ios_projection.test.mjs"
+    ],
+    "tests_passed": 6,
+    "log_sha256": "71d7a8559dced643a6b820d953d3f336e99b743e0738b606fd85f1eb5c664687",
+    "native_build": false
+  },
+  "scope": "2,372 distinct non-hidden focused cases plus 10 capture cases across 118 suites during this recovery. Counted by file and test name, excluding skips, repeats and hidden setup. Changed cases rechecked. First title run had 3 failures: Guardian home omitted localization and Journey start alignment was compared to physical left. Final cases assert actual LTR, alignment, style and geometry. No relaxation of layout or data assertions.",
+  "analyzer-corrected": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "start": "2026-12-15T16:15:32.525772+00:00",
+    "seconds": 12.4,
+    "exit": 0,
+    "log_sha256": "24e1fe8444bafc17312f1602eda520d1d4703deebcf6f1445982f87bcd8df514"
+  },
+  "analyzer-handoff": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "start": "2026-12-15T16:42:48.884592+00:00",
+    "seconds": 11.5,
+    "exit": 0,
+    "log_sha256": "30f9d5e6a10cc276c108d3cf4cc645337f56b0d223c8a61d2846ecc509258db8"
+  },
+  "analyzer-limits": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "start": "2026-12-15T16:00:02.125770+00:00",
+    "seconds": 11.9,
+    "exit": 0,
+    "log_sha256": "e109a19939a9128378fd50a2f9e3b4f2d3e189d5633fb59ebad9ead5fc79b421"
+  },
+  "analyzer-motion": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "start": "2026-12-15T15:58:33.953575+00:00",
+    "seconds": 12.2,
+    "exit": 0,
+    "log_sha256": "fd786f5422ec9671059dab1414d9655f9aae3dd3a0f34076c37c4f91de1ca7d7"
+  },
+  "analyzer-plan": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "start": "2026-12-15T15:56:25.416592+00:00",
+    "seconds": 13.2,
+    "exit": 0,
+    "log_sha256": "a49fa209c8f7e13c39d15d60e9ce9d7de6f84ff5dc629d9f45b0da2a49f92a65"
+  },
+  "analyzer-repair": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "analyze",
+      "--no-pub"
+    ],
+    "start": "2026-12-15T15:52:44.812034+00:00",
+    "seconds": 11.6,
+    "exit": 0,
+    "log_sha256": "66ee94b0ddf31c9489a33d2fcc04f2a33a4d406dbe4dccf797642141266871e6"
+  },
+  "assigned-2": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/view_request_draft_widget_test.dart",
+      "test/visual/lock24_tab_spacing_test.dart",
+      "--name",
+      "own Profile Preview has visible|LOCK24 Guardian-One-|fictional block excludes Browse|blocked active Journey retains|fresh whole-app real-font candidates"
+    ],
+    "start": "2026-12-15T15:52:04.865037+00:00",
+    "seconds": 16.0,
+    "exit": 0,
+    "log_sha256": "6e596234befd05245a1e14640c725012e73649d2d68d50fed15d4465839cf9ab",
+    "counts": {
+      "success": 10
+    },
+    "errors": [],
+    "hidden": 6
+  },
+  "assigned-cover-final": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/founder_launch_style_test.dart",
+      "--name",
+      "long quiet cover expires|runtime redeparture|quiet refresh retained recovery"
+    ],
+    "start": "2026-12-15T16:15:50.647088+00:00",
+    "seconds": 10.3,
+    "exit": 0,
+    "log_sha256": "b9b21fb0922af4555b69e5e235fbbada681076aa392cd51e4069b6280b3d6ee2",
+    "counts": {
+      "success": 7
+    },
+    "errors": [],
+    "hidden": 3
+  },
+  "assigned-details": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/line121_signup_preview_widget_test.dart",
+      "--name",
+      "Compact enlarged text keeps long steps"
+    ],
+    "start": "2026-12-15T15:55:21.992576+00:00",
+    "seconds": 3.1,
+    "exit": 1,
+    "log_sha256": "7a2de370a3168fdb4711d1bf4d462a5285b1bf26f6904b7ee0c2b30288347d85",
+    "counts": {
+      "error": 1
+    },
+    "errors": [
+      "Test failed. See exception logs above.\nThe test description was: Compact enlarged text keeps long steps and actions scrollable"
+    ],
+    "hidden": 1
+  },
+  "assigned-diagnostics": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/line121_signup_preview_widget_test.dart",
+      "--name",
+      "Compact enlarged text keeps long steps"
+    ],
+    "start": "2026-12-15T15:55:15.963638+00:00",
+    "seconds": 2.1,
+    "exit": 1,
+    "log_sha256": "ef5252c0d3e79bc80ba95c66c82e7c924f3bba4622130d718c54a00b903aa3f2",
+    "counts": {
+      "error": 1
+    },
+    "errors": [
+      "The temporary diagnostic listener used an unavailable print function. No case ran. Corrected for assigned-details and removed the listener before retesting."
+    ],
+    "hidden": 0
+  },
+  "assigned-drag": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/line121_signup_preview_widget_test.dart",
+      "--name",
+      "A moving compact membership card"
+    ],
+    "start": "2026-12-15T15:57:53.108759+00:00",
+    "seconds": 3.6,
+    "exit": 1,
+    "log_sha256": "03837042c324f3dc756fa18239db994f475dfecc0825d7f8491fff1a84036ea6",
+    "counts": {
+      "error": 1
+    },
+    "errors": [
+      "Test failed. See exception logs above.\nThe test description was: A moving compact membership card stays above fine print"
+    ],
+    "hidden": 1
+  },
+  "assigned-drag-motion": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/line121_signup_preview_widget_test.dart",
+      "--name",
+      "A moving compact membership card"
+    ],
+    "start": "2026-12-15T15:58:06.711251+00:00",
+    "seconds": 3.2,
+    "exit": 1,
+    "log_sha256": "2c93b06b16cb7588963844e0400f0002b69557f5e17e25eddbe27edc89135bf6",
+    "counts": {
+      "error": 1
+    },
+    "errors": [
+      "Test failed. See exception logs above.\nThe test description was: A moving compact membership card stays above fine print"
+    ],
+    "hidden": 1
+  },
+  "assigned-founders": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/founder_launch_style_test.dart",
+      "--name",
+      "redeparture|re-departure|long quiet cover expires|quiet refresh photo-stall|quiet refresh retained recovery|warm handover waits"
+    ],
+    "start": "2026-12-15T16:14:17.939331+00:00",
+    "seconds": 11.1,
+    "exit": 0,
+    "log_sha256": "9d7d7453e479267b4606e4cc31511471be476a5d2a692a96e1be94777c86f06e",
+    "counts": {
+      "success": 10
+    },
+    "errors": [],
+    "hidden": 3
+  },
+  "assigned-recovery": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/founder_launch_style_test.dart",
+      "--name",
+      "long quiet cover expires"
+    ],
+    "start": "2026-12-15T16:42:07.208743+00:00",
+    "seconds": 8.3,
+    "exit": 0,
+    "log_sha256": "9badd5a328006df23e6894ef7be946018642dae7423d0dfb31ff50c6aea69836",
+    "counts": {
+      "success": 1
+    },
+    "errors": [],
+    "hidden": 3
+  },
+  "assigned-repeat1": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/founder_launch_style_test.dart",
+      "--name",
+      "long quiet cover expires"
+    ],
+    "start": "2026-12-15T16:42:32.023164+00:00",
+    "seconds": 6.0,
+    "exit": 0,
+    "log_sha256": "87bd8ff4f09c2625108b78c3f03e404bdf078cea478b7c7ac773c8fa14c6e953",
+    "counts": {
+      "success": 1
+    },
+    "errors": [],
+    "hidden": 3
+  },
+  "assigned-repeat2": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/founder_launch_style_test.dart",
+      "--name",
+      "long quiet cover expires"
+    ],
+    "start": "2026-12-15T16:42:38.020752+00:00",
+    "seconds": 5.5,
+    "exit": 0,
+    "log_sha256": "37623a662511dc1eb79c6a3e348988223a3a985bdd6da24a591dc278a0133d3c",
+    "counts": {
+      "success": 1
+    },
+    "errors": [],
+    "hidden": 3
+  },
+  "assigned-repeat3": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/founder_launch_style_test.dart",
+      "--name",
+      "long quiet cover expires"
+    ],
+    "start": "2026-12-15T16:42:43.514991+00:00",
+    "seconds": 5.4,
+    "exit": 0,
+    "log_sha256": "82ff3b3912ea368c3c04b230d258e41d9cd03ec143dc9d40377ebe0b90aba6a9",
+    "counts": {
+      "success": 1
+    },
+    "errors": [],
+    "hidden": 3
+  },
+  "assigned-signup-red": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/line121_signup_preview_widget_test.dart",
+      "--name",
+      "Compact enlarged text keeps long steps"
+    ],
+    "start": "2026-12-15T15:54:31.843728+00:00",
+    "seconds": 3.6,
+    "exit": 1,
+    "log_sha256": "39c3a452d60b621743f056265fe19c09fbe02e8e30accd69559722dc10c9d0c0",
+    "counts": {
+      "error": 1
+    },
+    "errors": [
+      "Test failed. See exception logs above.\nThe test description was: Compact enlarged text keeps long steps and actions scrollable"
+    ],
+    "hidden": 1
+  },
+  "assigned-stores": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/journey_block_hide_v2_guard_test.dart",
+      "test/one_journey_bottom_close_cue_test.dart",
+      "test/one_journey_prior_compatibility_access_test.dart",
+      "test/one_journey_stage_disclosure_test.dart",
+      "test/one_journey_timeline_controls_test.dart",
+      "test/visual/lock13_journey_tab_test.dart",
+      "test/zyra_compatibility_design_choices_test.dart",
+      "--name",
+      "owned modal ends exact active Journey with 1|Seeker root tabs have no Back return|unspent credits alone|completed Compatibility enters separate Bio|preparing Timeline records|LOCK13 default B states|actual compatibility toggle has no design"
+    ],
+    "start": "2026-12-15T16:06:10.088325+00:00",
+    "seconds": 14.3,
+    "exit": 0,
+    "log_sha256": "c3cebc10bab1f56426326a273394fe5373f908a9340cc7f1b2d9f24e35397eec",
+    "counts": {
+      "success": 8
+    },
+    "errors": [],
+    "hidden": 17
+  },
+  "captures-corrected": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "--dart-define=ZYRA_LINE191_CAPTURE=true",
+      "test/visual/line191_language_capture_test.dart",
+      "test/visual/line191_language_extra_capture_test.dart"
+    ],
+    "start": "2026-12-15T16:16:30.498889+00:00",
+    "seconds": 50.5,
+    "exit": 0,
+    "log_sha256": "dfe8782e1c3770b996af10afbebb02d5b2a71b554ab6e9a8435d158b2f5fcb88",
+    "counts": {
+      "success": 10
+    },
+    "errors": [],
+    "hidden": 6
+  },
+  "captures-motion": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "--dart-define=ZYRA_LINE191_CAPTURE=true",
+      "test/visual/line191_language_capture_test.dart",
+      "test/visual/line191_language_extra_capture_test.dart"
+    ],
+    "start": "2026-12-15T15:59:10.950728+00:00",
+    "seconds": 44.9,
+    "exit": 0,
+    "log_sha256": "b19a14c905c780c68515e14a56b09076a43eff0c606c2dfe441e0c0440242267",
+    "counts": {
+      "success": 10
+    },
+    "errors": [],
+    "hidden": 6
+  },
+  "captures-plan": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "--dart-define=ZYRA_LINE191_CAPTURE=true",
+      "test/visual/line191_language_capture_test.dart",
+      "test/visual/line191_language_extra_capture_test.dart"
+    ],
+    "start": "2026-12-15T15:57:03.786295+00:00",
+    "seconds": 45.1,
+    "exit": 0,
+    "log_sha256": "a50bb34a8f51ed3907ad86475a79376ab3a1757ebf6623470bc26984b662f924",
+    "counts": {
+      "success": 10
+    },
+    "errors": [],
+    "hidden": 6
+  },
+  "captures-repair": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "--dart-define=ZYRA_LINE191_CAPTURE=true",
+      "test/visual/line191_language_capture_test.dart",
+      "test/visual/line191_language_extra_capture_test.dart"
+    ],
+    "start": "2026-12-15T15:53:23.010644+00:00",
+    "seconds": 45.2,
+    "exit": 0,
+    "log_sha256": "8a7a2149e7fa49fa2595512c76dca3d0414d0bb69f7c28602aa120b11c27c5e9",
+    "counts": {
+      "success": 10
+    },
+    "errors": [],
+    "hidden": 6
+  },
+  "custom-archive": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/guardian_journey_q266_host_test.dart",
+      "test/request_page_options_context_test.dart"
+    ],
+    "start": "2026-12-15T15:51:22.508598+00:00",
+    "seconds": 33.6,
+    "exit": 0,
+    "log_sha256": "a7adc96499f21441814ac85c4a466146b4e04c237b50c169eeae5fe9995c1da7",
+    "counts": {
+      "success": 49
+    },
+    "errors": [],
+    "hidden": 8
+  },
+  "custom-archive-red": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_language_source_scan_test.dart"
+    ],
+    "start": "2026-12-15T15:50:55.758772+00:00",
+    "seconds": 14.5,
+    "exit": 1,
+    "log_sha256": "7a580b22cde052b2cf9da61d0d03f3809adb6624e8bbe4ac2b806ab7983bb7c5",
+    "counts": {
+      "success": 6,
+      "failure": 1
+    },
+    "errors": [
+      "Expected: empty\n  Actual: [\n            {\n              'file': 'lib/dev/zyra_one_journey_concept_shell.dart',\n              'name': 'ZyraRequestActivityEmpty',\n              'offset': 260085,\n       "
+    ],
+    "hidden": 1
+  },
+  "custom-corrected": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_language_presenters_test.dart",
+      "test/zyra_language_routes_test.dart",
+      "test/zyra_language_rtl_controls_test.dart",
+      "test/guardian_network_membership_gate_test.dart",
+      "test/line121_signup_preview_widget_test.dart"
+    ],
+    "start": "2026-12-15T16:16:00.928862+00:00",
+    "seconds": 29.6,
+    "exit": 0,
+    "log_sha256": "4f78702e627c071b0d02fa6c7aaa9564cdf24d39793a87081197d61b611ae497",
+    "counts": {
+      "success": 59
+    },
+    "errors": [],
+    "hidden": 11
+  },
+  "custom-first0": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/one_journey_ended_card_test.dart",
+      "test/one_journey_guardian_agreement_flow_test.dart",
+      "test/guardian_journey_q266_test.dart",
+      "test/one_journey_portrait_card_layout_test.dart"
+    ],
+    "start": "2026-12-15T15:54:51.610721+00:00",
+    "seconds": 18.1,
+    "exit": 0,
+    "log_sha256": "184f8400c5f8e0b4bb319a5f60a58159c9f2b91fc544b0f75ad9c55974e86161",
+    "counts": {
+      "success": 59
+    },
+    "errors": [],
+    "hidden": 10
+  },
+  "custom-founder-all": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/founder_launch_style_test.dart"
+    ],
+    "start": "2026-12-15T16:14:31.940638+00:00",
+    "seconds": 60.6,
+    "exit": 0,
+    "log_sha256": "57f3993a9037a559c1f6a3da3b5239aa5fb6a615945689a3f23c5586762ae5be",
+    "counts": {
+      "success": 100
+    },
+    "errors": [],
+    "hidden": 3
+  },
+  "custom-handoff": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/founder_launch_style_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_language_source_scan_test.dart"
+    ],
+    "start": "2026-12-15T16:43:00.341996+00:00",
+    "seconds": 77.4,
+    "exit": 0,
+    "log_sha256": "f4ade9b87060900fc2b070af4983bcda3699e80f115b44ce87757f6b2a66076f",
+    "counts": {
+      "success": 110
+    },
+    "errors": [],
+    "hidden": 5
+  },
+  "custom-languages": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_language_presenters_test.dart",
+      "test/zyra_language_profile_identity_test.dart",
+      "test/zyra_language_region_copy_test.dart",
+      "test/zyra_language_routes_test.dart",
+      "test/zyra_language_rtl_controls_test.dart"
+    ],
+    "start": "2026-12-15T15:52:56.422883+00:00",
+    "seconds": 26.6,
+    "exit": 0,
+    "log_sha256": "c8c8956327acf76bcdd1d383c31cf6a4c4552c311b27a89e6ebcc1774fe13d19",
+    "counts": {
+      "success": 46
+    },
+    "errors": [],
+    "hidden": 9
+  },
+  "custom-limits": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_language_rtl_controls_test.dart",
+      "test/zyra_motion_test.dart",
+      "test/guardian_design_control_test.dart",
+      "test/line121_signup_preview_widget_test.dart",
+      "test/line121_signup_account_session_test.dart"
+    ],
+    "start": "2026-12-15T16:00:13.998702+00:00",
+    "seconds": 25.7,
+    "exit": 0,
+    "log_sha256": "e31716f1fa01a0a45220c10ac7b6981eada1f5010cf20bbef19b4b98298c8492",
+    "counts": {
+      "success": 49
+    },
+    "errors": [],
+    "hidden": 7
+  },
+  "custom-motion": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_language_rtl_controls_test.dart",
+      "test/zyra_motion_test.dart",
+      "test/guardian_design_control_test.dart",
+      "test/line121_signup_preview_widget_test.dart",
+      "test/line121_signup_account_session_test.dart"
+    ],
+    "start": "2026-12-15T15:58:46.159286+00:00",
+    "seconds": 24.8,
+    "exit": 0,
+    "log_sha256": "560930e7fffbbf4755739e918997368b35ac8bd0df57242737dfa06df1efebba",
+    "counts": {
+      "success": 49
+    },
+    "errors": [],
+    "hidden": 7
+  },
+  "custom-network": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/guardian_network_membership_gate_test.dart",
+      "test/zyra_language_presenters_test.dart"
+    ],
+    "start": "2026-12-15T16:14:08.200981+00:00",
+    "seconds": 8.5,
+    "exit": 0,
+    "log_sha256": "a78725928f4652c2b40cecc30c0963939df4a99a4f3fab959672d21dca255e21",
+    "counts": {
+      "success": 25
+    },
+    "errors": [],
+    "hidden": 4
+  },
+  "custom-plan": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/line121_signup_preview_widget_test.dart"
+    ],
+    "start": "2026-12-15T15:55:47.249394+00:00",
+    "seconds": 5.5,
+    "exit": 0,
+    "log_sha256": "ac8df78a427fdbe3f0fc611a1cb1ea5a01f37b37411a0872da0d2107d9270dfb",
+    "counts": {
+      "success": 14
+    },
+    "errors": [],
+    "hidden": 1
+  },
+  "custom-plan-extended": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/line121_signup_preview_widget_test.dart"
+    ],
+    "start": "2026-12-15T15:56:05.775193+00:00",
+    "seconds": 4.5,
+    "exit": 0,
+    "log_sha256": "34ab95ab050afa547d0a399113f58fa748d71664dff1f0ba9eef80efbdd09b79",
+    "counts": {
+      "success": 15
+    },
+    "errors": [],
+    "hidden": 1
+  },
+  "custom-plan-motion": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/line121_signup_preview_widget_test.dart"
+    ],
+    "start": "2026-12-15T15:58:18.094530+00:00",
+    "seconds": 5.6,
+    "exit": 0,
+    "log_sha256": "9094bfd971c0323cf4a08fc668277b2b6847920b4cfd9d3c6d5cfe1faccf106f",
+    "counts": {
+      "success": 16
+    },
+    "errors": [],
+    "hidden": 1
+  },
+  "custom-plan-review": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/zyra_language_source_scan_test.dart",
+      "test/zyra_language_catalog_test.dart",
+      "test/zyra_language_presenters_test.dart",
+      "test/line121_signup_preview_widget_test.dart",
+      "test/line121_signup_account_session_test.dart"
+    ],
+    "start": "2026-12-15T15:56:38.620878+00:00",
+    "seconds": 25.2,
+    "exit": 0,
+    "log_sha256": "11f0f00b9a779ce48a862424ffa2f1964eba58403337497ea575b76190540422",
+    "counts": {
+      "success": 53
+    },
+    "errors": [],
+    "hidden": 5
+  },
+  "custom-runtime": {
+    "command": [
+      "node",
+      "tooling/no_git_driver.mjs",
+      "flutter",
+      "test",
+      "--no-pub",
+      "--concurrency=1",
+      "--reporter",
+      "json",
+      "test/startup_preparation_handoff_test.dart",
+      "test/zyra_internal_preview_banner_test.dart",
+      "test/zyra_developer_access_test.dart",
+      "test/visual/lock19_guardian_card_capture_test.dart",
+      "test/one_journey_compact_controls_test.dart",
+      "test/one_journey_full_capacity_flow_test.dart"
+    ],
+    "start": "2026-12-15T16:13:33.365835+00:00",
+    "seconds": 34.7,
+    "exit": 0,
+    "log_sha256": "c965ccf0c4a28cda8967685cd03f33aee80051f589531434223cd8c7a57f49bd",
+    "counts": {
+      "success": 107
+    },
+    "errors": [],
+    "hidden": 16
+  },
+  "measured": {
+    "focused": 2372,
+    "captures": 10,
+    "suites": 118,
+    "unconfirmed": []
+  },
+  "last_correction": "Run 49587260799 left a single failed post-release photo assertion at founder_launch_style_test.dart:3284. Waiting for fresh paint at the same simulated instant closes the gap between the fake frame clock and asynchronous decoding. The test still proves the exact 10 s recovery threshold and duplicate resume at 32 ms, stale owner rejection, no forwarding, new shell authority, My ZYRA and subsequent short restoration. Three isolated reruns passed before the complete file and language gates.",
+  "repair": "The first hosted run exposed further case failures. The stricter empty-state scan reproduced the missing Timeline sentence. Compact membership overflowed by 137 px at 320 × 568 with 2x text. A reduced-motion fixture first hid the second card during a drag. With motion explicitly enabled, Basic to One overlapped fine print by 68 px. The new focused tests cover both choices, reachability, both mid-drag bounds and invalid neighbours. The plan track reserves space for the taller visible card in the accessible scroll. The default bounded layout is unchanged. The startup path uses the approved quiet wait and tests deliver language assets separately from held photos. Only typed app fragments undergo nested translation. An Arabic regression checks a literal name identical to a catalog key. See HOSTED.json for exact job outcomes."
+}

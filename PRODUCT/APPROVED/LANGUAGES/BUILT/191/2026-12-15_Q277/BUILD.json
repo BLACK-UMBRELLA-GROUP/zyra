@@ -1,0 +1,13 @@
+{
+  "commitSha": "78987df9507fd46e52b35605ef10b6be0ba1ce69",
+  "commitRole": "Last test correction. All app inputs match the local capture commit and only the Founder launch test changed.",
+  "flutterVersion": "3.44.2",
+  "buildMode": "protected Flutter widget tests, no native build",
+  "buildTimestamp": "2026-12-15T16:16:30.498889+00:00",
+  "native_test_build": "2026-12-08 Q276 unsigned profile build accepted once by Q277 / DR-ZYRA-473. See ../2026-12-08_Q276/BUILD.json and NATIVE_ATTEMPT.json. Compiler succeeded but 11 fetch lines broke cache-only proof, three without cached markers. No repeat or zero-download claim. Native, package and guard inputs identical to held.",
+  "native_speaker_review": false,
+  "phone_installed": false,
+  "inference": false,
+  "live": false,
+  "captureSource": "0b65888ede76e04a09286ecdd90c8c196de8f6a0"
+}

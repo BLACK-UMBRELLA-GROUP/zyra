@@ -1,0 +1,21 @@
+{
+  "initial_inputs": [
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/LANGUAGES/BRIEFS/BUILD_BRIEF_2026-12-04_LANGUAGES.md",
+      "sha256": "659402c5b9f3f020b20430382ce796d4f606d76c25f56a491de32479bf05a156",
+      "bytes": 10339
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/LANGUAGES/RECORD/LANGUAGES_SPEC_CURRENT_VERSION_V2.md",
+      "sha256": "5ec63e8e94baab7558dba6bfd849d6c1fa6c15ba0d8e300627191758e98f82c4",
+      "bytes": 7907
+    },
+    {
+      "path": "ZYRA/PRODUCT/APPROVED/LANGUAGES/RECORD/LOCK_RECORD.md",
+      "sha256": "d790888add10b7cfd0f52d262d8b6fb9ee9969050a37c5f2812b446c0d3e82a8",
+      "bytes": 2551
+    }
+  ],
+  "mounted": "INPUTS.json records the verified archive and updated references at closeout.",
+  "reconciliation": "Checked the initial brief hash again by reversing its one V3 path annotation in memory. The original LOCK record bytes are an unchanged prefix, followed by the 16:20 decision. The V2 spec moved without a byte change. No master or prototype input drift. The new 25th language belongs to line 201 under DR-ZYRA-474. No later line executed or dispatched."
+}

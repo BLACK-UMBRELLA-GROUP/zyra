@@ -1,0 +1,47 @@
+{
+  "source": {
+    "base": "3469db48d17faa8a06a09a0fc7aa89d03ae43e71",
+    "commit": "5980b5554f1908edf381889cee1f0d29351d3a77",
+    "release_time": "2026-12-15T15:36:06.144701+00:00",
+    "paths": 239,
+    "foreign_staged_unchanged": 38,
+    "secret_scan_before_after": 0,
+    "remote_verified": true,
+    "source_worktree_clean": true
+  },
+  "A": "Redacted outgoing history scan before and after push. Zero findings. Evidence is independently scanned on its outgoing range.",
+  "B": "All 239 initial files scanned. Reviewed 1,290 matches. 1,111 numeric or money matches cover display labels, test data, layout offsets and language syntax. 174 wording matches concern approved app copy, identifiers and test data. Five address matches use public support or fixture addresses. No private documents. Locked member copy retained.",
+  "evidence_review": "544 apparent money matches in compressed PNG data with no textual metadata. The other 46 triggers cover 26 existing monetary or numeric app labels, 15 locked wording references and five public support addresses in the source inventories. No private material was added.",
+  "C": "No roadmap row completed.",
+  "D": "Version unchanged at 1.0.0+5. No tag or release.",
+  "E": "Neutral documentation. Locked app language preserved.",
+  "F": "SOURCE/README.md includes the two standing tests. Historical references reconciled in the source correction.",
+  "readme_closeout_sha256": "f0d8875e04819a80bade31600fb9ad07fc783683692249e32310103108c0af64",
+  "correction": {
+    "base": "5980b5554f1908edf381889cee1f0d29351d3a77",
+    "commit": "0b65888ede76e04a09286ecdd90c8c196de8f6a0",
+    "release_time": "2026-12-15T16:17:33.651537+00:00",
+    "paths": 43,
+    "foreign_staged_unchanged": 38,
+    "secret_scan_before_after": 0,
+    "remote_verified": true,
+    "source_worktree_clean": true
+  },
+  "clock_verified_test": {
+    "base": "0b65888ede76e04a09286ecdd90c8c196de8f6a0",
+    "commit": "78987df9507fd46e52b35605ef10b6be0ba1ce69",
+    "release_time": "2026-12-15T16:45:03.798543+00:00",
+    "paths": 1,
+    "foreign_staged_unchanged": 38,
+    "secret_scan_before_after": 0,
+    "remote_verified": true,
+    "source_worktree_clean": true
+  },
+  "clock_test_scan": "One unchanged example.invalid fixture address. No production or app change.",
+  "correction_review": {
+    "money": 627,
+    "wording": 168,
+    "email": 1
+  },
+  "review_scope": "Numeric matches in existing product and fixture copy, spacing, language syntax and public catalog wording reviewed. The sole address is an unchanged example.invalid test fixture. No private material. Same release and README scope. The two earlier queue references in SOURCE/README.md now record the completed inventory."
+}
