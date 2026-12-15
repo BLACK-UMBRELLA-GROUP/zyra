@@ -55,6 +55,28 @@ void main() {
     }
   }
 
+  test('LOCK55 applies both offer rates to the correct monthly plan', () {
+    for (final (guardian, full, half, eidPrice) in [
+      (false, '£19.99', '£9.99', '£14.99'),
+      (true, '£9.99', '£4.99', '£7.49'),
+    ]) {
+      for (final mode in ZyraRetentionMode.values) {
+        final offer = ZyraRetentionOfferPreview(mode: mode, guardian: guardian);
+        expect(offer.fullAmount, full);
+        expect(offer.halfAmount, half);
+        expect(offer.afterLine, contains('$full a month'));
+      }
+      final gift = zyraEidGiftPreview(
+        eid: ZyraPreviewEid.adha,
+        guardian: guardian,
+        one: true,
+        paid: true,
+      );
+      expect(gift!.appliesDiscount, isTrue);
+      expect(gift.detail, contains('$eidPrice instead of $full'));
+    }
+  });
+
   test('sample retention excludes trial, unpaid months and active wait', () {
     final accepted = DateTime.utc(2026, 8, 31);
     for (final mode in ZyraRetentionMode.values) {
@@ -127,9 +149,9 @@ void main() {
   });
 
   for (final (id, mode, guardian, stayText) in [
-    ('o02', ZyraRetentionMode.growth, false, 'Stay for £14.99 a month'),
-    ('o03', ZyraRetentionMode.normal, false, 'Stay for £14.99'),
-    ('o04', ZyraRetentionMode.growth, true, 'Stay for £9.99 a month'),
+    ('o02', ZyraRetentionMode.growth, false, 'Stay for £9.99 a month'),
+    ('o03', ZyraRetentionMode.normal, false, 'Stay for £9.99'),
+    ('o04', ZyraRetentionMode.growth, true, 'Stay for £4.99 a month'),
   ]) {
     testWidgets(
       '$id paid role opens locked offer and Continue reaches subscriptions',
@@ -179,7 +201,7 @@ void main() {
       await h.mount(tab: 4);
       await h.tap('concept_membership');
       await h.tap('concept_cancel_membership');
-      await h.tapText('Stay for £14.99 a month');
+      await h.tapText('Stay for £9.99 a month');
       expect(launches, hasLength(1));
       expect(
         find.text(
@@ -218,6 +240,12 @@ void main() {
       await h.tap('preview_open_eid_gift');
       h.assertPage('eid_gift_preview');
       expect(find.text(label), findsOneWidget);
+      if (id == 'o06' || id == 'o08') {
+        final price = guardian
+            ? 'Guardian One payment is £7.49 instead of £9.99'
+            : 'Seeker One payment is £14.99 instead of £19.99';
+        expect(find.textContaining(price), findsOneWidget);
+      }
       expect(
         find.text('Eid Mubarak, ${guardian ? 'Hassan' : 'Adam'}'),
         findsOneWidget,

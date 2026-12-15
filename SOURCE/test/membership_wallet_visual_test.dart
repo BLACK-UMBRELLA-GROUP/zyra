@@ -619,7 +619,7 @@ void main() {
     );
     expect(_key('membership-halo-guardianOne'), findsOneWidget);
     expect(_key('membership-pager-seeker'), findsNothing);
-    expect(find.text('£19.99'), findsOneWidget);
+    expect(find.text('£9.99'), findsOneWidget);
     expect(find.text('1 / 2'), findsOneWidget);
     await _capture(tester, '03-guardian-one-component');
     expect(tester.takeException(), isNull);
@@ -643,7 +643,7 @@ void main() {
         ),
       );
       expect(find.byType(PageView), findsNothing);
-      expect(find.text('5% saving'), findsOneWidget);
+      expect(find.text('10% saving'), findsOneWidget);
       expect(find.text('Monthly total'), findsOneWidget);
       final quote = ZyraMembershipCatalog.familyQuote(2, 1);
       expect(
@@ -652,10 +652,10 @@ void main() {
       );
       await _tap(tester, 'membership-family-guardian-plus');
       expect(changed!.familyGuardians, 2);
-      expect(find.text('10% saving'), findsOneWidget);
+      expect(find.text('15% saving'), findsOneWidget);
       await _tap(tester, 'membership-family-guardian-minus');
       expect(changed!.familyGuardians, 1);
-      expect(find.text('5% saving'), findsOneWidget);
+      expect(find.text('10% saving'), findsOneWidget);
       await _top(tester, 'membership-choices-scroll');
       await _capture(tester, '04-family-two-plus-one-component');
       await _tap(tester, 'membership-review-selection');
@@ -717,7 +717,7 @@ void main() {
     expect(request.products, isEmpty);
     expect(find.text('2 Seeker One places'), findsOneWidget);
     expect(find.text('1 Guardian One place'), findsOneWidget);
-    expect(find.text('5% saving'), findsOneWidget);
+    expect(find.text('10% saving'), findsOneWidget);
     expect(find.text('No joining fee'), findsNothing);
     await _capture(tester, '06-family-review-component');
     expect(tester.takeException(), isNull);

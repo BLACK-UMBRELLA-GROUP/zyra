@@ -1010,6 +1010,7 @@ class _FamilyCard extends StatelessWidget {
             ),
             const SizedBox(height: 24),
             _FamilyStepper(
+              atLimit: quote.members == ZyraMembershipCatalog.familyMaxPlaces,
               guardian: false,
               count: draft.familySeekers,
               pricePence: ZyraMembershipCatalog.seekerOneMonthlyPence,
@@ -1018,6 +1019,7 @@ class _FamilyCard extends StatelessWidget {
                   : (count) => onChanged!(draft.copyWith(familySeekers: count)),
             ),
             _FamilyStepper(
+              atLimit: quote.members == ZyraMembershipCatalog.familyMaxPlaces,
               guardian: true,
               count: draft.familyGuardians,
               pricePence: ZyraMembershipCatalog.guardianOneMonthlyPence,
@@ -1056,7 +1058,9 @@ class _FamilyCard extends StatelessWidget {
 }
 
 class _FamilyStepper extends StatelessWidget {
+  final bool atLimit;
   const _FamilyStepper({
+    required this.atLimit,
     required this.guardian,
     required this.count,
     required this.pricePence,
@@ -1139,9 +1143,7 @@ class _FamilyStepper extends StatelessWidget {
                   ? 'Add Guardian One place'
                   : 'Add Seeker One place',
               icon: Icons.add_rounded,
-              onPressed:
-                  onChanged != null &&
-                      count < ZyraMembershipCatalog.familyMaxPerRole
+              onPressed: onChanged != null && !atLimit
                   ? () => onChanged!(count + 1)
                   : null,
             ),

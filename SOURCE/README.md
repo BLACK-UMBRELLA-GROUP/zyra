@@ -253,9 +253,14 @@ amounts come from the membership catalogue; the local account's read-only
 sample record supplies its date and trial field. No record means no date or
 trial wording. There is no new developer control or live purchase reader.
 
-Compatibility Unlocks and Compare plans open their existing pages. Family
-places, coverage information and Restore purchases use the approved shared
-preview toasts. Cancel membership opens the LOCK 47 offer for an eligible
+Compatibility Unlocks and Compare plans open their existing pages. In the
+Seeker One preview, ZYRA Family places opens the LOCK 55 calculator. Moving
+either slider keeps the combined count at ten or fewer. The estimate uses
+the catalogue and the button shows a preview message. It cannot start a
+purchase or change a membership. Guardian coverage and Restore purchases
+keep their preview messages.
+
+Cancel membership opens the LOCK 47 offer for an eligible
 sample account. Continue to cancel and ineligible accounts use the existing
 App Store subscriptions action. A Family-covered member sees an informational
 payer card without a Cancel action. Basic members retain the existing plans

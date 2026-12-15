@@ -325,10 +325,12 @@ void main() {
         ),
         findsOneWidget,
       );
-      expect(
-        find.descendant(of: current, matching: find.textContaining('£19.99')),
-        findsNothing,
-      );
+      for (final price in ['£9.99', '£19.99']) {
+        expect(
+          find.descendant(of: current, matching: find.textContaining(price)),
+          findsNothing,
+        );
+      }
       expect(choices(tester).currentProducts, isEmpty);
       expect(
         choices(tester).initialDraft!.section,
@@ -413,14 +415,14 @@ void main() {
     await tapKey(tester, 'membership-family-seeker-plus');
     await tapKey(tester, 'membership-family-seeker-plus');
     await tapKey(tester, 'membership-family-guardian-plus');
-    expect(find.text('5% saving'), findsOneWidget);
+    expect(find.text('10% saving'), findsOneWidget);
     await tapKey(tester, 'membership-review-selection');
     final review = tester.widget<ZyraMembershipReviewPresentation>(
       find.byType(ZyraMembershipReviewPresentation),
     );
     expect(review.request.kind, ZyraMembershipReviewKind.family);
     expect(review.request.products, isEmpty);
-    expect(review.request.familyQuote!.formulaMonthlyPence, 7597);
+    expect(review.request.familyQuote!.formulaMonthlyPence, 4497);
     expect(AppState.instance.plan, ZyraPlan.basic);
   });
 
@@ -570,7 +572,7 @@ void main() {
         find.textContaining('2 Seeker and 1 Guardian places'),
         findsOneWidget,
       );
-      expect(find.textContaining('£75.97 / month estimated'), findsOneWidget);
+      expect(find.textContaining('£44.97 / month estimated'), findsOneWidget);
       expect(find.text('No active membership'), findsOneWidget);
       expect(AppState.instance.plan, ZyraPlan.basic);
     },

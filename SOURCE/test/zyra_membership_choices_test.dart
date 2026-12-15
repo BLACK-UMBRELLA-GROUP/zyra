@@ -246,7 +246,7 @@ void main() {
       await tapKey(tester, 'membership-section-seeker');
       expect(find.text('2 / 2'), findsOneWidget);
       await tapKey(tester, 'membership-section-family');
-      expect(find.text('5% saving'), findsOneWidget);
+      expect(find.text('10% saving'), findsOneWidget);
       expect(changed!.familySeekers, 2);
       expect(changed!.familyGuardians, 1);
       expect(changed!.selectedProducts, original.selectedProducts);
@@ -322,7 +322,7 @@ void main() {
               );
               expect(find.text('2 / 2'), findsOneWidget);
             } else if (initial == ZyraMembershipSection.family) {
-              expect(find.text('5% saving'), findsOneWidget);
+              expect(find.text('10% saving'), findsOneWidget);
               expect(keyed('membership-family-total'), findsOneWidget);
             } else {
               expect(
@@ -508,6 +508,17 @@ void main() {
       for (var total = 0; total <= 20; total++) {
         final seekers = total.clamp(0, 10);
         final guardians = total - seekers;
+        if (total > 10) {
+          expect(
+            () => ZyraMembershipDraft(
+              section: ZyraMembershipSection.family,
+              familySeekers: seekers,
+              familyGuardians: guardians,
+            ),
+            throwsRangeError,
+          );
+          continue;
+        }
         final draft = ZyraMembershipDraft(
           section: ZyraMembershipSection.family,
           familySeekers: seekers,
@@ -527,7 +538,7 @@ void main() {
         expect(review.products, isEmpty);
         expect(
           review.familyQuote!.discountPercent,
-          ((total - 2) * 5).clamp(0, 40),
+          ((total - 1) * 5).clamp(0, 40),
         );
         expect(
           review.familyQuote!.formulaMonthlyPence,
@@ -658,14 +669,14 @@ void main() {
         onChanged: (draft) => changed = draft,
         onReview: (request) => reviewed = request,
       );
-      expect(find.text('£75.97'), findsOneWidget);
-      expect(find.text('5% saving'), findsOneWidget);
+      expect(find.text('£44.97'), findsOneWidget);
+      expect(find.text('10% saving'), findsOneWidget);
       expect(find.text('Monthly total'), findsOneWidget);
       expect(find.text('Review selection'), findsOneWidget);
       await tapKey(tester, 'membership-family-guardian-plus');
       expect(changed!.familyGuardians, 2);
-      expect(find.text('10% saving'), findsOneWidget);
-      expect(find.text('£89.96'), findsOneWidget);
+      expect(find.text('15% saving'), findsOneWidget);
+      expect(find.text('£50.97'), findsOneWidget);
       await tapKey(tester, 'membership-review-selection');
       expect(reviewed!.products, isEmpty);
       expect(reviewed!.familyQuote!.members, 4);
@@ -673,6 +684,37 @@ void main() {
       expect(find.textContaining('own role'), findsNothing);
     },
   );
+
+  testWidgets('both Family steppers stop at ten places together', (
+    tester,
+  ) async {
+    await pumpChoices(
+      tester,
+      draft: ZyraMembershipDraft(
+        section: ZyraMembershipSection.family,
+        familySeekers: 6,
+        familyGuardians: 4,
+      ),
+    );
+    void checkLimit(bool atLimit) {
+      for (final role in ['seeker', 'guardian']) {
+        final plus = tester.widget<IconButton>(
+          keyed('membership-family-$role-plus'),
+        );
+        expect(plus.onPressed, atLimit ? isNull : isNotNull);
+      }
+    }
+
+    checkLimit(true);
+    expect(find.text('£95.94'), findsOneWidget);
+    await tapKey(tester, 'membership-family-seeker-minus');
+    checkLimit(false);
+    expect(find.text('£83.95'), findsOneWidget);
+    await tapKey(tester, 'membership-family-guardian-plus');
+    checkLimit(true);
+    expect(find.text('£89.94'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
 
   testWidgets(
     'captured controls deny revoked authority and a new render epoch',
@@ -745,6 +787,7 @@ void main() {
       await tester.pumpWidget(MaterialApp(home: Scaffold(body: widget)));
       expect(find.text('Guardian access active'), findsOneWidget);
       expect(find.text('Current'), findsOneWidget);
+      expect(find.text('£9.99 / month'), findsNothing);
       expect(find.text('£19.99 / month'), findsNothing);
     },
   );

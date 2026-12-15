@@ -1,8 +1,11 @@
 part of 'zyra_email_templates.dart';
 
 // Exact LOCK 39 sample words; em07/em15 use approved Q215 corrections.
-const _zyraEmailTemplateData = <ZyraEmailTemplate>[
-  ZyraEmailTemplate(
+const _seekerMonthly = ZyraPoundsArgument(
+  ZyraMembershipCatalog.seekerOneMonthlyPence,
+);
+final _zyraEmailTemplateData = <ZyraEmailTemplate>[
+  const ZyraEmailTemplate(
     id: "welcome",
     recipientFirstName: "Adam",
     sampleDate: "22 Nov",
@@ -19,7 +22,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     ],
     journeyEmail: false,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "verified",
     recipientFirstName: "Adam",
     sampleDate: "22 Nov",
@@ -34,7 +37,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     footers: ["We never show your ID document to anyone on ZYRA."],
     journeyEmail: false,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "verifyagain",
     recipientFirstName: "Adam",
     sampleDate: "22 Nov",
@@ -49,7 +52,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     footers: ["Need help? Reply to this email and quote ZV‑20817."],
     journeyEmail: false,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "request",
     recipientFirstName: "Adam",
     sampleDate: "22 Nov",
@@ -67,7 +70,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     ],
     journeyEmail: true,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "request_restart",
     recipientFirstName: "Adam",
     sampleDate: "22 Nov",
@@ -85,7 +88,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     ],
     journeyEmail: true,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "guardreq",
     recipientFirstName: "Hassan",
     sampleDate: "22 Nov",
@@ -103,7 +106,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     ],
     journeyEmail: true,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "begun",
     recipientFirstName: "Adam",
     sampleDate: "22 Nov",
@@ -121,7 +124,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     ],
     journeyEmail: true,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "invite",
     recipientFirstName: "Hassan",
     sampleDate: "22 Nov",
@@ -145,12 +148,15 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     subject: "Your Seeker One free trial has started",
     chipLabel: "14 days free",
     chipTone: ZyraEmailChipTone.green,
-    paragraphs: [
+    paragraphs: List<String>.unmodifiable([
       "Welcome to Seeker One: 3 Journey places, unlimited profiles and every filter.",
-      "Your free trial ends on 6 December. Then £29.99 is taken that day and every month until you cancel. You can cancel any time, at least 24 hours before it renews, in Apple settings.",
-    ],
+      const ZyraSourceCopy(
+        ZyraPlannedCopy.k98ef411c0e94,
+        arguments: {'0': 6, '1': _seekerMonthly, '2': 24},
+      ).original,
+    ]),
     buttonLabel: "Open ZYRA",
-    footers: ["Apple sends your receipt. One free trial per person."],
+    footers: const ["Apple sends your receipt. One free trial per person."],
     journeyEmail: false,
   ),
   ZyraEmailTemplate(
@@ -160,12 +166,15 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     subject: "Your free trial ends in 3 days",
     chipLabel: "Trial ends 6 Dec",
     chipTone: ZyraEmailChipTone.gold,
-    paragraphs: [
+    paragraphs: List<String>.unmodifiable([
       "Your Seeker One free trial ends on 6 December.",
-      "If you do nothing, £29.99 is taken on 6 December and every month after. To stop it, cancel in Apple settings before 5 December.",
-    ],
+      const ZyraSourceCopy(
+        ZyraPlannedCopy.k8ab24fe4166d,
+        arguments: {'0': _seekerMonthly, '1': 6, '2': 5},
+      ).original,
+    ]),
     buttonLabel: "Manage my subscription",
-    footers: [
+    footers: const [
       "If you cancel, you keep Seeker One until 6 December, then move to Seeker Basic. Nothing you have is lost.",
     ],
     journeyEmail: false,
@@ -177,15 +186,18 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     subject: "Seeker One renews on 6 June",
     chipLabel: "Renewal reminder",
     chipTone: ZyraEmailChipTone.muted,
-    paragraphs: [
-      "A reminder that your Seeker One membership renews on 6 June for £29.99, and every month after.",
+    paragraphs: List<String>.unmodifiable([
+      const ZyraSourceCopy(
+        ZyraPlannedCopy.kd165cc670954,
+        arguments: {'0': 6, '1': _seekerMonthly},
+      ).original,
       "Want to stop? Cancel in Apple settings at least 24 hours before it renews.",
-    ],
+    ]),
     buttonLabel: "Manage my subscription",
-    footers: ["We send this reminder every 6 months while you are a member."],
+    footers: const ["We send this reminder every 6 months while you are a member."],
     journeyEmail: false,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "support",
     recipientFirstName: "Adam",
     sampleDate: "23 Nov",
@@ -203,7 +215,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     signOff: "Aisha, ZYRA Support",
     journeyEmail: false,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "report",
     recipientFirstName: "Adam",
     sampleDate: "23 Nov",
@@ -218,7 +230,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     footers: ["The member was not told who reported them."],
     journeyEmail: false,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "data",
     recipientFirstName: "Adam",
     sampleDate: "24 Nov",
@@ -235,7 +247,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     ],
     journeyEmail: false,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "closed",
     recipientFirstName: "Adam",
     sampleDate: "22 Nov",
@@ -250,7 +262,7 @@ const _zyraEmailTemplateData = <ZyraEmailTemplate>[
     footers: ["Didn’t close your account? Reply to this email straight away."],
     journeyEmail: false,
   ),
-  ZyraEmailTemplate(
+  const ZyraEmailTemplate(
     id: "deleted",
     recipientFirstName: "Adam",
     sampleDate: "22 Dec",

@@ -128,8 +128,8 @@ void main() {
       calls.where((call) => call.method == 'HapticFeedback.vibrate').length;
 
   test('Family prices use the existing catalogue formula', () {
-    expect(ZyraMembershipCatalog.familyQuote(1, 1).formulaMonthlyPence, 4998);
-    expect(ZyraMembershipCatalog.familyQuote(1, 2).formulaMonthlyPence, 6647);
+    expect(ZyraMembershipCatalog.familyQuote(1, 1).formulaMonthlyPence, 2848);
+    expect(ZyraMembershipCatalog.familyQuote(1, 2).formulaMonthlyPence, 3597);
   });
 
   testWidgets('No Family introduction keeps the locked Guardian Basic text', (
@@ -159,8 +159,8 @@ void main() {
     expect(find.text('Cover Ibrahim with ZYRA Family'), findsOneWidget);
     expect(find.text('Now · Your membership'), findsOneWidget);
     expect(find.text('New · ZYRA Family · 2 places'), findsOneWidget);
-    expect(find.text('£29.99 a month'), findsOneWidget);
-    expect(find.text('£49.98 a month'), findsOneWidget);
+    expect(find.text('£19.99 a month'), findsOneWidget);
+    expect(find.text('£28.48 a month'), findsOneWidget);
     expect(invites, 0);
     await tester.tap(_key('guardian-family-price-secondary'));
     await tester.pump();
@@ -177,8 +177,8 @@ void main() {
     await tester.pump();
     expect(find.text('Now · ZYRA Family · 2 places'), findsOneWidget);
     expect(find.text('New · ZYRA Family · 3 places'), findsOneWidget);
-    expect(find.text('£49.98 a month'), findsOneWidget);
-    expect(find.text('£66.47 a month'), findsOneWidget);
+    expect(find.text('£28.48 a month'), findsOneWidget);
+    expect(find.text('£35.97 a month'), findsOneWidget);
     expect(find.textContaining('You keep Seeker One'), findsNothing);
   });
 
@@ -201,6 +201,20 @@ void main() {
       ),
       findsOneWidget,
     );
+  });
+
+  testWidgets('Ten places cannot open a quote for an eleventh', (tester) async {
+    await mount(
+      tester,
+      familyState: ZyraGuardianFamilyState.full,
+      seekers: 6,
+      guardians: 4,
+    );
+    expect(tester.widget<FilledButton>(_introPrimary).onPressed, isNull);
+    await tester.tap(_introPrimary);
+    await tester.pumpAndSettle();
+    expect(_pricePrimary, findsNothing);
+    expect(tester.takeException(), isNull);
   });
 
   testWidgets('Free place sends a local invite directly without a price step', (
@@ -372,7 +386,7 @@ void main() {
     await tester.tap(_introPrimary);
     await tester.pump();
     expect(tester.takeException(), isNull);
-    expect(find.text('£49.98 a month'), findsOneWidget);
+    expect(find.text('£28.48 a month'), findsOneWidget);
     await tester.ensureVisible(_pricePrimary);
     await tester.tap(_pricePrimary);
     await tester.pump();

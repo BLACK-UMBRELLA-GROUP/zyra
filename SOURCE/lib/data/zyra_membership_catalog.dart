@@ -51,7 +51,8 @@ class ZyraMembershipCatalog {
 
   static const trialDays = 14;
   static const checkoutAvailable = false;
-  static const familyMaxPerRole = 10;
+  static const familyMaxPlaces = 10;
+  static const familyMaxPerRole = familyMaxPlaces;
   static const seekerOneTitle = 'Seeker One';
   static const guardianOneTitle = 'Guardian One';
 
@@ -63,9 +64,9 @@ class ZyraMembershipCatalog {
     ZyraMembershipProduct.guardianBasic,
   ];
 
-  // Founder ruling, 2026-09-24: separate monthly role memberships.
-  static const seekerOneMonthlyPence = 2999;
-  static const guardianOneMonthlyPence = 1999;
+  // LOCK 55. One place uses the same price inside and outside Family.
+  static const seekerOneMonthlyPence = 1999;
+  static const guardianOneMonthlyPence = 999;
   // First membership payment only; a confirmed previous membership payment
   // means no new Basic joining charge. This is not a monthly subscription.
   static const basicJoiningPence = 499;
@@ -110,7 +111,8 @@ class ZyraMembershipCatalog {
       'guardians',
     );
     final members = seekers + guardians;
-    final discountPercent = ((members - 2) * 5).clamp(0, 40);
+    RangeError.checkValueInInterval(members, 0, familyMaxPlaces, 'members');
+    final discountPercent = ((members - 1) * 5).clamp(0, 40);
     final individualMonthlyPence =
         seekers * seekerOneMonthlyPence + guardians * guardianOneMonthlyPence;
     final formulaMonthlyPence =
@@ -127,10 +129,8 @@ class ZyraMembershipCatalog {
   }
 
   static const familyTerms =
-      'Choose 0–10 Seeker One and 0–10 Guardian One places. One or two '
-      'places use their individual monthly prices. From three places, the '
-      'saving rises by five percentage points per place to a maximum of 40% '
-      'from ten places onward. All places are billed monthly. Zero places '
+      '5% off for every place after the first, up to 40%, and at most '
+      '10 places. All places are billed monthly. Zero places '
       'cannot be purchased.';
   static const familyAvailability =
       'This is an estimate, not checkout. The App Store will show the exact '

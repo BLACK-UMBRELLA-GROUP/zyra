@@ -1,3 +1,4 @@
+import '../data/zyra_membership_catalog.dart';
 import 'zyra_app_copy.dart';
 import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_profile_content_sheet.dart';
@@ -71,7 +72,7 @@ class ZyraGuardianPlacesPreview extends StatelessWidget {
         ? 'Paid by $payer’s ZYRA Family'
         : isBasic
         ? 'You pay nothing'
-        : 'You pay £19.99 a month';
+        : 'You pay ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.guardianOneMonthlyPence)} a month';
 
     return _Page(
       id: 'small_pages_guardian_places',
@@ -94,7 +95,11 @@ class ZyraGuardianPlacesPreview extends StatelessWidget {
                   ? const ZyraSourceCopy('You pay nothing')
                   : const ZyraSourceCopy(
                       'You pay £{0} a month',
-                      arguments: {'0': ZyraPoundsArgument(1999)},
+                      arguments: {
+                        '0': ZyraPoundsArgument(
+                          ZyraMembershipCatalog.guardianOneMonthlyPence,
+                        ),
+                      },
                     ),
             ),
           ],

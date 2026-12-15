@@ -4006,6 +4006,7 @@ class _ZyraOneJourneyConceptShellState
           'edit_profile',
           'manage_photos',
           'membership',
+          'family_pricing',
           'one_upgrade',
           'membership_review',
           'eid_gift_preview',
@@ -4430,6 +4431,7 @@ class _ZyraOneJourneyConceptShellState
     'manage_photos' ||
     'filter_preferences' => _retainedAccountLeaf(),
     'membership' => _membershipView(),
+    'family_pricing' => _familyPricingView(),
     'one_upgrade' => ZyraOneUpgradePage(
       guardian: _guardianRole,
       strongBasicComparisonDisclosure: _guardianRole
@@ -13628,6 +13630,19 @@ class _ZyraOneJourneyConceptShellState
     }
   }
 
+  Widget _familyPricingView() {
+    if (_guardianRole || _membership.contains('Basic')) return _unavailable();
+    final current = _accountFreshGuard();
+    return ZyraFamilyPricingPreview(
+      canAct: current,
+      onPreview: () {
+        if (current()) {
+          _act(() => _setAppNotice(ZyraPlannedCopy.k447646129b84));
+        }
+      },
+    );
+  }
+
   Widget _membershipView() {
     final fresh = _accountFreshGuard();
     bool allowed() => fresh();
@@ -13650,8 +13665,9 @@ class _ZyraOneJourneyConceptShellState
         onUnlocks: () {
           if (allowed()) _open('compatibility_store');
         },
-        onFamily: () =>
-            toast(const ZyraSourceCopy(ZyraPlannedCopy.k0b901ede59cf)),
+        onFamily: () {
+          if (allowed() && !_guardianRole) _open('family_pricing');
+        },
         onCovered: () => toast(
           payer == null
               ? const ZyraSourceCopy(ZyraPlannedCopy.k21267bc0484e)

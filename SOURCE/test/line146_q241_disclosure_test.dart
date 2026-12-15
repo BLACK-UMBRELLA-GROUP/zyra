@@ -180,7 +180,7 @@ void main() {
             body: ZyraPurchaseFinePrint(
               offer: offer,
               familyMonthlyPence: offer == ZyraPurchaseOffer.zyraFamily
-                  ? 4998
+                  ? 2848
                   : null,
             ),
           ),
@@ -195,7 +195,7 @@ void main() {
       _expectFinePrint(
         tester,
         offer: offer,
-        familyMonthlyPence: offer == ZyraPurchaseOffer.zyraFamily ? 4998 : null,
+        familyMonthlyPence: offer == ZyraPurchaseOffer.zyraFamily ? 2848 : null,
         ink: offer == ZyraPurchaseOffer.compatibilityUnlocks
             ? ZyraColors.espresso
             : _existingInk,

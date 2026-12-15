@@ -511,30 +511,38 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
     ),
   ]);
 
+  bool get _wouldExceedLimit =>
+      _step == _FamilyStep.introduction &&
+      widget.familyState == ZyraGuardianFamilyState.full &&
+      widget.seekers + widget.guardians >=
+          ZyraMembershipCatalog.familyMaxPlaces;
+
   Widget _primary(BuildContext context, int revision) => ZyraFloatingSurface(
     gold: true,
     radius: 25,
     child: FilledButton(
       key: ValueKey('guardian-family-${_step.name}-primary'),
-      onPressed: _handler(context, revision, () {
-        switch (_step) {
-          case _FamilyStep.introduction:
-            if (widget.familyState == ZyraGuardianFamilyState.freePlace) {
-              _sendInvite();
-            } else {
-              _changeStep(_FamilyStep.price);
-            }
-            return;
-          case _FamilyStep.price:
-            _previewSourceNotice(
-              const ZyraSourceCopy(ZyraPlannedCopy.k93193c4de133),
-            );
-            return;
-          case _FamilyStep.invited:
-            _close();
-            return;
-        }
-      }),
+      onPressed: _wouldExceedLimit
+          ? null
+          : _handler(context, revision, () {
+              switch (_step) {
+                case _FamilyStep.introduction:
+                  if (widget.familyState == ZyraGuardianFamilyState.freePlace) {
+                    _sendInvite();
+                  } else {
+                    _changeStep(_FamilyStep.price);
+                  }
+                  return;
+                case _FamilyStep.price:
+                  _previewSourceNotice(
+                    const ZyraSourceCopy(ZyraPlannedCopy.k93193c4de133),
+                  );
+                  return;
+                case _FamilyStep.invited:
+                  _close();
+                  return;
+              }
+            }),
       style: ZyraButtonStyle.main(
         FilledButton.styleFrom(
           minimumSize: const Size(double.infinity, 46),

@@ -4,8 +4,19 @@ import 'zyra_membership_catalog.dart';
 
 class ZyraHelpEntry {
   final String question;
-  final String answer;
-  const ZyraHelpEntry(this.question, this.answer);
+  final String? _answer;
+  const ZyraHelpEntry(this.question, String answer) : _answer = answer;
+
+  const ZyraHelpEntry._membershipCost()
+    : question = 'What does ZYRA cost?',
+      _answer = null;
+
+  String get answer => _answer ?? _membershipCostAnswer;
+  static final _membershipCostAnswer =
+      'Seeker Basic is a one-off ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.basicJoiningPence)}. '
+      'Seeker One is ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.seekerOneMonthlyPence)} a month after a 14-day free trial. '
+      'Guardian One is ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.guardianOneMonthlyPence)} a month after a 14-day free trial. '
+      'Prices are in Membership.';
 
   bool matches(String query) {
     final q = query.toLowerCase().trim();
@@ -150,10 +161,7 @@ const List<ZyraHelpCategory> zyraHelpCategories = [
     ),
   ]),
   ZyraHelpCategory("Membership", [
-    ZyraHelpEntry(
-      "What does ZYRA cost?",
-      "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.",
-    ),
+    ZyraHelpEntry._membershipCost(),
     ZyraHelpEntry(
       "How do I cancel?",
       "In Profile → Membership → Cancel membership, which opens your App Store subscriptions. You keep your plan until the end of the period you paid for.",

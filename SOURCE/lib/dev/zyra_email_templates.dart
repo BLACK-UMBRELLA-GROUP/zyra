@@ -1,6 +1,10 @@
 // LOCK 39. Preview source for future email delivery; this file sends nothing.
 import 'dart:convert';
 
+import '../data/zyra_membership_catalog.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
+
 part 'zyra_email_templates_data.dart';
 
 enum ZyraEmailChipTone { muted, gold, green, red }
@@ -199,9 +203,9 @@ bool zyraPreviewShouldSendEmail(
   ZyraPreviewEmailSettings recipientSettings,
 ) => !template.journeyEmail || recipientSettings.journeyEmails;
 
-const zyraPreviewEmailTemplates = <ZyraEmailTemplate>[
-  ..._zyraEmailTemplateData,
-];
+final zyraPreviewEmailTemplates = List<ZyraEmailTemplate>.unmodifiable(
+  _zyraEmailTemplateData,
+);
 
 ZyraEmailTemplate? zyraPreviewEmailTemplate(String id) {
   for (final template in zyraPreviewEmailTemplates) {

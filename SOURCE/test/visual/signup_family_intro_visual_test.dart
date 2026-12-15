@@ -120,7 +120,7 @@ void main() {
         );
         await tester.pumpAndSettle();
         expect(find.text('£9.98 first month total'), findsOneWidget);
-        expect(find.text('Then £49.98 / month estimate'), findsOneWidget);
+        expect(find.text('Then £28.48 / month estimate'), findsOneWidget);
         expect(tester.takeException(), isNull);
         if (capture) {
           await _candidate(tester, '${role.name}_${layout.name}_total');

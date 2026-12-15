@@ -1,16 +1,21 @@
 import 'zyra_app_copy.dart';
+import 'zyra_membership_copy.dart';
 import 'zyra_language_controller.dart';
 import 'zyra_planned_copy_keys.dart';
 import 'package:flutter/material.dart';
 
 import '../data/zyra_membership_catalog.dart';
 import '../theme/zyra_card_metrics.dart';
+import '../theme/zyra_button_style.dart';
+import '../widgets/zyra_haptics_setting.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import 'zyra_one_journey_account_presentation.dart';
+
+part 'zyra_family_pricing_preview.dart';
 
 /// LOCK 42 §3b. Display-only local purchase sample, never receipt authority.
 @immutable
@@ -159,20 +164,6 @@ class ZyraMembershipPreview extends StatelessWidget {
     ),
   );
 
-  Widget _card(Widget child, {EdgeInsets padding = EdgeInsets.zero}) =>
-      ZyraFloatingSurface(
-        radius: 16,
-        child: Container(
-          padding: padding,
-          decoration: BoxDecoration(
-            color: ZyraColors.cardSurface,
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: ZyraColors.surfaceBorder),
-          ),
-          child: child,
-        ),
-      );
-
   Widget _planCard(BuildContext context) {
     final perks = guardian
         ? const [
@@ -213,7 +204,7 @@ class ZyraMembershipPreview extends StatelessWidget {
               ZyraSourceCopy('{0} Guardians on any plan', arguments: {'0': 10}),
             ),
           ];
-    return _card(
+    return _membershipCard(
       Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -296,7 +287,7 @@ class ZyraMembershipPreview extends StatelessWidget {
     );
   }
 
-  Widget _more() => _card(
+  Widget _more() => _membershipCard(
     Column(
       children: [
         if (!guardian) ...[
@@ -443,3 +434,17 @@ class ZyraMembershipPreview extends StatelessWidget {
     );
   }
 }
+
+Widget _membershipCard(Widget child, {EdgeInsets padding = EdgeInsets.zero}) =>
+    ZyraFloatingSurface(
+      radius: 16,
+      child: Container(
+        padding: padding,
+        decoration: BoxDecoration(
+          color: ZyraColors.cardSurface,
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(color: ZyraColors.surfaceBorder),
+        ),
+        child: child,
+      ),
+    );

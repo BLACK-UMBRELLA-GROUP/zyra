@@ -1127,7 +1127,6 @@ abstract final class ZyraPlannedCopy {
   static const k26f44c245f18 = "Open within my country";
   static const k454af3816ac8 = "Open your photo library again and reselect the photo.";
   static const k12a7ad1d379e = "Opening conversation…";
-  static const k0b901ede59cf = "Opens ZYRA Family.";
   static const ka6cdb5b1ec3f = "Opens the support form — no sign-in needed";
   static const kd36be94698ef = "Opens the support form — no sign-in needed.";
   static const k59be71333c96 = "Optional";
@@ -1396,7 +1395,7 @@ abstract final class ZyraPlannedCopy {
   static const kab51c68a970c = "Seeker Basic and Guardian Basic have no monthly subscription. The £4.99 one-time joining fee applies only if you have never paid for a ZYRA membership. After a previous confirmed membership payment, there is no joining fee when choosing Basic. Compatibility Unlock purchases and unpaid trials do not count as membership payments. Choosing Basic does not confirm payment or identity verification. A current or selected plan is not payment history. Basic does not include a trial.\n\nSeeker Basic has 1 Journey place and up to 10 linked Guardians. One Guardian can be on Guardian Basic; the rest need Guardian One. Your existing history and Guardian links are kept. Basic is intended to be ad-supported, but live adverts are not available in this build.\n\nGuardian Basic includes viewing permitted linked Journeys and their Timeline, with essential relationship, consent, Main Guardian review and safety controls. Conversation, compatibility answering and Network access are One features. Membership never creates a Guardian link or Main Guardian authority.\n\nMembership setup is being prepared. Payments, trial activation and paid access activation are not available in this build. No payment will be taken and no trial will start here.";
   static const k84b71fa84090 = "Seeker Basic filters by age and location. Seeker One adds nationality and ethnicity.";
   static const kcaa62636791c = "Seeker Basic has 1 Journey place. Seeker One has 3. A request you accept uses a place until the Journey ends.";
-  static const k27e69ae6f90a = "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.";
+  static const k750419e3ce9f = "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.";
   static const k2c8421e40ac3 = "Seeker One";
   static const kece2d66433f4 = "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.";
   static const k86843f639899 = "Seeker One or Guardian One. It doesn’t renew by itself.";
@@ -3510,4 +3509,26 @@ abstract final class ZyraPlannedCopy {
   static const kc2b59e7e2893 = "Journey started";
   static const k317ed67d06fd = "Share your ZYRA Code, or scan theirs. You can support up to {0} Seekers.";
   static const kf91050378178 = "TOWN";
+  static const k923862d3b3ff = "One monthly plan for your family.";
+  static const kc8026d073cf8 = "Family saving";
+  static const k6ba81aa2b3e2 = "{0} places";
+  static const kee3f55a31ef2 = "{0} place";
+  static const k2e45ea5ab338 = "each month";
+  static const k0b3e7ba4fdb4 = "How the saving works";
+  static const k49c53bdc515d = "{0}% off";
+  static const kb291ac6ea5d0 = "{0} or {1} places";
+  static const ke0b52bbe512c = "Up to {0} places. You pay for everyone in one bill. Each person keeps their own account.";
+  static const k3e6a747f9e95 = "See the price in Apple";
+  static const k4a7d694c8ae8 = "Choose at least one place";
+  static const k447646129b84 = "Opens Apple to show the new price before you pay.";
+  static const k014bbef454a4 = "Family saving · {0}%";
+  static const k2ca621e0e702 = "{0} places · each month";
+  static const k6d391a7623ec = "{0} place · each month";
+  static const k73519ff16b76 = "HOW THE SAVING WORKS";
+  static const k2c4282d4c559 = "{0} Seeker One × £{1}";
+  static const k729647e8c1ff = "{0} Guardian One × £{1}";
+  static const k98ef411c0e94 = "Your free trial ends on {0} December. Then £{1} is taken that day and every month until you cancel. You can cancel any time, at least {2} hours before it renews, in Apple settings.";
+  static const k8ab24fe4166d = "If you do nothing, £{0} is taken on {1} December and every month after. To stop it, cancel in Apple settings before {2} December.";
+  static const kd165cc670954 = "A reminder that your Seeker One membership renews on {0} June for £{1}, and every month after.";
+  static const k5801f956ffb4 = "Haptic strength";
 }

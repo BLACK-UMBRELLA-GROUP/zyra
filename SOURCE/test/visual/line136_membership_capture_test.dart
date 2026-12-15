@@ -165,7 +165,14 @@ void main() {
           );
         } else {
           await h.tap('membership_more_family');
-          expect(find.text('Opens ZYRA Family.'), findsOneWidget);
+          h.assertPage('family_pricing');
+          expect(
+            find.text('One monthly plan for your family.'),
+            findsOneWidget,
+          );
+          await t.binding.handlePopRoute();
+          await h.flush();
+          h.assertPage('membership');
           await h.tap('membership_more_unlocks');
           h.assertPage('compatibility_store');
           await t.binding.handlePopRoute();
@@ -176,6 +183,7 @@ void main() {
         page.onRestore();
         page.onCancel();
         page.onUnlocks();
+        page.onFamily();
         await h.flush();
         h.assertPage('one_upgrade');
         expect(

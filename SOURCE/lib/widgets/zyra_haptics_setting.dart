@@ -1,4 +1,5 @@
 import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 import '../dev/zyra_language_controller.dart';
 // LOCK 21 V2: shared, owner-guarded Settings control.
 import 'dart:async';
@@ -223,23 +224,18 @@ class _ZyraHapticsSettingState extends State<ZyraHapticsSetting>
                   onPointerCancel: (event) =>
                       _finishPointer(event.pointer, released: false),
                   child: SliderTheme(
-                    data: SliderTheme.of(context).copyWith(
-                      activeTrackColor: ZyraColors.journeyGold,
-                      inactiveTrackColor: ZyraColors.journeyGold.withValues(
-                        alpha: .2,
-                      ),
-                      activeTickMarkColor: Colors.transparent,
-                      inactiveTickMarkColor: Colors.transparent,
-                      showValueIndicator: ShowValueIndicator.never,
-                      thumbShape: const _HapticThumb(),
-                    ),
+                    data: zyraNumberedSliderTheme(context),
                     child: Slider(
                       key: const ValueKey('zyra-haptic-strength-slider'),
                       value: widget.level.index.toDouble(),
                       max: (_levels.length - 1).toDouble(),
                       divisions: _levels.length - 1,
-                      label: 'Haptic strength',
-                      semanticFormatterCallback: (value) => _level(value).label,
+                      label: zyraAppCopy(
+                        context,
+                        ZyraPlannedCopy.k5801f956ffb4,
+                      ),
+                      semanticFormatterCallback: (value) =>
+                          zyraAppCopy(context, _level(value).label),
                       onChangeStart: (value) =>
                           _start(value, owner, change, read),
                       onChanged: (value) {
@@ -271,6 +267,63 @@ class _ZyraHapticsSettingState extends State<ZyraHapticsSetting>
           ),
       ],
     );
+  }
+}
+
+/// LOCK 21 and 55 share the track, thumb and directional drag geometry.
+SliderThemeData zyraNumberedSliderTheme(BuildContext context) =>
+    SliderTheme.of(context).copyWith(
+      trackHeight: 4,
+      trackShape: const _ZyraSliderTrack(),
+      activeTrackColor: ZyraColors.journeyGold,
+      inactiveTrackColor: ZyraColors.warmOverlay.withValues(alpha: .14),
+      activeTickMarkColor: Colors.transparent,
+      inactiveTickMarkColor: Colors.transparent,
+      showValueIndicator: ShowValueIndicator.never,
+      thumbShape: const _HapticThumb(),
+    );
+
+class _ZyraSliderTrack extends SliderTrackShape with BaseSliderTrackShape {
+  const _ZyraSliderTrack();
+
+  @override
+  void paint(
+    PaintingContext context,
+    Offset offset, {
+    required RenderBox parentBox,
+    required SliderThemeData sliderTheme,
+    required Animation<double> enableAnimation,
+    required Offset thumbCenter,
+    Offset? secondaryOffset,
+    bool isEnabled = false,
+    bool isDiscrete = false,
+    required TextDirection textDirection,
+  }) {
+    // Flutter already mirrors the thumb and gesture. Paint from its physical
+    // centre to the reading start, including the end caps outside its travel.
+    final bounds = offset & parentBox.size;
+    final track = Rect.fromCenter(
+      center: bounds.center,
+      width: bounds.width,
+      height: sliderTheme.trackHeight!,
+    );
+    final gold = Paint()..color = sliderTheme.activeTrackColor!;
+    final rest = Paint()..color = sliderTheme.inactiveTrackColor!;
+    final rtl = textDirection == TextDirection.rtl;
+    context.canvas
+      ..save()
+      ..clipRRect(
+        RRect.fromRectAndRadius(track, Radius.circular(track.height / 2)),
+      )
+      ..drawRect(
+        Rect.fromLTRB(track.left, track.top, thumbCenter.dx, track.bottom),
+        rtl ? rest : gold,
+      )
+      ..drawRect(
+        Rect.fromLTRB(thumbCenter.dx, track.top, track.right, track.bottom),
+        rtl ? gold : rest,
+      )
+      ..restore();
   }
 }
 

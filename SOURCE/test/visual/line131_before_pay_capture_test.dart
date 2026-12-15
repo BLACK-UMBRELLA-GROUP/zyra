@@ -163,7 +163,7 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
-    expect(find.textContaining('£49.98 a month, renewing'), findsOneWidget);
+    expect(find.textContaining('£28.48 a month, renewing'), findsOneWidget);
     await _capture(tester, 'b03_family_price_sheet');
   });
 

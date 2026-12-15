@@ -34,11 +34,11 @@ void main() {
       expect(ZyraSubscriptionPlanType.waliPremium.displayName, 'Guardian One');
       expect(
         ZyraMembershipCatalog.price(ZyraMembershipProduct.seekerOne),
-        '£29.99 / month',
+        '£19.99 / month',
       );
       expect(
         ZyraMembershipCatalog.price(ZyraMembershipProduct.guardianOne),
-        '£19.99 / month',
+        '£9.99 / month',
       );
       expect(
         ZyraMembershipCatalog.price(ZyraMembershipProduct.seekerBasic),

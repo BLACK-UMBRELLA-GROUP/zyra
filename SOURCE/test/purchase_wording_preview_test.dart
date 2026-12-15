@@ -25,7 +25,7 @@ void main() {
     );
     expect(
       ZyraPurchaseFinePrint.copyFor(ZyraPurchaseOffer.guardianOne),
-      contains('14 days free, then £19.99'),
+      contains('14 days free, then £9.99'),
     );
     expect(
       ZyraPurchaseFinePrint.copyFor(ZyraPurchaseOffer.seekerBasic),
@@ -36,9 +36,9 @@ void main() {
     expect(
       ZyraPurchaseFinePrint.copyFor(
         ZyraPurchaseOffer.zyraFamily,
-        familyMonthlyPence: 4998,
+        familyMonthlyPence: 2848,
       ),
-      startsWith('£49.98 a month'),
+      startsWith('£28.48 a month'),
     );
   });
 

@@ -76,14 +76,14 @@ void main() {
           ZyraMembershipProduct.seekerOne,
           history: history,
         ),
-        '£29.99 / month',
+        '£19.99 / month',
       );
       expect(
         ZyraMembershipCatalog.membershipPrice(
           ZyraMembershipProduct.guardianOne,
           history: history,
         ),
-        '£19.99 / month',
+        '£9.99 / month',
       );
     }
     for (final product in basicProducts) {
@@ -95,7 +95,7 @@ void main() {
     expect(ZyraMembershipCatalog.compatibilitySinglePence, 299);
     expect(ZyraMembershipCatalog.compatibilityFivePence, 999);
     final family = ZyraMembershipCatalog.familyQuote(2, 1);
-    expect(family.formulaMonthlyPence, 7597);
+    expect(family.formulaMonthlyPence, 4497);
     expect(family.introFirstMonthPence, 1497);
   });
 
@@ -143,7 +143,7 @@ void main() {
         .answer;
     expect(
       answer,
-      'Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.',
+      'Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.',
     );
   });
 

@@ -483,15 +483,15 @@ void main() {
           );
           if (offer) {
             expect(
-              find.text('Then £29.99/month. Cancel renewal anytime.'),
+              find.text('Then £19.99/month. Cancel renewal anytime.'),
               findsOneWidget,
             );
             expect(find.textContaining('14-day'), findsNothing);
           } else if (role == ZyraSignupRole.seeker) {
-            expect(find.text('£29.99 / month'), findsOneWidget);
+            expect(find.text('£19.99 / month'), findsOneWidget);
             expect(find.textContaining('14-day'), findsOneWidget);
           } else {
-            expect(find.text('£19.99 / month'), findsOneWidget);
+            expect(find.text('£9.99 / month'), findsOneWidget);
           }
           expect(
             find.byKey(const ValueKey('signup_membership_try_one')),
@@ -639,7 +639,7 @@ void main() {
             isPreview ? findsOneWidget : findsNothing,
           );
           expect(
-            find.text('${isPreview ? 'Then ' : ''}£49.98 / month estimate'),
+            find.text('${isPreview ? 'Then ' : ''}£28.48 / month estimate'),
             findsOneWidget,
           );
           // The usual bundle saving applies only to renewal, never month one.
@@ -654,7 +654,7 @@ void main() {
             isPreview ? findsOneWidget : findsNothing,
           );
           expect(
-            find.text('${isPreview ? 'Then ' : ''}£75.97 / month estimate'),
+            find.text('${isPreview ? 'Then ' : ''}£44.97 / month estimate'),
             findsOneWidget,
           );
           expect(

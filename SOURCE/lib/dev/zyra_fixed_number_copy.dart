@@ -149,28 +149,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 63, end: 64, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "d0e95c768d38e6e5c2ce7bedafc743d021414960ddba04e95bd8548958305aa0",
+              "a50e2f6cdae7f77cc38c969b922bea3ba2e6e952c7604044cc249f808f754859",
           spans: [
             (start: 31, end: 35, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 55,
               end: 60,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 99, end: 101, token: "14", value: 14, decimalPlaces: null),
             (
               start: 129,
-              end: 134,
-              token: "19.99",
-              value: 19.99,
+              end: 133,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 173, end: 175, token: "14", value: 14, decimalPlaces: null),
+            (start: 172, end: 174, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -541,26 +541,26 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 48, end: 49, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "205307060f0da8bd9adedf16c9f70352e90215bc2335132ba503c39ee2dce610",
+              "51abedbf8f417347d68aa20cad922318b68aaef072562db81b4837ef110c3e81",
           spans: [
             (start: 25, end: 29, token: "4.99", value: 4.99, decimalPlaces: 2),
             (start: 46, end: 48, token: "14", value: 14, decimalPlaces: null),
             (
               start: 84,
               end: 89,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 108, end: 110, token: "14", value: 14, decimalPlaces: null),
             (
               start: 146,
-              end: 151,
-              token: "19.99",
-              value: 19.99,
+              end: 150,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
           ],
@@ -934,26 +934,26 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 55, end: 56, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "a5ad9c614dc1e9b9282b989cfe8550d326038c629ff8318eac22bbd91c75925e",
+              "ca60c0100617cc700524494945a8b6dde04303966f6d9050781d60b6aa40fe06",
           spans: [
             (start: 22, end: 26, token: "4.99", value: 4.99, decimalPlaces: 2),
             (start: 28, end: 30, token: "14", value: 14, decimalPlaces: null),
             (
               start: 81,
               end: 86,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 88, end: 90, token: "14", value: 14, decimalPlaces: null),
             (
               start: 143,
-              end: 148,
-              token: "19.99",
-              value: 19.99,
+              end: 147,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
           ],
@@ -1327,28 +1327,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 55, end: 56, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "41076b3606b620b8ad4ba7c87623e06e6e25df2cc94d06757b3a25945d65ae1a",
+              "f7e3ec55781211a2a0cf45271d42dee5c80e8e927dc5c72da358368dd9c0302f",
           spans: [
             (start: 20, end: 24, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 56,
               end: 61,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 107, end: 109, token: "14", value: 14, decimalPlaces: null),
             (
               start: 136,
-              end: 141,
-              token: "19.99",
-              value: 19.99,
+              end: 140,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 187, end: 189, token: "14", value: 14, decimalPlaces: null),
+            (start: 186, end: 188, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -1726,28 +1726,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 45, end: 46, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "e7206c6ee7340cdddf47334ef4bac5e2882cd24987869be4784bd9e0a9796ced",
+              "748b737e8a5e69a3907214a6c38f33a4454040371d0ff7cb06058b1f2a5638c1",
           spans: [
             (start: 30, end: 34, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 55,
               end: 60,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 75, end: 77, token: "14", value: 14, decimalPlaces: null),
             (
               start: 128,
-              end: 133,
-              token: "19.99",
-              value: 19.99,
+              end: 132,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 148, end: 150, token: "14", value: 14, decimalPlaces: null),
+            (start: 147, end: 149, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -2123,28 +2123,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 49, end: 50, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "27e69ae6f90a1ad2b189b7b6220aa0093381a41db8106586f87ee7b25f3d7310",
+              "750419e3ce9f0079792914b98d1aebf612eb644cd793792c6fbcee00fb332efe",
           spans: [
             (start: 27, end: 31, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 48,
               end: 53,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 70, end: 72, token: "14", value: 14, decimalPlaces: null),
             (
               start: 106,
-              end: 111,
-              token: "19.99",
-              value: 19.99,
+              end: 110,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 128, end: 130, token: "14", value: 14, decimalPlaces: null),
+            (start: 127, end: 129, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -2522,28 +2522,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 55, end: 56, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "f84a8c3fb99989f5a626692cb6e363f190a2ea62a570a415f1349820037ea888",
+              "706bc44627d735f7749a5b9330e369d37e04240983315e1e5f199e3da658ada7",
           spans: [
             (start: 21, end: 25, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 59,
               end: 64,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 77, end: 79, token: "14", value: 14, decimalPlaces: null),
             (
               start: 126,
-              end: 131,
-              token: "19.99",
-              value: 19.99,
+              end: 130,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 144, end: 146, token: "14", value: 14, decimalPlaces: null),
+            (start: 143, end: 145, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -2921,26 +2921,26 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 51, end: 52, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "f21d2f0b86d47740cd8dad8998bd0d24069c51aa99d7f79d490797a763bf1884",
+              "7e16527fc04ecb766ab31d3ed607c71ef0806cff532a93270b19fce7b3f9c81e",
           spans: [
             (start: 21, end: 25, token: "4.99", value: 4.99, decimalPlaces: 2),
             (start: 48, end: 50, token: "14", value: 14, decimalPlaces: null),
             (
               start: 77,
               end: 82,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 107, end: 109, token: "14", value: 14, decimalPlaces: null),
             (
               start: 136,
-              end: 141,
-              token: "19.99",
-              value: 19.99,
+              end: 140,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
           ],
@@ -3312,28 +3312,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 52, end: 53, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "9c2a6286875c75cc49511b8c5dad7ca141020a37faecde34f4b4f0cf166c005f",
+              "a5d94ebe4bd0a5e4b319c29b50573f2fb0664d62584e4abc47b05f192871bdb4",
           spans: [
             (start: 20, end: 24, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 56,
               end: 61,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 77, end: 79, token: "14", value: 14, decimalPlaces: null),
             (
               start: 123,
-              end: 128,
-              token: "19.99",
-              value: 19.99,
+              end: 127,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 144, end: 146, token: "14", value: 14, decimalPlaces: null),
+            (start: 143, end: 145, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -3715,28 +3715,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 57, end: 58, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "3cb17272088ea387786a7160709e8c468562692b213b02eb0e554e6ffe6416bb",
+              "616b807ec0325cf9149e25a37ec2fb8e4f806e7ea156f14f0e4581ea736c0e8c",
           spans: [
             (start: 14, end: 18, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 44,
               end: 49,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 89, end: 91, token: "14", value: 14, decimalPlaces: null),
             (
               start: 107,
-              end: 112,
-              token: "19.99",
-              value: 19.99,
+              end: 111,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 152, end: 154, token: "14", value: 14, decimalPlaces: null),
+            (start: 151, end: 153, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -4112,26 +4112,26 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 50, end: 51, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "6c801bf780cb51e6740680acce35517eccc00ebed7d5ba5568ee96863af48206",
+              "ceecb8c819170f9bd8aa4f2d6d93ff801de4b26d2deec6cbd78aca99b80022b0",
           spans: [
             (start: 24, end: 28, token: "4.99", value: 4.99, decimalPlaces: 2),
             (start: 44, end: 46, token: "14", value: 14, decimalPlaces: null),
             (
               start: 77,
               end: 82,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 110, end: 112, token: "14", value: 14, decimalPlaces: null),
             (
               start: 143,
-              end: 148,
-              token: "19.99",
-              value: 19.99,
+              end: 147,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
           ],
@@ -4513,28 +4513,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 63, end: 64, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "505a7f26b2de5feed1edec5184d4976594a1f2877498f18b6bdf8eb240d5db5a",
+              "67668db8f2338edadca162ac05f5b5120cffbb525415470fd6361b99a53fbabe",
           spans: [
             (start: 27, end: 31, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 45,
               end: 50,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 85, end: 87, token: "14", value: 14, decimalPlaces: null),
             (
               start: 108,
-              end: 113,
-              token: "19.99",
-              value: 19.99,
+              end: 112,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 148, end: 150, token: "14", value: 14, decimalPlaces: null),
+            (start: 147, end: 149, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -4920,28 +4920,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 51, end: 52, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "3cf9d87388f1e6d2ff1158470aecd838a9887a56d768e82949ad22a99c6493d8",
+              "7983c033af1a235f3ccff5576131bb1139ad4f018ddce91c6d6717d85cacc6dd",
           spans: [
             (start: 20, end: 24, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 55,
               end: 60,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 74, end: 76, token: "14", value: 14, decimalPlaces: null),
             (
               start: 123,
-              end: 128,
-              token: "19.99",
-              value: 19.99,
+              end: 127,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 142, end: 144, token: "14", value: 14, decimalPlaces: null),
+            (start: 141, end: 143, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -5313,26 +5313,26 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 48, end: 49, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "c410876094fb823f724fb11590bc7a1c3d00d81c1e61040c5672db22cee14404",
+              "abb2044b5cd0562aa14f3a38032da0b54ceb7d8c76a824a001bb90af79d1b9f8",
           spans: [
             (start: 27, end: 31, token: "4.99", value: 4.99, decimalPlaces: 2),
             (start: 46, end: 48, token: "14", value: 14, decimalPlaces: null),
             (
               start: 84,
               end: 89,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 106, end: 108, token: "14", value: 14, decimalPlaces: null),
             (
               start: 144,
-              end: 149,
-              token: "19.99",
-              value: 19.99,
+              end: 148,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
           ],
@@ -5712,28 +5712,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 65, end: 66, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "bf3e592ab51e4b356be7de0ef2e02c5ee89777254d09a6572cf506013127c693",
+              "b2ae060b2f2a34a6950729bc129459a8b7fc3ec70f3d0d556acd31f28897fc32",
           spans: [
             (start: 20, end: 24, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 57,
               end: 62,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 97, end: 99, token: "14", value: 14, decimalPlaces: null),
             (
               start: 126,
-              end: 131,
-              token: "19.99",
-              value: 19.99,
+              end: 130,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 166, end: 168, token: "14", value: 14, decimalPlaces: null),
+            (start: 165, end: 167, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -6111,28 +6111,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 51, end: 52, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "1bc9b184a18d949d13ae43908edfbaf1624d66101e9b0eb4770eca60477fab7e",
+              "614c49017c09d0edd884fc725010adc0cb8ec950390b28d6df44cc865ef9ecb1",
           spans: [
             (start: 28, end: 32, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 51,
               end: 56,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 70, end: 72, token: "14", value: 14, decimalPlaces: null),
             (
               start: 119,
-              end: 124,
-              token: "19.99",
-              value: 19.99,
+              end: 123,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 138, end: 140, token: "14", value: 14, decimalPlaces: null),
+            (start: 137, end: 139, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -6500,26 +6500,26 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 41, end: 42, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "06e4905c31bdd44d89f68ffe98f556b41151e904b5cb7a3889aee07425fa57e6",
+              "a00b42be84f74e76df7770808725af1dd827250f0352ec00e043e69d4941e4b5",
           spans: [
             (start: 20, end: 24, token: "4.99", value: 4.99, decimalPlaces: 2),
             (start: 42, end: 44, token: "14", value: 14, decimalPlaces: null),
             (
               start: 80,
               end: 85,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 105, end: 107, token: "14", value: 14, decimalPlaces: null),
             (
               start: 143,
-              end: 148,
-              token: "19.99",
-              value: 19.99,
+              end: 147,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
           ],
@@ -6893,28 +6893,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 47, end: 48, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "0e7b873aa86cb51202b9e985e5fb1afcc7833730c096d8ecb3e09cea49a43d9b",
+              "6268a0aabd0f20c68be41bc9d1a25139ecb784668e9899e319ef6f6a0cc88439",
           spans: [
             (start: 15, end: 19, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 43,
               end: 48,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 85, end: 87, token: "14", value: 14, decimalPlaces: null),
             (
               start: 107,
-              end: 112,
-              token: "19.99",
-              value: 19.99,
+              end: 111,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 149, end: 151, token: "14", value: 14, decimalPlaces: null),
+            (start: 148, end: 150, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -7288,28 +7288,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 68, end: 69, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "b4fb807ade7857b803e7c1dc643dc8510073766d6f0e2058820f2ce42304fefa",
+              "67c979423df7476ac86374253c27237d99aa67eaf2a0c41439e4eb74e6bfbaa0",
           spans: [
             (start: 29, end: 33, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 51,
               end: 56,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 92, end: 94, token: "14", value: 14, decimalPlaces: null),
             (
               start: 126,
-              end: 131,
-              token: "19.99",
-              value: 19.99,
+              end: 130,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 167, end: 169, token: "14", value: 14, decimalPlaces: null),
+            (start: 166, end: 168, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -7685,28 +7685,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 48, end: 49, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "8ed0bc34abbe99e11824811c9cc003bcf92f9833825ee97dceeb6c129aeb722c",
+              "46c9e2781721a9df61d0b7ea594114cf170228773e6b03ed9e2db83413ea7c3a",
           spans: [
             (start: 20, end: 24, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 53,
               end: 58,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 87, end: 89, token: "14", value: 14, decimalPlaces: null),
             (
               start: 118,
-              end: 123,
-              token: "19.99",
-              value: 19.99,
+              end: 122,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 152, end: 154, token: "14", value: 14, decimalPlaces: null),
+            (start: 151, end: 153, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -8080,28 +8080,28 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 52, end: 53, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "929a079668944482c2159ff6f012e3e3f4b65e182313a7d61ca18c8f7718c015",
+              "9efa2bd4244dde762f8d428806cd34d278ff6861ab55c6d18479feca1fdb6bbe",
           spans: [
             (start: 17, end: 21, token: "4.99", value: 4.99, decimalPlaces: 2),
             (
               start: 48,
               end: 53,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 104, end: 106, token: "14", value: 14, decimalPlaces: null),
             (
               start: 125,
-              end: 130,
-              token: "19.99",
-              value: 19.99,
+              end: 129,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
-            (start: 181, end: 183, token: "14", value: 14, decimalPlaces: null),
+            (start: 180, end: 182, token: "14", value: 14, decimalPlaces: null),
           ],
         ),
     "Seeker One has 3 Journey places, unlimited profiles, every filter, 10 Guardians and 3 Compatibility Unlocks a month. Guardian One includes the Journeys your Seekers allow, Journey chat when permitted, Guardian Circle, Network, Introductions and Connect with Guardian.\n\nAfter a previous confirmed membership payment, you can choose Basic with no new joining fee. Basic access must still be confirmed, not inferred from subscription expiry alone. Without confirmed membership, the app is locked apart from billing, resubscription, purchase restoration, data rights, safety/support, legal information and sign out.\n\nYou cannot be your own Guardian. Membership never bypasses matching exclusions, Seeker permission or Main Guardian authority. A membership change does not erase relationships or history.\n\nGuardian One makes paid Guardian features available; it does not guarantee access to every Journey. A Main Guardian has View and Chat for every Active Journey while they remain Main. An Additional Guardian starts with View and Chat enabled for each Active Journey; the linked Seeker may switch either permission off. Chat requires View. An accepted Guardian link and all Journey privacy rules still apply.\n\nCompatibility Unlock is an optional purchase, charged separately from your membership. Purchasing unlocks is not available in this build. Existing credits and previously unlocked access are kept.":
@@ -8481,26 +8481,26 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 54, end: 55, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "2740b291b648c8827125758e9f984498c51045140564a0dc676bdf1dfb6b22d4",
+              "19019e23e88407ad12306a8c9cf1eb3e562bb84d8f65d6b543315be5cc2a47ef",
           spans: [
             (start: 27, end: 31, token: "4.99", value: 4.99, decimalPlaces: 2),
             (start: 49, end: 51, token: "14", value: 14, decimalPlaces: null),
             (
               start: 90,
               end: 95,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 115, end: 117, token: "14", value: 14, decimalPlaces: null),
             (
               start: 156,
-              end: 161,
-              token: "19.99",
-              value: 19.99,
+              end: 160,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
           ],
@@ -8872,26 +8872,26 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 49, end: 50, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "35d828b080744ed068c84367f21cf04d07068bf0ea9e1e9708599a8b9ddebd0b",
+              "c1d64128199d6316c3a4b39b6a55476533907ec4a093a4f9ef08e8c802812736",
           spans: [
             (start: 25, end: 29, token: "4.99", value: 4.99, decimalPlaces: 2),
             (start: 45, end: 47, token: "14", value: 14, decimalPlaces: null),
             (
               start: 73,
               end: 78,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 103, end: 105, token: "14", value: 14, decimalPlaces: null),
             (
               start: 131,
-              end: 136,
-              token: "19.99",
-              value: 19.99,
+              end: 135,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
           ],
@@ -9263,26 +9263,26 @@ const zyraFixedNumberSpans = <String, Map<String, ZyraFixedNumberProjection>>{
             (start: 50, end: 51, token: "3", value: 3, decimalPlaces: null),
           ],
         ),
-    "Seeker Basic is a one-off £4.99. Seeker One is £29.99 a month after a 14-day free trial. Guardian One is £19.99 a month after a 14-day free trial. Prices are in Membership.":
+    "Seeker Basic is a one-off £4.99. Seeker One is £19.99 a month after a 14-day free trial. Guardian One is £9.99 a month after a 14-day free trial. Prices are in Membership.":
         (
           sha256:
-              "bf6d894747221560bfc26fdd110898b8442be7610489035ab0644d127dd77032",
+              "d0746deb781711b93b0022e5d6abf404d90bb5012841c9b601317fc7de4006d4",
           spans: [
             (start: 27, end: 31, token: "4.99", value: 4.99, decimalPlaces: 2),
             (start: 44, end: 46, token: "14", value: 14, decimalPlaces: null),
             (
               start: 82,
               end: 87,
-              token: "29.99",
-              value: 29.99,
+              token: "19.99",
+              value: 19.99,
               decimalPlaces: 2,
             ),
             (start: 102, end: 104, token: "14", value: 14, decimalPlaces: null),
             (
               start: 140,
-              end: 145,
-              token: "19.99",
-              value: 19.99,
+              end: 144,
+              token: "9.99",
+              value: 9.99,
               decimalPlaces: 2,
             ),
           ],

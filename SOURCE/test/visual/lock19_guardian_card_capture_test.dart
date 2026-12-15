@@ -280,7 +280,7 @@ void main() {
       await h.tap('guardian-card-chat-$_ibrahim-draft-sara');
       await _cap(h, 'k09_sheet__basic_no_family');
       await h.tap('guardian-family-introduction-primary');
-      expect(find.text('£49.98 a month'), findsOneWidget);
+      expect(find.text('£28.48 a month'), findsOneWidget);
       await _cap(h, 'k10_sheet__price_no_family');
       await h.tap('guardian-family-price-primary');
       expect(
@@ -317,7 +317,7 @@ void main() {
       await h.tap('guardian-card-chat-$_ibrahim-draft-sara');
       await _cap(h, 'k12_sheet__basic_family_full');
       await h.tap('guardian-family-introduction-primary');
-      expect(find.text('£66.47 a month'), findsOneWidget);
+      expect(find.text('£35.97 a month'), findsOneWidget);
       await _cap(h, 'k13_sheet__price_family_full');
       await h.tap('guardian-family-price-secondary');
       await h.tap('guardian-family-introduction-secondary');
