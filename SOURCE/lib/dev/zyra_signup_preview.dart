@@ -206,16 +206,6 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         child: widget.preferencesBuilder(context),
       );
     }
-    final content = switch (c.step) {
-      ZyraSignupStep.splash => _splash(),
-      ZyraSignupStep.welcome => _welcome(),
-      ZyraSignupStep.recovery => _recovery(),
-      ZyraSignupStep.role => _role(),
-      ZyraSignupStep.gender => _gender(),
-      ZyraSignupStep.membership => _membership(),
-      ZyraSignupStep.accountReady => _ready(),
-      _ => _step(),
-    };
     final textScale = MediaQuery.textScalerOf(context).scale(14) / 14;
     final readingSample = zyraAppCopy(context, 'Continue');
     final expandedReading =
@@ -237,6 +227,16 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         c.step != ZyraSignupStep.splash &&
         c.step != ZyraSignupStep.welcome &&
         c.step != ZyraSignupStep.recovery;
+    final content = switch (c.step) {
+      ZyraSignupStep.splash => _splash(),
+      ZyraSignupStep.welcome => _welcome(),
+      ZyraSignupStep.recovery => _recovery(),
+      ZyraSignupStep.role => _role(),
+      ZyraSignupStep.gender => _gender(),
+      ZyraSignupStep.membership => _membership(scrollable: compactEnlarged),
+      ZyraSignupStep.accountReady => _ready(),
+      _ => _step(),
+    };
     return ColoredBox(
       color: ZyraColors.ivoryTop,
       child: DecoratedBox(
@@ -251,7 +251,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                 ? LayoutBuilder(
                     builder: (context, box) => SingleChildScrollView(
                       key: const ValueKey('signup_accessible_scroll'),
-                      child: c.step == ZyraSignupStep.accountReady
+                      child: c.step == ZyraSignupStep.accountReady ||
+                              c.step == ZyraSignupStep.membership
                           ? ConstrainedBox(
                               constraints: BoxConstraints(
                                 minHeight: textScale > 1.2
@@ -264,10 +265,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                               width: box.maxWidth,
                               height: math.max(
                                 box.maxHeight,
-                                (c.step == ZyraSignupStep.membership
-                                        ? 880
-                                        : 600) *
-                                    textScale,
+                                600 * textScale,
                               ),
                               child: content,
                             ),
@@ -549,7 +547,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               padding: const EdgeInsets.all(20),
               child: ConstrainedBox(
                 constraints: BoxConstraints(
-                  minHeight: math.max(0, box.maxHeight - 40),
+                  minHeight: box.hasBoundedHeight
+                      ? math.max(0, box.maxHeight - 40)
+                      : 0,
                 ),
                 child: center ? Center(child: child) : child,
               ),
@@ -869,7 +869,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               SizedBox(
                 height: math.max(
                   40,
-                  box.maxHeight * (price == null ? .255 : .225),
+                  box.hasBoundedHeight
+                      ? box.maxHeight * (price == null ? .255 : .225)
+                      : 0,
                 ),
               ),
             ],
@@ -909,7 +911,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     );
   }
 
-  Widget _membership() => Column(
+  Widget _membership({required bool scrollable}) => Column(
     key: const ValueKey('signup_membership'),
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
@@ -922,58 +924,12 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       const SizedBox(height: 18),
       _dots(membership: true),
       const SizedBox(height: 3),
-      Expanded(
-        child: ZyraSwipeTrack(
-          controller: _membershipSwipe,
-          index: c.membershipBasic ? 0 : 1,
-          itemCount: 2,
-          canAct: widget.canAct,
-          onSettled: _change<int>((index) => c.setMembershipBasic(index == 0)),
-          itemBuilder: (context, index) => _choiceCard(
-            monogram: index == 0 ? 'BASIC' : 'ONE',
-            title: index == 0 ? 'Seeker Basic' : 'Seeker One',
-            eyebrow: index == 0 ? 'START SIMPLE' : 'EVERYTHING ZYRA OFFERS',
-            price: index == 0
-                ? const ZyraSourceCopy(
-                    '£{0} once',
-                    arguments: {
-                      '0': ZyraPoundsArgument(
-                        ZyraMembershipCatalog.basicJoiningPence,
-                      ),
-                    },
-                  )
-                : const ZyraSourceCopy(
-                    '{0} days free, then £{1} a month',
-                    arguments: {
-                      '0': 14,
-                      '1': ZyraPoundsArgument(
-                        ZyraMembershipCatalog.seekerOneMonthlyPence,
-                      ),
-                    },
-                  ),
-            lines: index == 0
-                ? const [
-                    ZyraSourceCopy('{0} Journey place', arguments: {'0': 1}),
-                    ZyraSourceCopy(
-                      '{0} profiles every {1} hours',
-                      arguments: {'0': 25, '1': 4},
-                    ),
-                    ZyraSourceCopy(
-                      '{0} Guardians, {1} on the free place',
-                      arguments: {'0': 10, '1': 1},
-                    ),
-                  ]
-                : const [
-                    ZyraSourceCopy('{0} Journey places', arguments: {'0': 3}),
-                    ZyraSourceCopy('Unlimited profiles and all filters'),
-                    ZyraSourceCopy(
-                      '{0} Guardians on any plan',
-                      arguments: {'0': 10},
-                    ),
-                  ],
-          ),
-        ),
-      ),
+      // In the accessible outer scroll, the plan and fine print must be
+      // allowed to take their full text height. Keep the normal bounded track.
+      if (scrollable)
+        _membershipPlans()
+      else
+        Expanded(child: _membershipPlans()),
       const SizedBox(height: 8),
       ZyraPurchaseFinePrint(
         offer: c.membershipBasic
@@ -1015,6 +971,58 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             : null,
       ),
     ],
+  );
+
+  Widget _membershipPlans() => ZyraSwipeTrack(
+    controller: _membershipSwipe,
+    sizeToVisibleCards: true,
+    index: c.membershipBasic ? 0 : 1,
+    itemCount: 2,
+    canAct: widget.canAct,
+    onSettled: _change<int>((index) => c.setMembershipBasic(index == 0)),
+    itemBuilder: (context, index) => _choiceCard(
+      monogram: index == 0 ? 'BASIC' : 'ONE',
+      title: index == 0 ? 'Seeker Basic' : 'Seeker One',
+      eyebrow: index == 0 ? 'START SIMPLE' : 'EVERYTHING ZYRA OFFERS',
+      price: index == 0
+          ? const ZyraSourceCopy(
+              '£{0} once',
+              arguments: {
+                '0': ZyraPoundsArgument(
+                  ZyraMembershipCatalog.basicJoiningPence,
+                ),
+              },
+            )
+          : const ZyraSourceCopy(
+              '{0} days free, then £{1} a month',
+              arguments: {
+                '0': 14,
+                '1': ZyraPoundsArgument(
+                  ZyraMembershipCatalog.seekerOneMonthlyPence,
+                ),
+              },
+            ),
+      lines: index == 0
+          ? const [
+              ZyraSourceCopy('{0} Journey place', arguments: {'0': 1}),
+              ZyraSourceCopy(
+                '{0} profiles every {1} hours',
+                arguments: {'0': 25, '1': 4},
+              ),
+              ZyraSourceCopy(
+                '{0} Guardians, {1} on the free place',
+                arguments: {'0': 10, '1': 1},
+              ),
+            ]
+          : const [
+              ZyraSourceCopy('{0} Journey places', arguments: {'0': 3}),
+              ZyraSourceCopy('Unlimited profiles and all filters'),
+              ZyraSourceCopy(
+                '{0} Guardians on any plan',
+                arguments: {'0': 10},
+              ),
+            ],
+    ),
   );
 
   Widget _gender() => Column(

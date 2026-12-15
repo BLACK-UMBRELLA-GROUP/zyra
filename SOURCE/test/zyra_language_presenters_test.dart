@@ -190,6 +190,52 @@ void main() {
         preferredPhoneLanguages: const [Locale('xx'), Locale('en', 'GB')],
       );
 
+  testWidgets('Guardian Network distinguishes app fragments from names', (
+    tester,
+  ) async {
+    final c = (await tester.runAsync(() => controller()))!;
+    addTearDown(c.dispose);
+    await c.choose(const ZyraLanguageChoice.choose(ZyraAppLanguage.arabic));
+    tester.view.physicalSize = const Size(430, 932);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    for (final names in <List<String>>[
+      [],
+      ['your Seekers'],
+      ['Adam', 'Yusuf'],
+    ]) {
+      await tester.pumpWidget(
+        MaterialApp(
+          home: ZyraLanguageHost(
+            controller: c,
+            region: const ZyraPhoneRegionFormat(Locale('en', 'GB')),
+            child: Scaffold(
+              body: ZyraGuardianTabsPresentation(
+                state: ZyraGuardianTabsState(),
+                page: 'network',
+                paid: false,
+                linked: names.isNotEmpty,
+                linkedSeekerNames: names,
+                seekerGender: 'male',
+                photoFor: (_) => null,
+                onAction: (_) {},
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      final who = names.length == 1 ? names.single : c.text('your Seekers');
+      final message = c.text(
+        'Everything else you do for {0} stays the same.',
+        arguments: {'0': who},
+      );
+      expect(find.text(message), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    }
+  });
+
   testWidgets('Guardian home localizes focus, counts and actions without changing identities', (
     tester,
   ) async {

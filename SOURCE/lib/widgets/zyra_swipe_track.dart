@@ -33,6 +33,7 @@ class ZyraSwipeTrack extends StatefulWidget {
     this.onBlockedPrevious,
     this.motionIdentity,
     this.dragEnabled = true,
+    this.sizeToVisibleCards = false,
     this.viewportInset = ZyraPreviewSpacing.pageMargin,
   });
 
@@ -47,6 +48,11 @@ class ZyraSwipeTrack extends StatefulWidget {
   final VoidCallback? onBlockedPrevious;
   final Object? motionIdentity;
   final bool dragEnabled;
+
+  /// In a vertically scrolling plan list, reserve room for the taller card
+  /// during a horizontal swipe so neither card can paint over the next row.
+  final bool sizeToVisibleCards;
+
   // The parent lays out the card inside this margin. Only paint may enter it.
   final double viewportInset;
 
@@ -333,6 +339,8 @@ class _ZyraSwipeTrackState extends State<ZyraSwipeTrack>
         _width = constraints.maxWidth;
         if (widget.itemCount == 0) return const SizedBox.shrink();
         final current = widget.index;
+        final sizeToCards =
+            widget.sizeToVisibleCards && !constraints.hasBoundedHeight;
         final pages = <int, Widget>{};
         final clipper = _SwipeViewportClip(
           inset: widget.viewportInset,
@@ -381,17 +389,18 @@ class _ZyraSwipeTrackState extends State<ZyraSwipeTrack>
                     current,
                     for (var i = start; i <= end; i++) i,
                   })
-                    if (index == current)
-                      KeyedSubtree(key: ValueKey(index), child: card(index))
-                    else if (_canMoveTo(index))
-                      Positioned(
-                        key: ValueKey(index),
-                        top: 0,
-                        left: 0,
-                        width: _width,
-                        bottom: constraints.hasBoundedHeight ? 0 : null,
-                        child: card(index),
-                      ),
+                    if (index == current || _canMoveTo(index))
+                      if (index == current || sizeToCards)
+                        KeyedSubtree(key: ValueKey(index), child: card(index))
+                      else
+                        Positioned(
+                          key: ValueKey(index),
+                          top: 0,
+                          left: 0,
+                          width: _width,
+                          bottom: constraints.hasBoundedHeight ? 0 : null,
+                          child: card(index),
+                        ),
                 ],
               ),
             );

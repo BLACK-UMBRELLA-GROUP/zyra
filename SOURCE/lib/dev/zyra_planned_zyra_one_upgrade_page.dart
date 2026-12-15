@@ -630,7 +630,10 @@ class _ComparisonRow extends StatelessWidget {
               if (stackedPlanWidth == null)
                 Expanded(
                   flex: 46,
-                  child: ZyraAppText(label, style: ZyraText.mainText()),
+                  // Keep the blank header's line height without a copy lookup.
+                  child: header
+                      ? Text('', style: ZyraText.mainText())
+                      : ZyraAppText(label, style: ZyraText.mainText()),
                 ),
               _planCell(context, basic, _basicStyle(header)),
               _planCell(context, one, _oneStyle(header)),

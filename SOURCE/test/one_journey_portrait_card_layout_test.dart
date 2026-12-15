@@ -1,4 +1,5 @@
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_rendered_text.dart';
 // Founder-requested Portrait-card layout only. This directly exercises the
 // offline presenter; root shell tests remain the owner/authority boundary.
 import 'dart:async';
@@ -191,7 +192,7 @@ Future<void> _press(WidgetTester tester, String id) async {
 void _expectTitle(WidgetTester tester, {double top = 59}) {
   final title = _key('concept_browse_title');
   expect(title, findsOneWidget);
-  final text = tester.widget<Text>(title);
+  final text = renderedText(tester, title);
   expect(text.data, 'Profiles');
   expect(text.style!.fontSize, 28);
   expect(text.style!.fontWeight, FontWeight.w300);

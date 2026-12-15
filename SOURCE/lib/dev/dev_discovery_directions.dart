@@ -198,7 +198,7 @@ class _ViewRequestDraftScreenState extends State<ViewRequestDraftScreen>
               onRestart: _loadLanguage,
               referenceCode: 'ZY-PREVIEW',
             )
-          : const ZyraLoading();
+          : const ZyraQuietLoading();
     }
     return ZyraLanguageHost(
       controller: language,

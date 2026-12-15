@@ -6,6 +6,9 @@ import 'zyra_language_controller.dart';
 /// The source call site supplies the actual value, before display formatting.
 /// App language never determines a phone-region number or date.
 String zyraAppArgument(BuildContext context, Object? value) {
+  // An app-owned fragment needs its own catalog lookup. A plain member
+  // string remains literal even when its value also happens to be a key.
+  if (value is ZyraSourceCopy) return value.display(context);
   final region = ZyraLanguageScope.previewOf(context)?.region;
   if (value is ZyraDateArgument) return value.formatFor(region);
   if (value is ZyraPoundsArgument) {

@@ -2077,7 +2077,7 @@ class ZyraGuardianTabsPresentation extends StatelessWidget {
                   children: [
                     _text(
                       ZyraSourceCopy.capture(
-                        '{0}’s Main Guardian',
+                        "{0}'s Main Guardian",
                         arguments: {'0': person.name},
                       ),
                       size: 20,

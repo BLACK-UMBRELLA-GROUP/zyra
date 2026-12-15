@@ -54,6 +54,7 @@ import 'package:zyra/widgets/zyra_browse_designs.dart';
 import 'package:zyra/widgets/zyra_profile_image.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 
 const _founder = ZyraInternalFounderPolicy.approvedFounderUserId;
 const _member = '00000000-0000-4000-8000-000000000941';
@@ -421,7 +422,10 @@ Future<void> _withHeldBrowsePhotos(
     final name = utf8.decode(
       message!.buffer.asUint8List(message.offsetInBytes, message.lengthInBytes),
     );
-    if (!assets.containsKey(name)) return null;
+    // A new draft loads its real language catalogs before requesting photos.
+    if (!assets.containsKey(name)) {
+      return messenger.delegate.send('flutter/assets', message);
+    }
     await photos.future;
     return assets[name];
   });
@@ -493,6 +497,15 @@ Future<void> _settle(WidgetTester tester) async {
     await tester.runAsync(
       () => Future<void>.delayed(const Duration(milliseconds: 1)),
     );
+  }
+  // Wait only for an already-mounted draft's language bootstrap. A pending
+  // proof has no draft, and held photos must stay held on the same fake clock.
+  final loadingDraft = find.descendant(
+    of: find.byType(ViewRequestDraftScreen),
+    matching: find.byType(ZyraQuietLoading),
+  );
+  if (loadingDraft.evaluate().isNotEmpty) {
+    await waitForZyraPreviewShell(tester);
   }
   await _waitForLocalPhotoReadiness(tester);
 }
@@ -1386,6 +1399,8 @@ void main() {
           _expectLockscreenCover(tester, proofPending: false);
           expect(_key('founder_resume_quiet_background'), findsOneWidget);
           expect(_key('founder_resume_continuity'), findsNothing);
+          await waitForZyraPreviewShell(tester);
+          _expectLockscreenCover(tester, proofPending: false);
           final preparing = tester.widget<ZyraOneJourneyConceptShell>(
             find.byType(ZyraOneJourneyConceptShell),
           );
@@ -3266,6 +3281,7 @@ void main() {
         expect(forwarded, 0);
         photos.complete();
         await _settle(tester);
+        expect(_key('founder_resume_recovery'), findsNothing);
         expect(find.text('My ZYRA'), findsOneWidget);
       });
       tester.widget<FloatingNavBar>(find.byType(FloatingNavBar)).onTap(1);
@@ -4042,6 +4058,9 @@ void main() {
         await tester.pump();
         expect(_key('founder_resume_recovery'), findsNothing);
         expect(find.byType(ZyraLoading), findsNothing);
+        await waitForZyraPreviewShell(tester);
+        expect(_key('founder_resume_recovery'), findsNothing);
+        expect(find.byType(ZyraLoading), findsNothing);
         final replacement = tester.widget<ZyraOneJourneyConceptShell>(
           find.byType(ZyraOneJourneyConceptShell),
         );
@@ -4324,7 +4343,9 @@ void main() {
           message.lengthInBytes,
         ),
       );
-      if (!assets.containsKey(name)) return null;
+      if (!assets.containsKey(name)) {
+        return messenger.delegate.send('flutter/assets', message);
+      }
       await photos.future;
       return assets[name];
     });

@@ -7,6 +7,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/dev/dev_discovery_directions.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_access_store.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
@@ -222,6 +223,7 @@ void main() {
 
   setUpAll(() => WidgetController.hitTestWarningShouldBeFatal = true);
   setUp(() {
+    SharedPreferences.setMockInitialValues({});
     ZyraAccountState.resetForTesting();
     ZyraDeveloperAccess.resetAuthorizationForTesting();
     ZyraDeveloperAccess.setAuthorizedForTesting(true);

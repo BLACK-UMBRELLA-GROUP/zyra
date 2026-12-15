@@ -569,6 +569,15 @@ caption'''),
               allArguments.where((arg) => arg['name'] == 'locationLabel'),
             );
           }
+          // Request history and the sample archive supply both display fields
+          // to the same localized empty state, including both conditional arms.
+          if (name == 'ZyraRequestActivityEmpty') {
+            keyArguments.addAll(
+              allArguments.where(
+                (arg) => arg['name'] == 'title' || arg['name'] == 'message',
+              ),
+            );
+          }
           if (name == 'ZyraSettingsRow') {
             keyArguments.addAll(
               allArguments.where((arg) => arg['name'] == 'label'),

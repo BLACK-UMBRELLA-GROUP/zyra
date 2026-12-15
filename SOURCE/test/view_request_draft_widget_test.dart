@@ -4645,15 +4645,17 @@ void main() {
           expect(own.id, 'draft-self');
           final details = _key('concept_browse_details_${own.id}');
           expect(details, findsOneWidget);
-          expect(
-            find.descendant(
-              of: details,
-              matching: find.text(
-                '${own.firstName} ${own.surnameLine ?? ''}'.trim(),
-              ),
-            ),
-            findsOneWidget,
+          // The localized card may insert line breaks between whole names.
+          // Both the accessible label and the displayed words must stay exact.
+          final fullName = '${own.firstName} ${own.surnameLine ?? ''}'.trim();
+          final ownName = find.descendant(
+            of: details,
+            matching: _textWithOriginalLabel(fullName),
           );
+          expect(ownName, findsOneWidget);
+          final nameText = tester.widget<Text>(ownName);
+          expect(nameText.semanticsLabel, fullName);
+          expect(nameText.data?.replaceAll('\n', ' '), fullName);
           // LOCK 4 also uses the first admitted photo on the own-profile
           // Design 2 details card.
           final avatar = _key('concept_browse_details_avatar_${own.id}');

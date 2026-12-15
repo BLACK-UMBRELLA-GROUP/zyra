@@ -32,6 +32,7 @@ import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import 'support/queue44_gold_fixture.dart';
 import 'support/queue44_onboarding_opening_fixture.dart';
+import 'support/zyra_preview_ready.dart';
 
 const _founder = User(
   id: '11111111-1111-4111-8111-111111111111',
@@ -100,6 +101,7 @@ Future<void> _render(
       home: _screen(recipe),
     ),
   );
+  await waitForZyraPreviewShell(tester);
   await tester.pumpAndSettle();
 }
 

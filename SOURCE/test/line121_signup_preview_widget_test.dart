@@ -6,6 +6,7 @@ import 'package:zyra/dev/zyra_signup_preview.dart';
 import 'package:zyra/dev/zyra_signup_preview_controller.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/theme/zyra_colors.dart';
+import 'package:zyra/widgets/zyra_floating_surface.dart';
 import 'package:zyra/widgets/zyra_swipe_track.dart';
 
 class _NoNetwork extends HttpOverrides {
@@ -32,6 +33,7 @@ Future<void> _mount(
   VoidCallback? onShare,
   Size size = const Size(430, 932),
   double textScale = 1,
+  bool disableAnimations = true,
 }) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
@@ -42,7 +44,7 @@ Future<void> _mount(
       theme: ThemeData(platform: platform),
       builder: (context, child) => MediaQuery(
         data: MediaQuery.of(context).copyWith(
-          disableAnimations: true,
+          disableAnimations: disableAnimations,
           textScaler: TextScaler.linear(textScale),
         ),
         child: child!,
@@ -391,6 +393,110 @@ void main() {
     await tester.tap(_key('signup_skip'));
     await tester.pumpAndSettle();
     expect(c.step, ZyraSignupStep.accountReady);
+  });
+
+  testWidgets('Both compact membership plans grow before fine print at 2x', (
+    tester,
+  ) async {
+    final c = ZyraSignupPreviewController();
+    addTearDown(c.dispose);
+    c.seedSetup(guardian: false, verified: true);
+    c.setStep(ZyraSignupStep.membership);
+    await _mount(tester, c, size: const Size(320, 568), textScale: 2);
+    for (final basic in [false, true, false]) {
+      c.setMembershipBasic(basic);
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      final track = find.byType(ZyraSwipeTrack);
+      final plan = find.text(basic ? 'Seeker Basic' : 'Seeker One');
+      final print = _key(
+        basic
+            ? 'purchase-fine-print-seekerBasic'
+            : 'purchase-fine-print-seekerOne',
+      );
+      final checkout = _key('signup_membership_checkout');
+      expect(tester.getSize(track).height, greaterThan(0));
+      expect(tester.getRect(track).contains(tester.getCenter(plan)), isTrue);
+      expect(
+        tester.getBottomLeft(track).dy,
+        lessThan(tester.getTopLeft(print).dy),
+      );
+      expect(
+        tester.getBottomLeft(print).dy,
+        lessThan(tester.getTopLeft(checkout).dy),
+      );
+      await tester.ensureVisible(plan);
+      await tester.pumpAndSettle();
+      expect(plan.hitTestable(), findsOneWidget);
+      await tester.ensureVisible(checkout);
+      await tester.pumpAndSettle();
+      expect(checkout.hitTestable(), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    }
+  });
+
+  testWidgets('A moving compact membership card stays above fine print', (
+    tester,
+  ) async {
+    final c = ZyraSignupPreviewController();
+    addTearDown(c.dispose);
+    c.seedSetup(guardian: false, verified: true);
+    c.setStep(ZyraSignupStep.membership);
+    await _mount(
+      tester,
+      c,
+      size: const Size(320, 568),
+      textScale: 2,
+      disableAnimations: false,
+    );
+    for (final basic in [false, true]) {
+      expect(c.membershipBasic, basic);
+      final finePrint = _key(
+        basic
+            ? 'purchase-fine-print-seekerBasic'
+            : 'purchase-fine-print-seekerOne',
+      );
+      final outer = tester.state<ScrollableState>(
+        find.descendant(
+          of: _key('signup_accessible_scroll'),
+          matching: find.byType(Scrollable),
+        ).first,
+      );
+      outer.position.jumpTo(
+        outer.position.pixels + tester.getTopLeft(finePrint).dy - 300,
+      );
+      await tester.pumpAndSettle();
+      // Pull against the outer edge first. An invalid neighbour must never
+      // be built or affect the available space above the disclosure.
+      await tester.dragFrom(
+        Offset(basic ? 60 : 260, 240),
+        Offset(basic ? 90 : -90, 0),
+      );
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(c.membershipBasic, basic);
+      final gesture = await tester.startGesture(Offset(basic ? 260 : 60, 240));
+      for (var i = 0; i < 5; i++) {
+        await gesture.moveBy(Offset(basic ? -30 : 30, 0));
+        await tester.pump(const Duration(milliseconds: 90));
+      }
+      final cards = find.descendant(
+        of: find.byType(ZyraSwipeTrack),
+        matching: find.byType(ZyraFloatingSurface),
+      );
+      expect(cards, findsNWidgets(2));
+      for (var index = 0; index < 2; index++) {
+        expect(
+          tester.getBottomLeft(cards.at(index)).dy,
+          lessThan(tester.getTopLeft(finePrint).dy),
+          reason: basic ? 'Basic to One' : 'One to Basic',
+        );
+      }
+      await gesture.up();
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(c.membershipBasic, !basic);
+    }
   });
 
   testWidgets('Verify later reveals the explanation before Continue', (

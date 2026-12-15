@@ -2,17 +2,20 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/widgets/zyra_account_session_host.dart';
 import 'package:zyra/dev/dev_discovery_directions.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_internal_preview_client.dart';
 import 'package:zyra/theme/zyra_text.dart';
+import 'support/zyra_preview_ready.dart';
 
 void main() {
   const bannerKey = ValueKey('main_app_founder_preview_safety_banner');
 
   setUp(() {
+    SharedPreferences.setMockInitialValues({});
     ZyraText.useTestFontStubs = true;
   });
 
@@ -44,6 +47,7 @@ void main() {
         ),
       ),
     );
+    await waitForZyraPreviewShell(tester);
     await tester.pumpAndSettle();
 
     expect(find.byType(ViewRequestDraftScreen), findsOneWidget);

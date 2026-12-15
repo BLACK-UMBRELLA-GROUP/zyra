@@ -515,7 +515,7 @@ answer drafts and checkpoints so a later ordinary save keeps their saved
 values. They appear in no active question, progress total or scoring unit.
 This app change and the marked SQL test mirror do not update the server’s
 question list; SERVER_CATCH_UP row 1 remains open until server work is authorized.
-Line 191 must take a fresh source inventory before adding translations.
+The line 191 inventory covers the retained questions and excludes retired IDs.
 
 Focused checks use the protected driver with `--no-pub`: onboarding structure,
 Stage 1 manifest/validation/applicability, compatibility editors and onboarding
@@ -537,8 +537,8 @@ including signup continuation and rollback. It preserves unrelated and
 retired saved values outside visible counts. The revision travels in the
 detached preview checkpoint; it is never sent to a member row. Ordinary
 server-backed restore/save paths retain their existing behavior. Server
-catch-up row 3 remains separate. Line 191 is still held: no translations
-are added here, and its next inventory must include these changed words.
+catch-up row 3 remains separate. Line 191 includes these 26 changes in
+all 24 display catalogs. Historical mappings still use original values.
 
 Focused checks run through the protected driver with `--no-pub`:
 `test/line197_question_bank_test.dart`, `test/line197_answer_move_test.dart`,
@@ -550,7 +550,7 @@ question pages to `build/line197/screens/` with
 at normal and Larger Text sizes. No native build or phone delivery is part
 of this line.
 
-### Languages
+## Languages and on-device translation — line 191
 
 Every word change goes into all 24 language files in the same change; run the two language checks:
 

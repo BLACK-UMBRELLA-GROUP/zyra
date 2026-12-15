@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_inside_state.dart';
+import 'support/zyra_rendered_text.dart';
 
 const _entry = ValueKey('q266_visible_score');
 const _options = ValueKey('inside_options');
@@ -143,7 +144,12 @@ void main() {
       );
       if (stage >= 2) {
         final rows = t.widgetList<ListTile>(find.byType(ListTile)).toList();
-        expect((rows.first.title! as Text).data, 'Compatibility score');
+        expect(rows.first.key, _sheetEntry);
+        final title = find.descendant(
+          of: find.byKey(_sheetEntry),
+          matching: find.byWidget(rows.first.title!),
+        );
+        expect(renderedText(t, title).data, 'Compatibility score');
         expect((rows.first.leading! as Icon).icon, Icons.auto_graph);
         await _tap(t, find.byKey(_sheetEntry));
         expect(opens, stage == 2 ? 2 : 1);

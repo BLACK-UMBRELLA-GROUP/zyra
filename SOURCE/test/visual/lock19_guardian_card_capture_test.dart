@@ -16,6 +16,7 @@ import 'package:zyra/widgets/floating_nav_bar.dart';
 import '../support/guardian_card_driver.dart';
 import 'baseline_capture_support.dart';
 import '../support/zyra_natural_scroll_expectation.dart';
+import '../support/zyra_rendered_text.dart';
 
 const _reviewDirectory = String.fromEnvironment('ZYRA_LOCK19_REVIEW_DIR');
 const _hassan = 'draft-guardian-hassan', _ibrahim = 'draft-guardian-yusuf';
@@ -200,7 +201,7 @@ Future<void> _fixture(
 }
 
 void _oneLine(WidgetTester tester, Finder finder) {
-  final text = tester.widget<Text>(finder);
+  final text = renderedText(tester, finder);
   final paragraph = tester.renderObject<RenderParagraph>(finder);
   expect(
     paragraph.getBoxesForSelection(
